@@ -1,0 +1,67 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass AndroidGameKey extends Input
+androidGameKey__sinit ← 0
+AndroidGameKey__clinit ← {𝕊 ⟨⟩:
+  (androidGameKey__sinit ≠ 0) ◶ ⟨{𝕤
+    androidGameKey__sinit ↩ 1
+    (Input__clinit ⟨⟩)
+    0
+  }, {𝕤
+    0
+  }⟩ @
+}
+AndroidGameKey__initFields ← {𝕊 ⟨this⟩:
+  0
+}
+AndroidGameKey__init_2 ← {𝕊 ⟨this, p_keyCode, p_name⟩:
+  l_keyCode ← 0
+  l_name ← 0
+  l_inputFactory ← 0
+  jrval ← 0
+  {𝕤
+    l_keyCode ↩ p_keyCode
+    l_name ↩ p_name
+    (Input__init_2 ⟨this, l_keyCode, l_name⟩)
+    "jR" ! 0 = jexc
+    (AndroidGameKey__initFields ⟨this⟩)
+    l_inputFactory ↩ (InputFactory__s_getInstance_0 ⟨⟩)
+    "jR" ! 0 = jexc
+    (Jr_aset ⟨(Jgetf_inputIntegerArray ⟨l_inputFactory⟩), (Jm_getId_0 ⟨this⟩), this⟩)
+    "jR" ! 0 = jexc
+    0
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+AndroidGameKey__new_2 ← {𝕊 ⟨p_keyCode, p_name⟩:
+  this ← 0
+  jrval ← 0
+  {𝕤
+    (AndroidGameKey__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_AndroidGameKey, jsize_AndroidGameKey⟩)
+    (AndroidGameKey__init_2 ⟨this, p_keyCode, p_name⟩)
+    "jR" ! 0 = jexc
+    this
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+AndroidGameKey__m_toString_0 ← {𝕊 ⟨this⟩:
+  (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_ecb63699006c294c"⟩)⟩), (Input__m_toString_0 ⟨this⟩)⟩)
+}
+AndroidGameKey__s_getString_1__pI ← {𝕊 ⟨p_keyCode⟩:
+  l_keyCode ← 0
+  l_input ← 0
+  jrval ← 0
+  {𝕤
+    (AndroidGameKey__clinit ⟨⟩)
+    l_keyCode ↩ p_keyCode
+    l_input ↩ (Jm_getInstanceById_1__hI ⟨(InputFactory__s_getInstance_0 ⟨⟩), l_keyCode⟩)
+    "jR" ! 0 = jexc
+    (l_input ≠ 0) ◶ ⟨{𝕤
+      (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)
+    }, {𝕤
+      (Jm_getName_0 ⟨l_input⟩)
+    }⟩ @
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+# The String literals (UTF-16 code units) of this file
+Jr_deflit ⟨"jls_ecb63699006c294c", ⟨65, 110, 100, 114, 111, 105, 100, 71, 97, 109, 101, 75, 101, 121, 58, 32⟩⟩
+

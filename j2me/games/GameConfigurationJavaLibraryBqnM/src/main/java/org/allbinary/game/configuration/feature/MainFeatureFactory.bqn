@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.feature
+# jclass MainFeatureFactory extends Object
+# jfield MainFeatureFactory FULL_SCREEN TITLE_BAR STATIC LOAD_ONDEMAND LOAD_ALL
+mainFeatureFactory__sinit ← 0
+mainFeatureFactory__sv_instance ← 0
+MainFeatureFactory__sget_instance ← {𝕊 ⟨⟩:
+  (MainFeatureFactory__clinit ⟨⟩)
+  mainFeatureFactory__sv_instance
+}
+MainFeatureFactory__sset_instance ← {𝕊 ⟨v⟩:
+  (MainFeatureFactory__clinit ⟨⟩)
+  mainFeatureFactory__sv_instance ↩ v
+  v
+}
+MainFeatureFactory__clinit ← {𝕊 ⟨⟩:
+  (mainFeatureFactory__sinit ≠ 0) ◶ ⟨{𝕤
+    mainFeatureFactory__sinit ↩ 1
+    (Object__clinit ⟨⟩)
+    mainFeatureFactory__sv_instance ↩ (MainFeatureFactory__new_0 ⟨⟩)
+    0
+  }, {𝕤
+    0
+  }⟩ @
+}
+MainFeatureFactory__initFields ← {𝕊 ⟨this⟩:
+  jrval ← 0
+  {𝕤
+    (MainFeatureFactory__uset_FULL_SCREEN ⟨this, (Feature__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_5f23dd628b85a062"⟩)⟩)⟩)⟩)
+    "jR" ! 0 = jexc
+    (MainFeatureFactory__uset_TITLE_BAR ⟨this, (Feature__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_7f0d4f959fae1a42"⟩)⟩)⟩)⟩)
+    "jR" ! 0 = jexc
+    (MainFeatureFactory__uset_STATIC ⟨this, (Feature__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_0b1dc94618526143"⟩)⟩)⟩)⟩)
+    "jR" ! 0 = jexc
+    (MainFeatureFactory__uset_LOAD_ONDEMAND ⟨this, (Feature__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_20d370a03da76bc6"⟩)⟩)⟩)⟩)
+    "jR" ! 0 = jexc
+    (MainFeatureFactory__uset_LOAD_ALL ⟨this, (Feature__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_f79ae13fb6127ed6"⟩)⟩)⟩)⟩)
+    "jR" ! 0 = jexc
+    0
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+MainFeatureFactory__init_0 ← {𝕊 ⟨this⟩:
+  jrval ← 0
+  {𝕤
+    (Object__init_0 ⟨this⟩)
+    "jR" ! 0 = jexc
+    (MainFeatureFactory__initFields ⟨this⟩)
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+MainFeatureFactory__new_0 ← {𝕊 ⟨⟩:
+  this ← 0
+  jrval ← 0
+  {𝕤
+    (MainFeatureFactory__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_MainFeatureFactory, jsize_MainFeatureFactory⟩)
+    (MainFeatureFactory__init_0 ⟨this⟩)
+    "jR" ! 0 = jexc
+    this
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+MainFeatureFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
+  (MainFeatureFactory__clinit ⟨⟩)
+  (MainFeatureFactory__sget_instance ⟨⟩)
+}
+# The String literals (UTF-16 code units) of this file
+Jr_deflit ⟨"jls_5f23dd628b85a062", ⟨70, 117, 108, 108, 32, 83, 99, 114, 101, 101, 110⟩⟩
+Jr_deflit ⟨"jls_7f0d4f959fae1a42", ⟨84, 105, 116, 108, 101, 32, 66, 97, 114⟩⟩
+Jr_deflit ⟨"jls_0b1dc94618526143", ⟨83, 116, 97, 116, 105, 99, 32, 68, 101, 112, 101, 110, 100, 101, 110, 116, 32, 70, 101, 97, 116, 117, 114, 101⟩⟩
+Jr_deflit ⟨"jls_20d370a03da76bc6", ⟨76, 111, 97, 100, 32, 79, 110, 68, 101, 109, 97, 110, 100⟩⟩
+Jr_deflit ⟨"jls_f79ae13fb6127ed6", ⟨76, 111, 97, 100, 32, 65, 108, 108⟩⟩
+

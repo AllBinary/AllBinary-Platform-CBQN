@@ -1,0 +1,73 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPlatformWithIntegrationPOMBqn</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPlatformWithIntegrationPOMBqn</name>
+    <url>http://www.allbinary.com/</url>
+    
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../AllBinary-Platform-Integration</module>
+        
+<!--        <module>../j2me/games/platform/j2se/AllBinaryOnJ2SEBasePlatformJavaLibraryBqnM</module>-->
+        <module>../j2me/games/platform/j2se/AllBinaryOnJ2SEPlatformJavaLibraryBqnM</module>
+        
+        <module>../j2me/FullScreenJavaLibraryBqnM</module>
+
+        <module>../j2me/SWTToJ2MELibraryBqnM</module>
+        
+        <module>../j2me/media/graphics/ImageCacheOpenGLESJavaLibraryBqnM</module>
+        <module>../graphics/opengl/Min3dForNullJavaLibraryBqnM</module>
+        <module>../graphics/opengl/OpenGLESFileConfigurationJavaLibraryBqnM</module>
+        <module>../graphics/opengl/OpenGLESJavaLibraryBqnM</module>
+        <module>../j2me/media/graphics/animation/vector/SVGToAllBinaryJavaLibraryBqnM</module>
+        <module>../j2me/media/graphics/animation/image/ImageSwtJ2SEJavaLibraryBqnM</module>
+
+        <module>../j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryBqnM</module>        
+        <module>../j2me/media/graphics/geography/map/GeographicMapLibraryBqnM</module>
+        <module>../j2me/media/graphics/geography/GeographicPathFindingLibraryBqnM</module>
+        <module>../j2me/media/graphics/geography/map/RaceTrackGeographicMapLibraryBqnM</module>
+        <module>../j2me/media/graphics/geography/map/BasicTopViewGeographicMapJavaLibraryBqnM</module>
+        <module>../j2me/games/arcade/platformer/TopViewGameBehaviorJavaLibraryBqnM</module>
+
+        <module>../j2me/games/GameJ2MEOptionalLibraryPOBqnM</module>
+
+        <module>../j2me/media/graphics/geography/map/GraphBqnP</module>
+        <module>../j2me/games/strategy/rts/RTSGameJavaLibraryBqnP</module>
+        
+        <!--<module>../j2me/android/AllBinaryPlatformAndroidLibraryPOBqnM</module>-->
+
+    </modules>
+
+    <dependencies>
+        
+    </dependencies>
+
+</project>
+

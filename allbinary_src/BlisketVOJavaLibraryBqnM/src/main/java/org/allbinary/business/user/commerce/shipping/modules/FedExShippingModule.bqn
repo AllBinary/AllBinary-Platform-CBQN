@@ -1,0 +1,73 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.shipping.modules
+# jclass FedExShippingModule extends Object implements ShippingInterface
+# jfield FedExShippingModule name description
+fedExShippingModule__sinit ← 0
+FedExShippingModule__clinit ← {𝕊 ⟨⟩:
+  (fedExShippingModule__sinit ≠ 0) ◶ ⟨{𝕤
+    fedExShippingModule__sinit ↩ 1
+    (Object__clinit ⟨⟩)
+    0
+  }, {𝕤
+    0
+  }⟩ @
+}
+FedExShippingModule__initFields ← {𝕊 ⟨this⟩:
+  jrval ← 0
+  {𝕤
+    (FedExShippingModule__uset_name ⟨this, (Jr_str ⟨(Jr_lit ⟨"jls_69b224b440454b65"⟩)⟩)⟩)
+    "jR" ! 0 = jexc
+    (FedExShippingModule__uset_description ⟨this, (Jr_str ⟨(Jr_lit ⟨"jls_81026d5544db1aa0"⟩)⟩)⟩)
+    "jR" ! 0 = jexc
+    0
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+FedExShippingModule__init_0 ← {𝕊 ⟨this⟩:
+  jrval ← 0
+  {𝕤
+    (Object__init_0 ⟨this⟩)
+    "jR" ! 0 = jexc
+    (FedExShippingModule__initFields ⟨this⟩)
+    0
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+FedExShippingModule__new_0 ← {𝕊 ⟨⟩:
+  this ← 0
+  jrval ← 0
+  {𝕤
+    (FedExShippingModule__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_FedExShippingModule, jsize_FedExShippingModule⟩)
+    (FedExShippingModule__init_0 ⟨this⟩)
+    "jR" ! 0 = jexc
+    this
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+FedExShippingModule__m_getCost_1__pO ← {𝕊 ⟨this, p_order⟩:
+  l_order ← 0
+  l_order ↩ p_order
+  (Money__new_0 ⟨⟩)
+}
+FedExShippingModule__m_getDescription_0 ← {𝕊 ⟨this⟩:
+  (FedExShippingModule__uget_description ⟨this⟩)
+}
+FedExShippingModule__m_getName_0 ← {𝕊 ⟨this⟩:
+  (FedExShippingModule__uget_name ⟨this⟩)
+}
+# The String literals (UTF-16 code units) of this file
+Jr_deflit ⟨"jls_69b224b440454b65", ⟨70, 101, 100, 69, 120⟩⟩
+Jr_deflit ⟨"jls_81026d5544db1aa0", ⟨70, 97, 115, 116, 32, 77, 97, 105, 108⟩⟩
+

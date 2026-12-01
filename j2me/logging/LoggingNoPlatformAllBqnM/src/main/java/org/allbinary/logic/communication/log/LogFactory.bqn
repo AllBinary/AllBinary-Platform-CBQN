@@ -1,0 +1,97 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log
+# jclass LogFactory extends Object
+logFactory__sinit ← 0
+LogFactory__clinit ← {𝕊 ⟨⟩:
+  (logFactory__sinit ≠ 0) ◶ ⟨{𝕤
+    logFactory__sinit ↩ 1
+    (Object__clinit ⟨⟩)
+    0
+  }, {𝕤
+    0
+  }⟩ @
+}
+LogFactory__initFields ← {𝕊 ⟨this⟩:
+  0
+}
+LogFactory__init_0 ← {𝕊 ⟨this⟩:
+  jrval ← 0
+  {𝕤
+    (Object__init_0 ⟨this⟩)
+    "jR" ! 0 = jexc
+    (LogFactory__initFields ⟨this⟩)
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+LogFactory__new_0 ← {𝕊 ⟨⟩:
+  this ← 0
+  jrval ← 0
+  {𝕤
+    (LogFactory__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_LogFactory, jsize_LogFactory⟩)
+    (LogFactory__init_0 ⟨this⟩)
+    "jR" ! 0 = jexc
+    this
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+LogFactory__s_getInstanceNoF_3__pSOO ← {𝕊 ⟨p_specialMessage, p_anyType, p_exception⟩:
+  l_specialMessage ← 0
+  l_anyType ← 0
+  l_exception ← 0
+  jrval ← 0
+  {𝕤
+    (LogFactory__clinit ⟨⟩)
+    l_specialMessage ↩ p_specialMessage
+    l_anyType ↩ p_anyType
+    l_exception ↩ p_exception
+    (Jthrow ⟨(RuntimeException__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
+    0
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+LogFactory__s_getInstance_4__pSOSO ← {𝕊 ⟨p_specialMessage, p_anyType, p_functionName, p_exception⟩:
+  l_specialMessage ← 0
+  l_anyType ← 0
+  l_functionName ← 0
+  l_exception ← 0
+  jrval ← 0
+  {𝕤
+    (LogFactory__clinit ⟨⟩)
+    l_specialMessage ↩ p_specialMessage
+    l_anyType ↩ p_anyType
+    l_functionName ↩ p_functionName
+    l_exception ↩ p_exception
+    (Jthrow ⟨(RuntimeException__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
+    0
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+LogFactory__s_getInstanceF_3__pSOS ← {𝕊 ⟨p_specialMessage, p_anyType, p_functionName⟩:
+  l_specialMessage ← 0
+  l_anyType ← 0
+  l_functionName ← 0
+  jrval ← 0
+  {𝕤
+    (LogFactory__clinit ⟨⟩)
+    l_specialMessage ↩ p_specialMessage
+    l_anyType ↩ p_anyType
+    l_functionName ↩ p_functionName
+    (Jthrow ⟨(RuntimeException__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
+    0
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+

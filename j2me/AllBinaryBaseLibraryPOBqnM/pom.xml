@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMBqn</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMBqn</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryBqnM</module>
+        <module>../TempBaseJavaLibraryBqnM</module>
+        
+        <module>../../allbinary_src/LogBqnM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcBqnM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryBqnM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryBqnM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryBqnM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryBqnM</module>
+
+        <module>../ExceptionHTMLJavaLibraryBqnM</module>
+        <module>../J2MEExceptionLibraryBqnM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryBqnM</module>
+        <module>../J2MEUtilJavaLibraryBqnM</module>
+        <module>../J2MEColorJavaLibraryBqnM</module>
+        <module>../EventJ2MELibraryBqnM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryBqnM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryBqnM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryBqnM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryBqnM</module>-->
+        <module>../logging/LoggingNoneBqnM</module>
+        <module>../logging/LoggingJ2MEAllBqnM</module>
+        <module>../logging/LoggingJ2MEExceptionBqnM</module>
+        <!--<module>../logging/LoggingAndroidAllBqnM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionBqnM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryBqnM</module>
+        
+        <module>../lib/BaseMathLibraryBqnM</module>
+        <module>../lib/BasicMathLibraryBqnM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryBqnM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryBqnM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryBqnM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryBqnM</module>
+        <module>../time/TimeJavaLibraryBqnM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryBqnM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryBqnM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryBqnM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryBqnM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryBqnM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOBqnM</module>
+
+        <module>../lib/TrigBaseLibraryBqnM</module>
+
+    </modules>
+
+</project>
+
