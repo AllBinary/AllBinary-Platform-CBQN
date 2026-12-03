@@ -125,8 +125,15 @@ errors=$((errors + findings))
 # before the run), then the runtime setup, the String literals and every static initializer
 output="$(timeout "$run_seconds" "$compiler" jprogram.bqn < /dev/null 2>&1)"
 status=$?
-echo "$output" | head -60
+echo "$output" | grep -v -E "^BQN static initializer .* left exception |^BQN static initializers run: " | head -60
+# Tier 3: a Java exception a static initializer leaves is reported and reset (the run goes on); every such line and the
+# count line are shown. A BQN error (or a crash or timeout) still ends the run without the count line: the module fails
+echo "$output" | grep -E "^BQN static initializer .* left exception "
+echo "$output" | grep -E "^BQN static initializers run: "
 if [ "$status" != "0" ] || ! echo "$output" | grep -q "^BQN program initialized"; then
+    errors=$((errors + 1))
+elif ! echo "$output" | grep -q "^BQN static initializers run: "; then
+    echo "BQN static initializers count line missing"
     errors=$((errors + 1))
 fi
 if [ "$errors" = "0" ]; then
