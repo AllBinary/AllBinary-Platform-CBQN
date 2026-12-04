@@ -1,4 +1,4 @@
-                             AllBinary Platform CBQN (BQN)
+                             AllBinary Platform Big Questions Notation (BQN, CBQN implementation)
 
 What is it?
 
