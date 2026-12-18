@@ -113,15 +113,6 @@
         </dependency>
         -->
 
-        <!-- Bqn: PlayerGameInputCompositeInterface of GameInputLibraryBqn is used by FormPlayerGameInputProcessor (getPlayerGameInput is called on it; without the interface the strict program generator reports jm_getPlayerGameInput_0 unresolved) -->
-        <dependency>
-            <groupId>org.allbinary</groupId>
-            <artifactId>GameInputLibraryBqn</artifactId>
-            <!-- AllBinary Platform Version Start -->
-            <version>1.0.0-SNAPSHOT</version>
-            <!-- AllBinary Platform Version End -->
-            <optional>true</optional>
-        </dependency>
         <!-- Bqn: ABCustomForm of NullCustomUIJavaLibraryBqn is used by a dependency (an optional dependency of a dependency is not transitive, and the Bqn check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
@@ -239,34 +230,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Bqn: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryBqn is used by a dependency (an optional dependency of a dependency is not transitive, and the Bqn check of a module requires every file of its dependencies) -->
-        <dependency>
-            <groupId>org.allbinary</groupId>
-            <artifactId>OpenGLNoneOtherJavaLibraryBqn</artifactId>
-            <!-- AllBinary Platform Version Start -->
-            <version>1.0.0-SNAPSHOT</version>
-            <!-- AllBinary Platform Version End -->
-            <optional>true</optional>
-        </dependency>
-        <!-- Bqn: ImageCache of ImageCacheJ2MEJavaLibraryBqn is used by a dependency (an optional dependency of a dependency is not transitive, and the Bqn check of a module requires every file of its dependencies) -->
-        <dependency>
-            <groupId>org.allbinary</groupId>
-            <artifactId>ImageCacheJ2MEJavaLibraryBqn</artifactId>
-            <!-- AllBinary Platform Version Start -->
-            <version>1.0.0-SNAPSHOT</version>
-            <!-- AllBinary Platform Version End -->
-            <optional>true</optional>
-        </dependency>
-        <!-- Bqn: GDResources of GameResourceNoneJavaLibraryBqn is used by a dependency (an optional dependency of a dependency is not transitive, and the Bqn check of a module requires every file of its dependencies) -->
-        <dependency>
-            <groupId>org.allbinary.game</groupId>
-            <artifactId>GameResourceNoneJavaLibraryBqn</artifactId>
-            <!-- AllBinary Platform Version Start -->
-            <version>1.0.0-SNAPSHOT</version>
-            <!-- AllBinary Platform Version End -->
-            <optional>true</optional>
-        </dependency>
-        <!-- Bqn: MIDPUtil of J2MEOnlyJavaLibraryBqn is used by a dependency (an optional dependency of a dependency is not transitive, and the Bqn check of a module requires every file of its dependencies) -->
+        <!-- Bqn (as GNU Awk): MIDPUtil of J2MEOnlyJavaLibraryBqn is used by a dependency (an optional dependency of a dependency is not transitive, and the Bqn check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEOnlyJavaLibraryBqn</artifactId>
@@ -275,10 +239,46 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Bqn: ResourceUtil of PCResourceLibraryBqn is used by a dependency (an optional dependency of a dependency is not transitive, and the Bqn check of a module requires every file of its dependencies) -->
+        <!-- Bqn (as GNU Awk): ImageCache of ImageCacheJ2MEJavaLibraryBqn is used by a dependency (an optional dependency of a dependency is not transitive, and the Bqn check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ImageCacheJ2MEJavaLibraryBqn</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Bqn (as GNU Awk): OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryBqn is used by a dependency (an optional dependency of a dependency is not transitive, and the Bqn check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneOtherJavaLibraryBqn</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Bqn (as GNU Awk): PlayerGameInputCompositeInterface of GameInputLibraryBqn is used by FormPlayerGameInputProcessor (getPlayerGameInput is called on it; without the interface the strict program generator reports jm_getPlayerGameInput_0 unresolved) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputLibraryBqn</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Bqn (as GNU Awk): ResourceUtil of PCResourceLibraryBqn is used by a dependency (an optional dependency of a dependency is not transitive, and the Bqn check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>PCResourceLibraryBqn</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Bqn (as GNU Awk): GDResources of GameResourceNoneJavaLibraryBqn is used by a dependency (an optional dependency of a dependency is not transitive, and the Bqn check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryBqn</artifactId>
             <!-- AllBinary Platform Version Start -->
             <version>1.0.0-SNAPSHOT</version>
             <!-- AllBinary Platform Version End -->
