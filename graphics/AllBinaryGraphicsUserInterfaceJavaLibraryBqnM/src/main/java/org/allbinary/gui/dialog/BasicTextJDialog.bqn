@@ -69,7 +69,7 @@ BasicTextJDialog__m_setText_1__pS ← {𝕊 ⟨this, p_text⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicTextJDialog__m_addCloseListener_1__pO ← {𝕊 ⟨this, p_closeListenerInterface⟩:
+BasicTextJDialog__m_addCloseListener_1__pO__xCloseJDialogListenerInterface ← {𝕊 ⟨this, p_closeListenerInterface⟩:
   l_closeListenerInterface ← 0
   l_closeListenerInterface ↩ p_closeListenerInterface
   (BasicTextJDialog__uset_closeListenerInterface ⟨this, l_closeListenerInterface⟩)
@@ -113,24 +113,24 @@ BasicTextJDialog__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(BasicTextJDialog__uget_jButton1 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_96a8ad6328eb7070"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(BasicTextJDialog__uget_jButton1 ⟨this⟩), (BasicTextJDialog_1__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(BasicTextJDialog__uget_jButton1 ⟨this⟩), (BasicTextJDialog_1__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(BasicTextJDialog__uget_textJLabel ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_a63f61920c49eeef"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_layout ↩ (GroupLayout__new_1 ⟨(BasicTextJDialog__u_getContentPane_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(BasicTextJDialog__u_getContentPane_0 ⟨this⟩), l_layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(BasicTextJDialog__u_getContentPane_0 ⟨this⟩), l_layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addGap_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), 80, 80, 80⟩), (BasicTextJDialog__uget_jButton1 ⟨this⟩)⟩)⟩), (Jm_addComponent_4__hOUII ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (BasicTextJDialog__uget_textJLabel ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 184, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addGap_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), 80, 80, 80⟩), (BasicTextJDialog__uget_jButton1 ⟨this⟩)⟩)⟩), (Jm_addComponent_4__hOUII ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (BasicTextJDialog__uget_textJLabel ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 184, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addGap_3__hIII ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addGap_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), 20, 20, 20⟩), (BasicTextJDialog__uget_textJLabel ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 20, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), 30, 30, 30⟩), (BasicTextJDialog__uget_jButton1 ⟨this⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addGap_3__hIII ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addGap_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), 20, 20, 20⟩), (BasicTextJDialog__uget_textJLabel ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 20, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), 30, 30, 30⟩), (BasicTextJDialog__uget_jButton1 ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (BasicTextJDialog__u_pack_0 ⟨this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicTextJDialog__m_jButton1ActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+BasicTextJDialog__m_jButton1ActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -150,7 +150,7 @@ BasicTextJDialog__s_main_1__pA ← {𝕊 ⟨p_args⟩:
   {𝕤
     (BasicTextJDialog__clinit ⟨⟩)
     l_args ↩ p_args
-    (EventQueue__s_invokeLater_1__hO ⟨(BasicTextJDialog_2__new_1 ⟨0⟩)⟩)
+    (EventQueue__s_invokeLater_1__hO__xARunnable ⟨(BasicTextJDialog_2__new_1 ⟨0⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -177,12 +177,12 @@ BasicTextJDialog_1__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicTextJDialog_1__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+BasicTextJDialog_1__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (BasicTextJDialog_1__u_jButton1ActionPerformed_1__hU ⟨this, l_evt⟩)
+    (BasicTextJDialog_1__u_jButton1ActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

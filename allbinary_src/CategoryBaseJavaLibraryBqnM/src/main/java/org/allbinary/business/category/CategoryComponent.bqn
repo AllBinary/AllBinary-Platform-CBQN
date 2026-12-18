@@ -65,7 +65,7 @@ CategoryComponent__m_getTransformDocumentInterface_0 ← {𝕊 ⟨this⟩:
 CategoryComponent__m_getTransformInfoInterface_0 ← {𝕊 ⟨this⟩:
   0
 }
-CategoryComponent__m_setTransformDocumentInterface_1__pO ← {𝕊 ⟨this, p_viewDocumentInterface⟩:
+CategoryComponent__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface ← {𝕊 ⟨this, p_viewDocumentInterface⟩:
   l_viewDocumentInterface ← 0
   l_viewDocumentInterface ↩ p_viewDocumentInterface
   0
@@ -76,7 +76,7 @@ CategoryComponent__m_toXmlDoc_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_document ↩ (DomDocumentHelper__s_create_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_document, (Jm_toXmlNode_1__hO ⟨(CategoryView__new_1 ⟨(Jm_getCategoryInterface_0 ⟨this⟩)⟩), l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_document, (Jm_toXmlNode_1__hO__xDocument ⟨(CategoryView__new_1 ⟨(Jm_getCategoryInterface_0 ⟨this⟩)⟩), l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_document
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

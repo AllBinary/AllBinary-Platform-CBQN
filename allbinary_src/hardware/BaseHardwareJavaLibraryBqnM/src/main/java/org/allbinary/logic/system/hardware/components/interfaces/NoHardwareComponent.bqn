@@ -62,7 +62,7 @@ NoHardwareComponent__s_getInstance_0 ← {𝕊 ⟨⟩:
   (NoHardwareComponent__clinit ⟨⟩)
   (NoHardwareComponent__sget_instance ⟨⟩)
 }
-NoHardwareComponent__m_compareTo_1__pO ← {𝕊 ⟨this, p_componentInterface⟩:
+NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface ← {𝕊 ⟨this, p_componentInterface⟩:
   l_componentInterface ← 0
   l_componentInterface ↩ p_componentInterface
   (this = l_componentInterface) ◶ ⟨{𝕤

@@ -69,7 +69,7 @@ MIDPUtil__m_createImageWH_2__pII ← {𝕊 ⟨this, p_width, p_height⟩:
   l_height ↩ p_height
   (Image__s_createImageWH_2 ⟨l_width, l_height⟩)
 }
-MIDPUtil__m_createImageFromByteArray_3__pAII ← {𝕊 ⟨this, p_imageData, p_imageOffset, p_imageLength⟩:
+MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int ← {𝕊 ⟨this, p_imageData, p_imageOffset, p_imageLength⟩:
   l_imageData ← 0
   l_imageOffset ← 0
   l_imageLength ← 0
@@ -78,19 +78,19 @@ MIDPUtil__m_createImageFromByteArray_3__pAII ← {𝕊 ⟨this, p_imageData, p_i
   l_imageLength ↩ p_imageLength
   (Image__s_createImageFromByteArray_3 ⟨l_imageData, l_imageOffset, l_imageLength⟩)
 }
-MIDPUtil__m_createImageFromInputStream_1__pO ← {𝕊 ⟨this, p_inputStream⟩:
+MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream ← {𝕊 ⟨this, p_inputStream⟩:
   l_inputStream ← 0
   l_inputStream ↩ p_inputStream
   (Image__s_createImageFromInputStream_1 ⟨l_inputStream⟩)
 }
-MIDPUtil__m_createPlayerFromInputStream_2__pOS ← {𝕊 ⟨this, p_inputStream, p_type⟩:
+MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String ← {𝕊 ⟨this, p_inputStream, p_type⟩:
   l_inputStream ← 0
   l_type ← 0
   l_inputStream ↩ p_inputStream
   l_type ↩ p_type
   (Manager__s_createPlayerFromInputStream_2 ⟨l_inputStream, l_type⟩)
 }
-MIDPUtil__m_appendItem_2__pOO ← {𝕊 ⟨this, p_form, p_item⟩:
+MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem ← {𝕊 ⟨this, p_form, p_item⟩:
   l_form ← 0
   l_item ← 0
   l_form ↩ p_form

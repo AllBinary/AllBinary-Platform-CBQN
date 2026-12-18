@@ -50,16 +50,16 @@ IncludeFileExtensionsBooleanFileVisitor__new_1 ← {𝕊 ⟨p_filterStringBasicA
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_file⟩:
+IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO__xAbFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   l_file ↩ p_file
   ((Jm_size_0 ⟨(Jm_getFilterStringBasicArrayList_0 ⟨this⟩)⟩) = 0) ◶ ⟨{𝕤
-    (BooleanFileVisitor__m_visit_1__hO ⟨this, l_file⟩)
+    (BooleanFileVisitor__m_visit_1__hO__xAbFile ⟨this, l_file⟩)
   }, {𝕤
     0
   }⟩ @
 }
-IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS ← {𝕊 ⟨this, p_file, p_fileNameString⟩:
+IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String ← {𝕊 ⟨this, p_file, p_fileNameString⟩:
   l_file ← 0
   l_fileNameString ← 0
   l_fileNameAndExtension ← 0

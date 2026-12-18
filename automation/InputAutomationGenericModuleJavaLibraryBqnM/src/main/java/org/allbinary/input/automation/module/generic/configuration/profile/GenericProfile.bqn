@@ -38,7 +38,7 @@ GenericProfile__init_1 ← {𝕊 ⟨this, p_node⟩:
   l_node ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N71119 ← 0
+  jfirst_N72417 ← 0
   l_profileNode ← 0
   l_genericProfileDataWorkerType ← 0
   jrval ← 0
@@ -47,7 +47,7 @@ GenericProfile__init_1 ← {𝕊 ⟨this, p_node⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (GenericProfile__initFields ⟨this⟩)
-    (Jm_setName_1__hS ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_node⟩)⟩)
+    (Jm_setName_1__hS ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
     (GenericProfile__uset_vector ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
@@ -56,11 +56,11 @@ GenericProfile__init_1 ← {𝕊 ⟨this, p_node⟩:
     (Jm_putF_3__hSOS ⟨(GenericProfile__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_concat ⟨(Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_5e76f9640107b2bb"⟩)⟩), (Jm_getName_0 ⟨this⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_d5d83e041301c7d1"⟩)⟩)⟩), (Jr_strOf ⟨(Jm_getLength_0 ⟨l_nodeList⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_2df6bd72b229b6d4"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71119 ↩ 1
+    jfirst_N72417 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71119)) @
-    jfirst_N71119 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72417)) @
+    jfirst_N72417 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -69,7 +69,7 @@ GenericProfile__init_1 ← {𝕊 ⟨this, p_node⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            l_genericProfileDataWorkerType ↩ (GenericProfileDataWorkerType__s_getInstance_1__hO ⟨l_profileNode⟩)
+            l_genericProfileDataWorkerType ↩ (GenericProfileDataWorkerType__s_getInstance_1__hO__xNode ⟨l_profileNode⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -77,15 +77,15 @@ GenericProfile__init_1 ← {𝕊 ⟨this, p_node⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_add_1__hO ⟨(GenericProfile__uget_vector ⟨this⟩), l_genericProfileDataWorkerType⟩)
+            (Jm_add_1__hO__xGenericProfileDataWorkerType ⟨(GenericProfile__uget_vector ⟨this⟩), l_genericProfileDataWorkerType⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_profileNode⟩), (GenericProfileDataWorkerData__sget_NAME ⟨⟩)⟩) = 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71119)) @
-            jfirst_N71119 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72417)) @
+            jfirst_N72417 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -134,48 +134,48 @@ GenericProfile__new_b_1 ← {𝕊 ⟨p_name⟩:
 GenericProfile__m_getGenericProfileDataWorkerTypeVector_0 ← {𝕊 ⟨this⟩:
   (GenericProfile__uget_vector ⟨this⟩)
 }
-GenericProfile__m_add_1__pO ← {𝕊 ⟨this, p_genericProfileDataWorkerType⟩:
+GenericProfile__m_add_1__pO__xGenericProfileDataWorkerType ← {𝕊 ⟨this, p_genericProfileDataWorkerType⟩:
   l_genericProfileDataWorkerType ← 0
   jrval ← 0
   {𝕤
     l_genericProfileDataWorkerType ↩ p_genericProfileDataWorkerType
     {𝕤
-      (Jm_add_1__hO ⟨(GenericProfile__uget_vector ⟨this⟩), l_genericProfileDataWorkerType⟩)
+      (Jm_add_1__hO__xGenericProfileDataWorkerType ⟨(GenericProfile__uget_vector ⟨this⟩), l_genericProfileDataWorkerType⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(GenericProfile__uget_vector ⟨this⟩), l_genericProfileDataWorkerType⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xGenericProfileDataWorkerType ⟨(GenericProfile__uget_vector ⟨this⟩), l_genericProfileDataWorkerType⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericProfile__m_remove_1__pO ← {𝕊 ⟨this, p_genericProfileDataWorkerType⟩:
+GenericProfile__m_remove_1__pO__xGenericProfileDataWorkerType ← {𝕊 ⟨this, p_genericProfileDataWorkerType⟩:
   l_genericProfileDataWorkerType ← 0
   jrval ← 0
   {𝕤
     l_genericProfileDataWorkerType ↩ p_genericProfileDataWorkerType
-    (Jm_remove_1__hO ⟨(GenericProfile__uget_vector ⟨this⟩), l_genericProfileDataWorkerType⟩)
+    (Jm_remove_1__hO__xGenericProfileDataWorkerType ⟨(GenericProfile__uget_vector ⟨this⟩), l_genericProfileDataWorkerType⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericProfile__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+GenericProfile__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71978 ← 0
+  jfirst_N73276 ← 0
   l_genericProfileDataWorkerType ← 0
   jrval ← 0
   {𝕤
     l_document ↩ p_document
-    l_node ↩ (ModDomHelper__s_createTextNode_3__hOSS ⟨l_document, (GenericProfileData__sget_NAME ⟨⟩), (GenericProfile__uget_name ⟨this⟩)⟩)
+    l_node ↩ (ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ⟨l_document, (GenericProfileData__sget_NAME ⟨⟩), (GenericProfile__uget_name ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨(GenericProfile__uget_vector ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71978 ↩ 1
+    jfirst_N73276 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71978)) @
-    jfirst_N71978 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73276)) @
+    jfirst_N73276 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -183,14 +183,14 @@ GenericProfile__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_genericProfileDataWorkerType, l_document⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_genericProfileDataWorkerType, l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71978)) @
-            jfirst_N71978 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73276)) @
+            jfirst_N73276 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -211,7 +211,7 @@ GenericProfile__m_setName_1__pS ← {𝕊 ⟨this, p_name⟩:
 GenericProfile__m_getGenericProfileActions_0 ← {𝕊 ⟨this⟩:
   (GenericProfile__uget_genericProfileActions ⟨this⟩)
 }
-GenericProfile__m_setGenericProfileActions_1__pO ← {𝕊 ⟨this, p_genericProfileActions⟩:
+GenericProfile__m_setGenericProfileActions_1__pO__xGenericProfileActions ← {𝕊 ⟨this, p_genericProfileActions⟩:
   l_genericProfileActions ← 0
   l_genericProfileActions ↩ p_genericProfileActions
   (GenericProfile__uset_genericProfileActions ⟨this, l_genericProfileActions⟩)

@@ -96,7 +96,7 @@ DiveAndDirectionalTrackingAI__new_4 ← {𝕊 ⟨p_ownerLayerInterface, p_artifi
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DiveAndDirectionalTrackingAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   jrval ← 0
   {𝕤
@@ -113,7 +113,7 @@ DiveAndDirectionalTrackingAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLa
       (Jm_attack_0 ⟨this⟩)
       "jR" ! 0 = jexc
     }, {𝕤
-      (Jm_target_1__hO ⟨this, l_allBinaryLayerManager⟩)
+      (Jm_target_1__hO__xAllBinaryLayerManager ⟨this, l_allBinaryLayerManager⟩)
       "jR" ! 0 = jexc
     }⟩ @
     (Jm_clear_0 ⟨(DiveAndDirectionalTrackingAI__uget_list ⟨this⟩)⟩)
@@ -132,7 +132,7 @@ DiveAndDirectionalTrackingAI__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DiveAndDirectionalTrackingAI__m_target_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_lastTrackingEvent ← 0
   l_layerInterface ← 0
@@ -194,7 +194,7 @@ DiveAndDirectionalTrackingAI__m_target_1__pO ← {𝕊 ⟨this, p_allBinaryLayer
         {𝕤
           ((=´ ⟨(DiveAndDirectionalTrackingAI__uget_directionOfTarget ⟨this⟩), (Jgetf_UP ⟨l_directionFactory⟩)⟩) ◶ ⟨{𝕤 ⋄ (=´ ⟨(DiveAndDirectionalTrackingAI__uget_directionOfTarget ⟨this⟩), (Jgetf_DOWN ⟨l_directionFactory⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤
             ((=´ ⟨(DiveAndDirectionalTrackingAI__uget_directionOfTarget ⟨this⟩), (Jgetf_LEFT ⟨l_directionFactory⟩)⟩) ◶ ⟨{𝕤 ⋄ (=´ ⟨(DiveAndDirectionalTrackingAI__uget_directionOfTarget ⟨this⟩), (Jgetf_RIGHT ⟨l_directionFactory⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤
-              (Jm_processAI_1__hO ⟨(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface ⟨this⟩), l_allBinaryLayerManager⟩)
+              (Jm_processAI_1__hO__xAllBinaryLayerManager ⟨(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface ⟨this⟩), l_allBinaryLayerManager⟩)
               "jR" ! 0 = jexc
             }, {𝕤
               (Jm_horizontalTargeting_1__hI ⟨this, l_y⟩)
@@ -383,7 +383,7 @@ DiveAndDirectionalTrackingAI__m_isBeyondTarget_0 ← {𝕊 ⟨this⟩:
     }⟩ @
   }⟩ @
 }
-DiveAndDirectionalTrackingAI__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -393,17 +393,17 @@ DiveAndDirectionalTrackingAI__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DiveAndDirectionalTrackingAI__m_onMovement_1__pO ← {𝕊 ⟨this, p_trackingEvent⟩:
+DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent ← {𝕊 ⟨this, p_trackingEvent⟩:
   l_trackingEvent ← 0
   jrval ← 0
   {𝕤
     l_trackingEvent ↩ p_trackingEvent
-    (Jm_add_1__hO ⟨(DiveAndDirectionalTrackingAI__uget_list ⟨this⟩), l_trackingEvent⟩)
+    (Jm_add_1__hO__xTrackingEvent ⟨(DiveAndDirectionalTrackingAI__uget_list ⟨this⟩), l_trackingEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO ← {𝕊 ⟨this, p_destroyedEvent⟩:
+DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent ← {𝕊 ⟨this, p_destroyedEvent⟩:
   l_destroyedEvent ← 0
   jrval ← 0
   {𝕤
@@ -417,7 +417,7 @@ DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO ← {𝕊 ⟨this, p_destroyed
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO ← {𝕊 ⟨this, p_lastDirection⟩:
+DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection ← {𝕊 ⟨this, p_lastDirection⟩:
   l_lastDirection ← 0
   l_value ← 0
   jrval ← 0

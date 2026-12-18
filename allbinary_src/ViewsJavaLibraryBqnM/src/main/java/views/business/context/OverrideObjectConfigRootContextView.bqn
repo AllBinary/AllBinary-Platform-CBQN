@@ -125,7 +125,7 @@ OverrideObjectConfigRootContextView__m_view_0 ← {𝕊 ⟨this⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_putF_3__hSOS ⟨(OverrideObjectConfigRootContextView__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_e91aac7c8607b101"⟩)⟩), (XmlDocumentHelper__s_toString_1__hO ⟨l_overrideObjectConfigDocument⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_6080306ba09febb0"⟩)⟩)⟩)
+            (Jm_putF_3__hSOS ⟨(OverrideObjectConfigRootContextView__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_e91aac7c8607b101"⟩)⟩), (XmlDocumentHelper__s_toString_1__hO__xDocument ⟨l_overrideObjectConfigDocument⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_6080306ba09febb0"⟩)⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -147,7 +147,7 @@ OverrideObjectConfigRootContextView__m_view_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setObjectConfigInterface_1__hO ⟨(Jm_getTransformInfoInterface_0 ⟨l_componentInterface⟩), l_transformInfoObjectConfigInterface⟩)
+          (Jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfigInterface ⟨(Jm_getTransformInfoInterface_0 ⟨l_componentInterface⟩), l_transformInfoObjectConfigInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

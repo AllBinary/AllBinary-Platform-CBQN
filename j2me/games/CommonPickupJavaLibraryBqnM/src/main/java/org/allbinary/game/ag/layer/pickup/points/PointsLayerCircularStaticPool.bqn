@@ -38,7 +38,7 @@ PointsLayerCircularStaticPool__init_2 ← {𝕊 ⟨this, p_allbinaryLayerFactory
     (AllBinaryLayerCircularPool__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (PointsLayerCircularStaticPool__initFields ⟨this⟩)
-    (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI ⟨this, l_allbinaryLayerFactoryInterface, l_total⟩)
+    (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int ⟨this, l_allbinaryLayerFactoryInterface, l_total⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -54,7 +54,7 @@ PointsLayerCircularStaticPool__new_2 ← {𝕊 ⟨p_allbinaryLayerFactoryInterfa
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PointsLayerCircularStaticPool__m_visit_1__pO ← {𝕊 ⟨this, p_sourceLayerInterface⟩:
+PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_sourceLayerInterface⟩:
   l_sourceLayerInterface ← 0
   l_pointsLayer ← 0
   l_scoreableInterface ← 0
@@ -64,7 +64,7 @@ PointsLayerCircularStaticPool__m_visit_1__pO ← {𝕊 ⟨this, p_sourceLayerInt
     l_pointsLayer ↩ (Jm_getNextInstance_0 ⟨this⟩)
     "jR" ! 0 = jexc
     l_scoreableInterface ↩ l_sourceLayerInterface
-    (Jm_visit_1__hO ⟨l_pointsLayer, l_scoreableInterface⟩)
+    (Jm_visit_1__hO__xScoreableInterface ⟨l_pointsLayer, l_scoreableInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

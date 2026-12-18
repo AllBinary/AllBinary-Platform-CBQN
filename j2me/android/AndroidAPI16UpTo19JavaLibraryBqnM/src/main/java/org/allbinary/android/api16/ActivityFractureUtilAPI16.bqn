@@ -62,7 +62,7 @@ ActivityFractureUtilAPI16__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ActivityFractureUtilAPI16__clinit ⟨⟩)
   (ActivityFractureUtilAPI16__sget_instance16 ⟨⟩)
 }
-ActivityFractureUtilAPI16__m_setFullScreen_1__pO ← {𝕊 ⟨this, p_activity⟩:
+ActivityFractureUtilAPI16__m_setFullScreen_1__pO__xActivity ← {𝕊 ⟨this, p_activity⟩:
   l_activity ← 0
   l_decorView ← 0
   l_visibility ← 0

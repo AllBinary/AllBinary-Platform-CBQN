@@ -66,20 +66,20 @@ ABVector__m_size_0 ← {𝕊 ⟨this⟩:
 ABVector__m_isEmpty_0 ← {𝕊 ⟨this⟩:
   (Vector__m_isEmpty_0 ⟨this⟩)
 }
-ABVector__m_contains_1__pO ← {𝕊 ⟨this, p_obj⟩:
+ABVector__m_contains_1__pO__xAny ← {𝕊 ⟨this, p_obj⟩:
   l_obj ← 0
   l_obj ↩ p_obj
-  (Vector__m_contains_1__hO ⟨this, l_obj⟩)
+  (Vector__m_contains_1__hO__xAny ⟨this, l_obj⟩)
 }
-ABVector__m_indexOf_1__pO ← {𝕊 ⟨this, p_obj⟩:
+ABVector__m_indexOf_1__pO__xAny ← {𝕊 ⟨this, p_obj⟩:
   l_obj ← 0
   l_obj ↩ p_obj
-  (Vector__m_indexOf_1__hO ⟨this, l_obj⟩)
+  (Vector__m_indexOf_1__hO__xAny ⟨this, l_obj⟩)
 }
-ABVector__m_lastIndexOf_1__pO ← {𝕊 ⟨this, p_obj⟩:
+ABVector__m_lastIndexOf_1__pO__xAny ← {𝕊 ⟨this, p_obj⟩:
   l_obj ← 0
   l_obj ↩ p_obj
-  (Vector__m_lastIndexOf_1__hO ⟨this, l_obj⟩)
+  (Vector__m_lastIndexOf_1__hO__xAny ⟨this, l_obj⟩)
 }
 ABVector__m_elementAt_1__pI ← {𝕊 ⟨this, p_index⟩:
   l_index ← 0
@@ -92,14 +92,14 @@ ABVector__m_firstElement_0 ← {𝕊 ⟨this⟩:
 ABVector__m_lastElement_0 ← {𝕊 ⟨this⟩:
   (Vector__m_lastElement_0 ⟨this⟩)
 }
-ABVector__m_setElementAt_2__pOI ← {𝕊 ⟨this, p_obj, p_index⟩:
+ABVector__m_setElementAt_2__pOI__xE_int ← {𝕊 ⟨this, p_obj, p_index⟩:
   l_obj ← 0
   l_index ← 0
   jrval ← 0
   {𝕤
     l_obj ↩ p_obj
     l_index ↩ p_index
-    (Vector__m_setElementAt_2__hOI ⟨this, l_obj, l_index⟩)
+    (Vector__m_setElementAt_2__hOI__xE_int ⟨this, l_obj, l_index⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -114,32 +114,32 @@ ABVector__m_removeElementAt_1__pI ← {𝕊 ⟨this, p_index⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ABVector__m_addElement_1__pO ← {𝕊 ⟨this, p_obj⟩:
+ABVector__m_addElement_1__pO__xE ← {𝕊 ⟨this, p_obj⟩:
   l_obj ← 0
   jrval ← 0
   {𝕤
     l_obj ↩ p_obj
-    (Vector__m_addElement_1__hO ⟨this, l_obj⟩)
+    (Vector__m_addElement_1__hO__xE ⟨this, l_obj⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ABVector__m_insertElementAt_2__pOI ← {𝕊 ⟨this, p_obj, p_index⟩:
+ABVector__m_insertElementAt_2__pOI__xE_int ← {𝕊 ⟨this, p_obj, p_index⟩:
   l_obj ← 0
   l_index ← 0
   jrval ← 0
   {𝕤
     l_obj ↩ p_obj
     l_index ↩ p_index
-    (Vector__m_insertElementAt_2__hOI ⟨this, l_obj, l_index⟩)
+    (Vector__m_insertElementAt_2__hOI__xE_int ⟨this, l_obj, l_index⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ABVector__m_removeElement_1__pO ← {𝕊 ⟨this, p_obj⟩:
+ABVector__m_removeElement_1__pO__xAny ← {𝕊 ⟨this, p_obj⟩:
   l_obj ← 0
   l_obj ↩ p_obj
-  (Vector__m_removeElement_1__hO ⟨this, l_obj⟩)
+  (Vector__m_removeElement_1__hO__xAny ⟨this, l_obj⟩)
 }
 ABVector__m_removeAllElements_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
@@ -155,31 +155,31 @@ ABVector__m_clone_0 ← {𝕊 ⟨this⟩:
 ABVector__m_toArray_0 ← {𝕊 ⟨this⟩:
   (Vector__m_toArray_0 ⟨this⟩)
 }
-ABVector__m_set_2__pIO ← {𝕊 ⟨this, p_index, p_element⟩:
+ABVector__m_set_2__pIO__xint_E ← {𝕊 ⟨this, p_index, p_element⟩:
   l_index ← 0
   l_element ← 0
   l_index ↩ p_index
   l_element ↩ p_element
-  (Vector__m_set_2__hIO ⟨this, l_index, l_element⟩)
+  (Vector__m_set_2__hIO__xint_E ⟨this, l_index, l_element⟩)
 }
-ABVector__m_add_1__pO ← {𝕊 ⟨this, p_element⟩:
+ABVector__m_add_1__pO__xE ← {𝕊 ⟨this, p_element⟩:
   l_element ← 0
   l_element ↩ p_element
-  (Vector__m_add_1__hO ⟨this, l_element⟩)
+  (Vector__m_add_1__hO__xE ⟨this, l_element⟩)
 }
-ABVector__m_remove_1__pO ← {𝕊 ⟨this, p_obj⟩:
+ABVector__m_remove_1__pO__xAny ← {𝕊 ⟨this, p_obj⟩:
   l_obj ← 0
   l_obj ↩ p_obj
-  (Vector__m_remove_1__hO ⟨this, l_obj⟩)
+  (Vector__m_remove_1__hO__xAny ⟨this, l_obj⟩)
 }
-ABVector__m_add_2__pIO ← {𝕊 ⟨this, p_index, p_element⟩:
+ABVector__m_add_2__pIO__xint_E ← {𝕊 ⟨this, p_index, p_element⟩:
   l_index ← 0
   l_element ← 0
   jrval ← 0
   {𝕤
     l_index ↩ p_index
     l_element ↩ p_element
-    (Vector__m_add_2__hIO ⟨this, l_index, l_element⟩)
+    (Vector__m_add_2__hIO__xint_E ⟨this, l_index, l_element⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -197,10 +197,10 @@ ABVector__m_clear_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ABVector__m_equals_1__pO ← {𝕊 ⟨this, p_obj⟩:
+ABVector__m_equals_1__pO__xAny ← {𝕊 ⟨this, p_obj⟩:
   l_obj ← 0
   l_obj ↩ p_obj
-  (Vector__m_equals_1__hO ⟨this, l_obj⟩)
+  (Vector__m_equals_1__hO__xAny ⟨this, l_obj⟩)
 }
 ABVector__m_hashCode_0 ← {𝕊 ⟨this⟩:
   (Vector__m_hashCode_0 ⟨this⟩)

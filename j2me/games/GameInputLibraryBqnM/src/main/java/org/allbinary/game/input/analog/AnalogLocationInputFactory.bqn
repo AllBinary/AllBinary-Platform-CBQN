@@ -69,7 +69,7 @@ AnalogLocationInputFactory__m_addPlayer_1__pI ← {𝕊 ⟨this, p_playerInputId
     {𝕤
       l_analogLocationInput ↩ (AnalogLocationInput__new_1 ⟨l_playerInputId⟩)
       "jR" ! 0 = jexc
-      (Jm_add_1__hO ⟨(AnalogLocationInputFactory__uget_list ⟨this⟩), l_analogLocationInput⟩)
+      (Jm_add_1__hO__xAnalogLocationInput ⟨(AnalogLocationInputFactory__uget_list ⟨this⟩), l_analogLocationInput⟩)
       "jR" ! 0 = jexc
     }⍟(=´ ⟨l_analogLocationInput, (AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT ⟨⟩)⟩) @
     0

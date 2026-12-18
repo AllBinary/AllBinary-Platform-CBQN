@@ -39,14 +39,14 @@ OpenGLObject3dProcessor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLObject3dProcessor__m_process_2__pOO ← {𝕊 ⟨this, p_gl, p_object3d⟩:
+OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any ← {𝕊 ⟨this, p_gl, p_object3d⟩:
   l_gl ← 0
   l_object3d ← 0
   l_gl ↩ p_gl
   l_object3d ↩ p_object3d
   0
 }
-OpenGLObject3dProcessor__m_process_3__pOOI ← {𝕊 ⟨this, p_gl, p_object3d, p_index⟩:
+OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int ← {𝕊 ⟨this, p_gl, p_object3d, p_index⟩:
   l_gl ← 0
   l_object3d ← 0
   l_index ← 0

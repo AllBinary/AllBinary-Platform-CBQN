@@ -85,7 +85,7 @@ AndroidServicesUtil__m_isServiceRunning_1__pS ← {𝕊 ⟨this, p_name⟩:
   l_serviceName ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N77343 ← 0
+  jfirst_N77671 ← 0
   jrval ← 0
   {𝕤
     l_name ↩ p_name
@@ -99,11 +99,11 @@ AndroidServicesUtil__m_isServiceRunning_1__pS ← {𝕊 ⟨this, p_name⟩:
     l_size ↩ (Jm_size_0 ⟨l_runningServicesList⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N77343 ↩ 1
+    jfirst_N77671 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77343)) @
-    jfirst_N77343 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N77671)) @
+    jfirst_N77671 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -122,8 +122,8 @@ AndroidServicesUtil__m_isServiceRunning_1__pS ← {𝕊 ⟨this, p_name⟩:
           }⍟((Jm_indexOf_1__hS ⟨l_serviceName, l_name⟩) ≥ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77343)) @
-            jfirst_N77343 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N77671)) @
+            jfirst_N77671 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

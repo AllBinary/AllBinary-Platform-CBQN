@@ -78,7 +78,7 @@ LogConfig__init_1 ← {𝕊 ⟨this, p_node⟩:
     (LogConfig__initFields ⟨this⟩)
     l_enabledValueNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(Jgetf_ENABLE ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
-    l_isEnabledString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_enabledValueNode⟩)
+    l_isEnabledString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_enabledValueNode⟩)
     "jR" ! 0 = jexc
     (LogConfig__uset_isEnabled ⟨this, (Jm_getFromString_1__hS ⟨(BooleanUtil__s_getInstance_0 ⟨⟩), l_isEnabledString⟩)⟩)
     "jR" ! 0 = jexc
@@ -86,15 +86,15 @@ LogConfig__init_1 ← {𝕊 ⟨this, p_node⟩:
     "jR" ! 0 = jexc
     l_nameValueNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(Jgetf_NAME ⟨l_logConfigData⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
-    (LogConfig__uset_name ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_nameValueNode⟩)⟩)
+    (LogConfig__uset_name ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_nameValueNode⟩)⟩)
     "jR" ! 0 = jexc
     l_descriptionValueNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(Jgetf_DESCRIPTION ⟨l_logConfigData⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
-    (LogConfig__uset_description ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_descriptionValueNode⟩)⟩)
+    (LogConfig__uset_description ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_descriptionValueNode⟩)⟩)
     "jR" ! 0 = jexc
     l_fileValueNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(Jgetf_FILE ⟨l_logConfigData⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
-    (LogConfig__uset_fileName ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_fileValueNode⟩)⟩)
+    (LogConfig__uset_fileName ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_fileValueNode⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

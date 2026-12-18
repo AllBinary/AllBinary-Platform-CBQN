@@ -64,7 +64,7 @@ GeographicPathFinderBase__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicPathFinderBase__m_searchTotalPath_3__pOOI ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths⟩:
+GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths⟩:
   l_startPathFindingNodeList ← 0
   l_endPathFindingNodeList ← 0
   l_totalPaths ← 0
@@ -78,7 +78,7 @@ GeographicPathFinderBase__m_searchTotalPath_3__pOOI ← {𝕊 ⟨this, p_startPa
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths, p_multipassState⟩:
+GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths, p_multipassState⟩:
   l_startPathFindingNodeList ← 0
   l_endPathFindingNodeList ← 0
   l_totalPaths ← 0

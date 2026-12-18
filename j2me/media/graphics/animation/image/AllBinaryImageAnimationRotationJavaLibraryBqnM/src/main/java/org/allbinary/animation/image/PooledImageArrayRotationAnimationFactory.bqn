@@ -97,7 +97,7 @@ PooledImageArrayRotationAnimationFactory__init_7 ← {𝕊 ⟨this, p_image, p_w
     (PooledImageArrayRotationAnimationFactory__uset_animationBehaviorFactory ⟨this, l_animationBehaviorFactory⟩)
     l_totalAngle ↩ (Jgetf_TOTAL_ANGLE ⟨(AngleFactory__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    l_imageArray ↩ (Jm_generate_3__hOII ⟨(ImageToRotationImageArrayUtil__s_getInstance_0 ⟨⟩), l_image, l_angleIncrement, l_totalAngle⟩)
+    l_imageArray ↩ (Jm_generate_3__hOII__xImage_int_int ⟨(ImageToRotationImageArrayUtil__s_getInstance_0 ⟨⟩), l_image, l_angleIncrement, l_totalAngle⟩)
     "jR" ! 0 = jexc
     (PooledImageArrayRotationAnimationFactory__uset_allBinaryImageRotationAnimationInfo ⟨this, (ImageArrayRotationAnimationInfo__new_5 ⟨l_imageArray, l_angleIncrement, l_totalAngle, l_dx, l_dy⟩)⟩)
     "jR" ! 0 = jexc
@@ -120,7 +120,7 @@ PooledImageArrayRotationAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨this,
   l_instanceId ↩ p_instanceId
   (AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__hOU ⟨(PooledImageArrayRotationAnimationFactory__uget_allBinaryImageRotationAnimationInfo ⟨this⟩), (Jm_getOrCreateInstance_0 ⟨(PooledImageArrayRotationAnimationFactory__uget_animationBehaviorFactory ⟨this⟩)⟩)⟩)
 }
-PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   0

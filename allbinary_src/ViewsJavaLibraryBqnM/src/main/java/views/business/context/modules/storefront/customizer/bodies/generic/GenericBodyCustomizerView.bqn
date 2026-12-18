@@ -70,14 +70,14 @@ GenericBodyCustomizerView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
 GenericBodyCustomizerView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, (GenericBodyCustomizerView__uget_body ⟨this⟩)⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, (GenericBodyCustomizerView__uget_body ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addDomNodeInterface_1__hO ⟨this, this⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericBodyCustomizerView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+GenericBodyCustomizerView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_pageName ← 0
   jrval ← 0
@@ -88,7 +88,7 @@ GenericBodyCustomizerView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     {𝕤
       l_pageName ↩ (GenericBodyCustomizerView__sget_NAME ⟨⟩)
     }⍟(0 ≠ (Jm_isEmpty_1__hS ⟨(StringValidationUtil__s_getInstance_0 ⟨⟩), l_pageName⟩)) @
-    (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (Jgetf_NAME ⟨(PageData__s_getInstance_0 ⟨⟩)⟩), l_pageName⟩)
+    (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (Jgetf_NAME ⟨(PageData__s_getInstance_0 ⟨⟩)⟩), l_pageName⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 GenericBodyCustomizerView__m_view_0 ← {𝕊 ⟨this⟩:

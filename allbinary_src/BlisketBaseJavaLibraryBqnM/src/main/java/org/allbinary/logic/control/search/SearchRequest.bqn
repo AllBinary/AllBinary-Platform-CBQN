@@ -66,13 +66,13 @@ SearchRequest__new_6 ← {𝕊 ⟨p_storeFront, p_searchParams, p_xslFile, p_con
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SearchRequest__m_setStoreFront_1__pO ← {𝕊 ⟨this, p_storeFront⟩:
+SearchRequest__m_setStoreFront_1__pO__xStoreFrontInterface ← {𝕊 ⟨this, p_storeFront⟩:
   l_storeFront ← 0
   l_storeFront ↩ p_storeFront
   (SearchRequest__uset_storeFront ⟨this, l_storeFront⟩)
   0
 }
-SearchRequest__m_setParams_1__pO ← {𝕊 ⟨this, p_searchParams⟩:
+SearchRequest__m_setParams_1__pO__xSearchParams ← {𝕊 ⟨this, p_searchParams⟩:
   l_searchParams ← 0
   l_searchParams ↩ p_searchParams
   (SearchRequest__uset_searchParams ⟨this, l_searchParams⟩)
@@ -111,7 +111,7 @@ SearchRequest__m_getFileBaseName_0 ← {𝕊 ⟨this⟩:
 SearchRequest__m_getContentType_0 ← {𝕊 ⟨this⟩:
   (SearchRequest__uget_contentType ⟨this⟩)
 }
-SearchRequest__m_getFileBaseNameNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+SearchRequest__m_getFileBaseNameNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   (ModDomHelper__s_createNameValueNodes_3__hOSO ⟨l_document, (SearchData__sget_FILENAME ⟨⟩), (Jm_getFileBaseName_0 ⟨this⟩)⟩)

@@ -34,7 +34,7 @@ TransformInfoTableTag__init_0 ← {𝕊 ⟨this⟩:
     (TableTag__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (TransformInfoTableTag__initFields ⟨this⟩)
-    (Jm_setTagHelperFactory_1__hO ⟨this, (TransformInfoHelperFactory__new_0 ⟨⟩)⟩)
+    (Jm_setTagHelperFactory_1__hO__xTransformInfoHelperFactory ⟨this, (TransformInfoHelperFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -77,7 +77,7 @@ MiniMapLayer__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MiniMapLayer__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+MiniMapLayer__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -87,7 +87,7 @@ MiniMapLayer__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO ← {𝕊 ⟨this, p_geographicMapCellPositionEvent⟩:
+MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent ← {𝕊 ⟨this, p_geographicMapCellPositionEvent⟩:
   l_geographicMapCellPositionEvent ← 0
   l_colorCompositeInterface ← 0
   l_index ← 0
@@ -96,7 +96,7 @@ MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO ← {𝕊 ⟨this, 
     l_geographicMapCellPositionEvent ↩ p_geographicMapCellPositionEvent
     l_colorCompositeInterface ↩ (Jm_getSource_0 ⟨l_geographicMapCellPositionEvent⟩)
     "jR" ! 0 = jexc
-    l_index ↩ (Jm_indexOf_1__hO ⟨(MiniMapLayer__uget_list ⟨this⟩), l_colorCompositeInterface⟩)
+    l_index ↩ (Jm_indexOf_1__hO__xColorCompositeInterface ⟨(MiniMapLayer__uget_list ⟨this⟩), l_colorCompositeInterface⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_removeAt_1__hI ⟨(MiniMapLayer__uget_list ⟨this⟩), l_index⟩)
@@ -109,14 +109,14 @@ MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO ← {𝕊 ⟨this, 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO ← {𝕊 ⟨this, p_geographicMapCellPositionEvent⟩:
+MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent ← {𝕊 ⟨this, p_geographicMapCellPositionEvent⟩:
   l_geographicMapCellPositionEvent ← 0
   l_colorCompositeInterface ← 0
   l_layerIndex ← 0
   l_size ← 0
   l_nextColorCompositeInterface ← 0
   l_index ← 0
-  jfirst_N73839 ← 0
+  jfirst_N73866 ← 0
   l_geographicMapCellPosition ← 0
   l_point ← 0
   l_basicColor ← 0
@@ -130,11 +130,11 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO ← {𝕊 ⟨this, p_geog
     "jR" ! 0 = jexc
     l_nextColorCompositeInterface ↩ 0
     l_index ↩ 0
-    jfirst_N73839 ↩ 1
+    jfirst_N73866 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73839)) @
-    jfirst_N73839 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73866)) @
+    jfirst_N73866 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -148,8 +148,8 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO ← {𝕊 ⟨this, p_geog
           }⍟(l_nextColorCompositeInterface = l_colorCompositeInterface) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73839)) @
-            jfirst_N73839 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73866)) @
+            jfirst_N73866 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -160,16 +160,16 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO ← {𝕊 ⟨this, p_geog
     l_point ↩ (Jm_getPoint_0 ⟨l_geographicMapCellPosition⟩)
     "jR" ! 0 = jexc
     (l_layerIndex = (- 1)) ◶ ⟨{𝕤
-      (Jm_set_2__hIO ⟨(MiniMapLayer__uget_positionList ⟨this⟩), l_layerIndex, l_point⟩)
+      (Jm_set_2__hIO__xint_GPoint ⟨(MiniMapLayer__uget_positionList ⟨this⟩), l_layerIndex, l_point⟩)
       "jR" ! 0 = jexc
     }, {𝕤
-      (Jm_add_1__hO ⟨(MiniMapLayer__uget_list ⟨this⟩), l_colorCompositeInterface⟩)
+      (Jm_add_1__hO__xColorCompositeInterface ⟨(MiniMapLayer__uget_list ⟨this⟩), l_colorCompositeInterface⟩)
       "jR" ! 0 = jexc
       l_basicColor ↩ (Jm_getBasicColorP_0 ⟨l_colorCompositeInterface⟩)
       "jR" ! 0 = jexc
-      (Jm_add_1__hO ⟨(MiniMapLayer__uget_basicColorList ⟨this⟩), l_basicColor⟩)
+      (Jm_add_1__hO__xBasicColor ⟨(MiniMapLayer__uget_basicColorList ⟨this⟩), l_basicColor⟩)
       "jR" ! 0 = jexc
-      (Jm_add_1__hO ⟨(MiniMapLayer__uget_positionList ⟨this⟩), l_point⟩)
+      (Jm_add_1__hO__xGPoint ⟨(MiniMapLayer__uget_positionList ⟨this⟩), l_point⟩)
       "jR" ! 0 = jexc
       l_layerIndex ↩ (Ji ⟨((Jm_size_0 ⟨(MiniMapLayer__uget_basicColorList ⟨this⟩)⟩) - 1)⟩)
       "jR" ! 0 = jexc
@@ -177,7 +177,7 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO ← {𝕊 ⟨this, p_geog
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MiniMapLayer__m_paintDots_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+MiniMapLayer__m_paintDots_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_localPositionList ← 0
   l_localBasicColorList ← 0
@@ -185,7 +185,7 @@ MiniMapLayer__m_paintDots_1__pO ← {𝕊 ⟨this, p_graphics⟩:
   l_point ← 0
   l_basicColor ← 0
   l_index ← 0
-  jfirst_N74695 ← 0
+  jfirst_N74722 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
@@ -196,8 +196,8 @@ MiniMapLayer__m_paintDots_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     l_point ↩ 0
     l_basicColor ↩ 0
     l_index ↩ l_length
-    jfirst_N74695 ↩ 1
-    jfirst_N74695 ↩ 0
+    jfirst_N74722 ↩ 1
+    jfirst_N74722 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -213,7 +213,7 @@ MiniMapLayer__m_paintDots_1__pO ← {𝕊 ⟨this, p_graphics⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setBasicColorP_1__hO ⟨(MiniMapLayer__uget_animationInterface ⟨this⟩), l_basicColor⟩)
+          (Jm_setBasicColorP_1__hO__xBasicColor ⟨(MiniMapLayer__uget_animationInterface ⟨this⟩), l_basicColor⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -221,7 +221,7 @@ MiniMapLayer__m_paintDots_1__pO ← {𝕊 ⟨this, p_graphics⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N74695 ↩ 0
+            jfirst_N74722 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -230,14 +230,14 @@ MiniMapLayer__m_paintDots_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MiniMapLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+MiniMapLayer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(MiniMapLayer__uget_allBinaryTiledLayer ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(MiniMapLayer__uget_allBinaryTiledLayer ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paintDots_1__hO ⟨this, l_graphics⟩)
+    (Jm_paintDots_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

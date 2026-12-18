@@ -87,12 +87,12 @@ NullAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨this, p_instanceId⟩:
   l_instanceId ↩ p_instanceId
   (NullAnimationFactory__uget_NULL_ANIMATION ⟨this⟩)
 }
-NullAnimationFactory__m_getInstanceAnimation_1__pO ← {𝕊 ⟨this, p_animationInterface⟩:
+NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation ← {𝕊 ⟨this, p_animationInterface⟩:
   l_animationInterface ← 0
   l_animationInterface ↩ p_animationInterface
   (NullAnimationFactory__uget_NULL_ANIMATION ⟨this⟩)
 }
-NullAnimationFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   0
@@ -119,7 +119,7 @@ NullAnimationFactory_1__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullAnimationFactory_1__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0

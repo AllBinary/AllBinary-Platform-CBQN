@@ -153,7 +153,7 @@ ImageToolJFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (ImageToolJFrame__uset_createIconImagesJMenuItem ⟨this, (JMenuItem__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMinimumSize_1__hO ⟨(ImageToolJFrame__uget_analysisActionJDialog ⟨this⟩), (Dimension__new_2 ⟨350, 250⟩)⟩)
+    (Jm_setMinimumSize_1__hO__xDimension ⟨(ImageToolJFrame__uget_analysisActionJDialog ⟨this⟩), (Dimension__new_2 ⟨350, 250⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ImageToolJFrame__uget_titleJLabel ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_533e66e54fb467da"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -171,31 +171,31 @@ ImageToolJFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ImageToolJFrame__uget_okJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_96a8ad6328eb7070"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ImageToolJFrame__uget_okJButton ⟨this⟩), (ImageToolJFrame_1__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ImageToolJFrame__uget_okJButton ⟨this⟩), (ImageToolJFrame_1__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_analysisActionJDialogLayout ↩ (GroupLayout__new_1 ⟨(Jm_getContentPane_0 ⟨(ImageToolJFrame__uget_analysisActionJDialog ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(Jm_getContentPane_0 ⟨(ImageToolJFrame__uget_analysisActionJDialog ⟨this⟩)⟩), l_analysisActionJDialogLayout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(Jm_getContentPane_0 ⟨(ImageToolJFrame__uget_analysisActionJDialog ⟨this⟩)⟩), l_analysisActionJDialogLayout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_analysisActionJDialogLayout⟩)⟩), (Jm_add_2__hUU ⟨(Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_add_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hU ⟨(Jm_add_3__hIII ⟨(Jm_add_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_analysisActionJDialogLayout⟩), (Jm_add_1__hO ⟨(Jm_add_1__hO ⟨(Jm_add_1__hO ⟨(Jm_add_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_blueJLabel ⟨this⟩)⟩), (ImageToolJFrame__uget_greenJLabel ⟨this⟩)⟩), (ImageToolJFrame__uget_redJLabel ⟨this⟩)⟩), (ImageToolJFrame__uget_colorRangeJLabel ⟨this⟩)⟩)⟩), 29, 29, 29⟩), (Jm_add_1__hU ⟨(Jm_add_5__hUOUII ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minJLabel ⟨this⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), 58, (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jm_add_2__hUO ⟨(Jm_add_5__hUOUII ⟨(Jm_add_2__hUO ⟨(Jm_add_2__hUO ⟨(Jm_createParallelGroup_2__hUZ ⟨l_analysisActionJDialogLayout, (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), 0⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minBlueJTextField ⟨this⟩)⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minGreenJTextField ⟨this⟩)⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minRedJTextField ⟨this⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), 42, (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_okJButton ⟨this⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_5__hUOUII ⟨(Jm_add_2__hUU ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jm_addPreferredGap_3__hUII ⟨(Jm_add_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_analysisActionJDialogLayout⟩), (Jm_add_2__hUU ⟨(Jm_add_2__hUO ⟨(Jm_createParallelGroup_2__hUZ ⟨l_analysisActionJDialogLayout, (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), 0⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_maxRedJTextField ⟨this⟩)⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jm_add_1__hU ⟨(Jm_add_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_analysisActionJDialogLayout⟩), 1, 1, 1⟩), (Jm_add_4__hOUIU ⟨(Jm_add_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_maxBlueJTextField ⟨this⟩)⟩), (ImageToolJFrame__uget_maxGreenJTextField ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), 43, (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), 17, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_maxJLabel ⟨this⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), 61, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)⟩), (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jm_add_3__hIII ⟨(Jm_add_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_analysisActionJDialogLayout⟩), (ImageToolJFrame__uget_titleJLabel ⟨this⟩)⟩), 25, 25, 25⟩)⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_analysisActionJDialogLayout⟩)⟩), (Jm_add_2__hUU ⟨(Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_add_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hU ⟨(Jm_add_3__hIII ⟨(Jm_add_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_analysisActionJDialogLayout⟩), (Jm_add_1__hO__xJLabel ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_blueJLabel ⟨this⟩)⟩), (ImageToolJFrame__uget_greenJLabel ⟨this⟩)⟩), (ImageToolJFrame__uget_redJLabel ⟨this⟩)⟩), (ImageToolJFrame__uget_colorRangeJLabel ⟨this⟩)⟩)⟩), 29, 29, 29⟩), (Jm_add_1__hU ⟨(Jm_add_5__hUOUII ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minJLabel ⟨this⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), 58, (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jm_add_2__hUO ⟨(Jm_add_5__hUOUII ⟨(Jm_add_2__hUO ⟨(Jm_add_2__hUO ⟨(Jm_createParallelGroup_2__hUZ ⟨l_analysisActionJDialogLayout, (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), 0⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minBlueJTextField ⟨this⟩)⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minGreenJTextField ⟨this⟩)⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minRedJTextField ⟨this⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), 42, (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_okJButton ⟨this⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_5__hUOUII ⟨(Jm_add_2__hUU ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jm_addPreferredGap_3__hUII ⟨(Jm_add_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_analysisActionJDialogLayout⟩), (Jm_add_2__hUU ⟨(Jm_add_2__hUO ⟨(Jm_createParallelGroup_2__hUZ ⟨l_analysisActionJDialogLayout, (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), 0⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_maxRedJTextField ⟨this⟩)⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jm_add_1__hU ⟨(Jm_add_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_analysisActionJDialogLayout⟩), 1, 1, 1⟩), (Jm_add_4__hOUIU ⟨(Jm_add_1__hO__xJTextField ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_maxBlueJTextField ⟨this⟩)⟩), (ImageToolJFrame__uget_maxGreenJTextField ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), 43, (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), 17, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_maxJLabel ⟨this⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), 61, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)⟩), (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jm_add_3__hIII ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_analysisActionJDialogLayout⟩), (ImageToolJFrame__uget_titleJLabel ⟨this⟩)⟩), 25, 25, 25⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_addContainerGap_2__hUI ⟨(Jm_add_1__hO ⟨(Jm_add_3__hIII ⟨(Jm_add_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_analysisActionJDialogLayout⟩), (ImageToolJFrame__uget_titleJLabel ⟨this⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_1__hO ⟨(Jm_add_1__hO ⟨(Jm_add_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_BASELINE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minJLabel ⟨this⟩)⟩), (ImageToolJFrame__uget_colorRangeJLabel ⟨this⟩)⟩), (ImageToolJFrame__uget_maxJLabel ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_1__hU ⟨(Jm_add_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_redJLabel ⟨this⟩)⟩), (Jm_add_4__hOUUU ⟨(Jm_add_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_BASELINE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minRedJTextField ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_maxRedJTextField ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_1__hU ⟨(Jm_add_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_greenJLabel ⟨this⟩)⟩), (Jm_add_4__hOUUU ⟨(Jm_add_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_BASELINE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minGreenJTextField ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_maxGreenJTextField ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_1__hU ⟨(Jm_add_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_blueJLabel ⟨this⟩)⟩), (Jm_add_4__hOUUU ⟨(Jm_add_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_BASELINE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minBlueJTextField ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_maxBlueJTextField ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩), 16, 16, 16⟩), (ImageToolJFrame__uget_okJButton ⟨this⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_addContainerGap_2__hUI ⟨(Jm_add_1__hO__xJButton ⟨(Jm_add_3__hIII ⟨(Jm_add_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_analysisActionJDialogLayout⟩), (ImageToolJFrame__uget_titleJLabel ⟨this⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_1__hO__xJLabel ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_BASELINE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minJLabel ⟨this⟩)⟩), (ImageToolJFrame__uget_colorRangeJLabel ⟨this⟩)⟩), (ImageToolJFrame__uget_maxJLabel ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_1__hU ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_redJLabel ⟨this⟩)⟩), (Jm_add_4__hOUUU ⟨(Jm_add_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_BASELINE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minRedJTextField ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_maxRedJTextField ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_1__hU ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_greenJLabel ⟨this⟩)⟩), (Jm_add_4__hOUUU ⟨(Jm_add_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_BASELINE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minGreenJTextField ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_maxGreenJTextField ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_1__hU ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_blueJLabel ⟨this⟩)⟩), (Jm_add_4__hOUUU ⟨(Jm_add_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_analysisActionJDialogLayout, (Jgetf_BASELINE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_minBlueJTextField ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (ImageToolJFrame__uget_maxBlueJTextField ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩), 16, 16, 16⟩), (ImageToolJFrame__uget_okJButton ⟨this⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (ImageToolJFrame__u_setDefaultCloseOperation_1__hU ⟨this, (WindowConstants__sget_EXIT_ON_CLOSE ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(ImageToolJFrame__u_getContentPane_0 ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(ImageToolJFrame__u_getContentPane_0 ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(ImageToolJFrame__u_getContentPane_0 ⟨this⟩), (ImageToolJFrame__uget_jPanel1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ImageToolJFrame__uget_fileJMenu ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_adc549d00c267f13"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ImageToolJFrame__uget_fileJMenu ⟨this⟩), (ImageToolJFrame_2__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ImageToolJFrame__uget_fileJMenu ⟨this⟩), (ImageToolJFrame_2__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ImageToolJFrame__uget_openImageJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_3f3e650713c6053a"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ImageToolJFrame__uget_openImageJMenuItem ⟨this⟩), (ImageToolJFrame_3__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ImageToolJFrame__uget_openImageJMenuItem ⟨this⟩), (ImageToolJFrame_3__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(ImageToolJFrame__uget_fileJMenu ⟨this⟩), (ImageToolJFrame__uget_openImageJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -203,65 +203,65 @@ ImageToolJFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ImageToolJFrame__uget_processingJMenu ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_185f3de5ca119b56"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ImageToolJFrame__uget_processingJMenu ⟨this⟩), (ImageToolJFrame_4__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ImageToolJFrame__uget_processingJMenu ⟨this⟩), (ImageToolJFrame_4__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ImageToolJFrame__uget_analyzeJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_e9d3afc586787040"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ImageToolJFrame__uget_analyzeJMenuItem ⟨this⟩), (ImageToolJFrame_5__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ImageToolJFrame__uget_analyzeJMenuItem ⟨this⟩), (ImageToolJFrame_5__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(ImageToolJFrame__uget_processingJMenu ⟨this⟩), (ImageToolJFrame__uget_analyzeJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ImageToolJFrame__uget_generateMirrorSpriteMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_c11ed4123cefd219"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ImageToolJFrame__uget_generateMirrorSpriteMenuItem ⟨this⟩), (ImageToolJFrame_6__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ImageToolJFrame__uget_generateMirrorSpriteMenuItem ⟨this⟩), (ImageToolJFrame_6__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(ImageToolJFrame__uget_processingJMenu ⟨this⟩), (ImageToolJFrame__uget_generateMirrorSpriteMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ImageToolJFrame__uget_generateRotationSpriteJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_fab155f2f66cdd8b"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ImageToolJFrame__uget_generateRotationSpriteJMenuItem ⟨this⟩), (ImageToolJFrame_7__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ImageToolJFrame__uget_generateRotationSpriteJMenuItem ⟨this⟩), (ImageToolJFrame_7__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(ImageToolJFrame__uget_processingJMenu ⟨this⟩), (ImageToolJFrame__uget_generateRotationSpriteJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ImageToolJFrame__uget_generateSpriteSplitterMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f9661d1f93a99c21"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ImageToolJFrame__uget_generateSpriteSplitterMenuItem ⟨this⟩), (ImageToolJFrame_8__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ImageToolJFrame__uget_generateSpriteSplitterMenuItem ⟨this⟩), (ImageToolJFrame_8__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(ImageToolJFrame__uget_processingJMenu ⟨this⟩), (ImageToolJFrame__uget_generateSpriteSplitterMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ImageToolJFrame__uget_generateRotationMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_5d710f8d2b3b5d42"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ImageToolJFrame__uget_generateRotationMenuItem ⟨this⟩), (ImageToolJFrame_9__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ImageToolJFrame__uget_generateRotationMenuItem ⟨this⟩), (ImageToolJFrame_9__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(ImageToolJFrame__uget_processingJMenu ⟨this⟩), (ImageToolJFrame__uget_generateRotationMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ImageToolJFrame__uget_createStripImageJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_fae1d57fe8f11803"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ImageToolJFrame__uget_createStripImageJMenuItem ⟨this⟩), (ImageToolJFrame_10__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ImageToolJFrame__uget_createStripImageJMenuItem ⟨this⟩), (ImageToolJFrame_10__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(ImageToolJFrame__uget_processingJMenu ⟨this⟩), (ImageToolJFrame__uget_createStripImageJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ImageToolJFrame__uget_mirrorJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_a5752fb3ea0143bc"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ImageToolJFrame__uget_mirrorJMenuItem ⟨this⟩), (ImageToolJFrame_11__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ImageToolJFrame__uget_mirrorJMenuItem ⟨this⟩), (ImageToolJFrame_11__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(ImageToolJFrame__uget_processingJMenu ⟨this⟩), (ImageToolJFrame__uget_mirrorJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ImageToolJFrame__uget_scaleImagesJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_0fff720fdfe21f5b"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ImageToolJFrame__uget_scaleImagesJMenuItem ⟨this⟩), (ImageToolJFrame_12__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ImageToolJFrame__uget_scaleImagesJMenuItem ⟨this⟩), (ImageToolJFrame_12__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(ImageToolJFrame__uget_processingJMenu ⟨this⟩), (ImageToolJFrame__uget_scaleImagesJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ImageToolJFrame__uget_canvasImagesJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_281c3c94c1aca32d"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ImageToolJFrame__uget_canvasImagesJMenuItem ⟨this⟩), (ImageToolJFrame_13__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ImageToolJFrame__uget_canvasImagesJMenuItem ⟨this⟩), (ImageToolJFrame_13__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(ImageToolJFrame__uget_processingJMenu ⟨this⟩), (ImageToolJFrame__uget_canvasImagesJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ImageToolJFrame__uget_createIconImagesJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_7ef2ca5761baa5b2"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ImageToolJFrame__uget_createIconImagesJMenuItem ⟨this⟩), (ImageToolJFrame_14__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ImageToolJFrame__uget_createIconImagesJMenuItem ⟨this⟩), (ImageToolJFrame_14__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(ImageToolJFrame__uget_processingJMenu ⟨this⟩), (ImageToolJFrame__uget_createIconImagesJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -274,7 +274,7 @@ ImageToolJFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_imageUnifierJPanel ← 0
   l_e ← 0
@@ -289,7 +289,7 @@ ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO ← {𝕊 ⟨t
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_imageUnifierJPanel⟩)
+          (Jm_add_1__hO__xImageUnifierJPanel ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_imageUnifierJPanel⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -314,7 +314,7 @@ ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO ← {𝕊 ⟨t
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame__m_okJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame__m_okJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_imageAnalysisResultsArray ← 0
   l_e ← 0
@@ -333,7 +333,7 @@ ImageToolJFrame__m_okJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), (ImageAnalysisResultsJPanel__new_1 ⟨l_imageAnalysisResultsArray⟩)⟩)
+          (Jm_add_1__hO__xImageAnalysisResultsJPanel ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), (ImageAnalysisResultsJPanel__new_1 ⟨l_imageAnalysisResultsArray⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -362,12 +362,12 @@ ImageToolJFrame__m_okJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame__m_processingJMenuActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame__m_processingJMenuActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_e ← 0
   jrval ← 0
@@ -397,7 +397,7 @@ ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame__m_onFiles_1__pA ← {𝕊 ⟨this, p_files⟩:
+ImageToolJFrame__m_onFiles_1__pA__xFileA ← {𝕊 ⟨this, p_files⟩:
   l_files ← 0
   l_bufferedImageArray ← 0
   l_index ← 0
@@ -410,7 +410,7 @@ ImageToolJFrame__m_onFiles_1__pA ← {𝕊 ⟨this, p_files⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Arrays__s_sort_2__hAO ⟨l_files, (ImageToolJFrame_15__new_1 ⟨this⟩)⟩)
+          (Arrays__s_sort_2__hAO__xFileA_Comparator ⟨l_files, (ImageToolJFrame_15__new_1 ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -478,12 +478,12 @@ ImageToolJFrame__m_onFiles_1__pA ← {𝕊 ⟨this, p_files⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame__m_fileJMenuActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_e ← 0
   jrval ← 0
@@ -513,7 +513,7 @@ ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_ev
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_spriteImageJPanel ← 0
   l_e ← 0
@@ -532,7 +532,7 @@ ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO ← {�
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_spriteImageJPanel⟩)
+          (Jm_add_1__hO__xRotationSpriteImageJPanel ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_spriteImageJPanel⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -557,7 +557,7 @@ ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO ← {�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_imageJPanel ← 0
   l_e ← 0
@@ -576,7 +576,7 @@ ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO ← {𝕊
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_imageJPanel⟩)
+          (Jm_add_1__hO__xSpriteSplitterImageJPanel ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_imageJPanel⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -601,7 +601,7 @@ ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO ← {𝕊
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_rotationImageJPanel ← 0
   l_e ← 0
@@ -620,7 +620,7 @@ ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO ← {𝕊 ⟨th
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_rotationImageJPanel⟩)
+          (Jm_add_1__hO__xRotationImageJPanel ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_rotationImageJPanel⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -645,7 +645,7 @@ ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO ← {𝕊 ⟨th
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_resizeImageJPanel ← 0
   l_e ← 0
@@ -664,7 +664,7 @@ ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, 
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_resizeImageJPanel⟩)
+          (Jm_add_1__hO__xResizeImageJPanel ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_resizeImageJPanel⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -689,7 +689,7 @@ ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_createIconImagesJPanel ← 0
   l_e ← 0
@@ -708,7 +708,7 @@ ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, 
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_createIconImagesJPanel⟩)
+          (Jm_add_1__hO__xCreateIconImagesJPanel ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_createIconImagesJPanel⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -733,7 +733,7 @@ ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_resizeImageJPanel ← 0
   l_e ← 0
@@ -752,7 +752,7 @@ ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this,
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_resizeImageJPanel⟩)
+          (Jm_add_1__hO__xCanvasImageJPanel ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_resizeImageJPanel⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -777,7 +777,7 @@ ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this,
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_spriteImageJPanel ← 0
   l_e ← 0
@@ -796,7 +796,7 @@ ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO ← {𝕊 �
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_spriteImageJPanel⟩)
+          (Jm_add_1__hO__xMirrorSpriteImageJPanel ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_spriteImageJPanel⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -821,7 +821,7 @@ ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO ← {𝕊 �
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_mirrorImageJPanel ← 0
   l_e ← 0
@@ -840,7 +840,7 @@ ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_mirrorImageJPanel⟩)
+          (Jm_add_1__hO__xMirrorImageJPanel ⟨(ImageToolJFrame__uget_jPanel1 ⟨this⟩), l_mirrorImageJPanel⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -889,7 +889,7 @@ ImageToolJFrame__m_getColorRangeInterface_0 ← {𝕊 ⟨this⟩:
 ImageToolJFrame__m_getMaxBlueJTextField_0 ← {𝕊 ⟨this⟩:
   (ImageToolJFrame__uget_maxBlueJTextField ⟨this⟩)
 }
-ImageToolJFrame__m_setMaxBlueJTextField_1__pO ← {𝕊 ⟨this, p_maxBlueJTextField⟩:
+ImageToolJFrame__m_setMaxBlueJTextField_1__pO__xJTextField ← {𝕊 ⟨this, p_maxBlueJTextField⟩:
   l_maxBlueJTextField ← 0
   l_maxBlueJTextField ↩ p_maxBlueJTextField
   (ImageToolJFrame__uset_maxBlueJTextField ⟨this, (ImageToolJFrame__uget_maxBlueJTextField ⟨this⟩)⟩)
@@ -898,7 +898,7 @@ ImageToolJFrame__m_setMaxBlueJTextField_1__pO ← {𝕊 ⟨this, p_maxBlueJTextF
 ImageToolJFrame__m_getMaxGreenJTextField_0 ← {𝕊 ⟨this⟩:
   (ImageToolJFrame__uget_maxGreenJTextField ⟨this⟩)
 }
-ImageToolJFrame__m_setMaxGreenJTextField_1__pO ← {𝕊 ⟨this, p_maxGreenJTextField⟩:
+ImageToolJFrame__m_setMaxGreenJTextField_1__pO__xJTextField ← {𝕊 ⟨this, p_maxGreenJTextField⟩:
   l_maxGreenJTextField ← 0
   l_maxGreenJTextField ↩ p_maxGreenJTextField
   (ImageToolJFrame__uset_maxGreenJTextField ⟨this, (ImageToolJFrame__uget_maxGreenJTextField ⟨this⟩)⟩)
@@ -907,7 +907,7 @@ ImageToolJFrame__m_setMaxGreenJTextField_1__pO ← {𝕊 ⟨this, p_maxGreenJTex
 ImageToolJFrame__m_getMaxRedJTextField_0 ← {𝕊 ⟨this⟩:
   (ImageToolJFrame__uget_maxRedJTextField ⟨this⟩)
 }
-ImageToolJFrame__m_setMaxRedJTextField_1__pO ← {𝕊 ⟨this, p_maxRedJTextField⟩:
+ImageToolJFrame__m_setMaxRedJTextField_1__pO__xJTextField ← {𝕊 ⟨this, p_maxRedJTextField⟩:
   l_maxRedJTextField ← 0
   l_maxRedJTextField ↩ p_maxRedJTextField
   (ImageToolJFrame__uset_maxRedJTextField ⟨this, (ImageToolJFrame__uget_maxRedJTextField ⟨this⟩)⟩)
@@ -916,7 +916,7 @@ ImageToolJFrame__m_setMaxRedJTextField_1__pO ← {𝕊 ⟨this, p_maxRedJTextFie
 ImageToolJFrame__m_getMinBlueJTextField_0 ← {𝕊 ⟨this⟩:
   (ImageToolJFrame__uget_minBlueJTextField ⟨this⟩)
 }
-ImageToolJFrame__m_setMinBlueJTextField_1__pO ← {𝕊 ⟨this, p_minBlueJTextField⟩:
+ImageToolJFrame__m_setMinBlueJTextField_1__pO__xJTextField ← {𝕊 ⟨this, p_minBlueJTextField⟩:
   l_minBlueJTextField ← 0
   l_minBlueJTextField ↩ p_minBlueJTextField
   (ImageToolJFrame__uset_minBlueJTextField ⟨this, (ImageToolJFrame__uget_minBlueJTextField ⟨this⟩)⟩)
@@ -925,7 +925,7 @@ ImageToolJFrame__m_setMinBlueJTextField_1__pO ← {𝕊 ⟨this, p_minBlueJTextF
 ImageToolJFrame__m_getMinGreenJTextField_0 ← {𝕊 ⟨this⟩:
   (ImageToolJFrame__uget_minGreenJTextField ⟨this⟩)
 }
-ImageToolJFrame__m_setMinGreenJTextField_1__pO ← {𝕊 ⟨this, p_minGreenJTextField⟩:
+ImageToolJFrame__m_setMinGreenJTextField_1__pO__xJTextField ← {𝕊 ⟨this, p_minGreenJTextField⟩:
   l_minGreenJTextField ← 0
   l_minGreenJTextField ↩ p_minGreenJTextField
   (ImageToolJFrame__uset_minGreenJTextField ⟨this, (ImageToolJFrame__uget_minGreenJTextField ⟨this⟩)⟩)
@@ -934,7 +934,7 @@ ImageToolJFrame__m_setMinGreenJTextField_1__pO ← {𝕊 ⟨this, p_minGreenJTex
 ImageToolJFrame__m_getMinRedJTextField_0 ← {𝕊 ⟨this⟩:
   (ImageToolJFrame__uget_minRedJTextField ⟨this⟩)
 }
-ImageToolJFrame__m_setMinRedJTextField_1__pO ← {𝕊 ⟨this, p_minRedJTextField⟩:
+ImageToolJFrame__m_setMinRedJTextField_1__pO__xJTextField ← {𝕊 ⟨this, p_minRedJTextField⟩:
   l_minRedJTextField ← 0
   l_minRedJTextField ↩ p_minRedJTextField
   (ImageToolJFrame__uset_minRedJTextField ⟨this, (ImageToolJFrame__uget_minRedJTextField ⟨this⟩)⟩)
@@ -962,12 +962,12 @@ ImageToolJFrame_1__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame_1__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame_1__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -994,12 +994,12 @@ ImageToolJFrame_2__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame_2__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame_2__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1026,12 +1026,12 @@ ImageToolJFrame_3__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame_3__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame_3__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1058,12 +1058,12 @@ ImageToolJFrame_4__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame_4__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame_4__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1090,12 +1090,12 @@ ImageToolJFrame_5__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame_5__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame_5__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1122,12 +1122,12 @@ ImageToolJFrame_6__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame_6__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame_6__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1154,12 +1154,12 @@ ImageToolJFrame_7__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame_7__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame_7__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1186,12 +1186,12 @@ ImageToolJFrame_8__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame_8__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame_8__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1218,12 +1218,12 @@ ImageToolJFrame_9__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame_9__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame_9__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1250,12 +1250,12 @@ ImageToolJFrame_10__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame_10__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame_10__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1282,12 +1282,12 @@ ImageToolJFrame_11__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame_11__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame_11__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1314,12 +1314,12 @@ ImageToolJFrame_12__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame_12__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame_12__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1346,12 +1346,12 @@ ImageToolJFrame_13__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame_13__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame_13__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1378,12 +1378,12 @@ ImageToolJFrame_14__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame_14__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ImageToolJFrame_14__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1410,7 +1410,7 @@ ImageToolJFrame_15__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToolJFrame_15__m_compare_2__pOO ← {𝕊 ⟨this, p_file1, p_file2⟩:
+ImageToolJFrame_15__m_compare_2__pOO__xFile_File ← {𝕊 ⟨this, p_file1, p_file2⟩:
   l_file1 ← 0
   l_file2 ← 0
   l_fileNameIndexValue1 ← 0

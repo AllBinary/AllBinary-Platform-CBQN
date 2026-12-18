@@ -101,7 +101,7 @@ CanvasJPanel__init_4 ← {𝕊 ⟨this, p_workAreaJTreeJPanel, p_dimension, p_x,
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setSize_1__hO ⟨this, l_dimension⟩)
+          (Jm_setSize_1__hO__xDimension ⟨this, l_dimension⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -146,7 +146,7 @@ CanvasJPanel__init_3 ← {𝕊 ⟨this, p_workAreaJTreeJPanel, p_dimension, p_ca
   l_graphicItemArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N80077 ← 0
+  jfirst_N81375 ← 0
   l_graphicItemTreeNode ← 0
   l_e ← 0
   jrval ← 0
@@ -168,7 +168,7 @@ CanvasJPanel__init_3 ← {𝕊 ⟨this, p_workAreaJTreeJPanel, p_dimension, p_ca
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setSize_1__hO ⟨this, l_dimension⟩)
+          (Jm_setSize_1__hO__xDimension ⟨this, l_dimension⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -186,11 +186,11 @@ CanvasJPanel__init_3 ← {𝕊 ⟨this, p_workAreaJTreeJPanel, p_dimension, p_ca
           }⍟(jexc ≠ 0) @
           l_size ↩ (Jr_alen ⟨l_graphicItemArray⟩)
           l_index ↩ 0
-          jfirst_N80077 ↩ 1
+          jfirst_N81375 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N80077)) @
-          jfirst_N80077 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N81375)) @
+          jfirst_N81375 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -198,14 +198,14 @@ CanvasJPanel__init_3 ← {𝕊 ⟨this, p_workAreaJTreeJPanel, p_dimension, p_ca
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_add_1__hO ⟨(CanvasJPanel__uget_canvasTreeNode ⟨this⟩), l_graphicItemTreeNode⟩)
+                (Jm_add_1__hO__xMutableTreeNode ⟨(CanvasJPanel__uget_canvasTreeNode ⟨this⟩), l_graphicItemTreeNode⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N80077)) @
-                  jfirst_N80077 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N81375)) @
+                  jfirst_N81375 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -277,7 +277,7 @@ CanvasJPanel__m_initMyComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jsetf_grid ⟨(CanvasJPanel__uget_grid ⟨this⟩), (Jm_createXY_2__hII ⟨(PointFactory__s_getInstance_0 ⟨⟩), 0, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCanvasDimension_1__hO ⟨this, (IntegerDimension__new_2 ⟨0, 0⟩)⟩)
+    (Jm_setCanvasDimension_1__hO__xIntegerDimension ⟨this, (IntegerDimension__new_2 ⟨0, 0⟩)⟩)
     "jR" ! 0 = jexc
     (CanvasJPanel__uset_selectedTool ⟨this, 0⟩)
     (Jm_addKeyListener_1__hO ⟨this, this⟩)
@@ -297,7 +297,7 @@ CanvasJPanel__m_getTreeNode_0 ← {𝕊 ⟨this⟩:
 CanvasJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (CanvasJPanel__u_setLayout_1__hO ⟨this, (GridLayout__new_2 ⟨1, 1⟩)⟩)
+    (CanvasJPanel__u_setLayout_1__hO__xGridLayout ⟨this, (GridLayout__new_2 ⟨1, 1⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -326,13 +326,13 @@ CanvasJPanel__m_setCanvasSize_2__pII ← {𝕊 ⟨this, p_x, p_y⟩:
     {𝕤
       (Jsetf_isGridPossible ⟨(CanvasJPanel__uget_grid ⟨this⟩), 0⟩)
     }⍟(>´ ⟨l_y, (Jm_getHeight_0 ⟨this⟩)⟩) @
-    (Jm_setCanvasDimension_1__hO ⟨this, (IntegerDimension__new_2 ⟨l_x, l_y⟩)⟩)
+    (Jm_setCanvasDimension_1__hO__xIntegerDimension ⟨this, (IntegerDimension__new_2 ⟨l_x, l_y⟩)⟩)
     "jR" ! 0 = jexc
     (Jsetf_isChanged ⟨(CanvasJPanel__uget_grid ⟨this⟩), 1⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_setGrid_1__pO ← {𝕊 ⟨this, p_point⟩:
+CanvasJPanel__m_setGrid_1__pO__xGPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   jrval ← 0
   {𝕤
@@ -422,14 +422,14 @@ CanvasJPanel__m_explodeAll_0 ← {𝕊 ⟨this⟩:
   l_graphicItemArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N82834 ← 0
+  jfirst_N84132 ← 0
   l_graphicItemNode ← 0
   l_graphicItem ← 0
   l_newGraphicItem ← 0
   l_pointOne ← 0
   l_pointTwo ← 0
   l_size2 ← 0
-  jfirst_N83527 ← 0
+  jfirst_N84825 ← 0
   jrval ← 0
   {𝕤
     l_newPoints ↩ (BasicArrayListD__new_0 ⟨⟩)
@@ -438,11 +438,11 @@ CanvasJPanel__m_explodeAll_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_graphicItemArray⟩)
     l_index ↩ 0
-    jfirst_N82834 ↩ 1
+    jfirst_N84132 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N82834)) @
-    jfirst_N82834 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N84132)) @
+    jfirst_N84132 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -450,7 +450,7 @@ CanvasJPanel__m_explodeAll_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_graphicItem ↩ (Jm_get_1__hO ⟨(Jm_getGraphicItemHashMap_0 ⟨this⟩), l_graphicItemNode⟩)
+          l_graphicItem ↩ (Jm_get_1__hO__xMutableTreeNode ⟨(Jm_getGraphicItemHashMap_0 ⟨this⟩), l_graphicItemNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -471,16 +471,16 @@ CanvasJPanel__m_explodeAll_0 ← {𝕊 ⟨this⟩:
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                   {𝕤
-                    (Jm_addPoint_1__hO ⟨l_newGraphicItem, l_pointOne⟩)
+                    (Jm_addPoint_1__hO__xGPoint ⟨l_newGraphicItem, l_pointOne⟩)
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
-                    (Jm_addPoint_1__hO ⟨l_newGraphicItem, l_pointTwo⟩)
+                    (Jm_addPoint_1__hO__xGPoint ⟨l_newGraphicItem, l_pointTwo⟩)
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
                   }⍟((l_pointOne ≠ 0) ∧ (l_pointTwo ≠ 0)) @
-                  (Jm_add_1__hO ⟨l_newPoints, l_newGraphicItem⟩)
+                  (Jm_add_1__hO__xGraphicItemInterface ⟨l_newPoints, l_newGraphicItem⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -494,8 +494,8 @@ CanvasJPanel__m_explodeAll_0 ← {𝕊 ⟨this⟩:
           }⍟(=´ ⟨(Jm_getName_0 ⟨l_graphicItem⟩), (LinesGraphicItem__s_getStaticName_0 ⟨⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N82834)) @
-            jfirst_N82834 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N84132)) @
+            jfirst_N84132 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -504,11 +504,11 @@ CanvasJPanel__m_explodeAll_0 ← {𝕊 ⟨this⟩:
     l_size2 ↩ (Jm_size_0 ⟨l_newPoints⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N83527 ↩ 1
+    jfirst_N84825 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N83527)) @
-    jfirst_N83527 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N84825)) @
+    jfirst_N84825 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size2))) ◶ ⟨0, {𝕤
@@ -526,8 +526,8 @@ CanvasJPanel__m_explodeAll_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N83527)) @
-            jfirst_N83527 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N84825)) @
+            jfirst_N84825 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -548,7 +548,7 @@ CanvasJPanel__m_explode_2__pII ← {𝕊 ⟨this, p_howMuch, p_explosionType⟩:
   l_graphicItemArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N83973 ← 0
+  jfirst_N85271 ← 0
   l_item ← 0
   l_basicArrayList ← 0
   l_newPoints ← 0
@@ -561,11 +561,11 @@ CanvasJPanel__m_explode_2__pII ← {𝕊 ⟨this, p_howMuch, p_explosionType⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_graphicItemArray⟩)
     l_index ↩ 0
-    jfirst_N83973 ↩ 1
+    jfirst_N85271 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N83973)) @
-    jfirst_N83973 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N85271)) @
+    jfirst_N85271 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -581,11 +581,11 @@ CanvasJPanel__m_explode_2__pII ← {𝕊 ⟨this, p_howMuch, p_explosionType⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addPoints_1__hO ⟨l_newPoints, l_basicArrayList⟩)
+          (Jm_addPoints_1__hO__xBasicArrayList ⟨l_newPoints, l_basicArrayList⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setPointsInterface_1__hO ⟨l_item, l_newPoints⟩)
+          (Jm_setPointsInterface_1__hO__xPoints ⟨l_item, l_newPoints⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -599,8 +599,8 @@ CanvasJPanel__m_explode_2__pII ← {𝕊 ⟨this, p_howMuch, p_explosionType⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N83973)) @
-            jfirst_N83973 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N85271)) @
+            jfirst_N85271 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -616,7 +616,7 @@ CanvasJPanel__m_mirror_0 ← {𝕊 ⟨this⟩:
   l_graphicItemArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N84670 ← 0
+  jfirst_N85968 ← 0
   l_item ← 0
   l_basicArrayList ← 0
   l_newPoints ← 0
@@ -628,11 +628,11 @@ CanvasJPanel__m_mirror_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_graphicItemArray⟩)
     l_index ↩ 0
-    jfirst_N84670 ↩ 1
+    jfirst_N85968 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N84670)) @
-    jfirst_N84670 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N85968)) @
+    jfirst_N85968 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -648,18 +648,18 @@ CanvasJPanel__m_mirror_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addPoints_1__hO ⟨l_newPoints, l_basicArrayList⟩)
+          (Jm_addPoints_1__hO__xBasicArrayList ⟨l_newPoints, l_basicArrayList⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setPointsInterface_1__hO ⟨l_item, l_newPoints⟩)
+          (Jm_setPointsInterface_1__hO__xPoints ⟨l_item, l_newPoints⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N84670)) @
-            jfirst_N84670 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N85968)) @
+            jfirst_N85968 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -701,7 +701,7 @@ CanvasJPanel__m_setNewTool_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(CanvasJPanel__uget_canvasTreeNode ⟨this⟩), l_newNode⟩)
+          (Jm_add_1__hO__xMutableTreeNode ⟨(CanvasJPanel__uget_canvasTreeNode ⟨this⟩), l_newNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -725,7 +725,7 @@ CanvasJPanel__m_setNewTool_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_duplicateGraphicItem_1__pO ← {𝕊 ⟨this, p_graphicItem⟩:
+CanvasJPanel__m_duplicateGraphicItem_1__pO__xGraphicItemInterface ← {𝕊 ⟨this, p_graphicItem⟩:
   l_graphicItem ← 0
   l_graphicItemClone ← 0
   jrval ← 0
@@ -740,12 +740,12 @@ CanvasJPanel__m_duplicateGraphicItem_1__pO ← {𝕊 ⟨this, p_graphicItem⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_mutableTreeNodeArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N85809 ← 0
+  jfirst_N87107 ← 0
   l_treeNode ← 0
   l_graphicItem ← 0
   jrval ← 0
@@ -755,11 +755,11 @@ CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO ← {𝕊 ⟨this, p_hashMap�
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_mutableTreeNodeArray⟩)
     l_index ↩ 0
-    jfirst_N85809 ↩ 1
+    jfirst_N87107 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N85809)) @
-    jfirst_N85809 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N87107)) @
+    jfirst_N87107 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -767,18 +767,18 @@ CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO ← {𝕊 ⟨this, p_hashMap�
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_graphicItem ↩ (Jm_get_1__hO ⟨l_hashMap, l_treeNode⟩)
+          l_graphicItem ↩ (Jm_get_1__hO__xMutableTreeNode ⟨l_hashMap, l_treeNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_duplicateGraphicItem_1__hO ⟨this, l_graphicItem⟩)
+          (Jm_duplicateGraphicItem_1__hO__xGraphicItemInterface ⟨this, l_graphicItem⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N85809)) @
-            jfirst_N85809 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N87107)) @
+            jfirst_N87107 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -819,13 +819,13 @@ CanvasJPanel__m_getYPixelsPerWorkAreaPixel_0 ← {𝕊 ⟨this⟩:
 CanvasJPanel__m_getSelectedTool_0 ← {𝕊 ⟨this⟩:
   (CanvasJPanel__uget_selectedTool ⟨this⟩)
 }
-CanvasJPanel__m_drawItems_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+CanvasJPanel__m_drawItems_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_angleDouble ← 0
   l_graphicItemArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N86743 ← 0
+  jfirst_N88041 ← 0
   l_item ← 0
   jrval ← 0
   {𝕤
@@ -836,11 +836,11 @@ CanvasJPanel__m_drawItems_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_graphicItemArray⟩)
     l_index ↩ 0
-    jfirst_N86743 ↩ 1
+    jfirst_N88041 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N86743)) @
-    jfirst_N86743 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N88041)) @
+    jfirst_N88041 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -854,8 +854,8 @@ CanvasJPanel__m_drawItems_1__pO ← {𝕊 ⟨this, p_graphics⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N86743)) @
-            jfirst_N86743 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N88041)) @
+            jfirst_N88041 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -864,7 +864,7 @@ CanvasJPanel__m_drawItems_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_drawGrid_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+CanvasJPanel__m_drawGrid_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_xAdjust ← 0
   l_yAdjust ← 0
@@ -873,8 +873,8 @@ CanvasJPanel__m_drawGrid_1__pO ← {𝕊 ⟨this, p_graphics⟩:
   l_xRight ← 0
   l_yLower ← 0
   l_value ← 0
-  jfirst_N87336 ← 0
-  jfirst_N87496 ← 0
+  jfirst_N88634 ← 0
+  jfirst_N88794 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
@@ -891,11 +891,11 @@ CanvasJPanel__m_drawGrid_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     (Jm_setColor_1__hO ⟨l_graphics, (CanvasJPanel__sget_gridColor ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_value ↩ l_yAdjust
-    jfirst_N87336 ↩ 1
+    jfirst_N88634 ↩ 1
     {𝕤
       l_value ↩ (Ji ⟨(+´ ⟨l_value, (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)⟩)
-    }⍟(¬ (0 ≠ jfirst_N87336)) @
-    jfirst_N87336 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N88634)) @
+    jfirst_N88634 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (≤´ ⟨l_value, (Ji ⟨(-´ ⟨(Jm_getHeight_0 ⟨this⟩), l_yAdjust⟩)⟩)⟩))) ◶ ⟨0, {𝕤
@@ -905,19 +905,19 @@ CanvasJPanel__m_drawGrid_1__pO ← {𝕊 ⟨this, p_graphics⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_value ↩ (Ji ⟨(+´ ⟨l_value, (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)⟩)
-            }⍟(¬ (0 ≠ jfirst_N87336)) @
-            jfirst_N87336 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N88634)) @
+            jfirst_N88634 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
     l_value ↩ l_xAdjust
-    jfirst_N87496 ↩ 1
+    jfirst_N88794 ↩ 1
     {𝕤
       l_value ↩ (Ji ⟨(+´ ⟨l_value, (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)⟩)
-    }⍟(¬ (0 ≠ jfirst_N87496)) @
-    jfirst_N87496 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N88794)) @
+    jfirst_N88794 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (≤´ ⟨l_value, (Ji ⟨(-´ ⟨(Jm_getWidth_0 ⟨this⟩), l_xAdjust⟩)⟩)⟩))) ◶ ⟨0, {𝕤
@@ -927,8 +927,8 @@ CanvasJPanel__m_drawGrid_1__pO ← {𝕊 ⟨this, p_graphics⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_value ↩ (Ji ⟨(+´ ⟨l_value, (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)⟩)
-            }⍟(¬ (0 ≠ jfirst_N87496)) @
-            jfirst_N87496 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N88794)) @
+            jfirst_N88794 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -937,7 +937,7 @@ CanvasJPanel__m_drawGrid_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+CanvasJPanel__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_e ← 0
   jrval ← 0
@@ -960,12 +960,12 @@ CanvasJPanel__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_drawGrid_1__hO ⟨this, l_graphics⟩)
+              (Jm_drawGrid_1__hO__xGraphics ⟨this, l_graphics⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟((((Jm_getZoom_0 ⟨(Jm_getGrid_0 ⟨this⟩)⟩) > 2) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jgetf_isGridOn ⟨(Jm_getGrid_0 ⟨this⟩)⟩))}⟩ @) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jgetf_isGridPossible ⟨(Jm_getGrid_0 ⟨this⟩)⟩))}⟩ @) @
-            (Jm_drawItems_1__hO ⟨this, l_graphics⟩)
+            (Jm_drawItems_1__hO__xGraphics ⟨this, l_graphics⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -1006,13 +1006,13 @@ CanvasJPanel__m_changed_0 ← {𝕊 ⟨this⟩:
   (Jsetf_isChanged ⟨(CanvasJPanel__uget_grid ⟨this⟩), 1⟩)
   0
 }
-CanvasJPanel__m_mouseClicked_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
+CanvasJPanel__m_mouseClicked_1__pO__xMouseEvent ← {𝕊 ⟨this, p_mouseEvent⟩:
   l_mouseEvent ← 0
   l_graphicItem ← 0
   jrval ← 0
   {𝕤
     l_mouseEvent ↩ p_mouseEvent
-    (Jm_setStatusNoLog_1__hS ⟨(StatusFactory__s_getInstance_0 ⟨⟩), (Jr_concat ⟨(Jgetf_MOUSE_CLICKED_LABEL ⟨(MouseStrings__s_getInstance_0 ⟨⟩)⟩), (Jr_strOf ⟨(Jm_logMouseEvent_1__hO ⟨this, l_mouseEvent⟩)⟩)⟩)⟩)
+    (Jm_setStatusNoLog_1__hS ⟨(StatusFactory__s_getInstance_0 ⟨⟩), (Jr_concat ⟨(Jgetf_MOUSE_CLICKED_LABEL ⟨(MouseStrings__s_getInstance_0 ⟨⟩)⟩), (Jr_strOf ⟨(Jm_logMouseEvent_1__hO__xMouseEvent ⟨this, l_mouseEvent⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (((Jm_getSelectedTool_0 ⟨this⟩) ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isActive_0 ⟨(Jm_getSelectedTool_0 ⟨this⟩)⟩))}⟩ @) ◶ ⟨{𝕤
       (Jm_setNewTool_0 ⟨this⟩)
@@ -1020,13 +1020,13 @@ CanvasJPanel__m_mouseClicked_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
       l_graphicItem ↩ (Jm_getSelectedTool_0 ⟨this⟩)
       "jR" ! 0 = jexc
       {𝕤
-        (Jm_mouseClicked_3__hOII ⟨l_graphicItem, l_mouseEvent, (Jm_getXPixelsPerWorkAreaPixel_0 ⟨this⟩), (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)
+        (Jm_mouseClicked_3__hOII__xMouseEvent_int_int ⟨l_graphicItem, l_mouseEvent, (Jm_getXPixelsPerWorkAreaPixel_0 ⟨this⟩), (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)
         "jR" ! 0 = jexc
       }⍟(l_graphicItem ≠ 0) @
     }, {𝕤
       l_graphicItem ↩ (Jm_getSelectedTool_0 ⟨this⟩)
       "jR" ! 0 = jexc
-      (Jm_mouseClicked_3__hOII ⟨l_graphicItem, l_mouseEvent, (Jm_getXPixelsPerWorkAreaPixel_0 ⟨this⟩), (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)
+      (Jm_mouseClicked_3__hOII__xMouseEvent_int_int ⟨l_graphicItem, l_mouseEvent, (Jm_getXPixelsPerWorkAreaPixel_0 ⟨this⟩), (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
     (Jsetf_isChanged ⟨(CanvasJPanel__uget_grid ⟨this⟩), 1⟩)
@@ -1041,38 +1041,38 @@ CanvasJPanel__m_mouseClicked_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_mouseEntered_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
+CanvasJPanel__m_mouseEntered_1__pO__xMouseEvent ← {𝕊 ⟨this, p_mouseEvent⟩:
   l_mouseEvent ← 0
   jrval ← 0
   {𝕤
     l_mouseEvent ↩ p_mouseEvent
-    (Jm_setStatusNoLog_1__hO ⟨(StatusFactory__s_getInstance_0 ⟨⟩), (Jm_logMouseEvent_1__hO ⟨this, l_mouseEvent⟩)⟩)
+    (Jm_setStatusNoLog_1__hO ⟨(StatusFactory__s_getInstance_0 ⟨⟩), (Jm_logMouseEvent_1__hO__xMouseEvent ⟨this, l_mouseEvent⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_mouseExited_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
+CanvasJPanel__m_mouseExited_1__pO__xMouseEvent ← {𝕊 ⟨this, p_mouseEvent⟩:
   l_mouseEvent ← 0
   jrval ← 0
   {𝕤
     l_mouseEvent ↩ p_mouseEvent
-    (Jm_setStatusNoLog_1__hO ⟨(StatusFactory__s_getInstance_0 ⟨⟩), (Jm_logMouseEvent_1__hO ⟨this, l_mouseEvent⟩)⟩)
+    (Jm_setStatusNoLog_1__hO ⟨(StatusFactory__s_getInstance_0 ⟨⟩), (Jm_logMouseEvent_1__hO__xMouseEvent ⟨this, l_mouseEvent⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_mousePressed_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
+CanvasJPanel__m_mousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_mouseEvent⟩:
   l_mouseEvent ← 0
   l_graphicItem ← 0
   jrval ← 0
   {𝕤
     l_mouseEvent ↩ p_mouseEvent
-    (Jm_setStatusNoLog_1__hS ⟨(StatusFactory__s_getInstance_0 ⟨⟩), (Jr_concat ⟨(Jgetf_MOUSE_PRESSED_LABEL ⟨(MouseStrings__s_getInstance_0 ⟨⟩)⟩), (Jr_strOf ⟨(Jm_logMouseEvent_1__hO ⟨this, l_mouseEvent⟩)⟩)⟩)⟩)
+    (Jm_setStatusNoLog_1__hS ⟨(StatusFactory__s_getInstance_0 ⟨⟩), (Jr_concat ⟨(Jgetf_MOUSE_PRESSED_LABEL ⟨(MouseStrings__s_getInstance_0 ⟨⟩)⟩), (Jr_strOf ⟨(Jm_logMouseEvent_1__hO__xMouseEvent ⟨this, l_mouseEvent⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_graphicItem ↩ (Jm_getSelectedTool_0 ⟨this⟩)
       "jR" ! 0 = jexc
-      (Jm_mousePressed_3__hOII ⟨l_graphicItem, l_mouseEvent, (Jm_getXPixelsPerWorkAreaPixel_0 ⟨this⟩), (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)
+      (Jm_mousePressed_3__hOII__xMouseEvent_int_int ⟨l_graphicItem, l_mouseEvent, (Jm_getXPixelsPerWorkAreaPixel_0 ⟨this⟩), (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⍟((Jm_getSelectedTool_0 ⟨this⟩) ≠ 0) @
     (Jm_requestFocus_0 ⟨this⟩)
@@ -1083,18 +1083,18 @@ CanvasJPanel__m_mousePressed_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_mouseReleased_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
+CanvasJPanel__m_mouseReleased_1__pO__xMouseEvent ← {𝕊 ⟨this, p_mouseEvent⟩:
   l_mouseEvent ← 0
   l_graphicItem ← 0
   jrval ← 0
   {𝕤
     l_mouseEvent ↩ p_mouseEvent
-    (Jm_setStatusNoLog_1__hS ⟨(StatusFactory__s_getInstance_0 ⟨⟩), (Jr_concat ⟨(Jgetf_MOUSE_RELEASED_LABEL ⟨(MouseStrings__s_getInstance_0 ⟨⟩)⟩), (Jr_strOf ⟨(Jm_logMouseEvent_1__hO ⟨this, l_mouseEvent⟩)⟩)⟩)⟩)
+    (Jm_setStatusNoLog_1__hS ⟨(StatusFactory__s_getInstance_0 ⟨⟩), (Jr_concat ⟨(Jgetf_MOUSE_RELEASED_LABEL ⟨(MouseStrings__s_getInstance_0 ⟨⟩)⟩), (Jr_strOf ⟨(Jm_logMouseEvent_1__hO__xMouseEvent ⟨this, l_mouseEvent⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_graphicItem ↩ (Jm_getSelectedTool_0 ⟨this⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_mouseReleased_3__hOII ⟨l_graphicItem, l_mouseEvent, (Jm_getXPixelsPerWorkAreaPixel_0 ⟨this⟩), (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)
+      (Jm_mouseReleased_3__hOII__xMouseEvent_int_int ⟨l_graphicItem, l_mouseEvent, (Jm_getXPixelsPerWorkAreaPixel_0 ⟨this⟩), (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(l_graphicItem ≠ 0) @
     (Jm_requestFocus_0 ⟨this⟩)
@@ -1105,18 +1105,18 @@ CanvasJPanel__m_mouseReleased_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_mouseDragged_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
+CanvasJPanel__m_mouseDragged_1__pO__xMouseEvent ← {𝕊 ⟨this, p_mouseEvent⟩:
   l_mouseEvent ← 0
   l_graphicItem ← 0
   jrval ← 0
   {𝕤
     l_mouseEvent ↩ p_mouseEvent
-    (Jm_setStatusNoLog_1__hS ⟨(StatusFactory__s_getInstance_0 ⟨⟩), (Jr_concat ⟨(Jgetf_MOUSE_DRAGGED_LABEL ⟨(MouseStrings__s_getInstance_0 ⟨⟩)⟩), (Jr_strOf ⟨(Jm_logMouseEvent_1__hO ⟨this, l_mouseEvent⟩)⟩)⟩)⟩)
+    (Jm_setStatusNoLog_1__hS ⟨(StatusFactory__s_getInstance_0 ⟨⟩), (Jr_concat ⟨(Jgetf_MOUSE_DRAGGED_LABEL ⟨(MouseStrings__s_getInstance_0 ⟨⟩)⟩), (Jr_strOf ⟨(Jm_logMouseEvent_1__hO__xMouseEvent ⟨this, l_mouseEvent⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_graphicItem ↩ (Jm_getSelectedTool_0 ⟨this⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_mouseDragged_3__hOII ⟨l_graphicItem, l_mouseEvent, (Jm_getXPixelsPerWorkAreaPixel_0 ⟨this⟩), (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)
+      (Jm_mouseDragged_3__hOII__xMouseEvent_int_int ⟨l_graphicItem, l_mouseEvent, (Jm_getXPixelsPerWorkAreaPixel_0 ⟨this⟩), (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(l_graphicItem ≠ 0) @
     (Jm_requestFocus_0 ⟨this⟩)
@@ -1127,18 +1127,18 @@ CanvasJPanel__m_mouseDragged_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_mouseMoved_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
+CanvasJPanel__m_mouseMoved_1__pO__xMouseEvent ← {𝕊 ⟨this, p_mouseEvent⟩:
   l_mouseEvent ← 0
   l_graphicItem ← 0
   jrval ← 0
   {𝕤
     l_mouseEvent ↩ p_mouseEvent
-    (Jm_setStatusNoLog_1__hS ⟨(StatusFactory__s_getInstance_0 ⟨⟩), (Jr_concat ⟨(Jgetf_MOUSE_MOVED_LABEL ⟨(MouseStrings__s_getInstance_0 ⟨⟩)⟩), (Jr_strOf ⟨(Jm_logMouseEvent_1__hO ⟨this, l_mouseEvent⟩)⟩)⟩)⟩)
+    (Jm_setStatusNoLog_1__hS ⟨(StatusFactory__s_getInstance_0 ⟨⟩), (Jr_concat ⟨(Jgetf_MOUSE_MOVED_LABEL ⟨(MouseStrings__s_getInstance_0 ⟨⟩)⟩), (Jr_strOf ⟨(Jm_logMouseEvent_1__hO__xMouseEvent ⟨this, l_mouseEvent⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_graphicItem ↩ (Jm_getSelectedTool_0 ⟨this⟩)
       "jR" ! 0 = jexc
-      (Jm_mouseMoved_3__hOII ⟨l_graphicItem, l_mouseEvent, (Jm_getXPixelsPerWorkAreaPixel_0 ⟨this⟩), (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)
+      (Jm_mouseMoved_3__hOII__xMouseEvent_int_int ⟨l_graphicItem, l_mouseEvent, (Jm_getXPixelsPerWorkAreaPixel_0 ⟨this⟩), (Jm_getYPixelsPerWorkAreaPixel_0 ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(((Jm_getSelectedTool_0 ⟨this⟩) ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isActive_0 ⟨(Jm_getSelectedTool_0 ⟨this⟩)⟩))}⟩ @) @
     (Jm_requestFocus_0 ⟨this⟩)
@@ -1149,7 +1149,7 @@ CanvasJPanel__m_mouseMoved_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_logMouseEvent_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
+CanvasJPanel__m_logMouseEvent_1__pO__xMouseEvent ← {𝕊 ⟨this, p_mouseEvent⟩:
   l_mouseEvent ← 0
   l_stringBuffer ← 0
   jrval ← 0
@@ -1170,12 +1170,12 @@ CanvasJPanel__m_logMouseEvent_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
     (Jm_toString_0 ⟨l_stringBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_keyPressed_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
+CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_keyEvent⟩:
   l_keyEvent ← 0
   l_graphicItemArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N90952 ← 0
+  jfirst_N92250 ← 0
   l_graphicItemInterface ← 0
   l_keyCode ← 0
   l_e ← 0
@@ -1192,11 +1192,11 @@ CanvasJPanel__m_keyPressed_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           l_size ↩ (Jr_alen ⟨l_graphicItemArray⟩)
           l_index ↩ 0
-          jfirst_N90952 ↩ 1
+          jfirst_N92250 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N90952)) @
-          jfirst_N90952 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N92250)) @
+          jfirst_N92250 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -1239,8 +1239,8 @@ CanvasJPanel__m_keyPressed_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
                 }⍟(0 ≠ (Jm_isActive_0 ⟨l_graphicItemInterface⟩)) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N90952)) @
-                  jfirst_N90952 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N92250)) @
+                  jfirst_N92250 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -1271,7 +1271,7 @@ CanvasJPanel__m_keyPressed_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
       "jR" ! 0 = jexc
       l_graphicItem ↩ (Jm_getSelectedTool_0 ⟨this⟩)
       "jR" ! 0 = jexc
-      (Jm_keyPressed_1__hO ⟨l_graphicItem, l_keyEvent⟩)
+      (Jm_keyPressed_1__hO__xAwtKeyEvent ⟨l_graphicItem, l_keyEvent⟩)
       "jR" ! 0 = jexc
     }⟩ @
     (Jsetf_isChanged ⟨(CanvasJPanel__uget_grid ⟨this⟩), 1⟩)
@@ -1280,17 +1280,17 @@ CanvasJPanel__m_keyPressed_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_keyReleased_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
+CanvasJPanel__m_keyReleased_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_keyEvent⟩:
   l_keyEvent ← 0
   l_keyEvent ↩ p_keyEvent
   0
 }
-CanvasJPanel__m_keyTyped_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
+CanvasJPanel__m_keyTyped_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_keyEvent⟩:
   l_keyEvent ← 0
   l_keyEvent ↩ p_keyEvent
   0
 }
-CanvasJPanel__m_delete_1__pO ← {𝕊 ⟨this, p_evt⟩:
+CanvasJPanel__m_delete_1__pO__xMyGraphicItemEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -1306,7 +1306,7 @@ CanvasJPanel__m_delete_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_deselect_1__pO ← {𝕊 ⟨this, p_evt⟩:
+CanvasJPanel__m_deselect_1__pO__xMyGraphicItemEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_graphicItemInterface ← 0
   jrval ← 0
@@ -1325,7 +1325,7 @@ CanvasJPanel__m_deselect_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_highlight_1__pO ← {𝕊 ⟨this, p_evt⟩:
+CanvasJPanel__m_highlight_1__pO__xMyGraphicItemEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_graphicItemInterface ← 0
   jrval ← 0
@@ -1365,7 +1365,7 @@ CanvasJPanel__m_duplicate_0 ← {𝕊 ⟨this⟩:
     l_newCanvasJPanel
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_duplicate_1__pO ← {𝕊 ⟨this, p_event⟩:
+CanvasJPanel__m_duplicate_1__pO__xMyGraphicItemEvent ← {𝕊 ⟨this, p_event⟩:
   l_event ← 0
   l_treeNode ← 0
   l_graphicItem ← 0
@@ -1374,10 +1374,10 @@ CanvasJPanel__m_duplicate_1__pO ← {𝕊 ⟨this, p_event⟩:
     l_event ↩ p_event
     l_treeNode ↩ (Jm_getTreeNode_0 ⟨l_event⟩)
     "jR" ! 0 = jexc
-    l_graphicItem ↩ (Jm_get_1__hO ⟨(Jm_getGraphicItemHashMap_0 ⟨this⟩), l_treeNode⟩)
+    l_graphicItem ↩ (Jm_get_1__hO__xMutableTreeNode ⟨(Jm_getGraphicItemHashMap_0 ⟨this⟩), l_treeNode⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_duplicateGraphicItem_1__hO ⟨this, l_graphicItem⟩)
+      (Jm_duplicateGraphicItem_1__hO__xGraphicItemInterface ⟨this, l_graphicItem⟩)
       "jR" ! 0 = jexc
       (Jm_updateTree_0 ⟨(CanvasJPanel__uget_workAreaJTreeJPanel ⟨this⟩)⟩)
       "jR" ! 0 = jexc
@@ -1389,7 +1389,7 @@ CanvasJPanel__m_duplicate_1__pO ← {𝕊 ⟨this, p_event⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasJPanel__m_rotate_1__pO ← {𝕊 ⟨this, p_event⟩:
+CanvasJPanel__m_rotate_1__pO__xMyGraphicItemEvent ← {𝕊 ⟨this, p_event⟩:
   l_event ← 0
   l_treeNode ← 0
   l_graphicItem ← 0
@@ -1398,7 +1398,7 @@ CanvasJPanel__m_rotate_1__pO ← {𝕊 ⟨this, p_event⟩:
     l_event ↩ p_event
     l_treeNode ↩ (Jm_getTreeNode_0 ⟨l_event⟩)
     "jR" ! 0 = jexc
-    l_graphicItem ↩ (Jm_get_1__hO ⟨(Jm_getGraphicItemHashMap_0 ⟨this⟩), l_treeNode⟩)
+    l_graphicItem ↩ (Jm_get_1__hO__xMutableTreeNode ⟨(Jm_getGraphicItemHashMap_0 ⟨this⟩), l_treeNode⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_addAngle_1__hU ⟨l_graphicItem, (Jm_getAngle_0 ⟨l_event⟩)⟩)
@@ -1410,7 +1410,7 @@ CanvasJPanel__m_rotate_1__pO ← {𝕊 ⟨this, p_event⟩:
 CanvasJPanel__m_getCanvasDimension_0 ← {𝕊 ⟨this⟩:
   (CanvasJPanel__uget_canvasDimension ⟨this⟩)
 }
-CanvasJPanel__m_setCanvasDimension_1__pO ← {𝕊 ⟨this, p_canvasDimension⟩:
+CanvasJPanel__m_setCanvasDimension_1__pO__xIntegerDimension ← {𝕊 ⟨this, p_canvasDimension⟩:
   l_canvasDimension ← 0
   l_canvasDimension ↩ p_canvasDimension
   (CanvasJPanel__uset_canvasDimension ⟨this, l_canvasDimension⟩)

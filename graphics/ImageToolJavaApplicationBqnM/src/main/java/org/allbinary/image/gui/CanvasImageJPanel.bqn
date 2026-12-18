@@ -109,11 +109,11 @@ CanvasImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(CanvasImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ee6dcd8f7de80ff6"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(CanvasImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩), (CanvasImageJPanel_3__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(CanvasImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩), (CanvasImageJPanel_3__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_jPanel1Layout ↩ (GroupLayout__new_1 ⟨(CanvasImageJPanel__uget_jPanel1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(CanvasImageJPanel__uget_jPanel1 ⟨this⟩), l_jPanel1Layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(CanvasImageJPanel__uget_jPanel1 ⟨this⟩), l_jPanel1Layout⟩)
     "jR" ! 0 = jexc
     (Jm_setHorizontalGroup_1__hU ⟨l_jPanel1Layout, (Jm_addGap_3__hIII ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel1Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), 0, 0, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -121,7 +121,7 @@ CanvasImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(CanvasImageJPanel__uget_generateJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_1bd515f525c215f7"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(CanvasImageJPanel__uget_generateJButton ⟨this⟩), (CanvasImageJPanel_4__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(CanvasImageJPanel__uget_generateJButton ⟨this⟩), (CanvasImageJPanel_4__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(CanvasImageJPanel__uget_jLabel4 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_02759d9da9feb5a0"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -129,7 +129,7 @@ CanvasImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(CanvasImageJPanel__uget_widthReductionTextField ⟨this⟩), (Jgetf_ZERO ⟨(CommonPhoneStrings__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(CanvasImageJPanel__uget_widthReductionTextField ⟨this⟩), (CanvasImageJPanel_5__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(CanvasImageJPanel__uget_widthReductionTextField ⟨this⟩), (CanvasImageJPanel_5__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(CanvasImageJPanel__uget_jLabel6 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_d2bb823243c5ac58"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -137,7 +137,7 @@ CanvasImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(CanvasImageJPanel__uget_widthReductionTextField1 ⟨this⟩), (Jgetf_ZERO ⟨(CommonPhoneStrings__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(CanvasImageJPanel__uget_widthReductionTextField1 ⟨this⟩), (CanvasImageJPanel_6__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(CanvasImageJPanel__uget_widthReductionTextField1 ⟨this⟩), (CanvasImageJPanel_6__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(CanvasImageJPanel__uget_jLabel7 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_b5b273408b7f9cc6"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -147,29 +147,29 @@ CanvasImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_jPanel2Layout ↩ (GroupLayout__new_1 ⟨(CanvasImageJPanel__uget_jPanel2 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(CanvasImageJPanel__uget_jPanel2 ⟨this⟩), l_jPanel2Layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(CanvasImageJPanel__uget_jPanel2 ⟨this⟩), l_jPanel2Layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel2Layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_2__hII ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel2Layout⟩)⟩), (CanvasImageJPanel__uget_jLabel8 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_widthReductionTextField1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 41, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel5 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_widthReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 41, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel7 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_heightReductionTextField1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 46, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel6 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_heightReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 46, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), 140, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel2Layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_2__hII ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel2Layout⟩)⟩), (CanvasImageJPanel__uget_jLabel8 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_widthReductionTextField1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 41, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel5 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_widthReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 41, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel7 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_heightReductionTextField1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 46, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel6 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_heightReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 46, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), 140, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_jPanel2Layout, (Jm_addGroup_2__hUU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGap_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel2Layout⟩), 0, 16, (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hI ⟨l_jPanel2Layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel6 ⟨this⟩)⟩), (CanvasImageJPanel__uget_heightReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hI ⟨l_jPanel2Layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel8 ⟨this⟩)⟩), (CanvasImageJPanel__uget_widthReductionTextField1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 22, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (CanvasImageJPanel__uget_jLabel7 ⟨this⟩)⟩), (CanvasImageJPanel__uget_heightReductionTextField1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUIU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hI ⟨l_jPanel2Layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel5 ⟨this⟩)⟩), (CanvasImageJPanel__uget_widthReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 22, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_jPanel2Layout, (Jm_addGroup_2__hUU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGap_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel2Layout⟩), 0, 16, (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hI ⟨l_jPanel2Layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel6 ⟨this⟩)⟩), (CanvasImageJPanel__uget_heightReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hI ⟨l_jPanel2Layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel8 ⟨this⟩)⟩), (CanvasImageJPanel__uget_widthReductionTextField1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 22, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (CanvasImageJPanel__uget_jLabel7 ⟨this⟩)⟩), (CanvasImageJPanel__uget_heightReductionTextField1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUIU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hI ⟨l_jPanel2Layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel5 ⟨this⟩)⟩), (CanvasImageJPanel__uget_widthReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 22, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_layout ↩ (GroupLayout__new_1 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨this, l_layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨this, l_layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_4__hOUUI ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (CanvasImageJPanel__uget_jPanel2 ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), 78, 78, 78⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUI ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (CanvasImageJPanel__uget_jPanel1 ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (Jm_addGroup_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel4 ⟨this⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (CanvasImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_generateJButton ⟨this⟩)⟩)⟩)⟩), 0, 0, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_4__hOUUI ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (CanvasImageJPanel__uget_jPanel2 ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), 78, 78, 78⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUI ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (CanvasImageJPanel__uget_jPanel1 ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (Jm_addGroup_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel4 ⟨this⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJCheckBox ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (CanvasImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_generateJButton ⟨this⟩)⟩)⟩)⟩), 0, 0, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUI ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (CanvasImageJPanel__uget_jPanel2 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_generateJButton ⟨this⟩)⟩), (CanvasImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel4 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jPanel1 ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUI ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (CanvasImageJPanel__uget_jPanel2 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJCheckBox ⟨(Jm_addComponent_1__hO__xJButton ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_generateJButton ⟨this⟩)⟩), (CanvasImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jLabel4 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (CanvasImageJPanel__uget_jPanel1 ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasImageJPanel__m_writeOverOriginalJCheckBoxActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+CanvasImageJPanel__m_writeOverOriginalJCheckBoxActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-CanvasImageJPanel__m_generateJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+CanvasImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -179,12 +179,12 @@ CanvasImageJPanel__m_generateJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_e
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasImageJPanel__m_widthReductionTextFieldActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+CanvasImageJPanel__m_widthReductionTextFieldActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-CanvasImageJPanel__m_widthReductionTextField1ActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+CanvasImageJPanel__m_widthReductionTextField1ActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
@@ -192,13 +192,13 @@ CanvasImageJPanel__m_widthReductionTextField1ActionPerformed_1__pO ← {𝕊 ⟨
 CanvasImageJPanel__m_getImageProcessorInput_0 ← {𝕊 ⟨this⟩:
   (CanvasImageJPanel__uget_imageProcessorInput ⟨this⟩)
 }
-CanvasImageJPanel__m_setImageProcessorInput_1__pO ← {𝕊 ⟨this, p_imageProcessorInput⟩:
+CanvasImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput ← {𝕊 ⟨this, p_imageProcessorInput⟩:
   l_imageProcessorInput ← 0
   l_imageProcessorInput ↩ p_imageProcessorInput
   (CanvasImageJPanel__uset_imageProcessorInput ⟨this, l_imageProcessorInput⟩)
   0
 }
-CanvasImageJPanel__m_visit_3__pOSI ← {𝕊 ⟨this, p_generatedBufferedImage, p_name, p_index⟩:
+CanvasImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int ← {𝕊 ⟨this, p_generatedBufferedImage, p_name, p_index⟩:
   l_generatedBufferedImage ← 0
   l_name ← 0
   l_index ← 0
@@ -228,9 +228,9 @@ CanvasImageJPanel__m_visit_3__pOSI ← {𝕊 ⟨this, p_generatedBufferedImage, 
       l_file ↩ (File__new_1 ⟨l_filePath⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jnot ⟨(Jm_isSelected_0 ⟨(CanvasImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩)⟩)⟩)) @
-    l_isWritten ↩ (ImageIO__s_write_3__hOSO ⟨(CanvasImageJPanel__uget_result ⟨this⟩), (Jgetf_PNG ⟨(CanvasImageJPanel__uget_imageStrings ⟨this⟩)⟩), l_file⟩)
+    l_isWritten ↩ (ImageIO__s_write_3__hOSO__xRenderedImage_String_File ⟨(CanvasImageJPanel__uget_result ⟨this⟩), (Jgetf_PNG ⟨(CanvasImageJPanel__uget_imageStrings ⟨this⟩)⟩), l_file⟩)
     "jR" ! 0 = jexc
-    (Jm_putF_3__hSOS ⟨(CanvasImageJPanel__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendboolean_1__hZ ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f7140518dbd0003e"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_file⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_921d6e3407d2d836"⟩)⟩)⟩), l_isWritten⟩)⟩), this, (Jgetf_RUN ⟨(CanvasImageJPanel__uget_commonStrings ⟨this⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(CanvasImageJPanel__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendboolean_1__hZ ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f7140518dbd0003e"⟩)⟩)⟩), (Jm_toString_1__hO__xFile ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_file⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_921d6e3407d2d836"⟩)⟩)⟩), l_isWritten⟩)⟩), this, (Jgetf_RUN ⟨(CanvasImageJPanel__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -343,7 +343,7 @@ CanvasImageJPanel_2__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasImageJPanel_2__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+CanvasImageJPanel_2__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
@@ -377,12 +377,12 @@ CanvasImageJPanel_3__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasImageJPanel_3__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+CanvasImageJPanel_3__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (CanvasImageJPanel_3__u_writeOverOriginalJCheckBoxActionPerformed_1__hU ⟨this, l_evt⟩)
+    (CanvasImageJPanel_3__u_writeOverOriginalJCheckBoxActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -409,12 +409,12 @@ CanvasImageJPanel_4__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasImageJPanel_4__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+CanvasImageJPanel_4__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (CanvasImageJPanel_4__u_generateJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (CanvasImageJPanel_4__u_generateJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -441,12 +441,12 @@ CanvasImageJPanel_5__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasImageJPanel_5__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+CanvasImageJPanel_5__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (CanvasImageJPanel_5__u_widthReductionTextFieldActionPerformed_1__hU ⟨this, l_evt⟩)
+    (CanvasImageJPanel_5__u_widthReductionTextFieldActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -473,12 +473,12 @@ CanvasImageJPanel_6__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasImageJPanel_6__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+CanvasImageJPanel_6__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (CanvasImageJPanel_6__u_widthReductionTextField1ActionPerformed_1__hU ⟨this, l_evt⟩)
+    (CanvasImageJPanel_6__u_widthReductionTextField1ActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

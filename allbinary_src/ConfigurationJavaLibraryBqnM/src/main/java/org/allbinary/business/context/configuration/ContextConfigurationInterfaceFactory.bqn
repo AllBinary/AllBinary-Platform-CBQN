@@ -63,7 +63,7 @@ ContextConfigurationInterfaceFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ContextConfigurationInterfaceFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_document⟩:
+ContextConfigurationInterfaceFactory__m_getInstance_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_contextConfigurationData ← 0
   l_contextConfigurationNode ← 0
@@ -90,11 +90,11 @@ ContextConfigurationInterfaceFactory__m_getInstance_1__pS ← {𝕊 ⟨this, p_c
     "jR" ! 0 = jexc
     l_contextConfigurationData ↩ (ContextConfigurationData__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_documentString ↩ (Jm_get_1__hO ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨l_contextConfigurationData⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨l_contextConfigurationData⟩)⟩), l_abPath⟩)
+    l_documentString ↩ (Jm_get_1__hO__xAbPath ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨l_contextConfigurationData⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨l_contextConfigurationData⟩)⟩), l_abPath⟩)
     "jR" ! 0 = jexc
     l_document ↩ (DomDocumentHelper__s_create_1__hS ⟨l_documentString⟩)
     "jR" ! 0 = jexc
-    (Jm_getInstance_1__hO ⟨this, l_document⟩)
+    (Jm_getInstance_1__hO__xDocument ⟨this, l_document⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 

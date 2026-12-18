@@ -70,7 +70,7 @@ CanvasTrimUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (CanvasTrimUtil__clinit ⟨⟩)
   (CanvasTrimUtil__sget_instance ⟨⟩)
 }
-CanvasTrimUtil__m_process_6__pOIIIIO ← {𝕊 ⟨this, p_imageProcessorInput, p_cutCanvasFromLeftReduction, p_cutCanvasFromTopReduction, p_cutCanvasFromRightReduction, p_cutCanvasFromBottomReduction, p_visitor⟩:
+CanvasTrimUtil__m_process_6__pOIIIIO__xImageProcessorInput_int_int_int_int_ImageProcessedVisitor ← {𝕊 ⟨this, p_imageProcessorInput, p_cutCanvasFromLeftReduction, p_cutCanvasFromTopReduction, p_cutCanvasFromRightReduction, p_cutCanvasFromBottomReduction, p_visitor⟩:
   l_imageProcessorInput ← 0
   l_cutCanvasFromLeftReduction ← 0
   l_cutCanvasFromTopReduction ← 0

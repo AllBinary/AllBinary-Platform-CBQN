@@ -57,7 +57,7 @@ EmulatorCustomRenderer__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO ← {𝕊 ⟨this, p_gl, p_eglConfig⟩:
+EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig ← {𝕊 ⟨this, p_gl, p_eglConfig⟩:
   l_gl ← 0
   l_eglConfig ← 0
   l_initEmulatorFactory ← 0

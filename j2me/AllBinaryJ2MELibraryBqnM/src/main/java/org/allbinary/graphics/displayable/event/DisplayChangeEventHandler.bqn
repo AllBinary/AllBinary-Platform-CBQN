@@ -63,7 +63,7 @@ DisplayChangeEventHandler__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DisplayChangeEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+DisplayChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_displayChangeEventListener ← 0
@@ -72,7 +72,7 @@ DisplayChangeEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_displayChangeEventListener ↩ l_eventListenerInterface
-    (Jm_onDisplayChangeEvent_1__hO ⟨l_displayChangeEventListener, l_eventObject⟩)
+    (Jm_onDisplayChangeEvent_1__hO__xDisplayChangeEvent ⟨l_displayChangeEventListener, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

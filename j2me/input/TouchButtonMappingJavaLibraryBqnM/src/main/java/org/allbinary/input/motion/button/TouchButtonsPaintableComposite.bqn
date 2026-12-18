@@ -77,7 +77,7 @@ TouchButtonsPaintableComposite__new_2 ← {𝕊 ⟨p_inputMappingInterface, p_ba
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TouchButtonsPaintableComposite__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+TouchButtonsPaintableComposite__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -87,7 +87,7 @@ TouchButtonsPaintableComposite__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO ← {𝕊 ⟨this, p_completeMotionGestureInputEvent⟩:
+TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent ← {𝕊 ⟨this, p_completeMotionGestureInputEvent⟩:
   l_completeMotionGestureInputEvent ← 0
   l_touchMotionGestureFactory ← 0
   l_gameKeyCompleteMotionGestureInputEvent ← 0
@@ -140,11 +140,11 @@ TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO ← {�
             "jR" ! 0
           }⍟(0 ≠ (Jnot ⟨(TouchButtonsPaintableComposite__uget_released ⟨this⟩)⟩)) @
           (TouchButtonsPaintableComposite__uset_released ⟨this, 0⟩)
-          (Jm_putF_3__hSOS ⟨(TouchButtonsPaintableComposite__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f0c9f17ade4d3e12"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_gameKey⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_3361ce864a5b6163"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_motionGestureInput⟩)⟩)⟩), this, (TouchButtonsPaintableComposite__uget_METHOD_NAME ⟨this⟩)⟩)
+          (Jm_putF_3__hSOS ⟨(TouchButtonsPaintableComposite__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f0c9f17ade4d3e12"⟩)⟩)⟩), (Jm_toString_1__hO__xGameKey ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_gameKey⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_3361ce864a5b6163"⟩)⟩)⟩), (Jm_toString_1__hO__xMotionGestureInput ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_motionGestureInput⟩)⟩)⟩), this, (TouchButtonsPaintableComposite__uget_METHOD_NAME ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_processInputMapping_2__hOO ⟨(TouchButtonsPaintableComposite__uget_inputMappingInterface ⟨this⟩), l_gameKey, l_motionGestureInput⟩)
+          (Jm_processInputMapping_2__hOO__xGameKey_MotionGestureInput ⟨(TouchButtonsPaintableComposite__uget_inputMappingInterface ⟨this⟩), l_gameKey, l_motionGestureInput⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

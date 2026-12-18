@@ -76,7 +76,7 @@ ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0 ← {�
   (ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit ⟨⟩)
   (ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON ⟨⟩)
 }
-ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
+ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable ← {𝕊 ⟨this, p_hashtable⟩:
   l_hashtable ← 0
   l_typeInteger ← 0
   l_type ← 0
@@ -84,7 +84,7 @@ ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollect
   jrval ← 0
   {𝕤
     l_hashtable ↩ p_hashtable
-    l_typeInteger ↩ (Jm_get_1__hO ⟨l_hashtable, (BasicAI__sget_ID ⟨⟩)⟩)
+    l_typeInteger ↩ (Jm_get_1__hO__xAny ⟨l_hashtable, (BasicAI__sget_ID ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_type ↩ (Jm_intValue_0 ⟨l_typeInteger⟩)
     "jR" ! 0 = jexc
@@ -93,12 +93,12 @@ ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollect
     l_artificialIntelligenceInterfaceFactoryInterface
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO ← {𝕊 ⟨this, p_artificialIntelligenceInterfaceFactoryInterface⟩:
+ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface ← {𝕊 ⟨this, p_artificialIntelligenceInterfaceFactoryInterface⟩:
   l_artificialIntelligenceInterfaceFactoryInterface ← 0
   jrval ← 0
   {𝕤
     l_artificialIntelligenceInterfaceFactoryInterface ↩ p_artificialIntelligenceInterfaceFactoryInterface
-    (Jm_add_1__hO ⟨(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list ⟨this⟩), l_artificialIntelligenceInterfaceFactoryInterface⟩)
+    (Jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface ⟨(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list ⟨this⟩), l_artificialIntelligenceInterfaceFactoryInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

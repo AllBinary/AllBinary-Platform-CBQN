@@ -88,21 +88,21 @@ GuiLog__m_showDialog_1__pS ← {𝕊 ⟨this, p_msg⟩:
     {𝕤
       l_x ↩ 550
     }⍟(l_x > 550) @
-    (Jm_setLayout_1__hO ⟨(Jm_getContentPane_0 ⟨l_error⟩), (GridLayout__new_2 ⟨1, 1⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(Jm_getContentPane_0 ⟨l_error⟩), (GridLayout__new_2 ⟨1, 1⟩)⟩)
     "jR" ! 0 = jexc
     (l_size > 255) ◶ ⟨{𝕤
       {𝕤
         l_y ↩ 50
         (Jm_setSize_2__hII ⟨l_error, l_x, l_y⟩)
         "jR" ! 0 = jexc
-        (Jm_add_1__hO ⟨(Jm_getContentPane_0 ⟨l_error⟩), (JScrollPane__new_1 ⟨(JLabel__new_1 ⟨l_msg⟩)⟩)⟩)
+        (Jm_add_1__hO__xJScrollPane ⟨(Jm_getContentPane_0 ⟨l_error⟩), (JScrollPane__new_1 ⟨(JLabel__new_1 ⟨l_msg⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }⍟(l_size > 0) @
     }, {𝕤
       l_y ↩ 550
       (Jm_setSize_2__hII ⟨l_error, l_x, l_y⟩)
       "jR" ! 0 = jexc
-      (Jm_add_1__hO ⟨(Jm_getContentPane_0 ⟨l_error⟩), (JScrollPane__new_1 ⟨(JTextArea__new_1 ⟨l_msg⟩)⟩)⟩)
+      (Jm_add_1__hO__xJScrollPane ⟨(Jm_getContentPane_0 ⟨l_error⟩), (JScrollPane__new_1 ⟨(JTextArea__new_1 ⟨l_msg⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
     (Jm_show_0 ⟨l_error⟩)
@@ -110,7 +110,7 @@ GuiLog__m_showDialog_1__pS ← {𝕊 ⟨this, p_msg⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GuiLog__m_put_3__pSOS ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName⟩:
+GuiLog__m_put_3__pSOS__xString_Any_String ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName⟩:
   l_specialMessage ← 0
   l_anyType ← 0
   l_functionName ← 0
@@ -119,7 +119,7 @@ GuiLog__m_put_3__pSOS ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_function
   l_functionName ↩ p_functionName
   (Jm_put_4__hSOSN ⟨this, l_specialMessage, l_anyType, l_functionName, 0⟩)
 }
-GuiLog__m_put_4__pSOSO ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName, p_exception⟩:
+GuiLog__m_put_4__pSOSO__xString_Any_String_Exception ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName, p_exception⟩:
   l_specialMessage ← 0
   l_anyType ← 0
   l_functionName ← 0
@@ -132,7 +132,7 @@ GuiLog__m_put_4__pSOSO ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functio
     l_anyType ↩ p_anyType
     l_functionName ↩ p_functionName
     l_exception ↩ p_exception
-    l_data ↩ (Jm_get_4__hSSSO ⟨(GuiLog__uget_logFormatUtil ⟨this⟩), l_specialMessage, (Jr_classNameOf ⟨l_anyType⟩), l_functionName, l_exception⟩)
+    l_data ↩ (Jm_get_4__hSSSO__xString_String_String_Exception ⟨(GuiLog__uget_logFormatUtil ⟨this⟩), l_specialMessage, (Jr_classNameOf ⟨l_anyType⟩), l_functionName, l_exception⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -147,7 +147,7 @@ GuiLog__m_put_4__pSOSO ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functio
           jrval ↩ l_data
           "jR" ! 0
           "jB" ! 0
-            l_data ↩ (Jm_get_4__hSSSO ⟨(GuiLog__uget_logFormatUtil ⟨this⟩), l_specialMessage, (Jr_classNameOf ⟨l_anyType⟩), l_functionName, l_exception⟩)
+            l_data ↩ (Jm_get_4__hSSSO__xString_String_String_Exception ⟨(GuiLog__uget_logFormatUtil ⟨this⟩), l_specialMessage, (Jr_classNameOf ⟨l_anyType⟩), l_functionName, l_exception⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -173,7 +173,7 @@ GuiLog__m_put_3__pSSS ← {𝕊 ⟨this, p_specialMessage, p_className, p_functi
   l_functionName ↩ p_functionName
   (Jm_put_4__hSSSN ⟨this, l_specialMessage, l_className, l_functionName, 0⟩)
 }
-GuiLog__m_put_4__pSSSO ← {𝕊 ⟨this, p_specialMessage, p_className, p_functionName, p_exception⟩:
+GuiLog__m_put_4__pSSSO__xString_String_String_Exception ← {𝕊 ⟨this, p_specialMessage, p_className, p_functionName, p_exception⟩:
   l_specialMessage ← 0
   l_className ← 0
   l_functionName ← 0
@@ -186,7 +186,7 @@ GuiLog__m_put_4__pSSSO ← {𝕊 ⟨this, p_specialMessage, p_className, p_funct
     l_className ↩ p_className
     l_functionName ↩ p_functionName
     l_exception ↩ p_exception
-    l_data ↩ (Jm_get_4__hSSSO ⟨(GuiLog__uget_logFormatUtil ⟨this⟩), l_specialMessage, l_className, l_functionName, l_exception⟩)
+    l_data ↩ (Jm_get_4__hSSSO__xString_String_String_Exception ⟨(GuiLog__uget_logFormatUtil ⟨this⟩), l_specialMessage, l_className, l_functionName, l_exception⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -201,7 +201,7 @@ GuiLog__m_put_4__pSSSO ← {𝕊 ⟨this, p_specialMessage, p_className, p_funct
           jrval ↩ l_data
           "jR" ! 0
           "jB" ! 0
-            l_data ↩ (Jm_get_4__hSSSO ⟨(GuiLog__uget_logFormatUtil ⟨this⟩), l_specialMessage, l_className, l_functionName, l_exception⟩)
+            l_data ↩ (Jm_get_4__hSSSO__xString_String_String_Exception ⟨(GuiLog__uget_logFormatUtil ⟨this⟩), l_specialMessage, l_className, l_functionName, l_exception⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

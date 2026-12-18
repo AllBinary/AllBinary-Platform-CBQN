@@ -63,7 +63,7 @@ ImageRotationUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageRotationUtil__m_createRotatedImage_2__pOI ← {𝕊 ⟨this, p_originalImage, p_rotationInDegrees⟩:
+ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int ← {𝕊 ⟨this, p_originalImage, p_rotationInDegrees⟩:
   l_originalImage ← 0
   l_rotationInDegrees ← 0
   l_image ← 0
@@ -96,7 +96,7 @@ ImageRotationUtil__m_createRotatedImage_2__pOI ← {𝕊 ⟨this, p_originalImag
       l_htmlImage ↩ l_image
       l_canvasImage ↩ (Jm_getImage_0 ⟨l_htmlImage⟩)
       "jR" ! 0 = jexc
-      l_canvasSurface ↩ (Jm_getCanvasSurface_1__hO ⟨l_htmlImage, l_canvasImage⟩)
+      l_canvasSurface ↩ (Jm_getCanvasSurface_1__hO__xCanvasImage ⟨l_htmlImage, l_canvasImage⟩)
       "jR" ! 0 = jexc
       (Jm_translate_2__hUU ⟨l_canvasSurface, (Jidiv ⟨(Jm_width_0 ⟨l_originalPlayNImage⟩), 2⟩), (Jidiv ⟨(Jm_height_0 ⟨l_originalPlayNImage⟩), 2⟩)⟩)
       "jR" ! 0 = jexc

@@ -47,7 +47,7 @@ TopViewCharacterBehavior__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO ← {𝕊 ⟨this, p_layer, p_direction, p_x, p_y, p_geographicMapInterfaceArray, p_geographicMapCellPosition⟩:
+TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition ← {𝕊 ⟨this, p_layer, p_direction, p_x, p_y, p_geographicMapInterfaceArray, p_geographicMapCellPosition⟩:
   l_layer ← 0
   l_direction ← 0
   l_x ← 0
@@ -62,7 +62,7 @@ TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO ← {𝕊 ⟨this, p_layer, 
   l_geographicMapCellPosition ↩ p_geographicMapCellPosition
   0
 }
-TopViewCharacterBehavior__m_terrainMove_4__pOAII ← {𝕊 ⟨this, p_layer, p_geographicMapInterfaceArray, p_x, p_y⟩:
+TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int ← {𝕊 ⟨this, p_layer, p_geographicMapInterfaceArray, p_x, p_y⟩:
   l_layer ← 0
   l_geographicMapInterfaceArray ← 0
   l_x ← 0
@@ -73,13 +73,13 @@ TopViewCharacterBehavior__m_terrainMove_4__pOAII ← {𝕊 ⟨this, p_layer, p_g
   l_y ↩ p_y
   0
 }
-TopViewCharacterBehavior__m_hasSolidBlock_2__pAA ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray⟩:
+TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_size ← 0
   l_basicTopViewGeographicMapCellTypeFactory ← 0
   l_index ← 0
-  jfirst_N70375 ← 0
+  jfirst_N70390 ← 0
   jrval ← 0
   {𝕤
     l_geographicMapInterfaceArray ↩ p_geographicMapInterfaceArray
@@ -87,11 +87,11 @@ TopViewCharacterBehavior__m_hasSolidBlock_2__pAA ← {𝕊 ⟨this, p_geographic
     l_size ↩ (Jr_alen ⟨l_geographicMapInterfaceArray⟩)
     l_basicTopViewGeographicMapCellTypeFactory ↩ 0
     l_index ↩ 0
-    jfirst_N70375 ↩ 1
+    jfirst_N70390 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70375)) @
-    jfirst_N70375 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70390)) @
+    jfirst_N70390 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -105,8 +105,8 @@ TopViewCharacterBehavior__m_hasSolidBlock_2__pAA ← {𝕊 ⟨this, p_geographic
           }⍟(0 ≠ (Jm_isType_1__hO ⟨(Jgetf_BLOCK_CELL_TYPE ⟨l_basicTopViewGeographicMapCellTypeFactory⟩), (Jr_aget ⟨l_geographicMapCellTypeArray, l_index⟩)⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70375)) @
-            jfirst_N70375 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70390)) @
+            jfirst_N70390 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

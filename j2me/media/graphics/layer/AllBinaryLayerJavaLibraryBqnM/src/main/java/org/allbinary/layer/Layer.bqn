@@ -137,7 +137,7 @@ Layer__m_setVisible_1__pZ ← {𝕊 ⟨this, p_visible⟩:
 Layer__m_isVisible_0 ← {𝕊 ⟨this⟩:
   (Layer__uget_visible ⟨this⟩)
 }
-Layer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+Layer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_commonStrings ← 0
   l_canvasStrings ← 0
@@ -179,7 +179,7 @@ Layer__m_setLayerHeight_1__pI ← {𝕊 ⟨this, p_height⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Layer__m_toStringAppend_1__pO ← {𝕊 ⟨this, p_stringBuffer⟩:
+Layer__m_toStringAppend_1__pO__xStringMaker ← {𝕊 ⟨this, p_stringBuffer⟩:
   l_stringBuffer ← 0
   l_stringBuffer ↩ p_stringBuffer
   0

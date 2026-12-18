@@ -138,7 +138,7 @@ ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO ← {𝕊 ⟨p_image
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_bufferedImageCacheables⟩)⟩))) ◶ ⟨0, {𝕤
-          l_bufferedImageCacheable ↩ (Jm_remove_1__hO ⟨l_poolInterface, l_bufferedImageInfo⟩)
+          l_bufferedImageCacheable ↩ (Jm_remove_1__hO__xBufferedImageInfo ⟨l_poolInterface, l_bufferedImageInfo⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

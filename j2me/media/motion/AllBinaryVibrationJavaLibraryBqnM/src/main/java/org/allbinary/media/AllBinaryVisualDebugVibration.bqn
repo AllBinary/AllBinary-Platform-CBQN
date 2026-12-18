@@ -61,7 +61,7 @@ AllBinaryVisualDebugVibration__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -86,14 +86,14 @@ AllBinaryVisualDebugVibration__m_vibrate_3__pIII ← {𝕊 ⟨this, p_duration, 
   (Jsetf_delay ⟨(AllBinaryVisualDebugVibration__uget_timeDelayHelper ⟨this⟩), l_duration⟩)
   0
 }
-AllBinaryVisualDebugVibration__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
     {𝕤
       (Jsetf_delay ⟨(AllBinaryVisualDebugVibration__uget_timeDelayHelper ⟨this⟩), (Integer__sget_MAX_VALUE ⟨⟩)⟩)
-      (Jm_process_1__hO ⟨(AllBinaryVisualDebugVibration__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+      (Jm_process_1__hO__xGraphics ⟨(AllBinaryVisualDebugVibration__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
       "jR" ! 0 = jexc
       (Jm_drawString_4__hSIII ⟨l_graphics, (AllBinaryVisualDebugVibration__uget_VIBRATING ⟨this⟩), (Ji ⟨(-´ ⟨(Jm_getLastHalfWidth_0 ⟨(AllBinaryVisualDebugVibration__uget_displayInfoSingleton ⟨this⟩)⟩), (Jishr ⟨(AllBinaryVisualDebugVibration__uget_width ⟨this⟩), 1⟩)⟩)⟩), 0, (AllBinaryVisualDebugVibration__uget_anchor ⟨this⟩)⟩)
       "jR" ! 0 = jexc

@@ -56,7 +56,7 @@ CommandCurrentSelectionForm__init_6 ← {𝕊 ⟨this, p_title, p_items, p_borde
     (CommandCurrentSelectionForm__initFields ⟨this⟩)
     (Jm_initAnimations_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_addAll_1__hA ⟨this, l_items⟩)
+    (Jm_addAll_1__hA__xABCustomItemA ⟨this, l_items⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -72,14 +72,14 @@ CommandCurrentSelectionForm__new_6 ← {𝕊 ⟨p_title, p_items, p_border, p_mo
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandCurrentSelectionForm__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
     (Jm_updateAll_2__hOU ⟨this, l_graphics, (Jm_getAllitems_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (ScrollCurrentSelectionForm__m_updateMeasurement_1__hO ⟨this, l_graphics⟩)
+    (ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -87,15 +87,15 @@ CommandCurrentSelectionForm__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_grap
 CommandCurrentSelectionForm__m_initAnimations_0 ← {𝕊 ⟨this⟩:
   l_nullAnimation ← 0
   l_index ← 0
-  jfirst_N75324 ← 0
-  jfirst_N75438 ← 0
+  jfirst_N75437 ← 0
+  jfirst_N75551 ← 0
   jrval ← 0
   {𝕤
     l_nullAnimation ↩ (Jm_getInstance_1__hI ⟨(NullAnimationFactory__s_getFactoryInstance_0 ⟨⟩), 0⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Jr_alen ⟨(CommandCurrentSelectionForm__uget_selectedAnimationArray ⟨this⟩)⟩)
-    jfirst_N75324 ↩ 1
-    jfirst_N75324 ↩ 0
+    jfirst_N75437 ↩ 1
+    jfirst_N75437 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -103,15 +103,15 @@ CommandCurrentSelectionForm__m_initAnimations_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N75324 ↩ 0
+            jfirst_N75437 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
     l_index ↩ (Jr_alen ⟨(CommandCurrentSelectionForm__uget_unSelectedAnimationArray ⟨this⟩)⟩)
-    jfirst_N75438 ↩ 1
-    jfirst_N75438 ↩ 0
+    jfirst_N75551 ↩ 1
+    jfirst_N75551 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -119,7 +119,7 @@ CommandCurrentSelectionForm__m_initAnimations_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N75438 ↩ 0
+            jfirst_N75551 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -128,16 +128,16 @@ CommandCurrentSelectionForm__m_initAnimations_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandCurrentSelectionForm__m_addAll_1__pA ← {𝕊 ⟨this, p_items⟩:
+CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA ← {𝕊 ⟨this, p_items⟩:
   l_items ← 0
   l_index ← 0
-  jfirst_N75577 ← 0
+  jfirst_N75690 ← 0
   jrval ← 0
   {𝕤
     l_items ↩ p_items
     l_index ↩ (Jr_alen ⟨l_items⟩)
-    jfirst_N75577 ↩ 1
-    jfirst_N75577 ↩ 0
+    jfirst_N75690 ↩ 1
+    jfirst_N75690 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -145,7 +145,7 @@ CommandCurrentSelectionForm__m_addAll_1__pA ← {𝕊 ⟨this, p_items⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N75577 ↩ 0
+            jfirst_N75690 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -154,7 +154,7 @@ CommandCurrentSelectionForm__m_addAll_1__pA ← {𝕊 ⟨this, p_items⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandCurrentSelectionForm__m_addAt_2__pIO ← {𝕊 ⟨this, p_index, p_item⟩:
+CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem ← {𝕊 ⟨this, p_index, p_item⟩:
   l_index ← 0
   l_item ← 0
   l_basicColorFactory ← 0
@@ -200,22 +200,22 @@ CommandCurrentSelectionForm__m_addAt_2__pIO ← {𝕊 ⟨this, p_index, p_item�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandCurrentSelectionForm__m_updateAll_2__pOA ← {𝕊 ⟨this, p_graphics, p_items⟩:
+CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA ← {𝕊 ⟨this, p_graphics, p_items⟩:
   l_graphics ← 0
   l_items ← 0
   l_index ← 0
-  jfirst_N76762 ← 0
+  jfirst_N76875 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
     l_items ↩ p_items
     l_index ↩ (Jr_alen ⟨l_items⟩)
-    jfirst_N76762 ↩ 1
-    jfirst_N76762 ↩ 0
+    jfirst_N76875 ↩ 1
+    jfirst_N76875 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_preMeasurement_1__hO ⟨(Jr_aget ⟨l_items, l_index⟩), l_graphics⟩)
+          (Jm_preMeasurement_1__hO__xGraphics ⟨(Jr_aget ⟨l_items, l_index⟩), l_graphics⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -223,7 +223,7 @@ CommandCurrentSelectionForm__m_updateAll_2__pOA ← {𝕊 ⟨this, p_graphics, p
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N76762 ↩ 0
+            jfirst_N76875 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -232,7 +232,7 @@ CommandCurrentSelectionForm__m_updateAll_2__pOA ← {𝕊 ⟨this, p_graphics, p
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandCurrentSelectionForm__m_updateAt_2__pIO ← {𝕊 ⟨this, p_index, p_item⟩:
+CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem ← {𝕊 ⟨this, p_index, p_item⟩:
   l_index ← 0
   l_item ← 0
   l_basicColorFactory ← 0
@@ -272,7 +272,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO ← {𝕊 ⟨this, p_index, p_ite
       "jR" ! 0 = jexc
       (Jm_setOffsetY_1__hI ⟨l_rectangleAdjustedAnimation, l_offset⟩)
       "jR" ! 0 = jexc
-      (Jm_setBasicColorP_1__hO ⟨l_rectangleAdjustedAnimation, l_selectedButtonColor⟩)
+      (Jm_setBasicColorP_1__hO__xBasicColor ⟨l_rectangleAdjustedAnimation, l_selectedButtonColor⟩)
       "jR" ! 0 = jexc
     }, {𝕤
       l_rectangleAdjustedAnimation ↩ (Jr_aget ⟨(CommandCurrentSelectionForm__uget_selectedAnimationArray ⟨this⟩), l_index⟩)
@@ -285,7 +285,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO ← {𝕊 ⟨this, p_index, p_ite
       "jR" ! 0 = jexc
       (Jm_setOffsetY_1__hI ⟨l_rectangleAdjustedAnimation, l_offset⟩)
       "jR" ! 0 = jexc
-      (Jm_setBasicColorP_1__hO ⟨l_rectangleAdjustedAnimation, l_selectedButtonColor⟩)
+      (Jm_setBasicColorP_1__hO__xBasicColor ⟨l_rectangleAdjustedAnimation, l_selectedButtonColor⟩)
       "jR" ! 0 = jexc
     }⟩ @
     l_adjustedBorder ↩ 4
@@ -300,7 +300,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO ← {𝕊 ⟨this, p_index, p_ite
       "jR" ! 0 = jexc
       (Jm_setOffsetY_1__hI ⟨l_rectangleAdjustedAnimation, l_offset⟩)
       "jR" ! 0 = jexc
-      (Jm_setBasicColorP_1__hO ⟨l_rectangleAdjustedAnimation, l_buttonColor⟩)
+      (Jm_setBasicColorP_1__hO__xBasicColor ⟨l_rectangleAdjustedAnimation, l_buttonColor⟩)
       "jR" ! 0 = jexc
     }, {𝕤
       l_rectangleAdjustedAnimation ↩ (Jr_aget ⟨(CommandCurrentSelectionForm__uget_unSelectedAnimationArray ⟨this⟩), l_index⟩)
@@ -313,7 +313,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO ← {𝕊 ⟨this, p_index, p_ite
       "jR" ! 0 = jexc
       (Jm_setOffsetY_1__hI ⟨l_rectangleAdjustedAnimation, l_offset⟩)
       "jR" ! 0 = jexc
-      (Jm_setBasicColorP_1__hO ⟨l_rectangleAdjustedAnimation, l_buttonColor⟩)
+      (Jm_setBasicColorP_1__hO__xBasicColor ⟨l_rectangleAdjustedAnimation, l_buttonColor⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
@@ -331,15 +331,15 @@ CommandCurrentSelectionForm__m_getSelectedCommand_0 ← {𝕊 ⟨this⟩:
     (Jm_getCommand_0 ⟨l_commandTextItem⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandCurrentSelectionForm__m_append_1__pO ← {𝕊 ⟨this, p_item⟩:
+CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem ← {𝕊 ⟨this, p_item⟩:
   l_item ← 0
   l_result ← 0
   jrval ← 0
   {𝕤
     l_item ↩ p_item
-    l_result ↩ (ScrollCurrentSelectionForm__m_append_1__hO ⟨this, l_item⟩)
+    l_result ↩ (ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem ⟨this, l_item⟩)
     "jR" ! 0 = jexc
-    (Jm_addAt_2__hIO ⟨this, l_result, l_item⟩)
+    (Jm_addAt_2__hIO__xint_ABCustomItem ⟨this, l_result, l_item⟩)
     "jR" ! 0 = jexc
     l_result
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -364,43 +364,43 @@ CommandCurrentSelectionForm__m_deleteAll_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandCurrentSelectionForm__m_insert_2__pIO ← {𝕊 ⟨this, p_itemNum, p_item⟩:
+CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem ← {𝕊 ⟨this, p_itemNum, p_item⟩:
   l_itemNum ← 0
   l_item ← 0
   jrval ← 0
   {𝕤
     l_itemNum ↩ p_itemNum
     l_item ↩ p_item
-    (ScrollCurrentSelectionForm__m_insert_2__hIO ⟨this, l_itemNum, l_item⟩)
+    (ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem ⟨this, l_itemNum, l_item⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandCurrentSelectionForm__m_set_2__pIO ← {𝕊 ⟨this, p_itemNum, p_item⟩:
+CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem ← {𝕊 ⟨this, p_itemNum, p_item⟩:
   l_itemNum ← 0
   l_item ← 0
   jrval ← 0
   {𝕤
     l_itemNum ↩ p_itemNum
     l_item ↩ p_item
-    (ScrollCurrentSelectionForm__m_set_2__hIO ⟨this, l_itemNum, l_item⟩)
+    (ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem ⟨this, l_itemNum, l_item⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandCurrentSelectionForm__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+CommandCurrentSelectionForm__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(CommandCurrentSelectionForm__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(CommandCurrentSelectionForm__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (ScrollCurrentSelectionForm__m_paint_1__hO ⟨this, l_graphics⟩)
+    (ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandCurrentSelectionForm__m_paintItem_5__pOIOII ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_x, p_y⟩:
+CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_x, p_y⟩:
   l_graphics ← 0
   l_index ← 0
   l_item ← 0
@@ -413,12 +413,12 @@ CommandCurrentSelectionForm__m_paintItem_5__pOIOII ← {𝕊 ⟨this, p_graphics
     l_item ↩ p_item
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_paintXY_3__hOII ⟨(Jr_aget ⟨(CommandCurrentSelectionForm__uget_selectedAnimationArray ⟨this⟩), l_index⟩), l_graphics, l_x, l_y⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(Jr_aget ⟨(CommandCurrentSelectionForm__uget_selectedAnimationArray ⟨this⟩), l_index⟩), l_graphics, l_x, l_y⟩)
     "jR" ! 0 = jexc
-    (ScrollCurrentSelectionForm__m_paintItem_5__hOIOII ⟨this, l_graphics, l_index, l_item, l_x, l_y⟩)
+    (ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int ⟨this, l_graphics, l_index, l_item, l_x, l_y⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_x, p_y⟩:
+CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_x, p_y⟩:
   l_graphics ← 0
   l_index ← 0
   l_item ← 0
@@ -431,9 +431,9 @@ CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII ← {𝕊 ⟨this, 
     l_item ↩ p_item
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_paintXY_3__hOII ⟨(Jr_aget ⟨(CommandCurrentSelectionForm__uget_unSelectedAnimationArray ⟨this⟩), l_index⟩), l_graphics, l_x, l_y⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(Jr_aget ⟨(CommandCurrentSelectionForm__uget_unSelectedAnimationArray ⟨this⟩), l_index⟩), l_graphics, l_x, l_y⟩)
     "jR" ! 0 = jexc
-    (ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII ⟨this, l_graphics, l_index, l_item, l_x, l_y⟩)
+    (ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int ⟨this, l_graphics, l_index, l_item, l_x, l_y⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 

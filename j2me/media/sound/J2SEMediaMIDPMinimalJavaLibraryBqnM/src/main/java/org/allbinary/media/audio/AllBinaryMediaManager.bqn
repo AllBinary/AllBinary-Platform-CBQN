@@ -131,7 +131,7 @@ AllBinaryMediaManager__s_createPlayer_1__pS ← {𝕊 ⟨p_resource⟩:
   {𝕤
     (AllBinaryMediaManager__clinit ⟨⟩)
     l_resource ↩ p_resource
-    (0 ≠ (Jm_startsWith_1__hS ⟨l_resource, (Manager__sget_TONE_DEVICE_LOCATOR ⟨⟩)⟩)) ◶ ⟨{𝕤
+    (((l_resource ≠ 0) ◶ ⟨0, {𝕤 ⋄ ((Manager__sget_TONE_DEVICE_LOCATOR ⟨⟩) ≠ 0)}⟩ @) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_startsWith_1__hS ⟨l_resource, (Manager__sget_TONE_DEVICE_LOCATOR ⟨⟩)⟩))}⟩ @) ◶ ⟨{𝕤
       (0 ≠ (Jm_isFeature_1__hU ⟨(Features__s_getInstance_0 ⟨⟩), (Jgetf_SOUND ⟨(GameFeatureFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) ◶ ⟨{𝕤
         (NoPlayer__sget_NO_PLAYER ⟨⟩)
       }, {𝕤
@@ -167,7 +167,7 @@ AllBinaryMediaManager__s_createPlayer_1__pS ← {𝕊 ⟨p_resource⟩:
         }⟩ @
       }⟩ @
     }, {𝕤
-      (AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS ⟨(ByteArrayInputStream__new_1 ⟨(Jgetf_NULL_BYTE_ARRAY ⟨(NullUtil__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_getName_0 ⟨(Jgetf_MIME_AUDIO_TONE ⟨(AudioContentTypeDataFactory__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+      (AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String ⟨(ByteArrayInputStream__new_1 ⟨(Jgetf_NULL_BYTE_ARRAY ⟨(NullUtil__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_getName_0 ⟨(Jgetf_MIME_AUDIO_TONE ⟨(AudioContentTypeDataFactory__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }

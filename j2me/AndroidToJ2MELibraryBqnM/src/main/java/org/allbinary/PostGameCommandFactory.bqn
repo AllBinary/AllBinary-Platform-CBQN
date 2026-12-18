@@ -62,7 +62,7 @@ PostGameCommandFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (PostGameCommandFactory__clinit ⟨⟩)
   (PostGameCommandFactory__sget_instance ⟨⟩)
 }
-PostGameCommandFactory__m_addCommands_1__pO ← {𝕊 ⟨this, p_canvas⟩:
+PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas ← {𝕊 ⟨this, p_canvas⟩:
   l_canvas ← 0
   l_operatingSystemInterface ← 0
   l_gameCommandsFactory ← 0
@@ -77,7 +77,7 @@ PostGameCommandFactory__m_addCommands_1__pO ← {𝕊 ⟨this, p_canvas⟩:
       (Jm_addCommand_1__hU ⟨l_canvas, (Jgetf_TOGGLE_KEYBOARD ⟨l_gameCommandsFactory⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jnot ⟨(Jm_isOverScan_0 ⟨l_operatingSystemInterface⟩)⟩)) @
-    (Jm_addCommands_1__hO ⟨(MultiPlayerGameFeatureFactory__s_getInstance_0 ⟨⟩), l_canvas⟩)
+    (Jm_addCommands_1__hO__xMyCanvas ⟨(MultiPlayerGameFeatureFactory__s_getInstance_0 ⟨⟩), l_canvas⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

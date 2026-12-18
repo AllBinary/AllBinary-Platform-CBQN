@@ -62,7 +62,7 @@ ActivityFractureUtilAPI30__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ActivityFractureUtilAPI30__clinit ⟨⟩)
   (ActivityFractureUtilAPI30__sget_instance30 ⟨⟩)
 }
-ActivityFractureUtilAPI30__m_setFullScreen_1__pO ← {𝕊 ⟨this, p_activity⟩:
+ActivityFractureUtilAPI30__m_setFullScreen_1__pO__xActivity ← {𝕊 ⟨this, p_activity⟩:
   l_activity ← 0
   l_window ← 0
   l_windowInsetsController ← 0

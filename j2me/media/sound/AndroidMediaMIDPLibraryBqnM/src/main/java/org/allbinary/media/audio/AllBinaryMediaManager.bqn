@@ -98,7 +98,7 @@ AllBinaryMediaManager__s_init_1__pO ← {𝕊 ⟨p_soundsFactoryInterface⟩:
     "jR" ! 0 = jexc
     (Jm_putF_3__hSSS ⟨l_logUtil, (Jgetf_START ⟨l_commonString⟩), (AllBinaryMediaManager__sget_THIS ⟨⟩), (Jgetf_INIT ⟨l_commonString⟩)⟩)
     "jR" ! 0 = jexc
-    (AllBinaryMediaManager__s_shutdown_1__hO ⟨l_soundsFactoryInterface⟩)
+    (AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface ⟨l_soundsFactoryInterface⟩)
     "jR" ! 0 = jexc
     (Jm_addNormalPortion_2__hIS ⟨(ProgressCanvasFactory__s_getInstance_0 ⟨⟩), 50, (Jr_str ⟨(Jr_lit ⟨"jls_3621519a98122eba"⟩)⟩)⟩)
     "jR" ! 0 = jexc

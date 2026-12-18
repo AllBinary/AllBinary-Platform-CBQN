@@ -47,7 +47,7 @@ ImageArrayRotationAnimationCacheableInterfaceFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_key⟩:
+ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO__xAny ← {𝕊 ⟨this, p_key⟩:
   l_key ← 0
   l_key ↩ p_key
   (ImageArrayRotationAnimationCacheable__new_2 ⟨l_key, (AnimationBehavior__s_getInstance_0 ⟨⟩)⟩)

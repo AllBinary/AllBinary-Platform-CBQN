@@ -47,12 +47,12 @@ ThirdPartyInApplicationPurchase__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ThirdPartyInApplicationPurchase__m_isPurchased_1__pO ← {𝕊 ⟨this, p_lockableFeature⟩:
+ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature ← {𝕊 ⟨this, p_lockableFeature⟩:
   l_lockableFeature ← 0
   l_lockableFeature ↩ p_lockableFeature
   0
 }
-ThirdPartyInApplicationPurchase__m_onCreate_2__pOO ← {𝕊 ⟨this, p_anyType, p_stateObject⟩:
+ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any ← {𝕊 ⟨this, p_anyType, p_stateObject⟩:
   l_anyType ← 0
   l_stateObject ← 0
   l_anyType ↩ p_anyType
@@ -65,7 +65,7 @@ ThirdPartyInApplicationPurchase__m_onDestroy_0 ← {𝕊 ⟨this⟩:
 ThirdPartyInApplicationPurchase__m_onStart_0 ← {𝕊 ⟨this⟩:
   0
 }
-ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO ← {𝕊 ⟨this, p_requestCode, p_resultCode, p_dataObject⟩:
+ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any ← {𝕊 ⟨this, p_requestCode, p_resultCode, p_dataObject⟩:
   l_requestCode ← 0
   l_resultCode ← 0
   l_dataObject ← 0
@@ -74,7 +74,7 @@ ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO ← {𝕊 ⟨this, p
   l_dataObject ↩ p_dataObject
   0
 }
-ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
   0
@@ -82,7 +82,7 @@ ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO ← {𝕊 ⟨this, 
 ThirdPartyInApplicationPurchase__m_onStop_0 ← {𝕊 ⟨this⟩:
   0
 }
-ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO ← {𝕊 ⟨this, p_lockableFeature⟩:
+ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature ← {𝕊 ⟨this, p_lockableFeature⟩:
   l_lockableFeature ← 0
   l_lockableFeature ↩ p_lockableFeature
   0
@@ -90,7 +90,7 @@ ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO ← {𝕊 ⟨this, p_lo
 ThirdPartyInApplicationPurchase__m_requestReceipts_0 ← {𝕊 ⟨this⟩:
   0
 }
-ThirdPartyInApplicationPurchase__m_add_1__pO ← {𝕊 ⟨this, p_lockableFeature⟩:
+ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature ← {𝕊 ⟨this, p_lockableFeature⟩:
   l_lockableFeature ← 0
   l_lockableFeature ↩ p_lockableFeature
   0

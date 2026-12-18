@@ -144,12 +144,12 @@ AbSqlTableUtil__m_getOutputStream_2__pSS ← {𝕊 ⟨this, p_backupPath, p_tabl
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_backupFile ↩ (AbFile__s_createAbFile_1__hO ⟨l_backupFilePath⟩)
+          l_backupFile ↩ (AbFile__s_createAbFile_1__hO__xAbPath ⟨l_backupFilePath⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_backupFile_3__hOSS ⟨this, l_backupFilePath, l_backupPath, l_tableName⟩)
+            (Jm_backupFile_3__hOSS__xAbPath_String_String ⟨this, l_backupFilePath, l_backupPath, l_tableName⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -187,7 +187,7 @@ AbSqlTableUtil__m_getOutputStream_2__pSS ← {𝕊 ⟨this, p_backupPath, p_tabl
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbSqlTableUtil__m_backupFile_3__pOSS ← {𝕊 ⟨this, p_path, p_backupPath, p_tableName⟩:
+AbSqlTableUtil__m_backupFile_3__pOSS__xAbPath_String_String ← {𝕊 ⟨this, p_path, p_backupPath, p_tableName⟩:
   l_path ← 0
   l_backupPath ← 0
   l_tableName ← 0
@@ -263,7 +263,7 @@ AbSqlTableUtil__m_backupFile_3__pOSS ← {𝕊 ⟨this, p_path, p_backupPath, p_
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-          (Directory__s_create_1__hO ⟨l_backupAbPath⟩)
+          (Directory__s_create_1__hO__xAbPath ⟨l_backupAbPath⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -275,7 +275,7 @@ AbSqlTableUtil__m_backupFile_3__pOSS ← {𝕊 ⟨this, p_path, p_backupPath, p_
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_copy_2__hOO ⟨(FileUtil__s_getInstance_0 ⟨⟩), l_path, l_backupAbPath⟩)
+          (Jm_copy_2__hOO__xAbPath_AbPath ⟨(FileUtil__s_getInstance_0 ⟨⟩), l_path, l_backupAbPath⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -350,7 +350,7 @@ AbSqlTableUtil__m_convertNewLines_1__pS ← {𝕊 ⟨this, p_value⟩:
     (Jm_toString_0 ⟨l_stringBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbSqlTableUtil__m_backupTable_1__pO ← {𝕊 ⟨this, p_abSqlTable⟩:
+AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable ← {𝕊 ⟨this, p_abSqlTable⟩:
   l_abSqlTable ← 0
   l_tableName ← 0
   l_count ← 0
@@ -385,7 +385,7 @@ AbSqlTableUtil__m_backupTable_1__pO ← {𝕊 ⟨this, p_abSqlTable⟩:
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-          }⍟(0 ≠ (Jnot ⟨(Directory__s_create_1__hO ⟨(AbPath__new_1 ⟨l_path⟩)⟩)⟩)) @
+          }⍟(0 ≠ (Jnot ⟨(Directory__s_create_1__hO__xAbPath ⟨(AbPath__new_1 ⟨l_path⟩)⟩)⟩)) @
           l_rset ↩ (Jm_executeSQLStatement_1__hS ⟨l_abSqlTable, l_sqlStatement⟩)
           {𝕤
             "jB" ! 0
@@ -482,7 +482,7 @@ AbSqlTableUtil__m_backupTable_1__pO ← {𝕊 ⟨this, p_abSqlTable⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_outputStream⟩)
+          (Jm_close_1__hO__xOutputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_outputStream⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -510,7 +510,7 @@ AbSqlTableUtil__m_backupTable_1__pO ← {𝕊 ⟨this, p_abSqlTable⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbSqlTableUtil__m_restoreTable_2__pOO ← {𝕊 ⟨this, p_abSqlTable, p_portion⟩:
+AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion ← {𝕊 ⟨this, p_abSqlTable, p_portion⟩:
   l_abSqlTable ← 0
   l_portion ← 0
   l_tableName ← 0
@@ -547,7 +547,7 @@ AbSqlTableUtil__m_restoreTable_2__pOO ← {𝕊 ⟨this, p_abSqlTable, p_portion
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
               }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-            }⍟(0 ≠ (Directory__s_create_1__hO ⟨(AbPath__new_1 ⟨l_path⟩)⟩)) @
+            }⍟(0 ≠ (Directory__s_create_1__hO__xAbPath ⟨(AbPath__new_1 ⟨l_path⟩)⟩)) @
           }⍟(l_current = 0) @
           l_backupFile ↩ (AbFile__s_createAbFile_2__hSS ⟨l_path, (Jr_concat ⟨l_tableName, (AbSqlTableUtil__uget_EXTENSION ⟨this⟩)⟩)⟩)
           {𝕤

@@ -66,7 +66,7 @@ AllBinaryEventObject__new_1 ← {𝕊 ⟨p_anyType⟩:
 AllBinaryEventObject__m_getSource_0 ← {𝕊 ⟨this⟩:
   (AllBinaryEventObject__uget_source ⟨this⟩)
 }
-AllBinaryEventObject__m_setSource_1__pO ← {𝕊 ⟨this, p_source⟩:
+AllBinaryEventObject__m_setSource_1__pO__xAny ← {𝕊 ⟨this, p_source⟩:
   l_source ← 0
   l_source ↩ p_source
   (AllBinaryEventObject__uset_source ⟨this, l_source⟩)

@@ -169,7 +169,7 @@ StaticPagesRequestHelper__m_generateStaticPages_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_success ↩ (Jm_generateAll_1__hS ⟨(ProductListingFactory__s_getInstance_1__hO ⟨l_searchRequest⟩), (StaticPagesRequestHelper__uget_storeName ⟨this⟩)⟩)
+          l_success ↩ (Jm_generateAll_1__hS ⟨(ProductListingFactory__s_getInstance_1__hO__xSearchRequest ⟨l_searchRequest⟩), (StaticPagesRequestHelper__uget_storeName ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -227,7 +227,7 @@ StaticPagesRequestHelper__m_makePublic_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_copy_2__hOO ⟨(FileUtil__s_getInstance_0 ⟨⟩), l_fromAbPath, l_toAbPath⟩)
+          (Jm_copy_2__hOO__xAbPath_AbPath ⟨(FileUtil__s_getInstance_0 ⟨⟩), l_fromAbPath, l_toAbPath⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

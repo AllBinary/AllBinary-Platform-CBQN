@@ -68,30 +68,30 @@ LayerInterfaceFactoryImageItem__new_7 ← {𝕊 ⟨p_label, p_img, p_layout, p_a
 LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0 ← {𝕊 ⟨this⟩:
   (LayerInterfaceFactoryImageItem__uget_layerInterfaceFactoryInterface ⟨this⟩)
 }
-LayerInterfaceFactoryImageItem__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
   l_index ← 0
-  jfirst_N75991 ← 0
+  jfirst_N76026 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
     l_x ↩ p_x
     l_y ↩ p_y
-    (ABCustomImageItem__m_paintXY_3__hOII ⟨this, l_graphics, l_x, l_y⟩)
+    (ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int ⟨this, l_graphics, l_x, l_y⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Jr_alen ⟨(LayerInterfaceFactoryImageItem__uget_animationArray ⟨this⟩)⟩)
-    jfirst_N75991 ↩ 1
-    jfirst_N75991 ↩ 0
+    jfirst_N76026 ↩ 1
+    jfirst_N76026 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_paintXY_3__hOII ⟨(Jr_aget ⟨(LayerInterfaceFactoryImageItem__uget_animationArray ⟨this⟩), l_index⟩), l_graphics, l_x, l_y⟩)
+          (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(Jr_aget ⟨(LayerInterfaceFactoryImageItem__uget_animationArray ⟨this⟩), l_index⟩), l_graphics, l_x, l_y⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N75991 ↩ 0
+            jfirst_N76026 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

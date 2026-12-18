@@ -77,7 +77,7 @@ UserEmailEventHandlerSingletons__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserEmailEventHandlerSingletons__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation, p_userEmailEventNameData, p_userInterface⟩:
+UserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface ← {𝕊 ⟨this, p_abeClientInformation, p_userEmailEventNameData, p_userInterface⟩:
   l_abeClientInformation ← 0
   l_userEmailEventNameData ← 0
   l_userInterface ← 0
@@ -93,7 +93,7 @@ UserEmailEventHandlerSingletons__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_abeC
       (Jm_putF_3__hSOS ⟨(UserEmailEventHandlerSingletons__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(UserEmailEventHandlerSingletons__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_GET_INSTANCE ⟨(UserEmailEventHandlerSingletons__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_EMAILLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    l_userEmailEventHandler ↩ (Jm_get_1__hO ⟨(UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap ⟨this⟩), l_userEmailEventNameData⟩)
+    l_userEmailEventHandler ↩ (Jm_get_1__hO__xUserEmailEventNameData ⟨(UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap ⟨this⟩), l_userEmailEventNameData⟩)
     "jR" ! 0 = jexc
     (l_userEmailEventHandler = 0) ◶ ⟨{𝕤
       {𝕤
@@ -108,13 +108,13 @@ UserEmailEventHandlerSingletons__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_abeC
       }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_EMAILLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
       l_newUserEmailEventHandler ↩ (UserEmailEventHandler__new_0 ⟨⟩)
       "jR" ! 0 = jexc
-      l_vector ↩ (EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO ⟨l_abeClientInformation, l_userEmailEventNameData, l_userInterface⟩)
+      l_vector ↩ (EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface ⟨l_abeClientInformation, l_userEmailEventNameData, l_userInterface⟩)
       "jR" ! 0 = jexc
-      (Jm_addListener_1__hO ⟨l_newUserEmailEventHandler, l_vector⟩)
+      (Jm_addListener_1__hO__xBasicArrayList ⟨l_newUserEmailEventHandler, l_vector⟩)
       "jR" ! 0 = jexc
-      (Jm_addListener_1__hO ⟨l_newUserEmailEventHandler, (LogUserEmailEventListenerModule__new_0 ⟨⟩)⟩)
+      (Jm_addListener_1__hO__xLogUserEmailEventListenerModule ⟨l_newUserEmailEventHandler, (LogUserEmailEventListenerModule__new_0 ⟨⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_put_2__hOO ⟨(UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap ⟨this⟩), l_userEmailEventNameData, l_newUserEmailEventHandler⟩)
+      (Jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler ⟨(UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap ⟨this⟩), l_userEmailEventNameData, l_newUserEmailEventHandler⟩)
       "jR" ! 0 = jexc
       l_newUserEmailEventHandler
     }⟩ @

@@ -62,7 +62,7 @@ AnalogInputBuilder__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AnalogInputBuilder__clinit ⟨⟩)
   (AnalogInputBuilder__sget_instance ⟨⟩)
 }
-AnalogInputBuilder__m_disable_2__pAO ← {𝕊 ⟨this, p_inputProcessorArray, p_collidableDestroyableDamageableLayer⟩:
+AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer ← {𝕊 ⟨this, p_inputProcessorArray, p_collidableDestroyableDamageableLayer⟩:
   l_inputProcessorArray ← 0
   l_collidableDestroyableDamageableLayer ← 0
   jrval ← 0
@@ -84,7 +84,7 @@ AnalogInputBuilder__m_disable_2__pAO ← {𝕊 ⟨this, p_inputProcessorArray, p
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnalogInputBuilder__m_enable_2__pAO ← {𝕊 ⟨this, p_inputProcessorArray, p_collidableDestroyableDamageableLayer⟩:
+AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer ← {𝕊 ⟨this, p_inputProcessorArray, p_collidableDestroyableDamageableLayer⟩:
   l_inputProcessorArray ← 0
   l_collidableDestroyableDamageableLayer ← 0
   jrval ← 0

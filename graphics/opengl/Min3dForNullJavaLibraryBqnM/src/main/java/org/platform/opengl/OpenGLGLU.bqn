@@ -48,7 +48,7 @@ OpenGLGLU__s_getInstance_0 ← {𝕊 ⟨⟩:
   (OpenGLGLU__clinit ⟨⟩)
   (OpenGLGLU__sget_instance ⟨⟩)
 }
-OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD ← {𝕊 ⟨this, p_gl, p_eyeX, p_eyeY, p_eyeZ, p_centerX, p_centerY, p_centerZ, p_upX, p_upY, p_upZ⟩:
+OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float ← {𝕊 ⟨this, p_gl, p_eyeX, p_eyeY, p_eyeZ, p_centerX, p_centerY, p_centerZ, p_upX, p_upY, p_upZ⟩:
   l_gl ← 0
   l_eyeX ← 0
   l_eyeY ← 0
@@ -76,7 +76,7 @@ OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD ← {𝕊 ⟨this, p_gl, p_eyeX, p_eyeY, 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI ← {𝕊 ⟨this, p_gl, p_objX, p_objY, p_objZ, p_model, p_modelOffset, p_project, p_projectOffset, p_view, p_viewOffset, p_win, p_winOffset⟩:
+OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int ← {𝕊 ⟨this, p_gl, p_objX, p_objY, p_objZ, p_model, p_modelOffset, p_project, p_projectOffset, p_view, p_viewOffset, p_win, p_winOffset⟩:
   l_gl ← 0
   l_objX ← 0
   l_objY ← 0
@@ -108,7 +108,7 @@ OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI ← {𝕊 ⟨this, p_gl, p_objX, p_obj
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI ← {𝕊 ⟨this, p_gl, p_winX, p_winY, p_winZ, p_model, p_modelOffset, p_project, p_projectOffset, p_view, p_viewOffset, p_obj, p_objOffset⟩:
+OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int ← {𝕊 ⟨this, p_gl, p_winX, p_winY, p_winZ, p_model, p_modelOffset, p_project, p_projectOffset, p_view, p_viewOffset, p_obj, p_objOffset⟩:
   l_gl ← 0
   l_winX ← 0
   l_winY ← 0
@@ -140,7 +140,7 @@ OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI ← {𝕊 ⟨this, p_gl, p_winX, p_w
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLGLU__m_glFrustumf_7__pODDDDDD ← {𝕊 ⟨this, p_gl, p_lt, p_rt, p_btm, p_top, p_zNear, p_zFar⟩:
+OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float ← {𝕊 ⟨this, p_gl, p_lt, p_rt, p_btm, p_top, p_zNear, p_zFar⟩:
   l_gl ← 0
   l_lt ← 0
   l_rt ← 0

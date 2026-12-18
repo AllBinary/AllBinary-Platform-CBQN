@@ -41,7 +41,7 @@ KeyPressesAI__init_3 ← {𝕊 ⟨this, p_hashtable, p_ownerLayerInterface, p_ga
   l_objectArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71134 ← 0
+  jfirst_N71192 ← 0
   jrval ← 0
   {𝕤
     l_hashtable ↩ p_hashtable
@@ -52,26 +52,26 @@ KeyPressesAI__init_3 ← {𝕊 ⟨this, p_hashtable, p_ownerLayerInterface, p_ga
     (KeyPressesAI__initFields ⟨this⟩)
     (KeyPressesAI__uset_keys ⟨this, (Jr_newArray ⟨(Jm_size_0 ⟨l_hashtable⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_objectArray ↩ (Jm_getKeysAsArray_1__hO ⟨(HashtableUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)
+    l_objectArray ↩ (Jm_getKeysAsArray_1__hO__xABHashtable ⟨(HashtableUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_objectArray⟩)
     l_index ↩ 0
-    jfirst_N71134 ↩ 1
+    jfirst_N71192 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71134)) @
-    jfirst_N71134 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71192)) @
+    jfirst_N71192 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          (Jr_aset ⟨(KeyPressesAI__uget_keys ⟨this⟩), l_index, (Jm_get_1__hO ⟨l_hashtable, (Jr_aget ⟨l_objectArray, l_index⟩)⟩)⟩)
+          (Jr_aset ⟨(KeyPressesAI__uget_keys ⟨this⟩), l_index, (Jm_get_1__hO__xAny ⟨l_hashtable, (Jr_aget ⟨l_objectArray, l_index⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71134)) @
-            jfirst_N71134 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71192)) @
+            jfirst_N71192 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -91,20 +91,20 @@ KeyPressesAI__new_3 ← {𝕊 ⟨p_hashtable, p_ownerLayerInterface, p_gameInput
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyPressesAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_index ← 0
-  jfirst_N71417 ← 0
+  jfirst_N71475 ← 0
   jrval ← 0
   {𝕤
     l_allBinaryLayerManager ↩ p_allBinaryLayerManager
     {𝕤
       l_index ↩ 0
-      jfirst_N71417 ↩ 1
+      jfirst_N71475 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N71417)) @
-      jfirst_N71417 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N71475)) @
+      jfirst_N71475 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨(KeyPressesAI__uget_keys ⟨this⟩)⟩)⟩))) ◶ ⟨0, {𝕤
@@ -114,8 +114,8 @@ KeyPressesAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N71417)) @
-              jfirst_N71417 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N71475)) @
+              jfirst_N71475 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1

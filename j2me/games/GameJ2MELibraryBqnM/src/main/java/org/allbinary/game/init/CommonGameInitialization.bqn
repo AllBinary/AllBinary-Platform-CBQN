@@ -58,7 +58,7 @@ CommonGameInitialization__new_2 ← {𝕊 ⟨p_resourceInitializationArray, p_po
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommonGameInitialization__m_init_3__pOOI ← {𝕊 ⟨this, p_abeClientInformation, p_commandListener, p_level⟩:
+CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int ← {𝕊 ⟨this, p_abeClientInformation, p_commandListener, p_level⟩:
   l_abeClientInformation ← 0
   l_commandListener ← 0
   l_level ← 0
@@ -69,7 +69,7 @@ CommonGameInitialization__m_init_3__pOOI ← {𝕊 ⟨this, p_abeClientInformati
     l_abeClientInformation ↩ p_abeClientInformation
     l_commandListener ↩ p_commandListener
     l_level ↩ p_level
-    (BaseGameInitialization__m_init_3__hOOI ⟨this, l_abeClientInformation, l_commandListener, l_level⟩)
+    (BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int ⟨this, l_abeClientInformation, l_commandListener, l_level⟩)
     "jR" ! 0 = jexc
     l_resourceLoadingLevelFactory ↩ (ResourceLoadingLevelFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc

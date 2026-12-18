@@ -137,11 +137,11 @@ OrderStatusEmail__m_notifyStoreAdmin_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_receiveEmailInfo_2__hOO ⟨l_storeAdminUserEmailEventHandler, l_userEmailEventNameData, l_storeAdminEmailInfo⟩)
+          (Jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo ⟨l_storeAdminUserEmailEventHandler, l_userEmailEventNameData, l_storeAdminEmailInfo⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_receiveEmailInfo_2__hOO ⟨l_adminUserEmailEventHandler, l_userEmailEventNameData, l_adminEmailInfo⟩)
+          (Jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo ⟨l_adminUserEmailEventHandler, l_userEmailEventNameData, l_adminEmailInfo⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -205,7 +205,7 @@ OrderStatusEmail__m_notifyUser_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_receiveEmailInfo_2__hOO ⟨l_userEmailEventHandler, l_userEmailEventNameData, l_emailInfo⟩)
+          (Jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo ⟨l_userEmailEventHandler, l_userEmailEventNameData, l_emailInfo⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

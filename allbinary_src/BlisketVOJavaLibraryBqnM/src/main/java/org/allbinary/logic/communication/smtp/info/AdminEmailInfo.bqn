@@ -79,7 +79,7 @@ AdminEmailInfo__m_init_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_emailServerConfigurationInterface ↩ (Jm_getEmailServerConfigurationInterface_0 ⟨l_contextConfigurationInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_setEmailServerConfigurationInterface_1__hO ⟨this, l_emailServerConfigurationInterface⟩)
+    (Jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface ⟨this, l_emailServerConfigurationInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -83,27 +83,27 @@ PathFindingInfo__m_getEndPathFindingNodeList_0 ← {𝕊 ⟨this⟩:
 PathFindingInfo__m_getPathFinder_0 ← {𝕊 ⟨this⟩:
   (PathFindingInfo__uget_pathFinder ⟨this⟩)
 }
-PathFindingInfo__m_addStartPathFindingNode_1__pO ← {𝕊 ⟨this, p_startPathFindingNode⟩:
+PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode ← {𝕊 ⟨this, p_startPathFindingNode⟩:
   l_startPathFindingNode ← 0
   jrval ← 0
   {𝕤
     l_startPathFindingNode ↩ p_startPathFindingNode
-    (Jm_add_1__hO ⟨(PathFindingInfo__uget_startPathFindingNodeList ⟨this⟩), l_startPathFindingNode⟩)
+    (Jm_add_1__hO__xPathFindingNode ⟨(PathFindingInfo__uget_startPathFindingNodeList ⟨this⟩), l_startPathFindingNode⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFindingInfo__m_addEndPathFindingNode_1__pO ← {𝕊 ⟨this, p_endPathFindingNode⟩:
+PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode ← {𝕊 ⟨this, p_endPathFindingNode⟩:
   l_endPathFindingNode ← 0
   jrval ← 0
   {𝕤
     l_endPathFindingNode ↩ p_endPathFindingNode
-    (Jm_add_1__hO ⟨(PathFindingInfo__uget_endPathFindingNodeList ⟨this⟩), l_endPathFindingNode⟩)
+    (Jm_add_1__hO__xPathFindingNode ⟨(PathFindingInfo__uget_endPathFindingNodeList ⟨this⟩), l_endPathFindingNode⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFindingInfo__m_setPathFinder_1__pO ← {𝕊 ⟨this, p_pathFinder⟩:
+PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase ← {𝕊 ⟨this, p_pathFinder⟩:
   l_pathFinder ← 0
   l_pathFinder ↩ p_pathFinder
   (PathFindingInfo__uset_pathFinder ⟨this, l_pathFinder⟩)

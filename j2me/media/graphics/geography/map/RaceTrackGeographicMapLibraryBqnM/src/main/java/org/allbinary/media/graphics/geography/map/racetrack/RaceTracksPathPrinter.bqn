@@ -47,7 +47,7 @@ RaceTracksPathPrinter__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RaceTracksPathPrinter__m_printPath_1__pO ← {𝕊 ⟨this, p_list⟩:
+RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_size ← 0
   l_index ← 0
@@ -87,7 +87,7 @@ RaceTracksPathPrinter__m_printPath_1__pO ← {𝕊 ⟨this, p_list⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RaceTracksPathPrinter__m_printPaths_1__pO ← {𝕊 ⟨this, p_list⟩:
+RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_size ← 0
   l_index ← 0
@@ -110,7 +110,7 @@ RaceTracksPathPrinter__m_printPaths_1__pO ← {𝕊 ⟨this, p_list⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_printPath_1__hO ⟨this, (Jm_get_1__hI ⟨l_list, l_index⟩)⟩)
+          (Jm_printPath_1__hO__xBasicArrayList ⟨this, (Jm_get_1__hI ⟨l_list, l_index⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

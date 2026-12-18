@@ -171,12 +171,12 @@ LinuxHardware__m_getComponent_1__pI ← {𝕊 ⟨this, p_index⟩:
 LinuxHardware__m_toString_0 ← {𝕊 ⟨this⟩:
   (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)
 }
-LinuxHardware__m_compareTo_1__pO ← {𝕊 ⟨this, p_hardwareInterface⟩:
+LinuxHardware__m_compareTo_1__pO__xHardwareInterface ← {𝕊 ⟨this, p_hardwareInterface⟩:
   l_hardwareInterface ← 0
   l_hardwareInterface ↩ p_hardwareInterface
   1
 }
-LinuxHardware__m_difference_1__pO ← {𝕊 ⟨this, p_hardwareInterface⟩:
+LinuxHardware__m_difference_1__pO__xHardwareInterface ← {𝕊 ⟨this, p_hardwareInterface⟩:
   l_hardwareInterface ← 0
   l_hardwareInterface ↩ p_hardwareInterface
   (Jgetf_NULL_TABLE ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)

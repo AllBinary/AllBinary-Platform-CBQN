@@ -44,7 +44,7 @@ DestroyedEvent__init_1 ← {𝕊 ⟨this, p_combatGameCanvas⟩:
     (AllBinaryEventObject__init_1 ⟨this, (DestroyedEventHandler__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (DestroyedEvent__initFields ⟨this⟩)
-    (Jm_setAllBinaryGameCanvas_1__hO ⟨this, l_combatGameCanvas⟩)
+    (Jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas ⟨this, l_combatGameCanvas⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -66,13 +66,13 @@ DestroyedEvent__m_getAllBinaryGameCanvas_0 ← {𝕊 ⟨this⟩:
 DestroyedEvent__m_getLayerInterface_0 ← {𝕊 ⟨this⟩:
   (DestroyedEvent__uget_allBinaryLayerInterface ⟨this⟩)
 }
-DestroyedEvent__m_setAllBinaryGameCanvas_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   l_allBinaryGameCanvas ↩ p_allBinaryGameCanvas
   (DestroyedEvent__uset_allBinaryGameCanvas ⟨this, l_allBinaryGameCanvas⟩)
   0
 }
-DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO ← {𝕊 ⟨this, p_allBinaryLayerInterface⟩:
+DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_allBinaryLayerInterface⟩:
   l_allBinaryLayerInterface ← 0
   l_allBinaryLayerInterface ↩ p_allBinaryLayerInterface
   (DestroyedEvent__uset_allBinaryLayerInterface ⟨this, l_allBinaryLayerInterface⟩)

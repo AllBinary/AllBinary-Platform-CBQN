@@ -68,14 +68,14 @@ ConcurrentImageLoadingProcessor__m_runTask_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass ImageCacheRunnable extends BaseImageLoadingProcessor
+# jclass ImageCacheRunnable extends ABRunnable
 # jfield ImageCacheRunnable jouter imageCache
 # jouter ImageCacheRunnable ConcurrentImageLoadingProcessor
 imageCacheRunnable__sinit ← 0
 ImageCacheRunnable__clinit ← {𝕊 ⟨⟩:
   (imageCacheRunnable__sinit ≠ 0) ◶ ⟨{𝕤
     imageCacheRunnable__sinit ↩ 1
-    (BaseImageLoadingProcessor__clinit ⟨⟩)
+    (ABRunnable__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -84,30 +84,31 @@ ImageCacheRunnable__clinit ← {𝕊 ⟨⟩:
 ImageCacheRunnable__initFields ← {𝕊 ⟨this⟩:
   0
 }
-ConcurrentImageLoadingProcessor__init_1 ← {𝕊 ⟨this, p_imageCache⟩:
+ImageCacheRunnable__init_2 ← {𝕊 ⟨this, p_jouter, p_imageCache⟩:
   l_imageCache ← 0
   jrval ← 0
   {𝕤
+    (ImageCacheRunnable__uset_jouter ⟨this, p_jouter⟩)
     l_imageCache ↩ p_imageCache
-    (BaseImageLoadingProcessor__init_0 ⟨this⟩)
+    (ABRunnable__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (ConcurrentImageLoadingProcessor__initFields ⟨this⟩)
-    (ConcurrentImageLoadingProcessor__uset_imageCache ⟨this, l_imageCache⟩)
+    (ImageCacheRunnable__initFields ⟨this⟩)
+    (ImageCacheRunnable__uset_imageCache ⟨this, l_imageCache⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ConcurrentImageLoadingProcessor__new_1 ← {𝕊 ⟨p_imageCache⟩:
+ImageCacheRunnable__new_2 ← {𝕊 ⟨p_jouter, p_imageCache⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (ConcurrentImageLoadingProcessor__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_ConcurrentImageLoadingProcessor, jsize_ConcurrentImageLoadingProcessor⟩)
-    (ConcurrentImageLoadingProcessor__init_1 ⟨this, p_imageCache⟩)
+    (ImageCacheRunnable__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_ImageCacheRunnable, jsize_ImageCacheRunnable⟩)
+    (ImageCacheRunnable__init_2 ⟨this, p_jouter, p_imageCache⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ConcurrentImageLoadingProcessor__m_run_0 ← {𝕊 ⟨this⟩:
+ImageCacheRunnable__m_run_0 ← {𝕊 ⟨this⟩:
   l_logUtil ← 0
   l_progressCanvas ← 0
   l_e ← 0
@@ -120,15 +121,15 @@ ConcurrentImageLoadingProcessor__m_run_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_waitForLoadNow_0 ⟨(ConcurrentImageLoadingProcessor__uget_imageCache ⟨this⟩)⟩)
+          (Jm_waitForLoadNow_0 ⟨(ImageCacheRunnable__uget_imageCache ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_loadImages_0 ⟨(ConcurrentImageLoadingProcessor__uget_imageCache ⟨this⟩)⟩)
+          (Jm_loadImages_0 ⟨(ImageCacheRunnable__uget_imageCache ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_loadRemainingAnimations_0 ⟨(ConcurrentImageLoadingProcessor__uget_imageCache ⟨this⟩)⟩)
+          (Jm_loadRemainingAnimations_0 ⟨(ImageCacheRunnable__uget_imageCache ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

@@ -60,7 +60,7 @@ AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO ← {𝕊 ⟨p_image,
   (AllBinarySpriteRotationAnimationFactory__clinit ⟨⟩)
   l_image ↩ p_image
   l_animationBehaviorFactory ↩ p_animationBehaviorFactory
-  (AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO ⟨l_image, 0, 0, l_animationBehaviorFactory⟩)
+  (AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory ⟨l_image, 0, 0, l_animationBehaviorFactory⟩)
 }
 AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO ← {𝕊 ⟨p_image, p_dx, p_dy, p_animationBehaviorFactory⟩:
   l_image ← 0
@@ -194,7 +194,7 @@ AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨this, 
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO ← {𝕊 ⟨this, p_animationInterface⟩:
+AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation ← {𝕊 ⟨this, p_animationInterface⟩:
   l_animationInterface ← 0
   l_animationInterface ↩ p_animationInterface
   (Jm_getInstance_1__hI ⟨this, 0⟩)

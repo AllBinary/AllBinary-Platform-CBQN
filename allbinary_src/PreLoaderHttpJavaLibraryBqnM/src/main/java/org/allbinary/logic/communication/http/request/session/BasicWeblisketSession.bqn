@@ -57,12 +57,12 @@ BasicWeblisketSession__new_1 ← {𝕊 ⟨p_pageContext⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicWeblisketSession__m_setRole_1__pO ← {𝕊 ⟨this, p_aRole⟩:
+BasicWeblisketSession__m_setRole_1__pO__xBasicUserRole ← {𝕊 ⟨this, p_aRole⟩:
   l_aRole ← 0
   jrval ← 0
   {𝕤
     l_aRole ↩ p_aRole
-    (Jm_setAttribute_2__hSO ⟨(BasicWeblisketSession__uget_session ⟨this⟩), (Jm_toString_0 ⟨(BasicUserRoleData__sget_NAME ⟨⟩)⟩), l_aRole⟩)
+    (Jm_setAttribute_2__hSO__xString_BasicUserRole ⟨(BasicWeblisketSession__uget_session ⟨this⟩), (Jm_toString_0 ⟨(BasicUserRoleData__sget_NAME ⟨⟩)⟩), l_aRole⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -108,12 +108,12 @@ BasicWeblisketSession__m_setAuthenticated_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicWeblisketSession__m_setAttempts_1__pO ← {𝕊 ⟨this, p_value⟩:
+BasicWeblisketSession__m_setAttempts_1__pO__xInteger ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   jrval ← 0
   {𝕤
     l_value ↩ p_value
-    (Jm_setAttribute_2__hSO ⟨(BasicWeblisketSession__uget_session ⟨this⟩), (WeblisketSessionData__sget_ATTEMPTS ⟨⟩), l_value⟩)
+    (Jm_setAttribute_2__hSO__xString_Integer ⟨(BasicWeblisketSession__uget_session ⟨this⟩), (WeblisketSessionData__sget_ATTEMPTS ⟨⟩), l_value⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -133,7 +133,7 @@ BasicWeblisketSession__m_setStoreName_1__pS ← {𝕊 ⟨this, p_value⟩:
   jrval ← 0
   {𝕤
     l_value ↩ p_value
-    (Jm_setAttribute_2__hUS ⟨(BasicWeblisketSession__uget_session ⟨this⟩), (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩), l_value⟩)
+    (Jm_setAttribute_2__hSS ⟨(BasicWeblisketSession__uget_session ⟨this⟩), (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩), l_value⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -160,7 +160,7 @@ BasicWeblisketSession__m_getTimeout_0 ← {𝕊 ⟨this⟩:
   (Jm_getAttribute_1__hU ⟨(BasicWeblisketSession__uget_session ⟨this⟩), (WeblisketSessionData__sget_TIMEOUT ⟨⟩)⟩)
 }
 BasicWeblisketSession__m_getStoreName_0 ← {𝕊 ⟨this⟩:
-  (Jm_getAttribute_1__hU ⟨(BasicWeblisketSession__uget_session ⟨this⟩), (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)
+  (Jm_getAttribute_1__hS ⟨(BasicWeblisketSession__uget_session ⟨this⟩), (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)
 }
 BasicWeblisketSession__m_setAuthenticated_1__pZ ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0

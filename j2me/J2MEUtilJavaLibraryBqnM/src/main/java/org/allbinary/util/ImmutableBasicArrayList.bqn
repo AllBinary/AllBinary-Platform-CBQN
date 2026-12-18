@@ -54,7 +54,7 @@ ImmutableBasicArrayList__new_2 ← {𝕊 ⟨p_name, p_size⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImmutableBasicArrayList__m_add_1__pO ← {𝕊 ⟨this, p_e⟩:
+ImmutableBasicArrayList__m_add_1__pO__xAny ← {𝕊 ⟨this, p_e⟩:
   l_e ← 0
   jrval ← 0
   {𝕤
@@ -64,7 +64,7 @@ ImmutableBasicArrayList__m_add_1__pO ← {𝕊 ⟨this, p_e⟩:
     1
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImmutableBasicArrayList__m_addAt_2__pIO ← {𝕊 ⟨this, p_index, p_element⟩:
+ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any ← {𝕊 ⟨this, p_index, p_element⟩:
   l_index ← 0
   l_element ← 0
   jrval ← 0

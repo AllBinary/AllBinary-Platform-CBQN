@@ -69,7 +69,7 @@ TransformInfoObjectFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfoObjectFactory__m_getInstance_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface⟩:
+TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface⟩:
   l_abeClientInformation ← 0
   l_transformInfoInterface ← 0
   l_commonStrings ← 0
@@ -112,7 +112,7 @@ TransformInfoObjectFactory__m_getInstance_2__pOO ← {𝕊 ⟨this, p_abeClientI
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_anyType ↩ (Jm_getInstance_4__hOSAA ⟨(AbeFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, (Jm_getObjectFile_0 ⟨l_transformInfoInterface⟩), l_classes, l_params⟩)
+          l_anyType ↩ (Jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA ⟨(AbeFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, (Jm_getObjectFile_0 ⟨l_transformInfoInterface⟩), l_classes, l_params⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

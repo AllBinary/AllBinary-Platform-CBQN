@@ -55,12 +55,12 @@ IIOImageCacheable__new_1 ← {𝕊 ⟨p_key⟩:
 IIOImageCacheable__m_getKey_0 ← {𝕊 ⟨this⟩:
   (IIOImageCacheable__uget_key ⟨this⟩)
 }
-IIOImageCacheable__m_setBufferedImage_1__pO ← {𝕊 ⟨this, p_bufferedImage⟩:
+IIOImageCacheable__m_setBufferedImage_1__pO__xBufferedImage ← {𝕊 ⟨this, p_bufferedImage⟩:
   l_bufferedImage ← 0
   jrval ← 0
   {𝕤
     l_bufferedImage ↩ p_bufferedImage
-    (Jm_setIioImage_1__hO ⟨this, (IIOImage__new_3 ⟨l_bufferedImage, 0, 0⟩)⟩)
+    (Jm_setIioImage_1__hO__xIIOImage ⟨this, (IIOImage__new_3 ⟨l_bufferedImage, 0, 0⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -68,7 +68,7 @@ IIOImageCacheable__m_setBufferedImage_1__pO ← {𝕊 ⟨this, p_bufferedImage�
 IIOImageCacheable__m_getIioImage_0 ← {𝕊 ⟨this⟩:
   (IIOImageCacheable__uget_iioImage ⟨this⟩)
 }
-IIOImageCacheable__m_setIioImage_1__pO ← {𝕊 ⟨this, p_iioImage⟩:
+IIOImageCacheable__m_setIioImage_1__pO__xIIOImage ← {𝕊 ⟨this, p_iioImage⟩:
   l_iioImage ← 0
   l_iioImage ↩ p_iioImage
   (IIOImageCacheable__uset_iioImage ⟨this, l_iioImage⟩)

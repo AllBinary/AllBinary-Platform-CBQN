@@ -48,7 +48,7 @@ ClassUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ClassUtil__s_viewAll_2__pOS ← {𝕊 ⟨p_anyType, p_lineBreak⟩:
+ClassUtil__s_viewAll_2__pOS__xAny_String ← {𝕊 ⟨p_anyType, p_lineBreak⟩:
   l_anyType ← 0
   l_lineBreak ← 0
   (ClassUtil__clinit ⟨⟩)
@@ -60,7 +60,7 @@ ClassUtil__s_viewAll_2__pOS ← {𝕊 ⟨p_anyType, p_lineBreak⟩:
     (ClassUtil__s_viewAll_2__hUS ⟨(Jr_classNameOf ⟨l_anyType⟩), l_lineBreak⟩)
   }⟩ @
 }
-ClassUtil__s_viewAll_2__pOS ← {𝕊 ⟨p_myClass, p_lineBreak⟩:
+ClassUtil__s_viewAll_2__pOS__xClass_String ← {𝕊 ⟨p_myClass, p_lineBreak⟩:
   l_myClass ← 0
   l_lineBreak ← 0
   l_stringBuffer ← 0
@@ -129,15 +129,15 @@ ClassUtil__s_viewAll_2__pOS ← {𝕊 ⟨p_myClass, p_lineBreak⟩:
         } •_while_ ⊢ 1
       } _jtryb @
       "jR" ! 0 = jexc
-      (Jm_append_1__hU ⟨l_stringBuffer, (InterfaceUtil__s_viewAll_2__hOS ⟨l_myClass, l_lineBreak⟩)⟩)
+      (Jm_append_1__hU ⟨l_stringBuffer, (InterfaceUtil__s_viewAll_2__hOS__xClass_String ⟨l_myClass, l_lineBreak⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_append_1__hS ⟨l_stringBuffer, l_lineBreak⟩)
       "jR" ! 0 = jexc
-      (Jm_append_1__hU ⟨l_stringBuffer, (ConstructorUtil__s_viewAll_2__hOS ⟨l_myClass, l_lineBreak⟩)⟩)
+      (Jm_append_1__hU ⟨l_stringBuffer, (ConstructorUtil__s_viewAll_2__hOS__xClass_String ⟨l_myClass, l_lineBreak⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_append_1__hS ⟨l_stringBuffer, l_lineBreak⟩)
       "jR" ! 0 = jexc
-      (Jm_append_1__hU ⟨l_stringBuffer, (MethodUtil__s_viewAll_2__hOS ⟨l_myClass, l_lineBreak⟩)⟩)
+      (Jm_append_1__hU ⟨l_stringBuffer, (MethodUtil__s_viewAll_2__hOS__xClass_String ⟨l_myClass, l_lineBreak⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_toString_0 ⟨l_stringBuffer⟩)
     }⟩ @

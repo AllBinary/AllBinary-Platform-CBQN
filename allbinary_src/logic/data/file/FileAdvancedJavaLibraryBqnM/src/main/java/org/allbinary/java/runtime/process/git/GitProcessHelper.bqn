@@ -97,7 +97,7 @@ GitProcessHelper__m_trackedFiles_3__pSSS ← {𝕊 ⟨this, p_rootAsString, p_pa
   l_start ← 0
   l_relativePath ← 0
   l_index ← 0
-  jfirst_N78428 ← 0
+  jfirst_N78436 ← 0
   jrval ← 0
   {𝕤
     l_rootAsString ↩ p_rootAsString
@@ -118,11 +118,11 @@ GitProcessHelper__m_trackedFiles_3__pSSS ← {𝕊 ⟨this, p_rootAsString, p_pa
     l_start ↩ 0
     l_relativePath ↩ 0
     l_index ↩ 0
-    jfirst_N78428 ↩ 1
+    jfirst_N78436 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N78428)) @
-    jfirst_N78428 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N78436)) @
+    jfirst_N78436 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_output⟩)⟩))) ◶ ⟨0, {𝕤
@@ -141,8 +141,8 @@ GitProcessHelper__m_trackedFiles_3__pSSS ← {𝕊 ⟨this, p_rootAsString, p_pa
           }⍟((Jr_aget ⟨l_output, l_index⟩) = 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N78428)) @
-            jfirst_N78428 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N78436)) @
+            jfirst_N78436 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -151,7 +151,7 @@ GitProcessHelper__m_trackedFiles_3__pSSS ← {𝕊 ⟨this, p_rootAsString, p_pa
     l_files
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GitProcessHelper__m_isTracked_1__pO ← {𝕊 ⟨this, p_file⟩:
+GitProcessHelper__m_isTracked_1__pO__xAbFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   l_nativeFile ← 0
   l_parentFile ← 0
@@ -160,7 +160,7 @@ GitProcessHelper__m_isTracked_1__pO ← {𝕊 ⟨this, p_file⟩:
   jrval ← 0
   {𝕤
     l_file ↩ p_file
-    l_nativeFile ↩ (AbFileNativeUtil__s_get_1__hO ⟨l_file⟩)
+    l_nativeFile ↩ (AbFileNativeUtil__s_get_1__hO__xAbFile ⟨l_file⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -179,7 +179,7 @@ GitProcessHelper__m_isTracked_1__pO ← {𝕊 ⟨this, p_file⟩:
           jrval ↩ ((Jm_waitFor_0 ⟨l_process⟩) = 0)
           "jR" ! 0
           "jB" ! 0
-            l_nativeFile ↩ (AbFileNativeUtil__s_get_1__hO ⟨l_file⟩)
+            l_nativeFile ↩ (AbFileNativeUtil__s_get_1__hO__xAbFile ⟨l_file⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

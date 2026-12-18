@@ -115,7 +115,7 @@ TopToBottomImageAnimation__m_update_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TopToBottomImageAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+TopToBottomImageAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0

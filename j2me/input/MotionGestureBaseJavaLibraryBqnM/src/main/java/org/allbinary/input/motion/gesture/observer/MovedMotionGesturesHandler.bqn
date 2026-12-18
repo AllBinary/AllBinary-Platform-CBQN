@@ -63,7 +63,7 @@ MovedMotionGesturesHandler__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MovedMotionGesturesHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+MovedMotionGesturesHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_baseMotionGestureEventListener ← 0
@@ -72,7 +72,7 @@ MovedMotionGesturesHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_baseMotionGestureEventListener ↩ l_eventListenerInterface
-    (Jm_onMotionGestureEvent_1__hO ⟨l_baseMotionGestureEventListener, l_eventObject⟩)
+    (Jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ⟨l_baseMotionGestureEventListener, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

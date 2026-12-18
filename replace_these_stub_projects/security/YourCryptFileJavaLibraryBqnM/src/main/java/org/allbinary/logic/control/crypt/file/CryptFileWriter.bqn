@@ -38,7 +38,7 @@ CryptFileWriter__new_2 ← {𝕊 ⟨p_decryptedExtension, p_encryptedExtension�
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CryptFileWriter__m_write_2__pOO ← {𝕊 ⟨this, p_fileAbPath, p_document⟩:
+CryptFileWriter__m_write_2__pOO__xAbPath_Document ← {𝕊 ⟨this, p_fileAbPath, p_document⟩:
   l_fileAbPath ← 0
   l_document ← 0
   l_fileAbPath ↩ p_fileAbPath

@@ -185,7 +185,7 @@ SimultaneousCompoundRotationAnimation__m_nextRotation_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimultaneousCompoundRotationAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequence⟩:
+SimultaneousCompoundRotationAnimation__m_setSequence_1__pA__xintA ← {𝕊 ⟨this, p_sequence⟩:
   l_sequence ← 0
   l_sequence ↩ p_sequence
   0
@@ -193,7 +193,7 @@ SimultaneousCompoundRotationAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_
 SimultaneousCompoundRotationAnimation__m_getSequence_0 ← {𝕊 ⟨this⟩:
   (PrimitiveIntUtil__s_getArrayInstance_0 ⟨⟩)
 }
-SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -210,7 +210,7 @@ SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_gr
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_paintXY_3__hOII ⟨(Jr_aget ⟨(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ⟨this⟩), l_index⟩), l_graphics, l_x, l_y⟩)
+          (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(Jr_aget ⟨(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ⟨this⟩), l_index⟩), l_graphics, l_x, l_y⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -223,7 +223,7 @@ SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_gr
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII ← {𝕊 ⟨this, p_graphics, p_x, p_y, p_z⟩:
+SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y, p_z⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -242,7 +242,7 @@ SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII ← {𝕊 ⟨th
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_paintThreedXYZ_4__hOIII ⟨(Jr_aget ⟨(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ⟨this⟩), l_index⟩), l_graphics, l_x, l_y, l_z⟩)
+          (Jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ⟨(Jr_aget ⟨(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ⟨this⟩), l_index⟩), l_graphics, l_x, l_y, l_z⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -255,7 +255,7 @@ SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII ← {𝕊 ⟨th
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO ← {𝕊 ⟨this, p_direction⟩:
+SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection ← {𝕊 ⟨this, p_direction⟩:
   l_direction ← 0
   l_index ← 0
   jfirst_N70690 ← 0
@@ -268,7 +268,7 @@ SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO ← {𝕊 ⟨
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_setFrameByDirection_1__hO ⟨(Jr_aget ⟨(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ⟨this⟩), l_index⟩), l_direction⟩)
+          (Jm_setFrameByDirection_1__hO__xDirection ⟨(Jr_aget ⟨(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ⟨this⟩), l_index⟩), l_direction⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -281,7 +281,7 @@ SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO ← {𝕊 ⟨
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO ← {𝕊 ⟨this, p_angle⟩:
+SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle ← {𝕊 ⟨this, p_angle⟩:
   l_angle ← 0
   l_index ← 0
   jfirst_N70873 ← 0
@@ -294,7 +294,7 @@ SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO ← {𝕊 ⟨this
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_setFrameToAngle_1__hO ⟨(Jr_aget ⟨(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ⟨this⟩), l_index⟩), l_angle⟩)
+          (Jm_setFrameToAngle_1__hO__xAngle ⟨(Jr_aget ⟨(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ⟨this⟩), l_index⟩), l_angle⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -307,7 +307,7 @@ SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO ← {𝕊 ⟨this
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO ← {𝕊 ⟨this, p_newAngle⟩:
+SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle ← {𝕊 ⟨this, p_newAngle⟩:
   l_newAngle ← 0
   jrval ← 0
   {𝕤
@@ -349,13 +349,13 @@ SimultaneousCompoundRotationAnimation__m_getAngleInfoP_0 ← {𝕊 ⟨this⟩:
 SimultaneousCompoundRotationAnimation__m_getAnimationInterfaceArray_0 ← {𝕊 ⟨this⟩:
   (SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ⟨this⟩)
 }
-SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA ← {𝕊 ⟨this, p_animationInterfaceArray⟩:
+SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA ← {𝕊 ⟨this, p_animationInterfaceArray⟩:
   l_animationInterfaceArray ← 0
   l_animationInterfaceArray ↩ p_animationInterfaceArray
   (SimultaneousCompoundRotationAnimation__uset_animationInterfaceArray ⟨this, l_animationInterfaceArray⟩)
   0
 }
-SimultaneousCompoundRotationAnimation__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
+SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_index ← 0
   jfirst_N71547 ← 0
@@ -368,7 +368,7 @@ SimultaneousCompoundRotationAnimation__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_set_1__hO ⟨(Jr_aget ⟨(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ⟨this⟩), l_index⟩), l_gl⟩)
+          (Jm_set_1__hO__xGL ⟨(Jr_aget ⟨(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray ⟨this⟩), l_index⟩), l_gl⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

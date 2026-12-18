@@ -101,9 +101,9 @@ ImageComparisonResult__init_6 ← {𝕊 ⟨this, p_name, p_bufferedImage, p_buff
       "jR" ! 0 = jexc
       (Jm_putF_3__hSOS ⟨(ImageComparisonResult__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_d989caefc99a66c7"⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(ImageComparisonResult__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_putF_3__hSOS ⟨(ImageComparisonResult__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_ff0b9da417c2a626"⟩)⟩), (Jm_toString_1__hO ⟨l_imageUtil, l_bufferedImage⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(ImageComparisonResult__uget_commonStrings ⟨this⟩)⟩)⟩)
+      (Jm_putF_3__hSOS ⟨(ImageComparisonResult__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_ff0b9da417c2a626"⟩)⟩), (Jm_toString_1__hO__xBufferedImage ⟨l_imageUtil, l_bufferedImage⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(ImageComparisonResult__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_putF_3__hSOS ⟨(ImageComparisonResult__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_ffef5143d1b0528b"⟩)⟩), (Jm_toString_1__hO ⟨l_imageUtil, l_bufferedImage2⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(ImageComparisonResult__uget_commonStrings ⟨this⟩)⟩)⟩)
+      (Jm_putF_3__hSOS ⟨(ImageComparisonResult__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_ffef5143d1b0528b"⟩)⟩), (Jm_toString_1__hO__xBufferedImage ⟨l_imageUtil, l_bufferedImage2⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(ImageComparisonResult__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟((0 ≠ (Jnot ⟨(ImageComparisonResult__uget_isSameWidth ⟨this⟩)⟩)) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jnot ⟨(ImageComparisonResult__uget_isSameHeight ⟨this⟩)⟩))}, 1⟩ @) @
     0
@@ -126,12 +126,12 @@ ImageComparisonResult__m_getMatchingPercent_0 ← {𝕊 ⟨this⟩:
   }⍟(=´ ⟨(ImageComparisonResult__uget_matchingPercent ⟨this⟩), (Jr_f32 ⟨(- 1)⟩)⟩) @
   (ImageComparisonResult__uget_matchingPercent ⟨this⟩)
 }
-ImageComparisonResult__m_add_1__pO ← {𝕊 ⟨this, p_pixel⟩:
+ImageComparisonResult__m_add_1__pO__xPixelDelta ← {𝕊 ⟨this, p_pixel⟩:
   l_pixel ← 0
   jrval ← 0
   {𝕤
     l_pixel ↩ p_pixel
-    (Jm_add_1__hO ⟨(ImageComparisonResult__uget_nonMatchingPixelVector ⟨this⟩), l_pixel⟩)
+    (Jm_add_1__hO__xPixelDelta ⟨(ImageComparisonResult__uget_nonMatchingPixelVector ⟨this⟩), l_pixel⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

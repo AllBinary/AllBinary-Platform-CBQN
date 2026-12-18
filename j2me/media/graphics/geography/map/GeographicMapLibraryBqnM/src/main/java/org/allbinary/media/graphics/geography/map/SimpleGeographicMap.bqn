@@ -62,9 +62,9 @@ SimpleGeographicMap__init_6 ← {𝕊 ⟨this, p_id, p_name, p_cellTypeIdToGeogr
     (SimpleGeographicMap__uset_name ⟨this, l_name⟩)
     (SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType ⟨this, l_cellTypeIdToGeographicMapCellType⟩)
     (SimpleGeographicMap__uset_tiledLayer ⟨this, l_tiledLayer⟩)
-    (Jm_setBackgroundBasicColor_1__hO ⟨this, l_backgroundBasicColor⟩)
+    (Jm_setBackgroundBasicColor_1__hO__xBasicColor ⟨this, l_backgroundBasicColor⟩)
     "jR" ! 0 = jexc
-    (Jm_setForegroundBasicColor_1__hO ⟨this, l_foregroundBasicColor⟩)
+    (Jm_setForegroundBasicColor_1__hO__xBasicColor ⟨this, l_foregroundBasicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -92,7 +92,7 @@ SimpleGeographicMap__m_reset_0 ← {𝕊 ⟨this⟩:
 SimpleGeographicMap__m_getAllBinaryTiledLayer_0 ← {𝕊 ⟨this⟩:
   (SimpleGeographicMap__uget_tiledLayer ⟨this⟩)
 }
-SimpleGeographicMap__m_getCellTypeAt_1__pO ← {𝕊 ⟨this, p_cellPosition⟩:
+SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_cellPosition⟩:
   l_cellPosition ← 0
   l_i_column ← 0
   l_i_row ← 0
@@ -121,7 +121,7 @@ SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI ← {𝕊 ⟨this, p_
 SimpleGeographicMap__m_getForegroundBasicColor_0 ← {𝕊 ⟨this⟩:
   (SimpleGeographicMap__uget_foregroundBasicColor ⟨this⟩)
 }
-SimpleGeographicMap__m_setForegroundBasicColor_1__pO ← {𝕊 ⟨this, p_foregroundBasicColor⟩:
+SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_foregroundBasicColor⟩:
   l_foregroundBasicColor ← 0
   l_foregroundBasicColor ↩ p_foregroundBasicColor
   (SimpleGeographicMap__uset_foregroundBasicColor ⟨this, l_foregroundBasicColor⟩)
@@ -130,7 +130,7 @@ SimpleGeographicMap__m_setForegroundBasicColor_1__pO ← {𝕊 ⟨this, p_foregr
 SimpleGeographicMap__m_getBackgroundBasicColor_0 ← {𝕊 ⟨this⟩:
   (SimpleGeographicMap__uget_backgroundBasicColor ⟨this⟩)
 }
-SimpleGeographicMap__m_setBackgroundBasicColor_1__pO ← {𝕊 ⟨this, p_backgroundBasicColor⟩:
+SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_backgroundBasicColor⟩:
   l_backgroundBasicColor ← 0
   l_backgroundBasicColor ↩ p_backgroundBasicColor
   (SimpleGeographicMap__uset_backgroundBasicColor ⟨this, l_backgroundBasicColor⟩)

@@ -79,7 +79,7 @@ TrueTypeFontUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO ← {𝕊 ⟨this, p_gl, p_filename, p_cellSize, p_basicColor⟩:
+TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor ← {𝕊 ⟨this, p_gl, p_filename, p_cellSize, p_basicColor⟩:
   l_gl ← 0
   l_filename ← 0
   l_cellSize ← 0
@@ -123,7 +123,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO ← {𝕊 ⟨this, p_gl, p_filename
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (TrueTypeFontUtil__uset_fontImage ⟨this, (Jm_encapsulate_1__hO ⟨(TrueTypeFontUtil__uget_preResourceImageUtil ⟨this⟩), l_image⟩)⟩)
+                (TrueTypeFontUtil__uset_fontImage ⟨this, (Jm_encapsulate_1__hO__xImage ⟨(TrueTypeFontUtil__uget_preResourceImageUtil ⟨this⟩), l_image⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -137,7 +137,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO ← {𝕊 ⟨this, p_gl, p_filename
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (TrueTypeFontUtil__uset_fontImage ⟨this, (Jm_encapsulate_1__hO ⟨(TrueTypeFontUtil__uget_preResourceImageUtil ⟨this⟩), l_image⟩)⟩)
+                (TrueTypeFontUtil__uset_fontImage ⟨this, (Jm_encapsulate_1__hO__xImage ⟨(TrueTypeFontUtil__uget_preResourceImageUtil ⟨this⟩), l_image⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -152,7 +152,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO ← {𝕊 ⟨this, p_gl, p_filename
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (TrueTypeFontUtil__uset_fontImage ⟨this, (Jm_encapsulate_1__hO ⟨(TrueTypeFontUtil__uget_preResourceImageUtil ⟨this⟩), l_image⟩)⟩)
+              (TrueTypeFontUtil__uset_fontImage ⟨this, (Jm_encapsulate_1__hO__xImage ⟨(TrueTypeFontUtil__uget_preResourceImageUtil ⟨this⟩), l_image⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -187,9 +187,9 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0 ← {𝕊 ⟨this⟩:
   l_pixels ← 0
   l_imageData ← 0
   l_index ← 0
-  jfirst_N81788 ← 0
+  jfirst_N81920 ← 0
   l_row ← 0
-  jfirst_N81903 ← 0
+  jfirst_N82035 ← 0
   jrval ← 0
   {𝕤
     l_image ↩ (Jm_getFontBitmap_3__hNUU ⟨this, 0, (TrueTypeFontUtil__uget_cellSize ⟨this⟩), (Jgetf_WHITE ⟨(BasicColorFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
@@ -202,16 +202,16 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_pixels ↩ (Jr_newArray ⟨(Ji ⟨(Jr_imul ⟨l_width, l_height⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_getRGB_7__hAIIIIII ⟨l_image, l_pixels, 0, l_width, 0, 0, l_width, l_height⟩)
+    (Jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int ⟨l_image, l_pixels, 0, l_width, 0, 0, l_width, l_height⟩)
     "jR" ! 0 = jexc
     l_imageData ↩ (ImageData__new_4 ⟨l_width, l_height, 32, (PaletteData__new_3 ⟨16711680, 65280, 255⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N81788 ↩ 1
+    jfirst_N81920 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N81788)) @
-    jfirst_N81788 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N81920)) @
+    jfirst_N81920 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_pixels⟩)⟩))) ◶ ⟨0, {𝕤
@@ -221,30 +221,30 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N81788)) @
-            jfirst_N81788 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N81920)) @
+            jfirst_N81920 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
     l_row ↩ 0
-    jfirst_N81903 ↩ 1
+    jfirst_N82035 ↩ 1
     {𝕤
       l_row ↩ (Ji ⟨(l_row + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N81903)) @
-    jfirst_N81903 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N82035)) @
+    jfirst_N82035 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_row < l_height))) ◶ ⟨0, {𝕤
-          (Jm_setPixels_5__hIIIAI ⟨l_imageData, 0, l_row, l_width, l_pixels, (Ji ⟨(Jr_imul ⟨l_row, l_width⟩)⟩)⟩)
+          (Jm_setPixels_5__hIIIAI__xint_int_int_intA_int ⟨l_imageData, 0, l_row, l_width, l_pixels, (Ji ⟨(Jr_imul ⟨l_row, l_width⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_row ↩ (Ji ⟨(l_row + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N81903)) @
-            jfirst_N81903 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N82035)) @
+            jfirst_N82035 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -259,7 +259,7 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TrueTypeFontUtil__m_getFontBitmap_3__pSIO ← {𝕊 ⟨this, p_filename, p_cellSize, p_basicColor⟩:
+TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor ← {𝕊 ⟨this, p_filename, p_cellSize, p_basicColor⟩:
   l_filename ← 0
   l_cellSize ← 0
   l_basicColor ← 0
@@ -276,7 +276,7 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO ← {𝕊 ⟨this, p_filename, p_cellS
   l_x ← 0
   l_y ← 0
   l_index ← 0
-  jfirst_N82923 ← 0
+  jfirst_N83055 ← 0
   jrval ← 0
   {𝕤
     l_filename ↩ p_filename
@@ -300,11 +300,11 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO ← {𝕊 ⟨this, p_filename, p_cellS
     l_x ↩ 0
     l_y ↩ 0
     l_index ↩ 0
-    jfirst_N82923 ↩ 1
+    jfirst_N83055 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N82923)) @
-    jfirst_N82923 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N83055)) @
+    jfirst_N83055 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (TrueTypeFontUtil__uget_size ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
@@ -358,8 +358,8 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO ← {𝕊 ⟨this, p_filename, p_cellS
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N82923)) @
-            jfirst_N82923 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N83055)) @
+            jfirst_N83055 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -373,7 +373,7 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI ← {𝕊 ⟨this, p_filename, p_fontSi
   l_fontSize ← 0
   l_commonStrings ← 0
   l_index ← 0
-  jfirst_N84071 ← 0
+  jfirst_N84203 ← 0
   l_shortPatternIndex ← 0
   l_w ← 0
   jrval ← 0
@@ -383,11 +383,11 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI ← {𝕊 ⟨this, p_filename, p_fontSi
     l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N84071 ↩ 1
+    jfirst_N84203 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N84071)) @
-    jfirst_N84071 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N84203)) @
+    jfirst_N84203 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (TrueTypeFontUtil__uget_size ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
@@ -456,8 +456,8 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI ← {𝕊 ⟨this, p_filename, p_fontSi
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N84071)) @
-            jfirst_N84071 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N84203)) @
+            jfirst_N84203 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

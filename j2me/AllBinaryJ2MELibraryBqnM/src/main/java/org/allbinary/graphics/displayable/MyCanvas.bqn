@@ -111,33 +111,33 @@ MyCanvas__m_sizeChanged_2__pII ← {𝕊 ⟨this, p_w, p_h⟩:
 MyCanvas__m_getCommandStack_0 ← {𝕊 ⟨this⟩:
   (MyCanvas__uget_commandStack ⟨this⟩)
 }
-MyCanvas__m_isCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
+MyCanvas__m_isCommand_1__pO__xCommand ← {𝕊 ⟨this, p_command⟩:
   l_command ← 0
   l_command ↩ p_command
-  (Jm_contains_1__hO ⟨(MyCanvas__uget_commandStack ⟨this⟩), l_command⟩)
+  (Jm_contains_1__hO__xCommand ⟨(MyCanvas__uget_commandStack ⟨this⟩), l_command⟩)
 }
-MyCanvas__m_addCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
+MyCanvas__m_addCommand_1__pO__xCommand ← {𝕊 ⟨this, p_command⟩:
   l_command ← 0
   jrval ← 0
   {𝕤
     l_command ↩ p_command
     {𝕤
-      (Jm_push_1__hO ⟨(MyCanvas__uget_commandStack ⟨this⟩), l_command⟩)
+      (Jm_push_1__hO__xCommand ⟨(MyCanvas__uget_commandStack ⟨this⟩), l_command⟩)
       "jR" ! 0 = jexc
-      (Canvas__m_addCommand_1__hO ⟨this, l_command⟩)
+      (Canvas__m_addCommand_1__hO__xCommand ⟨this, l_command⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(MyCanvas__uget_commandStack ⟨this⟩), l_command⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xCommand ⟨(MyCanvas__uget_commandStack ⟨this⟩), l_command⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyCanvas__m_removeCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
+MyCanvas__m_removeCommand_1__pO__xCommand ← {𝕊 ⟨this, p_command⟩:
   l_command ← 0
   jrval ← 0
   {𝕤
     l_command ↩ p_command
-    (Jm_removeElement_1__hO ⟨(MyCanvas__uget_commandStack ⟨this⟩), l_command⟩)
+    (Jm_removeElement_1__hO__xCommand ⟨(MyCanvas__uget_commandStack ⟨this⟩), l_command⟩)
     "jR" ! 0 = jexc
-    (Canvas__m_removeCommand_1__hO ⟨this, l_command⟩)
+    (Canvas__m_removeCommand_1__hO__xCommand ⟨this, l_command⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -145,28 +145,28 @@ MyCanvas__m_removeCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
 MyCanvas__m_removeAllCommands_0 ← {𝕊 ⟨this⟩:
   l_size ← 0
   l_index ← 0
-  jfirst_N80596 ← 0
+  jfirst_N80708 ← 0
   jrval ← 0
   {𝕤
     l_size ↩ (Jm_size_0 ⟨(MyCanvas__uget_commandStack ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N80596 ↩ 1
+    jfirst_N80708 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N80596)) @
-    jfirst_N80596 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N80708)) @
+    jfirst_N80708 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          (Canvas__m_removeCommand_1__hO ⟨this, (Jm_pop_0 ⟨(MyCanvas__uget_commandStack ⟨this⟩)⟩)⟩)
+          (Canvas__m_removeCommand_1__hO__xCommand ⟨this, (Jm_pop_0 ⟨(MyCanvas__uget_commandStack ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N80596)) @
-            jfirst_N80596 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N80708)) @
+            jfirst_N80708 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -175,12 +175,12 @@ MyCanvas__m_removeAllCommands_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyCanvas__m_setCommandListener_1__pO ← {𝕊 ⟨this, p_l⟩:
+MyCanvas__m_setCommandListener_1__pO__xCommandListener ← {𝕊 ⟨this, p_l⟩:
   l_l ← 0
   jrval ← 0
   {𝕤
     l_l ↩ p_l
-    (Canvas__m_setCommandListener_1__hO ⟨this, l_l⟩)
+    (Canvas__m_setCommandListener_1__hO__xCommandListener ⟨this, l_l⟩)
     "jR" ! 0 = jexc
     (MyCanvas__uset_commandListener ⟨this, l_l⟩)
     0
@@ -236,17 +236,17 @@ MyCanvas__m_process_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyCanvas__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+MyCanvas__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
 }
-MyCanvas__m_draw_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+MyCanvas__m_draw_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
 }
-MyCanvas__m_hasChild_1__pO ← {𝕊 ⟨this, p_displayable⟩:
+MyCanvas__m_hasChild_1__pO__xMyCanvas ← {𝕊 ⟨this, p_displayable⟩:
   l_displayable ← 0
   l_displayable ↩ p_displayable
   (Jm_contains_1__hS ⟨(MyCanvas__uget_childNameList ⟨this⟩), (Jgetf_name ⟨l_displayable⟩)⟩)
@@ -322,7 +322,7 @@ MyCanvas__m_pointerReleased_2__pII ← {𝕊 ⟨this, p_x, p_y⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyCanvas__m_nextSong_3__pOII ← {𝕊 ⟨this, p_nextSongSound, p_leftVolume, p_rightVolume⟩:
+MyCanvas__m_nextSong_3__pOII__xSound_int_int ← {𝕊 ⟨this, p_nextSongSound, p_leftVolume, p_rightVolume⟩:
   l_nextSongSound ← 0
   l_leftVolume ← 0
   l_rightVolume ← 0

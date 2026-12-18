@@ -47,7 +47,7 @@ SelectionToolFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SelectionToolFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_canvasJPanel⟩:
+SelectionToolFactory__m_getInstance_1__pO__xCanvasJPanel ← {𝕊 ⟨this, p_canvasJPanel⟩:
   l_canvasJPanel ← 0
   l_canvasJPanel ↩ p_canvasJPanel
   (SelectionTool__new_1 ⟨l_canvasJPanel⟩)

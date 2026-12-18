@@ -53,7 +53,7 @@ DomNodeHelper__s_getFirstChildElement_1__pO ← {𝕊 ⟨p_parentNode⟩:
   l_node ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N67243 ← 0
+  jfirst_N68371 ← 0
   jrval ← 0
   {𝕤
     (DomNodeHelper__clinit ⟨⟩)
@@ -64,11 +64,11 @@ DomNodeHelper__s_getFirstChildElement_1__pO ← {𝕊 ⟨p_parentNode⟩:
       l_nodeList ↩ (Jm_getChildNodes_0 ⟨l_parentNode⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N67243 ↩ 1
+      jfirst_N68371 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N67243)) @
-      jfirst_N67243 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N68371)) @
+      jfirst_N68371 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -81,8 +81,8 @@ DomNodeHelper__s_getFirstChildElement_1__pO ← {𝕊 ⟨p_parentNode⟩:
             }⍟((Jm_getNodeType_0 ⟨l_node⟩) = 1) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N67243)) @
-              jfirst_N67243 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N68371)) @
+              jfirst_N68371 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -117,9 +117,9 @@ DomNodeHelper__s_getTextNodeValue_2__pSO ← {𝕊 ⟨p_nodeName, p_nodeList⟩:
     (DomNodeHelper__clinit ⟨⟩)
     l_nodeName ↩ p_nodeName
     l_nodeList ↩ p_nodeList
-    l_node ↩ (DomSearchHelper__s_getNode_2__hSO ⟨l_nodeName, l_nodeList⟩)
+    l_node ↩ (DomSearchHelper__s_getNode_2__hSO__xString_NodeList ⟨l_nodeName, l_nodeList⟩)
     "jR" ! 0 = jexc
-    (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_node⟩)
+    (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_node⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 DomNodeHelper__s_getTextNodesValue_1__pO ← {𝕊 ⟨p_node⟩:
@@ -127,7 +127,7 @@ DomNodeHelper__s_getTextNodesValue_1__pO ← {𝕊 ⟨p_node⟩:
   l_stringBuffer ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N67917 ← 0
+  jfirst_N69045 ← 0
   l_nodeTextNode ← 0
   jrval ← 0
   {𝕤
@@ -138,11 +138,11 @@ DomNodeHelper__s_getTextNodesValue_1__pO ← {𝕊 ⟨p_node⟩:
     l_nodeList ↩ (Jm_getChildNodes_0 ⟨l_node⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N67917 ↩ 1
+    jfirst_N69045 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N67917)) @
-    jfirst_N67917 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69045)) @
+    jfirst_N69045 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -160,8 +160,8 @@ DomNodeHelper__s_getTextNodesValue_1__pO ← {𝕊 ⟨p_node⟩:
           }⍟(=´ ⟨(Jm_getNodeType_0 ⟨l_nodeTextNode⟩), (Node__sget_TEXT_NODE ⟨⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N67917)) @
-            jfirst_N67917 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69045)) @
+            jfirst_N69045 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

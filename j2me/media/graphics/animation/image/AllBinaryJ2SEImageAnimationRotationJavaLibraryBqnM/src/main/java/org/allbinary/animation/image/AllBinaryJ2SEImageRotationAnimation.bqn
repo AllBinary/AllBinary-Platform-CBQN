@@ -78,7 +78,7 @@ AllBinaryJ2SEImageRotationAnimation__init_5 ← {𝕊 ⟨this, p_originalImage, 
     (AllBinaryJ2SEImageRotationAnimation__uset_imageToShow ⟨this, l_image⟩)
     (Jr_aset ⟨(AllBinaryJ2SEImageRotationAnimation__uget_twoImages ⟨this⟩), 0, l_image⟩)
     "jR" ! 0 = jexc
-    (Jr_aset ⟨(AllBinaryJ2SEImageRotationAnimation__uget_twoImages ⟨this⟩), 1, (Jm_createImageForRotation_1__hO ⟨(ImageCopyUtil__s_getInstance_0 ⟨⟩), l_image⟩)⟩)
+    (Jr_aset ⟨(AllBinaryJ2SEImageRotationAnimation__uget_twoImages ⟨this⟩), 1, (Jm_createImageForRotation_1__hO__xImage ⟨(ImageCopyUtil__s_getInstance_0 ⟨⟩), l_image⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -94,7 +94,7 @@ AllBinaryJ2SEImageRotationAnimation__new_5 ← {𝕊 ⟨p_originalImage, p_image
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_changed ← 0
   jrval ← 0
@@ -104,7 +104,7 @@ AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p
     {𝕤
       l_changed ↩ 1
     }⍟(((Jm_getBasicColorP_0 ⟨this⟩) = 0) ◶ ⟨{𝕤 ⋄ (≠´ ⟨(Jm_intValue_0 ⟨(Jm_getBasicColorP_0 ⟨this⟩)⟩), (Jm_intValue_0 ⟨l_basicColor⟩)⟩)}, 1⟩ @) @
-    (ImageBaseRotationAnimation__m_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     {𝕤
       (AllBinaryJ2SEImageRotationAnimation__uset_setColorProcessor ⟨this, (SetColorProcessor__s_getInstance_0 ⟨⟩)⟩)
@@ -115,7 +115,7 @@ AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_changed ← 0
   jrval ← 0
@@ -125,7 +125,7 @@ AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO ← {𝕊 ⟨this,
     {𝕤
       l_changed ↩ 1
     }⍟(((Jm_getChangeBasicColor_0 ⟨this⟩) = 0) ◶ ⟨{𝕤 ⋄ (≠´ ⟨(Jm_intValue_0 ⟨(Jm_getChangeBasicColor_0 ⟨this⟩)⟩), (Jm_intValue_0 ⟨l_basicColor⟩)⟩)}, 1⟩ @) @
-    (ImageBaseRotationAnimation__m_changeBasicColor_1__hO ⟨this, l_basicColor⟩)
+    (ImageBaseRotationAnimation__m_changeBasicColor_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     {𝕤
       (AllBinaryJ2SEImageRotationAnimation__uset_changeColorProcessor ⟨this, (ChangeColorProcessor__s_getInstance_0 ⟨⟩)⟩)
@@ -254,7 +254,7 @@ AllBinaryJ2SEImageRotationAnimation__m_swap_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -272,9 +272,9 @@ AllBinaryJ2SEImageRotationAnimation__m_close_0 ← {𝕊 ⟨this⟩:
   l_disposalUtil ← 0
   l_size2 ← 0
   l_index ← 0
-  jfirst_N77868 ← 0
+  jfirst_N77895 ← 0
   l_size ← 0
-  jfirst_N78037 ← 0
+  jfirst_N78064 ← 0
   jrval ← 0
   {𝕤
     (ImageBaseRotationAnimation__m_close_0 ⟨this⟩)
@@ -283,11 +283,11 @@ AllBinaryJ2SEImageRotationAnimation__m_close_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_size2 ↩ (Jr_alen ⟨(AllBinaryJ2SEImageRotationAnimation__uget_twoImages ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N77868 ↩ 1
+    jfirst_N77895 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77868)) @
-    jfirst_N77868 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N77895)) @
+    jfirst_N77895 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size2))) ◶ ⟨0, {𝕤
@@ -297,8 +297,8 @@ AllBinaryJ2SEImageRotationAnimation__m_close_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77868)) @
-            jfirst_N77868 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N77895)) @
+            jfirst_N77895 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -306,11 +306,11 @@ AllBinaryJ2SEImageRotationAnimation__m_close_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N78037 ↩ 1
+    jfirst_N78064 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N78037)) @
-    jfirst_N78037 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N78064)) @
+    jfirst_N78064 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -320,8 +320,8 @@ AllBinaryJ2SEImageRotationAnimation__m_close_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N78037)) @
-            jfirst_N78037 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N78064)) @
+            jfirst_N78064 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -338,9 +338,9 @@ AllBinaryJ2SEImageRotationAnimation__m_finalize_0 ← {𝕊 ⟨this⟩:
   l_disposalUtil ← 0
   l_size2 ← 0
   l_index ← 0
-  jfirst_N78386 ← 0
+  jfirst_N78413 ← 0
   l_size ← 0
-  jfirst_N78555 ← 0
+  jfirst_N78582 ← 0
   jrval ← 0
   {𝕤
     (ImageBaseRotationAnimation__m_finalize_0 ⟨this⟩)
@@ -349,11 +349,11 @@ AllBinaryJ2SEImageRotationAnimation__m_finalize_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_size2 ↩ (Jr_alen ⟨(AllBinaryJ2SEImageRotationAnimation__uget_twoImages ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N78386 ↩ 1
+    jfirst_N78413 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N78386)) @
-    jfirst_N78386 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N78413)) @
+    jfirst_N78413 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size2))) ◶ ⟨0, {𝕤
@@ -363,8 +363,8 @@ AllBinaryJ2SEImageRotationAnimation__m_finalize_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N78386)) @
-            jfirst_N78386 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N78413)) @
+            jfirst_N78413 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -372,11 +372,11 @@ AllBinaryJ2SEImageRotationAnimation__m_finalize_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N78555 ↩ 1
+    jfirst_N78582 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N78555)) @
-    jfirst_N78555 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N78582)) @
+    jfirst_N78582 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -386,8 +386,8 @@ AllBinaryJ2SEImageRotationAnimation__m_finalize_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N78555)) @
-            jfirst_N78555 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N78582)) @
+            jfirst_N78582 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

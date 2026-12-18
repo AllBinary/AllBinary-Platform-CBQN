@@ -92,7 +92,7 @@ GraphicsPipeline__m_rotateTheta_1__pD ← {𝕊 ⟨this, p_aTheta⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨l_newVector, l_point⟩)
+          (Jm_add_1__hO__xGPoint ⟨l_newVector, l_point⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

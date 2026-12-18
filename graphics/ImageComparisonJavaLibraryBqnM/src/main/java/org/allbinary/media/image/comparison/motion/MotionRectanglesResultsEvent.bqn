@@ -42,7 +42,7 @@ MotionRectanglesResultsEvent__init_3 ← {𝕊 ⟨this, p_anyType, p_frame, p_mo
     "jR" ! 0 = jexc
     (MotionRectanglesResultsEvent__initFields ⟨this⟩)
     (MotionRectanglesResultsEvent__uset_frame ⟨this, l_frame⟩)
-    (Jm_setMotionRectangles_1__hO ⟨this, l_motionRectangles⟩)
+    (Jm_setMotionRectangles_1__hO__xMotionRectangles ⟨this, l_motionRectangles⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -61,7 +61,7 @@ MotionRectanglesResultsEvent__new_3 ← {𝕊 ⟨p_anyType, p_frame, p_motionRec
 MotionRectanglesResultsEvent__m_getMotionRectangles_0 ← {𝕊 ⟨this⟩:
   (MotionRectanglesResultsEvent__uget_motionRectangles ⟨this⟩)
 }
-MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO ← {𝕊 ⟨this, p_motionRectangles⟩:
+MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO__xMotionRectangles ← {𝕊 ⟨this, p_motionRectangles⟩:
   l_motionRectangles ← 0
   l_motionRectangles ↩ p_motionRectangles
   (MotionRectanglesResultsEvent__uset_motionRectangles ⟨this, l_motionRectangles⟩)

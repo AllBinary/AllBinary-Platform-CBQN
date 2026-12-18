@@ -61,7 +61,7 @@ TestInputForMotionRectanglesResultsWorker__new_0 ← {𝕊 ⟨⟩:
 TestInputForMotionRectanglesResultsWorker__m_getMotionRectanglesVector_0 ← {𝕊 ⟨this⟩:
   (TestInputForMotionRectanglesResultsWorker__uget_motionRectanglesVector ⟨this⟩)
 }
-TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO ← {𝕊 ⟨this, p_motionRectanglesImageComparisonResultsEvent⟩:
+TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent ← {𝕊 ⟨this, p_motionRectanglesImageComparisonResultsEvent⟩:
   l_motionRectanglesImageComparisonResultsEvent ← 0
   jrval ← 0
   {𝕤
@@ -73,12 +73,12 @@ TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonRe
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO ← {𝕊 ⟨this, p_allBinaryEventObject⟩:
+TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_allBinaryEventObject⟩:
   l_allBinaryEventObject ← 0
   jrval ← 0
   {𝕤
     l_allBinaryEventObject ↩ p_allBinaryEventObject
-    (Jm_onMotionRectanglesImageComparisonResultsEvent_1__hO ⟨this, l_allBinaryEventObject⟩)
+    (Jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent ⟨this, l_allBinaryEventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -101,7 +101,7 @@ TestInputForMotionRectanglesResultsWorker__m_run_0 ← {𝕊 ⟨this⟩:
   l_inputTypeNameArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N72789 ← 0
+  jfirst_N72859 ← 0
   l_inputTypeNameString ← 0
   l_inputRobotInterface ← 0
   l_e ← 0
@@ -146,11 +146,11 @@ TestInputForMotionRectanglesResultsWorker__m_run_0 ← {𝕊 ⟨this⟩:
             }⍟(jexc ≠ 0) @
             l_size ↩ (Jr_alen ⟨l_inputTypeNameArray⟩)
             l_index ↩ 0
-            jfirst_N72789 ↩ 1
+            jfirst_N72859 ↩ 1
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72789)) @
-            jfirst_N72789 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72859)) @
+            jfirst_N72859 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -162,7 +162,7 @@ TestInputForMotionRectanglesResultsWorker__m_run_0 ← {𝕊 ⟨this⟩:
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_mouseMoveToTarget_1__hO ⟨l_inputRobotInterface, l_rectangle⟩)
+                  (Jm_mouseMoveToTarget_1__hO__xRectangle ⟨l_inputRobotInterface, l_rectangle⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -266,8 +266,8 @@ TestInputForMotionRectanglesResultsWorker__m_run_0 ← {𝕊 ⟨this⟩:
                   }⍟((Jm_compareTo_1__hS ⟨(Jm_getName_0 ⟨l_inputRobotInterface⟩), (TempInputRobotNames__sget_DX_NAME ⟨⟩)⟩) = 0) @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N72789)) @
-                    jfirst_N72789 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N72859)) @
+                    jfirst_N72859 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -277,7 +277,7 @@ TestInputForMotionRectanglesResultsWorker__m_run_0 ← {𝕊 ⟨this⟩:
             }⍟(jexc ≠ 0) @
           }⍟((Jm_size_0 ⟨l_motionRectangleVector⟩) > 0) @
           (TestInputForMotionRectanglesResultsWorker__uset_index ⟨this, (Jladd ⟨(TestInputForMotionRectanglesResultsWorker__uget_index ⟨this⟩), 1⟩)⟩)
-          (Jm_remove_1__hO ⟨(Jm_getMotionRectanglesVector_0 ⟨this⟩), l_motionRectangles⟩)
+          (Jm_remove_1__hO__xMotionRectangles ⟨(Jm_getMotionRectanglesVector_0 ⟨this⟩), l_motionRectangles⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

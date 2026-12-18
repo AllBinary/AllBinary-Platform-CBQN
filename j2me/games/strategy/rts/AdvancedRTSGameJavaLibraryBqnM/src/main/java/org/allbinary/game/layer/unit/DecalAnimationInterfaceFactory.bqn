@@ -62,7 +62,7 @@ DecalAnimationInterfaceFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (DecalAnimationInterfaceFactory__clinit ⟨⟩)
   (DecalAnimationInterfaceFactory__sget_instance ⟨⟩)
 }
-DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO ← {𝕊 ⟨this, p_basicGameResources, p_basicColor⟩:
+DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor ← {𝕊 ⟨this, p_basicGameResources, p_basicColor⟩:
   l_basicGameResources ← 0
   l_basicColor ← 0
   l_animationInterfaceFactoryInterface ← 0

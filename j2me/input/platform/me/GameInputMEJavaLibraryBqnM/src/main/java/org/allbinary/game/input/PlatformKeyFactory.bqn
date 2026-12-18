@@ -74,44 +74,44 @@ PlatformKeyFactory__m_getString_1__pI ← {𝕊 ⟨this, p_keyCode⟩:
   l_keyCode ↩ p_keyCode
   (J2MEGameKey__s_getString_1__hI ⟨l_keyCode⟩)
 }
-PlatformKeyFactory__m_isSubmission_1__pO ← {𝕊 ⟨this, p_input⟩:
+PlatformKeyFactory__m_isSubmission_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
-  (Jm_isSubmission_1__hO ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
+  (Jm_isSubmission_1__hO__xInput ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
 }
-PlatformKeyFactory__m_isDelete_1__pO ← {𝕊 ⟨this, p_input⟩:
+PlatformKeyFactory__m_isDelete_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
-  (Jm_isDelete_1__hO ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
+  (Jm_isDelete_1__hO__xInput ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
 }
-PlatformKeyFactory__m_isBackSpace_1__pO ← {𝕊 ⟨this, p_input⟩:
+PlatformKeyFactory__m_isBackSpace_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
-  (Jm_isBackSpace_1__hO ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
+  (Jm_isBackSpace_1__hO__xInput ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
 }
-PlatformKeyFactory__m_isLeft_1__pO ← {𝕊 ⟨this, p_input⟩:
+PlatformKeyFactory__m_isLeft_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
-  (Jm_isLeft_1__hO ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
+  (Jm_isLeft_1__hO__xInput ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
 }
-PlatformKeyFactory__m_isRight_1__pO ← {𝕊 ⟨this, p_input⟩:
+PlatformKeyFactory__m_isRight_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
-  (Jm_isRight_1__hO ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
+  (Jm_isRight_1__hO__xInput ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
 }
-PlatformKeyFactory__m_isUp_1__pO ← {𝕊 ⟨this, p_input⟩:
+PlatformKeyFactory__m_isUp_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
-  (Jm_isUp_1__hO ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
+  (Jm_isUp_1__hO__xInput ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
 }
-PlatformKeyFactory__m_isDown_1__pO ← {𝕊 ⟨this, p_input⟩:
+PlatformKeyFactory__m_isDown_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
-  (Jm_isDown_1__hO ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
+  (Jm_isDown_1__hO__xInput ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
 }
-PlatformKeyFactory__m_isEnter_1__pO ← {𝕊 ⟨this, p_input⟩:
+PlatformKeyFactory__m_isEnter_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
-  (Jm_isEnter_1__hO ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
+  (Jm_isEnter_1__hO__xInput ⟨(J2MEKeyFactory__s_getInstance_0 ⟨⟩), l_input⟩)
 }
 

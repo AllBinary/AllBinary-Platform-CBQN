@@ -65,7 +65,7 @@ HighScores__new_3 ← {𝕊 ⟨p_name, p_heading, p_columnTwoHeading⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScores__m_setList_1__pO ← {𝕊 ⟨this, p_orderedHighScoresList⟩:
+HighScores__m_setList_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_orderedHighScoresList⟩:
   l_orderedHighScoresList ← 0
   l_orderedHighScoresList ↩ p_orderedHighScoresList
   (HighScores__uset_orderedHighScoresList ⟨this, l_orderedHighScoresList⟩)
@@ -80,12 +80,12 @@ HighScores__m_getName_0 ← {𝕊 ⟨this⟩:
 HighScores__m_getTotal_0 ← {𝕊 ⟨this⟩:
   (Jm_size_0 ⟨(Jm_getList_0 ⟨this⟩)⟩)
 }
-HighScores__m_addHighScore_1__pO ← {𝕊 ⟨this, p_newHighScore⟩:
+HighScores__m_addHighScore_1__pO__xHighScore ← {𝕊 ⟨this, p_newHighScore⟩:
   l_newHighScore ← 0
   jrval ← 0
   {𝕤
     l_newHighScore ↩ p_newHighScore
-    (Jm_add_1__hO ⟨(HighScores__uget_orderedHighScoresList ⟨this⟩), l_newHighScore⟩)
+    (Jm_add_1__hO__xHighScore ⟨(HighScores__uget_orderedHighScoresList ⟨this⟩), l_newHighScore⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -99,7 +99,7 @@ HighScores__m_getColumnOneHeading_0 ← {𝕊 ⟨this⟩:
 HighScores__m_getColumnTwoHeading_0 ← {𝕊 ⟨this⟩:
   (HighScores__uget_columnTwoHeading ⟨this⟩)
 }
-HighScores__m_isBestScore_1__pO ← {𝕊 ⟨this, p_newHighScore⟩:
+HighScores__m_isBestScore_1__pO__xHighScore ← {𝕊 ⟨this, p_newHighScore⟩:
   l_newHighScore ← 0
   l_newHighScore ↩ p_newHighScore
   0

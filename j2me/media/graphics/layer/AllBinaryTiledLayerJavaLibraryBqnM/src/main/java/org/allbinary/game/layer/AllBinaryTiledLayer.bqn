@@ -74,7 +74,7 @@ AllBinaryTiledLayer__new_5 ← {𝕊 ⟨p_dataId, p_width, p_height, p_cellWidth
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryTiledLayer__m_setCells_1__pA ← {𝕊 ⟨this, p_mapTwoDArray⟩:
+AllBinaryTiledLayer__m_setCells_1__pA__xintAA ← {𝕊 ⟨this, p_mapTwoDArray⟩:
   l_mapTwoDArray ← 0
   l_stringBuffer ← 0
   l_rows ← 0
@@ -155,7 +155,7 @@ AllBinaryTiledLayer__m_setCells_1__pA ← {𝕊 ⟨this, p_mapTwoDArray⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryTiledLayer__m_updateCells_3__pAII ← {𝕊 ⟨this, p_mapTwoDArray, p_fromTileId, p_toTileId⟩:
+AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int ← {𝕊 ⟨this, p_mapTwoDArray, p_fromTileId, p_toTileId⟩:
   l_mapTwoDArray ← 0
   l_fromTileId ← 0
   l_toTileId ← 0
@@ -228,12 +228,12 @@ AllBinaryTiledLayer__m_updateCells_3__pAII ← {𝕊 ⟨this, p_mapTwoDArray, p_
 AllBinaryTiledLayer__m_getName_0 ← {𝕊 ⟨this⟩:
   (Jr_classNameOf ⟨this⟩)
 }
-AllBinaryTiledLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryTiledLayer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
 }
-AllBinaryTiledLayer__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

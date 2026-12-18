@@ -55,7 +55,7 @@ PropsTileMapPlacementVisitor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PropsTileMapPlacementVisitor__m_visit_2__pOA ← {𝕊 ⟨this, p_lastMap, p_mapData⟩:
+PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA ← {𝕊 ⟨this, p_lastMap, p_mapData⟩:
   l_lastMap ← 0
   l_mapData ← 0
   l_layerIndex ← 0
@@ -64,9 +64,9 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA ← {𝕊 ⟨this, p_lastMap, p_map
   l_size ← 0
   l_size2 ← 0
   l_index ← 0
-  jfirst_N70340 ← 0
+  jfirst_N70367 ← 0
   l_index2 ← 0
-  jfirst_N70348 ← 0
+  jfirst_N70375 ← 0
   l_randomInt ← 0
   jrval ← 0
   {𝕤
@@ -81,25 +81,25 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA ← {𝕊 ⟨this, p_lastMap, p_map
     l_size2 ↩ (Jr_alen ⟨(Jr_aget ⟨l_mapData, 0⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N70340 ↩ 1
+    jfirst_N70367 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70340)) @
-    jfirst_N70340 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70367)) @
+    jfirst_N70367 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
           l_index2 ↩ 0
-          jfirst_N70348 ↩ 1
+          jfirst_N70375 ↩ 1
           {𝕤
             l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N70348)) @
-          jfirst_N70348 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N70375)) @
+          jfirst_N70375 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index2 < l_size2))) ◶ ⟨0, {𝕤
                 ((Jr_aget ⟨(Jr_aget ⟨l_mapArray, l_index⟩), l_index2⟩) = 14) ◶ ⟨{𝕤
-                  (Jm_visit2_4__hAAII ⟨this, l_mapArray, l_mapData, l_index, l_index2⟩)
+                  (Jm_visit2_4__hAAII__xintAA_intAA_int_int ⟨this, l_mapArray, l_mapData, l_index, l_index2⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -197,8 +197,8 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA ← {𝕊 ⟨this, p_lastMap, p_map
                 }⍟((Jirem ⟨l_index2, 7⟩) = 0) @
                   {𝕤
                     l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N70348)) @
-                  jfirst_N70348 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N70375)) @
+                  jfirst_N70375 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -208,8 +208,8 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA ← {𝕊 ⟨this, p_lastMap, p_map
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70340)) @
-            jfirst_N70340 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70367)) @
+            jfirst_N70367 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -218,7 +218,7 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA ← {𝕊 ⟨this, p_lastMap, p_map
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PropsTileMapPlacementVisitor__m_visit2_4__pAAII ← {𝕊 ⟨this, p_mapArray, p_mapData, p_index, p_index2⟩:
+PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int ← {𝕊 ⟨this, p_mapArray, p_mapData, p_index, p_index2⟩:
   l_mapArray ← 0
   l_mapData ← 0
   l_index ← 0
@@ -228,11 +228,11 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII ← {𝕊 ⟨this, p_mapArray, p
   l_countY ← 0
   l_index3 ← 0
   l_index4 ← 0
-  jfirst_N71962 ← 0
+  jfirst_N71989 ← 0
   l_index5 ← 0
-  jfirst_N72182 ← 0
+  jfirst_N72209 ← 0
   l_index6 ← 0
-  jfirst_N72190 ← 0
+  jfirst_N72217 ← 0
   l_x ← 0
   l_y ← 0
   jrval ← 0
@@ -247,11 +247,11 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII ← {𝕊 ⟨this, p_mapArray, p
     l_countY ↩ 0
     l_index3 ↩ (Ji ⟨(l_index - 1)⟩)
     l_index4 ↩ (Ji ⟨(l_index2 - 1)⟩)
-    jfirst_N71962 ↩ 1
+    jfirst_N71989 ↩ 1
     {𝕤
       l_index4 ↩ (Ji ⟨(l_index4 - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71962)) @
-    jfirst_N71962 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71989)) @
+    jfirst_N71989 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index4 > 0))) ◶ ⟨0, {𝕤
@@ -263,20 +263,20 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII ← {𝕊 ⟨this, p_mapArray, p
           {𝕤
             {𝕤
               l_index5 ↩ (Ji ⟨(l_index3 + 1)⟩)
-              jfirst_N72182 ↩ 1
+              jfirst_N72209 ↩ 1
               {𝕤
                 l_index5 ↩ (Ji ⟨(l_index5 + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N72182)) @
-              jfirst_N72182 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N72209)) @
+              jfirst_N72209 ↩ 0
               {𝕤
                 {𝕤
                   (¬ (¬ (<´ ⟨l_index5, (Ji ⟨(l_index - 1)⟩)⟩))) ◶ ⟨0, {𝕤
                     l_index6 ↩ (Ji ⟨(l_index4 + 1)⟩)
-                    jfirst_N72190 ↩ 1
+                    jfirst_N72217 ↩ 1
                     {𝕤
                       l_index6 ↩ (Ji ⟨(l_index6 + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N72190)) @
-                    jfirst_N72190 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N72217)) @
+                    jfirst_N72217 ↩ 0
                     {𝕤
                       (¬ (¬ (<´ ⟨l_index6, (Ji ⟨(l_index2 - 1)⟩)⟩))) ◶ ⟨0, {𝕤
                         {𝕤
@@ -285,8 +285,8 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII ← {𝕊 ⟨this, p_mapArray, p
                         }⍟(((Jr_aget ⟨(Jr_aget ⟨l_mapArray, l_index5⟩), l_index6⟩) ≠ 14) ◶ ⟨{𝕤 ⋄ ((Jr_aget ⟨(Jr_aget ⟨l_mapData, l_index5⟩), l_index6⟩) ≠ 0)}, 1⟩ @) @
                           {𝕤
                             l_index6 ↩ (Ji ⟨(l_index6 + 1)⟩)
-                          }⍟(¬ (0 ≠ jfirst_N72190)) @
-                          jfirst_N72190 ↩ 0
+                          }⍟(¬ (0 ≠ jfirst_N72217)) @
+                          jfirst_N72217 ↩ 0
                         1
                       }⟩ @
                     } •_while_ ⊢ 1
@@ -295,8 +295,8 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII ← {𝕊 ⟨this, p_mapArray, p
                     }⍟(jexc ≠ 0) @
                       {𝕤
                         l_index5 ↩ (Ji ⟨(l_index5 + 1)⟩)
-                      }⍟(¬ (0 ≠ jfirst_N72182)) @
-                      jfirst_N72182 ↩ 0
+                      }⍟(¬ (0 ≠ jfirst_N72209)) @
+                      jfirst_N72209 ↩ 0
                     1
                   }⟩ @
                 } •_while_ ⊢ 1
@@ -316,8 +316,8 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII ← {𝕊 ⟨this, p_mapArray, p
           l_countX ↩ (Ji ⟨(l_countX + 1)⟩)
             {𝕤
               l_index4 ↩ (Ji ⟨(l_index4 - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71962)) @
-            jfirst_N71962 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71989)) @
+            jfirst_N71989 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

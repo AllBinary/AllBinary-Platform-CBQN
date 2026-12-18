@@ -48,7 +48,7 @@ SingleLayerLayerProcessor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SingleLayerLayerProcessor__m_process_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_layerManager ← 0
   jrval ← 0
@@ -56,7 +56,7 @@ SingleLayerLayerProcessor__m_process_1__pO ← {𝕊 ⟨this, p_allBinaryLayerMa
     l_allBinaryLayerManager ↩ p_allBinaryLayerManager
     l_layerManager ↩ (Jm_getLayerManager_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_processAt_3__hOOI ⟨this, l_allBinaryLayerManager, (Jm_getLayerAt_1__hI ⟨l_layerManager, 0⟩), 0⟩)
+    (Jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int ⟨this, l_allBinaryLayerManager, (Jm_getLayerAt_1__hI ⟨l_layerManager, 0⟩), 0⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

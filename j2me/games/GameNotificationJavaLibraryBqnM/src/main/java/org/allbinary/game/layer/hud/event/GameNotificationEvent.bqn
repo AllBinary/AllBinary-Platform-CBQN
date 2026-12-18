@@ -55,7 +55,7 @@ GameNotificationEvent__init_5 ← {𝕊 ⟨this, p_anyType, p_string, p_seconds,
     (Jm_setString_1__hS ⟨this, l_string⟩)
     "jR" ! 0 = jexc
     (GameNotificationEvent__uset_seconds ⟨this, l_seconds⟩)
-    (Jm_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     (GameNotificationEvent__uset_removeable ⟨this, l_permanent⟩)
     0
@@ -90,7 +90,7 @@ GameNotificationEvent__m_setString_1__pS ← {𝕊 ⟨this, p_string⟩:
   (GameNotificationEvent__uset_string ⟨this, l_string⟩)
   0
 }
-GameNotificationEvent__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_basicColor ↩ p_basicColor
   (GameNotificationEvent__uset_basicColor ⟨this, l_basicColor⟩)

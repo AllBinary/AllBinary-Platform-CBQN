@@ -39,7 +39,7 @@ ImageComparisonResultsEvent__init_2 ← {𝕊 ⟨this, p_anyType, p_imageCompari
     (AllBinaryEventObject__init_1 ⟨this, l_anyType⟩)
     "jR" ! 0 = jexc
     (ImageComparisonResultsEvent__initFields ⟨this⟩)
-    (Jm_setImageComparisonResult_1__hO ⟨this, l_imageComparisonInfo⟩)
+    (Jm_setImageComparisonResult_1__hO__xImageComparisonResult ⟨this, l_imageComparisonInfo⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -58,7 +58,7 @@ ImageComparisonResultsEvent__new_2 ← {𝕊 ⟨p_anyType, p_imageComparisonInfo
 ImageComparisonResultsEvent__m_getImageComparisonResult_0 ← {𝕊 ⟨this⟩:
   (ImageComparisonResultsEvent__uget_imageComparisonResult ⟨this⟩)
 }
-ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO ← {𝕊 ⟨this, p_imageComparisonResult⟩:
+ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO__xImageComparisonResult ← {𝕊 ⟨this, p_imageComparisonResult⟩:
   l_imageComparisonResult ← 0
   l_imageComparisonResult ↩ p_imageComparisonResult
   (ImageComparisonResultsEvent__uset_imageComparisonResult ⟨this, l_imageComparisonResult⟩)

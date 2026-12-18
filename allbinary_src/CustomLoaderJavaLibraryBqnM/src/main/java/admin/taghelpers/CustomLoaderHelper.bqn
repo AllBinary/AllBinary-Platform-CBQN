@@ -119,7 +119,7 @@ CustomLoaderHelper__m_setWebappPath_1__pS ← {𝕊 ⟨this, p_path⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (URLGLOBALS__s_init_1__hO ⟨l_urlGlobals⟩)
+          (URLGLOBALS__s_init_1__hO__xAppUrlGlobals ⟨l_urlGlobals⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

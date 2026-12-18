@@ -66,7 +66,7 @@ AllBinaryNoFlickerAndroidImageRotationAnimation__init_5 ← {𝕊 ⟨this, p_ori
     (AllBinaryNoFlickerAndroidImageRotationAnimation__uset_imageToShow ⟨this, l_image⟩)
     (Jr_aset ⟨(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages ⟨this⟩), 0, l_image⟩)
     "jR" ! 0 = jexc
-    (Jr_aset ⟨(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages ⟨this⟩), 1, (Jm_createImage_1__hO ⟨(ImageCopyUtil__s_getInstance_0 ⟨⟩), l_image⟩)⟩)
+    (Jr_aset ⟨(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages ⟨this⟩), 1, (Jm_createImage_1__hO__xImage ⟨(ImageCopyUtil__s_getInstance_0 ⟨⟩), l_image⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -82,7 +82,7 @@ AllBinaryNoFlickerAndroidImageRotationAnimation__new_5 ← {𝕊 ⟨p_originalIm
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_changed ← 0
   jrval ← 0
@@ -94,7 +94,7 @@ AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO ← {�
       "jR" ! 0 = jexc
       l_changed ↩ 1
     }⍟(((Jm_getBasicColorP_0 ⟨this⟩) = 0) ◶ ⟨{𝕤 ⋄ (≠´ ⟨(Jm_intValue_0 ⟨(Jm_getBasicColorP_0 ⟨this⟩)⟩), (Jm_intValue_0 ⟨l_basicColor⟩)⟩)}, 1⟩ @) @
-    (ImageBaseRotationAnimation__m_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_setRotate_3__hDDD ⟨(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_matrix ⟨this⟩), 0.0, (Jr_f32 ⟨(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_halfWidth ⟨this⟩)⟩), (Jr_f32 ⟨(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_halfHeight ⟨this⟩)⟩)⟩)
@@ -105,12 +105,12 @@ AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO ← {�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   jrval ← 0
   {𝕤
     l_basicColor ↩ p_basicColor
-    (Jm_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -207,7 +207,7 @@ AllBinaryNoFlickerAndroidImageRotationAnimation__m_swap_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0

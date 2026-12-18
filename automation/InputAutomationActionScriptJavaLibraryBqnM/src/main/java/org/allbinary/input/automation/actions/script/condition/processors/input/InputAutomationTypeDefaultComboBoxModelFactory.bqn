@@ -74,7 +74,7 @@ InputAutomationTypeDefaultComboBoxModelFactory__s_getInstance_0 ← {𝕊 ⟨⟩
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          (Jm_addElement_1__hO ⟨l_defaultComboBoxModel, (Jr_aget ⟨l_nameArray, l_index⟩)⟩)
+          (Jm_addElement_1__hO__xString ⟨l_defaultComboBoxModel, (Jr_aget ⟨l_nameArray, l_index⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

@@ -64,7 +64,7 @@ ImageArrayRotationAnimationInfo__new_5 ← {𝕊 ⟨p_imageArray, p_angleIncreme
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageArrayRotationAnimationInfo__m_setImageArray_1__pA ← {𝕊 ⟨this, p_imageArray⟩:
+ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA ← {𝕊 ⟨this, p_imageArray⟩:
   l_imageArray ← 0
   l_imageArray ↩ p_imageArray
   (ImageArrayRotationAnimationInfo__uset_imageArray ⟨this, l_imageArray⟩)

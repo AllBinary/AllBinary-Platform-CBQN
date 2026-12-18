@@ -62,7 +62,7 @@ AllBinaryThreedTiledLayerFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AllBinaryThreedTiledLayerFactory__clinit ⟨⟩)
   (AllBinaryThreedTiledLayerFactory__sget_instance ⟨⟩)
 }
-AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO ← {𝕊 ⟨this, p_raceTrackInfo, p_raceTrackData⟩:
+AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData ← {𝕊 ⟨this, p_raceTrackInfo, p_raceTrackData⟩:
   l_raceTrackInfo ← 0
   l_raceTrackData ← 0
   jrval ← 0

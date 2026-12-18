@@ -103,11 +103,11 @@ FileFactory__m_getFile_1__pS ← {𝕊 ⟨this, p_filePath⟩:
   l_filePath ↩ p_filePath
   (AbFile__s_createAbFileFromRawPath_1__hS ⟨l_filePath⟩)
 }
-FileFactory__m_getInstance_2__pOS ← {𝕊 ⟨this, p_file, p_childFilePath⟩:
+FileFactory__m_getInstance_2__pOS__xAbFile_String ← {𝕊 ⟨this, p_file, p_childFilePath⟩:
   l_file ← 0
   l_childFilePath ← 0
   l_file ↩ p_file
   l_childFilePath ↩ p_childFilePath
-  (AbFile__s_createAbFileWithChild_2__hOS ⟨l_file, l_childFilePath⟩)
+  (AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String ⟨l_file, l_childFilePath⟩)
 }
 

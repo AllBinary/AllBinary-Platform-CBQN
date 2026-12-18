@@ -59,7 +59,7 @@ UserConfigurationInterfaceFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserConfigurationInterfaceFactory__s_getInstance_1__pO ← {𝕊 ⟨p_document⟩:
+UserConfigurationInterfaceFactory__s_getInstance_1__pO__xDocument ← {𝕊 ⟨p_document⟩:
   l_document ← 0
   l_configurationNode ← 0
   jrval ← 0
@@ -71,7 +71,7 @@ UserConfigurationInterfaceFactory__s_getInstance_1__pO ← {𝕊 ⟨p_document�
     (Jm_getUserConfigurationInterface_0 ⟨(UserConfigurationView__new_1 ⟨l_configurationNode⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserConfigurationInterfaceFactory__s_getInstance_1__pO ← {𝕊 ⟨p_userRole⟩:
+UserConfigurationInterfaceFactory__s_getInstance_1__pO__xUserRole ← {𝕊 ⟨p_userRole⟩:
   l_userRole ← 0
   l_abPath ← 0
   l_documentString ← 0
@@ -82,11 +82,11 @@ UserConfigurationInterfaceFactory__s_getInstance_1__pO ← {𝕊 ⟨p_userRole�
     l_userRole ↩ p_userRole
     l_abPath ↩ (AbPath__new_2 ⟨(Jr_concat ⟨(URLGLOBALS__s_getMainPath_0 ⟨⟩), (Jgetf_USERCONFIGURATIONPATH ⟨(FREEBLISKET_PATH_GLOBALS__s_getInstance_0 ⟨⟩)⟩)⟩), (Jr_concat ⟨(Jr_concat ⟨(Jr_concat ⟨(UserConfigurationInterfaceFactory__sget_configurationName ⟨⟩), (Jm_toString_0 ⟨l_userRole⟩)⟩), (Jgetf_EXTENSION_SEP ⟨(AbPathData__s_getInstance_0 ⟨⟩)⟩)⟩), (UserConfigurationData__sget_UNCRYPTED_EXTENSION ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_documentString ↩ (Jm_get_1__hO ⟨(CryptFileReader__new_2 ⟨(UserConfigurationData__sget_UNCRYPTED_EXTENSION ⟨⟩), (UserConfigurationData__sget_ENCRYPTED_EXTENSION ⟨⟩)⟩), l_abPath⟩)
+    l_documentString ↩ (Jm_get_1__hO__xAbPath ⟨(CryptFileReader__new_2 ⟨(UserConfigurationData__sget_UNCRYPTED_EXTENSION ⟨⟩), (UserConfigurationData__sget_ENCRYPTED_EXTENSION ⟨⟩)⟩), l_abPath⟩)
     "jR" ! 0 = jexc
     l_document ↩ (DomDocumentHelper__s_create_1__hS ⟨l_documentString⟩)
     "jR" ! 0 = jexc
-    (UserConfigurationInterfaceFactory__s_getInstance_1__hO ⟨l_document⟩)
+    (UserConfigurationInterfaceFactory__s_getInstance_1__hO__xDocument ⟨l_document⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 UserConfigurationInterfaceFactory__s_getInstance_0 ← {𝕊 ⟨⟩:

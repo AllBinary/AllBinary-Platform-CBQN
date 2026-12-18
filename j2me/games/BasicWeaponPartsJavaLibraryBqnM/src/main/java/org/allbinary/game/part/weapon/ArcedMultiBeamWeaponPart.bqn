@@ -70,7 +70,7 @@ ArcedMultiBeamWeaponPart__new_7 ← {𝕊 ⟨p_animationInterface, p_sourceLayer
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface⟩:
+ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface ← {𝕊 ⟨this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface⟩:
   l_allbinaryLayerManager ← 0
   l_angle ← 0
   l_otherAngle ← 0
@@ -81,7 +81,7 @@ ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO ← {𝕊 ⟨this, p_allbinar
   l_next ← 0
   l_weaponLayer ← 0
   l_index ← 0
-  jfirst_N73847 ← 0
+  jfirst_N73862 ← 0
   jrval ← 0
   {𝕤
     l_allbinaryLayerManager ↩ p_allbinaryLayerManager
@@ -94,11 +94,11 @@ ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO ← {𝕊 ⟨this, p_allbinar
     l_next ↩ 0
     l_weaponLayer ↩ 0
     l_index ↩ 0
-    jfirst_N73847 ↩ 1
+    jfirst_N73862 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73847)) @
-    jfirst_N73847 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73862)) @
+    jfirst_N73862 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (ArcedMultiBeamWeaponPart__uget_total ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
@@ -113,8 +113,8 @@ ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO ← {𝕊 ⟨this, p_allbinar
           l_next ↩ (Ji ⟨(l_next + l_increment)⟩)
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73847)) @
-            jfirst_N73847 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73862)) @
+            jfirst_N73862 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

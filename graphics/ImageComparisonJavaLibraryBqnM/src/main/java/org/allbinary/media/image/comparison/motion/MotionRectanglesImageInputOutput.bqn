@@ -56,7 +56,7 @@ MotionRectanglesImageInputOutput__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MotionRectanglesImageInputOutput__m_save_1__pO ← {𝕊 ⟨this, p_frame⟩:
+MotionRectanglesImageInputOutput__m_save_1__pO__xLong ← {𝕊 ⟨this, p_frame⟩:
   l_frame ← 0
   l_commonStrings ← 0
   l_motionRectanglesResultsFrameCacheable ← 0
@@ -66,7 +66,7 @@ MotionRectanglesImageInputOutput__m_save_1__pO ← {𝕊 ⟨this, p_frame⟩:
     l_frame ↩ p_frame
     l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_motionRectanglesResultsFrameCacheable ↩ (Jm_get_1__hO ⟨(AllMotionRectanglesResultsCacheSingleton__s_getInstance_0 ⟨⟩), l_frame⟩)
+    l_motionRectanglesResultsFrameCacheable ↩ (Jm_get_1__hO__xLong ⟨(AllMotionRectanglesResultsCacheSingleton__s_getInstance_0 ⟨⟩), l_frame⟩)
     "jR" ! 0 = jexc
     (l_motionRectanglesResultsFrameCacheable ≠ 0) ◶ ⟨{𝕤
       (Jm_putF_3__hSOS ⟨(MotionRectanglesImageInputOutput__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_e5f925a0fa3a7bc5"⟩)⟩), (Jr_strOf ⟨l_frame⟩)⟩), this, (Jgetf_SAVE ⟨l_commonStrings⟩)⟩)
@@ -74,25 +74,25 @@ MotionRectanglesImageInputOutput__m_save_1__pO ← {𝕊 ⟨this, p_frame⟩:
     }, {𝕤
       l_motionRectangles ↩ (Jm_getMotionRectangles_0 ⟨l_motionRectanglesResultsFrameCacheable⟩)
       "jR" ! 0 = jexc
-      (Jm_save_2__hOO ⟨this, l_motionRectangles, l_frame⟩)
+      (Jm_save_2__hOO__xMotionRectangles_Long ⟨this, l_motionRectangles, l_frame⟩)
       "jR" ! 0 = jexc
-      l_motionRectanglesResultsFrameCacheable ↩ (Jm_get_1__hO ⟨(ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0 ⟨⟩), l_frame⟩)
-      "jR" ! 0 = jexc
-      l_motionRectangles ↩ (Jm_getMotionRectangles_0 ⟨l_motionRectanglesResultsFrameCacheable⟩)
-      "jR" ! 0 = jexc
-      (Jm_save_2__hOO ⟨this, l_motionRectangles, l_frame⟩)
-      "jR" ! 0 = jexc
-      l_motionRectanglesResultsFrameCacheable ↩ (Jm_get_1__hO ⟨(ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0 ⟨⟩), l_frame⟩)
+      l_motionRectanglesResultsFrameCacheable ↩ (Jm_get_1__hO__xLong ⟨(ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0 ⟨⟩), l_frame⟩)
       "jR" ! 0 = jexc
       l_motionRectangles ↩ (Jm_getMotionRectangles_0 ⟨l_motionRectanglesResultsFrameCacheable⟩)
       "jR" ! 0 = jexc
-      (Jm_save_2__hOO ⟨this, l_motionRectangles, l_frame⟩)
+      (Jm_save_2__hOO__xMotionRectangles_Long ⟨this, l_motionRectangles, l_frame⟩)
+      "jR" ! 0 = jexc
+      l_motionRectanglesResultsFrameCacheable ↩ (Jm_get_1__hO__xLong ⟨(ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0 ⟨⟩), l_frame⟩)
+      "jR" ! 0 = jexc
+      l_motionRectangles ↩ (Jm_getMotionRectangles_0 ⟨l_motionRectanglesResultsFrameCacheable⟩)
+      "jR" ! 0 = jexc
+      (Jm_save_2__hOO__xMotionRectangles_Long ⟨this, l_motionRectangles, l_frame⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MotionRectanglesImageInputOutput__m_save_2__pOO ← {𝕊 ⟨this, p_motionRectangles, p_frame⟩:
+MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long ← {𝕊 ⟨this, p_motionRectangles, p_frame⟩:
   l_motionRectangles ← 0
   l_frame ← 0
   l_commonStrings ← 0
@@ -106,16 +106,16 @@ MotionRectanglesImageInputOutput__m_save_2__pOO ← {𝕊 ⟨this, p_motionRecta
   l_bufferedImageInfo ← 0
   l_poolInterface ← 0
   l_index ← 0
-  jfirst_N72815 ← 0
+  jfirst_N72842 ← 0
   l_bufferedImageGraphicsArray ← 0
-  jfirst_N73216 ← 0
+  jfirst_N73243 ← 0
   l_rectangelList ← 0
   l_size ← 0
   l_index2 ← 0
-  jfirst_N73454 ← 0
+  jfirst_N73481 ← 0
   l_motionRectangle ← 0
   l_rectangle ← 0
-  jfirst_N73571 ← 0
+  jfirst_N73598 ← 0
   l_imagePersistanceUtil ← 0
   jrval ← 0
   {𝕤
@@ -172,22 +172,22 @@ MotionRectanglesImageInputOutput__m_save_2__pOO ← {𝕊 ⟨this, p_motionRecta
     l_poolInterface ↩ (BufferedImagePoolSingleton__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N72815 ↩ 1
+    jfirst_N72842 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72815)) @
-    jfirst_N72815 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72842)) @
+    jfirst_N72842 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
-          (Jr_aset ⟨l_bufferedImageCacheables, l_index, (Jm_remove_1__hO ⟨l_poolInterface, l_bufferedImageInfo⟩)⟩)
+          (Jr_aset ⟨l_bufferedImageCacheables, l_index, (Jm_remove_1__hO__xBufferedImageInfo ⟨l_poolInterface, l_bufferedImageInfo⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72815)) @
-            jfirst_N72815 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72842)) @
+            jfirst_N72842 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -203,11 +203,11 @@ MotionRectanglesImageInputOutput__m_save_2__pOO ← {𝕊 ⟨this, p_motionRecta
     l_bufferedImageGraphicsArray ↩ (Jr_newArray ⟨(MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N73216 ↩ 1
+    jfirst_N73243 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73216)) @
-    jfirst_N73216 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73243)) @
+    jfirst_N73243 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
@@ -217,8 +217,8 @@ MotionRectanglesImageInputOutput__m_save_2__pOO ← {𝕊 ⟨this, p_motionRecta
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73216)) @
-            jfirst_N73216 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73243)) @
+            jfirst_N73243 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -229,11 +229,11 @@ MotionRectanglesImageInputOutput__m_save_2__pOO ← {𝕊 ⟨this, p_motionRecta
     l_size ↩ (Jm_size_0 ⟨l_rectangelList⟩)
     "jR" ! 0 = jexc
     l_index2 ↩ 0
-    jfirst_N73454 ↩ 1
+    jfirst_N73481 ↩ 1
     {𝕤
       l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73454)) @
-    jfirst_N73454 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73481)) @
+    jfirst_N73481 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index2 < l_size))) ◶ ⟨0, {𝕤
@@ -246,11 +246,11 @@ MotionRectanglesImageInputOutput__m_save_2__pOO ← {𝕊 ⟨this, p_motionRecta
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N73571 ↩ 1
+          jfirst_N73598 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N73571)) @
-          jfirst_N73571 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N73598)) @
+          jfirst_N73598 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_index, (MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
@@ -264,8 +264,8 @@ MotionRectanglesImageInputOutput__m_save_2__pOO ← {𝕊 ⟨this, p_motionRecta
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N73571)) @
-                  jfirst_N73571 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N73598)) @
+                  jfirst_N73598 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -275,8 +275,8 @@ MotionRectanglesImageInputOutput__m_save_2__pOO ← {𝕊 ⟨this, p_motionRecta
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73454)) @
-            jfirst_N73454 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73481)) @
+            jfirst_N73481 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

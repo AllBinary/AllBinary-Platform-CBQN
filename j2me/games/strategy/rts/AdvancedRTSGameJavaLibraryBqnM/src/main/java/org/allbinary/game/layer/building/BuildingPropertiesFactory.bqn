@@ -68,12 +68,12 @@ BuildingPropertiesFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (BuildingPropertiesFactory__clinit ⟨⟩)
   (BuildingPropertiesFactory__sget_instance ⟨⟩)
 }
-BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO ← {𝕊 ⟨this, p_buildingLayer⟩:
+BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer ← {𝕊 ⟨this, p_buildingLayer⟩:
   l_buildingLayer ← 0
   l_buildingLayer ↩ p_buildingLayer
   (Ji ⟨(+´ ⟨(Jidiv ⟨10000, (Jm_getMaxLevel_0 ⟨l_buildingLayer⟩)⟩), (Jirem ⟨10000, (Jm_getMaxLevel_0 ⟨l_buildingLayer⟩)⟩)⟩)⟩)
 }
-BuildingPropertiesFactory__m_getDamageFloaters_1__pO ← {𝕊 ⟨this, p_buildingLayer⟩:
+BuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer ← {𝕊 ⟨this, p_buildingLayer⟩:
   l_buildingLayer ← 0
   l_damageFloaters ← 0
   jrval ← 0
@@ -92,7 +92,7 @@ BuildingPropertiesFactory__m_getDamageFloaters_1__pO ← {𝕊 ⟨this, p_buildi
     l_damageFloaters
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BuildingPropertiesFactory__m_getHealthBar_1__pO ← {𝕊 ⟨this, p_buildingLayer⟩:
+BuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer ← {𝕊 ⟨this, p_buildingLayer⟩:
   l_buildingLayer ← 0
   l_healthBar ← 0
   jrval ← 0
@@ -110,7 +110,7 @@ BuildingPropertiesFactory__m_getHealthBar_1__pO ← {𝕊 ⟨this, p_buildingLay
 BuildingPropertiesFactory__m_getHashtable_0 ← {𝕊 ⟨this⟩:
   (Jm_createHashtable_0 ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)
 }
-BuildingPropertiesFactory__m_getTrackingEvent_1__pO ← {𝕊 ⟨this, p_buildingLayer⟩:
+BuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer ← {𝕊 ⟨this, p_buildingLayer⟩:
   l_buildingLayer ← 0
   l_buildingLayer ↩ p_buildingLayer
   (TrackingEvent__new_1 ⟨l_buildingLayer⟩)

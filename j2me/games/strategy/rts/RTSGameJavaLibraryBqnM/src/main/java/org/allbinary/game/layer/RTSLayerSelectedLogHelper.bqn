@@ -74,7 +74,7 @@ RTSLayerSelectedLogHelper__s_getInstance_0 ← {𝕊 ⟨⟩:
   (RTSLayerSelectedLogHelper__clinit ⟨⟩)
   (RTSLayerSelectedLogHelper__sget_instanceC ⟨⟩)
 }
-RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_pathsList⟩:
+RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_pathsList⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_pathsList ← 0
   l_stringBuffer ← 0
@@ -94,14 +94,14 @@ RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO ← {𝕊
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_18039b2621ea34e1"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_pathsList⟩)⟩)
+    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO__xBasicArrayList ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_pathsList⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(RTSLayerSelectedLogHelper__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_bd1cc3f4aca80914"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_nextUnvisitedPathGeographicMapCellPosition, p_dx, p_dy, p_reason⟩:
+RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_nextUnvisitedPathGeographicMapCellPosition, p_dx, p_dy, p_reason⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_nextUnvisitedPathGeographicMapCellPosition ← 0
   l_dx ← 0
@@ -121,7 +121,7 @@ RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS ← {𝕊 ⟨this, p_associatedAd
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jgetf_SPACE ⟨(RTSLayerSelectedLogHelper__uget_commonSeps ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_nextUnvisitedPathGeographicMapCellPosition⟩)⟩)
+    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO__xGeographicMapCellPosition ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_nextUnvisitedPathGeographicMapCellPosition⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jgetf_DX_LABEL ⟨(RTSLayerSelectedLogHelper__uget_positionStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -142,7 +142,7 @@ RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS ← {𝕊 ⟨this, p_associatedAd
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_dx, p_dy, p_angleInfo, p_angle, p_movementAngle, p_evading, p_targetAngle⟩:
+RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_dx, p_dy, p_angleInfo, p_angle, p_movementAngle, p_evading, p_targetAngle⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_dx ← 0
   l_dy ← 0
@@ -208,7 +208,7 @@ RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI ← {𝕊 ⟨this, p_associated
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerSelectedLogHelper__m_doneMoving_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+RTSLayerSelectedLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   jrval ← 0
   {𝕤
@@ -218,7 +218,7 @@ RTSLayerSelectedLogHelper__m_doneMoving_1__pO ← {𝕊 ⟨this, p_associatedAdv
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerSelectedLogHelper__m_closeEnough_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+RTSLayerSelectedLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   jrval ← 0
   {𝕤
@@ -228,7 +228,7 @@ RTSLayerSelectedLogHelper__m_closeEnough_1__pO ← {𝕊 ⟨this, p_associatedAd
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerSelectedLogHelper__m_movingLeft_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+RTSLayerSelectedLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   jrval ← 0
   {𝕤
@@ -238,7 +238,7 @@ RTSLayerSelectedLogHelper__m_movingLeft_1__pO ← {𝕊 ⟨this, p_associatedAdv
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerSelectedLogHelper__m_movingRight_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+RTSLayerSelectedLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   jrval ← 0
   {𝕤
@@ -248,7 +248,7 @@ RTSLayerSelectedLogHelper__m_movingRight_1__pO ← {𝕊 ⟨this, p_associatedAd
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerSelectedLogHelper__m_movingUp_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+RTSLayerSelectedLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   jrval ← 0
   {𝕤
@@ -258,7 +258,7 @@ RTSLayerSelectedLogHelper__m_movingUp_1__pO ← {𝕊 ⟨this, p_associatedAdvan
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerSelectedLogHelper__m_movingDown_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+RTSLayerSelectedLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   jrval ← 0
   {𝕤
@@ -268,7 +268,7 @@ RTSLayerSelectedLogHelper__m_movingDown_1__pO ← {𝕊 ⟨this, p_associatedAdv
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   jrval ← 0
   {𝕤
@@ -278,7 +278,7 @@ RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO ← {𝕊 ⟨this, p_associa
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerSelectedLogHelper__m_evade_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+RTSLayerSelectedLogHelper__m_evade_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   jrval ← 0
   {𝕤
@@ -288,7 +288,7 @@ RTSLayerSelectedLogHelper__m_evade_1__pO ← {𝕊 ⟨this, p_associatedAdvanced
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerSelectedLogHelper__m_rotateLeft_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+RTSLayerSelectedLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   jrval ← 0
   {𝕤
@@ -298,7 +298,7 @@ RTSLayerSelectedLogHelper__m_rotateLeft_1__pO ← {𝕊 ⟨this, p_associatedAdv
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerSelectedLogHelper__m_rotateRight_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+RTSLayerSelectedLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   jrval ← 0
   {𝕤
@@ -308,7 +308,7 @@ RTSLayerSelectedLogHelper__m_rotateRight_1__pO ← {𝕊 ⟨this, p_associatedAd
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerSelectedLogHelper__m_handle_2__pOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_movementAngle⟩:
+RTSLayerSelectedLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_movementAngle⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_movementAngle ← 0
   jrval ← 0
@@ -320,7 +320,7 @@ RTSLayerSelectedLogHelper__m_handle_2__pOO ← {𝕊 ⟨this, p_associatedAdvanc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerSelectedLogHelper__m_noRotation_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+RTSLayerSelectedLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   jrval ← 0
   {𝕤
@@ -330,7 +330,7 @@ RTSLayerSelectedLogHelper__m_noRotation_1__pO ← {𝕊 ⟨this, p_associatedAdv
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_geographicMapCellHistory, p_currentGeographicMapCellPosition, p_pathList⟩:
+RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_geographicMapCellHistory, p_currentGeographicMapCellPosition, p_pathList⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_geographicMapCellHistory ← 0
   l_currentGeographicMapCellPosition ← 0
@@ -344,7 +344,7 @@ RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO ← {𝕊 ⟨this, p_associatedA
     l_pathList ↩ p_pathList
     l_stringUtil ↩ (StringUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_putF_3__hSOS ⟨(RTSLayerSelectedLogHelper__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jm_getName_0 ⟨l_associatedAdvancedRTSGameLayer⟩)⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_getTotalVisited_0 ⟨l_geographicMapCellHistory⟩)⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO ⟨l_stringUtil, l_currentGeographicMapCellPosition⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_52346bfe7b4c3e31"⟩)⟩)⟩), (Jm_toString_1__hO ⟨l_stringUtil, l_pathList⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_735be1e9bbb4eb06"⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(RTSLayerSelectedLogHelper__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jm_getName_0 ⟨l_associatedAdvancedRTSGameLayer⟩)⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_getTotalVisited_0 ⟨l_geographicMapCellHistory⟩)⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO__xGeographicMapCellPosition ⟨l_stringUtil, l_currentGeographicMapCellPosition⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_52346bfe7b4c3e31"⟩)⟩)⟩), (Jm_toString_1__hO__xBasicArrayList ⟨l_stringUtil, l_pathList⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_735be1e9bbb4eb06"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -62,7 +62,7 @@ OpenGLESImageTranslate__s_getInstance_0 ← {𝕊 ⟨⟩:
   (OpenGLESImageTranslate__clinit ⟨⟩)
   (OpenGLESImageTranslate__sget_instance ⟨⟩)
 }
-OpenGLESImageTranslate__m_translate_4__pOODD ← {𝕊 ⟨this, p_gl, p_openGLESImage, p_x, p_y⟩:
+OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float ← {𝕊 ⟨this, p_gl, p_openGLESImage, p_x, p_y⟩:
   l_gl ← 0
   l_openGLESImage ← 0
   l_x ← 0
@@ -73,12 +73,12 @@ OpenGLESImageTranslate__m_translate_4__pOODD ← {𝕊 ⟨this, p_gl, p_openGLES
     l_openGLESImage ↩ p_openGLESImage
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_translate_3__hODD ⟨(Jgetf_imageProcessor ⟨l_openGLESImage⟩), l_gl, l_x, l_y⟩)
+    (Jm_translate_3__hODD__xGL10_float_float ⟨(Jgetf_imageProcessor ⟨l_openGLESImage⟩), l_gl, l_x, l_y⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESImageTranslate__m_translate2_2__pOO ← {𝕊 ⟨this, p_gl, p_openGLESImage⟩:
+OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage ← {𝕊 ⟨this, p_gl, p_openGLESImage⟩:
   l_gl ← 0
   l_openGLESImage ← 0
   l_gl ↩ p_gl

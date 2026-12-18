@@ -72,7 +72,7 @@ ScaleProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ScaleProcessor__clinit ⟨⟩)
   (ScaleProcessor__sget_instanceC ⟨⟩)
 }
-ScaleProcessor__m_update_8__pOAAIDDDD ← {𝕊 ⟨this, p_originalImage, p_originalImageArray, p_ximageToShowArray, p_unused, p_scaleX, p_scaleY, p_maxScaleX, p_maxScaleY⟩:
+ScaleProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float ← {𝕊 ⟨this, p_originalImage, p_originalImageArray, p_ximageToShowArray, p_unused, p_scaleX, p_scaleY, p_maxScaleX, p_maxScaleY⟩:
   l_originalImage ← 0
   l_originalImageArray ← 0
   l_ximageToShowArray ← 0
@@ -92,12 +92,12 @@ ScaleProcessor__m_update_8__pOAAIDDDD ← {𝕊 ⟨this, p_originalImage, p_orig
     l_scaleY ↩ p_scaleY
     l_maxScaleX ↩ p_maxScaleX
     l_maxScaleY ↩ p_maxScaleY
-    (Jm_scale2_8__hOAAIDDDD ⟨(ScaleProcessor__uget_imageScaleUtil ⟨this⟩), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY⟩)
+    (Jm_scale2_8__hOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float ⟨(ScaleProcessor__uget_imageScaleUtil ⟨this⟩), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           "jB" ! 0
-            (Jm_scale2_8__hOAAIDDDD ⟨(ScaleProcessor__uget_imageScaleUtil ⟨this⟩), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY⟩)
+            (Jm_scale2_8__hOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float ⟨(ScaleProcessor__uget_imageScaleUtil ⟨this⟩), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

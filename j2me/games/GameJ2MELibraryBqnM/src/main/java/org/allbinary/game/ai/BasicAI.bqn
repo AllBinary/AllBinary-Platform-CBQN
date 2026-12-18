@@ -88,7 +88,7 @@ BasicAI__new_2 ← {𝕊 ⟨p_ownerLayerInterface, p_gameInput⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+BasicAI__m_processAI_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   jrval ← 0
   {𝕤

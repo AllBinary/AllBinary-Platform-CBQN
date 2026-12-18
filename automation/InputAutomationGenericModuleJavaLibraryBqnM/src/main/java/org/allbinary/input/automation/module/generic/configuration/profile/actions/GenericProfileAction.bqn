@@ -51,10 +51,10 @@ GenericProfileAction__init_2 ← {𝕊 ⟨this, p_genericProfileActionJPanel, p_
       (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_35a82b783e450de3"⟩)⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }, {𝕤
-      (GenericProfileAction__uset_name ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_actionNameNode⟩)⟩)
+      (GenericProfileAction__uset_name ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_actionNameNode⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
-    (Jm_setGenericProfileActionScript_1__hO ⟨this, (GenericProfileActionScript__new_2 ⟨(GenericProfileAction__uget_genericProfileActionJPanel ⟨this⟩), l_node⟩)⟩)
+    (Jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript ⟨this, (GenericProfileActionScript__new_2 ⟨(GenericProfileAction__uget_genericProfileActionJPanel ⟨this⟩), l_node⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -79,7 +79,7 @@ GenericProfileAction__init_1 ← {𝕊 ⟨this, p_name⟩:
     "jR" ! 0 = jexc
     (GenericProfileAction__initFields ⟨this⟩)
     (GenericProfileAction__uset_name ⟨this, l_name⟩)
-    (Jm_setGenericProfileActionScript_1__hO ⟨this, (GenericProfileActionScript__new_1 ⟨(GenericProfileAction__uget_genericProfileActionJPanel ⟨this⟩)⟩)⟩)
+    (Jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript ⟨this, (GenericProfileActionScript__new_1 ⟨(GenericProfileAction__uget_genericProfileActionJPanel ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -117,7 +117,7 @@ GenericProfileAction__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericProfileAction__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+GenericProfileAction__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   jrval ← 0
@@ -125,7 +125,7 @@ GenericProfileAction__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     l_document ↩ p_document
     l_node ↩ (ModDomHelper__s_createNodeWithValueNodes_3__hOSO ⟨l_document, (GenericProfileActionData__sget_NAME ⟨⟩), (Jm_toHashMap_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨(GenericProfileAction__u_getGenericProfileActionScript_0 ⟨this⟩), l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨(GenericProfileAction__u_getGenericProfileActionScript_0 ⟨this⟩), l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -133,7 +133,7 @@ GenericProfileAction__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
 GenericProfileAction__m_getGenericProfileActionScript_0 ← {𝕊 ⟨this⟩:
   (GenericProfileAction__uget_genericProfileActionScript ⟨this⟩)
 }
-GenericProfileAction__m_setGenericProfileActionScript_1__pO ← {𝕊 ⟨this, p_genericProfileActionScript⟩:
+GenericProfileAction__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript ← {𝕊 ⟨this, p_genericProfileActionScript⟩:
   l_genericProfileActionScript ← 0
   l_genericProfileActionScript ↩ p_genericProfileActionScript
   (GenericProfileAction__uset_genericProfileActionScript ⟨this, l_genericProfileActionScript⟩)

@@ -56,7 +56,7 @@ InputAutomationGenericModuleBundleActivator__m_init_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setInputAutomationModuleInterface_1__hU ⟨this, (Jm_getInputAutomationModuleInterfaceArray_0 ⟨l_inputAutomationGenericModuleServiceFactory⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setServiceFactory_1__hO ⟨this, l_inputAutomationGenericModuleServiceFactory⟩)
+    (Jm_setServiceFactory_1__hO__xInputAutomationGenericModuleServiceFactory ⟨this, l_inputAutomationGenericModuleServiceFactory⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

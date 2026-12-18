@@ -67,13 +67,13 @@ GeologicalResourceInfoHudPaintable__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (WaypointInfoHudPaintable__m_updateMeasurement_1__hO ⟨this, l_graphics⟩)
+    (WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     l_font ↩ (Jm_getFont_0 ⟨l_graphics⟩)
     "jR" ! 0 = jexc
@@ -87,7 +87,7 @@ GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 ← {𝕊 ⟨this⟩
   l_list ← 0
   l_total ← 0
   l_index ← 0
-  jfirst_N77123 ← 0
+  jfirst_N77138 ← 0
   l_geographicMapCellPosition ← 0
   jrval ← 0
   {𝕤
@@ -98,8 +98,8 @@ GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 ← {𝕊 ⟨this⟩
     "jR" ! 0 = jexc
     l_total ↩ 0
     l_index ↩ (Jm_size_0 ⟨l_list⟩)
-    jfirst_N77123 ↩ 1
-    jfirst_N77123 ↩ 0
+    jfirst_N77138 ↩ 1
+    jfirst_N77138 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -111,7 +111,7 @@ GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 ← {𝕊 ⟨this⟩
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N77123 ↩ 0
+            jfirst_N77138 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -122,12 +122,12 @@ GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 ← {𝕊 ⟨this⟩
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeologicalResourceInfoHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (WaypointInfoHudPaintable__m_paint_1__hO ⟨this, l_graphics⟩)
+    (WaypointInfoHudPaintable__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_paint_2__hOU ⟨(GeologicalResourceInfoHudPaintable__uget_keyvalueDrawString ⟨this⟩), l_graphics, (Ji ⟨(+´ ⟨(GeologicalResourceInfoHudPaintable__uget_y ⟨this⟩), (GeologicalResourceInfoHudPaintable__uget_fontHeight ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc

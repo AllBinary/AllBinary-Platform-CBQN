@@ -93,7 +93,7 @@ RaceTrackGeographicMapCellTypeFactory__m_getEndType_0 ← {𝕊 ⟨this⟩:
 RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0 ← {𝕊 ⟨this⟩:
   (Jm_getType_0 ⟨(RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE ⟨this⟩)⟩)
 }
-RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO ← {𝕊 ⟨this, p_cellType⟩:
+RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType ← {𝕊 ⟨this, p_cellType⟩:
   l_cellType ← 0
   l_cellType ↩ p_cellType
   ((≠´ ⟨l_cellType, (RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE ⟨this⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (≠´ ⟨l_cellType, (RaceTrackGeographicMapCellTypeFactory__uget_EASY_CELL_TYPE ⟨this⟩)⟩)}⟩ @) ◶ ⟨{𝕤

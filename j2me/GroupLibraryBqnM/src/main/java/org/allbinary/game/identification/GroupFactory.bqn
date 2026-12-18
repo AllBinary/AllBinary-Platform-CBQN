@@ -97,7 +97,7 @@ GroupFactory__m_getNextGroupByName_1__pS ← {𝕊 ⟨this, p_name⟩:
     l_group
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GroupFactory__m_init_2__pIA ← {𝕊 ⟨this, p_groups, p_nameArray⟩:
+GroupFactory__m_init_2__pIA__xshort_StringA ← {𝕊 ⟨this, p_groups, p_nameArray⟩:
   l_groups ← 0
   l_nameArray ← 0
   l_stringMaker ← 0
@@ -139,7 +139,7 @@ GroupFactory__m_init_2__pIA ← {𝕊 ⟨this, p_groups, p_nameArray⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⟩ @
-          (Jm_add_1__hO ⟨(GroupFactory__uget_list ⟨this⟩), (Group__new_2 ⟨l_name, (Jr_i16 ⟨(Ji ⟨(l_size + 3)⟩)⟩)⟩)⟩)
+          (Jm_add_1__hO__xGroup ⟨(GroupFactory__uget_list ⟨this⟩), (Group__new_2 ⟨l_name, (Jr_i16 ⟨(Ji ⟨(l_size + 3)⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

@@ -74,7 +74,7 @@ InitSql__init_1 ← {𝕊 ⟨this, p_databaseConnectionInfoInterface⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (InitSql__initFields ⟨this⟩)
-    (Jm_setDatabaseConnectionInfoInterface_1__hO ⟨this, l_databaseConnectionInfoInterface⟩)
+    (Jm_setDatabaseConnectionInfoInterface_1__hO__xDbConnectionInfo ⟨this, l_databaseConnectionInfoInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -96,7 +96,7 @@ InitSql__m_setTable_1__pS ← {𝕊 ⟨this, p_tableName⟩:
   (InitSql__uset_tableName ⟨this, l_tableName⟩)
   0
 }
-InitSql__m_setDatabaseConnectionInfoInterface_1__pO ← {𝕊 ⟨this, p_databaseConnectionInfoInterface⟩:
+InitSql__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo ← {𝕊 ⟨this, p_databaseConnectionInfoInterface⟩:
   l_databaseConnectionInfoInterface ← 0
   l_databaseConnectionInfoInterface ↩ p_databaseConnectionInfoInterface
   (InitSql__uset_databaseConnectionInfoInterface ⟨this, l_databaseConnectionInfoInterface⟩)
@@ -183,7 +183,7 @@ InitSql__m_dropTable_0 ← {𝕊 ⟨this⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InitSql__m_getRow_1__pO ← {𝕊 ⟨this, p_keysAndValues⟩:
+InitSql__m_getRow_1__pO__xHashMap ← {𝕊 ⟨this, p_keysAndValues⟩:
   l_keysAndValues ← 0
   l_stringBuffer ← 0
   l_result ← 0
@@ -191,7 +191,7 @@ InitSql__m_getRow_1__pO ← {𝕊 ⟨this, p_keysAndValues⟩:
   l_keyArray ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N76551 ← 0
+  jfirst_N76585 ← 0
   l_key ← 0
   l_value ← 0
   l_sqlStatement ← 0
@@ -199,7 +199,7 @@ InitSql__m_getRow_1__pO ← {𝕊 ⟨this, p_keysAndValues⟩:
   l_resultSetMetaData ← 0
   l_columnCount ← 0
   l_index ← 0
-  jfirst_N77366 ← 0
+  jfirst_N77400 ← 0
   l_columnName ← 0
   l_field ← 0
   l_e ← 0
@@ -225,11 +225,11 @@ InitSql__m_getRow_1__pO ← {𝕊 ⟨this, p_keysAndValues⟩:
           }⍟(jexc ≠ 0) @
           l_size ↩ (Jr_alen ⟨l_keyArray⟩)
           l_i ↩ 0
-          jfirst_N76551 ↩ 1
+          jfirst_N76585 ↩ 1
           {𝕤
             l_i ↩ (Ji ⟨(l_i + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N76551)) @
-          jfirst_N76551 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N76585)) @
+          jfirst_N76585 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -265,8 +265,8 @@ InitSql__m_getRow_1__pO ← {𝕊 ⟨this, p_keysAndValues⟩:
                 }⍟(<´ ⟨l_i, (Ji ⟨(l_size - 1)⟩)⟩) @
                   {𝕤
                     l_i ↩ (Ji ⟨(l_i + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N76551)) @
-                  jfirst_N76551 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N76585)) @
+                  jfirst_N76585 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -304,11 +304,11 @@ InitSql__m_getRow_1__pO ← {𝕊 ⟨this, p_keysAndValues⟩:
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 l_index ↩ 1
-                jfirst_N77366 ↩ 1
+                jfirst_N77400 ↩ 1
                 {𝕤
                   l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                }⍟(¬ (0 ≠ jfirst_N77366)) @
-                jfirst_N77366 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N77400)) @
+                jfirst_N77400 ↩ 0
                 {𝕤
                   {𝕤
                     (¬ (¬ (l_index ≤ l_columnCount))) ◶ ⟨0, {𝕤
@@ -326,8 +326,8 @@ InitSql__m_getRow_1__pO ← {𝕊 ⟨this, p_keysAndValues⟩:
                       }⍟(jexc ≠ 0) @
                         {𝕤
                           l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                        }⍟(¬ (0 ≠ jfirst_N77366)) @
-                        jfirst_N77366 ↩ 0
+                        }⍟(¬ (0 ≠ jfirst_N77400)) @
+                        jfirst_N77400 ↩ 0
                       1
                     }⟩ @
                   } •_while_ ⊢ 1
@@ -379,7 +379,7 @@ InitSql__m_getRow_1__pO ← {𝕊 ⟨this, p_keysAndValues⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InitSql__m_updateWhere_3__pSSO ← {𝕊 ⟨this, p_key, p_value, p_updatedKeyValuePairs⟩:
+InitSql__m_updateWhere_3__pSSO__xString_String_HashMap ← {𝕊 ⟨this, p_key, p_value, p_updatedKeyValuePairs⟩:
   l_key ← 0
   l_value ← 0
   l_updatedKeyValuePairs ← 0
@@ -387,7 +387,7 @@ InitSql__m_updateWhere_3__pSSO ← {𝕊 ⟨this, p_key, p_value, p_updatedKeyVa
   l_columnArray ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N78372 ← 0
+  jfirst_N78406 ← 0
   l_columnName ← 0
   l_columnValue ← 0
   l_sqlStatement ← 0
@@ -411,11 +411,11 @@ InitSql__m_updateWhere_3__pSSO ← {𝕊 ⟨this, p_key, p_value, p_updatedKeyVa
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           l_size ↩ (Jr_alen ⟨l_columnArray⟩)
           l_i ↩ 0
-          jfirst_N78372 ↩ 1
+          jfirst_N78406 ↩ 1
           {𝕤
             l_i ↩ (Ji ⟨(l_i + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N78372)) @
-          jfirst_N78372 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N78406)) @
+          jfirst_N78406 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -459,8 +459,8 @@ InitSql__m_updateWhere_3__pSSO ← {𝕊 ⟨this, p_key, p_value, p_updatedKeyVa
                 }⍟(<´ ⟨l_i, (Ji ⟨(l_size - 1)⟩)⟩) @
                   {𝕤
                     l_i ↩ (Ji ⟨(l_i + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N78372)) @
-                  jfirst_N78372 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N78406)) @
+                  jfirst_N78406 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -520,12 +520,12 @@ InitSql__m_updateWhere_3__pSSO ← {𝕊 ⟨this, p_key, p_value, p_updatedKeyVa
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InitSql__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
+InitSql__m_insert_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   l_stringBuffer ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N79780 ← 0
+  jfirst_N79814 ← 0
   l_value ← 0
   l_sqlStatement ← 0
   l_e ← 0
@@ -545,15 +545,15 @@ InitSql__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           l_i ↩ 0
-          jfirst_N79780 ↩ 1
+          jfirst_N79814 ↩ 1
           {𝕤
             l_i ↩ (Ji ⟨(l_i + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N79780)) @
-          jfirst_N79780 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N79814)) @
+          jfirst_N79814 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_i, (Ji ⟨(l_size - 1)⟩)⟩))) ◶ ⟨0, {𝕤
-                l_value ↩ (Jm_getValue_1__hO ⟨this, (Jm_get_1__hI ⟨l_values, l_i⟩)⟩)
+                l_value ↩ (Jm_getValue_1__hO__xString ⟨this, (Jm_get_1__hI ⟨l_values, l_i⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -567,8 +567,8 @@ InitSql__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_i ↩ (Ji ⟨(l_i + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N79780)) @
-                  jfirst_N79780 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N79814)) @
+                  jfirst_N79814 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -576,7 +576,7 @@ InitSql__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_value ↩ (Jm_getValue_1__hO ⟨this, (Jm_get_1__hI ⟨l_values, (Ji ⟨((Jm_size_0 ⟨l_values⟩) - 1)⟩)⟩)⟩)
+          l_value ↩ (Jm_getValue_1__hO__xString ⟨this, (Jm_get_1__hI ⟨l_values, (Ji ⟨((Jm_size_0 ⟨l_values⟩) - 1)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

@@ -73,7 +73,7 @@ NameSpaceRequestParam__init_2 ← {𝕊 ⟨this, p_nameSpace, p_value⟩:
     "jR" ! 0 = jexc
     l_sepTokenizer ↩ (Tokenizer__new_1 ⟨(NameSpaceRequestParamData__sget_SEP ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    l_nameSpaceWithPropertiesVector ↩ (Jm_getTokensFromString_2__hSO ⟨l_sepTokenizer, l_packages, (BasicArrayListD__new_0 ⟨⟩)⟩)
+    l_nameSpaceWithPropertiesVector ↩ (Jm_getTokensFromString_2__hSO__xString_BasicArrayListD ⟨l_sepTokenizer, l_packages, (BasicArrayListD__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_putF_3__hSOS ⟨(NameSpaceRequestParam__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_0a8f57f9cc70a5d7"⟩)⟩), (Jm_toString_0 ⟨l_nameSpaceWithPropertiesVector⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_0a2d77e0a4713c7c"⟩)⟩)⟩)
@@ -98,7 +98,7 @@ NameSpaceRequestParam__init_2 ← {𝕊 ⟨this, p_nameSpace, p_value⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_nameSpaceAndPropertiesVector ↩ (Jm_getTokensFromString_2__hSO ⟨l_nameSpaceAndPropertiesTokenizer, l_nameSpaceWithProperties, l_list⟩)
+          l_nameSpaceAndPropertiesVector ↩ (Jm_getTokensFromString_2__hSO__xString_BasicArrayList ⟨l_nameSpaceAndPropertiesTokenizer, l_nameSpaceWithProperties, l_list⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -132,7 +132,7 @@ NameSpaceRequestParam__init_2 ← {𝕊 ⟨this, p_nameSpace, p_value⟩:
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_put_2__hSO ⟨(NameSpaceRequestParam__uget_nameSpacePropertiesHashMap ⟨this⟩), (Jr_strOfLong ⟨l_packageIndex⟩), l_packagePropertiesHashMap⟩)
+              (Jm_put_2__hSO__xString_HashMap ⟨(NameSpaceRequestParam__uget_nameSpacePropertiesHashMap ⟨this⟩), (Jr_strOfLong ⟨l_packageIndex⟩), l_packagePropertiesHashMap⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -222,7 +222,7 @@ NameSpaceRequestParam__m_generatePackagePropertiesHashMap_1__pS ← {𝕊 ⟨thi
     "jR" ! 0 = jexc
     l_packagePropertiesHashMap ↩ (Jm_createHashMap_0 ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    l_propertyVector ↩ (Jm_getTokensFromString_2__hSO ⟨l_propertiesTokenizer, l_properties, (BasicArrayListD__new_0 ⟨⟩)⟩)
+    l_propertyVector ↩ (Jm_getTokensFromString_2__hSO__xString_BasicArrayListD ⟨l_propertiesTokenizer, l_properties, (BasicArrayListD__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_list ↩ (BasicArrayListD__new_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -242,7 +242,7 @@ NameSpaceRequestParam__m_generatePackagePropertiesHashMap_1__pS ← {𝕊 ⟨thi
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_propertyNameValueVector ↩ (Jm_getTokensFromString_2__hSO ⟨l_propertyTokenizer, l_property, l_list⟩)
+          l_propertyNameValueVector ↩ (Jm_getTokensFromString_2__hSO__xString_BasicArrayList ⟨l_propertyTokenizer, l_property, l_list⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

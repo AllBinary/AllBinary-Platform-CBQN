@@ -41,7 +41,7 @@ OpenGLProcessor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLProcessor__m_process_1__pO ← {𝕊 ⟨this, p_gl⟩:
+OpenGLProcessor__m_process_1__pO__xGL10 ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_gl ↩ p_gl
   0

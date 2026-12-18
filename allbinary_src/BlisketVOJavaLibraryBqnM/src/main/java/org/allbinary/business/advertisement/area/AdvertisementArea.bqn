@@ -100,7 +100,7 @@ AdvertisementArea__m_setDescription_1__pS ← {𝕊 ⟨this, p_description⟩:
   (AdvertisementArea__uset_description ⟨this, l_description⟩)
   0
 }
-AdvertisementArea__m_setConstraints_1__pO ← {𝕊 ⟨this, p_advertisementConstraintsInterface⟩:
+AdvertisementArea__m_setConstraints_1__pO__xAdvertisementAreaConstraintsInterface ← {𝕊 ⟨this, p_advertisementConstraintsInterface⟩:
   l_advertisementConstraintsInterface ← 0
   l_advertisementConstraintsInterface ↩ p_advertisementConstraintsInterface
   (AdvertisementArea__uset_advertisementAreaConstraintsInterface ⟨this, (AdvertisementArea__uget_advertisementAreaConstraintsInterface ⟨this⟩)⟩)

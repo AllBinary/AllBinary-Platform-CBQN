@@ -99,22 +99,22 @@ TouchButton__new_7 ← {𝕊 ⟨p_touchButtonInput, p_animationInterface, p_hint
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TouchButton__m_paintHint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+TouchButton__m_paintHint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paintXY_3__hOII ⟨(TouchButton__uget_hintAnimationInterface ⟨this⟩), l_graphics, (TouchButton__uget_animationX ⟨this⟩), (TouchButton__uget_hintAnimationY ⟨this⟩)⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(TouchButton__uget_hintAnimationInterface ⟨this⟩), l_graphics, (TouchButton__uget_animationX ⟨this⟩), (TouchButton__uget_hintAnimationY ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TouchButton__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+TouchButton__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paintXY_3__hOII ⟨(TouchButton__uget_animationInterface ⟨this⟩), l_graphics, (TouchButton__uget_animationX ⟨this⟩), (TouchButton__uget_animationY ⟨this⟩)⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(TouchButton__uget_animationInterface ⟨this⟩), l_graphics, (TouchButton__uget_animationX ⟨this⟩), (TouchButton__uget_animationY ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

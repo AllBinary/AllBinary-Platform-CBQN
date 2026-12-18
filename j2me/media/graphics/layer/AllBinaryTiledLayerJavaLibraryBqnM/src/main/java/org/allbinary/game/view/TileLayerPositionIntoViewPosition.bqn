@@ -63,7 +63,7 @@ TileLayerPositionIntoViewPosition__m_getY_0 ← {𝕊 ⟨this⟩:
 TileLayerPositionIntoViewPosition__m_getZ_0 ← {𝕊 ⟨this⟩:
   (Ji ⟨(-´ ⟨(ViewPosition__m_getZ_0 ⟨this⟩), (Jm_getZP_0 ⟨(TileLayerPositionIntoViewPosition__uget_tiledLayer ⟨this⟩)⟩)⟩)⟩)
 }
-TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO ← {𝕊 ⟨this, p_tiledLayer⟩:
+TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer ← {𝕊 ⟨this, p_tiledLayer⟩:
   l_tiledLayer ← 0
   l_tiledLayer ↩ p_tiledLayer
   (TileLayerPositionIntoViewPosition__uset_tiledLayer ⟨this, l_tiledLayer⟩)

@@ -50,7 +50,7 @@ SpecialAnalogRightGameInputProcessor__new_1 ← {𝕊 ⟨p_collidableDestroyable
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent, p_xAnalogValue⟩:
+SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent, p_xAnalogValue⟩:
   l_allbinaryLayerManager ← 0
   l_gameKeyEvent ← 0
   l_xAnalogValue ← 0

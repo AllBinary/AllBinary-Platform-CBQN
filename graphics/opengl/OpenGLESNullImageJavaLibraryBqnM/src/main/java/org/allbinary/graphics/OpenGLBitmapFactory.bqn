@@ -54,7 +54,7 @@ OpenGLBitmapFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (OpenGLBitmapFactory__clinit ⟨⟩)
   (OpenGLBitmapFactory__sget_instance ⟨⟩)
 }
-OpenGLBitmapFactory__m_createBitmap_3__pIIO ← {𝕊 ⟨this, p_width, p_height, p_config⟩:
+OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig ← {𝕊 ⟨this, p_width, p_height, p_config⟩:
   l_width ← 0
   l_height ← 0
   l_config ← 0
@@ -63,12 +63,12 @@ OpenGLBitmapFactory__m_createBitmap_3__pIIO ← {𝕊 ⟨this, p_width, p_height
   l_config ↩ p_config
   (OpenGLBitmap__new_1 ⟨(Jgetf_NULL_OBJECT ⟨(NullUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
 }
-OpenGLBitmapFactory__m_decodeStream_1__pO ← {𝕊 ⟨this, p_inputStream⟩:
+OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream ← {𝕊 ⟨this, p_inputStream⟩:
   l_inputStream ← 0
   l_inputStream ↩ p_inputStream
   (OpenGLBitmap__new_1 ⟨(Jgetf_NULL_OBJECT ⟨(NullUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
 }
-OpenGLBitmapFactory__m_createBitmap_1__pO ← {𝕊 ⟨this, p_image⟩:
+OpenGLBitmapFactory__m_createBitmap_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_image ↩ p_image
   (OpenGLBitmap__new_1 ⟨(Jgetf_NULL_OBJECT ⟨(NullUtil__s_getInstance_0 ⟨⟩)⟩)⟩)

@@ -67,7 +67,7 @@ WorkAreaJPanel__init_4 ← {𝕊 ⟨this, p_name, p_dimension, p_x, p_y⟩:
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           (WorkAreaJPanel__uset_name ⟨this, l_name⟩)
-          (Jm_initMyComponents_1__hO ⟨this, l_dimension⟩)
+          (Jm_initMyComponents_1__hO__xDimension ⟨this, l_dimension⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -79,7 +79,7 @@ WorkAreaJPanel__init_4 ← {𝕊 ⟨this, p_name, p_dimension, p_x, p_y⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(WorkAreaJPanel__uget_canvasJPanelList ⟨this⟩), l_canvasJPanel⟩)
+          (Jm_add_1__hO__xCanvasJPanel ⟨(WorkAreaJPanel__uget_canvasJPanelList ⟨this⟩), l_canvasJPanel⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -88,7 +88,7 @@ WorkAreaJPanel__init_4 ← {𝕊 ⟨this, p_name, p_dimension, p_x, p_y⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(WorkAreaJPanel__uget_canvasHolderJPanel ⟨this⟩), l_canvasJPanel⟩)
+          (Jm_add_1__hO__xComponent ⟨(WorkAreaJPanel__uget_canvasHolderJPanel ⟨this⟩), l_canvasJPanel⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -125,7 +125,7 @@ WorkAreaJPanel__init_2 ← {𝕊 ⟨this, p_workAreaDom, p_dimension⟩:
   l_canvasNodeList ← 0
   l_numberOfFrames ← 0
   l_index ← 0
-  jfirst_N75398 ← 0
+  jfirst_N75513 ← 0
   l_node ← 0
   l_canvasJPanel ← 0
   l_e ← 0
@@ -144,7 +144,7 @@ WorkAreaJPanel__init_2 ← {𝕊 ⟨this, p_workAreaDom, p_dimension⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_initMyComponents_1__hO ⟨this, l_dimension⟩)
+          (Jm_initMyComponents_1__hO__xDimension ⟨this, l_dimension⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -157,11 +157,11 @@ WorkAreaJPanel__init_2 ← {𝕊 ⟨this, p_workAreaDom, p_dimension⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N75398 ↩ 1
+          jfirst_N75513 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N75398)) @
-          jfirst_N75398 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N75513)) @
+          jfirst_N75513 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_numberOfFrames))) ◶ ⟨0, {𝕤
@@ -173,14 +173,14 @@ WorkAreaJPanel__init_2 ← {𝕊 ⟨this, p_workAreaDom, p_dimension⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_add_1__hO ⟨(WorkAreaJPanel__uget_canvasJPanelList ⟨this⟩), l_canvasJPanel⟩)
+                (Jm_add_1__hO__xCanvasJPanel ⟨(WorkAreaJPanel__uget_canvasJPanelList ⟨this⟩), l_canvasJPanel⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N75398)) @
-                  jfirst_N75398 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N75513)) @
+                  jfirst_N75513 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -189,7 +189,7 @@ WorkAreaJPanel__init_2 ← {𝕊 ⟨this, p_workAreaDom, p_dimension⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           (WorkAreaJPanel__uset_selectedFrame ⟨this, 0⟩)
-          (Jm_add_1__hO ⟨(WorkAreaJPanel__uget_canvasHolderJPanel ⟨this⟩), (Jm_getCurrentFrame_0 ⟨this⟩)⟩)
+          (Jm_add_1__hO__xComponent ⟨(WorkAreaJPanel__uget_canvasHolderJPanel ⟨this⟩), (Jm_getCurrentFrame_0 ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -228,7 +228,7 @@ WorkAreaJPanel__new_2 ← {𝕊 ⟨p_workAreaDom, p_dimension⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel__m_initMyComponents_1__pO ← {𝕊 ⟨this, p_dimension⟩:
+WorkAreaJPanel__m_initMyComponents_1__pO__xDimension ← {𝕊 ⟨this, p_dimension⟩:
   l_dimension ← 0
   l_gridBagLayout ← 0
   l_gridBagConstraints ← 0
@@ -240,11 +240,11 @@ WorkAreaJPanel__m_initMyComponents_1__pO ← {𝕊 ⟨this, p_dimension⟩:
     "jR" ! 0 = jexc
     (WorkAreaJPanel__uset_canvasHolderJPanel ⟨this, (JPanel__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setSize_1__hO ⟨(WorkAreaJPanel__uget_canvasHolderJPanel ⟨this⟩), l_dimension⟩)
+    (Jm_setSize_1__hO__xDimension ⟨(WorkAreaJPanel__uget_canvasHolderJPanel ⟨this⟩), l_dimension⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(WorkAreaJPanel__uget_canvasHolderJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 1⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(WorkAreaJPanel__uget_canvasHolderJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 1⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setSize_1__hO ⟨this, l_dimension⟩)
+    (Jm_setSize_1__hO__xDimension ⟨this, l_dimension⟩)
     "jR" ! 0 = jexc
     (WorkAreaJPanel__uset_canvasJPanelList ⟨this, (LinkedList__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
@@ -252,7 +252,7 @@ WorkAreaJPanel__m_initMyComponents_1__pO ← {𝕊 ⟨this, p_dimension⟩:
     "jR" ! 0 = jexc
     l_gridBagConstraints ↩ (GridBagConstraints__new_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(WorkAreaJPanel__uget_innerJPanel ⟨this⟩), l_gridBagLayout⟩)
+    (Jm_setLayout_1__hO__xGridBagLayout ⟨(WorkAreaJPanel__uget_innerJPanel ⟨this⟩), l_gridBagLayout⟩)
     "jR" ! 0 = jexc
     (Jsetf_gridx ⟨l_gridBagConstraints, 0⟩)
     (Jsetf_gridy ⟨l_gridBagConstraints, 0⟩)
@@ -262,9 +262,9 @@ WorkAreaJPanel__m_initMyComponents_1__pO ← {𝕊 ⟨this, p_dimension⟩:
     (Jsetf_weighty ⟨l_gridBagConstraints, 0.05⟩)
     l_toolJPanel ↩ (ToolJPanel__new_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_setConstraints_2__hOO ⟨l_gridBagLayout, l_toolJPanel, l_gridBagConstraints⟩)
+    (Jm_setConstraints_2__hOO__xToolJPanel_GridBagConstraints ⟨l_gridBagLayout, l_toolJPanel, l_gridBagConstraints⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(WorkAreaJPanel__uget_innerJPanel ⟨this⟩), l_toolJPanel⟩)
+    (Jm_add_1__hO__xToolJPanel ⟨(WorkAreaJPanel__uget_innerJPanel ⟨this⟩), l_toolJPanel⟩)
     "jR" ! 0 = jexc
     l_gridBagConstraints ↩ (GridBagConstraints__new_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -292,7 +292,7 @@ WorkAreaJPanel__m_initMyComponents_1__pO ← {𝕊 ⟨this, p_dimension⟩:
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(WorkAreaJPanel__uget_innerJPanel ⟨this⟩), (WorkAreaJPanel__uget_propertiesJPanel ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (MyCanvasEventService__s_addListener_1__hO ⟨this⟩)
+    (MyCanvasEventService__s_addListener_1__hO__xMyCanvasEventListener ⟨this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -301,7 +301,7 @@ WorkAreaJPanel__m_getCanvasHashMap_0 ← {𝕊 ⟨this⟩:
   l_canvasJPanelHashMap ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N77447 ← 0
+  jfirst_N77562 ← 0
   l_canvasJPanel ← 0
   jrval ← 0
   {𝕤
@@ -310,11 +310,11 @@ WorkAreaJPanel__m_getCanvasHashMap_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨(WorkAreaJPanel__uget_canvasJPanelList ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N77447 ↩ 1
+    jfirst_N77562 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77447)) @
-    jfirst_N77447 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N77562)) @
+    jfirst_N77562 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -328,8 +328,8 @@ WorkAreaJPanel__m_getCanvasHashMap_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77447)) @
-            jfirst_N77447 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N77562)) @
+            jfirst_N77562 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -369,7 +369,7 @@ WorkAreaJPanel__m_disableCanvas_0 ← {𝕊 ⟨this⟩:
 WorkAreaJPanel__m_enableCanvas_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_add_1__hO ⟨(WorkAreaJPanel__uget_canvasHolderJPanel ⟨this⟩), (Jm_getCurrentFrame_0 ⟨this⟩)⟩)
+    (Jm_add_1__hO__xComponent ⟨(WorkAreaJPanel__uget_canvasHolderJPanel ⟨this⟩), (Jm_getCurrentFrame_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -403,7 +403,7 @@ WorkAreaJPanel__m_changeZoom_1__pI ← {𝕊 ⟨this, p_factor⟩:
   l_factor ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N78385 ← 0
+  jfirst_N78500 ← 0
   l_canvasJPanel ← 0
   jrval ← 0
   {𝕤
@@ -411,11 +411,11 @@ WorkAreaJPanel__m_changeZoom_1__pI ← {𝕊 ⟨this, p_factor⟩:
     l_size ↩ (Jm_size_0 ⟨(WorkAreaJPanel__uget_canvasJPanelList ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N78385 ↩ 1
+    jfirst_N78500 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N78385)) @
-    jfirst_N78385 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N78500)) @
+    jfirst_N78500 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -429,8 +429,8 @@ WorkAreaJPanel__m_changeZoom_1__pI ← {𝕊 ⟨this, p_factor⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N78385)) @
-            jfirst_N78385 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N78500)) @
+            jfirst_N78500 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -442,13 +442,13 @@ WorkAreaJPanel__m_changeZoom_1__pI ← {𝕊 ⟨this, p_factor⟩:
 WorkAreaJPanel__m_getCurrentFrame_0 ← {𝕊 ⟨this⟩:
   (Jm_get_1__hI ⟨(WorkAreaJPanel__uget_canvasJPanelList ⟨this⟩), (WorkAreaJPanel__uget_selectedFrame ⟨this⟩)⟩)
 }
-WorkAreaJPanel__m_initDuplicate_1__pO ← {𝕊 ⟨this, p_newCanvasJPanel⟩:
+WorkAreaJPanel__m_initDuplicate_1__pO__xCanvasJPanel ← {𝕊 ⟨this, p_newCanvasJPanel⟩:
   l_newCanvasJPanel ← 0
   jrval ← 0
   {𝕤
     l_newCanvasJPanel ↩ p_newCanvasJPanel
     {𝕤
-      (Jm_add_1__hO ⟨(WorkAreaJPanel__uget_canvasJPanelList ⟨this⟩), l_newCanvasJPanel⟩)
+      (Jm_add_1__hO__xCanvasJPanel ⟨(WorkAreaJPanel__uget_canvasJPanelList ⟨this⟩), l_newCanvasJPanel⟩)
       "jR" ! 0 = jexc
       (Jm_select_1__hI ⟨this, (Ji ⟨((Jm_size_0 ⟨(WorkAreaJPanel__uget_canvasJPanelList ⟨this⟩)⟩) - 1)⟩)⟩)
       "jR" ! 0 = jexc
@@ -456,7 +456,7 @@ WorkAreaJPanel__m_initDuplicate_1__pO ← {𝕊 ⟨this, p_newCanvasJPanel⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel__m_duplicate_1__pO ← {𝕊 ⟨this, p_treeNode⟩:
+WorkAreaJPanel__m_duplicate_1__pO__xMutableTreeNode ← {𝕊 ⟨this, p_treeNode⟩:
   l_treeNode ← 0
   l_canvasJPanelHashMap ← 0
   l_frameInteger ← 0
@@ -467,13 +467,13 @@ WorkAreaJPanel__m_duplicate_1__pO ← {𝕊 ⟨this, p_treeNode⟩:
     l_canvasJPanelHashMap ↩ (Jm_getCanvasHashMap_0 ⟨this⟩)
     "jR" ! 0 = jexc
     {𝕤
-      l_frameInteger ↩ (Jm_get_1__hO ⟨l_canvasJPanelHashMap, l_treeNode⟩)
+      l_frameInteger ↩ (Jm_get_1__hO__xMutableTreeNode ⟨l_canvasJPanelHashMap, l_treeNode⟩)
       "jR" ! 0 = jexc
       l_canvasJPanel ↩ (Jm_get_1__hI ⟨(WorkAreaJPanel__uget_canvasJPanelList ⟨this⟩), (Jm_intValue_0 ⟨l_frameInteger⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_initDuplicate_1__hU ⟨this, (Jm_duplicate_0 ⟨l_canvasJPanel⟩)⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jm_containsKey_1__hO ⟨l_canvasJPanelHashMap, l_treeNode⟩)) @
+    }⍟(0 ≠ (Jm_containsKey_1__hO__xMutableTreeNode ⟨l_canvasJPanelHashMap, l_treeNode⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -482,7 +482,7 @@ WorkAreaJPanel__m_autoRotate_2__pII ← {𝕊 ⟨this, p_increments, p_totalAngl
   l_totalAngle ← 0
   l_incrementAngle ← 0
   l_index ← 0
-  jfirst_N79237 ← 0
+  jfirst_N79352 ← 0
   l_canvasJPanel ← 0
   l_newCanvasJPanel ← 0
   jrval ← 0
@@ -491,11 +491,11 @@ WorkAreaJPanel__m_autoRotate_2__pII ← {𝕊 ⟨this, p_increments, p_totalAngl
     l_totalAngle ↩ p_totalAngle
     l_incrementAngle ↩ (Jidiv ⟨l_totalAngle, l_increments⟩)
     l_index ↩ 1
-    jfirst_N79237 ↩ 1
+    jfirst_N79352 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N79237)) @
-    jfirst_N79237 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N79352)) @
+    jfirst_N79352 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_increments))) ◶ ⟨0, {𝕤
@@ -511,14 +511,14 @@ WorkAreaJPanel__m_autoRotate_2__pII ← {𝕊 ⟨this, p_increments, p_totalAngl
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_initDuplicate_1__hO ⟨this, l_newCanvasJPanel⟩)
+          (Jm_initDuplicate_1__hO__xCanvasJPanel ⟨this, l_newCanvasJPanel⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N79237)) @
-            jfirst_N79237 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79352)) @
+            jfirst_N79352 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -542,7 +542,7 @@ WorkAreaJPanel__m_autoExplode_2__pII ← {𝕊 ⟨this, p_numberOfFrames, p_expl
   l_numberOfFrames ← 0
   l_explodeType ← 0
   l_index ← 0
-  jfirst_N79638 ← 0
+  jfirst_N79753 ← 0
   l_canvasJPanel ← 0
   l_newCanvasJPanel ← 0
   jrval ← 0
@@ -550,11 +550,11 @@ WorkAreaJPanel__m_autoExplode_2__pII ← {𝕊 ⟨this, p_numberOfFrames, p_expl
     l_numberOfFrames ↩ p_numberOfFrames
     l_explodeType ↩ p_explodeType
     l_index ↩ 1
-    jfirst_N79638 ↩ 1
+    jfirst_N79753 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N79638)) @
-    jfirst_N79638 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N79753)) @
+    jfirst_N79753 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_numberOfFrames))) ◶ ⟨0, {𝕤
@@ -570,14 +570,14 @@ WorkAreaJPanel__m_autoExplode_2__pII ← {𝕊 ⟨this, p_numberOfFrames, p_expl
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_initDuplicate_1__hO ⟨this, l_newCanvasJPanel⟩)
+          (Jm_initDuplicate_1__hO__xCanvasJPanel ⟨this, l_newCanvasJPanel⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N79638)) @
-            jfirst_N79638 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79753)) @
+            jfirst_N79753 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -597,7 +597,7 @@ WorkAreaJPanel__m_autoMirror_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_mirror_0 ⟨l_newCanvasJPanel⟩)
     "jR" ! 0 = jexc
-    (Jm_initDuplicate_1__hO ⟨this, l_newCanvasJPanel⟩)
+    (Jm_initDuplicate_1__hO__xCanvasJPanel ⟨this, l_newCanvasJPanel⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -614,7 +614,7 @@ WorkAreaJPanel__m_select_1__pI ← {𝕊 ⟨this, p_index⟩:
       {𝕤
         (Jm_removeAll_0 ⟨(WorkAreaJPanel__uget_canvasHolderJPanel ⟨this⟩)⟩)
         "jR" ! 0 = jexc
-        (Jm_add_1__hO ⟨(WorkAreaJPanel__uget_canvasHolderJPanel ⟨this⟩), l_canvasJPanel⟩)
+        (Jm_add_1__hO__xCanvasJPanel ⟨(WorkAreaJPanel__uget_canvasHolderJPanel ⟨this⟩), l_canvasJPanel⟩)
         "jR" ! 0 = jexc
         (WorkAreaJPanel__uset_selectedFrame ⟨this, l_index⟩)
         (Jm_changed_0 ⟨l_canvasJPanel⟩)
@@ -628,7 +628,7 @@ WorkAreaJPanel__m_select_1__pI ← {𝕊 ⟨this, p_index⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel__m_select_1__pO ← {𝕊 ⟨this, p_treeNode⟩:
+WorkAreaJPanel__m_select_1__pO__xMutableTreeNode ← {𝕊 ⟨this, p_treeNode⟩:
   l_treeNode ← 0
   l_canvasJPanelHashMap ← 0
   l_frameInteger ← 0
@@ -637,7 +637,7 @@ WorkAreaJPanel__m_select_1__pO ← {𝕊 ⟨this, p_treeNode⟩:
     l_treeNode ↩ p_treeNode
     l_canvasJPanelHashMap ↩ (Jm_getCanvasHashMap_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    l_frameInteger ↩ (Jm_get_1__hO ⟨l_canvasJPanelHashMap, l_treeNode⟩)
+    l_frameInteger ↩ (Jm_get_1__hO__xMutableTreeNode ⟨l_canvasJPanelHashMap, l_treeNode⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_select_1__hI ⟨this, (Jm_intValue_0 ⟨l_frameInteger⟩)⟩)
@@ -657,7 +657,7 @@ WorkAreaJPanel__m_toDocument_0 ← {𝕊 ⟨this⟩:
   l_framesNode ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N81123 ← 0
+  jfirst_N81238 ← 0
   l_canvasJPanel ← 0
   jrval ← 0
   {𝕤
@@ -669,18 +669,18 @@ WorkAreaJPanel__m_toDocument_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_nameTextNode ↩ (Jm_createTextNode_1__hS ⟨(WorkAreaJPanel__sget_document ⟨⟩), (WorkAreaJPanel__uget_name ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_nameNode, l_nameTextNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_nameNode, l_nameTextNode⟩)
     "jR" ! 0 = jexc
     l_framesNode ↩ (Jm_createElement_1__hS ⟨(WorkAreaJPanel__sget_document ⟨⟩), (WorkAreaDom__sget_FRAMES ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨(WorkAreaJPanel__uget_canvasJPanelList ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N81123 ↩ 1
+    jfirst_N81238 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N81123)) @
-    jfirst_N81123 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N81238)) @
+    jfirst_N81238 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -694,18 +694,18 @@ WorkAreaJPanel__m_toDocument_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N81123)) @
-            jfirst_N81123 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N81238)) @
+            jfirst_N81238 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_workAreaNode, l_nameNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_workAreaNode, l_nameNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_workAreaNode, l_framesNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_workAreaNode, l_framesNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨(WorkAreaJPanel__sget_document ⟨⟩), l_workAreaNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨(WorkAreaJPanel__sget_document ⟨⟩), l_workAreaNode⟩)
     "jR" ! 0 = jexc
     (WorkAreaJPanel__uget_document ⟨this⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -715,16 +715,16 @@ WorkAreaJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
   {𝕤
     (WorkAreaJPanel__uset_innerJPanel ⟨this, (JPanel__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (WorkAreaJPanel__u_setLayout_1__hO ⟨this, (GridLayout__new_2 ⟨1, 1⟩)⟩)
+    (WorkAreaJPanel__u_setLayout_1__hO__xGridLayout ⟨this, (GridLayout__new_2 ⟨1, 1⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addKeyListener_1__hO ⟨(WorkAreaJPanel__uget_innerJPanel ⟨this⟩), (WorkAreaJPanel_1__new_1 ⟨this⟩)⟩)
+    (Jm_addKeyListener_1__hO__xKeyAdapter ⟨(WorkAreaJPanel__uget_innerJPanel ⟨this⟩), (WorkAreaJPanel_1__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (WorkAreaJPanel__u_add_1__hO ⟨this, (WorkAreaJPanel__uget_innerJPanel ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -734,7 +734,7 @@ WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -744,7 +744,7 @@ WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -754,27 +754,27 @@ WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel__m_keyPressed_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
+WorkAreaJPanel__m_keyPressed_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_keyEvent⟩:
   l_keyEvent ← 0
   jrval ← 0
   {𝕤
     l_keyEvent ↩ p_keyEvent
-    (Jm_keyPressed_1__hO ⟨(Jm_getCurrentFrame_0 ⟨this⟩), l_keyEvent⟩)
+    (Jm_keyPressed_1__hO__xAwtKeyEvent ⟨(Jm_getCurrentFrame_0 ⟨this⟩), l_keyEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel__m_keyReleased_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
+WorkAreaJPanel__m_keyReleased_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_keyEvent⟩:
   l_keyEvent ← 0
   l_keyEvent ↩ p_keyEvent
   0
 }
-WorkAreaJPanel__m_keyTyped_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
+WorkAreaJPanel__m_keyTyped_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_keyEvent⟩:
   l_keyEvent ← 0
   l_keyEvent ↩ p_keyEvent
   0
 }
-WorkAreaJPanel__m_delete_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJPanel__m_delete_1__pO__xMyCanvasEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_canvasJPanelHashMap ← 0
   l_frameInt ← 0
@@ -796,7 +796,7 @@ WorkAreaJPanel__m_delete_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel__m_duplicate_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJPanel__m_duplicate_1__pO__xMyCanvasEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -806,7 +806,7 @@ WorkAreaJPanel__m_duplicate_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel__m_select_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJPanel__m_select_1__pO__xMyCanvasEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -818,7 +818,7 @@ WorkAreaJPanel__m_select_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel__m_rotate_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJPanel__m_rotate_1__pO__xMyCanvasEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_canvasJPanelHashMap ← 0
   l_treeNode ← 0
@@ -846,7 +846,7 @@ WorkAreaJPanel__m_rotate_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel__m_explode_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJPanel__m_explode_1__pO__xMyCanvasEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -856,7 +856,7 @@ WorkAreaJPanel__m_explode_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel__m_autoExplode_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJPanel__m_autoExplode_1__pO__xMyCanvasEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -877,7 +877,7 @@ WorkAreaJPanel__m_center_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel__m_center_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJPanel__m_center_1__pO__xMyCanvasEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -890,7 +890,7 @@ WorkAreaJPanel__m_center_1__pO ← {𝕊 ⟨this, p_evt⟩:
 WorkAreaJPanel__m_run_0 ← {𝕊 ⟨this⟩:
   l_size ← 0
   l_index ← 0
-  jfirst_N83661 ← 0
+  jfirst_N83776 ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
@@ -911,11 +911,11 @@ WorkAreaJPanel__m_run_0 ← {𝕊 ⟨this⟩:
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                   l_index ↩ 0
-                  jfirst_N83661 ↩ 1
+                  jfirst_N83776 ↩ 1
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N83661)) @
-                  jfirst_N83661 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N83776)) @
+                  jfirst_N83776 ↩ 0
                   {𝕤
                     {𝕤
                       (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -932,8 +932,8 @@ WorkAreaJPanel__m_run_0 ← {𝕊 ⟨this⟩:
                         }⍟(jexc ≠ 0) @
                           {𝕤
                             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                          }⍟(¬ (0 ≠ jfirst_N83661)) @
-                          jfirst_N83661 ↩ 0
+                          }⍟(¬ (0 ≠ jfirst_N83776)) @
+                          jfirst_N83776 ↩ 0
                         1
                       }⟩ @
                     } •_while_ ⊢ 1
@@ -988,32 +988,32 @@ WorkAreaJPanel_1__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel_1__m_keyTyped_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJPanel_1__m_keyTyped_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU ⟨this, l_evt⟩)
+    (WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU__xAwtKeyEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel_1__m_keyPressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJPanel_1__m_keyPressed_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU ⟨this, l_evt⟩)
+    (WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU__xAwtKeyEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJPanel_1__m_keyReleased_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJPanel_1__m_keyReleased_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU ⟨this, l_evt⟩)
+    (WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU__xAwtKeyEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

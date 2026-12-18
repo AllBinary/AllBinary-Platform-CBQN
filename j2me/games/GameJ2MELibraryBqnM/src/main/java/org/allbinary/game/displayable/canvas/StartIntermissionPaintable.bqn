@@ -70,7 +70,7 @@ StartIntermissionPaintable__init_4 ← {𝕊 ⟨this, p_gameCanvas, p_stringArra
     (StartIntermissionPaintable__uset_stringArray ⟨this, l_stringArray⟩)
     (StartIntermissionPaintable__uset_lastWidth ⟨this, (Jr_newArray ⟨(Jr_alen ⟨(StartIntermissionPaintable__uget_stringArray ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     (StartIntermissionPaintable__uset_color ⟨this, (Jm_intValue_0 ⟨l_basicColor⟩)⟩)
     "jR" ! 0 = jexc
@@ -91,7 +91,7 @@ StartIntermissionPaintable__new_4 ← {𝕊 ⟨p_gameCanvas, p_stringArray, p_ba
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StartIntermissionPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -106,17 +106,17 @@ StartIntermissionPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graph
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StartIntermissionPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+StartIntermissionPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_existingFont ← 0
   l_displayInfo ← 0
   l_beginWidth ← 0
   l_index ← 0
-  jfirst_N83722 ← 0
+  jfirst_N83800 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(StartIntermissionPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(StartIntermissionPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     l_existingFont ↩ (Jm_getFont_0 ⟨l_graphics⟩)
     "jR" ! 0 = jexc
@@ -128,11 +128,11 @@ StartIntermissionPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     "jR" ! 0 = jexc
     l_beginWidth ↩ 0
     l_index ↩ (Ji ⟨((Jr_alen ⟨(StartIntermissionPaintable__uget_lineYOffsetArray ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N83722 ↩ 1
+    jfirst_N83800 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N83722)) @
-    jfirst_N83722 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N83800)) @
+    jfirst_N83800 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -152,15 +152,15 @@ StartIntermissionPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N83722)) @
-            jfirst_N83722 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N83800)) @
+            jfirst_N83800 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
     (StartIntermissionPaintable__uset_hasChanged ⟨this, 0⟩)
-    (Jm_setFont_2__hOO ⟨(StartIntermissionPaintable__uget_fontDebugFactory ⟨this⟩), l_existingFont, l_graphics⟩)
+    (Jm_setFont_2__hOO__xFont_Graphics ⟨(StartIntermissionPaintable__uget_fontDebugFactory ⟨this⟩), l_existingFont, l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -168,7 +168,7 @@ StartIntermissionPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
 StartIntermissionPaintable__m_update_0 ← {𝕊 ⟨this⟩:
   l_level ← 0
   l_index ← 0
-  jfirst_N84468 ← 0
+  jfirst_N84546 ← 0
   jrval ← 0
   {𝕤
     l_level ↩ (Jm_getCurrentLevel_0 ⟨(Jm_getGameInfo_0 ⟨(Jm_getLayerManager_0 ⟨(StartIntermissionPaintable__uget_gameCanvas ⟨this⟩)⟩)⟩)⟩)
@@ -176,11 +176,11 @@ StartIntermissionPaintable__m_update_0 ← {𝕊 ⟨this⟩:
     (Jr_aset ⟨(StartIntermissionPaintable__uget_stringArray ⟨this⟩), 0, (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (StartIntermissionPaintable__uget_BEGIN_LEVEL ⟨this⟩)⟩), l_level⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jr_alen ⟨(StartIntermissionPaintable__uget_stringArray ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N84468 ↩ 1
+    jfirst_N84546 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N84468)) @
-    jfirst_N84468 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N84546)) @
+    jfirst_N84546 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 1))) ◶ ⟨0, {𝕤
@@ -190,8 +190,8 @@ StartIntermissionPaintable__m_update_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N84468)) @
-            jfirst_N84468 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N84546)) @
+            jfirst_N84546 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -200,7 +200,7 @@ StartIntermissionPaintable__m_update_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StartIntermissionPaintable__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_basicColor ↩ p_basicColor
   (StartIntermissionPaintable__uset_basicColor ⟨this, l_basicColor⟩)

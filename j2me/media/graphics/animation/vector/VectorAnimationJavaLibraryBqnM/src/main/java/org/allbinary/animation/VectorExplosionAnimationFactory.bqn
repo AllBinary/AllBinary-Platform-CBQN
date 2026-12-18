@@ -47,7 +47,7 @@ VectorExplosionAnimationFactory__init_2 ← {𝕊 ⟨this, p_basicColor, p_anima
     "jR" ! 0 = jexc
     (VectorExplosionAnimationFactory__initFields ⟨this⟩)
     (VectorExplosionAnimationFactory__uset_animationBehaviorFactory ⟨this, l_animationBehaviorFactory⟩)
-    (Jm_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -63,7 +63,7 @@ VectorExplosionAnimationFactory__new_2 ← {𝕊 ⟨p_basicColor, p_animationBeh
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO ← {𝕊 ⟨this, p_animationInterface⟩:
+VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation ← {𝕊 ⟨this, p_animationInterface⟩:
   l_animationInterface ← 0
   l_vectorRotationAnimationInterface ← 0
   l_frame ← 0
@@ -82,7 +82,7 @@ VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO ← {𝕊 ⟨this,
     (VectorRotationAnimation__new_3 ⟨l_points, (Jm_getBasicColorP_0 ⟨this⟩), (Jm_getOrCreateInstance_0 ⟨(VectorExplosionAnimationFactory__uget_animationBehaviorFactory ⟨this⟩)⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorExplosionAnimationFactory__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_basicColor ↩ p_basicColor
   (VectorExplosionAnimationFactory__uset_basicColor ⟨this, l_basicColor⟩)

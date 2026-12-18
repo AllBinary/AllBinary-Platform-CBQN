@@ -69,15 +69,15 @@ CompleteMotionGestureInputEventHandler__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CompleteMotionGestureInputEventHandler__m_addListener_1__pO ← {𝕊 ⟨this, p_completeMotionGestureInputEventListener⟩:
+CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener ← {𝕊 ⟨this, p_completeMotionGestureInputEventListener⟩:
   l_completeMotionGestureInputEventListener ← 0
   jrval ← 0
   {𝕤
     l_completeMotionGestureInputEventListener ↩ p_completeMotionGestureInputEventListener
     {𝕤
-      (Jm_add_1__hO ⟨(CompleteMotionGestureInputEventHandler__uget_list ⟨this⟩), l_completeMotionGestureInputEventListener⟩)
+      (Jm_add_1__hO__xCompleteMotionGestureInputEventListener ⟨(CompleteMotionGestureInputEventHandler__uget_list ⟨this⟩), l_completeMotionGestureInputEventListener⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(CompleteMotionGestureInputEventHandler__uget_list ⟨this⟩), l_completeMotionGestureInputEventListener⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xCompleteMotionGestureInputEventListener ⟨(CompleteMotionGestureInputEventHandler__uget_list ⟨this⟩), l_completeMotionGestureInputEventListener⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -91,19 +91,19 @@ CompleteMotionGestureInputEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨this
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CompleteMotionGestureInputEventHandler__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_remove_1__hO ⟨(CompleteMotionGestureInputEventHandler__uget_list ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_remove_1__hO__xEventListenerInterface ⟨(CompleteMotionGestureInputEventHandler__uget_list ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_removeListener_1__hO ⟨this, l_eventListenerInterface⟩)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_index ← 0
   jfirst_N67801 ← 0
@@ -122,7 +122,7 @@ CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_e
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_onCompleteMotionGestureInputEvent_1__hO ⟨l_completeMotionGestureInputEventListener, l_eventObject⟩)
+                (Jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent ⟨l_completeMotionGestureInputEventListener, l_eventObject⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -149,12 +149,12 @@ CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_e
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_fireEvent_1__hO ⟨this, l_eventObject⟩)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject ⟨this, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CompleteMotionGestureInputEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+CompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_completeMotionGestureInputEventListenerInterface ← 0
@@ -163,7 +163,7 @@ CompleteMotionGestureInputEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_ev
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_completeMotionGestureInputEventListenerInterface ↩ l_eventListenerInterface
-    (Jm_onCompleteMotionGestureInputEvent_1__hO ⟨l_completeMotionGestureInputEventListenerInterface, l_eventObject⟩)
+    (Jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent ⟨l_completeMotionGestureInputEventListenerInterface, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

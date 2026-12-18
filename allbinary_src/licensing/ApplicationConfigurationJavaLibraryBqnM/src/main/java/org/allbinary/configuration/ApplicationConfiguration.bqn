@@ -168,7 +168,7 @@ ApplicationConfiguration__m_write_0 ← {𝕊 ⟨this⟩:
   l_fileOutputStream ← 0
   l_dataOutputStream ← 0
   l_e ← 0
-  jsave_N73076 ← 0
+  jsave_N73196 ← 0
   jrval ← 0
   {𝕤
     l_closeable ↩ (NullCloseable__sget_NULL_CLOSEABLE ⟨⟩)
@@ -238,18 +238,18 @@ ApplicationConfiguration__m_write_0 ← {𝕊 ⟨this⟩:
       (Jthrow ⟨l_e⟩)
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
-    jsave_N73076 ↩ jexc
+    jsave_N73196 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_closeable⟩)
+    (Jm_close_1__hO__xCloseable ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_closeable⟩)
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N73076
+      jexc ↩ jsave_N73196
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ApplicationConfiguration__m_update_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
+ApplicationConfiguration__m_update_1__pO__xFeature ← {𝕊 ⟨this, p_gameFeature⟩:
   l_gameFeature ← 0
   l_features ← 0
   jrval ← 0
@@ -258,7 +258,7 @@ ApplicationConfiguration__m_update_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
     {𝕤
       l_features ↩ (Features__s_getInstance_0 ⟨⟩)
       "jR" ! 0 = jexc
-      (0 ≠ (Jm_isFeature_1__hO ⟨l_features, l_gameFeature⟩)) ◶ ⟨{𝕤
+      (0 ≠ (Jm_isFeature_1__hO__xFeature ⟨l_features, l_gameFeature⟩)) ◶ ⟨{𝕤
         {𝕤
           (Jm_setFullscreen_1__hZ ⟨this, 0⟩)
           "jR" ! 0 = jexc

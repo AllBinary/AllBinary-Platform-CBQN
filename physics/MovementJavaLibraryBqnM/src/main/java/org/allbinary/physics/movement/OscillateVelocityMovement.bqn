@@ -57,12 +57,12 @@ OscillateVelocityMovement__new_3 ← {𝕊 ⟨p_speedBasicDecimal, p_oscillateMi
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OscillateVelocityMovement__m_process_1__pO ← {𝕊 ⟨this, p_layer⟩:
+OscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer ← {𝕊 ⟨this, p_layer⟩:
   l_layer ← 0
   jrval ← 0
   {𝕤
     l_layer ↩ p_layer
-    (BasicConstantVelocityMovement__m_process_1__hO ⟨this, l_layer⟩)
+    (BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer ⟨this, l_layer⟩)
     "jR" ! 0 = jexc
     (<´ ⟨(OscillateVelocityMovement__uget_oscillate ⟨this⟩), (OscillateVelocityMovement__uget_oscillateMin ⟨this⟩)⟩) ◶ ⟨{𝕤
       {𝕤

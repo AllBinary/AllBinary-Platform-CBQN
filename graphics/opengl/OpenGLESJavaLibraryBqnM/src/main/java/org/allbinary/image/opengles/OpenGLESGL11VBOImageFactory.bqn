@@ -47,7 +47,7 @@ OpenGLESGL11VBOImageFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_image, p_bitmapFactory, p_textureFactory⟩:
+OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory ← {𝕊 ⟨this, p_image, p_bitmapFactory, p_textureFactory⟩:
   l_image ← 0
   l_bitmapFactory ← 0
   l_textureFactory ← 0

@@ -43,7 +43,7 @@ IntPermutationVisitor__new_1 ← {𝕊 ⟨p_data⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-IntPermutationVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+IntPermutationVisitor__m_visit_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   jrval ← 0
   {𝕤
@@ -55,7 +55,7 @@ IntPermutationVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
     (Jgetf_NULL_OBJECT ⟨(NullUtil__s_getInstance_0 ⟨⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-IntPermutationVisitor__m_print_1__pA ← {𝕊 ⟨this, p_data⟩:
+IntPermutationVisitor__m_print_1__pA__xintA ← {𝕊 ⟨this, p_data⟩:
   l_data ← 0
   l_stringBuilder ← 0
   jrval ← 0
@@ -63,12 +63,12 @@ IntPermutationVisitor__m_print_1__pA ← {𝕊 ⟨this, p_data⟩:
     l_data ↩ p_data
     l_stringBuilder ↩ (StringMaker__new_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_print_2__hAO ⟨this, l_data, l_stringBuilder⟩)
+    (Jm_print_2__hAO__xintA_StringMaker ⟨this, l_data, l_stringBuilder⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-IntPermutationVisitor__m_print_2__pAO ← {𝕊 ⟨this, p_data, p_stringBuilder⟩:
+IntPermutationVisitor__m_print_2__pAO__xintA_StringMaker ← {𝕊 ⟨this, p_data, p_stringBuilder⟩:
   l_data ← 0
   l_stringBuilder ← 0
   l_commonSeps ← 0

@@ -57,7 +57,7 @@ ConstantVelocityNotifyViewChangeMovement__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII ← {𝕊 ⟨this, p_speedBasicDecimal, p_angle, p_otherAngle⟩:
+ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int ← {𝕊 ⟨this, p_speedBasicDecimal, p_angle, p_otherAngle⟩:
   l_speedBasicDecimal ← 0
   l_angle ← 0
   l_otherAngle ← 0
@@ -75,7 +75,7 @@ ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII ← {𝕊 ⟨this, p_sp
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII ← {𝕊 ⟨this, p_layer, p_radius, p_angle, p_otherAngle⟩:
+ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int ← {𝕊 ⟨this, p_layer, p_radius, p_angle, p_otherAngle⟩:
   l_layer ← 0
   l_radius ← 0
   l_angle ← 0
@@ -103,7 +103,7 @@ ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII ← {𝕊
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ConstantVelocityNotifyViewChangeMovement__m_process_1__pO ← {𝕊 ⟨this, p_layer⟩:
+ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer ← {𝕊 ⟨this, p_layer⟩:
   l_layer ← 0
   l_x ← 0
   l_y ← 0

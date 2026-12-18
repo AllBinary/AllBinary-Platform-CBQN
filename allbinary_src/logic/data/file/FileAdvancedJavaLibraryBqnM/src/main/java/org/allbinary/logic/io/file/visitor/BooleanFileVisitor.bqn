@@ -42,7 +42,7 @@ BooleanFileVisitor__init_1 ← {𝕊 ⟨this, p_filterStringBasicArrayList⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (BooleanFileVisitor__initFields ⟨this⟩)
-    (Jm_setFilterStringBasicArrayList_1__hO ⟨this, l_filterStringBasicArrayList⟩)
+    (Jm_setFilterStringBasicArrayList_1__hO__xBasicArrayList ⟨this, l_filterStringBasicArrayList⟩)
     "jR" ! 0 = jexc
     (PreLogUtil__s_put_3__hSOS ⟨(Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_85665084e6b2facc"⟩)⟩), (Jm_toString_0 ⟨(Jm_getFilterStringBasicArrayList_0 ⟨this⟩)⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(BooleanFileVisitor__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -60,12 +60,12 @@ BooleanFileVisitor__new_1 ← {𝕊 ⟨p_filterStringBasicArrayList⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BooleanFileVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+BooleanFileVisitor__m_visit_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
-  (Jm_visit_1__hO ⟨this, l_anyType⟩)
+  (Jm_visit_1__hO__xAbFile ⟨this, l_anyType⟩)
 }
-BooleanFileVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_file⟩:
+BooleanFileVisitor__m_visit_1__pO__xAbFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   l_list ← 0
   l_size ← 0
@@ -96,7 +96,7 @@ BooleanFileVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_file⟩:
           {𝕤
             jrval ↩ 1
             "jR" ! 0
-          }⍟(0 ≠ (Jm_booleanValue_0 ⟨(Jm_visit_2__hOS ⟨this, l_file, l_nextFileFilterString⟩)⟩)) @
+          }⍟(0 ≠ (Jm_booleanValue_0 ⟨(Jm_visit_2__hOS__xAbFile_String ⟨this, l_file, l_nextFileFilterString⟩)⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
             }⍟(¬ (0 ≠ jfirst_N68408)) @
@@ -112,13 +112,13 @@ BooleanFileVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_file⟩:
 BooleanFileVisitor__m_getFilterStringBasicArrayList_0 ← {𝕊 ⟨this⟩:
   (BooleanFileVisitor__uget_filterStringBasicArrayList ⟨this⟩)
 }
-BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO ← {𝕊 ⟨this, p_filterStringBasicArrayList⟩:
+BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_filterStringBasicArrayList⟩:
   l_filterStringBasicArrayList ← 0
   l_filterStringBasicArrayList ↩ p_filterStringBasicArrayList
   (BooleanFileVisitor__uset_filterStringBasicArrayList ⟨this, l_filterStringBasicArrayList⟩)
   0
 }
-BooleanFileVisitor__m_visit_2__pOS ← {𝕊 ⟨this, p_file, p_fileNameString⟩:
+BooleanFileVisitor__m_visit_2__pOS__xAbFile_String ← {𝕊 ⟨this, p_file, p_fileNameString⟩:
   l_file ← 0
   l_fileNameString ← 0
   l_file ↩ p_file

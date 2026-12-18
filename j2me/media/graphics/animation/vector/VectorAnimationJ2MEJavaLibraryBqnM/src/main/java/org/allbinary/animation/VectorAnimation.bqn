@@ -94,9 +94,9 @@ VectorAnimation__init_3 ← {𝕊 ⟨this, p_currentPoints, p_basicColor, p_anim
     (IndexedAnimation__init_1 ⟨this, l_animationBehavior⟩)
     "jR" ! 0 = jexc
     (VectorAnimation__initFields ⟨this⟩)
-    (Jm_setPoints_1__hA ⟨this, l_currentPoints⟩)
+    (Jm_setPoints_1__hA__xintAAA ⟨this, l_currentPoints⟩)
     "jR" ! 0 = jexc
-    (Jm_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -112,7 +112,7 @@ VectorAnimation__new_3 ← {𝕊 ⟨p_currentPoints, p_basicColor, p_animationBe
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+VectorAnimation__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_changed ← 0
   jrval ← 0
@@ -122,7 +122,7 @@ VectorAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
     {𝕤
       l_changed ↩ 1
     }⍟(((Jm_getBasicColorP_0 ⟨this⟩) = 0) ◶ ⟨{𝕤 ⋄ (≠´ ⟨(Jm_intValue_0 ⟨(Jm_getBasicColorP_0 ⟨this⟩)⟩), (Jm_intValue_0 ⟨l_basicColor⟩)⟩)}, 1⟩ @) @
-    (IndexedAnimation__m_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_updateModifiers_0 ⟨this⟩)
@@ -131,7 +131,7 @@ VectorAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorAnimation__m_changeBasicColor_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+VectorAnimation__m_changeBasicColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_changed ← 0
   jrval ← 0
@@ -141,7 +141,7 @@ VectorAnimation__m_changeBasicColor_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
     {𝕤
       l_changed ↩ 1
     }⍟(((Jm_getChangeBasicColor_0 ⟨this⟩) = 0) ◶ ⟨{𝕤 ⋄ (≠´ ⟨(Jm_intValue_0 ⟨(Jm_getChangeBasicColor_0 ⟨this⟩)⟩), (Jm_intValue_0 ⟨l_basicColor⟩)⟩)}, 1⟩ @) @
-    (IndexedAnimation__m_changeBasicColor_1__hO ⟨this, l_basicColor⟩)
+    (IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_updateModifiers_0 ⟨this⟩)
@@ -192,7 +192,7 @@ VectorAnimation__m_getAnimationSize_0 ← {𝕊 ⟨this⟩:
 VectorAnimation__m_getSize_0 ← {𝕊 ⟨this⟩:
   (Jr_alen ⟨(VectorAnimation__uget_currentPoints ⟨this⟩)⟩)
 }
-VectorAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequence⟩:
+VectorAnimation__m_setSequence_1__pA__xintA ← {𝕊 ⟨this, p_sequence⟩:
   l_sequence ← 0
   l_sequence ↩ p_sequence
   0
@@ -216,7 +216,7 @@ VectorAnimation__m_previousFrame_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorAnimation__m_paintVectors_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -297,7 +297,7 @@ VectorAnimation__m_paintVectors_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -308,7 +308,7 @@ VectorAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
     l_y ↩ p_y
     (Jm_setBasicColorP_2__hOU ⟨(VectorAnimation__uget_basicSetColorUtil ⟨this⟩), l_graphics, (VectorAnimation__uget_basicColor ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_paintVectors_3__hOII ⟨this, l_graphics, l_x, l_y⟩)
+    (Jm_paintVectors_3__hOII__xGraphics_int_int ⟨this, l_graphics, l_x, l_y⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -331,7 +331,7 @@ VectorAnimation__m_getPoints_1__pI ← {𝕊 ⟨this, p_frame⟩:
   l_frame ↩ p_frame
   (Jr_aget ⟨(VectorAnimation__uget_currentPoints ⟨this⟩), l_frame⟩)
 }
-VectorAnimation__m_setPoints_1__pA ← {𝕊 ⟨this, p_currentPoints⟩:
+VectorAnimation__m_setPoints_1__pA__xintAAA ← {𝕊 ⟨this, p_currentPoints⟩:
   l_currentPoints ← 0
   jrval ← 0
   {𝕤

@@ -66,19 +66,19 @@ HtmlLengthInput__new_5 ← {𝕊 ⟨p_before, p_type, p_name, p_value, p_after�
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HtmlLengthInput__m_setMaxLength_1__pO ← {𝕊 ⟨this, p_length⟩:
+HtmlLengthInput__m_setMaxLength_1__pO__xInteger ← {𝕊 ⟨this, p_length⟩:
   l_length ← 0
   jrval ← 0
   {𝕤
     l_length ↩ p_length
     (HtmlLengthInput__uset_length ⟨this, (Jr_newString1 ⟨(Jm_toString_0 ⟨l_length⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (HtmlLengthInput__u_addAttribute_2__hSI ⟨this, (HtmlLengthInput__uget_MAXLENGTH ⟨this⟩), (Jr_alen ⟨this⟩)⟩)
+    (HtmlLengthInput__u_addAttribute_2__hSI ⟨this, (HtmlLengthInput__uget_MAXLENGTH ⟨this⟩), (HtmlLengthInput__uget_length ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HtmlLengthInput__m_setSize_1__pO ← {𝕊 ⟨this, p_size⟩:
+HtmlLengthInput__m_setSize_1__pO__xInteger ← {𝕊 ⟨this, p_size⟩:
   l_size ← 0
   jrval ← 0
   {𝕤

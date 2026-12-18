@@ -40,9 +40,9 @@ CategoryHierarchy__init_2 ← {𝕊 ⟨this, p_rootCategoryInterface, p_parentCa
     "jR" ! 0 = jexc
     (CategoryHierarchy__initFields ⟨this⟩)
     (CategoryHierarchy__uset_level ⟨this, 0⟩)
-    (Jm_setRoot_1__hO ⟨this, l_rootCategoryInterface⟩)
+    (Jm_setRoot_1__hO__xCategoryInterface ⟨this, l_rootCategoryInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_setParent_1__hO ⟨this, l_parentCategoryInterface⟩)
+    (Jm_setParent_1__hO__xCategoryInterface ⟨this, l_parentCategoryInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -71,9 +71,9 @@ CategoryHierarchy__init_3 ← {𝕊 ⟨this, p_rootCategoryInterface, p_parentCa
     "jR" ! 0 = jexc
     (CategoryHierarchy__initFields ⟨this⟩)
     (CategoryHierarchy__uset_level ⟨this, l_level⟩)
-    (Jm_setRoot_1__hO ⟨this, l_rootCategoryInterface⟩)
+    (Jm_setRoot_1__hO__xCategoryInterface ⟨this, l_rootCategoryInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_setParent_1__hO ⟨this, l_parentCategoryInterface⟩)
+    (Jm_setParent_1__hO__xCategoryInterface ⟨this, l_parentCategoryInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -102,13 +102,13 @@ CategoryHierarchy__init_b_3 ← {𝕊 ⟨this, p_rootCategoryInterface, p_parent
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (CategoryHierarchy__initFields ⟨this⟩)
-    l_levelString ↩ (Jm_getNonNull_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), (Jm_get_1__hS ⟨l_categoryPropertiesHashMap, (Jgetf_LEVEL ⟨(CategoryData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+    l_levelString ↩ (Jm_getNonNull_1__hO__xString ⟨(StringUtil__s_getInstance_0 ⟨⟩), (Jm_get_1__hS ⟨l_categoryPropertiesHashMap, (Jgetf_LEVEL ⟨(CategoryData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (CategoryHierarchy__uset_level ⟨this, (Jm_intValue_0 ⟨(Integer__s_valueOfString_1 ⟨l_levelString⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setRoot_1__hO ⟨this, l_rootCategoryInterface⟩)
+    (Jm_setRoot_1__hO__xCategoryInterface ⟨this, l_rootCategoryInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_setParent_1__hO ⟨this, l_parentCategoryInterface⟩)
+    (Jm_setParent_1__hO__xCategoryInterface ⟨this, l_parentCategoryInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -136,13 +136,13 @@ CategoryHierarchy__m_setLevel_1__pI ← {𝕊 ⟨this, p_level⟩:
   (CategoryHierarchy__uset_level ⟨this, l_level⟩)
   0
 }
-CategoryHierarchy__m_setParent_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
+CategoryHierarchy__m_setParent_1__pO__xCategoryInterface ← {𝕊 ⟨this, p_categoryInterface⟩:
   l_categoryInterface ← 0
   l_categoryInterface ↩ p_categoryInterface
   (CategoryHierarchy__uset_parentCategoryInterface ⟨this, l_categoryInterface⟩)
   0
 }
-CategoryHierarchy__m_setRoot_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
+CategoryHierarchy__m_setRoot_1__pO__xCategoryInterface ← {𝕊 ⟨this, p_categoryInterface⟩:
   l_categoryInterface ← 0
   l_categoryInterface ↩ p_categoryInterface
   (CategoryHierarchy__uset_rootCategoryInterface ⟨this, l_categoryInterface⟩)

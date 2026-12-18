@@ -40,9 +40,9 @@ OrderHistoryTag__init_0 ← {𝕊 ⟨this⟩:
     (TableTag__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (OrderHistoryTag__initFields ⟨this⟩)
-    (Jm_setTagHelperFactory_1__hO ⟨this, (OrderHistoryHelperFactory__new_0 ⟨⟩)⟩)
+    (Jm_setTagHelperFactory_1__hO__xOrderHistoryHelperFactory ⟨this, (OrderHistoryHelperFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setTagRequestHelperFactory_1__hO ⟨this, (OrderHistoryRequestHelperFactory__new_0 ⟨⟩)⟩)
+    (Jm_setTagRequestHelperFactory_1__hO__xOrderHistoryRequestHelperFactory ⟨this, (OrderHistoryRequestHelperFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -93,12 +93,12 @@ OrderHistoryTag__m_setOrderStatus_0 ← {𝕊 ⟨this⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            l_method ↩ (Jm_getMethod_2__hSA ⟨l_helperClass, (Jr_str ⟨(Jr_lit ⟨"jls_29e318a7bcd91fb1"⟩)⟩), l_methodParams⟩)
+            l_method ↩ (Jm_getMethod_2__hSA__xString_ClassA ⟨l_helperClass, (Jr_str ⟨(Jr_lit ⟨"jls_29e318a7bcd91fb1"⟩)⟩), l_methodParams⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             l_methodArgs ↩ (Jr_arrayOfL ⟨⟨(OrderHistoryTag__uget_status ⟨this⟩)⟩⟩)
-            l_result ↩ (Jm_invoke_2__hOA ⟨l_method, l_anyType, l_methodArgs⟩)
+            l_result ↩ (Jm_invoke_2__hOA__xAny_AnyA ⟨l_method, l_anyType, l_methodArgs⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

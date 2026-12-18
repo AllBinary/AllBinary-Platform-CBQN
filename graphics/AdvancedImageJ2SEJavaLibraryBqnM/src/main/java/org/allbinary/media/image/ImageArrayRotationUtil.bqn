@@ -72,7 +72,7 @@ ImageArrayRotationUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ImageArrayRotationUtil__clinit ⟨⟩)
   (ImageArrayRotationUtil__sget_instance ⟨⟩)
 }
-ImageArrayRotationUtil__m_process_3__pOSO ← {𝕊 ⟨this, p_imageProcessorInput, p_input, p_visitor⟩:
+ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProcessedVisitor ← {𝕊 ⟨this, p_imageProcessorInput, p_input, p_visitor⟩:
   l_imageProcessorInput ← 0
   l_input ← 0
   l_visitor ← 0
@@ -119,7 +119,7 @@ ImageArrayRotationUtil__m_process_3__pOSO ← {𝕊 ⟨this, p_imageProcessorInp
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_visit_3__hOSI ⟨l_visitor, l_generatedBufferedImage, l_input, l_index⟩)
+          (Jm_visit_3__hOSI__xBufferedImage_String_int ⟨l_visitor, l_generatedBufferedImage, l_input, l_index⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

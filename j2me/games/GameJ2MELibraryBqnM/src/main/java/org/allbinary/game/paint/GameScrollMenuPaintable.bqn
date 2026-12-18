@@ -42,7 +42,7 @@ GameScrollMenuPaintable__init_4 ← {𝕊 ⟨this, p_mainDemoStatePaintable, p_o
     (BasicGameDemoPaintable__init_3 ⟨this, l_mainDemoStatePaintable, l_ownershipPaintable, l_helpPaintableInterface⟩)
     "jR" ! 0 = jexc
     (GameScrollMenuPaintable__initFields ⟨this⟩)
-    (Jm_setColor_1__hO ⟨this, l_basicColor⟩)
+    (Jm_setColor_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     (Jm_addListenerInterface_1__hO ⟨(ColorChangeEventHandler__s_getInstance_0 ⟨⟩), this⟩)
     "jR" ! 0 = jexc
@@ -70,12 +70,12 @@ GameScrollMenuPaintable__m_setState_1__pI ← {𝕊 ⟨this, p_state⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameScrollMenuPaintable__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_eventObject ↩ p_eventObject
   0
 }
-GameScrollMenuPaintable__m_setColor_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_mainGameDemoStatePaintable ← 0
   l_formPaintable ← 0
@@ -83,7 +83,7 @@ GameScrollMenuPaintable__m_setColor_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
   l_item ← 0
   l_stringComponent ← 0
   l_index ← 0
-  jfirst_N74560 ← 0
+  jfirst_N74595 ← 0
   jrval ← 0
   {𝕤
     l_basicColor ↩ p_basicColor
@@ -93,18 +93,18 @@ GameScrollMenuPaintable__m_setColor_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
     "jR" ! 0 = jexc
     l_scrollSelectionForm ↩ (Jm_getForm_0 ⟨l_formPaintable⟩)
     "jR" ! 0 = jexc
-    (Jm_setBasicColorP_1__hO ⟨(Jm_getOwnershipPaintableInterface_0 ⟨l_mainGameDemoStatePaintable⟩), l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨(Jm_getOwnershipPaintableInterface_0 ⟨l_mainGameDemoStatePaintable⟩), l_basicColor⟩)
     "jR" ! 0 = jexc
-    (Jm_setButtonBasicColor_1__hO ⟨l_scrollSelectionForm, l_basicColor⟩)
+    (Jm_setButtonBasicColor_1__hO__xBasicColor ⟨l_scrollSelectionForm, l_basicColor⟩)
     "jR" ! 0 = jexc
     l_item ↩ 0
     l_stringComponent ↩ 0
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_scrollSelectionForm⟩) - 1)⟩)
-    jfirst_N74560 ↩ 1
+    jfirst_N74595 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N74560)) @
-    jfirst_N74560 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N74595)) @
+    jfirst_N74595 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -117,15 +117,15 @@ GameScrollMenuPaintable__m_setColor_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_setForegroundBasicColor_1__hO ⟨l_stringComponent, l_basicColor⟩)
+            (Jm_setForegroundBasicColor_1__hO__xBasicColor ⟨l_stringComponent, l_basicColor⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(l_stringComponent ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74560)) @
-            jfirst_N74560 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N74595)) @
+            jfirst_N74595 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

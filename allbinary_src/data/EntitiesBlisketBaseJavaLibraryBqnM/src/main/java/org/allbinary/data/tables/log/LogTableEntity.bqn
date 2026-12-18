@@ -85,12 +85,12 @@ LogTableEntity__m_deleteWhere_2__pSS ← {𝕊 ⟨this, p_key, p_value⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogTableEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
+LogTableEntity__m_insert_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   jrval ← 0
   {𝕤
     l_values ↩ p_values
-    (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+    (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

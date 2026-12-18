@@ -72,7 +72,7 @@ RootCategoryPropertiesAbstract__m_setValue_1__pS ← {𝕊 ⟨this, p_value⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO ← {𝕊 ⟨this, p_value⟩:
+RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO__xAbPath ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   jrval ← 0
   {𝕤
@@ -116,7 +116,7 @@ RootCategoryPropertiesAbstract__m_isRoot_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO ← {𝕊 ⟨this, p_categoryHierarchyInterface⟩:
+RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO__xCategoryHierarchyInterface ← {𝕊 ⟨this, p_categoryHierarchyInterface⟩:
   l_categoryHierarchyInterface ← 0
   jrval ← 0
   {𝕤
@@ -126,7 +126,7 @@ RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO ← {𝕊 ⟨this, p_categ
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RootCategoryPropertiesAbstract__m_getPath_1__pO ← {𝕊 ⟨this, p_categoryHierarchyInterface⟩:
+RootCategoryPropertiesAbstract__m_getPath_1__pO__xCategoryHierarchyInterface ← {𝕊 ⟨this, p_categoryHierarchyInterface⟩:
   l_categoryHierarchyInterface ← 0
   l_categoryHierarchyInterface ↩ p_categoryHierarchyInterface
   (AbPath__s_createAbPath_0 ⟨⟩)
@@ -162,7 +162,7 @@ RootCategoryPropertiesAbstract__m_toVector_0 ← {𝕊 ⟨this⟩:
 RootCategoryPropertiesAbstract__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

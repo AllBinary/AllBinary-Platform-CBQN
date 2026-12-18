@@ -52,7 +52,7 @@ ColorLessVectorAnimation__new_2 ← {𝕊 ⟨p_currentPoints, p_animationBehavio
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ColorLessVectorAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+ColorLessVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -61,7 +61,7 @@ ColorLessVectorAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, 
     l_graphics ↩ p_graphics
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_paintVectors_3__hOII ⟨this, l_graphics, l_x, l_y⟩)
+    (Jm_paintVectors_3__hOII__xGraphics_int_int ⟨this, l_graphics, l_x, l_y⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

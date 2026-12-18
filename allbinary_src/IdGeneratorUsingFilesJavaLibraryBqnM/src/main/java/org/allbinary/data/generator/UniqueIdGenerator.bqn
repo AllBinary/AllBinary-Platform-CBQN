@@ -171,9 +171,9 @@ UniqueIdGenerator__m_getNext_0 ← {𝕊 ⟨this⟩:
     ((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) ◶ ⟨{𝕤
       jsave_N73346 ↩ jexc
       jexc ↩ 0
-      (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_idData⟩)
+      (Jm_close_1__hO__xAbDataInputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_idData⟩)
       "jR" ! 0 = jexc
-      (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_idOutData⟩)
+      (Jm_close_1__hO__xAbDataOutputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_idOutData⟩)
       "jR" ! 0 = jexc
       {𝕤
         jexc ↩ jsave_N73346

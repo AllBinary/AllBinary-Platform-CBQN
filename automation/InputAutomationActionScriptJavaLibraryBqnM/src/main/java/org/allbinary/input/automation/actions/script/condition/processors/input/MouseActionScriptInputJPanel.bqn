@@ -58,7 +58,7 @@ MouseActionScriptInputJPanel__init_1 ← {𝕊 ⟨this, p_mouseActionScriptInput
     "jR" ! 0 = jexc
     (Jm_addElement_1__hS ⟨l_defaultComboBoxModel, (InputRobot__sget_NAME ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setModel_1__hO ⟨(MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), l_defaultComboBoxModel⟩)
+    (Jm_setModel_1__hO__xDefaultComboBoxModel ⟨(MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), l_defaultComboBoxModel⟩)
     "jR" ! 0 = jexc
     (Jm_set_0 ⟨this⟩)
     "jR" ! 0 = jexc
@@ -186,7 +186,7 @@ MouseActionScriptInputJPanel__m_update_0 ← {𝕊 ⟨this⟩:
 MouseActionScriptInputJPanel__m_getMouseActionJDialog_0 ← {𝕊 ⟨this⟩:
   (MouseActionScriptInputJPanel__uget_mouseActionJDialog ⟨this⟩)
 }
-MouseActionScriptInputJPanel__m_setMouseActionJDialog_1__pO ← {𝕊 ⟨this, p_mouseActionJDialog⟩:
+MouseActionScriptInputJPanel__m_setMouseActionJDialog_1__pO__xJDialog ← {𝕊 ⟨this, p_mouseActionJDialog⟩:
   l_mouseActionJDialog ← 0
   l_mouseActionJDialog ↩ p_mouseActionJDialog
   (MouseActionScriptInputJPanel__uset_mouseActionJDialog ⟨this, l_mouseActionJDialog⟩)
@@ -231,13 +231,13 @@ MouseActionScriptInputJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (MouseActionScriptInputJPanel__uset_jLabel1 ⟨this, (JLabel__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMinimumSize_1__hO ⟨(MouseActionScriptInputJPanel__uget_mouseActionJDialog ⟨this⟩), (Dimension__new_2 ⟨275, 185⟩)⟩)
+    (Jm_setMinimumSize_1__hO__xDimension ⟨(MouseActionScriptInputJPanel__uget_mouseActionJDialog ⟨this⟩), (Dimension__new_2 ⟨275, 185⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MouseActionScriptInputJPanel__uget_titleJLabel ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_a5e99c3102fcb8bb"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MouseActionScriptInputJPanel__uget_okJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_96a8ad6328eb7070"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MouseActionScriptInputJPanel__uget_okJButton ⟨this⟩), (MouseActionScriptInputJPanel_1__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MouseActionScriptInputJPanel__uget_okJButton ⟨this⟩), (MouseActionScriptInputJPanel_1__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MouseActionScriptInputJPanel__uget_jLabel2 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_d4dbbc699faaa63b"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -247,15 +247,15 @@ MouseActionScriptInputJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setBorder_1__hU ⟨(MouseActionScriptInputJPanel__uget_button1JCheckBox ⟨this⟩), (BorderFactory__s_createEmptyBorder_4__hIIII ⟨0, 0, 0, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMargin_1__hO ⟨(MouseActionScriptInputJPanel__uget_button1JCheckBox ⟨this⟩), (Insets__new_4 ⟨0, 0, 0, 0⟩)⟩)
+    (Jm_setMargin_1__hO__xInsets ⟨(MouseActionScriptInputJPanel__uget_button1JCheckBox ⟨this⟩), (Insets__new_4 ⟨0, 0, 0, 0⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MouseActionScriptInputJPanel__uget_button2JCheckBox ⟨this⟩), (Jgetf_TWO ⟨(CommonPhoneStrings__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setBorder_1__hU ⟨(MouseActionScriptInputJPanel__uget_button2JCheckBox ⟨this⟩), (BorderFactory__s_createEmptyBorder_4__hIIII ⟨0, 0, 0, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMargin_1__hO ⟨(MouseActionScriptInputJPanel__uget_button2JCheckBox ⟨this⟩), (Insets__new_4 ⟨0, 0, 0, 0⟩)⟩)
+    (Jm_setMargin_1__hO__xInsets ⟨(MouseActionScriptInputJPanel__uget_button2JCheckBox ⟨this⟩), (Insets__new_4 ⟨0, 0, 0, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MouseActionScriptInputJPanel__uget_button2JCheckBox ⟨this⟩), (MouseActionScriptInputJPanel_2__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MouseActionScriptInputJPanel__uget_button2JCheckBox ⟨this⟩), (MouseActionScriptInputJPanel_2__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MouseActionScriptInputJPanel__uget_jLabel4 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_9333ffbb2e9fa112"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -273,37 +273,37 @@ MouseActionScriptInputJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_mouseActionJDialogLayout ↩ (GroupLayout__new_1 ⟨(Jm_getContentPane_0 ⟨(MouseActionScriptInputJPanel__uget_mouseActionJDialog ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(Jm_getContentPane_0 ⟨(MouseActionScriptInputJPanel__uget_mouseActionJDialog ⟨this⟩)⟩), l_mouseActionJDialogLayout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(Jm_getContentPane_0 ⟨(MouseActionScriptInputJPanel__uget_mouseActionJDialog ⟨this⟩)⟩), l_mouseActionJDialogLayout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩)⟩), (Jm_addGroup_2__hUU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_inputTypeJLabel ⟨this⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_2__hUU ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (MouseActionScriptInputJPanel__uget_jLabel2 ⟨this⟩)⟩), 25, 25, 25⟩)⟩), (Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel3 ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel6 ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addGroup_2__hUU ⟨(Jm_addGroup_1__hU ⟨(Jm_addComponent_5__hOUUII ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseDelayJTextField ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 154, (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (MouseActionScriptInputJPanel__uget_titleJLabel ⟨this⟩)⟩), 45, 45, 45⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addComponent_4__hOIII ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), 0, 154, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (MouseActionScriptInputJPanel__uget_button1JCheckBox ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_button2JCheckBox ⟨this⟩)⟩)⟩), (Jm_addComponent_4__hOUII ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_okJButton ⟨this⟩)⟩)⟩), (Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_3__hUII ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (MouseActionScriptInputJPanel__uget_jLabel4 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 5, (Short__sget_MAX_VALUE ⟨⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseXJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 59, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel5 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseYJTextField ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 62, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩)⟩), (Jm_addGroup_2__hUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_inputTypeJLabel ⟨this⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_2__hUU ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (MouseActionScriptInputJPanel__uget_jLabel2 ⟨this⟩)⟩), 25, 25, 25⟩)⟩), (Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel3 ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel6 ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addGroup_2__hUU ⟨(Jm_addGroup_1__hU ⟨(Jm_addComponent_5__hOUUII ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseDelayJTextField ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 154, (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (MouseActionScriptInputJPanel__uget_titleJLabel ⟨this⟩)⟩), 45, 45, 45⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addComponent_4__hOIII__xJComboBox_int_int_short ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), 0, 154, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJCheckBox ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJCheckBox ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (MouseActionScriptInputJPanel__uget_button1JCheckBox ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_button2JCheckBox ⟨this⟩)⟩)⟩), (Jm_addComponent_4__hOUII ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_okJButton ⟨this⟩)⟩)⟩), (Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_3__hUII ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (MouseActionScriptInputJPanel__uget_jLabel4 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 5, (Short__sget_MAX_VALUE ⟨⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseXJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 59, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel5 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseYJTextField ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 62, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_3__hUUI ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (MouseActionScriptInputJPanel__uget_titleJLabel ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_inputTypeJLabel ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel2 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 15, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_button1JCheckBox ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_button2JCheckBox ⟨this⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel6 ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseDelayJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel3 ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel4 ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel5 ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseYJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseXJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (MouseActionScriptInputJPanel__uget_okJButton ⟨this⟩)⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addComponent_1__hO__xJButton ⟨(Jm_addPreferredGap_3__hUUI ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_mouseActionJDialogLayout⟩), (MouseActionScriptInputJPanel__uget_titleJLabel ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_inputTypeJLabel ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel2 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 15, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jm_addComponent_1__hO__xJCheckBox ⟨(Jm_addComponent_1__hO__xJCheckBox ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_button1JCheckBox ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_button2JCheckBox ⟨this⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel6 ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseDelayJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_mouseActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel3 ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel4 ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel5 ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseYJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseXJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (MouseActionScriptInputJPanel__uget_okJButton ⟨this⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (MouseActionScriptInputJPanel__u_setMinimumSize_1__hO ⟨this, (Dimension__new_2 ⟨100, 0⟩)⟩)
+    (MouseActionScriptInputJPanel__u_setMinimumSize_1__hO__xDimension ⟨this, (Dimension__new_2 ⟨100, 0⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MouseActionScriptInputJPanel__uget_mouseActionJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f525d889371896f4"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MouseActionScriptInputJPanel__uget_mouseActionJButton ⟨this⟩), (MouseActionScriptInputJPanel_3__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MouseActionScriptInputJPanel__uget_mouseActionJButton ⟨this⟩), (MouseActionScriptInputJPanel_3__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MouseActionScriptInputJPanel__uget_jLabel1 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_0216b5b68a10eeed"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_layout ↩ (GroupLayout__new_1 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨this, l_layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨this, l_layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_3__hUII ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (MouseActionScriptInputJPanel__uget_jLabel1 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 36, (Short__sget_MAX_VALUE ⟨⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseActionJButton ⟨this⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addPreferredGap_3__hUII ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (MouseActionScriptInputJPanel__uget_jLabel1 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 36, (Short__sget_MAX_VALUE ⟨⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseActionJButton ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel1 ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseActionJButton ⟨this⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (MouseActionScriptInputJPanel__uget_jLabel1 ⟨this⟩)⟩), (MouseActionScriptInputJPanel__uget_mouseActionJButton ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MouseActionScriptInputJPanel__m_button2JCheckBoxActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MouseActionScriptInputJPanel__m_button2JCheckBoxActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_e ← 0
   jrval ← 0
@@ -333,7 +333,7 @@ MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO ← {𝕊 ⟨this
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MouseActionScriptInputJPanel__m_mouseActionJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MouseActionScriptInputJPanel__m_mouseActionJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -365,12 +365,12 @@ MouseActionScriptInputJPanel_1__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MouseActionScriptInputJPanel_1__u_okJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MouseActionScriptInputJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -397,12 +397,12 @@ MouseActionScriptInputJPanel_2__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MouseActionScriptInputJPanel_2__u_button2JCheckBoxActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MouseActionScriptInputJPanel_2__u_button2JCheckBoxActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -429,12 +429,12 @@ MouseActionScriptInputJPanel_3__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MouseActionScriptInputJPanel_3__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MouseActionScriptInputJPanel_3__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MouseActionScriptInputJPanel_3__u_mouseActionJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MouseActionScriptInputJPanel_3__u_mouseActionJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

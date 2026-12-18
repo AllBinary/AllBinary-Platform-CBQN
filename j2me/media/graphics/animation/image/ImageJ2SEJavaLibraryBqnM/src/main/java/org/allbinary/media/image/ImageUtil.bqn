@@ -100,7 +100,7 @@ ImageUtil__m_create_2__pII ← {𝕊 ⟨this, p_width, p_height⟩:
     (Jm_createCompatibleImage_3__hIIU ⟨l_graphicsConfiguration, l_width, l_height, (Transparency__sget_TRANSLUCENT ⟨⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageUtil__m_createBufferedImageForResize_3__pAIZ ← {𝕊 ⟨this, p_bufferedImageArray, p_percent, p_scale⟩:
+ImageUtil__m_createBufferedImageForResize_3__pAIZ__xBufferedImageA_int_boolean ← {𝕊 ⟨this, p_bufferedImageArray, p_percent, p_scale⟩:
   l_bufferedImageArray ← 0
   l_percent ← 0
   l_scale ← 0
@@ -108,7 +108,7 @@ ImageUtil__m_createBufferedImageForResize_3__pAIZ ← {𝕊 ⟨this, p_bufferedI
   l_scaledBufferedImageArray ← 0
   l_bufferedImage ← 0
   l_index ← 0
-  jfirst_N72239 ← 0
+  jfirst_N72266 ← 0
   l_newWidth ← 0
   l_newHeight ← 0
   jrval ← 0
@@ -121,11 +121,11 @@ ImageUtil__m_createBufferedImageForResize_3__pAIZ ← {𝕊 ⟨this, p_bufferedI
     "jR" ! 0 = jexc
     l_bufferedImage ↩ 0
     l_index ↩ 0
-    jfirst_N72239 ↩ 1
+    jfirst_N72266 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72239)) @
-    jfirst_N72239 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72266)) @
+    jfirst_N72266 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -141,14 +141,14 @@ ImageUtil__m_createBufferedImageForResize_3__pAIZ ← {𝕊 ⟨this, p_bufferedI
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jr_aset ⟨l_scaledBufferedImageArray, l_index, (Jm_createBufferedImage_4__hOIIZ ⟨this, l_bufferedImage, l_newWidth, l_newHeight, l_scale⟩)⟩)
+          (Jr_aset ⟨l_scaledBufferedImageArray, l_index, (Jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean ⟨this, l_bufferedImage, l_newWidth, l_newHeight, l_scale⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72239)) @
-            jfirst_N72239 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72266)) @
+            jfirst_N72266 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -157,7 +157,7 @@ ImageUtil__m_createBufferedImageForResize_3__pAIZ ← {𝕊 ⟨this, p_bufferedI
     l_scaledBufferedImageArray
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageUtil__m_createBufferedImage2_3__pADZ ← {𝕊 ⟨this, p_bufferedImageArray, p_percent, p_scale⟩:
+ImageUtil__m_createBufferedImage2_3__pADZ__xBufferedImageA_float_boolean ← {𝕊 ⟨this, p_bufferedImageArray, p_percent, p_scale⟩:
   l_bufferedImageArray ← 0
   l_percent ← 0
   l_scale ← 0
@@ -165,7 +165,7 @@ ImageUtil__m_createBufferedImage2_3__pADZ ← {𝕊 ⟨this, p_bufferedImageArra
   l_scaledBufferedImageArray ← 0
   l_bufferedImage ← 0
   l_index ← 0
-  jfirst_N72854 ← 0
+  jfirst_N72881 ← 0
   l_newWidth ← 0
   l_newHeight ← 0
   jrval ← 0
@@ -178,11 +178,11 @@ ImageUtil__m_createBufferedImage2_3__pADZ ← {𝕊 ⟨this, p_bufferedImageArra
     "jR" ! 0 = jexc
     l_bufferedImage ↩ 0
     l_index ↩ 0
-    jfirst_N72854 ↩ 1
+    jfirst_N72881 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72854)) @
-    jfirst_N72854 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72881)) @
+    jfirst_N72881 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -198,14 +198,14 @@ ImageUtil__m_createBufferedImage2_3__pADZ ← {𝕊 ⟨this, p_bufferedImageArra
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jr_aset ⟨l_scaledBufferedImageArray, l_index, (Jm_createBufferedImage_4__hOIIZ ⟨this, l_bufferedImage, l_newWidth, l_newHeight, l_scale⟩)⟩)
+          (Jr_aset ⟨l_scaledBufferedImageArray, l_index, (Jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean ⟨this, l_bufferedImage, l_newWidth, l_newHeight, l_scale⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72854)) @
-            jfirst_N72854 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72881)) @
+            jfirst_N72881 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -214,7 +214,7 @@ ImageUtil__m_createBufferedImage2_3__pADZ ← {𝕊 ⟨this, p_bufferedImageArra
     l_scaledBufferedImageArray
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageUtil__m_createBufferedImage3_4__pAIIZ ← {𝕊 ⟨this, p_bufferedImageArray, p_width, p_height, p_scale⟩:
+ImageUtil__m_createBufferedImage3_4__pAIIZ__xBufferedImageA_int_int_boolean ← {𝕊 ⟨this, p_bufferedImageArray, p_width, p_height, p_scale⟩:
   l_bufferedImageArray ← 0
   l_width ← 0
   l_height ← 0
@@ -222,7 +222,7 @@ ImageUtil__m_createBufferedImage3_4__pAIIZ ← {𝕊 ⟨this, p_bufferedImageArr
   l_size ← 0
   l_scaledBufferedImageArray ← 0
   l_index ← 0
-  jfirst_N73424 ← 0
+  jfirst_N73451 ← 0
   jrval ← 0
   {𝕤
     l_bufferedImageArray ↩ p_bufferedImageArray
@@ -233,11 +233,11 @@ ImageUtil__m_createBufferedImage3_4__pAIIZ ← {𝕊 ⟨this, p_bufferedImageArr
     l_scaledBufferedImageArray ↩ (Jr_newArray ⟨l_size⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N73424 ↩ 1
+    jfirst_N73451 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73424)) @
-    jfirst_N73424 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73451)) @
+    jfirst_N73451 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -247,8 +247,8 @@ ImageUtil__m_createBufferedImage3_4__pAIIZ ← {𝕊 ⟨this, p_bufferedImageArr
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73424)) @
-            jfirst_N73424 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73451)) @
+            jfirst_N73451 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -257,16 +257,16 @@ ImageUtil__m_createBufferedImage3_4__pAIIZ ← {𝕊 ⟨this, p_bufferedImageArr
     l_scaledBufferedImageArray
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageUtil__m_createBufferedImageForSave_3__pOII ← {𝕊 ⟨this, p_bufferedImage, p_newWidth, p_newHeight⟩:
+ImageUtil__m_createBufferedImageForSave_3__pOII__xBufferedImage_int_int ← {𝕊 ⟨this, p_bufferedImage, p_newWidth, p_newHeight⟩:
   l_bufferedImage ← 0
   l_newWidth ← 0
   l_newHeight ← 0
   l_bufferedImage ↩ p_bufferedImage
   l_newWidth ↩ p_newWidth
   l_newHeight ↩ p_newHeight
-  (Jm_createBufferedImage_4__hOIIZ ⟨this, l_bufferedImage, l_newWidth, l_newHeight, 1⟩)
+  (Jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean ⟨this, l_bufferedImage, l_newWidth, l_newHeight, 1⟩)
 }
-ImageUtil__m_createBufferedImage_4__pOIIZ ← {𝕊 ⟨this, p_bufferedImage, p_newWidth, p_newHeight, p_scale⟩:
+ImageUtil__m_createBufferedImage_4__pOIIZ__xBufferedImage_int_int_boolean ← {𝕊 ⟨this, p_bufferedImage, p_newWidth, p_newHeight, p_scale⟩:
   l_bufferedImage ← 0
   l_newWidth ← 0
   l_newHeight ← 0
@@ -275,9 +275,9 @@ ImageUtil__m_createBufferedImage_4__pOIIZ ← {𝕊 ⟨this, p_bufferedImage, p_
   l_newWidth ↩ p_newWidth
   l_newHeight ↩ p_newHeight
   l_scale ↩ p_scale
-  (Jm_createBufferedImageAllowTranslate_5__hOIIZZ ⟨this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0⟩)
+  (Jm_createBufferedImageAllowTranslate_5__hOIIZZ__xBufferedImage_int_int_boolean_boolean ⟨this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0⟩)
 }
-ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ ← {𝕊 ⟨this, p_bufferedImage, p_newWidth, p_newHeight, p_scale, p_allowTranslate⟩:
+ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ__xBufferedImage_int_int_boolean_boolean ← {𝕊 ⟨this, p_bufferedImage, p_newWidth, p_newHeight, p_scale, p_allowTranslate⟩:
   l_bufferedImage ← 0
   l_newWidth ← 0
   l_newHeight ← 0
@@ -329,12 +329,12 @@ ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ ← {𝕊 ⟨this, p_bu
     "jR" ! 0 = jexc
     l_graphics ↩ (Jm_createGraphics_0 ⟨l_newBufferedImage⟩)
     "jR" ! 0 = jexc
-    (Jm_drawRenderedImage_2__hOO ⟨l_graphics, l_bufferedImage, l_affineTransform⟩)
+    (Jm_drawRenderedImage_2__hOO__xBufferedImage_AffineTransform ⟨l_graphics, l_bufferedImage, l_affineTransform⟩)
     "jR" ! 0 = jexc
     l_newBufferedImage
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII ← {𝕊 ⟨this, p_bufferedImage, p_newWidth, p_newHeight⟩:
+ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII__xBufferedImage_int_int ← {𝕊 ⟨this, p_bufferedImage, p_newWidth, p_newHeight⟩:
   l_bufferedImage ← 0
   l_newWidth ← 0
   l_newHeight ← 0
@@ -380,7 +380,7 @@ ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII ← {𝕊 ⟨this, p_bu
     l_newBufferedImage
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageUtil__m_convertToBufferedImage_1__pO ← {𝕊 ⟨this, p_toolkitImage⟩:
+ImageUtil__m_convertToBufferedImage_1__pO__xjava_awt_Image ← {𝕊 ⟨this, p_toolkitImage⟩:
   l_toolkitImage ← 0
   l_bufferedImage ← 0
   l_g2d ← 0
@@ -402,7 +402,7 @@ ImageUtil__m_convertToBufferedImage_1__pO ← {𝕊 ⟨this, p_toolkitImage⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageUtil__m_getBufferedImage_1__pO ← {𝕊 ⟨this, p_image⟩:
+ImageUtil__m_getBufferedImage_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_bufferedImage ← 0
   l_j2seImage ← 0
@@ -422,7 +422,7 @@ ImageUtil__m_getBufferedImage_1__pO ← {𝕊 ⟨this, p_image⟩:
     l_bufferedImage
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageUtil__m_toString_1__pO ← {𝕊 ⟨this, p_bufferedImage⟩:
+ImageUtil__m_toString_1__pO__xBufferedImage ← {𝕊 ⟨this, p_bufferedImage⟩:
   l_bufferedImage ← 0
   l_commonLabels ← 0
   l_stringBuffer ← 0

@@ -63,9 +63,9 @@ SimpleTransform__m_transform_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_inputStream ↩ (AbFileLocalInputStream__new_1 ⟨(AbFile__s_createAbFileFromAbPath_1__hO ⟨(SimpleTransform__uget_xsltFilePath ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_document ↩ (DomDocumentHelper__s_create_1__hO ⟨(AbFileLocalInputStream__new_1 ⟨(AbFile__s_createAbFileFromAbPath_1__hO ⟨(SimpleTransform__uget_dataFilePath ⟨this⟩)⟩)⟩)⟩)
+    l_document ↩ (DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream ⟨(AbFileLocalInputStream__new_1 ⟨(AbFile__s_createAbFileFromAbPath_1__hO ⟨(SimpleTransform__uget_dataFilePath ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_result ↩ (Jm_translate_2__hOO ⟨(XslHelper__s_getInstance_0 ⟨⟩), (StreamSource__new_1 ⟨l_inputStream⟩), (StreamSource__new_1 ⟨(StringBufferInputStream__new_1 ⟨(XmlDocumentHelper__s_toString_1__hO ⟨l_document⟩)⟩)⟩)⟩)
+    l_result ↩ (Jm_translate_2__hOO__xStreamSource_StreamSource ⟨(XslHelper__s_getInstance_0 ⟨⟩), (StreamSource__new_1 ⟨l_inputStream⟩), (StreamSource__new_1 ⟨(StringBufferInputStream__new_1 ⟨(XmlDocumentHelper__s_toString_1__hO__xDocument ⟨l_document⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_result
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

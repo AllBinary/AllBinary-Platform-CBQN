@@ -72,19 +72,19 @@ CommandUriAction__s_getInstance_0 ← {𝕊 ⟨⟩:
   (CommandUriAction__clinit ⟨⟩)
   (CommandUriAction__sget_instance ⟨⟩)
 }
-CommandUriAction__m_add_2__pOS ← {𝕊 ⟨this, p_command, p_url⟩:
+CommandUriAction__m_add_2__pOS__xCommand_String ← {𝕊 ⟨this, p_command, p_url⟩:
   l_command ← 0
   l_url ← 0
   jrval ← 0
   {𝕤
     l_command ↩ p_command
     l_url ↩ p_url
-    (Jm_put_2__hOS ⟨(CommandUriAction__uget_hashtable ⟨this⟩), l_command, l_url⟩)
+    (Jm_put_2__hOS__xCommand_String ⟨(CommandUriAction__uget_hashtable ⟨this⟩), l_command, l_url⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandUriAction__m_process_1__pO ← {𝕊 ⟨this, p_command⟩:
+CommandUriAction__m_process_1__pO__xCommand ← {𝕊 ⟨this, p_command⟩:
   l_command ← 0
   l_e ← 0
   jrval ← 0
@@ -108,13 +108,13 @@ CommandUriAction__m_process_1__pO ← {𝕊 ⟨this, p_command⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandUriAction__m_getIntent_1__pO ← {𝕊 ⟨this, p_command⟩:
+CommandUriAction__m_getIntent_1__pO__xCommand ← {𝕊 ⟨this, p_command⟩:
   l_command ← 0
   l_url ← 0
   jrval ← 0
   {𝕤
     l_command ↩ p_command
-    l_url ↩ (Jm_get_1__hO ⟨(CommandUriAction__uget_hashtable ⟨this⟩), l_command⟩)
+    l_url ↩ (Jm_get_1__hO__xCommand ⟨(CommandUriAction__uget_hashtable ⟨this⟩), l_command⟩)
     "jR" ! 0 = jexc
     (CommandUriAction__uget_intent ⟨this⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

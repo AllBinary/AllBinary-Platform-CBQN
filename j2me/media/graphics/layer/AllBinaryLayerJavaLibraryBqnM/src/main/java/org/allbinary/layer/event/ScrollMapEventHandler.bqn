@@ -63,7 +63,7 @@ ScrollMapEventHandler__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ScrollMapEventHandler__clinit ⟨⟩)
   (ScrollMapEventHandler__sget_SINGLETON ⟨⟩)
 }
-ScrollMapEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+ScrollMapEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_scrollMapEventListenerInterface ← 0
@@ -72,7 +72,7 @@ ScrollMapEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_even
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_scrollMapEventListenerInterface ↩ l_eventListenerInterface
-    (Jm_onMoveEvent_1__hO ⟨l_scrollMapEventListenerInterface, l_eventObject⟩)
+    (Jm_onMoveEvent_1__hO__xScrollMapEvent ⟨l_scrollMapEventListenerInterface, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

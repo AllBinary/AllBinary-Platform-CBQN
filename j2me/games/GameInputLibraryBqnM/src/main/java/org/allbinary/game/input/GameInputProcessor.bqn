@@ -63,21 +63,21 @@ GameInputProcessor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInputProcessor__m_processEvent_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
+GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
   l_allbinaryLayerManager ← 0
   l_gameKeyEvent ← 0
   l_allbinaryLayerManager ↩ p_allbinaryLayerManager
   l_gameKeyEvent ↩ p_gameKeyEvent
   0
 }
-GameInputProcessor__m_processReleasedEvent_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
+GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
   l_allbinaryLayerManager ← 0
   l_gameKeyEvent ← 0
   l_allbinaryLayerManager ↩ p_allbinaryLayerManager
   l_gameKeyEvent ↩ p_gameKeyEvent
   0
 }
-GameInputProcessor__m_processAnalog_3__pOOI ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent, p_analogValue⟩:
+GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent, p_analogValue⟩:
   l_allbinaryLayerManager ← 0
   l_gameKeyEvent ← 0
   l_analogValue ← 0
@@ -86,14 +86,14 @@ GameInputProcessor__m_processAnalog_3__pOOI ← {𝕊 ⟨this, p_allbinaryLayerM
   l_analogValue ↩ p_analogValue
   0
 }
-GameInputProcessor__m_process_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_keyAsInteger⟩:
+GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer ← {𝕊 ⟨this, p_allbinaryLayerManager, p_keyAsInteger⟩:
   l_allbinaryLayerManager ← 0
   l_keyAsInteger ← 0
   l_allbinaryLayerManager ↩ p_allbinaryLayerManager
   l_keyAsInteger ↩ p_keyAsInteger
   0
 }
-GameInputProcessor__m_processReleased_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_keyAsInteger⟩:
+GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer ← {𝕊 ⟨this, p_allbinaryLayerManager, p_keyAsInteger⟩:
   l_allbinaryLayerManager ← 0
   l_keyAsInteger ← 0
   l_allbinaryLayerManager ↩ p_allbinaryLayerManager

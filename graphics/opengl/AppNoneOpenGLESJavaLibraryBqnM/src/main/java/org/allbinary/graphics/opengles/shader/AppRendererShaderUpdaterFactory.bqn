@@ -75,7 +75,7 @@ AppRendererShaderUpdaterFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
 AppRendererShaderUpdaterFactory__m_getTestShaders_0 ← {𝕊 ⟨this⟩:
   (AppRendererShaderUpdaterFactory__uget_shaderOpenGLProcessorArray ⟨this⟩)
 }
-AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO ← {𝕊 ⟨this, p_object3d⟩:
+AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO__xAny ← {𝕊 ⟨this, p_object3d⟩:
   l_object3d ← 0
   l_object3d ↩ p_object3d
   0

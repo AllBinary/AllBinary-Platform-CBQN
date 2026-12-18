@@ -42,23 +42,23 @@ FtpConfigurationView__init_1 ← {𝕊 ⟨this, p_node⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (FtpConfigurationView__initFields ⟨this⟩)
-    (Jm_setFtpConfigurationInterface_1__hO ⟨this, (FtpConfiguration__new_0 ⟨⟩)⟩)
+    (Jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface ⟨this, (FtpConfiguration__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_chileNodeList ↩ (Jm_getChildNodes_0 ⟨l_node⟩)
     "jR" ! 0 = jexc
-    l_server ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO ⟨(FtpConfigurationData__sget_SERVER ⟨⟩), l_chileNodeList⟩)
+    l_server ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ⟨(FtpConfigurationData__sget_SERVER ⟨⟩), l_chileNodeList⟩)
     "jR" ! 0 = jexc
     (Jm_setServer_1__hS ⟨(Jm_getFtpConfigurationInterface_0 ⟨this⟩), l_server⟩)
     "jR" ! 0 = jexc
-    l_userName ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO ⟨(FtpConfigurationData__sget_USERNAME ⟨⟩), l_chileNodeList⟩)
+    l_userName ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ⟨(FtpConfigurationData__sget_USERNAME ⟨⟩), l_chileNodeList⟩)
     "jR" ! 0 = jexc
     (Jm_setUserName_1__hS ⟨(Jm_getFtpConfigurationInterface_0 ⟨this⟩), l_userName⟩)
     "jR" ! 0 = jexc
-    l_password ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO ⟨(FtpConfigurationData__sget_PASSWORD ⟨⟩), l_chileNodeList⟩)
+    l_password ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ⟨(FtpConfigurationData__sget_PASSWORD ⟨⟩), l_chileNodeList⟩)
     "jR" ! 0 = jexc
     (Jm_setPassword_1__hS ⟨(Jm_getFtpConfigurationInterface_0 ⟨this⟩), l_password⟩)
     "jR" ! 0 = jexc
-    l_path ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO ⟨(FtpConfigurationData__sget_PATH ⟨⟩), l_chileNodeList⟩)
+    l_path ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ⟨(FtpConfigurationData__sget_PATH ⟨⟩), l_chileNodeList⟩)
     "jR" ! 0 = jexc
     (Jm_setPath_1__hS ⟨(Jm_getFtpConfigurationInterface_0 ⟨this⟩), l_path⟩)
     "jR" ! 0 = jexc
@@ -84,7 +84,7 @@ FtpConfigurationView__init_b_1 ← {𝕊 ⟨this, p_ftpConfigurationInterface⟩
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (FtpConfigurationView__initFields ⟨this⟩)
-    (Jm_setFtpConfigurationInterface_1__hO ⟨this, l_ftpConfigurationInterface⟩)
+    (Jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface ⟨this, l_ftpConfigurationInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -100,7 +100,7 @@ FtpConfigurationView__new_b_1 ← {𝕊 ⟨p_ftpConfigurationInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FtpConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+FtpConfigurationView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_ftpConfigurationMapping ← 0
   l_hashMap ← 0
@@ -112,7 +112,7 @@ FtpConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     l_hashMap ↩ (Jm_toHashMap_0 ⟨l_ftpConfigurationMapping⟩)
     "jR" ! 0 = jexc
-    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO ⟨l_document, (FtpConfigurationData__sget_NAME ⟨⟩), l_hashMap⟩)
+    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (FtpConfigurationData__sget_NAME ⟨⟩), l_hashMap⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -120,7 +120,7 @@ FtpConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
 FtpConfigurationView__m_getFtpConfigurationInterface_0 ← {𝕊 ⟨this⟩:
   (FtpConfigurationView__uget_ftpConfigurationInterface ⟨this⟩)
 }
-FtpConfigurationView__m_setFtpConfigurationInterface_1__pO ← {𝕊 ⟨this, p_ftpConfigurationInterface⟩:
+FtpConfigurationView__m_setFtpConfigurationInterface_1__pO__xFtpConfigurationInterface ← {𝕊 ⟨this, p_ftpConfigurationInterface⟩:
   l_ftpConfigurationInterface ← 0
   l_ftpConfigurationInterface ↩ p_ftpConfigurationInterface
   (FtpConfigurationView__uset_ftpConfigurationInterface ⟨this, l_ftpConfigurationInterface⟩)

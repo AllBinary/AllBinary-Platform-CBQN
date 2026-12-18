@@ -72,12 +72,12 @@ ImageModifierUtil__s_getInstanceOrCreate_0 ← {𝕊 ⟨⟩:
   (ImageModifierUtil__clinit ⟨⟩)
   (ImageModifierUtil__sget_instance ⟨⟩)
 }
-ImageModifierUtil__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_basicColor ↩ p_basicColor
   0
 }
-ImageModifierUtil__m_setColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor⟩:
+ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor ← {𝕊 ⟨this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor⟩:
   l_unusedOriginalImage ← 0
   l_image ← 0
   l_imageIndex ← 0
@@ -95,9 +95,9 @@ ImageModifierUtil__m_setColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalImage,
   l_bx ← 0
   l_index3 ← 0
   l_index ← 0
-  jfirst_N74799 ← 0
+  jfirst_N75051 ← 0
   l_index2 ← 0
-  jfirst_N74807 ← 0
+  jfirst_N75059 ← 0
   jrval ← 0
   {𝕤
     l_unusedOriginalImage ↩ p_unusedOriginalImage
@@ -129,20 +129,20 @@ ImageModifierUtil__m_setColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalImage,
       l_bx ↩ 0
       l_index3 ↩ 0
       l_index ↩ 0
-      jfirst_N74799 ↩ 1
+      jfirst_N75051 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N74799)) @
-      jfirst_N74799 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N75051)) @
+      jfirst_N75051 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_width))) ◶ ⟨0, {𝕤
             l_index2 ↩ 0
-            jfirst_N74807 ↩ 1
+            jfirst_N75059 ↩ 1
             {𝕤
               l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74807)) @
-            jfirst_N74807 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75059)) @
+            jfirst_N75059 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (l_index2 < l_height))) ◶ ⟨0, {𝕤
@@ -175,8 +175,8 @@ ImageModifierUtil__m_setColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalImage,
                   }⍟(((l_rx ≠ 0) ∨ (l_gx ≠ 0)) ∨ (l_bx ≠ 0)) @
                     {𝕤
                       l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N74807)) @
-                    jfirst_N74807 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N75059)) @
+                    jfirst_N75059 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -186,8 +186,8 @@ ImageModifierUtil__m_setColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalImage,
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N74799)) @
-              jfirst_N74799 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N75051)) @
+              jfirst_N75051 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -197,7 +197,7 @@ ImageModifierUtil__m_setColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalImage,
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil__m_changeColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor⟩:
+ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor ← {𝕊 ⟨this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor⟩:
   l_unusedOriginalImage ← 0
   l_image ← 0
   l_imageIndex ← 0
@@ -215,7 +215,7 @@ ImageModifierUtil__m_changeColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalIma
   l_imageData ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N76794 ← 0
+  jfirst_N77046 ← 0
   jrval ← 0
   {𝕤
     l_unusedOriginalImage ↩ p_unusedOriginalImage
@@ -224,7 +224,7 @@ ImageModifierUtil__m_changeColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalIma
     l_basicColor ↩ p_basicColor
     {𝕤
       {𝕤
-        l_openGLESImage ↩ (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO ⟨l_image⟩)
+        l_openGLESImage ↩ (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage ⟨l_image⟩)
         "jR" ! 0 = jexc
         (Jsetf_imageProcessor ⟨l_openGLESImage, (ModifierOpenGLESImageProcessor__s_getInstance_0 ⟨⟩)⟩)
         "jR" ! 0 = jexc
@@ -260,11 +260,11 @@ ImageModifierUtil__m_changeColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalIma
     {𝕤
       l_size ↩ (Jr_alen ⟨(Jgetf_data ⟨l_imageData⟩)⟩)
       l_index ↩ 0
-      jfirst_N76794 ↩ 1
+      jfirst_N77046 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 4)⟩)
-      }⍟(¬ (0 ≠ jfirst_N76794)) @
-      jfirst_N76794 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N77046)) @
+      jfirst_N77046 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -297,8 +297,8 @@ ImageModifierUtil__m_changeColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalIma
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 4)⟩)
-              }⍟(¬ (0 ≠ jfirst_N76794)) @
-              jfirst_N76794 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N77046)) @
+              jfirst_N77046 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -308,7 +308,7 @@ ImageModifierUtil__m_changeColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalIma
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil__m_setAlpha_4__pOOII ← {𝕊 ⟨this, p_unusedOriginalImage, p_image, p_imageIndex, p_alphaInt⟩:
+ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int ← {𝕊 ⟨this, p_unusedOriginalImage, p_image, p_imageIndex, p_alphaInt⟩:
   l_unusedOriginalImage ← 0
   l_image ← 0
   l_imageIndex ← 0
@@ -322,7 +322,7 @@ ImageModifierUtil__m_setAlpha_4__pOOII ← {𝕊 ⟨this, p_unusedOriginalImage,
     l_alphaInt ↩ p_alphaInt
     {𝕤
       {𝕤
-        l_openGLESImage ↩ (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO ⟨l_image⟩)
+        l_openGLESImage ↩ (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage ⟨l_image⟩)
         "jR" ! 0 = jexc
         (Jsetf_imageProcessor ⟨l_openGLESImage, (ModifierOpenGLESImageProcessor__s_getInstance_0 ⟨⟩)⟩)
         "jR" ! 0 = jexc
@@ -331,12 +331,12 @@ ImageModifierUtil__m_setAlpha_4__pOOII ← {𝕊 ⟨this, p_unusedOriginalImage,
         "jR" ! 0
       }⍟(≥´ ⟨(Jm_getType_0 ⟨l_image⟩), (OpenGLESImage__sget_TYPE ⟨⟩)⟩) @
     }⍟(0 ≠ (Jm_isFeature_1__hU ⟨(ImageModifierUtil__uget_features ⟨this⟩), (Jgetf_OPENGL ⟨(OpenGLFeatureFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (Jm_setAlphaSWT_2__hOI ⟨this, l_image, l_alphaInt⟩)
+    (Jm_setAlphaSWT_2__hOI__xImage_int ⟨this, l_image, l_alphaInt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil__m_setAlphaSWT_2__pOI ← {𝕊 ⟨this, p_image, p_alphaInt⟩:
+ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int ← {𝕊 ⟨this, p_image, p_alphaInt⟩:
   l_image ← 0
   l_alphaInt ← 0
   l_alpha ← 0
@@ -362,13 +362,13 @@ ImageModifierUtil__m_setAlphaSWT_2__pOI ← {𝕊 ⟨this, p_image, p_alphaInt�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil__m_getImageArray_1__pA ← {𝕊 ⟨this, p_originalImageArray⟩:
+ImageModifierUtil__m_getImageArray_1__pA__xImageA ← {𝕊 ⟨this, p_originalImageArray⟩:
   l_originalImageArray ← 0
   l_newImageArray ← 0
   l_size ← 0
   l_originalImage ← 0
   l_index ← 0
-  jfirst_N78557 ← 0
+  jfirst_N78809 ← 0
   l_image ← 0
   l_e ← 0
   l_commonStrings ← 0
@@ -382,11 +382,11 @@ ImageModifierUtil__m_getImageArray_1__pA ← {𝕊 ⟨this, p_originalImageArray
           l_size ↩ (Jr_alen ⟨l_newImageArray⟩)
           l_originalImage ↩ 0
           l_index ↩ 0
-          jfirst_N78557 ↩ 1
+          jfirst_N78809 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N78557)) @
-          jfirst_N78557 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N78809)) @
+          jfirst_N78809 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -394,7 +394,7 @@ ImageModifierUtil__m_getImageArray_1__pA ← {𝕊 ⟨this, p_originalImageArray
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_image ↩ (Jm_createImage_1__hO ⟨(ImageModifierUtil__uget_imageCopyUtil ⟨this⟩), l_originalImage⟩)
+                l_image ↩ (Jm_createImage_1__hO__xImage ⟨(ImageModifierUtil__uget_imageCopyUtil ⟨this⟩), l_originalImage⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -404,8 +404,8 @@ ImageModifierUtil__m_getImageArray_1__pA ← {𝕊 ⟨this, p_originalImageArray
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N78557)) @
-                  jfirst_N78557 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N78809)) @
+                  jfirst_N78809 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -435,7 +435,7 @@ ImageModifierUtil__m_getImageArray_1__pA ← {𝕊 ⟨this, p_originalImageArray
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil__m_handleImage_3__pAIO ← {𝕊 ⟨this, p_imageArray, p_index, p_image⟩:
+ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image ← {𝕊 ⟨this, p_imageArray, p_index, p_image⟩:
   l_imageArray ← 0
   l_index ← 0
   l_image ← 0

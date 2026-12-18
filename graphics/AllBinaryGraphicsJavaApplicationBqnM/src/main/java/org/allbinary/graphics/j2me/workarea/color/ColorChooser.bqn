@@ -56,7 +56,7 @@ ColorChooser__m_initComponents_0 ← {𝕊 ⟨this⟩:
   {𝕤
     (ColorChooser__uset_jColorChooser1 ⟨this, (JColorChooser__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (ColorChooser__u_setLayout_1__hO ⟨this, (BorderLayout__new_0 ⟨⟩)⟩)
+    (ColorChooser__u_setLayout_1__hO__xBorderLayout ⟨this, (BorderLayout__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (ColorChooser__u_add_2__hOU ⟨this, (ColorChooser__uget_jColorChooser1 ⟨this⟩), (BorderLayout__sget_CENTER ⟨⟩)⟩)
     "jR" ! 0 = jexc

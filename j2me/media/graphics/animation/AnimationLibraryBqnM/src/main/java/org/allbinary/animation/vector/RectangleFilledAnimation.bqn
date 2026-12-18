@@ -43,7 +43,7 @@ RectangleFilledAnimation__init_3 ← {𝕊 ⟨this, p_width, p_height, p_basicCo
     (RectangleFilledAnimation__initFields ⟨this⟩)
     (RectangleFilledAnimation__uset_widthP ⟨this, l_width⟩)
     (RectangleFilledAnimation__uset_heightP ⟨this, l_height⟩)
-    (Jm_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -62,7 +62,7 @@ RectangleFilledAnimation__new_3 ← {𝕊 ⟨p_width, p_height, p_basicColor⟩:
 RectangleFilledAnimation__m_nextFrame_0 ← {𝕊 ⟨this⟩:
   0
 }
-RectangleFilledAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+RectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -93,12 +93,12 @@ RectangleFilledAnimation__m_setHeight_1__pI ← {𝕊 ⟨this, p_height⟩:
 RectangleFilledAnimation__m_getBasicColorP_0 ← {𝕊 ⟨this⟩:
   (Animation__m_getBasicColorP_0 ⟨this⟩)
 }
-RectangleFilledAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+RectangleFilledAnimation__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   jrval ← 0
   {𝕤
     l_basicColor ↩ p_basicColor
-    (Animation__m_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (Animation__m_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

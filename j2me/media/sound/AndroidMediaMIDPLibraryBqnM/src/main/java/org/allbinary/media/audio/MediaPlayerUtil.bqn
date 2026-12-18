@@ -68,7 +68,7 @@ MediaPlayerUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (MediaPlayerUtil__clinit ⟨⟩)
   (MediaPlayerUtil__sget_instance ⟨⟩)
 }
-MediaPlayerUtil__m_waitForMediaPlayer_1__pO ← {𝕊 ⟨this, p_mediaPlayer⟩:
+MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer ← {𝕊 ⟨this, p_mediaPlayer⟩:
   l_mediaPlayer ← 0
   l_MESSAGE ← 0
   l_METHOD_NAME ← 0

@@ -72,27 +72,27 @@ StreetAddress__init_1 ← {𝕊 ⟨this, p_node⟩:
     (StreetAddress__initFields ⟨this⟩)
     l_nameNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(StreetAddressData__sget_NAME ⟨⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
-    (StreetAddress__uset_name ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_nameNode⟩)⟩)
+    (StreetAddress__uset_name ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_nameNode⟩)⟩)
     "jR" ! 0 = jexc
     l_streetNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(StreetAddressData__sget_STREET ⟨⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
-    (StreetAddress__uset_street ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_streetNode⟩)⟩)
+    (StreetAddress__uset_street ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_streetNode⟩)⟩)
     "jR" ! 0 = jexc
     l_cityNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(StreetAddressData__sget_CITY ⟨⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
-    (StreetAddress__uset_city ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_cityNode⟩)⟩)
+    (StreetAddress__uset_city ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_cityNode⟩)⟩)
     "jR" ! 0 = jexc
     l_stateNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(StreetAddressData__sget_STATE ⟨⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
-    (StreetAddress__uset_state ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_stateNode⟩)⟩)
+    (StreetAddress__uset_state ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_stateNode⟩)⟩)
     "jR" ! 0 = jexc
     l_codeNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(StreetAddressData__sget_CODE ⟨⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
-    (StreetAddress__uset_code ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_codeNode⟩)⟩)
+    (StreetAddress__uset_code ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_codeNode⟩)⟩)
     "jR" ! 0 = jexc
     l_countryNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(StreetAddressData__sget_COUNTRY ⟨⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
-    (StreetAddress__uset_country ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_countryNode⟩)⟩)
+    (StreetAddress__uset_country ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_countryNode⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_log_0 ⟨this⟩)
     "jR" ! 0 = jexc
@@ -429,7 +429,7 @@ StreetAddress__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 StreetAddress__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-StreetAddress__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+StreetAddress__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_e ← 0
@@ -441,7 +441,7 @@ StreetAddress__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_appendChild_1__hO ⟨l_node, (Jm_toXmlNode_1__hO ⟨this, l_document⟩)⟩)
+          (Jm_appendChild_1__hO ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨this, l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -492,7 +492,7 @@ StreetAddress__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StreetAddress__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+StreetAddress__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_stringUtil ← 0
   l_hashMap ← 0
@@ -501,7 +501,7 @@ StreetAddress__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
   l_size ← 0
   l_node ← 0
   l_i ← 0
-  jfirst_N77957 ← 0
+  jfirst_N79255 ← 0
   l_name ← 0
   l_value ← 0
   jrval ← 0
@@ -519,11 +519,11 @@ StreetAddress__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     l_node ↩ (Jm_createElement_1__hS ⟨l_document, (StreetAddressData__sget_ADDRESS ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
-    jfirst_N77957 ↩ 1
+    jfirst_N79255 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77957)) @
-    jfirst_N77957 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N79255)) @
+    jfirst_N79255 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -531,18 +531,18 @@ StreetAddress__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_value ↩ (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, l_name⟩)⟩)
+          l_value ↩ (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, l_name⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, l_name, l_value⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, l_name, l_value⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77957)) @
-            jfirst_N77957 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79255)) @
+            jfirst_N79255 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

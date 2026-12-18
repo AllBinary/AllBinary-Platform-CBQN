@@ -63,7 +63,7 @@ WithNormalAttributePointerOpenGLProcessor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WithNormalAttributePointerOpenGLProcessor__m_process_2__pOO ← {𝕊 ⟨this, p_gl, p_aObject3d⟩:
+WithNormalAttributePointerOpenGLProcessor__m_process_2__pOO__xGL10_Any ← {𝕊 ⟨this, p_gl, p_aObject3d⟩:
   l_gl ← 0
   l_aObject3d ← 0
   jrval ← 0

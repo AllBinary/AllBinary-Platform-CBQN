@@ -64,7 +64,7 @@ CssStyleValidation__init_1 ← {𝕊 ⟨this, p_document⟩:
     (Validation__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (CssStyleValidation__initFields ⟨this⟩)
-    (CssStyleValidation__uset_cssStyleElementVector ⟨this, (Jm_getInstance_1__hO ⟨(StylesValidationFactory__s_getInstance_0 ⟨⟩), l_document⟩)⟩)
+    (CssStyleValidation__uset_cssStyleElementVector ⟨this, (Jm_getInstance_1__hO__xDocument ⟨(StylesValidationFactory__s_getInstance_0 ⟨⟩), l_document⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -88,7 +88,7 @@ CssStyleValidation__init_b_1 ← {𝕊 ⟨this, p_hashMap⟩:
     (Validation__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (CssStyleValidation__initFields ⟨this⟩)
-    (CssStyleValidation__uset_cssStyleElementVector ⟨this, (StylesValidationFactory__s_getInstance_1__hO ⟨l_hashMap⟩)⟩)
+    (CssStyleValidation__uset_cssStyleElementVector ⟨this, (StylesValidationFactory__s_getInstance_1__hO__xHashMap ⟨l_hashMap⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -108,7 +108,7 @@ CssStyleValidation__m_isValid_0 ← {𝕊 ⟨this⟩:
   l_isValid ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N70899 ← 0
+  jfirst_N72197 ← 0
   l_styleValidationInterface ← 0
   l_e ← 0
   jrval ← 0
@@ -128,11 +128,11 @@ CssStyleValidation__m_isValid_0 ← {𝕊 ⟨this⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_i ↩ 0
-          jfirst_N70899 ↩ 1
+          jfirst_N72197 ↩ 1
           {𝕤
             l_i ↩ (Ji ⟨(l_i + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N70899)) @
-          jfirst_N70899 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N72197)) @
+          jfirst_N72197 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -145,8 +145,8 @@ CssStyleValidation__m_isValid_0 ← {𝕊 ⟨this⟩:
                 }⍟(0 ≠ (Jnot ⟨(Jm_booleanValue_0 ⟨(Jm_isValid_0 ⟨l_styleValidationInterface⟩)⟩)⟩)) @
                   {𝕤
                     l_i ↩ (Ji ⟨(l_i + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N70899)) @
-                  jfirst_N70899 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N72197)) @
+                  jfirst_N72197 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -215,18 +215,18 @@ CssStyleValidation__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 CssStyleValidation__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-CssStyleValidation__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+CssStyleValidation__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0
 }
-CssStyleValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+CssStyleValidation__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_styleNode ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N72013 ← 0
+  jfirst_N73311 ← 0
   l_styleDomNodeInterface ← 0
   jrval ← 0
   {𝕤
@@ -235,16 +235,16 @@ CssStyleValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     l_styleNode ↩ (Jm_createElement_1__hS ⟨l_document, (Jgetf_NAME ⟨(StyleData__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_node, l_styleNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_node, l_styleNode⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨(CssStyleValidation__uget_cssStyleElementVector ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
-    jfirst_N72013 ↩ 1
+    jfirst_N73311 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72013)) @
-    jfirst_N72013 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73311)) @
+    jfirst_N73311 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -252,14 +252,14 @@ CssStyleValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_styleNode, (Jm_toXmlNode_1__hO ⟨l_styleDomNodeInterface, l_document⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_styleNode, (Jm_toXmlNode_1__hO__xDocument ⟨l_styleDomNodeInterface, l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72013)) @
-            jfirst_N72013 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73311)) @
+            jfirst_N73311 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

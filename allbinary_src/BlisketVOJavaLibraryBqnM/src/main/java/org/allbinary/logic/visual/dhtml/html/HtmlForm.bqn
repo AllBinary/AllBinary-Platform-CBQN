@@ -81,22 +81,22 @@ HtmlForm__m_setGet_0 ← {𝕊 ⟨this⟩:
   (HtmlForm__uset_method ⟨this, (HtmlForm__uget_GET ⟨this⟩)⟩)
   0
 }
-HtmlForm__m_addInput_1__pO ← {𝕊 ⟨this, p_htmlInput⟩:
+HtmlForm__m_addInput_1__pO__xHtmlInput ← {𝕊 ⟨this, p_htmlInput⟩:
   l_htmlInput ← 0
   jrval ← 0
   {𝕤
     l_htmlInput ↩ p_htmlInput
-    (Jm_add_1__hO ⟨(HtmlForm__uget_inputs ⟨this⟩), l_htmlInput⟩)
+    (Jm_add_1__hO__xHtmlInput ⟨(HtmlForm__uget_inputs ⟨this⟩), l_htmlInput⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HtmlForm__m_addTable_1__pO ← {𝕊 ⟨this, p_htmlTable⟩:
+HtmlForm__m_addTable_1__pO__xHtmlTable ← {𝕊 ⟨this, p_htmlTable⟩:
   l_htmlTable ← 0
   jrval ← 0
   {𝕤
     l_htmlTable ↩ p_htmlTable
-    (Jm_add_1__hO ⟨(HtmlForm__uget_inputs ⟨this⟩), l_htmlTable⟩)
+    (Jm_add_1__hO__xHtmlTable ⟨(HtmlForm__uget_inputs ⟨this⟩), l_htmlTable⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

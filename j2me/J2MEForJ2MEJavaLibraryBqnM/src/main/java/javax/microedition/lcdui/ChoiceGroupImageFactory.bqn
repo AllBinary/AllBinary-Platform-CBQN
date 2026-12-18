@@ -97,7 +97,7 @@ ChoiceGroupImageFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
 ChoiceGroupImageFactory__m_getImageArray_0 ← {𝕊 ⟨this⟩:
   (ChoiceGroupImageFactory__uget_imageArray ⟨this⟩)
 }
-ChoiceGroupImageFactory__m_init_1__pA ← {𝕊 ⟨this, p_imageArray⟩:
+ChoiceGroupImageFactory__m_init_1__pA__xImageA ← {𝕊 ⟨this, p_imageArray⟩:
   l_imageArray ← 0
   jrval ← 0
   {𝕤

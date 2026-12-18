@@ -119,7 +119,7 @@ GenericStoreTransformInfoObjectConfig__new_4 ← {𝕊 ⟨p_abeClientInformation
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericStoreTransformInfoObjectConfig__m_generate_1__pO ← {𝕊 ⟨this, p_objectConfigDocument⟩:
+GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument ← {𝕊 ⟨this, p_objectConfigDocument⟩:
   l_objectConfigDocument ← 0
   l_stringBuffer ← 0
   l_transformInfoHttpStoreInterface ← 0
@@ -145,14 +145,14 @@ GenericStoreTransformInfoObjectConfig__m_generate_1__pO ← {𝕊 ⟨this, p_obj
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
     l_transformInfoHttpStoreInterface ↩ (Jm_getTransformInfoInterface_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    l_objectConfigDocumentString ↩ (XmlDocumentHelper__s_toString_1__hO ⟨l_objectConfigDocument⟩)
+    l_objectConfigDocumentString ↩ (XmlDocumentHelper__s_toString_1__hO__xDocument ⟨l_objectConfigDocument⟩)
     "jR" ! 0 = jexc
-    l_replaceHashMap ↩ (Jm_createReplaceHashMap_2__hOS ⟨this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString⟩)
+    l_replaceHashMap ↩ (Jm_createReplaceHashMap_2__hOS__xTransformInfoHttp_String ⟨this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString⟩)
     "jR" ! 0 = jexc
-    (Jm_generate_2__hSO ⟨this, l_objectConfigDocumentString, l_replaceHashMap⟩)
+    (Jm_generate_2__hSO__xString_HashMap ⟨this, l_objectConfigDocumentString, l_replaceHashMap⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS ← {𝕊 ⟨this, p_transformInfoHttpStoreInterface, p_objectConfigDocumentString⟩:
+GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS__xTransformInfoHttp_String ← {𝕊 ⟨this, p_transformInfoHttpStoreInterface, p_objectConfigDocumentString⟩:
   l_transformInfoHttpStoreInterface ← 0
   l_objectConfigDocumentString ← 0
   l_storeName ← 0
@@ -165,7 +165,7 @@ GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS ← {𝕊 �
     l_objectConfigDocumentString ↩ p_objectConfigDocumentString
     l_storeName ↩ (Jm_getStoreName_0 ⟨l_transformInfoHttpStoreInterface⟩)
     "jR" ! 0 = jexc
-    l_hashMap ↩ (Jm_createHashMap_2__hOS ⟨this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString⟩)
+    l_hashMap ↩ (Jm_createHashMap_2__hOS__xTransformInfoHttp_String ⟨this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString⟩)
     "jR" ! 0 = jexc
     l_transformInfoObjectConfigData ↩ (TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -178,7 +178,7 @@ GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS ← {𝕊 �
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS ← {𝕊 ⟨this, p_transformInfoHttpStoreInterface, p_objectConfigDocumentString⟩:
+GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHttp_String ← {𝕊 ⟨this, p_transformInfoHttpStoreInterface, p_objectConfigDocumentString⟩:
   l_transformInfoHttpStoreInterface ← 0
   l_objectConfigDocumentString ← 0
   l_hashMap ← 0
@@ -199,7 +199,7 @@ GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS ← {𝕊 ⟨this,
     "jR" ! 0 = jexc
     l_propertiesHashMap ↩ (Jm_getPropertiesHashMap_0 ⟨l_transformInfoHttpStoreInterface⟩)
     "jR" ! 0 = jexc
-    l_templateNameOverride ↩ (Jm_getNonNull_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), (Jm_get_1__hS ⟨l_propertiesHashMap, (Jgetf_PARTIAL ⟨(TransformInfoData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+    l_templateNameOverride ↩ (Jm_getNonNull_1__hO__xString ⟨(StringUtil__s_getInstance_0 ⟨⟩), (Jm_get_1__hS ⟨l_propertiesHashMap, (Jgetf_PARTIAL ⟨(TransformInfoData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_putF_3__hSOS ⟨(GenericStoreTransformInfoObjectConfig__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_a0108f803cec5440"⟩)⟩), l_templateNameOverride⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_9589b49b5825ffb9"⟩)⟩)⟩)
@@ -228,7 +228,7 @@ GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS ← {𝕊 ⟨this,
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericStoreTransformInfoObjectConfig__m_generate_2__pSO ← {𝕊 ⟨this, p_objectConfigDocumentString, p_hashMap⟩:
+GenericStoreTransformInfoObjectConfig__m_generate_2__pSO__xString_HashMap ← {𝕊 ⟨this, p_objectConfigDocumentString, p_hashMap⟩:
   l_objectConfigDocumentString ← 0
   l_hashMap ← 0
   l_replace ← 0
@@ -242,7 +242,7 @@ GenericStoreTransformInfoObjectConfig__m_generate_2__pSO ← {𝕊 ⟨this, p_ob
     l_newObjectConfigDocument ↩ (DomDocumentHelper__s_create_1__hS ⟨(Jm_all_1__hS ⟨l_replace, l_objectConfigDocumentString⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_putF_3__hSOS ⟨(GenericStoreTransformInfoObjectConfig__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_4f4b33a74005914e"⟩)⟩), (XmlDocumentHelper__s_toString_1__hO ⟨l_newObjectConfigDocument⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_9589b49b5825ffb9"⟩)⟩)⟩)
+      (Jm_putF_3__hSOS ⟨(GenericStoreTransformInfoObjectConfig__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_4f4b33a74005914e"⟩)⟩), (XmlDocumentHelper__s_toString_1__hO__xDocument ⟨l_newObjectConfigDocument⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_9589b49b5825ffb9"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
     l_newObjectConfigDocument

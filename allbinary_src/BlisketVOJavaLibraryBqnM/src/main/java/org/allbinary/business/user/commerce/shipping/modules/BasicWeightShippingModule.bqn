@@ -58,7 +58,7 @@ BasicWeightShippingModule__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicWeightShippingModule__m_getCost_1__pO ← {𝕊 ⟨this, p_order⟩:
+BasicWeightShippingModule__m_getCost_1__pO__xOrderInterface ← {𝕊 ⟨this, p_order⟩:
   l_order ← 0
   l_basket ← 0
   l_money ← 0

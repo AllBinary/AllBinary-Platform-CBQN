@@ -62,10 +62,10 @@ MidletExitProcessorFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (MidletExitProcessorFactory__clinit ⟨⟩)
   (MidletExitProcessorFactory__sget_instance ⟨⟩)
 }
-MidletExitProcessorFactory__m_getExitInstance_1__pO ← {𝕊 ⟨this, p_midlet⟩:
+MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet ← {𝕊 ⟨this, p_midlet⟩:
   l_midlet ← 0
   l_midlet ↩ p_midlet
-  ((0 ≠ (AppletUtil__s_isAppletLoader_1__hO ⟨l_midlet⟩)) ◶ ⟨{𝕤 ⋄ (0 ≠ (J2MEUtil__s_isJ2ME_0 ⟨⟩))}, 1⟩ @) ◶ ⟨{𝕤
+  ((0 ≠ (AppletUtil__s_isAppletLoader_1__hO__xMIDlet ⟨l_midlet⟩)) ◶ ⟨{𝕤 ⋄ (0 ≠ (J2MEUtil__s_isJ2ME_0 ⟨⟩))}, 1⟩ @) ◶ ⟨{𝕤
     (MidletExitProcessor__new_1 ⟨l_midlet⟩)
   }, {𝕤
     (Processor__s_getInstance_0 ⟨⟩)

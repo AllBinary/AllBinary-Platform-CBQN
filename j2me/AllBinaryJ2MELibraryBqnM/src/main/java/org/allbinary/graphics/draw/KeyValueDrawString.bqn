@@ -62,7 +62,7 @@ KeyValueDrawString__new_2 ← {𝕊 ⟨p_label, p_x⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyValueDrawString__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+KeyValueDrawString__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_labelWidth ← 0
   jrval ← 0
@@ -76,14 +76,14 @@ KeyValueDrawString__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyValueDrawString__m_paint_2__pOI ← {𝕊 ⟨this, p_graphics, p_y⟩:
+KeyValueDrawString__m_paint_2__pOI__xGraphics_int ← {𝕊 ⟨this, p_graphics, p_y⟩:
   l_graphics ← 0
   l_y ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
     l_y ↩ p_y
-    (Jm_process_1__hO ⟨(KeyValueDrawString__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(KeyValueDrawString__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_drawString_4__hSIII ⟨l_graphics, (KeyValueDrawString__uget_LABEL ⟨this⟩), (KeyValueDrawString__uget_labelX ⟨this⟩), l_y, 0⟩)
     "jR" ! 0 = jexc

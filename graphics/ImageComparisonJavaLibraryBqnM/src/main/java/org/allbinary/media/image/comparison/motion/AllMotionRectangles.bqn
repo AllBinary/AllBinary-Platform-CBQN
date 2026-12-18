@@ -47,7 +47,7 @@ AllMotionRectangles__init_1 ← {𝕊 ⟨this, p_imageComparisonResult⟩:
     (MotionRectangles__init_2 ⟨this, (AllMotionRectangles__uget_NAME ⟨this⟩), l_imageComparisonResult⟩)
     "jR" ! 0 = jexc
     (AllMotionRectangles__initFields ⟨this⟩)
-    (Jm_createMotionRectangles_1__hO ⟨this, l_imageComparisonResult⟩)
+    (Jm_createMotionRectangles_1__hO__xImageComparisonResult ⟨this, l_imageComparisonResult⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -63,12 +63,12 @@ AllMotionRectangles__new_1 ← {𝕊 ⟨p_imageComparisonResult⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllMotionRectangles__m_createMotionRectangles_1__pO ← {𝕊 ⟨this, p_imageComparisonInfo⟩:
+AllMotionRectangles__m_createMotionRectangles_1__pO__xImageComparisonResult ← {𝕊 ⟨this, p_imageComparisonInfo⟩:
   l_imageComparisonInfo ← 0
   l_vector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N67928 ← 0
+  jfirst_N67955 ← 0
   l_pixelDelta ← 0
   jrval ← 0
   {𝕤
@@ -78,11 +78,11 @@ AllMotionRectangles__m_createMotionRectangles_1__pO ← {𝕊 ⟨this, p_imageCo
     l_size ↩ (Jm_size_0 ⟨l_vector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N67928 ↩ 1
+    jfirst_N67955 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N67928)) @
-    jfirst_N67928 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N67955)) @
+    jfirst_N67955 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -90,14 +90,14 @@ AllMotionRectangles__m_createMotionRectangles_1__pO ← {𝕊 ⟨this, p_imageCo
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addPixelDeltaToAMotionRectangle_1__hO ⟨this, l_pixelDelta⟩)
+          (Jm_addPixelDeltaToAMotionRectangle_1__hO__xPixelDelta ⟨this, l_pixelDelta⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N67928)) @
-            jfirst_N67928 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N67955)) @
+            jfirst_N67955 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -106,12 +106,12 @@ AllMotionRectangles__m_createMotionRectangles_1__pO ← {𝕊 ⟨this, p_imageCo
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO ← {𝕊 ⟨this, p_pixelDelta⟩:
+AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO__xPixelDelta ← {𝕊 ⟨this, p_pixelDelta⟩:
   l_pixelDelta ← 0
   l_vector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N68245 ← 0
+  jfirst_N68272 ← 0
   l_motionRectangle ← 0
   l_newWidth ← 0
   l_newHeight ← 0
@@ -123,11 +123,11 @@ AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO ← {𝕊 �
     l_size ↩ (Jm_size_0 ⟨l_vector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N68245 ↩ 1
+    jfirst_N68272 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N68245)) @
-    jfirst_N68245 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N68272)) @
+    jfirst_N68272 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -162,11 +162,11 @@ AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO ← {𝕊 �
             }⍟(jexc ≠ 0) @
             jrval ↩ 1
             "jR" ! 0
-          }⍟(0 ≠ (AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO ⟨this, l_motionRectangle, l_pixelDelta⟩)) @
+          }⍟(0 ≠ (AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta ⟨this, l_motionRectangle, l_pixelDelta⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N68245)) @
-            jfirst_N68245 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N68272)) @
+            jfirst_N68272 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -175,7 +175,7 @@ AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO ← {𝕊 �
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO ← {𝕊 ⟨this, p_pixelDelta⟩:
+AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO__xPixelDelta ← {𝕊 ⟨this, p_pixelDelta⟩:
   l_pixelDelta ← 0
   l_newRectangle ← 0
   l_motionRectangle ← 0
@@ -187,15 +187,15 @@ AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO ← {𝕊 ⟨this, 
       "jR" ! 0 = jexc
       l_motionRectangle ↩ (MotionRectangle__new_1 ⟨l_newRectangle⟩)
       "jR" ! 0 = jexc
-      (Jm_add_1__hO ⟨(Jm_getPixelDeltaVector_0 ⟨l_motionRectangle⟩), l_pixelDelta⟩)
+      (Jm_add_1__hO__xPixelDelta ⟨(Jm_getPixelDeltaVector_0 ⟨l_motionRectangle⟩), l_pixelDelta⟩)
       "jR" ! 0 = jexc
-      (Jm_add_1__hO ⟨(Jm_getVector_0 ⟨this⟩), l_motionRectangle⟩)
+      (Jm_add_1__hO__xMotionRectangle ⟨(Jm_getVector_0 ⟨this⟩), l_motionRectangle⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO ⟨this, l_pixelDelta⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO__xPixelDelta ⟨this, l_pixelDelta⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO ← {𝕊 ⟨this, p_motionRectangle, p_pixelDelta⟩:
+AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta ← {𝕊 ⟨this, p_motionRectangle, p_pixelDelta⟩:
   l_motionRectangle ← 0
   l_pixelDelta ← 0
   l_isPixelLeftOfTheRectangle ← 0
@@ -214,11 +214,11 @@ AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO ← {𝕊 �
     (0 ≠ (Jnot ⟨l_isPixelLeftOfTheRectangle⟩)) ◶ ⟨{𝕤
       0
     }, {𝕤
-      (Jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO ⟨this, l_motionRectangle, l_pixelDelta⟩)
+      (Jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta ⟨this, l_motionRectangle, l_pixelDelta⟩)
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO ← {𝕊 ⟨this, p_motionRectangle, p_pixelDelta⟩:
+AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta ← {𝕊 ⟨this, p_motionRectangle, p_pixelDelta⟩:
   l_motionRectangle ← 0
   l_pixelDelta ← 0
   l_maxX ← 0

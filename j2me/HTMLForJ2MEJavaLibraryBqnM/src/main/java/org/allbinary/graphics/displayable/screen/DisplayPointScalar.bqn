@@ -62,7 +62,7 @@ DisplayPointScalar__s_getInstance_0 ← {𝕊 ⟨⟩:
   (DisplayPointScalar__clinit ⟨⟩)
   (DisplayPointScalar__sget_instance ⟨⟩)
 }
-DisplayPointScalar__m_process_1__pO ← {𝕊 ⟨this, p_point⟩:
+DisplayPointScalar__m_process_1__pO__xGPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   l_point ↩ p_point
   l_point

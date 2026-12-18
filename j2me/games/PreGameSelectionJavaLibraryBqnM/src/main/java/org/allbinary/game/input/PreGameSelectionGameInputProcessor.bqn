@@ -80,7 +80,7 @@ PreGameSelectionGameInputProcessor__m_process_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PreGameSelectionGameInputProcessor__m_onInput_1__pO ← {𝕊 ⟨this, p_list⟩:
+PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_size ← 0
   l_index ← 0
@@ -106,7 +106,7 @@ PreGameSelectionGameInputProcessor__m_onInput_1__pO ← {𝕊 ⟨this, p_list⟩
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_key ↩ (GameKeyEventUtil__s_getKey_1__hO ⟨l_anyType⟩)
+          l_key ↩ (GameKeyEventUtil__s_getKey_1__hO__xAny ⟨l_anyType⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -127,7 +127,7 @@ PreGameSelectionGameInputProcessor__m_onInput_1__pO ← {𝕊 ⟨this, p_list⟩
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_processThread_1__hO ⟨(ThreadObjectUtil__s_getInstance_0 ⟨⟩), (PreGameSelectionGameInputProcessor__uget_abRunnable ⟨this⟩)⟩)
+                  (Jm_processThread_1__hO__xABRunnable ⟨(ThreadObjectUtil__s_getInstance_0 ⟨⟩), (PreGameSelectionGameInputProcessor__uget_abRunnable ⟨this⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -165,7 +165,7 @@ PreGameSelectionGameInputProcessor__m_onInput_1__pO ← {𝕊 ⟨this, p_list⟩
 PreGameSelectionGameInputProcessor__m_getPreGameSelectorPaintable_0 ← {𝕊 ⟨this⟩:
   (PreGameSelectionGameInputProcessor__uget_preGameSelectorPaintable ⟨this⟩)
 }
-PreGameSelectionGameInputProcessor__m_processInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
+PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_layerManager⟩:
   l_layerManager ← 0
   l_layerManager ↩ p_layerManager
   0
@@ -179,14 +179,14 @@ PreGameSelectionGameInputProcessor__m_getName_0 ← {𝕊 ⟨this⟩:
 PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0 ← {𝕊 ⟨this⟩:
   (PreGameSelectionGameInputProcessor__uget_playerGameInput ⟨this⟩)
 }
-# jclass PreGameSelectionRunnable extends Processor
+# jclass PreGameSelectionRunnable extends ABRunnable
 # jfield PreGameSelectionRunnable jouter inputProcessor
 # jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 preGameSelectionRunnable__sinit ← 0
 PreGameSelectionRunnable__clinit ← {𝕊 ⟨⟩:
   (preGameSelectionRunnable__sinit ≠ 0) ◶ ⟨{𝕤
     preGameSelectionRunnable__sinit ↩ 1
-    (Processor__clinit ⟨⟩)
+    (ABRunnable__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -195,30 +195,31 @@ PreGameSelectionRunnable__clinit ← {𝕊 ⟨⟩:
 PreGameSelectionRunnable__initFields ← {𝕊 ⟨this⟩:
   0
 }
-PreGameSelectionGameInputProcessor__init_1 ← {𝕊 ⟨this, p_inputProcessor⟩:
+PreGameSelectionRunnable__init_2 ← {𝕊 ⟨this, p_jouter, p_inputProcessor⟩:
   l_inputProcessor ← 0
   jrval ← 0
   {𝕤
+    (PreGameSelectionRunnable__uset_jouter ⟨this, p_jouter⟩)
     l_inputProcessor ↩ p_inputProcessor
-    (Processor__init_0 ⟨this⟩)
+    (ABRunnable__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (PreGameSelectionGameInputProcessor__initFields ⟨this⟩)
-    (PreGameSelectionGameInputProcessor__uset_inputProcessor ⟨this, l_inputProcessor⟩)
+    (PreGameSelectionRunnable__initFields ⟨this⟩)
+    (PreGameSelectionRunnable__uset_inputProcessor ⟨this, l_inputProcessor⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PreGameSelectionGameInputProcessor__new_1 ← {𝕊 ⟨p_inputProcessor⟩:
+PreGameSelectionRunnable__new_2 ← {𝕊 ⟨p_jouter, p_inputProcessor⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (PreGameSelectionGameInputProcessor__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_PreGameSelectionGameInputProcessor, jsize_PreGameSelectionGameInputProcessor⟩)
-    (PreGameSelectionGameInputProcessor__init_1 ⟨this, p_inputProcessor⟩)
+    (PreGameSelectionRunnable__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_PreGameSelectionRunnable, jsize_PreGameSelectionRunnable⟩)
+    (PreGameSelectionRunnable__init_2 ⟨this, p_jouter, p_inputProcessor⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PreGameSelectionGameInputProcessor__m_run_0 ← {𝕊 ⟨this⟩:
+PreGameSelectionRunnable__m_run_0 ← {𝕊 ⟨this⟩:
   l_e ← 0
   l_logUtil ← 0
   l_commonStrings ← 0
@@ -232,11 +233,11 @@ PreGameSelectionGameInputProcessor__m_run_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setGameState_1__hU ⟨(Jgetf_gameCanvas ⟨(PreGameSelectionGameInputProcessor__uget_inputProcessor ⟨this⟩)⟩), (Jgetf_nextGameState ⟨(PreGameSelectionGameInputProcessor__uget_inputProcessor ⟨this⟩)⟩)⟩)
+          (Jm_setGameState_1__hU ⟨(Jgetf_gameCanvas ⟨(PreGameSelectionRunnable__uget_inputProcessor ⟨this⟩)⟩), (Jgetf_nextGameState ⟨(PreGameSelectionRunnable__uget_inputProcessor ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_removeListener_1__hU ⟨(GameKeyEventHandler__s_getInstance_0 ⟨⟩), (Jm_getPlayerGameInput_0 ⟨(PreGameSelectionGameInputProcessor__uget_inputProcessor ⟨this⟩)⟩)⟩)
+          (Jm_removeListener_1__hU ⟨(GameKeyEventHandler__s_getInstance_0 ⟨⟩), (Jm_getPlayerGameInput_0 ⟨(PreGameSelectionRunnable__uget_inputProcessor ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

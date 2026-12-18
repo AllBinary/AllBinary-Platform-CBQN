@@ -70,7 +70,7 @@ ImageCompleteUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ImageCompleteUtil__clinit ⟨⟩)
   (ImageCompleteUtil__sget_instance ⟨⟩)
 }
-ImageCompleteUtil__m_waitForImage_2__pOS ← {𝕊 ⟨this, p_image, p_name⟩:
+ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String ← {𝕊 ⟨this, p_image, p_name⟩:
   l_image ← 0
   l_name ← 0
   jrval ← 0
@@ -84,7 +84,7 @@ ImageCompleteUtil__m_waitForImage_2__pOS ← {𝕊 ⟨this, p_image, p_name⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCompleteUtil__m_isReady_3__pOSO ← {𝕊 ⟨this, p_image, p_name, p_timeDelayHelper⟩:
+ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper ← {𝕊 ⟨this, p_image, p_name, p_timeDelayHelper⟩:
   l_image ← 0
   l_name ← 0
   l_timeDelayHelper ← 0
@@ -106,7 +106,7 @@ ImageCompleteUtil__m_isReady_3__pOSO ← {𝕊 ⟨this, p_image, p_name, p_timeD
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCompleteUtil__m_waitForATime_3__pOSO ← {𝕊 ⟨this, p_image, p_name, p_timeDelayHelper⟩:
+ImageCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper ← {𝕊 ⟨this, p_image, p_name, p_timeDelayHelper⟩:
   l_image ← 0
   l_name ← 0
   l_timeDelayHelper ← 0
@@ -139,24 +139,24 @@ ImageCompleteUtil__m_waitForAll_0 ← {𝕊 ⟨this⟩:
   l_objectArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N72891 ← 0
+  jfirst_N72961 ← 0
   jrval ← 0
   {𝕤
     (Jm_setStartTime_0 ⟨(ImageCompleteUtil__uget_allTimeDelayHelper ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_hashtable ↩ (Jm_getHashtable_0 ⟨(GameFeatureImageCacheFactory__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    l_objectArray ↩ (Jm_getKeysAsArray_1__hO ⟨(HashtableUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)
+    l_objectArray ↩ (Jm_getKeysAsArray_1__hO__xHashtable ⟨(HashtableUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_objectArray⟩)
     (PreLogUtil__s_put_3__hSOS ⟨(Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_16f0c58fe8ab41fb"⟩)⟩), (Jr_strOfLong ⟨l_size⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_236217299fed2b11"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N72891 ↩ 1
+    jfirst_N72961 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72891)) @
-    jfirst_N72891 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72961)) @
+    jfirst_N72961 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -166,8 +166,8 @@ ImageCompleteUtil__m_waitForAll_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72891)) @
-            jfirst_N72891 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72961)) @
+            jfirst_N72961 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

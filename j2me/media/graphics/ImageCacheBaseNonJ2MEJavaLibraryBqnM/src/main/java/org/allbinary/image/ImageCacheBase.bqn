@@ -54,19 +54,19 @@ ImageCacheBase__initFields ← {𝕊 ⟨this⟩:
 }
 ImageCacheBase__init_0 ← {𝕊 ⟨this⟩:
   l_index ← 0
-  jfirst_N74824 ← 0
-  jfirst_N74966 ← 0
+  jfirst_N74894 ← 0
+  jfirst_N75036 ← 0
   jrval ← 0
   {𝕤
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (ImageCacheBase__initFields ⟨this⟩)
     l_index ↩ (Ji ⟨((Jr_alen ⟨(ImageCacheBase__uget_listOfList ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N74824 ↩ 1
+    jfirst_N74894 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N74824)) @
-    jfirst_N74824 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N74894)) @
+    jfirst_N74894 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -76,19 +76,19 @@ ImageCacheBase__init_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74824)) @
-            jfirst_N74824 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N74894)) @
+            jfirst_N74894 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jr_alen ⟨(ImageCacheBase__uget_availableListOfList ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N74966 ↩ 1
+    jfirst_N75036 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N74966)) @
-    jfirst_N74966 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75036)) @
+    jfirst_N75036 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -98,8 +98,8 @@ ImageCacheBase__init_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74966)) @
-            jfirst_N74966 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75036)) @
+            jfirst_N75036 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -119,13 +119,13 @@ ImageCacheBase__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCacheBase__m_getImage_1__pO ← {𝕊 ⟨this, p_resourceId⟩:
+ImageCacheBase__m_getImage_1__pO__xAny ← {𝕊 ⟨this, p_resourceId⟩:
   l_resourceId ← 0
   l_imageCanBeNull ← 0
   jrval ← 0
   {𝕤
     l_resourceId ↩ p_resourceId
-    l_imageCanBeNull ↩ (Jm_get_1__hO ⟨(ImageCacheBase__uget_hashtable ⟨this⟩), l_resourceId⟩)
+    l_imageCanBeNull ↩ (Jm_get_1__hO__xAny ⟨(ImageCacheBase__uget_hashtable ⟨this⟩), l_resourceId⟩)
     "jR" ! 0 = jexc
     (l_imageCanBeNull = 0) ◶ ⟨{𝕤
       l_imageCanBeNull
@@ -136,15 +136,15 @@ ImageCacheBase__m_getImage_1__pO ← {𝕊 ⟨this, p_resourceId⟩:
 }
 ImageCacheBase__m_releaseAll_0 ← {𝕊 ⟨this⟩:
   l_index ← 0
-  jfirst_N75322 ← 0
+  jfirst_N75392 ← 0
   jrval ← 0
   {𝕤
     l_index ↩ (Ji ⟨((Jr_alen ⟨(ImageCacheBase__uget_listOfList ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N75322 ↩ 1
+    jfirst_N75392 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75322)) @
-    jfirst_N75322 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75392)) @
+    jfirst_N75392 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -158,8 +158,8 @@ ImageCacheBase__m_releaseAll_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75322)) @
-            jfirst_N75322 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75392)) @
+            jfirst_N75392 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -176,7 +176,7 @@ ImageCacheBase__m_getIndexWH_2__pII ← {𝕊 ⟨this, p_width, p_height⟩:
   l_foundIndex ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N75701 ← 0
+  jfirst_N75771 ← 0
   jrval ← 0
   {𝕤
     l_width ↩ p_width
@@ -184,11 +184,11 @@ ImageCacheBase__m_getIndexWH_2__pII ← {𝕊 ⟨this, p_width, p_height⟩:
     l_foundIndex ↩ (- 1)
     l_size ↩ (Jr_alen ⟨(ImageCacheBase__uget_widths ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N75701 ↩ 1
+    jfirst_N75771 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75701)) @
-    jfirst_N75701 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75771)) @
+    jfirst_N75771 ↩ 0
     {𝕤
       (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
         {𝕤
@@ -198,8 +198,8 @@ ImageCacheBase__m_getIndexWH_2__pII ← {𝕊 ⟨this, p_width, p_height⟩:
         }⍟((=´ ⟨(Jr_aget ⟨(ImageCacheBase__uget_widths ⟨this⟩), l_index⟩), l_width⟩) ◶ ⟨0, {𝕤 ⋄ (=´ ⟨(Jr_aget ⟨(ImageCacheBase__uget_heights ⟨this⟩), l_index⟩), l_height⟩)}⟩ @) @
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N75701)) @
-          jfirst_N75701 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N75771)) @
+          jfirst_N75771 ↩ 0
         1
       }⟩ @
     } •_while_ ⊢ 1
@@ -242,7 +242,7 @@ ImageCacheBase__m_get_3__pSII ← {𝕊 ⟨this, p_caller, p_width, p_height⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCacheBase__m_getWithKey_1__pO ← {𝕊 ⟨this, p_key⟩:
+ImageCacheBase__m_getWithKey_1__pO__xAny ← {𝕊 ⟨this, p_key⟩:
   l_key ← 0
   jrval ← 0
   {𝕤
@@ -261,17 +261,17 @@ ImageCacheBase__m_createImage_3__pSII ← {𝕊 ⟨this, p_caller, p_width, p_he
   l_height ↩ p_height
   (Jm_createImage_3__hSII ⟨(ImageCacheBase__uget_imageFactory ⟨this⟩), l_caller, l_width, l_height⟩)
 }
-ImageCacheBase__m_createImageFromInputStream_2__pOO ← {𝕊 ⟨this, p_key, p_inputStream⟩:
+ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream ← {𝕊 ⟨this, p_key, p_inputStream⟩:
   l_key ← 0
   l_inputStream ← 0
   l_key ↩ p_key
   l_inputStream ↩ p_inputStream
-  (Jm_createImageFromInputStream_2__hOO ⟨(ImageCacheBase__uget_imageFactory ⟨this⟩), l_key, l_inputStream⟩)
+  (Jm_createImageFromInputStream_2__hOO__xAny_InputStream ⟨(ImageCacheBase__uget_imageFactory ⟨this⟩), l_key, l_inputStream⟩)
 }
 ImageCacheBase__m_toString_0 ← {𝕊 ⟨this⟩:
   l_stringBuffer ← 0
   l_index ← 0
-  jfirst_N76842 ← 0
+  jfirst_N76912 ← 0
   l_width ← 0
   l_height ← 0
   l_total ← 0
@@ -281,11 +281,11 @@ ImageCacheBase__m_toString_0 ← {𝕊 ⟨this⟩:
     l_stringBuffer ↩ (StringMaker__new_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((ImageCacheBase__uget_nextIndex ⟨this⟩) - 1)⟩)
-    jfirst_N76842 ↩ 1
+    jfirst_N76912 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N76842)) @
-    jfirst_N76842 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N76912)) @
+    jfirst_N76912 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -343,8 +343,8 @@ ImageCacheBase__m_toString_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N76842)) @
-            jfirst_N76842 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76912)) @
+            jfirst_N76912 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -356,7 +356,7 @@ ImageCacheBase__m_toString_0 ← {𝕊 ⟨this⟩:
 ImageCacheBase__m_getHashtableP_0 ← {𝕊 ⟨this⟩:
   (ImageCacheBase__uget_hashtable ⟨this⟩)
 }
-ImageCacheBase__m_init_1__pO ← {𝕊 ⟨this, p_image⟩:
+ImageCacheBase__m_init_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_image ↩ p_image
   0

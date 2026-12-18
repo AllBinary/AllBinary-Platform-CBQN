@@ -72,7 +72,7 @@ TransformInfoRequestHelper__m_update_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_update_1__hO ⟨(TransformInfoEntityBuilder__s_getInstance_0 ⟨⟩), l_hashMapData⟩)
+          (Jm_update_1__hO__xHashMap ⟨(TransformInfoEntityBuilder__s_getInstance_0 ⟨⟩), l_hashMapData⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -118,7 +118,7 @@ TransformInfoRequestHelper__m_insert_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_insert_1__hO ⟨(TransformInfoEntityBuilder__s_getInstance_0 ⟨⟩), l_values⟩)
+          (Jm_insert_1__hO__xBasicArrayList ⟨(TransformInfoEntityBuilder__s_getInstance_0 ⟨⟩), l_values⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -159,7 +159,7 @@ TransformInfoRequestHelper__m_delete_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
     l_success ↩ (Jr_str ⟨(Jr_lit ⟨"jls_c4230c6bef3d55bd"⟩)⟩)
-    (Jm_delete_1__hO ⟨(TransformInfoEntityBuilder__s_getInstance_0 ⟨⟩), (Jm_getKey_0 ⟨(TransformInfoRequestHelper__uget_transformInfoInterface ⟨this⟩)⟩)⟩)
+    (Jm_delete_1__hO__xString ⟨(TransformInfoEntityBuilder__s_getInstance_0 ⟨⟩), (Jm_getKey_0 ⟨(TransformInfoRequestHelper__uget_transformInfoInterface ⟨this⟩)⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -173,7 +173,7 @@ TransformInfoRequestHelper__m_delete_0 ← {𝕊 ⟨this⟩:
           "jR" ! 0
           "jB" ! 0
             l_success ↩ (Jr_str ⟨(Jr_lit ⟨"jls_c4230c6bef3d55bd"⟩)⟩)
-            (Jm_delete_1__hO ⟨(TransformInfoEntityBuilder__s_getInstance_0 ⟨⟩), (Jm_getKey_0 ⟨(TransformInfoRequestHelper__uget_transformInfoInterface ⟨this⟩)⟩)⟩)
+            (Jm_delete_1__hO__xString ⟨(TransformInfoEntityBuilder__s_getInstance_0 ⟨⟩), (Jm_getKey_0 ⟨(TransformInfoRequestHelper__uget_transformInfoInterface ⟨this⟩)⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -72,7 +72,7 @@ BasicHighScoresFactory__new_2 ← {𝕊 ⟨p_abeClientInformation, p_softwareInf
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicHighScoresFactory__m_fetchHighScores_2__pOO ← {𝕊 ⟨this, p_gameInfo, p_highScoresResultsListener⟩:
+BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener ← {𝕊 ⟨this, p_gameInfo, p_highScoresResultsListener⟩:
   l_gameInfo ← 0
   l_highScoresResultsListener ← 0
   jrval ← 0
@@ -81,12 +81,12 @@ BasicHighScoresFactory__m_fetchHighScores_2__pOO ← {𝕊 ⟨this, p_gameInfo, 
     l_highScoresResultsListener ↩ p_highScoresResultsListener
     (Jm_putF_3__hSOS ⟨(BasicHighScoresFactory__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_4ee62af9d74c17e0"⟩)⟩), this, (BasicHighScoresFactory__uget_FETCH ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_fetchHighScoresPreload_3__hOOZ ⟨this, l_gameInfo, l_highScoresResultsListener, 1⟩)
+    (Jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean ⟨this, l_gameInfo, l_highScoresResultsListener, 1⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ ← {𝕊 ⟨this, p_gameInfo, p_highScoresResultsListener, p_preload⟩:
+BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean ← {𝕊 ⟨this, p_gameInfo, p_highScoresResultsListener, p_preload⟩:
   l_gameInfo ← 0
   l_highScoresResultsListener ← 0
   l_preload ← 0
@@ -95,7 +95,7 @@ BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ ← {𝕊 ⟨this, p_ga
     l_gameInfo ↩ p_gameInfo
     l_highScoresResultsListener ↩ p_highScoresResultsListener
     l_preload ↩ p_preload
-    (Jm_runTask_1__hO ⟨(SecondaryThreadPool__s_getInstance_0 ⟨⟩), (BasicHighScoresFactory_1__new_4 ⟨this, l_gameInfo, l_preload, l_highScoresResultsListener⟩)⟩)
+    (Jm_runTask_1__hO__xARunnable ⟨(SecondaryThreadPool__s_getInstance_0 ⟨⟩), (BasicHighScoresFactory_1__new_4 ⟨this, l_gameInfo, l_preload, l_highScoresResultsListener⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -152,7 +152,7 @@ BasicHighScoresFactory_1__m_run_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jr_aset ⟨(BasicHighScoresFactory_1__uget_highScoresArray ⟨this⟩), 0, (RecordStoreHighScores__s_getInstance_6__hOOSSSO ⟨(BasicHighScoresFactory_1__uget_abeClientInformation ⟨this⟩), (BasicHighScoresFactory_1__uget_c_gameInfo ⟨this⟩), (BasicHighScoresFactory_1__uget_TOP ⟨this⟩), (BasicHighScoresFactory_1__uget_PERSONAL_HIGH_SCORES ⟨this⟩), (BasicHighScoresFactory_1__uget_SCORES ⟨this⟩), (ScoreComparator__new_1 ⟨1⟩)⟩)⟩)
+          (Jr_aset ⟨(BasicHighScoresFactory_1__uget_highScoresArray ⟨this⟩), 0, (RecordStoreHighScores__s_getInstance_6__hOOSSSO__xAbeClientInformationInterface_GameInfo_String_String_String_ScoreComparator ⟨(BasicHighScoresFactory_1__uget_abeClientInformation ⟨this⟩), (BasicHighScoresFactory_1__uget_c_gameInfo ⟨this⟩), (BasicHighScoresFactory_1__uget_TOP ⟨this⟩), (BasicHighScoresFactory_1__uget_PERSONAL_HIGH_SCORES ⟨this⟩), (BasicHighScoresFactory_1__uget_SCORES ⟨this⟩), (ScoreComparator__new_1 ⟨1⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -190,7 +190,7 @@ BasicHighScoresFactory_1__m_run_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setHighScoresArray_1__hA ⟨(BasicHighScoresFactory_1__uget_c_highScoresResultsListener ⟨this⟩), (BasicHighScoresFactory_1__uget_highScoresArray ⟨this⟩)⟩)
+          (Jm_setHighScoresArray_1__hA__xHighScoresA ⟨(BasicHighScoresFactory_1__uget_c_highScoresResultsListener ⟨this⟩), (BasicHighScoresFactory_1__uget_highScoresArray ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

@@ -71,7 +71,7 @@ InputAutomationServiceFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (InputAutomationServiceFactory__clinit ⟨⟩)
   (InputAutomationServiceFactory__sget_inputAutomationServiceFactory ⟨⟩)
 }
-InputAutomationServiceFactory__m_getService_2__pOO ← {𝕊 ⟨this, p_bundle, p_registration⟩:
+InputAutomationServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration ← {𝕊 ⟨this, p_bundle, p_registration⟩:
   l_bundle ← 0
   l_registration ← 0
   jrval ← 0
@@ -83,7 +83,7 @@ InputAutomationServiceFactory__m_getService_2__pOO ← {𝕊 ⟨this, p_bundle, 
     (InputAutomationJFrame__s_getInstance_0 ⟨⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationServiceFactory__m_ungetService_3__pOOO ← {𝕊 ⟨this, p_bundle, p_registration, p_service⟩:
+InputAutomationServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any ← {𝕊 ⟨this, p_bundle, p_registration, p_service⟩:
   l_bundle ← 0
   l_registration ← 0
   l_service ← 0

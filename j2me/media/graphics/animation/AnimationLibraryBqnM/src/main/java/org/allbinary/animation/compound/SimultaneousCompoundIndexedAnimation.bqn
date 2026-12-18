@@ -134,7 +134,7 @@ SimultaneousCompoundIndexedAnimation__m_previousFrame_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequence⟩:
+SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA ← {𝕊 ⟨this, p_sequence⟩:
   l_sequence ← 0
   l_sequence ↩ p_sequence
   0
@@ -166,7 +166,7 @@ SimultaneousCompoundIndexedAnimation__m_nextFrame_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -188,7 +188,7 @@ SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_gra
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          (Jm_paintXY_3__hOII ⟨(Jr_aget ⟨(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray ⟨this⟩), l_index⟩), l_graphics, l_x, l_y⟩)
+          (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(Jr_aget ⟨(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray ⟨this⟩), l_index⟩), l_graphics, l_x, l_y⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -204,7 +204,7 @@ SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_gra
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII ← {𝕊 ⟨this, p_graphics, p_x, p_y, p_z⟩:
+SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y, p_z⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -228,7 +228,7 @@ SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII ← {𝕊 ⟨thi
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          (Jm_paintThreedXYZ_4__hOIII ⟨(Jr_aget ⟨(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray ⟨this⟩), l_index⟩), l_graphics, l_x, l_y, l_z⟩)
+          (Jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ⟨(Jr_aget ⟨(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray ⟨this⟩), l_index⟩), l_graphics, l_x, l_y, l_z⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -247,7 +247,7 @@ SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII ← {𝕊 ⟨thi
 SimultaneousCompoundIndexedAnimation__m_getAnimationInterfaceArray_0 ← {𝕊 ⟨this⟩:
   (SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray ⟨this⟩)
 }
-SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA ← {𝕊 ⟨this, p_animationInterfaceArray⟩:
+SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA ← {𝕊 ⟨this, p_animationInterfaceArray⟩:
   l_animationInterfaceArray ← 0
   l_animationInterfaceArray ↩ p_animationInterfaceArray
   (SimultaneousCompoundIndexedAnimation__uset_animationInterfaceArray ⟨this, l_animationInterfaceArray⟩)

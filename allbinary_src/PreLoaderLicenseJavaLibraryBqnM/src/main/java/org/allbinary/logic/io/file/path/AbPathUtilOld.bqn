@@ -84,12 +84,12 @@ AbPathUtilOld__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbPathUtilOld__m_getExtension_1__pO ← {𝕊 ⟨this, p_abFilePath⟩:
+AbPathUtilOld__m_getExtension_1__pO__xAbFilePath ← {𝕊 ⟨this, p_abFilePath⟩:
   l_abFilePath ← 0
   l_abFilePath ↩ p_abFilePath
   (Jm_getExtension_1__hS ⟨this, (Jm_toString_0 ⟨l_abFilePath⟩)⟩)
 }
-AbPathUtilOld__m_getExtension_1__pO ← {𝕊 ⟨this, p_abPath⟩:
+AbPathUtilOld__m_getExtension_1__pO__xAbPath ← {𝕊 ⟨this, p_abPath⟩:
   l_abPath ← 0
   l_abPath ↩ p_abPath
   (Jm_getExtension_1__hS ⟨this, (Jm_toString_0 ⟨l_abPath⟩)⟩)
@@ -116,12 +116,12 @@ AbPathUtilOld__m_getExtension_1__pS ← {𝕊 ⟨this, p_filePath⟩:
     l_extension
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbPathUtilOld__m_getWithoutExtension_1__pO ← {𝕊 ⟨this, p_abFilePath⟩:
+AbPathUtilOld__m_getWithoutExtension_1__pO__xAbFilePath ← {𝕊 ⟨this, p_abFilePath⟩:
   l_abFilePath ← 0
   l_abFilePath ↩ p_abFilePath
   (Jm_getWithoutExtension_1__hS ⟨this, (Jm_toString_0 ⟨l_abFilePath⟩)⟩)
 }
-AbPathUtilOld__m_getWithoutExtension_1__pO ← {𝕊 ⟨this, p_abPath⟩:
+AbPathUtilOld__m_getWithoutExtension_1__pO__xAbPath ← {𝕊 ⟨this, p_abPath⟩:
   l_abPath ← 0
   l_abPath ↩ p_abPath
   (Jm_getWithoutExtension_1__hS ⟨this, (Jm_toString_0 ⟨l_abPath⟩)⟩)

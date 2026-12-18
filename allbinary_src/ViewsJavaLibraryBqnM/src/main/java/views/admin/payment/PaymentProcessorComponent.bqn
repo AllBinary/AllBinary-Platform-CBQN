@@ -69,7 +69,7 @@ PaymentProcessorComponent__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_removeBasket_0 ⟨(Jm_getWeblisketSession_0 ⟨l_httpTransformInfoInterface⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addDomNodeInterface_1__hO ⟨this, l_paymentProcessorInterface⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, l_paymentProcessorInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

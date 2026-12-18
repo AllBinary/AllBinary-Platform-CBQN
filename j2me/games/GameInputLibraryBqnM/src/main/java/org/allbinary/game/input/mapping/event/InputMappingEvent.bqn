@@ -56,7 +56,7 @@ InputMappingEvent__new_1 ← {𝕊 ⟨p_anyType⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputMappingEvent__m_setInputToGameKeyMapping_1__pO ← {𝕊 ⟨this, p_inputToGameKeyMapping⟩:
+InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping ← {𝕊 ⟨this, p_inputToGameKeyMapping⟩:
   l_inputToGameKeyMapping ← 0
   l_inputToGameKeyMapping ↩ p_inputToGameKeyMapping
   (InputMappingEvent__uset_inputToGameKeyMapping ⟨this, l_inputToGameKeyMapping⟩)

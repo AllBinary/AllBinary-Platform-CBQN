@@ -61,7 +61,7 @@ OpenGLOptions__m_init_0 ← {𝕊 ⟨this⟩:
       "jR" ! 0 = jexc
       (Jm_add_1__hU ⟨l_openGLMultipleList, (Jgetf_OPENGL ⟨l_openGLFeatureFactory⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_add_2__hSO ⟨(GameFeatureChoiceGroups__s_getMultipleInstance_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_992823317bf8666a"⟩)⟩), l_openGLMultipleList⟩)
+      (Jm_add_2__hSO__xString_BasicArrayList ⟨(GameFeatureChoiceGroups__s_getMultipleInstance_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_992823317bf8666a"⟩)⟩), l_openGLMultipleList⟩)
       "jR" ! 0 = jexc
       l_openGLVersionSelectorMultipleList ↩ (BasicArrayListD__new_0 ⟨⟩)
       "jR" ! 0 = jexc
@@ -69,7 +69,7 @@ OpenGLOptions__m_init_0 ← {𝕊 ⟨this⟩:
       "jR" ! 0 = jexc
       (Jm_add_1__hU ⟨l_openGLVersionSelectorMultipleList, (Jgetf_OPENGL_MINIMUM ⟨l_openGLFeatureFactory⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_add_2__hSO ⟨(GameFeatureChoiceGroups__s_getExclusiveInstance_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_943142479ae25f41"⟩)⟩), l_openGLVersionSelectorMultipleList⟩)
+      (Jm_add_2__hSO__xString_BasicArrayList ⟨(GameFeatureChoiceGroups__s_getExclusiveInstance_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_943142479ae25f41"⟩)⟩), l_openGLVersionSelectorMultipleList⟩)
       "jR" ! 0 = jexc
       l_openGLImageColorMultipleList ↩ (BasicArrayListD__new_0 ⟨⟩)
       "jR" ! 0 = jexc
@@ -77,7 +77,7 @@ OpenGLOptions__m_init_0 ← {𝕊 ⟨this⟩:
       "jR" ! 0 = jexc
       (Jm_add_1__hU ⟨l_openGLImageColorMultipleList, (Jgetf_IMAGE_COLOR_DEPTH_8888 ⟨l_openGLFeatureFactory⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_add_2__hSO ⟨(GameFeatureChoiceGroups__s_getExclusiveInstance_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_2577da45bbc28354"⟩)⟩), l_openGLImageColorMultipleList⟩)
+      (Jm_add_2__hSO__xString_BasicArrayList ⟨(GameFeatureChoiceGroups__s_getExclusiveInstance_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_2577da45bbc28354"⟩)⟩), l_openGLImageColorMultipleList⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_isFeature_1__hU ⟨(Features__s_getInstance_0 ⟨⟩), (Jgetf_OPENGL_OPTIONS ⟨l_openGLFeatureFactory⟩)⟩)) @
     0

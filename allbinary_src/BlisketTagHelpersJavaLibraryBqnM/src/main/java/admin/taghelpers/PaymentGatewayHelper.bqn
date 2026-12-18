@@ -103,7 +103,7 @@ PaymentGatewayHelper__m_insert_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(PaymentGatewayEntityFactory__s_getInstance_0 ⟨⟩), l_paymentGatewayInterface⟩)
+          (Jm_add_1__hO__xPaymentGatewayInterface ⟨(PaymentGatewayEntityFactory__s_getInstance_0 ⟨⟩), l_paymentGatewayInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -179,7 +179,7 @@ PaymentGatewayHelper__m_update_0 ← {𝕊 ⟨this⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLTAGS ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-          (Jm_update_1__hO ⟨(PaymentGatewayEntityFactory__s_getInstance_0 ⟨⟩), l_paymentGatewayInterface⟩)
+          (Jm_update_1__hO__xPaymentGatewayInterface ⟨(PaymentGatewayEntityFactory__s_getInstance_0 ⟨⟩), l_paymentGatewayInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

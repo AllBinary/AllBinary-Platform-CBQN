@@ -86,14 +86,14 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI ← {𝕊 �
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI ← {𝕊 ⟨this, p_imageCache, p_level⟩:
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int ← {𝕊 ⟨this, p_imageCache, p_level⟩:
   l_imageCache ← 0
   l_level ← 0
   l_imageCache ↩ p_imageCache
   l_level ↩ p_level
   0
 }
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO ← {𝕊 ⟨this, p_resource, p_animationInterfaceFactoryInterface⟩:
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface ← {𝕊 ⟨this, p_resource, p_animationInterfaceFactoryInterface⟩:
   l_resource ← 0
   l_animationInterfaceFactoryInterface ← 0
   jrval ← 0
@@ -103,8 +103,8 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO ← {𝕊 �
     {𝕤
       (Jthrow ⟨(Exception__new_1 ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_6b489aa3cb1cbc56"⟩)⟩)⟩), l_resource⟩)⟩)⟩)⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jm_containsKey_1__hO ⟨(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable ⟨this⟩), l_resource⟩)) @
-    (Jm_put_2__hSO ⟨(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable ⟨this⟩), l_resource, l_animationInterfaceFactoryInterface⟩)
+    }⍟(0 ≠ (Jm_containsKey_1__hO__xAny ⟨(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable ⟨this⟩), l_resource⟩)) @
+    (Jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface ⟨(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable ⟨this⟩), l_resource, l_animationInterfaceFactoryInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -139,14 +139,14 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS ← 
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO ← {𝕊 ⟨this, p_resource, p_rectangle⟩:
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle ← {𝕊 ⟨this, p_resource, p_rectangle⟩:
   l_resource ← 0
   l_rectangle ← 0
   jrval ← 0
   {𝕤
     l_resource ↩ p_resource
     l_rectangle ↩ p_rectangle
-    (Jm_put_2__hSO ⟨(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable ⟨this⟩), l_resource, l_rectangle⟩)
+    (Jm_put_2__hSO__xString_Rectangle ⟨(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable ⟨this⟩), l_resource, l_rectangle⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -168,14 +168,14 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArra
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA ← {𝕊 ⟨this, p_resource, p_rectangleArrayOfArrays⟩:
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA ← {𝕊 ⟨this, p_resource, p_rectangleArrayOfArrays⟩:
   l_resource ← 0
   l_rectangleArrayOfArrays ← 0
   jrval ← 0
   {𝕤
     l_resource ↩ p_resource
     l_rectangleArrayOfArrays ↩ p_rectangleArrayOfArrays
-    (Jm_put_2__hSA ⟨(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable ⟨this⟩), l_resource, l_rectangleArrayOfArrays⟩)
+    (Jm_put_2__hSA__xString_RectangleAA ⟨(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable ⟨this⟩), l_resource, l_rectangleArrayOfArrays⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

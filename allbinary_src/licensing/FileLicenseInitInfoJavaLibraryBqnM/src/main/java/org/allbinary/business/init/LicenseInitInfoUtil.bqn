@@ -84,7 +84,7 @@ LicenseInitInfoUtil__m_setFilePath_1__pS ← {𝕊 ⟨this, p_filePath⟩:
   (LicenseInitInfoUtil__uset_filePath ⟨this, l_filePath⟩)
   0
 }
-LicenseInitInfoUtil__m_write_1__pO ← {𝕊 ⟨this, p_initData⟩:
+LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo ← {𝕊 ⟨this, p_initData⟩:
   l_initData ← 0
   l_tsUtil ← 0
   l_dataOutputStream ← 0
@@ -92,7 +92,7 @@ LicenseInitInfoUtil__m_write_1__pO ← {𝕊 ⟨this, p_initData⟩:
   l_numberOfLicenseServers ← 0
   l_licenseServerCrypted ← 0
   l_index ← 0
-  jfirst_N71528 ← 0
+  jfirst_N71648 ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
@@ -113,7 +113,7 @@ LicenseInitInfoUtil__m_write_1__pO ← {𝕊 ⟨this, p_initData⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA ⟨l_licenseIdCrypted⟩)⟩)
+          (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA__xbyteA ⟨l_licenseIdCrypted⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -127,11 +127,11 @@ LicenseInitInfoUtil__m_write_1__pO ← {𝕊 ⟨this, p_initData⟩:
           }⍟(jexc ≠ 0) @
           l_licenseServerCrypted ↩ 0
           l_index ↩ 0
-          jfirst_N71528 ↩ 1
+          jfirst_N71648 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N71528)) @
-          jfirst_N71528 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N71648)) @
+          jfirst_N71648 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_numberOfLicenseServers))) ◶ ⟨0, {𝕤
@@ -139,14 +139,14 @@ LicenseInitInfoUtil__m_write_1__pO ← {𝕊 ⟨this, p_initData⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA ⟨l_licenseServerCrypted⟩)⟩)
+                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA__xbyteA ⟨l_licenseServerCrypted⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N71528)) @
-                  jfirst_N71528 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N71648)) @
+                  jfirst_N71648 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -190,7 +190,7 @@ LicenseInitInfoUtil__m_readAgain_1__pI ← {𝕊 ⟨this, p_initializeCounter⟩
   l_NEXT_FILE ← 0
   l_licenseServerDecoded ← 0
   l_index ← 0
-  jfirst_N72911 ← 0
+  jfirst_N73031 ← 0
   l_e ← 0
   l_e2 ← 0
   jrval ← 0
@@ -249,11 +249,11 @@ LicenseInitInfoUtil__m_readAgain_1__pI ← {𝕊 ⟨this, p_initializeCounter⟩
             }⍟(jexc ≠ 0) @
             l_licenseServerDecoded ↩ 0
             l_index ↩ 0
-            jfirst_N72911 ↩ 1
+            jfirst_N73031 ↩ 1
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72911)) @
-            jfirst_N72911 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73031)) @
+            jfirst_N73031 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (l_index < l_numberOfLicenseServers))) ◶ ⟨0, {𝕤
@@ -275,8 +275,8 @@ LicenseInitInfoUtil__m_readAgain_1__pI ← {𝕊 ⟨this, p_initializeCounter⟩
                   }⍟(jexc ≠ 0) @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N72911)) @
-                    jfirst_N72911 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N73031)) @
+                    jfirst_N73031 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1

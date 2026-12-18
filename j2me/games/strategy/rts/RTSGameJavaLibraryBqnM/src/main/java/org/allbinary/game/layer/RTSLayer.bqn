@@ -202,7 +202,7 @@ RTSLayer__new_16 ← {𝕊 ⟨p_remoteInfo, p_groupInterface, p_rootName, p_name
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayer__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
+RTSLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
   l_allBinaryGameLayerManager ← 0
   l_geographicMapCompositeInterface ← 0
   l_geographicMapInterface ← 0
@@ -211,7 +211,7 @@ RTSLayer__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGam
   jrval ← 0
   {𝕤
     l_allBinaryGameLayerManager ↩ p_allBinaryGameLayerManager
-    (MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO ⟨this, l_allBinaryGameLayerManager⟩)
+    (MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ⟨this, l_allBinaryGameLayerManager⟩)
     "jR" ! 0 = jexc
     l_geographicMapCompositeInterface ↩ (RTSLayer__uget_allBinaryGameLayerManagerP ⟨this⟩)
     l_geographicMapInterface ↩ (Jr_aget ⟨(Jm_getGeographicMapInterface_0 ⟨l_geographicMapCompositeInterface⟩), 0⟩)
@@ -220,29 +220,29 @@ RTSLayer__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGam
     "jR" ! 0 = jexc
     l_viewPosition2 ↩ (Jm_getViewPosition_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setTiledLayer_1__hO ⟨l_viewPosition2, l_tiledLayer⟩)
+    (Jm_setTiledLayer_1__hO__xAllBinaryTiledLayer ⟨l_viewPosition2, l_tiledLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_updateWaypointBehavior_1__hO ⟨this, l_geographicMapInterface⟩)
+    (Jm_updateWaypointBehavior_1__hO__xBasicGeographicMap ⟨this, l_geographicMapInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayer__m_updateWaypointBehavior_1__pO ← {𝕊 ⟨this, p_geographicMapInterface⟩:
+RTSLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap ← {𝕊 ⟨this, p_geographicMapInterface⟩:
   l_geographicMapInterface ← 0
   jrval ← 0
   {𝕤
     l_geographicMapInterface ↩ p_geographicMapInterface
-    (Jm_update_1__hO ⟨(RTSLayer__uget_geographicMapCellPositionAreaBase ⟨this⟩), l_geographicMapInterface⟩)
+    (Jm_update_1__hO__xBasicGeographicMap ⟨(RTSLayer__uget_geographicMapCellPositionAreaBase ⟨this⟩), l_geographicMapInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayer__m_construct_1__pO ← {𝕊 ⟨this, p_rtsPlayerLayerInterface⟩:
+RTSLayer__m_construct_1__pO__xRTSPlayerLayerInterface ← {𝕊 ⟨this, p_rtsPlayerLayerInterface⟩:
   l_rtsPlayerLayerInterface ← 0
   jrval ← 0
   {𝕤
     l_rtsPlayerLayerInterface ↩ p_rtsPlayerLayerInterface
-    (Jm_addListener_1__hO ⟨(ViewPositionEventHandler__s_getInstance_0 ⟨⟩), this⟩)
+    (Jm_addListener_1__hO__xAllBinaryLayer ⟨(ViewPositionEventHandler__s_getInstance_0 ⟨⟩), this⟩)
     "jR" ! 0 = jexc
     (RTSLayer__uset_animationInterface ⟨this, (RTSLayer__uget_buildAnimationInterface ⟨this⟩)⟩)
     (RTSLayer__uset_hackVerticleBuild ⟨this, 0⟩)
@@ -295,13 +295,13 @@ RTSLayer__m_initInputProcessors_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayer__m_processBuiltTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+RTSLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_allBinaryLayerManager ↩ p_allBinaryLayerManager
   (RTSLayer__uset_animationInterface ⟨this, (RTSLayer__uget_indexedButShouldBeRotationAnimationInterface ⟨this⟩)⟩)
   0
 }
-RTSLayer__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_e ← 0
   jrval ← 0
@@ -316,7 +316,7 @@ RTSLayer__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }, {𝕤
-            (Jm_processBuiltTick_1__hO ⟨this, l_allBinaryLayerManager⟩)
+            (Jm_processBuiltTick_1__hO__xAllBinaryLayerManager ⟨this, l_allBinaryLayerManager⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -336,7 +336,7 @@ RTSLayer__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayer__m_processInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
+RTSLayer__m_processInput_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_layerManager⟩:
   l_layerManager ← 0
   l_layerManager ↩ p_layerManager
   0
@@ -344,17 +344,17 @@ RTSLayer__m_processInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
 RTSLayer__m_reload_0 ← {𝕊 ⟨this⟩:
   0
 }
-RTSLayer__m_onMovement_1__pO ← {𝕊 ⟨this, p_trackingEvent⟩:
+RTSLayer__m_onMovement_1__pO__xTrackingEvent ← {𝕊 ⟨this, p_trackingEvent⟩:
   l_trackingEvent ← 0
   l_trackingEvent ↩ p_trackingEvent
   0
 }
-RTSLayer__m_onMovementFound_1__pO ← {𝕊 ⟨this, p_trackingEvent⟩:
+RTSLayer__m_onMovementFound_1__pO__xTrackingEvent ← {𝕊 ⟨this, p_trackingEvent⟩:
   l_trackingEvent ← 0
   l_trackingEvent ↩ p_trackingEvent
   0
 }
-RTSLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+RTSLayer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_viewPosition ← 0
   l_viewX ← 0
@@ -362,7 +362,7 @@ RTSLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (MultiPlayerGameLayer__m_paintFirst_1__hO ⟨this, l_graphics⟩)
+    (MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     l_viewPosition ↩ (Jm_getViewPosition_0 ⟨this⟩)
     "jR" ! 0 = jexc
@@ -370,7 +370,7 @@ RTSLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     "jR" ! 0 = jexc
     l_viewY ↩ (Jm_getY_0 ⟨l_viewPosition⟩)
     "jR" ! 0 = jexc
-    (Jm_paintXY_3__hOII ⟨(Jm_getAnimationInterface_0 ⟨this⟩), l_graphics, l_viewX, l_viewY⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(Jm_getAnimationInterface_0 ⟨this⟩), l_graphics, l_viewX, l_viewY⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -464,24 +464,24 @@ RTSLayer__m_getVerticleBuildAnimationInterface_0 ← {𝕊 ⟨this⟩:
 RTSLayer__m_getAnimationInterface_0 ← {𝕊 ⟨this⟩:
   (RTSLayer__uget_animationInterface ⟨this⟩)
 }
-RTSLayer__m_setAnimationInterface_1__pO ← {𝕊 ⟨this, p_animationInterface⟩:
+RTSLayer__m_setAnimationInterface_1__pO__xAnimation ← {𝕊 ⟨this, p_animationInterface⟩:
   l_animationInterface ← 0
   l_animationInterface ↩ p_animationInterface
   (RTSLayer__uset_animationInterface ⟨this, l_animationInterface⟩)
   0
 }
-RTSLayer__m_setTarget_1__pO ← {𝕊 ⟨this, p_targetGameLayer⟩:
+RTSLayer__m_setTarget_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_targetGameLayer⟩:
   l_targetGameLayer ← 0
   l_anotherTargetDistance ← 0
   l_waypointBehaviorBase ← 0
   jrval ← 0
   {𝕤
     l_targetGameLayer ↩ p_targetGameLayer
-    l_anotherTargetDistance ↩ (Jm_getDistance_2__hOO ⟨(RTSLayer__uget_layerDistanceUtil ⟨this⟩), this, l_targetGameLayer⟩)
+    l_anotherTargetDistance ↩ (Jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer ⟨(RTSLayer__uget_layerDistanceUtil ⟨this⟩), this, l_targetGameLayer⟩)
     "jR" ! 0 = jexc
     l_waypointBehaviorBase ↩ (Jm_getWaypointBehavior_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setTargetWithDistance_2__hOI ⟨l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance⟩)
+    (Jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int ⟨l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -514,7 +514,7 @@ RTSLayer__m_setMaxLevel_1__pI ← {𝕊 ⟨this, p_maxLevel⟩:
 RTSLayer__m_getHealthInterface_0 ← {𝕊 ⟨this⟩:
   (RTSLayer__uget_healthInterface ⟨this⟩)
 }
-RTSLayer__m_setHealthInterface_1__pO ← {𝕊 ⟨this, p_healthInterface⟩:
+RTSLayer__m_setHealthInterface_1__pO__xHealth ← {𝕊 ⟨this, p_healthInterface⟩:
   l_healthInterface ← 0
   l_healthInterface ↩ p_healthInterface
   (RTSLayer__uset_healthInterface ⟨this, l_healthInterface⟩)
@@ -550,7 +550,7 @@ RTSLayer__m_getGeographicMapCellPositionArea_0 ← {𝕊 ⟨this⟩:
 RTSLayer__m_shouldHandleStartSameAsEnd_0 ← {𝕊 ⟨this⟩:
   1
 }
-RTSLayer__m_handleCost_1__pO ← {𝕊 ⟨this, p_ownerLayer⟩:
+RTSLayer__m_handleCost_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_ownerLayer⟩:
   l_ownerLayer ← 0
   l_ownerLayer ↩ p_ownerLayer
   0
@@ -597,7 +597,7 @@ RTSLayer__m_getCaptionAnimationHelper_0 ← {𝕊 ⟨this⟩:
 RTSLayer__m_isShowMoreCaptionStates_0 ← {𝕊 ⟨this⟩:
   (RTSLayer__uget_showMoreCaptionStates ⟨this⟩)
 }
-RTSLayer__m_init_2__pOO ← {𝕊 ⟨this, p_geographicMapCellHistory, p_geographicMapCellPositionBasicArrayList⟩:
+RTSLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList ← {𝕊 ⟨this, p_geographicMapCellHistory, p_geographicMapCellPositionBasicArrayList⟩:
   l_geographicMapCellHistory ← 0
   l_geographicMapCellPositionBasicArrayList ← 0
   l_geographicMapCellHistory ↩ p_geographicMapCellHistory
@@ -620,7 +620,7 @@ RTSLayer__m_getTopLeftGeographicMapCellPosition_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   jrval ← 0
   {𝕤
@@ -630,12 +630,12 @@ RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO ← {𝕊 ⟨this, p_geographicMapCe
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayer__m_setClosestGeographicMapCellHistory_1__pO ← {𝕊 ⟨this, p_pathsList⟩:
+RTSLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_pathsList⟩:
   l_pathsList ← 0
   l_pathsList ↩ p_pathsList
   0
 }
-RTSLayer__m_teleportTo_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+RTSLayer__m_teleportTo_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   l_geographicMapCellPosition ↩ p_geographicMapCellPosition
   0
@@ -676,7 +676,7 @@ RTSLayer__m_getTrackingEvent_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayer__m_buildingChase_2__pOO ← {𝕊 ⟨this, p_allbinaryLayer, p_cellPosition⟩:
+RTSLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition ← {𝕊 ⟨this, p_allbinaryLayer, p_cellPosition⟩:
   l_allbinaryLayer ← 0
   l_cellPosition ← 0
   l_allbinaryLayer ↩ p_allbinaryLayer
@@ -726,7 +726,7 @@ RTSLayer__m_setFrame_1__pI ← {𝕊 ⟨this, p_index⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayer__m_setRotationAnimationInterface_1__pO ← {𝕊 ⟨this, p_rotationAnimationInterface⟩:
+RTSLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation ← {𝕊 ⟨this, p_rotationAnimationInterface⟩:
   l_rotationAnimationInterface ← 0
   l_rotationAnimationInterface ↩ p_rotationAnimationInterface
   (RTSLayer__uset_indexedButShouldBeRotationAnimationInterface ⟨this, l_rotationAnimationInterface⟩)

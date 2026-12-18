@@ -38,7 +38,7 @@ BufferedImageCacheable__init_1 ← {𝕊 ⟨this, p_key⟩:
     "jR" ! 0 = jexc
     (BufferedImageCacheable__initFields ⟨this⟩)
     (BufferedImageCacheable__uset_key ⟨this, l_key⟩)
-    (Jm_setBufferedImage_1__hO ⟨this, (BufferedImage__new_3 ⟨(Jm_getWidth_0 ⟨l_key⟩), (Jm_getHeight_0 ⟨l_key⟩), (Jm_getType_0 ⟨l_key⟩)⟩)⟩)
+    (Jm_setBufferedImage_1__hO__xBufferedImage ⟨this, (BufferedImage__new_3 ⟨(Jm_getWidth_0 ⟨l_key⟩), (Jm_getHeight_0 ⟨l_key⟩), (Jm_getType_0 ⟨l_key⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -60,7 +60,7 @@ BufferedImageCacheable__m_getKey_0 ← {𝕊 ⟨this⟩:
 BufferedImageCacheable__m_getBufferedImage_0 ← {𝕊 ⟨this⟩:
   (BufferedImageCacheable__uget_bufferedImage ⟨this⟩)
 }
-BufferedImageCacheable__m_setBufferedImage_1__pO ← {𝕊 ⟨this, p_bufferedImage⟩:
+BufferedImageCacheable__m_setBufferedImage_1__pO__xBufferedImage ← {𝕊 ⟨this, p_bufferedImage⟩:
   l_bufferedImage ← 0
   l_bufferedImage ↩ p_bufferedImage
   (BufferedImageCacheable__uset_bufferedImage ⟨this, l_bufferedImage⟩)

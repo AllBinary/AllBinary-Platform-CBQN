@@ -70,7 +70,7 @@ SimpleTextPaintable__new_2 ← {𝕊 ⟨p_text, p_basicColor⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimpleTextPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -87,13 +87,13 @@ SimpleTextPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimpleTextPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+SimpleTextPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_width ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(SimpleTextPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(SimpleTextPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     l_width ↩ (Jr_aget ⟨(Jm_getLast_0 ⟨(SimpleTextPaintable__uget_displayInfoSingleton ⟨this⟩)⟩), (Jgetf_WIDTH ⟨(SimpleTextPaintable__uget_displayInfoSingleton ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -104,7 +104,7 @@ SimpleTextPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimpleTextPaintable__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_basicColor ↩ p_basicColor
   (SimpleTextPaintable__uset_basicColor ⟨this, l_basicColor⟩)

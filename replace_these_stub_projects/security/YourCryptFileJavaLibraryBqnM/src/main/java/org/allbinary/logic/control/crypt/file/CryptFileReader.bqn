@@ -38,12 +38,12 @@ CryptFileReader__new_2 ← {𝕊 ⟨p_decryptedExtension, p_encryptedExtension�
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CryptFileReader__m_get_1__pO ← {𝕊 ⟨this, p_fileAbPath⟩:
+CryptFileReader__m_get_1__pO__xAbPath ← {𝕊 ⟨this, p_fileAbPath⟩:
   l_fileAbPath ← 0
   l_fileAbPath ↩ p_fileAbPath
   0
 }
-CryptFileReader__m_getInputStream_1__pO ← {𝕊 ⟨this, p_fileAbPath⟩:
+CryptFileReader__m_getInputStream_1__pO__xAbPath ← {𝕊 ⟨this, p_fileAbPath⟩:
   l_fileAbPath ← 0
   l_fileAbPath ↩ p_fileAbPath
   0

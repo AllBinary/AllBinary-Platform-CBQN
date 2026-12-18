@@ -64,7 +64,7 @@ BasicItemView__new_2 ← {𝕊 ⟨p_itemInterface, p_vector⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicItemView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+BasicItemView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   l_EMPTY_STRING ← 0
@@ -74,12 +74,12 @@ BasicItemView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
   l_nameArray ← 0
   l_size2 ← 0
   l_index ← 0
-  jfirst_N70931 ← 0
+  jfirst_N72059 ← 0
   l_name ← 0
   l_value ← 0
   l_totalNode ← 0
   l_size ← 0
-  jfirst_N71420 ← 0
+  jfirst_N72548 ← 0
   l_domNodeInterface ← 0
   l_customNode ← 0
   jrval ← 0
@@ -105,11 +105,11 @@ BasicItemView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     l_size2 ↩ (Jr_alen ⟨l_nameArray⟩)
     l_index ↩ 0
-    jfirst_N70931 ↩ 1
+    jfirst_N72059 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70931)) @
-    jfirst_N70931 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72059)) @
+    jfirst_N72059 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size2))) ◶ ⟨0, {𝕤
@@ -125,31 +125,31 @@ BasicItemView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, l_name, l_value⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, l_name, l_value⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70931)) @
-            jfirst_N70931 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72059)) @
+            jfirst_N72059 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    l_totalNode ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (Jgetf_TOTAL ⟨(BasicItemView__uget_basicItemData ⟨this⟩)⟩), (Jm_toString_0 ⟨(Jm_getTotal_0 ⟨(BasicItemView__uget_itemInterface ⟨this⟩)⟩)⟩)⟩)
+    l_totalNode ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (Jgetf_TOTAL ⟨(BasicItemView__uget_basicItemData ⟨this⟩)⟩), (Jm_toString_0 ⟨(Jm_getTotal_0 ⟨(BasicItemView__uget_itemInterface ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_node, l_totalNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_node, l_totalNode⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨(BasicItemView__uget_vector ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71420 ↩ 1
+    jfirst_N72548 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71420)) @
-    jfirst_N71420 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72548)) @
+    jfirst_N72548 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -157,18 +157,18 @@ BasicItemView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_customNode ↩ (Jm_toXmlNode_1__hO ⟨l_domNodeInterface, l_document⟩)
+          l_customNode ↩ (Jm_toXmlNode_1__hO__xDocument ⟨l_domNodeInterface, l_document⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_node, l_customNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_node, l_customNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71420)) @
-            jfirst_N71420 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72548)) @
+            jfirst_N72548 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

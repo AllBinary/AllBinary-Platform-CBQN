@@ -86,7 +86,7 @@ LicenseRegistrationTextBox__new_3 ← {𝕊 ⟨p_cmdListener, p_backgrounBasicCo
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LicenseRegistrationTextBox__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+LicenseRegistrationTextBox__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   jrval ← 0
   {𝕤
@@ -97,9 +97,9 @@ LicenseRegistrationTextBox__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListene
     "jR" ! 0 = jexc
     (Jm_addCommand_1__hU ⟨this, (Jgetf_TOGGLE_KEYBOARD ⟨(GameCommandsFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addCommand_1__hO ⟨this, (LicenseRegistrationTextBox__uget_SUBMIT_COMMAND ⟨this⟩)⟩)
+    (Jm_addCommand_1__hO__xCommand ⟨this, (LicenseRegistrationTextBox__uget_SUBMIT_COMMAND ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCommandListener_1__hO ⟨this, l_cmdListener⟩)
+    (Jm_setCommandListener_1__hO__xCommandListener ⟨this, l_cmdListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -173,14 +173,14 @@ LicenseRegistrationTextBox__m_close_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LicenseRegistrationTextBox__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+LicenseRegistrationTextBox__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (CustomTextBox__m_paint_1__hO ⟨this, l_graphics⟩)
+    (CustomTextBox__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(LicenseRegistrationTextBox__uget_paintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(LicenseRegistrationTextBox__uget_paintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

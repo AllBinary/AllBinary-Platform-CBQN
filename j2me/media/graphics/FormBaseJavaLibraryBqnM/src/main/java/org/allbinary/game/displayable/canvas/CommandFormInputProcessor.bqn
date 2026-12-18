@@ -118,7 +118,7 @@ CommandFormInputProcessor__m_processCommand_0 ← {𝕊 ⟨this⟩:
     l_openGLFeatureFactory ↩ (OpenGLFeatureFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
     (((0 ≠ (SWTUtil__sget_isSWT ⟨⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isFeature_1__hU ⟨l_features, (Jgetf_OPENGL ⟨l_openGLFeatureFactory⟩)⟩))}⟩ @) ◶ ⟨0, {𝕤 ⋄ (≠´ ⟨l_command, (Jgetf_EXIT_COMMAND ⟨(GameCommandsFactory__s_getInstance_0 ⟨⟩)⟩)⟩)}⟩ @) ◶ ⟨{𝕤
-      (Jm_runTask_1__hO ⟨(PrimaryThreadPool__s_getInstance_0 ⟨⟩), (CommandRunnable__new_2 ⟨this, l_command⟩)⟩)
+      (Jm_runTask_1__hO__xCommandRunnable ⟨(PrimaryThreadPool__s_getInstance_0 ⟨⟩), (CommandRunnable__new_2 ⟨this, l_command⟩)⟩)
       "jR" ! 0 = jexc
     }, {𝕤
       (Jm_run_0 ⟨(CommandRunnable__new_2 ⟨this, l_command⟩)⟩)
@@ -138,7 +138,7 @@ CommandFormInputProcessor__m_processInputList_0 ← {𝕊 ⟨this⟩:
   l_key ← 0
   l_gameKeyEvent ← 0
   l_index ← 0
-  jfirst_N83522 ← 0
+  jfirst_N83635 ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
@@ -157,11 +157,11 @@ CommandFormInputProcessor__m_processInputList_0 ← {𝕊 ⟨this⟩:
           l_key ↩ 0
           l_gameKeyEvent ↩ 0
           l_index ↩ 0
-          jfirst_N83522 ↩ 1
+          jfirst_N83635 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N83522)) @
-          jfirst_N83522 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N83635)) @
+          jfirst_N83635 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -180,8 +180,8 @@ CommandFormInputProcessor__m_processInputList_0 ← {𝕊 ⟨this⟩:
                 }⍟(≠´ ⟨(Jm_getSourceId_0 ⟨l_gameKeyEvent⟩), (CommandFormInputProcessor__uget_MOTION_GESTURE_SOURCE_ID ⟨this⟩)⟩) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N83522)) @
-                  jfirst_N83522 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N83635)) @
+                  jfirst_N83635 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -228,7 +228,7 @@ CommandFormInputProcessor__m_processMotionInputs_0 ← {𝕊 ⟨this⟩:
     {𝕤
       l_motionGestureEvent ↩ (Jr_aget ⟨(Jgetf_objectArray ⟨(CommandFormInputProcessor__uget_motionGestureEventList ⟨this⟩)⟩), l_lastIndex⟩)
       "jR" ! 0 = jexc
-      (Jm_processMotionInput_1__hO ⟨this, l_motionGestureEvent⟩)
+      (Jm_processMotionInput_1__hO__xMotionGestureEvent ⟨this, l_motionGestureEvent⟩)
       "jR" ! 0 = jexc
     }⍟(l_lastIndex ≥ 0) @
     (Jm_clear_0 ⟨(CommandFormInputProcessor__uget_motionGestureEventList ⟨this⟩)⟩)
@@ -236,7 +236,7 @@ CommandFormInputProcessor__m_processMotionInputs_0 ← {𝕊 ⟨this⟩:
     l_lastIndex
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandFormInputProcessor__m_processMotionInput_1__pO ← {𝕊 ⟨this, p_motionGestureEvent⟩:
+CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent ← {𝕊 ⟨this, p_motionGestureEvent⟩:
   l_motionGestureEvent ← 0
   l_touchMotionGestureFactory ← 0
   l_motionGestureInput ← 0
@@ -258,7 +258,7 @@ CommandFormInputProcessor__m_processMotionInput_1__pO ← {𝕊 ⟨this, p_motio
       l_point ↩ (Jm_getCurrentPoint_0 ⟨l_motionGestureEvent⟩)
       "jR" ! 0 = jexc
       {𝕤
-        l_index ↩ (Jm_getSelectedIndexForPoint_1__hO ⟨(CommandFormInputProcessor__uget_form ⟨this⟩), l_point⟩)
+        l_index ↩ (Jm_getSelectedIndexForPoint_1__hO__xGPoint ⟨(CommandFormInputProcessor__uget_form ⟨this⟩), l_point⟩)
         "jR" ! 0 = jexc
         (l_index ≠ (- 1)) ◶ ⟨{𝕤
         }, {𝕤
@@ -274,7 +274,7 @@ CommandFormInputProcessor__m_processMotionInput_1__pO ← {𝕊 ⟨this, p_motio
             }⍟(0 ≠ (Jm_isTimeTNT_0 ⟨(CommandFormInputProcessor__uget_clickTimeHelper ⟨this⟩)⟩)) @
           }⟩ @
         }⟩ @
-      }⍟(0 ≠ (Jm_isInForm_1__hO ⟨(CommandFormInputProcessor__uget_form ⟨this⟩), l_point⟩)) @
+      }⍟(0 ≠ (Jm_isInForm_1__hO__xGPoint ⟨(CommandFormInputProcessor__uget_form ⟨this⟩), l_point⟩)) @
       {𝕤
         {𝕤
           (Jm_putF_3__hSOS ⟨(CommandFormInputProcessor__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_df8ab06db961d2aa"⟩)⟩), this, (Jgetf_PROCESS_MOTION_INPUT ⟨(CommandFormInputProcessor__uget_gameInputStrings ⟨this⟩)⟩)⟩)

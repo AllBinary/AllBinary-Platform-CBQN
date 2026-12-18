@@ -72,12 +72,12 @@ TsUtil__m_intBitsToFloat_1__pI ← {𝕊 ⟨this, p_bits⟩:
   l_bits ↩ p_bits
   (Float__s_intBitsToFloat_1__hI ⟨l_bits⟩)
 }
-TsUtil__m_hashCode_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+TsUtil__m_hashCode_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
   (Jm_hashCode_0 ⟨l_anyType⟩)
 }
-TsUtil__m_waitFor_2__pOL ← {𝕊 ⟨this, p_any, p_timeoutMillis⟩:
+TsUtil__m_waitFor_2__pOL__xAny_long ← {𝕊 ⟨this, p_any, p_timeoutMillis⟩:
   l_any ← 0
   l_timeoutMillis ← 0
   l_anyType ← 0

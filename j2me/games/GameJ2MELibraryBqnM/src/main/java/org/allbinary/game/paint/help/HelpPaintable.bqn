@@ -72,7 +72,7 @@ HelpPaintable__new_3 ← {𝕊 ⟨p_title, p_backgroundBasicColor, p_basicColor�
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HelpPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+HelpPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   l_size ← 0
@@ -115,7 +115,7 @@ HelpPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HelpPaintable__m_setInputInfoP_1__pA ← {𝕊 ⟨this, p_inputInfo⟩:
+HelpPaintable__m_setInputInfoP_1__pA__xStringA ← {𝕊 ⟨this, p_inputInfo⟩:
   l_inputInfo ← 0
   jrval ← 0
   {𝕤
@@ -127,7 +127,7 @@ HelpPaintable__m_setInputInfoP_1__pA ← {𝕊 ⟨this, p_inputInfo⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HelpPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+HelpPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_halfWidth ← 0
   l_size ← 0
@@ -136,7 +136,7 @@ HelpPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(HelpPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(HelpPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     l_halfWidth ↩ (Jm_getLastHalfWidth_0 ⟨(HelpPaintable__uget_displayInfo ⟨this⟩)⟩)
     "jR" ! 0 = jexc

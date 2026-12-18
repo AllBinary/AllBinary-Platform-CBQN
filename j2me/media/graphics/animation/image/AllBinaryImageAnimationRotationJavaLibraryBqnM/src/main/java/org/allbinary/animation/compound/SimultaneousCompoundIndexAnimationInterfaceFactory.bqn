@@ -89,10 +89,10 @@ SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI ← {�
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_getOrCreate_1__hA ⟨this, l_animationInterfaceArray⟩)
+    (Jm_getOrCreate_1__hA__xIndexedAnimationA ⟨this, l_animationInterfaceArray⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA ← {𝕊 ⟨this, p_animationInterfaceArray⟩:
+SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA ← {𝕊 ⟨this, p_animationInterfaceArray⟩:
   l_animationInterfaceArray ← 0
   l_animationInterfaceArray ↩ p_animationInterfaceArray
   (SimultaneousCompoundIndexAnimation__new_2 ⟨l_animationInterfaceArray, (Jm_getOrCreateInstance_0 ⟨(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_animationBehaviorFactory ⟨this⟩)⟩)⟩)
@@ -100,7 +100,7 @@ SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA ← {�
 SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceArray_0 ← {𝕊 ⟨this⟩:
   (SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray ⟨this⟩)
 }
-SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   0

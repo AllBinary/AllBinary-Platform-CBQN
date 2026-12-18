@@ -76,7 +76,7 @@ AnimationFactorySpriteScaleUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AnimationFactorySpriteScaleUtil__clinit ⟨⟩)
   (AnimationFactorySpriteScaleUtil__sget_instance ⟨⟩)
 }
-AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII ← {𝕊 ⟨this, p_image, p_width, p_height, p_scaleWidth, p_scaleHeight⟩:
+AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int ← {𝕊 ⟨this, p_image, p_width, p_height, p_scaleWidth, p_scaleHeight⟩:
   l_image ← 0
   l_width ← 0
   l_height ← 0
@@ -105,9 +105,9 @@ AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII ← {𝕊 ⟨this, p_im
     l_sprite ↩ 0
     l_scaledImage ↩ 0
     ((l_scaleWidth ≠ 0) ∧ (l_scaleHeight ≠ 0)) ◶ ⟨{𝕤
-      l_scaledImage ↩ (Jm_addImage_1__hO ⟨(AnimationFactorySpriteScaleUtil__uget_openGLUtil ⟨this⟩), l_image⟩)
+      l_scaledImage ↩ (Jm_addImage_1__hO__xImage ⟨(AnimationFactorySpriteScaleUtil__uget_openGLUtil ⟨this⟩), l_image⟩)
       "jR" ! 0 = jexc
-      l_sprite ↩ (Jm_createSprite_3__hOII ⟨l_spriteFactory, l_scaledImage, l_width, l_height⟩)
+      l_sprite ↩ (Jm_createSprite_3__hOII__xImage_int_int ⟨l_spriteFactory, l_scaledImage, l_width, l_height⟩)
       "jR" ! 0 = jexc
     }, {𝕤
       l_scaleX ↩ (Jr_f32 ⟨(÷´ ⟨(Jr_f32 ⟨l_scaleWidth⟩), (Jr_f32 ⟨l_width⟩)⟩)⟩)
@@ -130,15 +130,15 @@ AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII ← {𝕊 ⟨this, p_im
           {𝕤
             l_scaleY ↩ (Jr_f32 ⟨(l_scaleY × 2.35)⟩)
           }⍟(l_scaleHeight < l_height) @
-        }⍟(0 ≠ (Jm_isCustomScaling_1__hO ⟨(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil ⟨this⟩), l_image⟩)) @
+        }⍟(0 ≠ (Jm_isCustomScaling_1__hO__xImage ⟨(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil ⟨this⟩), l_image⟩)) @
         l_scaledImage ↩ (Jm_createImage2_7__hOODDDDZ ⟨(AnimationFactorySpriteScaleUtil__uget_imageScaleUtil ⟨this⟩), (AnimationFactorySpriteScaleUtil__uget_imageCache ⟨this⟩), l_image, l_scaleX, 1.0, l_scaleY, 1.0, 1⟩)
         "jR" ! 0 = jexc
-        l_sprite ↩ (Jm_createSprite_3__hOII ⟨l_spriteFactory, l_scaledImage, (Jr_d2i ⟨(Jr_f32 ⟨(×´ ⟨(Jr_f32 ⟨l_width⟩), l_scaleX⟩)⟩)⟩), (Jr_d2i ⟨(Jr_f32 ⟨(×´ ⟨(Jr_f32 ⟨l_height⟩), l_scaleY⟩)⟩)⟩)⟩)
+        l_sprite ↩ (Jm_createSprite_3__hOII__xImage_int_int ⟨l_spriteFactory, l_scaledImage, (Jr_d2i ⟨(Jr_f32 ⟨(×´ ⟨(Jr_f32 ⟨l_width⟩), l_scaleX⟩)⟩)⟩), (Jr_d2i ⟨(Jr_f32 ⟨(×´ ⟨(Jr_f32 ⟨l_height⟩), l_scaleY⟩)⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        l_scaledImage ↩ (Jm_addImage_1__hO ⟨(AnimationFactorySpriteScaleUtil__uget_openGLUtil ⟨this⟩), l_image⟩)
+        l_scaledImage ↩ (Jm_addImage_1__hO__xImage ⟨(AnimationFactorySpriteScaleUtil__uget_openGLUtil ⟨this⟩), l_image⟩)
         "jR" ! 0 = jexc
-        l_sprite ↩ (Jm_createSprite_3__hOII ⟨l_spriteFactory, l_scaledImage, l_width, l_height⟩)
+        l_sprite ↩ (Jm_createSprite_3__hOII__xImage_int_int ⟨l_spriteFactory, l_scaledImage, l_width, l_height⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }⟩ @

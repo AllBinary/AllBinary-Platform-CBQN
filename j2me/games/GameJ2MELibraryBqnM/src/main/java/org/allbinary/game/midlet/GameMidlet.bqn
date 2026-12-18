@@ -373,7 +373,7 @@ GameMidlet__m_startApp_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameMidlet__m_commandAction_2__pOO ← {𝕊 ⟨this, p_command, p_displayable⟩:
+GameMidlet__m_commandAction_2__pOO__xCommand_Displayable ← {𝕊 ⟨this, p_command, p_displayable⟩:
   l_command ← 0
   l_displayable ← 0
   l_displayableAsString ← 0
@@ -448,7 +448,7 @@ GameMidlet__m_commandAction_2__pOO ← {𝕊 ⟨this, p_command, p_displayable�
                                   (=´ ⟨l_command, (Jgetf_STOP_TRACE ⟨l_gameCommandsFactory⟩)⟩) ◶ ⟨{𝕤
                                     (=´ ⟨l_command, (Jgetf_DEFAULT_OPTIONS ⟨l_gameCommandsFactory⟩)⟩) ◶ ⟨{𝕤
                                       (=´ ⟨l_command, (GameInputMappingInstructionsCanvas__sget_DISPLAY ⟨⟩)⟩) ◶ ⟨{𝕤
-                                        (0 ≠ (Jm_isHighScoreCommand_1__hO ⟨(HighScoreCommandsFactory__s_getInstance_0 ⟨⟩), l_command⟩)) ◶ ⟨{𝕤
+                                        (0 ≠ (Jm_isHighScoreCommand_1__hO__xCommand ⟨(HighScoreCommandsFactory__s_getInstance_0 ⟨⟩), l_command⟩)) ◶ ⟨{𝕤
                                           (=´ ⟨l_command, (Jgetf_DISPLAY ⟨(HighScoreCommands__s_getInstance_0 ⟨⟩)⟩)⟩) ◶ ⟨{𝕤
                                             (=´ ⟨l_command, (GameInputMappingInstructionsCanvas__sget_CLOSE ⟨⟩)⟩) ◶ ⟨{𝕤
                                               (=´ ⟨l_command, (GameInputMappingCanvas__sget_DISPLAY ⟨⟩)⟩) ◶ ⟨{𝕤
@@ -647,7 +647,7 @@ GameMidlet__m_commandAction_2__pOO ← {𝕊 ⟨this, p_command, p_displayable�
                                                               {𝕤
                                                                 "jB" ! 0
                                                               }⍟(jexc ≠ 0) @
-                                                              (Jm_setLoadGameForm_1__hO ⟨this, (LoadGameForm__new_4 ⟨this, (Jr_str ⟨(Jr_lit ⟨"jls_9581069e571f2eb1"⟩)⟩), (Jm_getBackgroundBasicColor_0 ⟨l_layerManager⟩), (Jm_getForegroundBasicColor_0 ⟨l_layerManager⟩)⟩)⟩)
+                                                              (Jm_setLoadGameForm_1__hO__xLoadGameForm ⟨this, (LoadGameForm__new_4 ⟨this, (Jr_str ⟨(Jr_lit ⟨"jls_9581069e571f2eb1"⟩)⟩), (Jm_getBackgroundBasicColor_0 ⟨l_layerManager⟩), (Jm_getForegroundBasicColor_0 ⟨l_layerManager⟩)⟩)⟩)
                                                               {𝕤
                                                                 "jB" ! 0
                                                               }⍟(jexc ≠ 0) @
@@ -740,7 +740,7 @@ GameMidlet__m_commandAction_2__pOO ← {𝕊 ⟨this, p_command, p_displayable�
                                                       {𝕤
                                                         "jB" ! 0
                                                       }⍟(jexc ≠ 0) @
-                                                      (Jm_setDefault_1__hO ⟨(GameFeatureFormUtil__s_getInstance_0 ⟨⟩), l_inGameOptionsForm⟩)
+                                                      (Jm_setDefault_1__hO__xInGameOptionsForm ⟨(GameFeatureFormUtil__s_getInstance_0 ⟨⟩), l_inGameOptionsForm⟩)
                                                       {𝕤
                                                         "jB" ! 0
                                                       }⍟(jexc ≠ 0) @
@@ -774,7 +774,7 @@ GameMidlet__m_commandAction_2__pOO ← {𝕊 ⟨this, p_command, p_displayable�
                                                     {𝕤
                                                       "jB" ! 0
                                                     }⍟(jexc ≠ 0) @
-                                                    (Jm_setItemStateListener_1__hO ⟨l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface⟩)
+                                                    (Jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface ⟨l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface⟩)
                                                     {𝕤
                                                       "jB" ! 0
                                                     }⍟(jexc ≠ 0) @
@@ -826,7 +826,7 @@ GameMidlet__m_commandAction_2__pOO ← {𝕊 ⟨this, p_command, p_displayable�
                                           l_tempDisplayable ↩ l_displayable
                                           {𝕤
                                             l_highScoresCanvas ↩ l_tempDisplayable
-                                            (Jm_updateCommand_1__hO ⟨l_highScoresCanvas, l_command⟩)
+                                            (Jm_updateCommand_1__hO__xCommand ⟨l_highScoresCanvas, l_command⟩)
                                             {𝕤
                                               "jB" ! 0
                                             }⍟(jexc ≠ 0) @
@@ -849,7 +849,7 @@ GameMidlet__m_commandAction_2__pOO ← {𝕊 ⟨this, p_command, p_displayable�
                                     }, {𝕤
                                       l_tempDisplayable ↩ l_displayable
                                       {𝕤
-                                        (Jm_setDefault_1__hO ⟨(GameFeatureFormUtil__s_getInstance_0 ⟨⟩), l_tempDisplayable⟩)
+                                        (Jm_setDefault_1__hO__xCommandForm ⟨(GameFeatureFormUtil__s_getInstance_0 ⟨⟩), l_tempDisplayable⟩)
                                         {𝕤
                                           "jB" ! 0
                                         }⍟(jexc ≠ 0) @
@@ -903,7 +903,7 @@ GameMidlet__m_commandAction_2__pOO ← {𝕊 ⟨this, p_command, p_displayable�
                                 {𝕤
                                   "jB" ! 0
                                 }⍟(jexc ≠ 0) @
-                                (Jm_setDisplay_1__hO ⟨this, l_displayable⟩)
+                                (Jm_setDisplay_1__hO__xDisplayable ⟨this, l_displayable⟩)
                                 {𝕤
                                   "jB" ! 0
                                 }⍟(jexc ≠ 0) @
@@ -913,7 +913,7 @@ GameMidlet__m_commandAction_2__pOO ← {𝕊 ⟨this, p_command, p_displayable�
                               {𝕤
                                 "jB" ! 0
                               }⍟(jexc ≠ 0) @
-                              (Jm_setDisplay_1__hO ⟨this, l_displayable⟩)
+                              (Jm_setDisplay_1__hO__xDisplayable ⟨this, l_displayable⟩)
                               {𝕤
                                 "jB" ! 0
                               }⍟(jexc ≠ 0) @
@@ -966,13 +966,13 @@ GameMidlet__m_commandAction_2__pOO ← {𝕊 ⟨this, p_command, p_displayable�
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
-                      (((Jm_size_0 ⟨l_list⟩) > 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_isPurchased_1__hO ⟨l_inApplicationPurchaseFactory, l_lockableFeature⟩)⟩))}⟩ @) ◶ ⟨{𝕤
+                      (((Jm_size_0 ⟨l_list⟩) > 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_isPurchased_1__hO__xLockableFeature ⟨l_inApplicationPurchaseFactory, l_lockableFeature⟩)⟩))}⟩ @) ◶ ⟨{𝕤
                         (Jm_fireSuccess_1__hS ⟨(TextNotificationUtil__s_getInstance_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_9b29b1c967e8be55"⟩)⟩)⟩)
                         {𝕤
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
                       }, {𝕤
-                        (Jm_purchase_1__hO ⟨l_inApplicationPurchaseFactory, l_lockableFeature⟩)
+                        (Jm_purchase_1__hO__xLockableFeature ⟨l_inApplicationPurchaseFactory, l_lockableFeature⟩)
                         {𝕤
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
@@ -1023,7 +1023,7 @@ GameMidlet__m_commandAction_2__pOO ← {𝕊 ⟨this, p_command, p_displayable�
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⍟((Jm_size_0 ⟨(Jm_getEventListenerInterfaceListP_0 ⟨(GameMidletEventHandler__s_getInstance_0 ⟨⟩)⟩)⟩) = 0) @
-                (Jm_fireEvent_1__hO ⟨(GameMidletEventHandler__s_getInstance_0 ⟨⟩), (DemoGameMidletEvent__new_2 ⟨this, (Jgetf_NONE ⟨(DemoGameMidletStateFactory__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+                (Jm_fireEvent_1__hO__xDemoGameMidletEvent ⟨(GameMidletEventHandler__s_getInstance_0 ⟨⟩), (DemoGameMidletEvent__new_2 ⟨this, (Jgetf_NONE ⟨(DemoGameMidletStateFactory__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -1034,7 +1034,7 @@ GameMidlet__m_commandAction_2__pOO ← {𝕊 ⟨this, p_command, p_displayable�
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_setDisplay_1__hO ⟨this, l_gameCanvasRunnableInterface⟩)
+              (Jm_setDisplay_1__hO__xDisplayable ⟨this, l_gameCanvasRunnableInterface⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -1045,7 +1045,7 @@ GameMidlet__m_commandAction_2__pOO ← {𝕊 ⟨this, p_command, p_displayable�
             }⟩ @
           }, {𝕤
             {𝕤
-              (Jm_setDisplay_1__hO ⟨this, l_gameCanvasRunnableInterface⟩)
+              (Jm_setDisplay_1__hO__xDisplayable ⟨this, l_gameCanvasRunnableInterface⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -1095,7 +1095,7 @@ GameMidlet__m_updateFullScreen_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameMidlet__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -1189,7 +1189,7 @@ GameMidlet__m_stopGameCanvasRunnableInterface_0 ← {𝕊 ⟨this⟩:
 GameMidlet__m_getGameCanvasRunnableInterface_0 ← {𝕊 ⟨this⟩:
   (GameMidlet__uget_allbinaryGameCanvasRunnableInterface ⟨this⟩)
 }
-GameMidlet__m_setGameCanvasRunnableInterface_1__pO ← {𝕊 ⟨this, p_gameCanvasRunnableInterface⟩:
+GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface ← {𝕊 ⟨this, p_gameCanvasRunnableInterface⟩:
   l_gameCanvasRunnableInterface ← 0
   l_gameCanvasRunnableInterface ↩ p_gameCanvasRunnableInterface
   (GameMidlet__uset_allbinaryGameCanvasRunnableInterface ⟨this, l_gameCanvasRunnableInterface⟩)
@@ -1245,12 +1245,12 @@ GameMidlet__m_getCurrentStateHashtable_0 ← {𝕊 ⟨this⟩:
       l_key ↩ 0
       {𝕤
         {𝕤
-          (0 ≠ (Jm_hasMoreElements_1__hO ⟨(GameMidlet__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
-            l_key ↩ (Jm_nextElement_1__hO ⟨(GameMidlet__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)
+          (0 ≠ (Jm_hasMoreElements_1__hO__xEnumeration ⟨(GameMidlet__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
+            l_key ↩ (Jm_nextElement_1__hO__xEnumeration ⟨(GameMidlet__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_put_2__hOU ⟨l_hashtable, l_key, (Jm_get_1__hO ⟨l_currentHashtable, l_key⟩)⟩)
+            (Jm_put_2__hOU ⟨l_hashtable, l_key, (Jm_get_1__hO__xAny ⟨l_currentHashtable, l_key⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -1263,7 +1263,7 @@ GameMidlet__m_getCurrentStateHashtable_0 ← {𝕊 ⟨this⟩:
     l_hashtable
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameMidlet__m_setLoadGameForm_1__pO ← {𝕊 ⟨this, p_loadGameForm⟩:
+GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm ← {𝕊 ⟨this, p_loadGameForm⟩:
   l_loadGameForm ← 0
   l_loadGameForm ↩ p_loadGameForm
   (GameMidlet__uset_loadGameForm ⟨this, l_loadGameForm⟩)

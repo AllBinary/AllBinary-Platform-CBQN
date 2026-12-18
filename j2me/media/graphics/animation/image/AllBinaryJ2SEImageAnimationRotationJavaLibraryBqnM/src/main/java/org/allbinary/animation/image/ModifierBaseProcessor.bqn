@@ -62,7 +62,7 @@ ModifierBaseProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ModifierBaseProcessor__clinit ⟨⟩)
   (ModifierBaseProcessor__sget_instance ⟨⟩)
 }
-ModifierBaseProcessor__m_updateColor_5__pOOOIO ← {𝕊 ⟨this, p_imageModifierUtil, p_originalImage, p_imageToShow, p_index, p_basicColor⟩:
+ModifierBaseProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor ← {𝕊 ⟨this, p_imageModifierUtil, p_originalImage, p_imageToShow, p_index, p_basicColor⟩:
   l_imageModifierUtil ← 0
   l_originalImage ← 0
   l_imageToShow ← 0
@@ -75,7 +75,7 @@ ModifierBaseProcessor__m_updateColor_5__pOOOIO ← {𝕊 ⟨this, p_imageModifie
   l_basicColor ↩ p_basicColor
   0
 }
-ModifierBaseProcessor__m_updateAlpha_5__pOOOII ← {𝕊 ⟨this, p_imageModifierUtil, p_originalImage, p_imageToShow, p_index, p_alpha⟩:
+ModifierBaseProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int ← {𝕊 ⟨this, p_imageModifierUtil, p_originalImage, p_imageToShow, p_index, p_alpha⟩:
   l_imageModifierUtil ← 0
   l_originalImage ← 0
   l_imageToShow ← 0

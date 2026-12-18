@@ -94,7 +94,7 @@ GraphicsAnalysisUtil__s_getNominator_4__pOOOO ← {𝕊 ⟨p_bufferedImage, p_mi
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_colorCacheable ↩ (Jm_get_1__hO ⟨l_automaticCacheInterface, l_colorInteger⟩)
+          l_colorCacheable ↩ (Jm_get_1__hO__xInteger ⟨l_automaticCacheInterface, l_colorInteger⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

@@ -59,13 +59,13 @@ MeteredGameObject__init_4 ← {𝕊 ⟨this, p_bufferedImage, p_minX, p_maxX, p_
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (MeteredGameObject__initFields ⟨this⟩)
-    (Jm_setRatios_1__hA ⟨this, (Jr_newArray ⟨(Jr_alen ⟨l_bufferedImage⟩)⟩)⟩)
+    (Jm_setRatios_1__hA__xDoubleA ⟨this, (Jr_newArray ⟨(Jr_alen ⟨l_bufferedImage⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMinX_1__hO ⟨this, l_minX⟩)
+    (Jm_setMinX_1__hO__xInteger ⟨this, l_minX⟩)
     "jR" ! 0 = jexc
-    (Jm_setMaxX_1__hO ⟨this, l_maxX⟩)
+    (Jm_setMaxX_1__hO__xInteger ⟨this, l_maxX⟩)
     "jR" ! 0 = jexc
-    (Jm_setY_1__hO ⟨this, l_y⟩)
+    (Jm_setY_1__hO__xInteger ⟨this, l_y⟩)
     "jR" ! 0 = jexc
     (Jm_setSize_1__hU ⟨this, (Jlsub ⟨l_maxX, l_minX⟩)⟩)
     "jR" ! 0 = jexc
@@ -202,7 +202,7 @@ MeteredGameObject__m_toString_0 ← {𝕊 ⟨this⟩:
     (Jm_toString_0 ⟨l_stringBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MeteredGameObject__m_setRatios_1__pA ← {𝕊 ⟨this, p_ratios⟩:
+MeteredGameObject__m_setRatios_1__pA__xDoubleA ← {𝕊 ⟨this, p_ratios⟩:
   l_ratios ← 0
   l_ratios ↩ p_ratios
   (MeteredGameObject__uset_ratios ⟨this, l_ratios⟩)
@@ -211,7 +211,7 @@ MeteredGameObject__m_setRatios_1__pA ← {𝕊 ⟨this, p_ratios⟩:
 MeteredGameObject__m_getMinX_0 ← {𝕊 ⟨this⟩:
   (MeteredGameObject__uget_minX ⟨this⟩)
 }
-MeteredGameObject__m_setMinX_1__pO ← {𝕊 ⟨this, p_minX⟩:
+MeteredGameObject__m_setMinX_1__pO__xInteger ← {𝕊 ⟨this, p_minX⟩:
   l_minX ← 0
   l_minX ↩ p_minX
   (MeteredGameObject__uset_minX ⟨this, l_minX⟩)
@@ -220,7 +220,7 @@ MeteredGameObject__m_setMinX_1__pO ← {𝕊 ⟨this, p_minX⟩:
 MeteredGameObject__m_getMaxX_0 ← {𝕊 ⟨this⟩:
   (MeteredGameObject__uget_maxX ⟨this⟩)
 }
-MeteredGameObject__m_setMaxX_1__pO ← {𝕊 ⟨this, p_maxX⟩:
+MeteredGameObject__m_setMaxX_1__pO__xInteger ← {𝕊 ⟨this, p_maxX⟩:
   l_maxX ← 0
   l_maxX ↩ p_maxX
   (MeteredGameObject__uset_maxX ⟨this, l_maxX⟩)
@@ -229,7 +229,7 @@ MeteredGameObject__m_setMaxX_1__pO ← {𝕊 ⟨this, p_maxX⟩:
 MeteredGameObject__m_getY_0 ← {𝕊 ⟨this⟩:
   (MeteredGameObject__uget_y ⟨this⟩)
 }
-MeteredGameObject__m_setY_1__pO ← {𝕊 ⟨this, p_y⟩:
+MeteredGameObject__m_setY_1__pO__xInteger ← {𝕊 ⟨this, p_y⟩:
   l_y ← 0
   l_y ↩ p_y
   (MeteredGameObject__uset_y ⟨this, l_y⟩)
@@ -238,7 +238,7 @@ MeteredGameObject__m_setY_1__pO ← {𝕊 ⟨this, p_y⟩:
 MeteredGameObject__m_getSize_0 ← {𝕊 ⟨this⟩:
   (MeteredGameObject__uget_size ⟨this⟩)
 }
-MeteredGameObject__m_setSize_1__pO ← {𝕊 ⟨this, p_size⟩:
+MeteredGameObject__m_setSize_1__pO__xInteger ← {𝕊 ⟨this, p_size⟩:
   l_size ← 0
   l_size ↩ p_size
   (MeteredGameObject__uset_size ⟨this, l_size⟩)

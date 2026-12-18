@@ -65,7 +65,7 @@ ComparisonImageInputOutput__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ComparisonImageInputOutput__m_save_1__pO ← {𝕊 ⟨this, p_frame⟩:
+ComparisonImageInputOutput__m_save_1__pO__xLong ← {𝕊 ⟨this, p_frame⟩:
   l_frame ← 0
   l_commonStrings ← 0
   l_imageComparisonResultFrameCacheable ← 0
@@ -79,7 +79,7 @@ ComparisonImageInputOutput__m_save_1__pO ← {𝕊 ⟨this, p_frame⟩:
       (Jm_putF_3__hSOS ⟨(ComparisonImageInputOutput__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_c0a45b52d6ae7733"⟩)⟩), (Jr_strOf ⟨l_frame⟩)⟩), this, (Jgetf_SAVE ⟨l_commonStrings⟩)⟩)
       "jR" ! 0 = jexc
     }, {𝕤
-      l_imageComparisonResultFrameCacheable ↩ (Jm_get_1__hO ⟨(ImageComparisonResultCacheSingleton__s_getInstance_0 ⟨⟩), l_frame⟩)
+      l_imageComparisonResultFrameCacheable ↩ (Jm_get_1__hO__xLong ⟨(ImageComparisonResultCacheSingleton__s_getInstance_0 ⟨⟩), l_frame⟩)
       "jR" ! 0 = jexc
       (l_imageComparisonResultFrameCacheable ≠ 0) ◶ ⟨{𝕤
         (Jm_putF_3__hSOS ⟨(ComparisonImageInputOutput__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_3dba5c0205876872"⟩)⟩), (Jr_strOf ⟨l_frame⟩)⟩), this, (Jgetf_SAVE ⟨l_commonStrings⟩)⟩)
@@ -94,7 +94,7 @@ ComparisonImageInputOutput__m_save_1__pO ← {𝕊 ⟨this, p_frame⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ComparisonImageInputOutput__m_save_2__pOO ← {𝕊 ⟨this, p_imageComparisonResult, p_frame⟩:
+ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long ← {𝕊 ⟨this, p_imageComparisonResult, p_frame⟩:
   l_imageComparisonResult ← 0
   l_frame ← 0
   l_commonStrings ← 0
@@ -140,7 +140,7 @@ ComparisonImageInputOutput__m_save_2__pOO ← {𝕊 ⟨this, p_imageComparisonRe
     "jR" ! 0 = jexc
     l_filePath2 ↩ (Jm_toString_0 ⟨l_filePathStringBuffer2⟩)
     "jR" ! 0 = jexc
-    l_bufferedImageCacheables ↩ (ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO ⟨l_imageComparisonResult⟩)
+    l_bufferedImageCacheables ↩ (ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO__xImageComparisonResult ⟨l_imageComparisonResult⟩)
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(ComparisonImageInputOutput__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_287a6874b0c6a7d4"⟩)⟩), l_filePath1⟩), this, (Jgetf_SAVE ⟨l_commonStrings⟩)⟩)
     "jR" ! 0 = jexc

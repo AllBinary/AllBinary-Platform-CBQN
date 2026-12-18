@@ -119,11 +119,11 @@ MyFrame__init_0 ← {𝕊 ⟨this⟩:
     (MyFrame__initFields ⟨this⟩)
     (Jm_initComponents_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setSize_1__hO ⟨this, (Dimension__new_2 ⟨550, 400⟩)⟩)
+    (Jm_setSize_1__hO__xDimension ⟨this, (Dimension__new_2 ⟨550, 400⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setSize_1__hO ⟨(MyFrame__uget_mainJPanel ⟨this⟩), (Dimension__new_2 ⟨550, 400⟩)⟩)
+    (Jm_setSize_1__hO__xDimension ⟨(MyFrame__uget_mainJPanel ⟨this⟩), (Dimension__new_2 ⟨550, 400⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setSize_1__hO ⟨(MyFrame__uget_jTabbedPane ⟨this⟩), (Dimension__new_2 ⟨550, 400⟩)⟩)
+    (Jm_setSize_1__hO__xDimension ⟨(MyFrame__uget_jTabbedPane ⟨this⟩), (Dimension__new_2 ⟨550, 400⟩)⟩)
     "jR" ! 0 = jexc
     (MyFrame__uset_fileJDialog ⟨this, (FileJDialog__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
@@ -242,29 +242,29 @@ MyFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (MyFrame__uset_jMenu1 ⟨this, (JMenu__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (MyFrame__u_addWindowListener_1__hO ⟨this, (MyFrame_1__new_1 ⟨this⟩)⟩)
+    (MyFrame__u_addWindowListener_1__hO__xWindowAdapter ⟨this, (MyFrame_1__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_jButton2 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_9cb5b7fc1038ce26"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MyFrame__uget_jButton2 ⟨this⟩), (MyFrame_2__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MyFrame__uget_jButton2 ⟨this⟩), (MyFrame_2__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_jToolBar1 ⟨this⟩), (MyFrame__uget_jButton2 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_saveJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_fb33eb5a48019085"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MyFrame__uget_saveJButton ⟨this⟩), (MyFrame_3__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MyFrame__uget_saveJButton ⟨this⟩), (MyFrame_3__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_jToolBar1 ⟨this⟩), (MyFrame__uget_saveJButton ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_jButton1 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_528e7d786e9e60b1"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MyFrame__uget_jButton1 ⟨this⟩), (MyFrame_4__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MyFrame__uget_jButton1 ⟨this⟩), (MyFrame_4__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_jToolBar1 ⟨this⟩), (MyFrame__uget_jButton1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_openJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_3f3e650713c6053a"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MyFrame__uget_openJButton ⟨this⟩), (MyFrame_5__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MyFrame__uget_openJButton ⟨this⟩), (MyFrame_5__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_jToolBar1 ⟨this⟩), (MyFrame__uget_openJButton ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -290,25 +290,25 @@ MyFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_playJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_59ef9590e2ab4f4b"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addMouseListener_1__hO ⟨(MyFrame__uget_playJButton ⟨this⟩), (MyFrame_6__new_1 ⟨this⟩)⟩)
+    (Jm_addMouseListener_1__hO__xMouseAdapter ⟨(MyFrame__uget_playJButton ⟨this⟩), (MyFrame_6__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_jToolBar1 ⟨this⟩), (MyFrame__uget_playJButton ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_stopJjButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_c08517d2de686fb9"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addMouseListener_1__hO ⟨(MyFrame__uget_stopJjButton ⟨this⟩), (MyFrame_7__new_1 ⟨this⟩)⟩)
+    (Jm_addMouseListener_1__hO__xMouseAdapter ⟨(MyFrame__uget_stopJjButton ⟨this⟩), (MyFrame_7__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_jToolBar1 ⟨this⟩), (MyFrame__uget_stopJjButton ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_2__hOU ⟨(MyFrame__u_getContentPane_0 ⟨this⟩), (MyFrame__uget_jToolBar1 ⟨this⟩), (BorderLayout__sget_NORTH ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(MyFrame__uget_jPanel1 ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(MyFrame__uget_jPanel1 ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(MyFrame__uget_mainJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(MyFrame__uget_mainJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMinimumSize_1__hO ⟨(MyFrame__uget_jTabbedPane ⟨this⟩), (Dimension__new_2 ⟨550, 400⟩)⟩)
+    (Jm_setMinimumSize_1__hO__xDimension ⟨(MyFrame__uget_jTabbedPane ⟨this⟩), (Dimension__new_2 ⟨550, 400⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addChangeListener_1__hO ⟨(MyFrame__uget_jTabbedPane ⟨this⟩), (MyFrame_8__new_1 ⟨this⟩)⟩)
+    (Jm_addChangeListener_1__hO__xChangeListener ⟨(MyFrame__uget_jTabbedPane ⟨this⟩), (MyFrame_8__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_mainJPanel ⟨this⟩), (MyFrame__uget_jTabbedPane ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -316,7 +316,7 @@ MyFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_add_2__hOU ⟨(MyFrame__u_getContentPane_0 ⟨this⟩), (MyFrame__uget_jPanel1 ⟨this⟩), (BorderLayout__sget_CENTER ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(MyFrame__uget_statusJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(MyFrame__uget_statusJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__sget_statusJLabel ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_c8b69f11d21bbba7"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -326,23 +326,23 @@ MyFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_fileJMenu ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_adc549d00c267f13"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MyFrame__uget_fileJMenu ⟨this⟩), (MyFrame_9__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MyFrame__uget_fileJMenu ⟨this⟩), (MyFrame_9__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_newJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_9cb5b7fc1038ce26"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MyFrame__uget_newJMenuItem ⟨this⟩), (MyFrame_10__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MyFrame__uget_newJMenuItem ⟨this⟩), (MyFrame_10__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_fileJMenu ⟨this⟩), (MyFrame__uget_newJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_openJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_3f3e650713c6053a"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MyFrame__uget_openJMenuItem ⟨this⟩), (MyFrame_11__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MyFrame__uget_openJMenuItem ⟨this⟩), (MyFrame_11__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_fileJMenu ⟨this⟩), (MyFrame__uget_openJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_saveJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_fb33eb5a48019085"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addMouseListener_1__hO ⟨(MyFrame__uget_saveJMenuItem ⟨this⟩), (MyFrame_12__new_1 ⟨this⟩)⟩)
+    (Jm_addMouseListener_1__hO__xMouseAdapter ⟨(MyFrame__uget_saveJMenuItem ⟨this⟩), (MyFrame_12__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_fileJMenu ⟨this⟩), (MyFrame__uget_saveJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -352,13 +352,13 @@ MyFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_exportJMenuItem1 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_528e7d786e9e60b1"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MyFrame__uget_exportJMenuItem1 ⟨this⟩), (MyFrame_13__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MyFrame__uget_exportJMenuItem1 ⟨this⟩), (MyFrame_13__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_fileJMenu ⟨this⟩), (MyFrame__uget_exportJMenuItem1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_exitJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_c071fd8f0b1b0caf"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MyFrame__uget_exitJMenuItem ⟨this⟩), (MyFrame_14__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MyFrame__uget_exitJMenuItem ⟨this⟩), (MyFrame_14__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_fileJMenu ⟨this⟩), (MyFrame__uget_exitJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -368,13 +368,13 @@ MyFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_zoomInJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_b398ffca1db85f0c"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addMouseListener_1__hO ⟨(MyFrame__uget_zoomInJMenuItem ⟨this⟩), (MyFrame_15__new_1 ⟨this⟩)⟩)
+    (Jm_addMouseListener_1__hO__xMouseAdapter ⟨(MyFrame__uget_zoomInJMenuItem ⟨this⟩), (MyFrame_15__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_viewJMenu ⟨this⟩), (MyFrame__uget_zoomInJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_zoomOutJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_c4a0a94d5fe3faa7"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addMouseListener_1__hO ⟨(MyFrame__uget_zoomOutJMenuItem ⟨this⟩), (MyFrame_16__new_1 ⟨this⟩)⟩)
+    (Jm_addMouseListener_1__hO__xMouseAdapter ⟨(MyFrame__uget_zoomOutJMenuItem ⟨this⟩), (MyFrame_16__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_viewJMenu ⟨this⟩), (MyFrame__uget_zoomOutJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -384,7 +384,7 @@ MyFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_explodeAllJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_d2b87cd4f83083aa"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addMouseListener_1__hO ⟨(MyFrame__uget_explodeAllJMenuItem ⟨this⟩), (MyFrame_17__new_1 ⟨this⟩)⟩)
+    (Jm_addMouseListener_1__hO__xMouseAdapter ⟨(MyFrame__uget_explodeAllJMenuItem ⟨this⟩), (MyFrame_17__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_objectJMenu ⟨this⟩), (MyFrame__uget_explodeAllJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -392,7 +392,7 @@ MyFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_frameJMenu ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_b65c8d5c82fbd799"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MyFrame__uget_frameJMenu ⟨this⟩), (MyFrame_18__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MyFrame__uget_frameJMenu ⟨this⟩), (MyFrame_18__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_previousFrameJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_c69a1dec575f99ed"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -424,7 +424,7 @@ MyFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_centerJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_3e135f82824ed744"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MyFrame__uget_centerJMenuItem ⟨this⟩), (MyFrame_19__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MyFrame__uget_centerJMenuItem ⟨this⟩), (MyFrame_19__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_generateJMenu ⟨this⟩), (MyFrame__uget_centerJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -434,7 +434,7 @@ MyFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_autoExplodeJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_030d657896c4a2b0"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addMouseListener_1__hO ⟨(MyFrame__uget_autoExplodeJMenuItem ⟨this⟩), (MyFrame_20__new_1 ⟨this⟩)⟩)
+    (Jm_addMouseListener_1__hO__xMouseAdapter ⟨(MyFrame__uget_autoExplodeJMenuItem ⟨this⟩), (MyFrame_20__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_generateJMenu ⟨this⟩), (MyFrame__uget_autoExplodeJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -444,13 +444,13 @@ MyFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_jMenuItem1 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_d1e5b05c79645ec9"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MyFrame__uget_jMenuItem1 ⟨this⟩), (MyFrame_21__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MyFrame__uget_jMenuItem1 ⟨this⟩), (MyFrame_21__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_generateJMenu ⟨this⟩), (MyFrame__uget_jMenuItem1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MyFrame__uget_autoRotateGenerationJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_56cbdf4b2554e2a1"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addMouseListener_1__hO ⟨(MyFrame__uget_autoRotateGenerationJMenuItem ⟨this⟩), (MyFrame_22__new_1 ⟨this⟩)⟩)
+    (Jm_addMouseListener_1__hO__xMouseAdapter ⟨(MyFrame__uget_autoRotateGenerationJMenuItem ⟨this⟩), (MyFrame_22__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(MyFrame__uget_generateJMenu ⟨this⟩), (MyFrame__uget_autoRotateGenerationJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -475,18 +475,18 @@ MyFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_explodeAllJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_explodeAllJMenuItemMousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyCanvasEventService__s_fire_1__hO ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_EXPLODE ⟨⟩), 0⟩)⟩)⟩)
+    (MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_EXPLODE ⟨⟩), 0⟩)⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           "jB" ! 0
-            (MyCanvasEventService__s_fire_1__hO ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_EXPLODE ⟨⟩), 0⟩)⟩)⟩)
+            (MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_EXPLODE ⟨⟩), 0⟩)⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -501,18 +501,18 @@ MyFrame__m_explodeAllJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyCanvasEventService__s_fire_1__hO ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_AUTOEXPLODE ⟨⟩), 0⟩)⟩)⟩)
+    (MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_AUTOEXPLODE ⟨⟩), 0⟩)⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           "jB" ! 0
-            (MyCanvasEventService__s_fire_1__hO ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_AUTOEXPLODE ⟨⟩), 0⟩)⟩)⟩)
+            (MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_AUTOEXPLODE ⟨⟩), 0⟩)⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -527,7 +527,7 @@ MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_stopJjButtonMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_stopJjButtonMousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -537,7 +537,7 @@ MyFrame__m_stopJjButtonMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_playJButtonMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_playJButtonMousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -547,7 +547,7 @@ MyFrame__m_playJButtonMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -557,7 +557,7 @@ MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_zoomOutJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_zoomOutJMenuItemMousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -567,7 +567,7 @@ MyFrame__m_zoomOutJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_zoomInJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_zoomInJMenuItemMousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -577,7 +577,7 @@ MyFrame__m_zoomInJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_openJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_openJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -587,7 +587,7 @@ MyFrame__m_openJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_exportJMenuItem1ActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_exportJMenuItem1ActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -597,7 +597,7 @@ MyFrame__m_exportJMenuItem1ActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_saveJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_saveJMenuItemMousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -607,7 +607,7 @@ MyFrame__m_saveJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_jTabbedPaneStateChanged_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_jTabbedPaneStateChanged_1__pO__xChangeEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -617,12 +617,12 @@ MyFrame__m_jTabbedPaneStateChanged_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_frameJMenuActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_frameJMenuActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-MyFrame__m_exitJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_exitJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -632,7 +632,7 @@ MyFrame__m_exitJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_newJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_newJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -642,12 +642,12 @@ MyFrame__m_newJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_fileJMenuActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-MyFrame__m_exitForm_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_exitForm_1__pO__xAwtWindowEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -657,7 +657,7 @@ MyFrame__m_exitForm_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_openJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_openJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -667,7 +667,7 @@ MyFrame__m_openJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_jButton2ActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_jButton2ActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -677,18 +677,18 @@ MyFrame__m_jButton2ActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_centerJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_centerJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyCanvasEventService__s_fire_1__hO ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_CENTER ⟨⟩), 0⟩)⟩)⟩)
+    (MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_CENTER ⟨⟩), 0⟩)⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           "jB" ! 0
-            (MyCanvasEventService__s_fire_1__hO ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_CENTER ⟨⟩), 0⟩)⟩)⟩)
+            (MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_CENTER ⟨⟩), 0⟩)⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -703,7 +703,7 @@ MyFrame__m_centerJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_saveJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_saveJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -713,7 +713,7 @@ MyFrame__m_saveJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_jButton1ActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_jButton1ActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -723,7 +723,7 @@ MyFrame__m_jButton1ActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_jMenuItem1ActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame__m_jMenuItem1ActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_e ← 0
   jrval ← 0
@@ -749,10 +749,10 @@ MyFrame__m_jMenuItem1ActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_onFiles_1__pA ← {𝕊 ⟨this, p_files⟩:
+MyFrame__m_onFiles_1__pA__xFileA ← {𝕊 ⟨this, p_files⟩:
   l_files ← 0
   l_index ← 0
-  jfirst_N92139 ← 0
+  jfirst_N89371 ← 0
   l_document ← 0
   l_workAreaJPanel ← 0
   l_e ← 0
@@ -764,11 +764,11 @@ MyFrame__m_onFiles_1__pA ← {𝕊 ⟨this, p_files⟩:
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           l_index ↩ 0
-          jfirst_N92139 ↩ 1
+          jfirst_N89371 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N92139)) @
-          jfirst_N92139 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N89371)) @
+          jfirst_N89371 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_files⟩)⟩))) ◶ ⟨0, {𝕤
@@ -780,18 +780,18 @@ MyFrame__m_onFiles_1__pA ← {𝕊 ⟨this, p_files⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_setLayout_1__hO ⟨l_workAreaJPanel, (GridLayout__new_2 ⟨1, 1⟩)⟩)
+                (Jm_setLayout_1__hO__xGridLayout ⟨l_workAreaJPanel, (GridLayout__new_2 ⟨1, 1⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_add_1__hO ⟨this, l_workAreaJPanel⟩)
+                (Jm_add_1__hO__xWorkAreaJPanelInterface ⟨this, l_workAreaJPanel⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N92139)) @
-                  jfirst_N92139 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N89371)) @
+                  jfirst_N89371 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -903,11 +903,11 @@ MyFrame__m_export_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_putF_3__hSOS ⟨(MyFrame__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_3d3913f7e19622e8"⟩)⟩), (Jm_toString_1__hO ⟨(DomHelper__s_getInstance_0 ⟨⟩), l_document⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_298f1e0ccd0e62a2"⟩)⟩)⟩)
+          (Jm_putF_3__hSOS ⟨(MyFrame__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_3d3913f7e19622e8"⟩)⟩), (Jm_toString_1__hO__xDocument ⟨(DomHelper__s_getInstance_0 ⟨⟩), l_document⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_298f1e0ccd0e62a2"⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_export_3__hOSO ⟨(MyFrame__uget_xslHelper ⟨this⟩), l_file, (Jr_concat ⟨(Jr_concat ⟨(MyFrame__sget_TEMPLATE_EXPORT_PATH ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_885bf69dc0168f36"⟩)⟩)⟩), (MyFrame__uget_JAVA_TEMPLATE ⟨this⟩)⟩), l_document⟩)
+          (Jm_export_3__hOSO__xFile_String_Document ⟨(MyFrame__uget_xslHelper ⟨this⟩), l_file, (Jr_concat ⟨(Jr_concat ⟨(MyFrame__sget_TEMPLATE_EXPORT_PATH ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_885bf69dc0168f36"⟩)⟩)⟩), (MyFrame__uget_JAVA_TEMPLATE ⟨this⟩)⟩), l_document⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -960,7 +960,7 @@ MyFrame__m_save_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_onHashMap_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+MyFrame__m_onHashMap_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_angleIncrementInteger ← 0
   l_totalRotationInteger ← 0
@@ -982,18 +982,18 @@ MyFrame__m_getSelectedWorkArea_0 ← {𝕊 ⟨this⟩:
 MyFrame__m_updateSelectedWorkArea_0 ← {𝕊 ⟨this⟩:
   l_numberOfTabs ← 0
   l_index ← 0
-  jfirst_N94482 ← 0
+  jfirst_N91714 ← 0
   l_workAreaJPanel ← 0
   jrval ← 0
   {𝕤
     l_numberOfTabs ↩ (Jm_getTabCount_0 ⟨(MyFrame__uget_jTabbedPane ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N94482 ↩ 1
+    jfirst_N91714 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N94482)) @
-    jfirst_N94482 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N91714)) @
+    jfirst_N91714 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_numberOfTabs))) ◶ ⟨0, {𝕤
@@ -1007,8 +1007,8 @@ MyFrame__m_updateSelectedWorkArea_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N94482)) @
-            jfirst_N94482 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N91714)) @
+            jfirst_N91714 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -1023,7 +1023,7 @@ MyFrame__m_updateSelectedWorkArea_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_add_1__pO ← {𝕊 ⟨this, p_newCanvasInterface⟩:
+MyFrame__m_add_1__pO__xWorkAreaJPanelInterface ← {𝕊 ⟨this, p_newCanvasInterface⟩:
   l_newCanvasInterface ← 0
   l_animationThread ← 0
   l_e ← 0
@@ -1040,11 +1040,11 @@ MyFrame__m_add_1__pO ← {𝕊 ⟨this, p_newCanvasInterface⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(=´ ⟨(MyFrame__uget_numberOfWorkAreas ⟨this⟩), (MyFrame__sget_MAXWORKAREAS ⟨⟩)⟩) @
-          (Jm_addTab_2__hSO ⟨(MyFrame__uget_jTabbedPane ⟨this⟩), (Jm_getName_0 ⟨l_newCanvasInterface⟩), l_newCanvasInterface⟩)
+          (Jm_addTab_2__hSO__xString_JPanel ⟨(MyFrame__uget_jTabbedPane ⟨this⟩), (Jm_getName_0 ⟨l_newCanvasInterface⟩), l_newCanvasInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setSelectedComponent_1__hO ⟨(MyFrame__uget_jTabbedPane ⟨this⟩), l_newCanvasInterface⟩)
+          (Jm_setSelectedComponent_1__hO__xJPanel ⟨(MyFrame__uget_jTabbedPane ⟨this⟩), l_newCanvasInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -1077,22 +1077,22 @@ MyFrame__m_add_1__pO ← {𝕊 ⟨this, p_newCanvasInterface⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_keyPressed_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
+MyFrame__m_keyPressed_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_keyEvent⟩:
   l_keyEvent ← 0
   jrval ← 0
   {𝕤
     l_keyEvent ↩ p_keyEvent
-    (Jm_keyPressed_1__hO ⟨(Jm_getSelectedWorkArea_0 ⟨this⟩), l_keyEvent⟩)
+    (Jm_keyPressed_1__hO__xAwtKeyEvent ⟨(Jm_getSelectedWorkArea_0 ⟨this⟩), l_keyEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame__m_keyReleased_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
+MyFrame__m_keyReleased_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_keyEvent⟩:
   l_keyEvent ← 0
   l_keyEvent ↩ p_keyEvent
   0
 }
-MyFrame__m_keyTyped_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
+MyFrame__m_keyTyped_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_keyEvent⟩:
   l_keyEvent ← 0
   l_keyEvent ↩ p_keyEvent
   0
@@ -1157,12 +1157,12 @@ MyFrame_1__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_1__m_windowClosing_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_1__m_windowClosing_1__pO__xAwtWindowEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_1__u_exitForm_1__hU ⟨this, l_evt⟩)
+    (MyFrame_1__u_exitForm_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1189,12 +1189,12 @@ MyFrame_2__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_2__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_2__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_2__u_jButton2ActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_2__u_jButton2ActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1221,12 +1221,12 @@ MyFrame_3__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_3__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_3__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_3__u_saveJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_3__u_saveJButtonActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1253,12 +1253,12 @@ MyFrame_4__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_4__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_4__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_4__u_jButton1ActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_4__u_jButton1ActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1285,12 +1285,12 @@ MyFrame_5__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_5__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_5__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_5__u_openJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_5__u_openJButtonActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1317,12 +1317,12 @@ MyFrame_6__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_6__m_mousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_6__m_mousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_6__u_playJButtonMousePressed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_6__u_playJButtonMousePressed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1349,12 +1349,12 @@ MyFrame_7__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_7__m_mousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_7__m_mousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_7__u_stopJjButtonMousePressed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_7__u_stopJjButtonMousePressed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1381,12 +1381,12 @@ MyFrame_8__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_8__m_stateChanged_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_8__m_stateChanged_1__pO__xChangeEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_8__u_jTabbedPaneStateChanged_1__hU ⟨this, l_evt⟩)
+    (MyFrame_8__u_jTabbedPaneStateChanged_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1413,12 +1413,12 @@ MyFrame_9__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_9__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_9__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_9__u_fileJMenuActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_9__u_fileJMenuActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1445,12 +1445,12 @@ MyFrame_10__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_10__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_10__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_10__u_newJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_10__u_newJMenuItemActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1477,12 +1477,12 @@ MyFrame_11__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_11__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_11__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_11__u_openJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_11__u_openJMenuItemActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1509,12 +1509,12 @@ MyFrame_12__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_12__m_mousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_12__m_mousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_12__u_saveJMenuItemMousePressed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_12__u_saveJMenuItemMousePressed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1541,12 +1541,12 @@ MyFrame_13__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_13__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_13__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1573,12 +1573,12 @@ MyFrame_14__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_14__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_14__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_14__u_exitJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_14__u_exitJMenuItemActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1605,12 +1605,12 @@ MyFrame_15__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_15__m_mousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_15__m_mousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1637,12 +1637,12 @@ MyFrame_16__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_16__m_mousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_16__m_mousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1669,12 +1669,12 @@ MyFrame_17__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_17__m_mousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_17__m_mousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1701,12 +1701,12 @@ MyFrame_18__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_18__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_18__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_18__u_frameJMenuActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_18__u_frameJMenuActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1733,12 +1733,12 @@ MyFrame_19__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_19__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_19__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_19__u_centerJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_19__u_centerJMenuItemActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1765,12 +1765,12 @@ MyFrame_20__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_20__m_mousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_20__m_mousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1797,12 +1797,12 @@ MyFrame_21__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_21__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_21__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_21__u_jMenuItem1ActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_21__u_jMenuItem1ActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1829,12 +1829,12 @@ MyFrame_22__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyFrame_22__m_mousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MyFrame_22__m_mousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU ⟨this, l_evt⟩)
+    (MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

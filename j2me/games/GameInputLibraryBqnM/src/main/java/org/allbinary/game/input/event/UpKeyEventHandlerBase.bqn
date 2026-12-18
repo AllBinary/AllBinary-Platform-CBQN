@@ -76,15 +76,15 @@ UpKeyEventHandlerBase__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UpKeyEventHandlerBase__m_addListener_1__pO ← {𝕊 ⟨this, p_playerGameInput⟩:
+UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput ← {𝕊 ⟨this, p_playerGameInput⟩:
   l_playerGameInput ← 0
   jrval ← 0
   {𝕤
     l_playerGameInput ↩ p_playerGameInput
     {𝕤
-      (Jm_add_1__hO ⟨(UpKeyEventHandlerBase__uget_list ⟨this⟩), l_playerGameInput⟩)
+      (Jm_add_1__hO__xPlayerGameInput ⟨(UpKeyEventHandlerBase__uget_list ⟨this⟩), l_playerGameInput⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(UpKeyEventHandlerBase__uget_list ⟨this⟩), l_playerGameInput⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xPlayerGameInput ⟨(UpKeyEventHandlerBase__uget_list ⟨this⟩), l_playerGameInput⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -98,31 +98,31 @@ UpKeyEventHandlerBase__m_removeAllListeners_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_remove_1__hO ⟨(UpKeyEventHandlerBase__uget_list ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_remove_1__hO__xEventListenerInterface ⟨(UpKeyEventHandlerBase__uget_list ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_removeListenerSingleThreaded_1__hO ⟨this, l_eventListenerInterface⟩)
+    (BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UpKeyEventHandlerBase__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_remove_1__hO ⟨(UpKeyEventHandlerBase__uget_list ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_remove_1__hO__xEventListenerInterface ⟨(UpKeyEventHandlerBase__uget_list ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_removeListener_1__hO ⟨this, l_eventListenerInterface⟩)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UpKeyEventHandlerBase__m_fireEventForInteger_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_index ← 0
   jfirst_N68218 ← 0
@@ -142,7 +142,7 @@ UpKeyEventHandlerBase__m_fireEventForInteger_1__pO ← {𝕊 ⟨this, p_eventObj
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_onUpKeyEvent_1__hO ⟨l_playerGameInput, l_eventObject⟩)
+                (Jm_onUpKeyEvent_1__hO__xInteger ⟨l_playerGameInput, l_eventObject⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -178,7 +178,7 @@ UpKeyEventHandlerBase__m_fireEventForInteger_1__pO ← {𝕊 ⟨this, p_eventObj
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_processForInteger_2__hOO ⟨this, l_eventObject, l_eventListenerInterface⟩)
+                (Jm_processForInteger_2__hOO__xInteger_EventListenerInterface ⟨this, l_eventObject, l_eventListenerInterface⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -208,7 +208,7 @@ UpKeyEventHandlerBase__m_fireEventForInteger_1__pO ← {𝕊 ⟨this, p_eventObj
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UpKeyEventHandlerBase__m_processForInteger_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_upKeyEventListenerInterface ← 0
@@ -217,7 +217,7 @@ UpKeyEventHandlerBase__m_processForInteger_2__pOO ← {𝕊 ⟨this, p_eventObje
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_upKeyEventListenerInterface ↩ l_eventListenerInterface
-    (Jm_onUpKeyEvent_1__hO ⟨l_upKeyEventListenerInterface, l_eventObject⟩)
+    (Jm_onUpKeyEvent_1__hO__xInteger ⟨l_upKeyEventListenerInterface, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

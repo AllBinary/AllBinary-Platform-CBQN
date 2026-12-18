@@ -58,7 +58,7 @@ OnDemandLoader__new_3 ← {𝕊 ⟨p_onDemandResourcesFactory, p_gameLayerPlacem
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OnDemandLoader__m_init_3__pOIS ← {𝕊 ⟨this, p_imageCache, p_level, p_loadingString⟩:
+OnDemandLoader__m_init_3__pOIS__xImageCache_int_String ← {𝕊 ⟨this, p_imageCache, p_level, p_loadingString⟩:
   l_imageCache ← 0
   l_level ← 0
   l_loadingString ← 0
@@ -75,7 +75,7 @@ OnDemandLoader__m_init_3__pOIS ← {𝕊 ⟨this, p_imageCache, p_level, p_loadi
       {𝕤
         l_layerPlacementInterfaceBasicArrayListFactoryInterface ↩ (Jm_getInstance_1__hI ⟨(OnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory ⟨this⟩), l_level⟩)
         "jR" ! 0 = jexc
-        (Jm_initLevel_4__hOOIS ⟨this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString⟩)
+        (Jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String ⟨this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString⟩)
         "jR" ! 0 = jexc
       }⍟(≠´ ⟨l_level, (Jm_getLevel_0 ⟨(Jgetf_LOAD_ALL ⟨l_resourceLoadingLevelFactory⟩)⟩)⟩) @
     }, {𝕤
@@ -83,20 +83,20 @@ OnDemandLoader__m_init_3__pOIS ← {𝕊 ⟨this, p_imageCache, p_level, p_loadi
         jrval ↩ 0
         "jR" ! 0
       }⍟(0 ≠ (Jm_isInitialized_0 ⟨(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory ⟨this⟩)⟩)) @
-      (Jm_initAll_2__hOS ⟨this, l_imageCache, l_loadingString⟩)
+      (Jm_initAll_2__hOS__xImageCache_String ⟨this, l_imageCache, l_loadingString⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OnDemandLoader__m_initAll_2__pOS ← {𝕊 ⟨this, p_imageCache, p_loadingString⟩:
+OnDemandLoader__m_initAll_2__pOS__xImageCache_String ← {𝕊 ⟨this, p_imageCache, p_loadingString⟩:
   l_imageCache ← 0
   l_loadingString ← 0
   l_index ← 0
   l_portion ← 0
   l_onDemandResources ← 0
   l_onDemandIndex ← 0
-  jfirst_N70714 ← 0
+  jfirst_N70819 ← 0
   jrval ← 0
   {𝕤
     l_imageCache ↩ p_imageCache
@@ -105,8 +105,8 @@ OnDemandLoader__m_initAll_2__pOS ← {𝕊 ⟨this, p_imageCache, p_loadingStrin
     l_portion ↩ 120
     l_onDemandResources ↩ 0
     l_onDemandIndex ↩ (Jm_size_0 ⟨(OnDemandLoader__uget_onDemandResourcesFactory ⟨this⟩)⟩)
-    jfirst_N70714 ↩ 1
-    jfirst_N70714 ↩ 0
+    jfirst_N70819 ↩ 1
+    jfirst_N70819 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_onDemandIndex ↩ (Ji ⟨l_onDemandIndex - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -120,7 +120,7 @@ OnDemandLoader__m_initAll_2__pOS ← {𝕊 ⟨this, p_imageCache, p_loadingStrin
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(≠´ ⟨l_onDemandResources, (OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES ⟨⟩)⟩) @
-            jfirst_N70714 ↩ 0
+            jfirst_N70819 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -129,7 +129,7 @@ OnDemandLoader__m_initAll_2__pOS ← {𝕊 ⟨this, p_imageCache, p_loadingStrin
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OnDemandLoader__m_initLevel_4__pOOIS ← {𝕊 ⟨this, p_layerPlacementInterfaceBasicArrayListFactoryInterface, p_imageCache, p_level, p_loadingString⟩:
+OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String ← {𝕊 ⟨this, p_layerPlacementInterfaceBasicArrayListFactoryInterface, p_imageCache, p_level, p_loadingString⟩:
   l_layerPlacementInterfaceBasicArrayListFactoryInterface ← 0
   l_imageCache ← 0
   l_level ← 0
@@ -140,7 +140,7 @@ OnDemandLoader__m_initLevel_4__pOOIS ← {𝕊 ⟨this, p_layerPlacementInterfac
   l_onDemandArray ← 0
   l_onDemandResources ← 0
   l_onDemandIndex ← 0
-  jfirst_N71338 ← 0
+  jfirst_N71443 ← 0
   jrval ← 0
   {𝕤
     l_layerPlacementInterfaceBasicArrayListFactoryInterface ↩ p_layerPlacementInterfaceBasicArrayListFactoryInterface
@@ -157,8 +157,8 @@ OnDemandLoader__m_initLevel_4__pOOIS ← {𝕊 ⟨this, p_layerPlacementInterfac
     "jR" ! 0 = jexc
     l_onDemandResources ↩ 0
     l_onDemandIndex ↩ (Jr_alen ⟨l_onDemandArray⟩)
-    jfirst_N71338 ↩ 1
-    jfirst_N71338 ↩ 0
+    jfirst_N71443 ↩ 1
+    jfirst_N71443 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_onDemandIndex ↩ (Ji ⟨l_onDemandIndex - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -172,7 +172,7 @@ OnDemandLoader__m_initLevel_4__pOOIS ← {𝕊 ⟨this, p_layerPlacementInterfac
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(≠´ ⟨l_onDemandResources, (OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES ⟨⟩)⟩) @
-            jfirst_N71338 ↩ 0
+            jfirst_N71443 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

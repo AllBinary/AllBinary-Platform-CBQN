@@ -68,7 +68,7 @@ HashtableUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (HashtableUtil__clinit ⟨⟩)
   (HashtableUtil__sget_instance ⟨⟩)
 }
-HashtableUtil__m_putAll_2__pOO ← {𝕊 ⟨this, p_fromHashtable, p_hashtable⟩:
+HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable ← {𝕊 ⟨this, p_fromHashtable, p_hashtable⟩:
   l_fromHashtable ← 0
   l_hashtable ← 0
   l_enumeration ← 0
@@ -84,17 +84,17 @@ HashtableUtil__m_putAll_2__pOO ← {𝕊 ⟨this, p_fromHashtable, p_hashtable�
     l_valueCanBeNull ↩ 0
     {𝕤
       {𝕤
-        (0 ≠ (Jm_hasMoreElements_1__hO ⟨(HashtableUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
-          l_keyCanBeNull ↩ (Jm_nextElement_1__hO ⟨(HashtableUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)
+        (0 ≠ (Jm_hasMoreElements_1__hO__xEnumeration ⟨(HashtableUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
+          l_keyCanBeNull ↩ (Jm_nextElement_1__hO__xEnumeration ⟨(HashtableUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_valueCanBeNull ↩ (Jm_get_1__hO ⟨l_hashtable, l_keyCanBeNull⟩)
+          l_valueCanBeNull ↩ (Jm_get_1__hO__xAny ⟨l_hashtable, l_keyCanBeNull⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           (l_valueCanBeNull = 0) ◶ ⟨{𝕤
-            (Jm_put_2__hOO ⟨l_hashtable, l_keyCanBeNull, l_valueCanBeNull⟩)
+            (Jm_put_2__hOO__xAny_Any ⟨l_hashtable, l_keyCanBeNull, l_valueCanBeNull⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -108,7 +108,7 @@ HashtableUtil__m_putAll_2__pOO ← {𝕊 ⟨this, p_fromHashtable, p_hashtable�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HashtableUtil__m_getKeysAsArray_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
+HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable ← {𝕊 ⟨this, p_hashtable⟩:
   l_hashtable ← 0
   l_objectArray ← 0
   l_index ← 0
@@ -123,8 +123,8 @@ HashtableUtil__m_getKeysAsArray_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
     "jR" ! 0 = jexc
     {𝕤
       {𝕤
-        (0 ≠ (Jm_hasMoreElements_1__hO ⟨(HashtableUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
-          (Jr_aset ⟨l_objectArray, (⊣´ ⟨l_index, l_index ↩ (Ji ⟨l_index + 1⟩)⟩), (Jm_nextElement_1__hO ⟨(HashtableUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)⟩)
+        (0 ≠ (Jm_hasMoreElements_1__hO__xEnumeration ⟨(HashtableUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
+          (Jr_aset ⟨l_objectArray, (⊣´ ⟨l_index, l_index ↩ (Ji ⟨l_index + 1⟩)⟩), (Jm_nextElement_1__hO__xEnumeration ⟨(HashtableUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -136,7 +136,7 @@ HashtableUtil__m_getKeysAsArray_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
     l_objectArray
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HashtableUtil__m_getKeysAsList_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
+HashtableUtil__m_getKeysAsList_1__pO__xABHashtable ← {𝕊 ⟨this, p_hashtable⟩:
   l_hashtable ← 0
   l_list ← 0
   l_enumeration ← 0
@@ -149,8 +149,8 @@ HashtableUtil__m_getKeysAsList_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
     "jR" ! 0 = jexc
     {𝕤
       {𝕤
-        (0 ≠ (Jm_hasMoreElements_1__hO ⟨(HashtableUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
-          (Jm_add_1__hU ⟨l_list, (Jm_nextElement_1__hO ⟨(HashtableUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)⟩)
+        (0 ≠ (Jm_hasMoreElements_1__hO__xEnumeration ⟨(HashtableUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
+          (Jm_add_1__hU ⟨l_list, (Jm_nextElement_1__hO__xEnumeration ⟨(HashtableUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

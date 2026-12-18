@@ -54,7 +54,7 @@ TextItemUserIdentifierVisitor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TextItemUserIdentifierVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+TextItemUserIdentifierVisitor__m_visit_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_value ← 0
   l_charValue ← 0

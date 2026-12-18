@@ -82,7 +82,7 @@ CountedLayersHudPaintable__new_5 ← {𝕊 ⟨p_partInterfaceArray, p_dropSize, 
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CountedLayersHudPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   l_XXString ← 0
@@ -106,7 +106,7 @@ CountedLayersHudPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphi
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CountedLayersHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+CountedLayersHudPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_lastWidth ← 0
   l_widthEdge ← 0
@@ -118,11 +118,11 @@ CountedLayersHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
   l_layerInterface ← 0
   l_charArray ← 0
   l_index ← 0
-  jfirst_N73070 ← 0
+  jfirst_N73085 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(CountedLayersHudPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(CountedLayersHudPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     l_lastWidth ↩ (Jm_getLastWidth_0 ⟨(CountedLayersHudPaintable__uget_displayInfoSingleton ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -135,11 +135,11 @@ CountedLayersHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     l_layerInterface ↩ 0
     l_charArray ↩ 0
     l_index ↩ (CountedLayersHudPaintable__uget_startIndex ⟨this⟩)
-    jfirst_N73070 ↩ 1
+    jfirst_N73085 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73070)) @
-    jfirst_N73070 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73085)) @
+    jfirst_N73085 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -161,7 +161,7 @@ CountedLayersHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_paint_1__hO ⟨l_layerInterface, l_graphics⟩)
+            (Jm_paint_1__hO__xGraphics ⟨l_layerInterface, l_graphics⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -169,7 +169,7 @@ CountedLayersHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_paint_1__hO ⟨l_countedLayerInterfaceFactory, l_graphics⟩)
+            (Jm_paint_1__hO__xGraphics ⟨l_countedLayerInterfaceFactory, l_graphics⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -177,7 +177,7 @@ CountedLayersHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_drawChars_6__hAIIIII ⟨l_graphics, l_charArray, 0, (Jr_alen ⟨l_charArray⟩), (Ji ⟨(-´ ⟨l_widthEdge, (Jm_getXOffset_0 ⟨l_countedLayerInterfaceFactory⟩)⟩)⟩), l_y, 0⟩)
+            (Jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ⟨l_graphics, l_charArray, 0, (Jr_alen ⟨l_charArray⟩), (Ji ⟨(-´ ⟨l_widthEdge, (Jm_getXOffset_0 ⟨l_countedLayerInterfaceFactory⟩)⟩)⟩), l_y, 0⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -185,8 +185,8 @@ CountedLayersHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
           }⍟((Jm_getTotal_0 ⟨l_countedLayerInterfaceFactory⟩) > 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73070)) @
-            jfirst_N73070 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73085)) @
+            jfirst_N73085 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -201,7 +201,7 @@ CountedLayersHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CountedLayersHudPaintable__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

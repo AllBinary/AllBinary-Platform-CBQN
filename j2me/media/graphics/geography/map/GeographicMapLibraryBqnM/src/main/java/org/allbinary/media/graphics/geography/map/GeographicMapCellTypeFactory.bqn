@@ -102,7 +102,7 @@ GeographicMapCellTypeFactory__m_getEmptyType_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellTypeFactory__m_isPath_1__pO ← {𝕊 ⟨this, p_cellType⟩:
+GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType ← {𝕊 ⟨this, p_cellType⟩:
   l_cellType ← 0
   jrval ← 0
   {𝕤

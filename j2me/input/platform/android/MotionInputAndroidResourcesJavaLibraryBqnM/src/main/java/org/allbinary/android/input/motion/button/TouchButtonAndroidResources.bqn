@@ -53,7 +53,7 @@ TouchButtonAndroidResources__m_init_0 ← {𝕊 ⟨this⟩:
   l_RESOURCE_STRING_ARRAY ← 0
   l_RESOURCE_ARRAY ← 0
   l_index ← 0
-  jfirst_N70302 ← 0
+  jfirst_N70449 ← 0
   jrval ← 0
   {𝕤
     l_resourceUtil ↩ (ResourceUtil__s_getInstance_0 ⟨⟩)
@@ -108,11 +108,11 @@ TouchButtonAndroidResources__m_init_0 ← {𝕊 ⟨this⟩:
       }⍟(0 ≠ (Jm_isOverScan_0 ⟨(Jm_getOperatingSystemInstance_0 ⟨(OperatingSystemFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
     }⟩ @
     l_index ↩ 0
-    jfirst_N70302 ↩ 1
+    jfirst_N70449 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70302)) @
-    jfirst_N70302 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70449)) @
+    jfirst_N70449 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_RESOURCE_ARRAY⟩)⟩))) ◶ ⟨0, {𝕤
@@ -122,8 +122,8 @@ TouchButtonAndroidResources__m_init_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70302)) @
-            jfirst_N70302 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70449)) @
+            jfirst_N70449 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

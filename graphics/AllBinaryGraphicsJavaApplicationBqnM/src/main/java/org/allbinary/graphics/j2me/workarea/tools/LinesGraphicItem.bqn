@@ -167,7 +167,7 @@ LinesGraphicItem__init_1 ← {𝕊 ⟨this, p_linesNode⟩:
   l_lineNodes ← 0
   l_numberOfLines ← 0
   l_index ← 0
-  jfirst_N77546 ← 0
+  jfirst_N78886 ← 0
   l_lineNode ← 0
   l_pointNodes ← 0
   l_pointOneNode ← 0
@@ -188,11 +188,11 @@ LinesGraphicItem__init_1 ← {𝕊 ⟨this, p_linesNode⟩:
     l_numberOfLines ↩ (Jm_size_0 ⟨l_lineNodes⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N77546 ↩ 1
+    jfirst_N78886 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77546)) @
-    jfirst_N77546 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N78886)) @
+    jfirst_N78886 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_numberOfLines))) ◶ ⟨0, {𝕤
@@ -204,7 +204,7 @@ LinesGraphicItem__init_1 ← {𝕊 ⟨this, p_linesNode⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_pointOneNode ↩ (Jm_searchNodeList_2__hSO ⟨(DomHelper__s_getInstance_0 ⟨⟩), (Jgetf_POINTONE ⟨(PointsDomUtil__s_getInstance_0 ⟨⟩)⟩), l_pointNodes⟩)
+          l_pointOneNode ↩ (Jm_searchNodeList_2__hSO__xString_BasicArrayList ⟨(DomHelper__s_getInstance_0 ⟨⟩), (Jgetf_POINTONE ⟨(PointsDomUtil__s_getInstance_0 ⟨⟩)⟩), l_pointNodes⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -213,7 +213,7 @@ LinesGraphicItem__init_1 ← {𝕊 ⟨this, p_linesNode⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            l_pointTwoNode ↩ (Jm_searchNodeList_2__hSO ⟨(DomHelper__s_getInstance_0 ⟨⟩), (Jgetf_POINTTWO ⟨(PointsDomUtil__s_getInstance_0 ⟨⟩)⟩), l_pointNodes⟩)
+            l_pointTwoNode ↩ (Jm_searchNodeList_2__hSO__xString_BasicArrayList ⟨(DomHelper__s_getInstance_0 ⟨⟩), (Jgetf_POINTTWO ⟨(PointsDomUtil__s_getInstance_0 ⟨⟩)⟩), l_pointNodes⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -224,8 +224,8 @@ LinesGraphicItem__init_1 ← {𝕊 ⟨this, p_linesNode⟩:
           }⍟(=´ ⟨l_index, (Ji ⟨(l_numberOfLines - 1)⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77546)) @
-            jfirst_N77546 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N78886)) @
+            jfirst_N78886 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -343,7 +343,7 @@ LinesGraphicItem__s_getStaticName_0 ← {𝕊 ⟨⟩:
   (LinesGraphicItem__clinit ⟨⟩)
   (LinesGraphicItem__sget_NAME ⟨⟩)
 }
-LinesGraphicItem__m_addPoint_1__pO ← {𝕊 ⟨this, p_pointNodes⟩:
+LinesGraphicItem__m_addPoint_1__pO__xNodeList ← {𝕊 ⟨this, p_pointNodes⟩:
   l_pointNodes ← 0
   l_list ← 0
   l_xNode ← 0
@@ -356,15 +356,15 @@ LinesGraphicItem__m_addPoint_1__pO ← {𝕊 ⟨this, p_pointNodes⟩:
   jrval ← 0
   {𝕤
     l_pointNodes ↩ p_pointNodes
-    l_list ↩ (Jm_getWithoutTextNodes_1__hO ⟨(DomHelper__s_getInstance_0 ⟨⟩), l_pointNodes⟩)
+    l_list ↩ (Jm_getWithoutTextNodes_1__hO__xNodeList ⟨(DomHelper__s_getInstance_0 ⟨⟩), l_pointNodes⟩)
     "jR" ! 0 = jexc
-    l_xNode ↩ (Jm_searchNodeList_2__hSO ⟨(DomHelper__s_getInstance_0 ⟨⟩), (Jgetf_X ⟨(PositionStrings__s_getInstance_0 ⟨⟩)⟩), l_list⟩)
+    l_xNode ↩ (Jm_searchNodeList_2__hSO__xString_BasicArrayList ⟨(DomHelper__s_getInstance_0 ⟨⟩), (Jgetf_X ⟨(PositionStrings__s_getInstance_0 ⟨⟩)⟩), l_list⟩)
     "jR" ! 0 = jexc
     l_xTextNode ↩ (Jm_getFirstChild_0 ⟨l_xNode⟩)
     "jR" ! 0 = jexc
     l_xInteger ↩ (Integer__new_1 ⟨(Jm_getNodeValue_0 ⟨l_xTextNode⟩)⟩)
     "jR" ! 0 = jexc
-    l_yNode ↩ (Jm_searchNodeList_2__hSO ⟨(DomHelper__s_getInstance_0 ⟨⟩), (Jgetf_Y ⟨(PositionStrings__s_getInstance_0 ⟨⟩)⟩), l_list⟩)
+    l_yNode ↩ (Jm_searchNodeList_2__hSO__xString_BasicArrayList ⟨(DomHelper__s_getInstance_0 ⟨⟩), (Jgetf_Y ⟨(PositionStrings__s_getInstance_0 ⟨⟩)⟩), l_list⟩)
     "jR" ! 0 = jexc
     l_yTextNode ↩ (Jm_getFirstChild_0 ⟨l_yNode⟩)
     "jR" ! 0 = jexc
@@ -372,23 +372,23 @@ LinesGraphicItem__m_addPoint_1__pO ← {𝕊 ⟨this, p_pointNodes⟩:
     "jR" ! 0 = jexc
     l_point ↩ (Jm_createXY_2__hII ⟨(PointFactory__s_getInstance_0 ⟨⟩), (Jm_intValue_0 ⟨l_xInteger⟩), (Jm_intValue_0 ⟨l_yInteger⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addPoint_1__hO ⟨this, l_point⟩)
+    (Jm_addPoint_1__hO__xGPoint ⟨this, l_point⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LinesGraphicItem__m_addPoint_1__pO ← {𝕊 ⟨this, p_point⟩:
+LinesGraphicItem__m_addPoint_1__pO__xGPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   jrval ← 0
   {𝕤
     l_point ↩ p_point
-    (Jm_add_1__hO ⟨(Jm_getPoints_0 ⟨(LinesGraphicItem__uget_points ⟨this⟩)⟩), l_point⟩)
+    (Jm_add_1__hO__xGPoint ⟨(Jm_getPoints_0 ⟨(LinesGraphicItem__uget_points ⟨this⟩)⟩), l_point⟩)
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(LinesGraphicItem__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_point⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_0607a4efa73341c5"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩), (DefaultMutableTreeNode__new_1 ⟨(Jm_toString_0 ⟨l_point⟩)⟩)⟩)
+    (Jm_add_1__hO__xDefaultMutableTreeNode ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩), (DefaultMutableTreeNode__new_1 ⟨(Jm_toString_0 ⟨l_point⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(LinesGraphicItem__uget_treeNode ⟨this⟩), (Jm_get_1__hI ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩), (Ji ⟨((Jm_size_0 ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩)⟩) - 1)⟩)⟩)⟩)
+    (Jm_add_1__hO__xDefaultMutableTreeNode ⟨(LinesGraphicItem__uget_treeNode ⟨this⟩), (Jm_get_1__hI ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩), (Ji ⟨((Jm_size_0 ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩)⟩) - 1)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -408,7 +408,7 @@ LinesGraphicItem__m_removePoint_0 ← {𝕊 ⟨this⟩:
       l_index ↩ (Ji ⟨((Jm_size_0 ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩)⟩) - 1)⟩)
       "jR" ! 0 = jexc
       {𝕤
-        (Jm_remove_1__hO ⟨(LinesGraphicItem__uget_treeNode ⟨this⟩), (Jm_get_1__hI ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩), l_index⟩)⟩)
+        (Jm_remove_1__hO__xDefaultMutableTreeNode ⟨(LinesGraphicItem__uget_treeNode ⟨this⟩), (Jm_get_1__hI ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩), l_index⟩)⟩)
         "jR" ! 0 = jexc
         (Jm_removeAt_1 ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩), l_index⟩)
         "jR" ! 0 = jexc
@@ -428,11 +428,11 @@ LinesGraphicItem__m_activate_0 ← {𝕊 ⟨this⟩:
   (LinesGraphicItem__uset_active ⟨this, 1⟩)
   0
 }
-LinesGraphicItem__m_duplicatePoints_1__pO ← {𝕊 ⟨this, p_list⟩:
+LinesGraphicItem__m_duplicatePoints_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N80879 ← 0
+  jfirst_N82219 ← 0
   l_point ← 0
   jrval ← 0
   {𝕤
@@ -440,11 +440,11 @@ LinesGraphicItem__m_duplicatePoints_1__pO ← {𝕊 ⟨this, p_list⟩:
     l_size ↩ (Jm_size_0 ⟨l_list⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N80879 ↩ 1
+    jfirst_N82219 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N80879)) @
-    jfirst_N80879 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N82219)) @
+    jfirst_N82219 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -457,19 +457,19 @@ LinesGraphicItem__m_duplicatePoints_1__pO ← {𝕊 ⟨this, p_list⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_add_1__hO ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩), (DefaultMutableTreeNode__new_1 ⟨(Jm_toString_0 ⟨l_point⟩)⟩)⟩)
+            (Jm_add_1__hO__xDefaultMutableTreeNode ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩), (DefaultMutableTreeNode__new_1 ⟨(Jm_toString_0 ⟨l_point⟩)⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_add_1__hO ⟨(LinesGraphicItem__uget_treeNode ⟨this⟩), (Jm_get_1__hI ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩), (Ji ⟨((Jm_size_0 ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩)⟩) - 1)⟩)⟩)⟩)
+            (Jm_add_1__hO__xDefaultMutableTreeNode ⟨(LinesGraphicItem__uget_treeNode ⟨this⟩), (Jm_get_1__hI ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩), (Ji ⟨((Jm_size_0 ⟨(LinesGraphicItem__uget_pointTreeNodeVector ⟨this⟩)⟩) - 1)⟩)⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(l_point ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N80879)) @
-            jfirst_N80879 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N82219)) @
+            jfirst_N82219 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -494,13 +494,13 @@ LinesGraphicItem__m_duplicate_0 ← {𝕊 ⟨this⟩:
 LinesGraphicItem__m_getAngle_0 ← {𝕊 ⟨this⟩:
   (Math__s_toDegrees_1 ⟨(LinesGraphicItem__uget_theta ⟨this⟩)⟩)
 }
-LinesGraphicItem__m_setFulcrumPoint_1__pO ← {𝕊 ⟨this, p_point⟩:
+LinesGraphicItem__m_setFulcrumPoint_1__pO__xGPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   l_point ↩ p_point
   (LinesGraphicItem__uset_fulcrumPoint ⟨this, l_point⟩)
   0
 }
-LinesGraphicItem__m_paint_5__pOOOII ← {𝕊 ⟨this, p_g, p_canvasAngle, p_dimension, p_x, p_y⟩:
+LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int ← {𝕊 ⟨this, p_g, p_canvasAngle, p_dimension, p_x, p_y⟩:
   l_g ← 0
   l_canvasAngle ← 0
   l_dimension ← 0
@@ -511,7 +511,7 @@ LinesGraphicItem__m_paint_5__pOOOII ← {𝕊 ⟨this, p_g, p_canvasAngle, p_dim
   l_size ← 0
   l_firstPoint ← 0
   l_index ← 0
-  jfirst_N82275 ← 0
+  jfirst_N83615 ← 0
   l_secondPoint ← 0
   l_e ← 0
   jrval ← 0
@@ -526,7 +526,7 @@ LinesGraphicItem__m_paint_5__pOOOII ← {𝕊 ⟨this, p_g, p_canvasAngle, p_dim
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_setStroke_1__hO ⟨l_graphics, (BasicStroke__new_1 ⟨l_x⟩)⟩)
+          (Jm_setStroke_1__hO__xBasicStroke ⟨l_graphics, (BasicStroke__new_1 ⟨l_x⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -558,11 +558,11 @@ LinesGraphicItem__m_paint_5__pOOOII ← {𝕊 ⟨this, p_g, p_canvasAngle, p_dim
             }⍟(jexc ≠ 0) @
           }⍟(l_size > 0) @
           l_index ↩ 1
-          jfirst_N82275 ↩ 1
+          jfirst_N83615 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N82275)) @
-          jfirst_N82275 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N83615)) @
+          jfirst_N83615 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -577,8 +577,8 @@ LinesGraphicItem__m_paint_5__pOOOII ← {𝕊 ⟨this, p_g, p_canvasAngle, p_dim
                 l_firstPoint ↩ l_secondPoint
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N82275)) @
-                  jfirst_N82275 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N83615)) @
+                  jfirst_N83615 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -603,7 +603,7 @@ LinesGraphicItem__m_paint_5__pOOOII ← {𝕊 ⟨this, p_g, p_canvasAngle, p_dim
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LinesGraphicItem__m_toDom_1__pO ← {𝕊 ⟨this, p_canvasDom⟩:
+LinesGraphicItem__m_toDom_1__pO__xCanvasDom ← {𝕊 ⟨this, p_canvasDom⟩:
   l_canvasDom ← 0
   l_canvasDom ↩ p_canvasDom
   (Jm_toDom_2__hOU ⟨(PointsDomUtil__s_getInstance_0 ⟨⟩), l_canvasDom, (Jm_getPoints_0 ⟨(LinesGraphicItem__uget_points ⟨this⟩)⟩)⟩)
@@ -614,7 +614,7 @@ LinesGraphicItem__m_isValid_0 ← {𝕊 ⟨this⟩:
 LinesGraphicItem__m_getPointsInterface_0 ← {𝕊 ⟨this⟩:
   (LinesGraphicItem__uget_points ⟨this⟩)
 }
-LinesGraphicItem__m_setPointsInterface_1__pO ← {𝕊 ⟨this, p_points⟩:
+LinesGraphicItem__m_setPointsInterface_1__pO__xPoints ← {𝕊 ⟨this, p_points⟩:
   l_points ← 0
   l_points ↩ p_points
   (LinesGraphicItem__uset_points ⟨this, l_points⟩)
@@ -623,13 +623,13 @@ LinesGraphicItem__m_setPointsInterface_1__pO ← {𝕊 ⟨this, p_points⟩:
 LinesGraphicItem__m_getColor_0 ← {𝕊 ⟨this⟩:
   (LinesGraphicItem__uget_color ⟨this⟩)
 }
-LinesGraphicItem__m_setColor_1__pO ← {𝕊 ⟨this, p_color⟩:
+LinesGraphicItem__m_setColor_1__pO__xColor ← {𝕊 ⟨this, p_color⟩:
   l_color ← 0
   l_color ↩ p_color
   (LinesGraphicItem__uset_color ⟨this, l_color⟩)
   0
 }
-LinesGraphicItem__m_mouseClicked_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_x, p_y⟩:
+LinesGraphicItem__m_mouseClicked_3__pOII__xMouseEvent_int_int ← {𝕊 ⟨this, p_mouseEvent, p_x, p_y⟩:
   l_mouseEvent ← 0
   l_x ← 0
   l_y ← 0
@@ -665,7 +665,7 @@ LinesGraphicItem__m_mouseClicked_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_x, p
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_addPoint_1__hO ⟨this, l_point⟩)
+            (Jm_addPoint_1__hO__xGPoint ⟨this, l_point⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -687,26 +687,17 @@ LinesGraphicItem__m_mouseClicked_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_x, p
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LinesGraphicItem__m_mouseEntered_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
+LinesGraphicItem__m_mouseEntered_1__pO__xMouseEvent ← {𝕊 ⟨this, p_mouseEvent⟩:
   l_mouseEvent ← 0
   l_mouseEvent ↩ p_mouseEvent
   0
 }
-LinesGraphicItem__m_mouseExited_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
+LinesGraphicItem__m_mouseExited_1__pO__xMouseEvent ← {𝕊 ⟨this, p_mouseEvent⟩:
   l_mouseEvent ← 0
   l_mouseEvent ↩ p_mouseEvent
   0
 }
-LinesGraphicItem__m_mousePressed_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
-  l_mouseEvent ← 0
-  l_xPixelsPerCell ← 0
-  l_yPixelsPerCell ← 0
-  l_mouseEvent ↩ p_mouseEvent
-  l_xPixelsPerCell ↩ p_xPixelsPerCell
-  l_yPixelsPerCell ↩ p_yPixelsPerCell
-  0
-}
-LinesGraphicItem__m_mouseReleased_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
+LinesGraphicItem__m_mousePressed_3__pOII__xMouseEvent_int_int ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
   l_mouseEvent ← 0
   l_xPixelsPerCell ← 0
   l_yPixelsPerCell ← 0
@@ -715,7 +706,7 @@ LinesGraphicItem__m_mouseReleased_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_xPi
   l_yPixelsPerCell ↩ p_yPixelsPerCell
   0
 }
-LinesGraphicItem__m_mouseDragged_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
+LinesGraphicItem__m_mouseReleased_3__pOII__xMouseEvent_int_int ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
   l_mouseEvent ← 0
   l_xPixelsPerCell ← 0
   l_yPixelsPerCell ← 0
@@ -724,7 +715,16 @@ LinesGraphicItem__m_mouseDragged_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_xPix
   l_yPixelsPerCell ↩ p_yPixelsPerCell
   0
 }
-LinesGraphicItem__m_mouseMoved_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_x, p_y⟩:
+LinesGraphicItem__m_mouseDragged_3__pOII__xMouseEvent_int_int ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
+  l_mouseEvent ← 0
+  l_xPixelsPerCell ← 0
+  l_yPixelsPerCell ← 0
+  l_mouseEvent ↩ p_mouseEvent
+  l_xPixelsPerCell ↩ p_xPixelsPerCell
+  l_yPixelsPerCell ↩ p_yPixelsPerCell
+  0
+}
+LinesGraphicItem__m_mouseMoved_3__pOII__xMouseEvent_int_int ← {𝕊 ⟨this, p_mouseEvent, p_x, p_y⟩:
   l_mouseEvent ← 0
   l_x ← 0
   l_y ← 0
@@ -761,7 +761,7 @@ LinesGraphicItem__m_mouseMoved_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_x, p_y
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LinesGraphicItem__m_keyPressed_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
+LinesGraphicItem__m_keyPressed_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_keyEvent⟩:
   l_keyEvent ← 0
   l_keyCode ← 0
   l_e ← 0
@@ -826,12 +826,12 @@ LinesGraphicItem__m_keyPressed_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LinesGraphicItem__m_keyReleased_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
+LinesGraphicItem__m_keyReleased_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_keyEvent⟩:
   l_keyEvent ← 0
   l_keyEvent ↩ p_keyEvent
   0
 }
-LinesGraphicItem__m_keyTyped_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
+LinesGraphicItem__m_keyTyped_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_keyEvent⟩:
   l_keyEvent ← 0
   l_keyEvent ↩ p_keyEvent
   0

@@ -85,12 +85,12 @@ BasicGameDemoPaintable__m_setState_1__pI ← {𝕊 ⟨this, p_state⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGameDemoPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+BasicGameDemoPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(Jm_getCurrentStatePaintable_0 ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(Jm_getCurrentStatePaintable_0 ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -98,7 +98,7 @@ BasicGameDemoPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
 BasicGameDemoPaintable__m_getHelpPaintableInterface_0 ← {𝕊 ⟨this⟩:
   (BasicGameDemoPaintable__uget_helpPaintableInterface ⟨this⟩)
 }
-BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO ← {𝕊 ⟨this, p_currentStatePaintable⟩:
+BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable ← {𝕊 ⟨this, p_currentStatePaintable⟩:
   l_currentStatePaintable ← 0
   l_currentStatePaintable ↩ p_currentStatePaintable
   (BasicGameDemoPaintable__uset_currentStatePaintable ⟨this, l_currentStatePaintable⟩)

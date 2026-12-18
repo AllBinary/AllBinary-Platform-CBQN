@@ -81,9 +81,9 @@ FileStreamFactory__m_getFileInputStreamInstance_2__pSS ← {𝕊 ⟨this, p_path
     l_fileName ↩ p_fileName
     l_FILEABPATH ↩ (AbPath__new_2 ⟨l_path, l_fileName⟩)
     "jR" ! 0 = jexc
-    l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO ⟨l_FILEABPATH⟩)
+    l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨l_FILEABPATH⟩)
     "jR" ! 0 = jexc
-    (AbFileInputStream__s_createFromAbFile_1__hO ⟨l_file⟩)
+    (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_file⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 FileStreamFactory__m_getFileOutputStreamInstance_2__pSS ← {𝕊 ⟨this, p_path, p_fileName⟩:
@@ -97,7 +97,7 @@ FileStreamFactory__m_getFileOutputStreamInstance_2__pSS ← {𝕊 ⟨this, p_pat
     l_fileName ↩ p_fileName
     l_FILEABPATH ↩ (AbPath__new_2 ⟨l_path, l_fileName⟩)
     "jR" ! 0 = jexc
-    l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO ⟨l_FILEABPATH⟩)
+    l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨l_FILEABPATH⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_delete_0 ⟨l_file⟩)
@@ -105,7 +105,7 @@ FileStreamFactory__m_getFileOutputStreamInstance_2__pSS ← {𝕊 ⟨this, p_pat
       (Jm_createNewFile_0 ⟨l_file⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_exists_0 ⟨l_file⟩)) @
-    (AbFileOutputStream__s_createFromAbFile_1__hO ⟨l_file⟩)
+    (AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_file⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 FileStreamFactory__m_delete_2__pSS ← {𝕊 ⟨this, p_path, p_fileName⟩:
@@ -119,7 +119,7 @@ FileStreamFactory__m_delete_2__pSS ← {𝕊 ⟨this, p_path, p_fileName⟩:
     l_fileName ↩ p_fileName
     l_FILEABPATH ↩ (AbPath__new_2 ⟨l_path, l_fileName⟩)
     "jR" ! 0 = jexc
-    l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO ⟨l_FILEABPATH⟩)
+    l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨l_FILEABPATH⟩)
     "jR" ! 0 = jexc
     (Jm_delete_0 ⟨l_file⟩)
     "jR" ! 0 = jexc

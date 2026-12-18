@@ -48,7 +48,7 @@ IntArrayUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-IntArrayUtil__s_toString_1__pA ← {𝕊 ⟨p_array⟩:
+IntArrayUtil__s_toString_1__pA__xintA ← {𝕊 ⟨p_array⟩:
   l_array ← 0
   l_stringBuffer ← 0
   l_index ← 0
@@ -90,7 +90,7 @@ IntArrayUtil__s_toString_1__pA ← {𝕊 ⟨p_array⟩:
     (Jm_toString_0 ⟨l_stringBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-IntArrayUtil__s_toString_1__pA ← {𝕊 ⟨p_array⟩:
+IntArrayUtil__s_toString_1__pA__xintAA ← {𝕊 ⟨p_array⟩:
   l_array ← 0
   l_stringBuffer ← 0
   l_index ← 0
@@ -168,7 +168,7 @@ IntArrayUtil__s_toString_1__pA ← {𝕊 ⟨p_array⟩:
     (Jm_toString_0 ⟨l_stringBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-IntArrayUtil__s_toString_1__pA ← {𝕊 ⟨p_array⟩:
+IntArrayUtil__s_toString_1__pA__xintAAA ← {𝕊 ⟨p_array⟩:
   l_array ← 0
   l_stringBuffer ← 0
   l_index ← 0

@@ -88,7 +88,7 @@ HighScoreNamePersistanceSingleton__m_clear_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_gameInfo⟩:
+HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo ← {𝕊 ⟨this, p_abeClientInformation, p_gameInfo⟩:
   l_abeClientInformation ← 0
   l_gameInfo ← 0
   l_size ← 0
@@ -114,7 +114,7 @@ HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO ← {𝕊 ⟨this, p_abeCl
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_delete_3__hOOI ⟨this, l_abeClientInformation, l_gameInfo, (Jm_intValue_0 ⟨l_integer⟩)⟩)
+          (Jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int ⟨this, l_abeClientInformation, l_gameInfo, (Jm_intValue_0 ⟨l_integer⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -132,12 +132,12 @@ HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO ← {𝕊 ⟨this, p_abeCl
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoreNamePersistanceSingleton__m_getRecordId_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   l_abeClientInformation ↩ p_abeClientInformation
-  (Jm_getRecordId_2__hOS ⟨(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil ⟨this⟩), l_abeClientInformation, (HighScoreNamePersistanceSingleton__uget_RECORD_ID ⟨this⟩)⟩)
+  (Jm_getRecordId_2__hOS__xAbeClientInformationInterface_String ⟨(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil ⟨this⟩), l_abeClientInformation, (HighScoreNamePersistanceSingleton__uget_RECORD_ID ⟨this⟩)⟩)
 }
-HighScoreNamePersistanceSingleton__m_delete_3__pOOI ← {𝕊 ⟨this, p_abeClientInformation, p_gameInfo, p_deleteId⟩:
+HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int ← {𝕊 ⟨this, p_abeClientInformation, p_gameInfo, p_deleteId⟩:
   l_abeClientInformation ← 0
   l_gameInfo ← 0
   l_deleteId ← 0
@@ -154,7 +154,7 @@ HighScoreNamePersistanceSingleton__m_delete_3__pOOI ← {𝕊 ⟨this, p_abeClie
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_recordStore ↩ (RecordStore__s_openRecordStore_2__hOZ ⟨(Jm_getRecordId_1__hO ⟨this, l_abeClientInformation⟩), 1⟩)
+          l_recordStore ↩ (RecordStore__s_openRecordStore_2__hOZ ⟨(Jm_getRecordId_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩), 1⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -192,7 +192,7 @@ HighScoreNamePersistanceSingleton__m_delete_3__pOOI ← {𝕊 ⟨this, p_abeClie
 HighScoreNamePersistanceSingleton__m_getIds_0 ← {𝕊 ⟨this⟩:
   (HighScoreNamePersistanceSingleton__uget_nameBasicArrayList ⟨this⟩)
 }
-HighScoreNamePersistanceSingleton__m_load_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_gameInfo⟩:
+HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo ← {𝕊 ⟨this, p_abeClientInformation, p_gameInfo⟩:
   l_abeClientInformation ← 0
   l_gameInfo ← 0
   l_recordStore ← 0
@@ -215,7 +215,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO ← {𝕊 ⟨this, p_abeClientI
         1 ◶ ⟨0, {𝕤
           {𝕤
             l_LOADING_ID ↩ (Jr_str ⟨(Jr_lit ⟨"jls_4d41178d8c7b5adc"⟩)⟩)
-            l_recordStore ↩ (RecordStore__s_openRecordStore_2__hOZ ⟨(Jm_getRecordId_1__hO ⟨this, l_abeClientInformation⟩), 1⟩)
+            l_recordStore ↩ (RecordStore__s_openRecordStore_2__hOZ ⟨(Jm_getRecordId_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩), 1⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -241,7 +241,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO ← {𝕊 ⟨this, p_abeClientI
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  l_recordAsBytes ↩ (Jm_getRecord_2__hOI ⟨(HighScoreNamePersistanceSingleton__uget_tsUtil ⟨this⟩), l_recordStore, l_id⟩)
+                  l_recordAsBytes ↩ (Jm_getRecord_2__hOI__xRecordStore_int ⟨(HighScoreNamePersistanceSingleton__uget_tsUtil ⟨this⟩), l_recordStore, l_id⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -287,7 +287,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO ← {𝕊 ⟨this, p_abeClientI
     {𝕤
       l_e ↩ jexc
       jexc ↩ 0
-      (Jm_save_3__hOOS ⟨this, l_abeClientInformation, l_gameInfo, (HighScoreNamePersistanceSingleton__uget_name ⟨this⟩)⟩)
+      (Jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String ⟨this, l_abeClientInformation, l_gameInfo, (HighScoreNamePersistanceSingleton__uget_name ⟨this⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_putF_3__hSOS ⟨(HighScoreNamePersistanceSingleton__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_EXCEPTION_LABEL ⟨(HighScoreNamePersistanceSingleton__uget_commonStrings ⟨this⟩)⟩)⟩), (Jm_getStackTrace_1__hU ⟨(ExceptionUtil__s_getInstance_0 ⟨⟩), l_e⟩)⟩)⟩), this, (Jgetf_LOAD ⟨(HighScoreNamePersistanceSingleton__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
@@ -326,7 +326,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO ← {𝕊 ⟨this, p_abeClientI
     (HighScoreNamePersistanceSingleton__uget_name ⟨this⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoreNamePersistanceSingleton__m_save_3__pOOS ← {𝕊 ⟨this, p_abeClientInformation, p_gameInfo, p_name⟩:
+HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String ← {𝕊 ⟨this, p_abeClientInformation, p_gameInfo, p_name⟩:
   l_abeClientInformation ← 0
   l_gameInfo ← 0
   l_name ← 0
@@ -346,7 +346,7 @@ HighScoreNamePersistanceSingleton__m_save_3__pOOS ← {𝕊 ⟨this, p_abeClient
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_recordStore ↩ (RecordStore__s_openRecordStore_2__hOZ ⟨(Jm_getRecordId_1__hO ⟨this, l_abeClientInformation⟩), 1⟩)
+          l_recordStore ↩ (RecordStore__s_openRecordStore_2__hOZ ⟨(Jm_getRecordId_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩), 1⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -366,7 +366,7 @@ HighScoreNamePersistanceSingleton__m_save_3__pOOS ← {𝕊 ⟨this, p_abeClient
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addRecord_3__hAII ⟨l_recordStore, l_savedGameBytes, 0, (Jr_alen ⟨l_savedGameBytes⟩)⟩)
+          (Jm_addRecord_3__hAII__xbyteA_int_int ⟨l_recordStore, l_savedGameBytes, 0, (Jr_alen ⟨l_savedGameBytes⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

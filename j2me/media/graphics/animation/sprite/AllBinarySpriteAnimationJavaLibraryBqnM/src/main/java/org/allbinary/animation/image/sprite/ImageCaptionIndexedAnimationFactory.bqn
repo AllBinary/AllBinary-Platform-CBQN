@@ -122,7 +122,7 @@ ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨this, p_in
     (CaptionIndexedAnimation__new_9 ⟨l_animationInterface, l_movieIndexedAnimationInterface, l_player, (ImageCaptionIndexedAnimationFactory__uget_captionDx ⟨this⟩), (ImageCaptionIndexedAnimationFactory__uget_captionDy ⟨this⟩), (ImageCaptionIndexedAnimationFactory__uget_dx ⟨this⟩), (ImageCaptionIndexedAnimationFactory__uget_dy ⟨this⟩), (ImageCaptionIndexedAnimationFactory__uget_time ⟨this⟩), (Jm_getOrCreateInstance_0 ⟨(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory ⟨this⟩)⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   (ImageCaptionIndexedAnimationFactory__uset_scaleProperties ⟨this, l_scaleProperties⟩)

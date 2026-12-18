@@ -55,7 +55,7 @@ JTreeInterfaceFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (JTreeInterfaceFactory__clinit ⟨⟩)
   (JTreeInterfaceFactory__sget_instance ⟨⟩)
 }
-JTreeInterfaceFactory__m_set_1__pO ← {𝕊 ⟨this, p_jTreeInterface⟩:
+JTreeInterfaceFactory__m_set_1__pO__xJTreeInterface ← {𝕊 ⟨this, p_jTreeInterface⟩:
   l_jTreeInterface ← 0
   l_jTreeInterface ↩ p_jTreeInterface
   (JTreeInterfaceFactory__uset_jTreeInterface ⟨this, l_jTreeInterface⟩)

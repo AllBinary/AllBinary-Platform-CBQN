@@ -121,7 +121,7 @@ OpenGLCapabilities__m_isInitialized_0 ← {𝕊 ⟨this⟩:
 OpenGLCapabilities__m_requireInitialization_0 ← {𝕊 ⟨this⟩:
   0
 }
-OpenGLCapabilities__m_initCapabilities_1__pO ← {𝕊 ⟨this, p_gl⟩:
+OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_METHOD_NAME ← 0
   l_features ← 0
@@ -301,7 +301,7 @@ OpenGLCapabilities__m_initCapabilities_1__pO ← {𝕊 ⟨this, p_gl⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_setImageFactory_1__hO ⟨l_openGLImageSpecificFactory, (OpenGLESGL10ImageFactory__new_0 ⟨⟩)⟩)
+            (Jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory ⟨l_openGLImageSpecificFactory, (OpenGLESGL10ImageFactory__new_0 ⟨⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -323,12 +323,12 @@ OpenGLCapabilities__m_initCapabilities_1__pO ← {𝕊 ⟨this, p_gl⟩:
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_setImageFactory_1__hO ⟨l_openGLImageSpecificFactory, (OpenGLESGL10ImageFactory__new_0 ⟨⟩)⟩)
+              (Jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory ⟨l_openGLImageSpecificFactory, (OpenGLESGL10ImageFactory__new_0 ⟨⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }, {𝕤
-              (Jm_setImageFactory_1__hO ⟨l_openGLImageSpecificFactory, (OpenGLESGL11VBOImageFactory__new_0 ⟨⟩)⟩)
+              (Jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory ⟨l_openGLImageSpecificFactory, (OpenGLESGL11VBOImageFactory__new_0 ⟨⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -338,7 +338,7 @@ OpenGLCapabilities__m_initCapabilities_1__pO ← {𝕊 ⟨this, p_gl⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_glGetIntegerv_3__hIAI ⟨l_gl, (GL10__sget_GL_MAX_TEXTURE_SIZE ⟨⟩), l_maxTextureSizeArray, 0⟩)
+          (Jm_glGetIntegerv_3__hIAI__xint_intA_int ⟨l_gl, (GL10__sget_GL_MAX_TEXTURE_SIZE ⟨⟩), l_maxTextureSizeArray, 0⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -365,7 +365,7 @@ OpenGLCapabilities__m_initCapabilities_1__pO ← {𝕊 ⟨this, p_gl⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLCapabilities__m_isExtension_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
+OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature ← {𝕊 ⟨this, p_gameFeature⟩:
   l_gameFeature ← 0
   l_index ← 0
   jrval ← 0
@@ -468,7 +468,7 @@ OpenGLCapabilities__m_toString_0 ← {𝕊 ⟨this⟩:
   l_list ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N79144 ← 0
+  jfirst_N80327 ← 0
   l_e ← 0
   l_commonStrings ← 0
   jrval ← 0
@@ -519,7 +519,7 @@ OpenGLCapabilities__m_toString_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_list ↩ (Jm_getTokensFromString_2__hSO ⟨l_tokenizer, (OpenGLCapabilities__uget_glExtensions ⟨this⟩), (BasicArrayListD__new_0 ⟨⟩)⟩)
+          l_list ↩ (Jm_getTokensFromString_2__hSO__xString_BasicArrayListD ⟨l_tokenizer, (OpenGLCapabilities__uget_glExtensions ⟨this⟩), (BasicArrayListD__new_0 ⟨⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -528,11 +528,11 @@ OpenGLCapabilities__m_toString_0 ← {𝕊 ⟨this⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N79144 ↩ 1
+          jfirst_N80327 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N79144)) @
-          jfirst_N79144 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N80327)) @
+          jfirst_N80327 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -546,8 +546,8 @@ OpenGLCapabilities__m_toString_0 ← {𝕊 ⟨this⟩:
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N79144)) @
-                  jfirst_N79144 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N80327)) @
+                  jfirst_N80327 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1

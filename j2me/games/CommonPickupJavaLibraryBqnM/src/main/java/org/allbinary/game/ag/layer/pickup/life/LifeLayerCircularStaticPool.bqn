@@ -38,7 +38,7 @@ LifeLayerCircularStaticPool__init_2 ← {𝕊 ⟨this, p_allbinaryLayerFactoryIn
     (AllBinaryLayerCircularPool__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (LifeLayerCircularStaticPool__initFields ⟨this⟩)
-    (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI ⟨this, l_allbinaryLayerFactoryInterface, l_total⟩)
+    (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int ⟨this, l_allbinaryLayerFactoryInterface, l_total⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -54,7 +54,7 @@ LifeLayerCircularStaticPool__new_2 ← {𝕊 ⟨p_allbinaryLayerFactoryInterface
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LifeLayerCircularStaticPool__m_visit_1__pO ← {𝕊 ⟨this, p_sourceLayerInterface⟩:
+LifeLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_sourceLayerInterface⟩:
   l_sourceLayerInterface ← 0
   l_lifeLayer ← 0
   l_lifeInterfaceCompositeInterface ← 0
@@ -67,7 +67,7 @@ LifeLayerCircularStaticPool__m_visit_1__pO ← {𝕊 ⟨this, p_sourceLayerInter
     l_lifeInterfaceCompositeInterface ↩ l_sourceLayerInterface
     l_lifeInterface ↩ (Jm_getLifeInterface_0 ⟨l_lifeInterfaceCompositeInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_visit_1__hO ⟨l_lifeLayer, l_lifeInterface⟩)
+    (Jm_visit_1__hO__xLife ⟨l_lifeLayer, l_lifeInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

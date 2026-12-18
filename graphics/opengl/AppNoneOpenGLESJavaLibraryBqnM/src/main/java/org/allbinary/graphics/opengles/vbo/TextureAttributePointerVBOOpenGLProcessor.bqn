@@ -63,7 +63,7 @@ TextureAttributePointerVBOOpenGLProcessor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TextureAttributePointerVBOOpenGLProcessor__m_process_2__pOO ← {𝕊 ⟨this, p_gl, p_anyType⟩:
+TextureAttributePointerVBOOpenGLProcessor__m_process_2__pOO__xGL10_Any ← {𝕊 ⟨this, p_gl, p_anyType⟩:
   l_gl ← 0
   l_anyType ← 0
   jrval ← 0

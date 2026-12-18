@@ -55,7 +55,7 @@ TransactionResult__init_1 ← {𝕊 ⟨this, p_result⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_tokens ↩ (Jm_getTokensFromString_2__hSO ⟨l_tokenizer, l_result, (BasicArrayListD__new_0 ⟨⟩)⟩)
+          l_tokens ↩ (Jm_getTokensFromString_2__hSO__xString_BasicArrayListD ⟨l_tokenizer, l_result, (BasicArrayListD__new_0 ⟨⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -63,11 +63,11 @@ TransactionResult__init_1 ← {𝕊 ⟨this, p_result⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_hashtable ↩ (Jm_getTokens_1__hO ⟨l_tokenizer2, l_tokens⟩)
+          l_hashtable ↩ (Jm_getTokens_1__hO__xBasicArrayList ⟨l_tokenizer2, l_tokens⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_putAll_1__hO ⟨(TransactionResult__uget_keyValuePairs ⟨this⟩), l_hashtable⟩)
+          (Jm_putAll_1__hO__xABHashtable ⟨(TransactionResult__uget_keyValuePairs ⟨this⟩), l_hashtable⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -191,7 +191,7 @@ TransactionResult__m_getValues_0 ← {𝕊 ⟨this⟩:
   l_valueVector ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N71551 ← 0
+  jfirst_N72777 ← 0
   l_key ← 0
   l_stringUtil ← 0
   jrval ← 0
@@ -203,11 +203,11 @@ TransactionResult__m_getValues_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨l_keyVector⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
-    jfirst_N71551 ↩ 1
+    jfirst_N72777 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71551)) @
-    jfirst_N71551 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72777)) @
+    jfirst_N72777 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -232,8 +232,8 @@ TransactionResult__m_getValues_0 ← {𝕊 ⟨this⟩:
           }⟩ @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71551)) @
-            jfirst_N71551 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72777)) @
+            jfirst_N72777 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

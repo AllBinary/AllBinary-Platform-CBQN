@@ -71,13 +71,13 @@ GameConfiguration__init_4 ← {𝕊 ⟨this, p_name, p_defaultValue, p_minValue,
     (GameConfiguration__initFields ⟨this⟩)
     (Jm_setName_1__hS ⟨this, l_name⟩)
     "jR" ! 0 = jexc
-    (Jm_setDefaultValue_1__hO ⟨this, l_defaultValue⟩)
+    (Jm_setDefaultValue_1__hO__xInteger ⟨this, l_defaultValue⟩)
     "jR" ! 0 = jexc
     (GameConfiguration__uset_value ⟨this, (Jm_getDefaultValue_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMinValue_1__hO ⟨this, l_minValue⟩)
+    (Jm_setMinValue_1__hO__xInteger ⟨this, l_minValue⟩)
     "jR" ! 0 = jexc
-    (Jm_setMaxValue_1__hO ⟨this, l_maxValue⟩)
+    (Jm_setMaxValue_1__hO__xInteger ⟨this, l_maxValue⟩)
     "jR" ! 0 = jexc
     (Jm_put_2__hSO ⟨(Jm_getHashtable_0 ⟨(GameConfigurationSingleton__s_getInstance_0 ⟨⟩)⟩), (Jm_getName_0 ⟨this⟩), this⟩)
     "jR" ! 0 = jexc
@@ -95,7 +95,7 @@ GameConfiguration__new_4 ← {𝕊 ⟨p_name, p_defaultValue, p_minValue, p_maxV
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameConfiguration__m_setValue_1__pO ← {𝕊 ⟨this, p_value⟩:
+GameConfiguration__m_setValue_1__pO__xInteger ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_oldValue ← 0
   jrval ← 0
@@ -104,7 +104,7 @@ GameConfiguration__m_setValue_1__pO ← {𝕊 ⟨this, p_value⟩:
     {𝕤
       l_oldValue ↩ (GameConfiguration__uget_value ⟨this⟩)
       (GameConfiguration__uset_value ⟨this, l_value⟩)
-      (Jm_fireEvent_1__hO ⟨(GameFeatureEventHandler__s_getInstance_0 ⟨⟩), (GameFeatureEvent__new_2 ⟨this, (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (GameConfiguration__uget_name ⟨this⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_c76950d2e53b2665"⟩)⟩)⟩), (Jm_intValue_0 ⟨l_oldValue⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f26fca850d38662b"⟩)⟩)⟩), (Jm_intValue_0 ⟨(GameConfiguration__uget_value ⟨this⟩)⟩)⟩)⟩)⟩)⟩)
+      (Jm_fireEvent_1__hO__xGameFeatureEvent ⟨(GameFeatureEventHandler__s_getInstance_0 ⟨⟩), (GameFeatureEvent__new_2 ⟨this, (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (GameConfiguration__uget_name ⟨this⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_c76950d2e53b2665"⟩)⟩)⟩), (Jm_intValue_0 ⟨l_oldValue⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f26fca850d38662b"⟩)⟩)⟩), (Jm_intValue_0 ⟨(GameConfiguration__uget_value ⟨this⟩)⟩)⟩)⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(≠´ ⟨(GameConfiguration__uget_value ⟨this⟩), l_value⟩) @
     0
@@ -113,7 +113,7 @@ GameConfiguration__m_setValue_1__pO ← {𝕊 ⟨this, p_value⟩:
 GameConfiguration__m_getValue_0 ← {𝕊 ⟨this⟩:
   (GameConfiguration__uget_value ⟨this⟩)
 }
-GameConfiguration__m_setMaxValue_1__pO ← {𝕊 ⟨this, p_maxValue⟩:
+GameConfiguration__m_setMaxValue_1__pO__xInteger ← {𝕊 ⟨this, p_maxValue⟩:
   l_maxValue ← 0
   l_maxValue ↩ p_maxValue
   (GameConfiguration__uset_maxValue ⟨this, l_maxValue⟩)
@@ -122,7 +122,7 @@ GameConfiguration__m_setMaxValue_1__pO ← {𝕊 ⟨this, p_maxValue⟩:
 GameConfiguration__m_getMaxValue_0 ← {𝕊 ⟨this⟩:
   (GameConfiguration__uget_maxValue ⟨this⟩)
 }
-GameConfiguration__m_setMinValue_1__pO ← {𝕊 ⟨this, p_minValue⟩:
+GameConfiguration__m_setMinValue_1__pO__xInteger ← {𝕊 ⟨this, p_minValue⟩:
   l_minValue ← 0
   l_minValue ↩ p_minValue
   (GameConfiguration__uset_minValue ⟨this, l_minValue⟩)
@@ -140,7 +140,7 @@ GameConfiguration__m_setName_1__pS ← {𝕊 ⟨this, p_name⟩:
 GameConfiguration__m_getName_0 ← {𝕊 ⟨this⟩:
   (GameConfiguration__uget_name ⟨this⟩)
 }
-GameConfiguration__m_setDefaultValue_1__pO ← {𝕊 ⟨this, p_defaultValue⟩:
+GameConfiguration__m_setDefaultValue_1__pO__xInteger ← {𝕊 ⟨this, p_defaultValue⟩:
   l_defaultValue ← 0
   l_defaultValue ↩ p_defaultValue
   (GameConfiguration__uset_defaultValue ⟨this, l_defaultValue⟩)
@@ -190,7 +190,7 @@ GameConfiguration__m_toString_0 ← {𝕊 ⟨this⟩:
     (Jm_toString_0 ⟨l_stringBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameConfiguration__m_setModifiable_1__pO ← {𝕊 ⟨this, p_modifiable⟩:
+GameConfiguration__m_setModifiable_1__pO__xBoolean ← {𝕊 ⟨this, p_modifiable⟩:
   l_modifiable ← 0
   l_modifiable ↩ p_modifiable
   (GameConfiguration__uset_modifiable ⟨this, l_modifiable⟩)

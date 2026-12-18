@@ -47,12 +47,12 @@ ActivityFractureUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ActivityFractureUtil__m_process_1__pO ← {𝕊 ⟨this, p_activity⟩:
+ActivityFractureUtil__m_process_1__pO__xActivity ← {𝕊 ⟨this, p_activity⟩:
   l_activity ← 0
   l_activity ↩ p_activity
   0
 }
-ActivityFractureUtil__m_setFullScreen_1__pO ← {𝕊 ⟨this, p_activity⟩:
+ActivityFractureUtil__m_setFullScreen_1__pO__xActivity ← {𝕊 ⟨this, p_activity⟩:
   l_activity ← 0
   l_activity ↩ p_activity
   0

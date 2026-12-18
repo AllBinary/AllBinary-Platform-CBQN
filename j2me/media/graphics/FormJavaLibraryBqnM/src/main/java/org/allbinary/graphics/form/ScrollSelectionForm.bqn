@@ -126,7 +126,7 @@ ScrollSelectionForm__s_createForm_6__pSAOIOO ← {𝕊 ⟨p_title, p_items, p_fo
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_putF_3__hSOS ⟨l_logUtil, (Jgetf_EXCEPTION ⟨l_commonStrings⟩), l_logUtil, (Jgetf_EXCEPTION ⟨l_commonStrings⟩)⟩)
+            (Jm_putF_3__hSOS__xString_LogUtil_String ⟨l_logUtil, (Jgetf_EXCEPTION ⟨l_commonStrings⟩), l_logUtil, (Jgetf_EXCEPTION ⟨l_commonStrings⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -219,7 +219,7 @@ ScrollSelectionForm__new_7 ← {𝕊 ⟨p_title, p_items, p_formPaintableFactory
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ScrollSelectionForm__m_init_2__pOO ← {𝕊 ⟨this, p_rectangle, p_formType⟩:
+ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType ← {𝕊 ⟨this, p_rectangle, p_formType⟩:
   l_rectangle ← 0
   l_formType ← 0
   l_formTypeFactory ← 0
@@ -227,7 +227,7 @@ ScrollSelectionForm__m_init_2__pOO ← {𝕊 ⟨this, p_rectangle, p_formType⟩
   {𝕤
     l_rectangle ↩ p_rectangle
     l_formType ↩ p_formType
-    (PaintableForm__m_init_2__hOO ⟨this, l_rectangle, l_formType⟩)
+    (PaintableForm__m_init_2__hOO__xRectangle_FormType ⟨this, l_rectangle, l_formType⟩)
     "jR" ! 0 = jexc
     l_formTypeFactory ↩ (FormTypeFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -260,7 +260,7 @@ ScrollSelectionForm__m_init_2__pOO ← {𝕊 ⟨this, p_rectangle, p_formType⟩
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_x, p_y⟩:
+ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_x, p_y⟩:
   l_graphics ← 0
   l_index ← 0
   l_item ← 0
@@ -279,7 +279,7 @@ ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII ← {𝕊 ⟨this, p_graphi
     (Ji ⟨(+´ ⟨(Ji ⟨(l_x + l_width)⟩), (ScrollSelectionForm__uget_border ⟨this⟩)⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ScrollSelectionForm__m_paintItemVertical_5__pOIOII ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_x, p_y⟩:
+ScrollSelectionForm__m_paintItemVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_x, p_y⟩:
   l_graphics ← 0
   l_index ← 0
   l_item ← 0
@@ -298,7 +298,7 @@ ScrollSelectionForm__m_paintItemVertical_5__pOIOII ← {𝕊 ⟨this, p_graphics
     (Ji ⟨(+´ ⟨(Ji ⟨(l_y + l_height)⟩), (ScrollSelectionForm__uget_border ⟨this⟩)⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_x, p_y⟩:
+ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_x, p_y⟩:
   l_graphics ← 0
   l_index ← 0
   l_item ← 0
@@ -311,7 +311,7 @@ ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII ← {𝕊 ⟨this, p_gr
   l_y ↩ p_y
   0
 }
-ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII ← {𝕊 ⟨this, p_index, p_item, p_dx, p_dy⟩:
+ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII__xint_ABCustomItem_int_int ← {𝕊 ⟨this, p_index, p_item, p_dx, p_dy⟩:
   l_index ← 0
   l_item ← 0
   l_dx ← 0
@@ -322,7 +322,7 @@ ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII ← {𝕊 �
   l_dy ↩ p_dy
   (Ji ⟨(-´ ⟨l_dx, (ScrollSelectionForm__uget_halfBorder ⟨this⟩)⟩)⟩)
 }
-ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII ← {𝕊 ⟨this, p_index, p_item, p_dx, p_dy⟩:
+ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int ← {𝕊 ⟨this, p_index, p_item, p_dx, p_dy⟩:
   l_index ← 0
   l_item ← 0
   l_dx ← 0
@@ -331,9 +331,9 @@ ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII ← {𝕊 ⟨
   l_item ↩ p_item
   l_dx ↩ p_dx
   l_dy ↩ p_dy
-  (Ji ⟨(+´ ⟨l_dx, (Jm_getDiffX_1__hO ⟨this, l_item⟩)⟩)⟩)
+  (Ji ⟨(+´ ⟨l_dx, (Jm_getDiffX_1__hO__xABCustomItem ⟨this, l_item⟩)⟩)⟩)
 }
-ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII ← {𝕊 ⟨this, p_index, p_item, p_dx, p_dy⟩:
+ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII__xint_ABCustomItem_int_int ← {𝕊 ⟨this, p_index, p_item, p_dx, p_dy⟩:
   l_index ← 0
   l_item ← 0
   l_dx ← 0
@@ -342,20 +342,20 @@ ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII ← {�
   l_item ↩ p_item
   l_dx ↩ p_dx
   l_dy ↩ p_dy
-  (Ji ⟨(+´ ⟨l_dx, (Jm_getDiffX_1__hO ⟨this, l_item⟩)⟩)⟩)
+  (Ji ⟨(+´ ⟨l_dx, (Jm_getDiffX_1__hO__xABCustomItem ⟨this, l_item⟩)⟩)⟩)
 }
-ScrollSelectionForm__m_append_1__pO ← {𝕊 ⟨this, p_item⟩:
+ScrollSelectionForm__m_append_1__pO__xABCustomItem ← {𝕊 ⟨this, p_item⟩:
   l_item ← 0
   l_item ↩ p_item
-  (PaintableForm__m_append_1__hO ⟨this, l_item⟩)
+  (PaintableForm__m_append_1__hO__xABCustomItem ⟨this, l_item⟩)
 }
-ScrollSelectionForm__m_getSelectedItem_1__pO ← {𝕊 ⟨this, p_point⟩:
+ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   l_index ← 0
   jrval ← 0
   {𝕤
     l_point ↩ p_point
-    l_index ↩ (Jm_getSelectedIndexForPoint_1__hO ⟨this, l_point⟩)
+    l_index ↩ (Jm_getSelectedIndexForPoint_1__hO__xGPoint ⟨this, l_point⟩)
     "jR" ! 0 = jexc
     (l_index ≠ (- 1)) ◶ ⟨{𝕤
       (ABCustomItem__s_getNullInstance_0 ⟨⟩)
@@ -364,12 +364,12 @@ ScrollSelectionForm__m_getSelectedItem_1__pO ← {𝕊 ⟨this, p_point⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ScrollSelectionForm__m_getItemIndex_1__pO ← {𝕊 ⟨this, p_item⟩:
+ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem ← {𝕊 ⟨this, p_item⟩:
   l_item ← 0
   l_nextItem ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N84409 ← 0
+  jfirst_N84507 ← 0
   jrval ← 0
   {𝕤
     l_item ↩ p_item
@@ -377,11 +377,11 @@ ScrollSelectionForm__m_getItemIndex_1__pO ← {𝕊 ⟨this, p_item⟩:
     l_size ↩ (Jm_size_0 ⟨this⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N84409 ↩ 1
+    jfirst_N84507 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N84409)) @
-    jfirst_N84409 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N84507)) @
+    jfirst_N84507 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -395,8 +395,8 @@ ScrollSelectionForm__m_getItemIndex_1__pO ← {𝕊 ⟨this, p_item⟩:
           }⍟(l_nextItem = l_item) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N84409)) @
-            jfirst_N84409 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N84507)) @
+            jfirst_N84507 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -408,7 +408,7 @@ ScrollSelectionForm__m_getItemIndex_1__pO ← {𝕊 ⟨this, p_item⟩:
 ScrollSelectionForm__m_getStartIndex_0 ← {𝕊 ⟨this⟩:
   0
 }
-ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO ← {𝕊 ⟨this, p_point⟩:
+ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   l_start ← 0
   l_size ← 0
@@ -422,7 +422,7 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO ← {𝕊 ⟨this, p_point
   l_height ← 0
   l_diffX ← 0
   l_index ← 0
-  jfirst_N85371 ← 0
+  jfirst_N85469 ← 0
   jrval ← 0
   {𝕤
     l_point ↩ p_point
@@ -457,11 +457,11 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO ← {𝕊 ⟨this, p_point
     l_height ↩ 0
     l_diffX ↩ 0
     l_index ↩ l_start
-    jfirst_N85371 ↩ 1
+    jfirst_N85469 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N85371)) @
-    jfirst_N85371 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N85469)) @
+    jfirst_N85469 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -477,7 +477,7 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO ← {𝕊 ⟨this, p_point
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_diffX ↩ (Jm_getDx_4__hIOII ⟨(ScrollSelectionForm__uget_formTypeItemIndexDx ⟨this⟩), l_index, l_item, l_dx, l_dy⟩)
+          l_diffX ↩ (Jm_getDx_4__hIOII__xint_ABCustomItem_int_int ⟨(ScrollSelectionForm__uget_formTypeItemIndexDx ⟨this⟩), l_index, l_item, l_dx, l_dy⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -536,8 +536,8 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO ← {𝕊 ⟨this, p_point
           }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N85371)) @
-            jfirst_N85371 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N85469)) @
+            jfirst_N85469 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -604,7 +604,7 @@ ScrollSelectionForm__m_processInputKey_1__pI ← {𝕊 ⟨this, p_gameKeyCode⟩
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ScrollSelectionForm__m_isInForm_1__pO ← {𝕊 ⟨this, p_point⟩:
+ScrollSelectionForm__m_isInForm_1__pO__xGPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   jrval ← 0
   {𝕤
@@ -612,13 +612,13 @@ ScrollSelectionForm__m_isInForm_1__pO ← {𝕊 ⟨this, p_point⟩:
     (0 ≠ (Jm_isInside_6__hUUIIII ⟨(ScrollSelectionForm__uget_rectangleCollisionUtil ⟨this⟩), (ScrollSelectionForm__uget_x ⟨this⟩), (Ji ⟨(-´ ⟨(ScrollSelectionForm__uget_y ⟨this⟩), (ScrollSelectionForm__uget_halfBorder ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨(Jm_getMaxX_0 ⟨(ScrollSelectionForm__uget_rectangle ⟨this⟩)⟩), (ScrollSelectionForm__uget_border ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨(Jm_getMaxY_0 ⟨(ScrollSelectionForm__uget_rectangle ⟨this⟩)⟩), (ScrollSelectionForm__uget_border ⟨this⟩)⟩)⟩), (Jm_getX_0 ⟨l_point⟩), (Jm_getY_0 ⟨l_point⟩)⟩)) ◶ ⟨{𝕤
       0
     }, {𝕤
-      (Jm_putF_3__hSOS ⟨(ScrollSelectionForm__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_point⟩)⟩), (ScrollSelectionForm__sget_INSIDE_FORM ⟨⟩)⟩)⟩), this, (ScrollSelectionForm__sget_IS_IN_FORM ⟨⟩)⟩)
+      (Jm_putF_3__hSOS ⟨(ScrollSelectionForm__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jm_toString_1__hO__xGPoint ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_point⟩)⟩), (ScrollSelectionForm__sget_INSIDE_FORM ⟨⟩)⟩)⟩), this, (ScrollSelectionForm__sget_IS_IN_FORM ⟨⟩)⟩)
       "jR" ! 0 = jexc
       1
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ScrollSelectionForm__m_paintItem_5__pOIOII ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_x, p_y⟩:
+ScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_x, p_y⟩:
   l_graphics ← 0
   l_index ← 0
   l_item ← 0
@@ -634,7 +634,7 @@ ScrollSelectionForm__m_paintItem_5__pOIOII ← {𝕊 ⟨this, p_graphics, p_inde
     l_item ↩ p_item
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_paintXY_3__hOII ⟨l_item, l_graphics, l_x, l_y⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨l_item, l_graphics, l_x, l_y⟩)
     "jR" ! 0 = jexc
     l_width ↩ (Jm_getMinimumWidth_0 ⟨l_item⟩)
     "jR" ! 0 = jexc
@@ -645,10 +645,10 @@ ScrollSelectionForm__m_paintItem_5__pOIOII ← {𝕊 ⟨this, p_graphics, p_inde
     l_adjustedBorder ↩ 3
     (Jm_drawRect_4__hIIII ⟨l_graphics, (Ji ⟨(-´ ⟨(Ji ⟨(-´ ⟨l_x, (ScrollSelectionForm__uget_halfBorder ⟨this⟩)⟩)⟩), l_adjustedBorder⟩)⟩), (Ji ⟨(-´ ⟨(Ji ⟨(-´ ⟨l_y, (ScrollSelectionForm__uget_halfBorder ⟨this⟩)⟩)⟩), l_adjustedBorder⟩)⟩), (Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨l_width, (ScrollSelectionForm__uget_border ⟨this⟩)⟩)⟩), (ScrollSelectionForm__uget_adjustedExtraBorder ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨l_height, (ScrollSelectionForm__uget_border ⟨this⟩)⟩)⟩), (ScrollSelectionForm__uget_adjustedExtraBorder ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_5__hOIOII ⟨(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable ⟨this⟩), l_graphics, l_index, l_item, l_x, l_y⟩)
+    (Jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int ⟨(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable ⟨this⟩), l_graphics, l_index, l_item, l_x, l_y⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_x, p_y⟩:
+ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_x, p_y⟩:
   l_graphics ← 0
   l_index ← 0
   l_item ← 0
@@ -663,12 +663,12 @@ ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII ← {𝕊 ⟨this, p_graphi
     l_y ↩ p_y
     (Jm_setColor_1__hI ⟨l_graphics, (Jm_intValue_0 ⟨(Jm_getButtonBasicColor_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_paintUnselected_3__hOII ⟨l_item, l_graphics, l_x, l_y⟩)
+    (Jm_paintUnselected_3__hOII__xGraphics_int_int ⟨l_item, l_graphics, l_x, l_y⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_5__hOIOII ⟨(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable ⟨this⟩), l_graphics, l_index, l_item, l_x, l_y⟩)
+    (Jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int ⟨(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable ⟨this⟩), l_graphics, l_index, l_item, l_x, l_y⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ScrollSelectionForm__m_getDiffX_1__pO ← {𝕊 ⟨this, p_item⟩:
+ScrollSelectionForm__m_getDiffX_1__pO__xABCustomItem ← {𝕊 ⟨this, p_item⟩:
   l_item ← 0
   l_item ↩ p_item
   0
@@ -679,7 +679,7 @@ ScrollSelectionForm__m_getDx_0 ← {𝕊 ⟨this⟩:
 ScrollSelectionForm__m_getDy_0 ← {𝕊 ⟨this⟩:
   (ScrollSelectionForm__uget_y ⟨this⟩)
 }
-ScrollSelectionForm__m_setButtonBasicColor_1__pO ← {𝕊 ⟨this, p_buttonBasicColor⟩:
+ScrollSelectionForm__m_setButtonBasicColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_buttonBasicColor⟩:
   l_buttonBasicColor ← 0
   l_buttonBasicColor ↩ p_buttonBasicColor
   (ScrollSelectionForm__uset_buttonBasicColor ⟨this, l_buttonBasicColor⟩)

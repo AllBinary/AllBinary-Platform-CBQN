@@ -68,7 +68,7 @@ BasicEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicEventHandler__m_addListeners_1__pO ← {𝕊 ⟨this, p_vector⟩:
+BasicEventHandler__m_addListeners_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_vector⟩:
   l_vector ← 0
   l_eventListenerInterface ← 0
   l_size ← 0
@@ -93,7 +93,7 @@ BasicEventHandler__m_addListeners_1__pO ← {𝕊 ⟨this, p_vector⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addListenerInterface_1__hO ⟨this, l_eventListenerInterface⟩)
+          (Jm_addListenerInterface_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -109,7 +109,7 @@ BasicEventHandler__m_addListeners_1__pO ← {𝕊 ⟨this, p_vector⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicEventHandler__m_removeListeners_1__pO ← {𝕊 ⟨this, p_vector⟩:
+BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_vector⟩:
   l_vector ← 0
   l_eventListenerInterface ← 0
   l_size ← 0
@@ -134,7 +134,7 @@ BasicEventHandler__m_removeListeners_1__pO ← {𝕊 ⟨this, p_vector⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_removeListener_1__hO ⟨this, l_eventListenerInterface⟩)
+          (Jm_removeListener_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -150,51 +150,51 @@ BasicEventHandler__m_removeListeners_1__pO ← {𝕊 ⟨this, p_vector⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicEventHandler__m_addListenerSingleThreaded_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
     {𝕤
-      (Jm_add_1__hO ⟨(BasicEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
+      (Jm_add_1__hO__xEventListenerInterface ⟨(BasicEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(BasicEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xEventListenerInterface ⟨(BasicEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicEventHandler__m_addListenerInterface_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
     {𝕤
-      (Jm_add_1__hO ⟨(BasicEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
+      (Jm_add_1__hO__xEventListenerInterface ⟨(BasicEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(BasicEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xEventListenerInterface ⟨(BasicEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicEventHandler__m_removeListenerSingleThreaded_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_remove_1__hO ⟨(BasicEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_remove_1__hO__xEventListenerInterface ⟨(BasicEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicEventHandler__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_remove_1__hO ⟨(BasicEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_remove_1__hO__xEventListenerInterface ⟨(BasicEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_index ← 0
@@ -211,7 +211,7 @@ BasicEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_process_2__hOO ⟨this, l_eventObject, l_eventListenerInterface⟩)
+                (Jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface ⟨this, l_eventObject, l_eventListenerInterface⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -241,14 +241,14 @@ BasicEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_onEvent_1__hO ⟨l_eventListenerInterface, l_eventObject⟩)
+    (Jm_onEvent_1__hO__xAllBinaryEventObject ⟨l_eventListenerInterface, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

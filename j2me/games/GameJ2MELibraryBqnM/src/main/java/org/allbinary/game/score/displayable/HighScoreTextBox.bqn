@@ -90,7 +90,7 @@ HighScoreTextBox__new_9 ← {𝕊 ⟨p_highScoresFactoryInterface, p_highScoresH
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoreTextBox__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+HighScoreTextBox__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   jrval ← 0
   {𝕤
@@ -101,7 +101,7 @@ HighScoreTextBox__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
     "jR" ! 0 = jexc
     (Jm_addCommand_1__hU ⟨this, (HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCommandListener_1__hO ⟨this, l_cmdListener⟩)
+    (Jm_setCommandListener_1__hO__xCommandListener ⟨this, l_cmdListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -157,14 +157,14 @@ HighScoreTextBox__m_update_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoreTextBox__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+HighScoreTextBox__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (CustomTextBox__m_paint_1__hO ⟨this, l_graphics⟩)
+    (CustomTextBox__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(HighScoreTextBox__uget_paintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(HighScoreTextBox__uget_paintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

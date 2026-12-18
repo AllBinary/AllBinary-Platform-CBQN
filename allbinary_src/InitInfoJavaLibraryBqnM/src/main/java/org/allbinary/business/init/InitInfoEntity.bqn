@@ -119,7 +119,7 @@ InitInfoEntity__m_get_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_hashMap ↩ (InitInfoEntity__u_getRow_1__hO ⟨this, l_keyAndValue⟩)
+          l_hashMap ↩ (InitInfoEntity__u_getRow_1__hO__xHashMap ⟨this, l_keyAndValue⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -133,7 +133,7 @@ InitInfoEntity__m_get_0 ← {𝕊 ⟨this⟩:
             jrval ↩ 0
             "jR" ! 0
           }, {𝕤
-            (Jm_set_1__hO ⟨(InitInfo__s_getInstance_0 ⟨⟩), l_hashMap⟩)
+            (Jm_set_1__hO__xHashMap ⟨(InitInfo__s_getInstance_0 ⟨⟩), l_hashMap⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -174,7 +174,7 @@ InitInfoEntity__m_is_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_hashMap ↩ (InitInfoEntity__u_getRow_1__hO ⟨this, l_keyAndValue⟩)
+          l_hashMap ↩ (InitInfoEntity__u_getRow_1__hO__xHashMap ⟨this, l_keyAndValue⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -244,7 +244,7 @@ InitInfoEntity__m_add_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (InitInfoEntity__u_insert_1__hO ⟨this, l_values⟩)
+          (InitInfoEntity__u_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

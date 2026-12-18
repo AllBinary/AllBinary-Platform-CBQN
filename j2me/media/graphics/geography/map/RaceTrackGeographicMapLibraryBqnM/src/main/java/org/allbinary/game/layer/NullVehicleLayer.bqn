@@ -280,7 +280,7 @@ NullVehicleLayer__m_getRotationAnimationInterface_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullVehicleLayer__m_setRotationAnimationInterface_1__pO ← {𝕊 ⟨this, p_animationInterface⟩:
+NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation ← {𝕊 ⟨this, p_animationInterface⟩:
   l_animationInterface ← 0
   jrval ← 0
   {𝕤
@@ -338,7 +338,7 @@ NullVehicleLayer__m_getGeographicMapCellHistoryArray_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA ← {𝕊 ⟨this, p_geographicMapCellHistory⟩:
+NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA ← {𝕊 ⟨this, p_geographicMapCellHistory⟩:
   l_geographicMapCellHistory ← 0
   jrval ← 0
   {𝕤
@@ -348,12 +348,12 @@ NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA ← {𝕊 ⟨this, p_
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullVehicleLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+NullVehicleLayer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
 }
-NullVehicleLayer__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+NullVehicleLayer__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

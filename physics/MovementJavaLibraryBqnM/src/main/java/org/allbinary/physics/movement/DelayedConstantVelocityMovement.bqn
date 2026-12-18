@@ -58,7 +58,7 @@ DelayedConstantVelocityMovement__new_2 ← {𝕊 ⟨p_basicDecimal, p_velocityPr
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DelayedConstantVelocityMovement__m_init_3__pOII ← {𝕊 ⟨this, p_speedBasicDecimal, p_angle, p_otherAngle⟩:
+DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int ← {𝕊 ⟨this, p_speedBasicDecimal, p_angle, p_otherAngle⟩:
   l_speedBasicDecimal ← 0
   l_angle ← 0
   l_otherAngle ← 0
@@ -67,13 +67,13 @@ DelayedConstantVelocityMovement__m_init_3__pOII ← {𝕊 ⟨this, p_speedBasicD
   l_otherAngle ↩ p_otherAngle
   0
 }
-DelayedConstantVelocityMovement__m_process_1__pO ← {𝕊 ⟨this, p_layer⟩:
+DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer ← {𝕊 ⟨this, p_layer⟩:
   l_layer ← 0
   jrval ← 0
   {𝕤
     l_layer ↩ p_layer
     {𝕤
-      (BasicConstantVelocityMovement__m_process_1__hO ⟨this, l_layer⟩)
+      (BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer ⟨this, l_layer⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_isTime_1__hL ⟨(DelayedConstantVelocityMovement__uget_timeDelayHelper ⟨this⟩), (Jgetf_startTime ⟨(GameTickTimeDelayHelperFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
     0

@@ -97,7 +97,7 @@ LayerManagerLogging__s_getInstance_0 ← {𝕊 ⟨⟩:
   (LayerManagerLogging__clinit ⟨⟩)
   (LayerManagerLogging__sget_instance ⟨⟩)
 }
-LayerManagerLogging__m_append_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+LayerManagerLogging__m_append_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   jrval ← 0
   {𝕤
@@ -109,7 +109,7 @@ LayerManagerLogging__m_append_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManagerLogging__m_appendAt_2__pOI ← {𝕊 ⟨this, p_layerInterface, p_index⟩:
+LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int ← {𝕊 ⟨this, p_layerInterface, p_index⟩:
   l_layerInterface ← 0
   l_index ← 0
   jrval ← 0
@@ -123,7 +123,7 @@ LayerManagerLogging__m_appendAt_2__pOI ← {𝕊 ⟨this, p_layerInterface, p_in
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManagerLogging__m_remove_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   jrval ← 0
   {𝕤
@@ -136,13 +136,13 @@ LayerManagerLogging__m_remove_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
     }, {𝕤
       (Jm_delete_2__hII ⟨(LayerManagerLogging__uget_stringBuilder ⟨this⟩), 0, (Jm_length_0 ⟨(LayerManagerLogging__uget_stringBuilder ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_putF_3__hSOS ⟨(LayerManagerLogging__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(LayerManagerLogging__uget_stringBuilder ⟨this⟩), (Jm_hashCode_1__hO ⟨(TsUtil__s_getInstance_0 ⟨⟩), this⟩)⟩), (LayerManagerLogging__uget_ATTEMPT_REMOVE_ ⟨this⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_layerInterface⟩)⟩)⟩), this, (LayerManagerLogging__uget_REMOVE ⟨this⟩)⟩)
+      (Jm_putF_3__hSOS ⟨(LayerManagerLogging__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(LayerManagerLogging__uget_stringBuilder ⟨this⟩), (Jm_hashCode_1__hO ⟨(TsUtil__s_getInstance_0 ⟨⟩), this⟩)⟩), (LayerManagerLogging__uget_ATTEMPT_REMOVE_ ⟨this⟩)⟩), (Jm_toString_1__hO__xAllBinaryLayer ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_layerInterface⟩)⟩)⟩), this, (LayerManagerLogging__uget_REMOVE ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManagerLogging__m_removeResult_3__pOOZ ← {𝕊 ⟨this, p_layerManager, p_layerInterface, p_result⟩:
+LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean ← {𝕊 ⟨this, p_layerManager, p_layerInterface, p_result⟩:
   l_layerManager ← 0
   l_layerInterface ← 0
   l_result ← 0
@@ -169,19 +169,19 @@ LayerManagerLogging__m_removeResult_3__pOOZ ← {𝕊 ⟨this, p_layerManager, p
     }, {𝕤
       (Jm_delete_2__hII ⟨(LayerManagerLogging__uget_stringBuilder ⟨this⟩), 0, (Jm_length_0 ⟨(LayerManagerLogging__uget_stringBuilder ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_putF_3__hSOS ⟨(LayerManagerLogging__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(LayerManagerLogging__uget_stringBuilder ⟨this⟩), (Jm_hashCode_1__hO ⟨(TsUtil__s_getInstance_0 ⟨⟩), this⟩)⟩), (LayerManagerLogging__uget_REMOVE_ ⟨this⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_layerInterface⟩)⟩)⟩), this, (LayerManagerLogging__uget_REMOVE ⟨this⟩)⟩)
+      (Jm_putF_3__hSOS ⟨(LayerManagerLogging__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(LayerManagerLogging__uget_stringBuilder ⟨this⟩), (Jm_hashCode_1__hO ⟨(TsUtil__s_getInstance_0 ⟨⟩), this⟩)⟩), (LayerManagerLogging__uget_REMOVE_ ⟨this⟩)⟩), (Jm_toString_1__hO__xAllBinaryLayer ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_layerInterface⟩)⟩)⟩), this, (LayerManagerLogging__uget_REMOVE ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManagerLogging__m_log_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
+LayerManagerLogging__m_log_1__pO__xLayerManager ← {𝕊 ⟨this, p_layerManager⟩:
   l_layerManager ← 0
   l_size ← 0
   l_commonSeps ← 0
   l_allBinaryLayer ← 0
   l_index ← 0
-  jfirst_N72931 ← 0
+  jfirst_N72946 ← 0
   jrval ← 0
   {𝕤
     l_layerManager ↩ p_layerManager
@@ -191,17 +191,17 @@ LayerManagerLogging__m_log_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
     "jR" ! 0 = jexc
     l_commonSeps ↩ (CommonSeps__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(LayerManagerLogging__uget_stringBuilder ⟨this⟩), (Integer__s_toHexString_1__hI ⟨(Jm_hashCode_1__hO ⟨(TsUtil__s_getInstance_0 ⟨⟩), l_layerManager⟩)⟩)⟩), (Jgetf_COLON_SEP ⟨l_commonSeps⟩)⟩)
+    (Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(LayerManagerLogging__uget_stringBuilder ⟨this⟩), (Integer__s_toHexString_1__hI ⟨(Jm_hashCode_1__hO__xLayerManager ⟨(TsUtil__s_getInstance_0 ⟨⟩), l_layerManager⟩)⟩)⟩), (Jgetf_COLON_SEP ⟨l_commonSeps⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(LayerManagerLogging__uget_stringBuilder ⟨this⟩), l_size⟩), (Jgetf_COLON_SEP ⟨l_commonSeps⟩)⟩)
     "jR" ! 0 = jexc
     l_allBinaryLayer ↩ 0
     l_index ↩ 0
-    jfirst_N72931 ↩ 1
+    jfirst_N72946 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72931)) @
-    jfirst_N72931 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72946)) @
+    jfirst_N72946 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -215,8 +215,8 @@ LayerManagerLogging__m_log_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72931)) @
-            jfirst_N72931 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72946)) @
+            jfirst_N72946 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

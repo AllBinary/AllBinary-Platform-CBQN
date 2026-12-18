@@ -62,7 +62,7 @@ ResizableListenerHandler__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ResizableListenerHandler__clinit ⟨⟩)
   (ResizableListenerHandler__sget_instance ⟨⟩)
 }
-ResizableListenerHandler__m_setListener_1__pO ← {𝕊 ⟨this, p_resizableListenerInterface⟩:
+ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface ← {𝕊 ⟨this, p_resizableListenerInterface⟩:
   l_resizableListenerInterface ← 0
   l_resizableListenerInterface ↩ p_resizableListenerInterface
   0

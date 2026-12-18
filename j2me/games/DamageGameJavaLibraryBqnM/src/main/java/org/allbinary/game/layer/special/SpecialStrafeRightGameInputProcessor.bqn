@@ -50,7 +50,7 @@ SpecialStrafeRightGameInputProcessor__new_1 ← {𝕊 ⟨p_collidableDestroyable
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpecialStrafeRightGameInputProcessor__m_processEvent_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
+SpecialStrafeRightGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
   l_allbinaryLayerManager ← 0
   l_gameKeyEvent ← 0
   jrval ← 0

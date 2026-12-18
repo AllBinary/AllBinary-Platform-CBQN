@@ -68,7 +68,7 @@ TitleBodyValidation__init_1 ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N70790 ← 0
+  jfirst_N71918 ← 0
   l_aBodyNode ← 0
   l_aBodyValueNode ← 0
   l_titleNode ← 0
@@ -85,11 +85,11 @@ TitleBodyValidation__init_1 ← {𝕊 ⟨this, p_document⟩:
     l_nodeList ↩ (Jm_getElementsByTagName_1__hS ⟨l_document, (Jgetf_NAME ⟨(BodyData__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N70790 ↩ 1
+    jfirst_N71918 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70790)) @
-    jfirst_N70790 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71918)) @
+    jfirst_N71918 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -101,7 +101,7 @@ TitleBodyValidation__init_1 ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (TitleBodyValidation__uset_body ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_aBodyValueNode⟩)⟩)
+          (TitleBodyValidation__uset_body ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_aBodyValueNode⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -123,8 +123,8 @@ TitleBodyValidation__init_1 ← {𝕊 ⟨this, p_document⟩:
           }⍟(l_index > 1) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70790)) @
-            jfirst_N70790 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71918)) @
+            jfirst_N71918 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -156,7 +156,7 @@ TitleBodyValidation__init_b_1 ← {𝕊 ⟨this, p_hashMap⟩:
       (Jm_putF_3__hSOS ⟨(TitleBodyValidation__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(TitleBodyValidation__uget_commonStrings ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_3a5395043b9583c8"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (Jm_getFormData_1__hO ⟨this, l_hashMap⟩)
+    (Jm_getFormData_1__hO__xHashMap ⟨this, l_hashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -172,7 +172,7 @@ TitleBodyValidation__new_b_1 ← {𝕊 ⟨p_hashMap⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TitleBodyValidation__m_getFormData_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+TitleBodyValidation__m_getFormData_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   jrval ← 0
   {𝕤
@@ -282,12 +282,12 @@ TitleBodyValidation__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 TitleBodyValidation__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-TitleBodyValidation__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+TitleBodyValidation__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0
 }
-TitleBodyValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+TitleBodyValidation__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   jrval ← 0
@@ -297,9 +297,9 @@ TitleBodyValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
       (Jm_putF_3__hSOS ⟨(TitleBodyValidation__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_4b15cc5c73a88474"⟩)⟩), (TitleBodyValidation__uget_body ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_030501350e24ae1b"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (Jgetf_NAME ⟨(BodyData__s_getInstance_0 ⟨⟩)⟩), (TitleBodyValidation__uget_body ⟨this⟩)⟩)
+    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (Jgetf_NAME ⟨(BodyData__s_getInstance_0 ⟨⟩)⟩), (TitleBodyValidation__uget_body ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨(TitleBodyValidation__uget_titleValidation ⟨this⟩), l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨(TitleBodyValidation__uget_titleValidation ⟨this⟩), l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

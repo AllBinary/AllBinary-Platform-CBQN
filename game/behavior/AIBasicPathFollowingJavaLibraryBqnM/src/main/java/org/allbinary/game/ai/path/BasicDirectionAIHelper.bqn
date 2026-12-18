@@ -91,7 +91,7 @@ BasicDirectionAIHelper__m_turnAI_1__pI ← {𝕊 ⟨this, p_frame⟩:
     l_keyDirection
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicDirectionAIHelper__m_getAIKeyPressed_1__pO ← {𝕊 ⟨this, p_frame⟩:
+BasicDirectionAIHelper__m_getAIKeyPressed_1__pO__xInteger ← {𝕊 ⟨this, p_frame⟩:
   l_frame ← 0
   l_angle ← 0
   jrval ← 0
@@ -106,7 +106,7 @@ BasicDirectionAIHelper__m_getAIKeyPressed_1__pO ← {𝕊 ⟨this, p_frame⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO ← {𝕊 ⟨this, p_geographicMapDirectionData⟩:
+BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO__xDirection ← {𝕊 ⟨this, p_geographicMapDirectionData⟩:
   l_geographicMapDirectionData ← 0
   l_keyDirection ← 0
   l_angleIncrementInfo ← 0

@@ -86,7 +86,7 @@ TimeHudWidget__new_5 ← {𝕊 ⟨p_location, p_direction, p_bufferZone, p_basic
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TimeHudWidget__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+TimeHudWidget__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -96,9 +96,9 @@ TimeHudWidget__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     "jR" ! 0 = jexc
     (TimeHudWidget__uset_updateMaxWidth ⟨this, (Ji ⟨(Jr_imul ⟨(Jm_getSize_0 ⟨l_font⟩), 5⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (TimeHudWidget__uset_offset ⟨this, (Ji ⟨(+´ ⟨(Jm_stringWidth_1__hS ⟨l_font, (TimeHudWidget__uget_TIME_STRING ⟨this⟩)⟩), (MyFontProcessor__s_defaultStringWidth_2__hOI ⟨l_font, 3⟩)⟩)⟩)⟩)
+    (TimeHudWidget__uset_offset ⟨this, (Ji ⟨(+´ ⟨(Jm_stringWidth_1__hS ⟨l_font, (TimeHudWidget__uget_TIME_STRING ⟨this⟩)⟩), (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int ⟨l_font, 3⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (BasicHud__m_updateMeasurement_1__hO ⟨this, l_graphics⟩)
+    (BasicHud__m_updateMeasurement_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -126,7 +126,7 @@ TimeHudWidget__m_set_0 ← {𝕊 ⟨this⟩:
 TimeHudWidget__m_getTimer_0 ← {𝕊 ⟨this⟩:
   (TimeHudWidget__uget_timer ⟨this⟩)
 }
-TimeHudWidget__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+TimeHudWidget__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤

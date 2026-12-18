@@ -68,7 +68,7 @@ SpriteFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (SpriteFactory__clinit ⟨⟩)
   (SpriteFactory__sget_instance ⟨⟩)
 }
-SpriteFactory__m_createSprite_3__pOII ← {𝕊 ⟨this, p_image, p_frameWidth, p_frameHeight⟩:
+SpriteFactory__m_createSprite_3__pOII__xImage_int_int ← {𝕊 ⟨this, p_image, p_frameWidth, p_frameHeight⟩:
   l_image ← 0
   l_frameWidth ← 0
   l_frameHeight ← 0

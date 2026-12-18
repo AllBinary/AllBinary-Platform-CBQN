@@ -157,22 +157,22 @@ AllBinaryLayer__m_setVisible_1__pZ ← {𝕊 ⟨this, p_visible⟩:
 AllBinaryLayer__m_isVisible_0 ← {𝕊 ⟨this⟩:
   (Layer__m_isVisible_0 ⟨this⟩)
 }
-AllBinaryLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryLayer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Layer__m_paint_1__hO ⟨this, l_graphics⟩)
+    (Layer__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryLayer__m_onChangeEvent_1__pO ← {𝕊 ⟨this, p_layerManagerEvent⟩:
+AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent ← {𝕊 ⟨this, p_layerManagerEvent⟩:
   l_layerManagerEvent ← 0
   l_layerManagerEvent ↩ p_layerManagerEvent
   0
 }
-AllBinaryLayer__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryLayer__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
@@ -213,7 +213,7 @@ AllBinaryLayer__m_getHalfDepth_0 ← {𝕊 ⟨this⟩:
 AllBinaryLayer__m_getViewPosition_0 ← {𝕊 ⟨this⟩:
   (AllBinaryLayer__uget_viewPosition ⟨this⟩)
 }
-AllBinaryLayer__m_setViewPosition_1__pO ← {𝕊 ⟨this, p_viewPosition⟩:
+AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase ← {𝕊 ⟨this, p_viewPosition⟩:
   l_viewPosition ← 0
   l_viewPosition ↩ p_viewPosition
   (AllBinaryLayer__uset_viewPosition ⟨this, l_viewPosition⟩)
@@ -243,7 +243,7 @@ AllBinaryLayer__m_getType_0 ← {𝕊 ⟨this⟩:
 AllBinaryLayer__m_getMultiPlayerType_0 ← {𝕊 ⟨this⟩:
   (- 1)
 }
-AllBinaryLayer__m_toStringAppend_1__pO ← {𝕊 ⟨this, p_stringBuffer⟩:
+AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker ← {𝕊 ⟨this, p_stringBuffer⟩:
   l_stringBuffer ← 0
   l_commonSeps ← 0
   l_positionStrings ← 0
@@ -304,7 +304,7 @@ AllBinaryLayer__m_toString_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_stringBuffer ↩ (StringMaker__new_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_toStringAppend_1__hO ⟨this, l_stringBuffer⟩)
+    (Jm_toStringAppend_1__hO__xStringMaker ⟨this, l_stringBuffer⟩)
     "jR" ! 0 = jexc
     (Jm_toString_0 ⟨l_stringBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

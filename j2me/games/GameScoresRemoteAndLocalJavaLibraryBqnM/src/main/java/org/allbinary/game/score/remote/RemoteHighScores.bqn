@@ -71,7 +71,7 @@ RemoteHighScores__init_7 ← {𝕊 ⟨this, p_abeClientInformation, p_softwareIn
     (RemoteHighScores__initFields ⟨this⟩)
     (RemoteHighScores__uset_abeClientInformation ⟨this, l_abeClientInformation⟩)
     (RemoteHighScores__uset_softwareInformation ⟨this, l_softwareInformation⟩)
-    (Jm_setAscending_1__hO ⟨this, l_ascending⟩)
+    (Jm_setAscending_1__hO__xBoolean ⟨this, l_ascending⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_process_3__hOOO ⟨(RemoteHighScoresProcessorFactory__s_getInstance_0 ⟨⟩), this, (RemoteHighScores__uget_abeClientInformation ⟨this⟩), l_gameInfo⟩)
@@ -105,7 +105,7 @@ RemoteHighScores__s_getInstance_6__pOOOSSO ← {𝕊 ⟨p_abeClientInformation, 
   l_heading ↩ p_heading
   l_columnTwoHeading ↩ p_columnTwoHeading
   l_isAscending ↩ p_isAscending
-  (RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ ⟨l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1⟩)
+  (RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ__xAbeClientInformationInterface_SoftwareInformation_GameInfo_String_String_Boolean_boolean ⟨l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1⟩)
 }
 RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ ← {𝕊 ⟨p_abeClientInformation, p_softwareInformation, p_gameInfo, p_heading, p_columnTwoHeading, p_isAscending, p_preload⟩:
   l_abeClientInformation ← 0
@@ -131,7 +131,7 @@ RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ ← {𝕊 ⟨p_abeClientInfor
     l_preload ↩ p_preload
     l_logUtil ↩ (LogUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_highScores ↩ (Jm_get_1__hO ⟨(RemoteHighScores__sget_hashTable ⟨⟩), l_gameInfo⟩)
+    l_highScores ↩ (Jm_get_1__hO__xGameInfo ⟨(RemoteHighScores__sget_hashTable ⟨⟩), l_gameInfo⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -140,7 +140,7 @@ RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ ← {𝕊 ⟨p_abeClientInfor
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_put_2__hOO ⟨(RemoteHighScores__sget_hashTable ⟨⟩), l_gameInfo, l_highScores⟩)
+            (Jm_put_2__hOO__xGameInfo_HighScores ⟨(RemoteHighScores__sget_hashTable ⟨⟩), l_gameInfo, l_highScores⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -148,7 +148,7 @@ RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ ← {𝕊 ⟨p_abeClientInfor
           jrval ↩ l_highScores
           "jR" ! 0
           "jB" ! 0
-            l_highScores ↩ (Jm_get_1__hO ⟨(RemoteHighScores__sget_hashTable ⟨⟩), l_gameInfo⟩)
+            l_highScores ↩ (Jm_get_1__hO__xGameInfo ⟨(RemoteHighScores__sget_hashTable ⟨⟩), l_gameInfo⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -167,7 +167,7 @@ RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ ← {𝕊 ⟨p_abeClientInfor
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RemoteHighScores__m_addHighScore_1__pO ← {𝕊 ⟨this, p_newHighScore⟩:
+RemoteHighScores__m_addHighScore_1__pO__xHighScore ← {𝕊 ⟨this, p_newHighScore⟩:
   l_newHighScore ← 0
   jrval ← 0
   {𝕤
@@ -177,12 +177,12 @@ RemoteHighScores__m_addHighScore_1__pO ← {𝕊 ⟨this, p_newHighScore⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RemoteHighScores__m_update_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
+RemoteHighScores__m_update_1__pO__xABHashtable ← {𝕊 ⟨this, p_hashtable⟩:
   l_hashtable ← 0
   l_vector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N72817 ← 0
+  jfirst_N72860 ← 0
   l_highScoreVector ← 0
   l_displayName ← 0
   l_score ← 0
@@ -197,7 +197,7 @@ RemoteHighScores__m_update_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
     l_hashtable ↩ p_hashtable
     (Jm_clear_0 ⟨(Jm_getList_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    l_vector ↩ (Jm_get_1__hO ⟨l_hashtable, (Jgetf_HIGH_SCORES ⟨(RemoteHighScoresData__s_getInstance_0 ⟨⟩)⟩)⟩)
+    l_vector ↩ (Jm_get_1__hO__xAny ⟨l_hashtable, (Jgetf_HIGH_SCORES ⟨(RemoteHighScoresData__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (l_vector ≠ 0) ◶ ⟨{𝕤
       l_NEXT_ELEMENT ↩ (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_NEXT ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_8f4e5cf7b494569d"⟩)⟩)⟩)⟩)
@@ -209,8 +209,8 @@ RemoteHighScores__m_update_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
       l_nextElement ↩ 0
       {𝕤
         {𝕤
-          (0 ≠ (Jm_hasMoreElements_1__hO ⟨(RemoteHighScores__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
-            l_nextElement ↩ (Jm_nextElement_1__hO ⟨(RemoteHighScores__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)
+          (0 ≠ (Jm_hasMoreElements_1__hO__xEnumeration ⟨(RemoteHighScores__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
+            l_nextElement ↩ (Jm_nextElement_1__hO__xEnumeration ⟨(RemoteHighScores__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -227,11 +227,11 @@ RemoteHighScores__m_update_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
       l_size ↩ (Jm_size_0 ⟨l_vector⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N72817 ↩ 1
+      jfirst_N72860 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N72817)) @
-      jfirst_N72817 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N72860)) @
+      jfirst_N72860 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -255,14 +255,14 @@ RemoteHighScores__m_update_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_add_1__hO ⟨(Jm_getList_0 ⟨this⟩), l_highScore⟩)
+            (Jm_add_1__hO__xHighScore ⟨(Jm_getList_0 ⟨this⟩), l_highScore⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N72817)) @
-              jfirst_N72817 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N72860)) @
+              jfirst_N72860 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -272,7 +272,7 @@ RemoteHighScores__m_update_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RemoteHighScores__m_setAscending_1__pO ← {𝕊 ⟨this, p_ascending⟩:
+RemoteHighScores__m_setAscending_1__pO__xBoolean ← {𝕊 ⟨this, p_ascending⟩:
   l_ascending ← 0
   l_ascending ↩ p_ascending
   (RemoteHighScores__uset_ascending ⟨this, l_ascending⟩)

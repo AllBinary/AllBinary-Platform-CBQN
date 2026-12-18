@@ -53,7 +53,7 @@ KeyboardActionScriptInput__init_1 ← {𝕊 ⟨this, p_node⟩:
   l_nodeList ← 0
   l_vector ← 0
   l_index ← 0
-  jfirst_N71479 ← 0
+  jfirst_N72777 ← 0
   l_childNode ← 0
   l_keyString ← 0
   l_time ← 0
@@ -77,11 +77,11 @@ KeyboardActionScriptInput__init_1 ← {𝕊 ⟨this, p_node⟩:
       l_vector ↩ (BasicArrayListD__new_0 ⟨⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N71479 ↩ 1
+      jfirst_N72777 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N71479)) @
-      jfirst_N71479 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N72777)) @
+      jfirst_N72777 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -98,7 +98,7 @@ KeyboardActionScriptInput__init_1 ← {𝕊 ⟨this, p_node⟩:
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
                   }, {𝕤
-                    l_value ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+                    l_value ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
@@ -108,7 +108,7 @@ KeyboardActionScriptInput__init_1 ← {𝕊 ⟨this, p_node⟩:
                     }⍟(jexc ≠ 0) @
                   }⟩ @
                 }, {𝕤
-                  l_value ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+                  l_value ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -118,7 +118,7 @@ KeyboardActionScriptInput__init_1 ← {𝕊 ⟨this, p_node⟩:
                   }⍟(jexc ≠ 0) @
                 }⟩ @
               }, {𝕤
-                l_time ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+                l_time ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -128,7 +128,7 @@ KeyboardActionScriptInput__init_1 ← {𝕊 ⟨this, p_node⟩:
                 }⍟(jexc ≠ 0) @
               }⟩ @
             }, {𝕤
-              l_keyString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+              l_keyString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -139,14 +139,14 @@ KeyboardActionScriptInput__init_1 ← {𝕊 ⟨this, p_node⟩:
             }⟩ @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N71479)) @
-              jfirst_N71479 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N72777)) @
+              jfirst_N72777 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
       } _jtryb @
       "jR" ! 0 = jexc
-      (Jm_setKeyArray_1__hA ⟨this, (Jm_toArrayType_1__hA ⟨l_vector, (Jr_newArray ⟨(Jm_size_0 ⟨l_vector⟩)⟩)⟩)⟩)
+      (Jm_setKeyArray_1__hA ⟨this, (Jm_toArrayType_1__hA__xIntegerA ⟨l_vector, (Jr_newArray ⟨(Jm_size_0 ⟨l_vector⟩)⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
     (Jm_setAllowsChildren_1__hZ ⟨this, 0⟩)
@@ -244,7 +244,7 @@ KeyboardActionScriptInput__m_setNormal_0 ← {𝕊 ⟨this⟩:
 KeyboardActionScriptInput__m_getKeyArray_0 ← {𝕊 ⟨this⟩:
   (KeyboardActionScriptInput__uget_keyArray ⟨this⟩)
 }
-KeyboardActionScriptInput__m_setKeyArray_1__pA ← {𝕊 ⟨this, p_keyArray⟩:
+KeyboardActionScriptInput__m_setKeyArray_1__pA__xIntegerA ← {𝕊 ⟨this, p_keyArray⟩:
   l_keyArray ← 0
   jrval ← 0
   {𝕤
@@ -278,7 +278,7 @@ KeyboardActionScriptInput__m_setText_1__pS ← {𝕊 ⟨this, p_text⟩:
     "jR" ! 0 = jexc
     l_integerArray ↩ (Jm_integerArrayValue_1__hS ⟨this, l_text⟩)
     "jR" ! 0 = jexc
-    (Jm_setKeyArray_1__hA ⟨this, l_integerArray⟩)
+    (Jm_setKeyArray_1__hA__xIntegerA ⟨this, l_integerArray⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -302,13 +302,13 @@ KeyboardActionScriptInput__s_getText_1__pA ← {𝕊 ⟨p_integerArray⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (0 ≠ (KeyUtil__s_isNormallyDisplayed_1__hO ⟨l_nextInteger⟩)) ◶ ⟨{𝕤
+          (0 ≠ (KeyUtil__s_isNormallyDisplayed_1__hO__xInteger ⟨l_nextInteger⟩)) ◶ ⟨{𝕤
             (Jm_append_1__hS ⟨l_stringBuffer, (Jr_concat ⟨(Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_c4ba5a9031309c61"⟩)⟩), (Jr_strOf ⟨l_nextInteger⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ae915e2c4a21c7f4"⟩)⟩)⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }, {𝕤
-            (Jm_append_1__hU ⟨l_stringBuffer, (AwtKeyEvent__s_getKeyText_1__hO ⟨l_nextInteger⟩)⟩)
+            (Jm_append_1__hU ⟨l_stringBuffer, (AwtKeyEvent__s_getKeyText_1__hO__xInteger ⟨l_nextInteger⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -384,7 +384,7 @@ KeyboardActionScriptInput__m_integerArrayValue_1__pS ← {𝕊 ⟨this, p_text�
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    l_integerArray ↩ (Jm_toArrayType_1__hA ⟨l_vector, (Jr_newArray ⟨(Jm_size_0 ⟨l_vector⟩)⟩)⟩)
+    l_integerArray ↩ (Jm_toArrayType_1__hA__xIntegerA ⟨l_vector, (Jr_newArray ⟨(Jm_size_0 ⟨l_vector⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_integerArray
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -392,17 +392,17 @@ KeyboardActionScriptInput__m_integerArrayValue_1__pS ← {𝕊 ⟨this, p_text�
 KeyboardActionScriptInput__m_toHashMap_0 ← {𝕊 ⟨this⟩:
   l_hashMap ← 0
   l_index ← 0
-  jfirst_N75165 ← 0
+  jfirst_N76463 ← 0
   jrval ← 0
   {𝕤
     l_hashMap ↩ (Jm_createHashMap_0 ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N75165 ↩ 1
+    jfirst_N76463 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75165)) @
-    jfirst_N75165 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N76463)) @
+    jfirst_N76463 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨(Jm_getKeyArray_0 ⟨this⟩)⟩)⟩))) ◶ ⟨0, {𝕤
@@ -412,8 +412,8 @@ KeyboardActionScriptInput__m_toHashMap_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75165)) @
-            jfirst_N75165 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76463)) @
+            jfirst_N76463 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -430,20 +430,20 @@ KeyboardActionScriptInput__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInput__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+KeyboardActionScriptInput__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   jrval ← 0
   {𝕤
     l_document ↩ p_document
-    l_node ↩ (BasicProfileActionScriptInput__m_toXmlNode_1__hO ⟨this, l_document⟩)
+    l_node ↩ (BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument ⟨this, l_document⟩)
     "jR" ! 0 = jexc
     (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNodeWithValueNodes_3__hOSO ⟨l_document, (KeyboardActionScriptInputData__sget_NAME ⟨⟩), (Jm_toHashMap_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInput__m_process_1__pO ← {𝕊 ⟨this, p_frame⟩:
+KeyboardActionScriptInput__m_process_1__pO__xLong ← {𝕊 ⟨this, p_frame⟩:
   l_frame ← 0
   jrval ← 0
   {𝕤

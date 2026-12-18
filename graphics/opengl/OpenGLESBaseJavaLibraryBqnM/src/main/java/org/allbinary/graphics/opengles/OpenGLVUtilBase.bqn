@@ -47,7 +47,7 @@ OpenGLVUtilBase__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLVUtilBase__m_glTexEnvix_4__pOIII ← {𝕊 ⟨this, p_gl, p_target, p_pname, p_param⟩:
+OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int ← {𝕊 ⟨this, p_gl, p_target, p_pname, p_param⟩:
   l_gl ← 0
   l_target ← 0
   l_pname ← 0
@@ -58,7 +58,7 @@ OpenGLVUtilBase__m_glTexEnvix_4__pOIII ← {𝕊 ⟨this, p_gl, p_target, p_pnam
   l_param ↩ p_param
   0
 }
-OpenGLVUtilBase__m_glTexParameterix_4__pOIII ← {𝕊 ⟨this, p_gl, p_target, p_pname, p_param⟩:
+OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int ← {𝕊 ⟨this, p_gl, p_target, p_pname, p_param⟩:
   l_gl ← 0
   l_target ← 0
   l_pname ← 0
@@ -69,7 +69,7 @@ OpenGLVUtilBase__m_glTexParameterix_4__pOIII ← {𝕊 ⟨this, p_gl, p_target, 
   l_param ↩ p_param
   0
 }
-OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ ← {𝕊 ⟨this, p_gl, p_textureId, p_target, p_generateMipMap⟩:
+OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean ← {𝕊 ⟨this, p_gl, p_textureId, p_target, p_generateMipMap⟩:
   l_gl ← 0
   l_textureId ← 0
   l_target ← 0

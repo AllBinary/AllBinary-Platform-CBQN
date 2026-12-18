@@ -89,7 +89,7 @@ TransformInfoHttpStore__init_3 ← {𝕊 ⟨this, p_databaseHashMap, p_propertie
       (Jm_putF_3__hSOS ⟨(TransformInfoHttpStore__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_5f721585b518d4a7"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (Jm_setStoreName_1__hO ⟨this, (Jm_get_1__hS ⟨l_databaseHashMap, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+    (Jm_setStoreName_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_databaseHashMap, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

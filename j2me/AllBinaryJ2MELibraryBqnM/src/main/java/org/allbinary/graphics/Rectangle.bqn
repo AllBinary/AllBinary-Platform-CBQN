@@ -61,7 +61,7 @@ Rectangle__new_3 ← {𝕊 ⟨p_point, p_width, p_height⟩:
 Rectangle__m_getPoint_0 ← {𝕊 ⟨this⟩:
   (Rectangle__uget_point ⟨this⟩)
 }
-Rectangle__m_setPoint_1__pO ← {𝕊 ⟨this, p_point⟩:
+Rectangle__m_setPoint_1__pO__xGPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   l_point ↩ p_point
   (Rectangle__uset_point ⟨this, l_point⟩)

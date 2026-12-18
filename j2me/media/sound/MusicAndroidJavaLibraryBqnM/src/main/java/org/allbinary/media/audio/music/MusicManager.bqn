@@ -78,7 +78,7 @@ MusicManager__new_2 ← {𝕊 ⟨p_musicServiceClass, p_songList⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MusicManager__m_nextSong_3__pOII ← {𝕊 ⟨this, p_nextSongSound, p_leftVolume, p_rightVolume⟩:
+MusicManager__m_nextSong_3__pOII__xSound_int_int ← {𝕊 ⟨this, p_nextSongSound, p_leftVolume, p_rightVolume⟩:
   l_nextSongSound ← 0
   l_leftVolume ← 0
   l_rightVolume ← 0
@@ -128,14 +128,14 @@ MusicManager__m_process_0 ← {𝕊 ⟨this⟩:
 }
 MusicManager__m_show_0 ← {𝕊 ⟨this⟩:
   l_index ← 0
-  jfirst_N71307 ← 0
+  jfirst_N72810 ← 0
   l_sound ← 0
   l_duration ← 0
   jrval ← 0
   {𝕤
     l_index ↩ (Jm_size_0 ⟨(MusicManager__uget_songList ⟨this⟩)⟩)
-    jfirst_N71307 ↩ 1
-    jfirst_N71307 ↩ 0
+    jfirst_N72810 ↩ 1
+    jfirst_N72810 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -151,7 +151,7 @@ MusicManager__m_show_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N71307 ↩ 0
+            jfirst_N72810 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -253,7 +253,7 @@ MusicManager__s_pause_2__pOO ← {𝕊 ⟨p_activity, p_musicServiceClass⟩:
     "jR" ! 0 = jexc
     (Jm_putExtra_2__hSI ⟨l_musicPauseIntent, (Jgetf_ON_START_COMMAND ⟨l_commonStateStrings⟩), 1⟩)
     "jR" ! 0 = jexc
-    (Jm_startService_1__hO ⟨l_activity, l_musicPauseIntent⟩)
+    (Jm_startService_1__hO__xIntent ⟨l_activity, l_musicPauseIntent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -275,7 +275,7 @@ MusicManager__s_resume_2__pOO ← {𝕊 ⟨p_activity, p_musicServiceClass⟩:
       "jR" ! 0 = jexc
       (Jm_putExtra_2__hSI ⟨l_musicResumeIntent, (Jgetf_ON_START_COMMAND ⟨l_commonStateStrings⟩), 2⟩)
       "jR" ! 0 = jexc
-      (Jm_startService_1__hO ⟨l_activity, l_musicResumeIntent⟩)
+      (Jm_startService_1__hO__xIntent ⟨l_activity, l_musicResumeIntent⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_isServiceRunning_1__hS ⟨(AndroidServicesUtil__s_getInstance_0 ⟨⟩), (Jm_getName_0 ⟨l_musicServiceClass⟩)⟩)) @
     0

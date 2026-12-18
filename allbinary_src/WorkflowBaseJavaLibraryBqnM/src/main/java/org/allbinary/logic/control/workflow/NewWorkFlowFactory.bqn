@@ -69,7 +69,7 @@ NewWorkFlowFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NewWorkFlowFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation, p_hashMap, p_pageContext⟩:
+NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext ← {𝕊 ⟨this, p_abeClientInformation, p_hashMap, p_pageContext⟩:
   l_abeClientInformation ← 0
   l_hashMap ← 0
   l_pageContext ← 0
@@ -100,7 +100,7 @@ NewWorkFlowFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_abeClientInformat
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jr_aset ⟨l_classes, 1, (Jm_getClass_2__hOS ⟨(AbeFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, (Jr_str ⟨(Jr_lit ⟨"jls_a9d13ba130eb6e27"⟩)⟩)⟩)⟩)
+          (Jr_aset ⟨l_classes, 1, (Jm_getClass_2__hOS__xAbeClientInformationInterface_String ⟨(AbeFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, (Jr_str ⟨(Jr_lit ⟨"jls_a9d13ba130eb6e27"⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -112,7 +112,7 @@ NewWorkFlowFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_abeClientInformat
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_anyType ↩ (Jm_getInstance_4__hOSAA ⟨(AbeFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_className, l_classes, l_params⟩)
+          l_anyType ↩ (Jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA ⟨(AbeFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_className, l_classes, l_params⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -153,7 +153,7 @@ NewWorkFlowFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_abeClientInformat
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NewWorkFlowFactory__m_getInstance_2__pOS ← {𝕊 ⟨this, p_abeClientInformation, p_className⟩:
+NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String ← {𝕊 ⟨this, p_abeClientInformation, p_className⟩:
   l_abeClientInformation ← 0
   l_className ← 0
   l_stringUtil ← 0

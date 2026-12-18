@@ -72,7 +72,7 @@ ActivityFractureUtilAPI5__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ActivityFractureUtilAPI5__clinit ⟨⟩)
   (ActivityFractureUtilAPI5__sget_instance5 ⟨⟩)
 }
-ActivityFractureUtilAPI5__m_process_1__pO ← {𝕊 ⟨this, p_activity⟩:
+ActivityFractureUtilAPI5__m_process_1__pO__xActivity ← {𝕊 ⟨this, p_activity⟩:
   l_activity ← 0
   l_touchScreenFactory ← 0
   l_touchScreenTypeFactory ← 0
@@ -84,13 +84,13 @@ ActivityFractureUtilAPI5__m_process_1__pO ← {𝕊 ⟨this, p_activity⟩:
     "jR" ! 0 = jexc
     l_touchScreenTypeFactory ↩ (TouchScreenTypeFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_setTouch_1__hZ ⟨l_touchScreenFactory, (Jm_isTouch_1__hO ⟨this, l_activity⟩)⟩)
+    (Jm_setTouch_1__hZ ⟨l_touchScreenFactory, (Jm_isTouch_1__hO__xActivity ⟨this, l_activity⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMultiTouch_1__hZ ⟨l_touchScreenFactory, (Jm_isMultiTouch_1__hO ⟨this, l_activity⟩)⟩)
+    (Jm_setMultiTouch_1__hZ ⟨l_touchScreenFactory, (Jm_isMultiTouch_1__hO__xActivity ⟨this, l_activity⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMultiTouchDistinct_1__hZ ⟨l_touchScreenFactory, (Jm_isMultiTouchDistinct_1__hO ⟨this, l_activity⟩)⟩)
+    (Jm_setMultiTouchDistinct_1__hZ ⟨l_touchScreenFactory, (Jm_isMultiTouchDistinct_1__hO__xActivity ⟨this, l_activity⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_update_1__hO ⟨l_touchScreenTypeFactory, l_activity⟩)
+    (Jm_update_1__hO__xActivity ⟨l_touchScreenTypeFactory, l_activity⟩)
     "jR" ! 0 = jexc
     l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -99,22 +99,22 @@ ActivityFractureUtilAPI5__m_process_1__pO ← {𝕊 ⟨this, p_activity⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ActivityFractureUtilAPI5__m_isTouch_1__pO ← {𝕊 ⟨this, p_activity⟩:
+ActivityFractureUtilAPI5__m_isTouch_1__pO__xActivity ← {𝕊 ⟨this, p_activity⟩:
   l_activity ← 0
   l_activity ↩ p_activity
-  (Jm_isFeature_2__hOS ⟨this, l_activity, (ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN ⟨this⟩)⟩)
+  (Jm_isFeature_2__hOS__xActivity_String ⟨this, l_activity, (ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN ⟨this⟩)⟩)
 }
-ActivityFractureUtilAPI5__m_isMultiTouch_1__pO ← {𝕊 ⟨this, p_activity⟩:
+ActivityFractureUtilAPI5__m_isMultiTouch_1__pO__xActivity ← {𝕊 ⟨this, p_activity⟩:
   l_activity ← 0
   l_activity ↩ p_activity
-  (Jm_isFeature_2__hOS ⟨this, l_activity, (ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH ⟨this⟩)⟩)
+  (Jm_isFeature_2__hOS__xActivity_String ⟨this, l_activity, (ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH ⟨this⟩)⟩)
 }
-ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO ← {𝕊 ⟨this, p_activity⟩:
+ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO__xActivity ← {𝕊 ⟨this, p_activity⟩:
   l_activity ← 0
   l_activity ↩ p_activity
-  (Jm_isFeature_2__hOS ⟨this, l_activity, (ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT ⟨this⟩)⟩)
+  (Jm_isFeature_2__hOS__xActivity_String ⟨this, l_activity, (ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT ⟨this⟩)⟩)
 }
-ActivityFractureUtilAPI5__m_isFeature_2__pOS ← {𝕊 ⟨this, p_activity, p_property⟩:
+ActivityFractureUtilAPI5__m_isFeature_2__pOS__xActivity_String ← {𝕊 ⟨this, p_activity, p_property⟩:
   l_activity ← 0
   l_property ← 0
   l_activity ↩ p_activity

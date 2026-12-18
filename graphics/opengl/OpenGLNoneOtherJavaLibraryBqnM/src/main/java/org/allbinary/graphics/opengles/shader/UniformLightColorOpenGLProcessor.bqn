@@ -52,7 +52,7 @@ UniformLightColorOpenGLProcessor__new_2 ← {𝕊 ⟨p_shaderComposite, p_handle
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UniformLightColorOpenGLProcessor__m_process_2__pOO ← {𝕊 ⟨this, p_gl, p_unused⟩:
+UniformLightColorOpenGLProcessor__m_process_2__pOO__xGL10_Any ← {𝕊 ⟨this, p_gl, p_unused⟩:
   l_gl ← 0
   l_unused ← 0
   l_gl ↩ p_gl

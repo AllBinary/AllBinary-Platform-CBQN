@@ -50,7 +50,7 @@ BasicTopViewGeographicMapCellTypeFactory__init_2 ← {𝕊 ⟨this, p_tileTypeTo
   l_key ← 0
   l_basicPlatormGeographicMapCellType ← 0
   l_index ← 0
-  jfirst_N69310 ← 0
+  jfirst_N69353 ← 0
   jrval ← 0
   {𝕤
     l_tileTypeToTileIdsMap ↩ p_tileTypeToTileIdsMap
@@ -83,18 +83,18 @@ BasicTopViewGeographicMapCellTypeFactory__init_2 ← {𝕊 ⟨this, p_tileTypeTo
     l_STAIRS_UP_CELL_TYPE ↩ l_BLOCK_CELL_TYPE
     l_STAIRS_DOWN_CELL_TYPE ↩ l_BLOCK_CELL_TYPE
     l_OTHER_CELL_TYPE ↩ l_BLOCK_CELL_TYPE
-    l_keyArray ↩ (Jm_getKeysAsArray_1__hO ⟨(HashtableUtil__s_getInstance_0 ⟨⟩), l_tileTypeToTileIdsMap⟩)
+    l_keyArray ↩ (Jm_getKeysAsArray_1__hO__xABHashtable ⟨(HashtableUtil__s_getInstance_0 ⟨⟩), l_tileTypeToTileIdsMap⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_keyArray⟩)
     l_idsWithTypeList ↩ 0
     l_key ↩ 0
     l_basicPlatormGeographicMapCellType ↩ 0
     l_index ↩ 0
-    jfirst_N69310 ↩ 1
+    jfirst_N69353 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69310)) @
-    jfirst_N69310 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69353)) @
+    jfirst_N69353 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -163,8 +163,8 @@ BasicTopViewGeographicMapCellTypeFactory__init_2 ← {𝕊 ⟨this, p_tileTypeTo
           }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69310)) @
-            jfirst_N69310 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69353)) @
+            jfirst_N69353 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -212,10 +212,10 @@ BasicTopViewGeographicMapCellTypeFactory__m_getEndType_0 ← {𝕊 ⟨this⟩:
 BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0 ← {𝕊 ⟨this⟩:
   (Jr_aget ⟨(Jm_getTypes_0 ⟨(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE ⟨this⟩)⟩), 0⟩)
 }
-BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO ← {𝕊 ⟨this, p_cellType⟩:
+BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType ← {𝕊 ⟨this, p_cellType⟩:
   l_cellType ← 0
   l_cellType ↩ p_cellType
-  (0 ≠ (Jm_isType_1__hO ⟨(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE ⟨this⟩), l_cellType⟩)) ◶ ⟨{𝕤
+  (0 ≠ (Jm_isType_1__hO__xGeographicMapCellType ⟨(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE ⟨this⟩), l_cellType⟩)) ◶ ⟨{𝕤
     0
   }, {𝕤
     1

@@ -65,54 +65,54 @@ SpecialGameInput__m_strafeLeft_0 ← {𝕊 ⟨this⟩:
 SpecialGameInput__m_strafeRight_0 ← {𝕊 ⟨this⟩:
   0
 }
-SpecialGameInput__m_fire_2__pOO ← {𝕊 ⟨this, p_layerManager, p_gameKeyEvent⟩:
+SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_layerManager, p_gameKeyEvent⟩:
   l_layerManager ← 0
   l_gameKeyEvent ← 0
   l_layerManager ↩ p_layerManager
   l_gameKeyEvent ↩ p_gameKeyEvent
   0
 }
-SpecialGameInput__m_special1_2__pOO ← {𝕊 ⟨this, p_layerManager, p_gameKeyEvent⟩:
+SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_layerManager, p_gameKeyEvent⟩:
   l_layerManager ← 0
   l_gameKeyEvent ← 0
   l_layerManager ↩ p_layerManager
   l_gameKeyEvent ↩ p_gameKeyEvent
   0
 }
-SpecialGameInput__m_special2_2__pOO ← {𝕊 ⟨this, p_layerManager, p_gameKeyEvent⟩:
+SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_layerManager, p_gameKeyEvent⟩:
   l_layerManager ← 0
   l_gameKeyEvent ← 0
   l_layerManager ↩ p_layerManager
   l_gameKeyEvent ↩ p_gameKeyEvent
   0
 }
-SpecialGameInput__m_special3_2__pOO ← {𝕊 ⟨this, p_layerManager, p_gameKeyEvent⟩:
+SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_layerManager, p_gameKeyEvent⟩:
   l_layerManager ← 0
   l_gameKeyEvent ← 0
   l_layerManager ↩ p_layerManager
   l_gameKeyEvent ↩ p_gameKeyEvent
   0
 }
-SpecialGameInput__m_special4_2__pOO ← {𝕊 ⟨this, p_layerManager, p_gameKeyEvent⟩:
+SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_layerManager, p_gameKeyEvent⟩:
   l_layerManager ← 0
   l_gameKeyEvent ← 0
   l_layerManager ↩ p_layerManager
   l_gameKeyEvent ↩ p_gameKeyEvent
   0
 }
-SpecialGameInput__m_special5_2__pOO ← {𝕊 ⟨this, p_layerManager, p_gameKeyEvent⟩:
+SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_layerManager, p_gameKeyEvent⟩:
   l_layerManager ← 0
   l_gameKeyEvent ← 0
   l_layerManager ↩ p_layerManager
   l_gameKeyEvent ↩ p_gameKeyEvent
   0
 }
-SpecialGameInput__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+SpecialGameInput__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
 }
-SpecialGameInput__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+SpecialGameInput__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

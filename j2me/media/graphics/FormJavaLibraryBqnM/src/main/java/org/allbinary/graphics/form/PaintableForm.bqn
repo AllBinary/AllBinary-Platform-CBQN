@@ -76,7 +76,7 @@ PaintableForm__new_4 ← {𝕊 ⟨p_title, p_items, p_backgroundBasicColor, p_fo
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaintableForm__m_init_2__pOO ← {𝕊 ⟨this, p_rectangle, p_formType⟩:
+PaintableForm__m_init_2__pOO__xRectangle_FormType ← {𝕊 ⟨this, p_rectangle, p_formType⟩:
   l_rectangle ← 0
   l_formType ← 0
   l_point ← 0

@@ -110,13 +110,13 @@ OverrideStoreTransformInfoObjectConfig__new_4 ← {𝕊 ⟨p_abeClientInformatio
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OverrideStoreTransformInfoObjectConfig__m_generate_1__pO ← {𝕊 ⟨this, p_objectConfigDocument⟩:
+OverrideStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument ← {𝕊 ⟨this, p_objectConfigDocument⟩:
   l_objectConfigDocument ← 0
   l_newObjectConfigDocument ← 0
   jrval ← 0
   {𝕤
     l_objectConfigDocument ↩ p_objectConfigDocument
-    l_newObjectConfigDocument ↩ (GenericStoreTransformInfoObjectConfig__m_generate_1__hO ⟨this, l_objectConfigDocument⟩)
+    l_newObjectConfigDocument ↩ (GenericStoreTransformInfoObjectConfig__m_generate_1__hO__xDocument ⟨this, l_objectConfigDocument⟩)
     "jR" ! 0 = jexc
     l_newObjectConfigDocument
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

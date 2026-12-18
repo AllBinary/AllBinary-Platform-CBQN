@@ -70,7 +70,7 @@ ShaderUpdater__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ShaderUpdater__clinit ⟨⟩)
   (ShaderUpdater__sget_instance ⟨⟩)
 }
-ShaderUpdater__m_onSurfaceCreated_2__pOO ← {𝕊 ⟨this, p_gl, p_eglConfig⟩:
+ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig ← {𝕊 ⟨this, p_gl, p_eglConfig⟩:
   l_gl ← 0
   l_eglConfig ← 0
   l_gl ↩ p_gl

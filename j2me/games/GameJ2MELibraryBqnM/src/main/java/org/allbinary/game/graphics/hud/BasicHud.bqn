@@ -72,7 +72,7 @@ BasicHud__init_4 ← {𝕊 ⟨this, p_location, p_direction, p_bufferZone, p_bas
     "jR" ! 0 = jexc
     (Jm_onDisplayChangeEvent_1__hU ⟨this, (Jgetf_displayChangeEvent ⟨(DisplayInfoSingleton__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     (BasicHud__uset_color ⟨this, (Jm_intValue_0 ⟨l_basicColor⟩)⟩)
     "jR" ! 0 = jexc
@@ -90,7 +90,7 @@ BasicHud__new_4 ← {𝕊 ⟨p_location, p_direction, p_bufferZone, p_basicColor
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicHud__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+BasicHud__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_e ← 0
   l_commonStrings ← 0
@@ -199,7 +199,7 @@ BasicHud__m_getHudGraphicsPositionWH_4__pIIII ← {𝕊 ⟨this, p_width, p_heig
     (HudGraphicsPosition__new_2 ⟨(Jm_getPoint_2__hII ⟨this, l_x, l_y⟩), l_anchor⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicHud__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+BasicHud__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -209,7 +209,7 @@ BasicHud__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicHud__m_onDisplayChangeEvent_1__pO ← {𝕊 ⟨this, p_displayChangeEvent⟩:
+BasicHud__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ← {𝕊 ⟨this, p_displayChangeEvent⟩:
   l_displayChangeEvent ← 0
   l_displayChangeEvent ↩ p_displayChangeEvent
   (BasicHud__uset_myFontProcessor ⟨this, (BasicHud__uget_updateMyFontProcessor ⟨this⟩)⟩)
@@ -263,7 +263,7 @@ BasicHud__m_setX_1__pI ← {𝕊 ⟨this, p_x⟩:
   (BasicHud__uset_x ⟨this, l_x⟩)
   0
 }
-BasicHud__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+BasicHud__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_basicColor ↩ p_basicColor
   (BasicHud__uset_basicColor ⟨this, l_basicColor⟩)
@@ -281,7 +281,7 @@ BasicHud__m_setY_1__pI ← {𝕊 ⟨this, p_y⟩:
 BasicHud__m_getY_0 ← {𝕊 ⟨this⟩:
   (BasicHud__uget_y ⟨this⟩)
 }
-BasicHud__m_paintSSO_4__pOSSI ← {𝕊 ⟨this, p_graphics, p_string, p_string2, p_offset⟩:
+BasicHud__m_paintSSO_4__pOSSI__xGraphics_String_String_int ← {𝕊 ⟨this, p_graphics, p_string, p_string2, p_offset⟩:
   l_graphics ← 0
   l_string ← 0
   l_string2 ← 0
@@ -292,7 +292,7 @@ BasicHud__m_paintSSO_4__pOSSI ← {𝕊 ⟨this, p_graphics, p_string, p_string2
     l_string ↩ p_string
     l_string2 ↩ p_string2
     l_offset ↩ p_offset
-    (Jm_process_1__hO ⟨(BasicHud__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(BasicHud__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_setBasicColorP_2__hOO ⟨(BasicHud__uget_basicSetColorUtil ⟨this⟩), l_graphics, (Jm_getBasicColorP_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -303,7 +303,7 @@ BasicHud__m_paintSSO_4__pOSSI ← {𝕊 ⟨this, p_graphics, p_string, p_string2
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicHud__m_paintSSOO_5__pOSSII ← {𝕊 ⟨this, p_graphics, p_string, p_string2, p_offset, p_offset2⟩:
+BasicHud__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int ← {𝕊 ⟨this, p_graphics, p_string, p_string2, p_offset, p_offset2⟩:
   l_graphics ← 0
   l_string ← 0
   l_string2 ← 0
@@ -316,7 +316,7 @@ BasicHud__m_paintSSOO_5__pOSSII ← {𝕊 ⟨this, p_graphics, p_string, p_strin
     l_string2 ↩ p_string2
     l_offset ↩ p_offset
     l_offset2 ↩ p_offset2
-    (Jm_process_1__hO ⟨(BasicHud__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(BasicHud__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_setColor_1__hI ⟨l_graphics, (Jm_getColor_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -327,7 +327,7 @@ BasicHud__m_paintSSOO_5__pOSSII ← {𝕊 ⟨this, p_graphics, p_string, p_strin
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicHud__m_paintDXY_9__pOAIIAIIII ← {𝕊 ⟨this, p_graphics, p_charArray, p_offset, p_len, p_charArray2, p_offset2, p_len2, p_xOffset, p_xOffset2⟩:
+BasicHud__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int ← {𝕊 ⟨this, p_graphics, p_charArray, p_offset, p_len, p_charArray2, p_offset2, p_len2, p_xOffset, p_xOffset2⟩:
   l_graphics ← 0
   l_charArray ← 0
   l_offset ← 0
@@ -349,20 +349,20 @@ BasicHud__m_paintDXY_9__pOAIIAIIII ← {𝕊 ⟨this, p_graphics, p_charArray, p
     l_len2 ↩ p_len2
     l_xOffset ↩ p_xOffset
     l_xOffset2 ↩ p_xOffset2
-    (Jm_process_1__hO ⟨(BasicHud__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(BasicHud__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_setBasicColorP_2__hOO ⟨(BasicHud__uget_basicSetColorUtil ⟨this⟩), l_graphics, (Jm_getBasicColorP_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_y ↩ (Jm_getY_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_drawChars_6__hAIIIII ⟨l_graphics, l_charArray, l_offset, l_len, (Ji ⟨(+´ ⟨(BasicHud__uget_x ⟨this⟩), l_xOffset⟩)⟩), l_y, (Jm_getAnchor_0 ⟨(BasicHud__uget_hudGraphicsPosition ⟨this⟩)⟩)⟩)
+    (Jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ⟨l_graphics, l_charArray, l_offset, l_len, (Ji ⟨(+´ ⟨(BasicHud__uget_x ⟨this⟩), l_xOffset⟩)⟩), l_y, (Jm_getAnchor_0 ⟨(BasicHud__uget_hudGraphicsPosition ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_drawChars_6__hAIIIII ⟨l_graphics, l_charArray2, l_offset2, l_len2, (Ji ⟨(+´ ⟨(BasicHud__uget_x ⟨this⟩), l_xOffset2⟩)⟩), l_y, (Jm_getAnchor_0 ⟨(BasicHud__uget_hudGraphicsPosition ⟨this⟩)⟩)⟩)
+    (Jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ⟨l_graphics, l_charArray2, l_offset2, l_len2, (Ji ⟨(+´ ⟨(BasicHud__uget_x ⟨this⟩), l_xOffset2⟩)⟩), l_y, (Jm_getAnchor_0 ⟨(BasicHud__uget_hudGraphicsPosition ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicHud__m_paintDX_8__pOAIIAIII ← {𝕊 ⟨this, p_graphics, p_charArray, p_offset, p_len, p_charArray2, p_offset2, p_len2, p_xOffset⟩:
+BasicHud__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int ← {𝕊 ⟨this, p_graphics, p_charArray, p_offset, p_len, p_charArray2, p_offset2, p_len2, p_xOffset⟩:
   l_graphics ← 0
   l_charArray ← 0
   l_offset ← 0
@@ -382,20 +382,20 @@ BasicHud__m_paintDX_8__pOAIIAIII ← {𝕊 ⟨this, p_graphics, p_charArray, p_o
     l_offset2 ↩ p_offset2
     l_len2 ↩ p_len2
     l_xOffset ↩ p_xOffset
-    (Jm_process_1__hO ⟨(BasicHud__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(BasicHud__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_setBasicColorP_2__hOO ⟨(BasicHud__uget_basicSetColorUtil ⟨this⟩), l_graphics, (Jm_getBasicColorP_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_y ↩ (Jm_getY_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_drawChars_6__hAIIIII ⟨l_graphics, l_charArray, l_offset, l_len, (BasicHud__uget_x ⟨this⟩), l_y, (Jm_getAnchor_0 ⟨(BasicHud__uget_hudGraphicsPosition ⟨this⟩)⟩)⟩)
+    (Jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ⟨l_graphics, l_charArray, l_offset, l_len, (BasicHud__uget_x ⟨this⟩), l_y, (Jm_getAnchor_0 ⟨(BasicHud__uget_hudGraphicsPosition ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_drawChars_6__hAIIIII ⟨l_graphics, l_charArray2, l_offset2, l_len2, (Ji ⟨(+´ ⟨(BasicHud__uget_x ⟨this⟩), l_xOffset⟩)⟩), l_y, (Jm_getAnchor_0 ⟨(BasicHud__uget_hudGraphicsPosition ⟨this⟩)⟩)⟩)
+    (Jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ⟨l_graphics, l_charArray2, l_offset2, l_len2, (Ji ⟨(+´ ⟨(BasicHud__uget_x ⟨this⟩), l_xOffset⟩)⟩), l_y, (Jm_getAnchor_0 ⟨(BasicHud__uget_hudGraphicsPosition ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicHud__m_paintOffsetAndLength_4__pOAII ← {𝕊 ⟨this, p_graphics, p_charArray, p_offset, p_len⟩:
+BasicHud__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int ← {𝕊 ⟨this, p_graphics, p_charArray, p_offset, p_len⟩:
   l_graphics ← 0
   l_charArray ← 0
   l_offset ← 0
@@ -407,18 +407,18 @@ BasicHud__m_paintOffsetAndLength_4__pOAII ← {𝕊 ⟨this, p_graphics, p_charA
     l_charArray ↩ p_charArray
     l_offset ↩ p_offset
     l_len ↩ p_len
-    (Jm_process_1__hO ⟨(BasicHud__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(BasicHud__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_setBasicColorP_2__hOO ⟨(BasicHud__uget_basicSetColorUtil ⟨this⟩), l_graphics, (Jm_getBasicColorP_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_y ↩ (Jm_getY_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_drawChars_6__hAIIIII ⟨l_graphics, l_charArray, l_offset, l_len, (BasicHud__uget_x ⟨this⟩), l_y, (Jm_getAnchor_0 ⟨(BasicHud__uget_hudGraphicsPosition ⟨this⟩)⟩)⟩)
+    (Jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ⟨l_graphics, l_charArray, l_offset, l_len, (BasicHud__uget_x ⟨this⟩), l_y, (Jm_getAnchor_0 ⟨(BasicHud__uget_hudGraphicsPosition ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicHud__m_paintString_2__pOS ← {𝕊 ⟨this, p_graphics, p_string⟩:
+BasicHud__m_paintString_2__pOS__xGraphics_String ← {𝕊 ⟨this, p_graphics, p_string⟩:
   l_graphics ← 0
   l_string ← 0
   l_y ← 0
@@ -426,7 +426,7 @@ BasicHud__m_paintString_2__pOS ← {𝕊 ⟨this, p_graphics, p_string⟩:
   {𝕤
     l_graphics ↩ p_graphics
     l_string ↩ p_string
-    (Jm_process_1__hO ⟨(BasicHud__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(BasicHud__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_setBasicColorP_2__hOO ⟨(BasicHud__uget_basicSetColorUtil ⟨this⟩), l_graphics, (Jm_getBasicColorP_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc

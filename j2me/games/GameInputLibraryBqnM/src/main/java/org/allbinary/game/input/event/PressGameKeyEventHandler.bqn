@@ -69,15 +69,15 @@ PressGameKeyEventHandler__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PressGameKeyEventHandler__m_addListener_1__pO ← {𝕊 ⟨this, p_playerGameInput⟩:
+PressGameKeyEventHandler__m_addListener_1__pO__xPlayerGameInput ← {𝕊 ⟨this, p_playerGameInput⟩:
   l_playerGameInput ← 0
   jrval ← 0
   {𝕤
     l_playerGameInput ↩ p_playerGameInput
     {𝕤
-      (Jm_add_1__hO ⟨(PressGameKeyEventHandler__uget_list ⟨this⟩), l_playerGameInput⟩)
+      (Jm_add_1__hO__xPlayerGameInput ⟨(PressGameKeyEventHandler__uget_list ⟨this⟩), l_playerGameInput⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(PressGameKeyEventHandler__uget_list ⟨this⟩), l_playerGameInput⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xPlayerGameInput ⟨(PressGameKeyEventHandler__uget_list ⟨this⟩), l_playerGameInput⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -91,19 +91,19 @@ PressGameKeyEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PressGameKeyEventHandler__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+PressGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_remove_1__hO ⟨(PressGameKeyEventHandler__uget_list ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_remove_1__hO__xEventListenerInterface ⟨(PressGameKeyEventHandler__uget_list ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_removeListener_1__hO ⟨this, l_eventListenerInterface⟩)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PressGameKeyEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+PressGameKeyEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_index ← 0
   jfirst_N68945 ← 0
@@ -122,7 +122,7 @@ PressGameKeyEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_onPressGameKeyEvent_1__hO ⟨l_playerGameInput, l_eventObject⟩)
+                (Jm_onPressGameKeyEvent_1__hO__xGameKeyEvent ⟨l_playerGameInput, l_eventObject⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -149,12 +149,12 @@ PressGameKeyEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_fireEvent_1__hO ⟨this, l_eventObject⟩)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject ⟨this, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PressGameKeyEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+PressGameKeyEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_pressGameKeyEventListenerInterface ← 0
@@ -163,7 +163,7 @@ PressGameKeyEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_e
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_pressGameKeyEventListenerInterface ↩ l_eventListenerInterface
-    (Jm_onPressGameKeyEvent_1__hO ⟨l_pressGameKeyEventListenerInterface, l_eventObject⟩)
+    (Jm_onPressGameKeyEvent_1__hO__xGameKeyEvent ⟨l_pressGameKeyEventListenerInterface, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

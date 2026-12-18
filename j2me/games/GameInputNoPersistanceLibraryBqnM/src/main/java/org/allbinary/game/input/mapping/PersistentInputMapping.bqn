@@ -99,7 +99,7 @@ PersistentInputMapping__m_isDefaultNew_0 ← {𝕊 ⟨this⟩:
 PersistentInputMapping__m_getDefault_0 ← {𝕊 ⟨this⟩:
   (InputToGameKeyMapping__s_getNullInstance_0 ⟨⟩)
 }
-PersistentInputMapping__m_setDefault_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   jrval ← 0
   {𝕤
@@ -108,24 +108,24 @@ PersistentInputMapping__m_setDefault_1__pO ← {𝕊 ⟨this, p_abeClientInforma
     "jR" ! 0 = jexc
     (Jm_addMapping_1__hO ⟨(Jm_getInputMapping_0 ⟨this⟩), (Jm_getDefault_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_save_1__hO ⟨this, l_abeClientInformation⟩)
+    (Jm_save_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PersistentInputMapping__m_update_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   jrval ← 0
   {𝕤
     l_abeClientInformation ↩ p_abeClientInformation
-    (Jm_deleteAll_1__hO ⟨(PersistentInputMapping__uget_inputPersistance ⟨this⟩), l_abeClientInformation⟩)
+    (Jm_deleteAll_1__hO__xAbeClientInformationInterface ⟨(PersistentInputMapping__uget_inputPersistance ⟨this⟩), l_abeClientInformation⟩)
     "jR" ! 0 = jexc
-    (Jm_save_1__hO ⟨this, l_abeClientInformation⟩)
+    (Jm_save_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PersistentInputMapping__m_save_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   jrval ← 0
   {𝕤
@@ -141,7 +141,7 @@ PersistentInputMapping__m_save_1__pO ← {𝕊 ⟨this, p_abeClientInformation�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PersistentInputMapping__m_init_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   l_e ← 0
   l_list ← 0
@@ -152,19 +152,19 @@ PersistentInputMapping__m_init_1__pO ← {𝕊 ⟨this, p_abeClientInformation�
   l_mappedToInput ← 0
   l_gameActionInput ← 0
   l_index ← 0
-  jfirst_N72047 ← 0
+  jfirst_N72090 ← 0
   l_stringBuffer ← 0
   jrval ← 0
   {𝕤
     l_abeClientInformation ↩ p_abeClientInformation
     (Jm_putF_3__hSOS ⟨(PersistentInputMapping__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(PersistentInputMapping__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_INIT ⟨(PersistentInputMapping__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_loadAll_1__hO ⟨(PersistentInputMapping__uget_inputPersistance ⟨this⟩), l_abeClientInformation⟩)
+    (Jm_loadAll_1__hO__xAbeClientInformationInterface ⟨(PersistentInputMapping__uget_inputPersistance ⟨this⟩), l_abeClientInformation⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           "jB" ! 0
-            (Jm_loadAll_1__hO ⟨(PersistentInputMapping__uget_inputPersistance ⟨this⟩), l_abeClientInformation⟩)
+            (Jm_loadAll_1__hO__xAbeClientInformationInterface ⟨(PersistentInputMapping__uget_inputPersistance ⟨this⟩), l_abeClientInformation⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -174,11 +174,11 @@ PersistentInputMapping__m_init_1__pO ← {𝕊 ⟨this, p_abeClientInformation�
       jexc ↩ 0
       (PreLogUtil__s_putOE_4__hSOSU ⟨(Jgetf_EXCEPTION ⟨(PersistentInputMapping__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_INIT ⟨(PersistentInputMapping__uget_commonStrings ⟨this⟩)⟩), l_e⟩)
       "jR" ! 0 = jexc
-      (Jm_deleteRecoreStore_1__hO ⟨(PersistentInputMapping__uget_inputPersistance ⟨this⟩), l_abeClientInformation⟩)
+      (Jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface ⟨(PersistentInputMapping__uget_inputPersistance ⟨this⟩), l_abeClientInformation⟩)
       "jR" ! 0 = jexc
-      (Jm_setDefault_1__hO ⟨this, l_abeClientInformation⟩)
+      (Jm_setDefault_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩)
       "jR" ! 0 = jexc
-      (Jm_loadAll_1__hO ⟨(PersistentInputMapping__uget_inputPersistance ⟨this⟩), l_abeClientInformation⟩)
+      (Jm_loadAll_1__hO__xAbeClientInformationInterface ⟨(PersistentInputMapping__uget_inputPersistance ⟨this⟩), l_abeClientInformation⟩)
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
     "jR" ! 0 = jexc
@@ -192,11 +192,11 @@ PersistentInputMapping__m_init_1__pO ← {𝕊 ⟨this, p_abeClientInformation�
     l_mappedToInput ↩ 0
     l_gameActionInput ↩ 0
     l_index ↩ 0
-    jfirst_N72047 ↩ 1
+    jfirst_N72090 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72047)) @
-    jfirst_N72047 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72090)) @
+    jfirst_N72090 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -210,17 +210,17 @@ PersistentInputMapping__m_init_1__pO ← {𝕊 ⟨this, p_abeClientInformation�
           }⍟(jexc ≠ 0) @
           {𝕤
             {𝕤
-              (0 ≠ (Jm_hasMoreElements_1__hO ⟨(PersistentInputMapping__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
-                l_mappedToInput ↩ (Jm_nextElement_1__hO ⟨(PersistentInputMapping__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)
+              (0 ≠ (Jm_hasMoreElements_1__hO__xEnumeration ⟨(PersistentInputMapping__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
+                l_mappedToInput ↩ (Jm_nextElement_1__hO__xEnumeration ⟨(PersistentInputMapping__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_gameActionInput ↩ (Jm_get_1__hO ⟨l_hashtable, l_mappedToInput⟩)
+                l_gameActionInput ↩ (Jm_get_1__hO__xInput ⟨l_hashtable, l_mappedToInput⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 l_totalMappedTo ↩ (Ji ⟨(l_totalMappedTo + 1)⟩)
-                (Jm_add_2__hOO ⟨(Jm_getInputMapping_0 ⟨this⟩), l_gameActionInput, l_mappedToInput⟩)
+                (Jm_add_2__hOO__xInput_Input ⟨(Jm_getInputMapping_0 ⟨this⟩), l_gameActionInput, l_mappedToInput⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -233,8 +233,8 @@ PersistentInputMapping__m_init_1__pO ← {𝕊 ⟨this, p_abeClientInformation�
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72047)) @
-            jfirst_N72047 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72090)) @
+            jfirst_N72090 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -255,7 +255,7 @@ PersistentInputMapping__m_init_1__pO ← {𝕊 ⟨this, p_abeClientInformation�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO ← {𝕊 ⟨this, p_inputMappingEventListenerInterface⟩:
+PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface ← {𝕊 ⟨this, p_inputMappingEventListenerInterface⟩:
   l_inputMappingEventListenerInterface ← 0
   l_inputMappingEventListenerInterface ↩ p_inputMappingEventListenerInterface
   (PersistentInputMapping__uset_inputMappingEventListenerInterface ⟨this, l_inputMappingEventListenerInterface⟩)
@@ -267,7 +267,7 @@ PersistentInputMapping__m_getInputMappingEventListenerInterface_0 ← {𝕊 ⟨t
 PersistentInputMapping__m_getInputMapping_0 ← {𝕊 ⟨this⟩:
   (PersistentInputMapping__uget_inputMapping ⟨this⟩)
 }
-PersistentInputMapping__m_isDelete_1__pO ← {𝕊 ⟨this, p_input⟩:
+PersistentInputMapping__m_isDelete_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   jrval ← 0
   {𝕤
@@ -277,7 +277,7 @@ PersistentInputMapping__m_isDelete_1__pO ← {𝕊 ⟨this, p_input⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PersistentInputMapping__m_isSystemInput_1__pO ← {𝕊 ⟨this, p_input⟩:
+PersistentInputMapping__m_isSystemInput_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   jrval ← 0
   {𝕤

@@ -75,12 +75,12 @@ ImageCopyUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCopyUtil__m_createImageForRotation_1__pO ← {𝕊 ⟨this, p_originalImage⟩:
+ImageCopyUtil__m_createImageForRotation_1__pO__xImage ← {𝕊 ⟨this, p_originalImage⟩:
   l_originalImage ← 0
   l_originalImage ↩ p_originalImage
-  (Jm_createImage_1__hO ⟨this, l_originalImage⟩)
+  (Jm_createImage_1__hO__xImage ⟨this, l_originalImage⟩)
 }
-ImageCopyUtil__m_createImage_1__pO ← {𝕊 ⟨this, p_originalImage⟩:
+ImageCopyUtil__m_createImage_1__pO__xImage ← {𝕊 ⟨this, p_originalImage⟩:
   l_originalImage ← 0
   l_image ← 0
   jrval ← 0
@@ -93,13 +93,13 @@ ImageCopyUtil__m_createImage_1__pO ← {𝕊 ⟨this, p_originalImage⟩:
       "jR" ! 0 = jexc
       0
     }, {𝕤
-      (Jm_drawImage_4__hOIII ⟨(Jm_getGraphics_0 ⟨l_image⟩), l_originalImage, 0, 0, (ImageCopyUtil__uget_anchor ⟨this⟩)⟩)
+      (Jm_drawImage_4__hOIII__xImage_int_int_int ⟨(Jm_getGraphics_0 ⟨l_image⟩), l_originalImage, 0, 0, (ImageCopyUtil__uget_anchor ⟨this⟩)⟩)
       "jR" ! 0 = jexc
       l_image
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCopyUtil__m_createImageScale_3__pODZ ← {𝕊 ⟨this, p_originalImage, p_canvasScale, p_resize⟩:
+ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean ← {𝕊 ⟨this, p_originalImage, p_canvasScale, p_resize⟩:
   l_originalImage ← 0
   l_canvasScale ← 0
   l_resize ← 0
@@ -125,9 +125,9 @@ ImageCopyUtil__m_createImageScale_3__pODZ ← {𝕊 ⟨this, p_originalImage, p_
         l_newHeight ↩ l_newWidth
       }⍟(l_newHeight < l_newWidth) @
     }⍟(0 ≠ l_resize) @
-    l_originalBufferedImage ↩ (Jm_getBufferedImage_1__hO ⟨(ImageCopyUtil__uget_imageUtil ⟨this⟩), l_originalImage⟩)
+    l_originalBufferedImage ↩ (Jm_getBufferedImage_1__hO__xImage ⟨(ImageCopyUtil__uget_imageUtil ⟨this⟩), l_originalImage⟩)
     "jR" ! 0 = jexc
-    l_bufferedImage ↩ (Jm_createBufferedImageWithLargerCanvas_3__hOII ⟨(ImageCopyUtil__uget_imageUtil ⟨this⟩), l_originalBufferedImage, l_newWidth, l_newHeight⟩)
+    l_bufferedImage ↩ (Jm_createBufferedImageWithLargerCanvas_3__hOII__xBufferedImage_int_int ⟨(ImageCopyUtil__uget_imageUtil ⟨this⟩), l_originalBufferedImage, l_newWidth, l_newHeight⟩)
     "jR" ! 0 = jexc
     l_image ↩ (J2SEImmutableImage__new_1 ⟨l_bufferedImage⟩)
     "jR" ! 0 = jexc

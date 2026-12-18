@@ -62,12 +62,12 @@ ABCustomItem__new_3 ← {𝕊 ⟨p_label, p_backgroundBasicColor, p_foregroundBa
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ABCustomItem__m_setOwner_1__pO ← {𝕊 ⟨this, p_owner⟩:
+ABCustomItem__m_setOwner_1__pO__xScreen ← {𝕊 ⟨this, p_owner⟩:
   l_owner ← 0
   l_owner ↩ p_owner
   0
 }
-ABCustomItem__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -76,7 +76,7 @@ ABCustomItem__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_y ↩ p_y
   0
 }
-ABCustomItem__m_paintUnselected_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -118,7 +118,7 @@ ABCustomItem__m_getMinimumWidth_0 ← {𝕊 ⟨this⟩:
 ABCustomItem__m_getMinimumHeight_0 ← {𝕊 ⟨this⟩:
   0
 }
-ABCustomItem__m_preMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+ABCustomItem__m_preMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

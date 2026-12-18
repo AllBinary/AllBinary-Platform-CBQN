@@ -52,7 +52,7 @@ ReleaseHelper__new_1 ← {𝕊 ⟨p_touchButtonRecognizer⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ReleaseHelper__m_release_2__pOI ← {𝕊 ⟨this, p_touchButtonInput, p_deviceId⟩:
+ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int ← {𝕊 ⟨this, p_touchButtonInput, p_deviceId⟩:
   l_touchButtonInput ← 0
   l_deviceId ← 0
   l_nextTouchButtonInput ← 0
@@ -82,11 +82,11 @@ ReleaseHelper__m_release_2__pOI ← {𝕊 ⟨this, p_touchButtonInput, p_deviceI
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_fireEvent_1__hO ⟨(Jgetf_upGameKeyEventHandler ⟨(ReleaseHelper__uget_touchButtonRecognizer ⟨this⟩)⟩), l_gameKeyEvent⟩)
+          (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(Jgetf_upGameKeyEventHandler ⟨(ReleaseHelper__uget_touchButtonRecognizer ⟨this⟩)⟩), l_gameKeyEvent⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_fireEvent_1__hO ⟨(Jm_getInstanceForDevice_1__hI ⟨(Jgetf_upGameKeyEventHandler ⟨(ReleaseHelper__uget_touchButtonRecognizer ⟨this⟩)⟩), l_deviceId⟩), l_gameKeyEvent⟩)
+          (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(Jm_getInstanceForDevice_1__hI ⟨(Jgetf_upGameKeyEventHandler ⟨(ReleaseHelper__uget_touchButtonRecognizer ⟨this⟩)⟩), l_deviceId⟩), l_gameKeyEvent⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

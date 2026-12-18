@@ -148,7 +148,7 @@ SpriteIndexedAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨this, p_instance
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO ← {𝕊 ⟨this, p_animationInterface⟩:
+SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation ← {𝕊 ⟨this, p_animationInterface⟩:
   l_animationInterface ← 0
   l_animationInterface ↩ p_animationInterface
   (Jm_getInstance_1__hI ⟨this, 0⟩)

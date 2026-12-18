@@ -63,39 +63,39 @@ CompositeRTSFormInput__new_3 ← {𝕊 ⟨p_groupInterface, p_isPrimaryWaypointC
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
+CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
   l_allBinaryGameLayerManager ← 0
   l_geographicMapCompositeInterface ← 0
   l_geographicMapInterface ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N80912 ← 0
+  jfirst_N81676 ← 0
   jrval ← 0
   {𝕤
     l_allBinaryGameLayerManager ↩ p_allBinaryGameLayerManager
-    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO ⟨this, l_allBinaryGameLayerManager⟩)
+    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ⟨this, l_allBinaryGameLayerManager⟩)
     "jR" ! 0 = jexc
     l_geographicMapCompositeInterface ↩ l_allBinaryGameLayerManager
     l_geographicMapInterface ↩ (Jr_aget ⟨(Jm_getGeographicMapInterface_0 ⟨l_geographicMapCompositeInterface⟩), 0⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N80912 ↩ 1
+    jfirst_N81676 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N80912)) @
-    jfirst_N80912 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N81676)) @
+    jfirst_N81676 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          (Jm_setAllBinaryGameLayerManager_1__hO ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), l_index⟩), l_allBinaryGameLayerManager⟩)
+          (Jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), l_index⟩), l_allBinaryGameLayerManager⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N80912)) @
-            jfirst_N80912 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N81676)) @
+            jfirst_N81676 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -104,7 +104,7 @@ CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CompositeRTSFormInput__m_processAtPoint_4__pOOOO ← {𝕊 ⟨this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_point⟩:
+CompositeRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint ← {𝕊 ⟨this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_point⟩:
   l_associatedRtsLayer ← 0
   l_rtsPlayerLayerInterface ← 0
   l_layerManager ← 0
@@ -119,23 +119,23 @@ CompositeRTSFormInput__m_processAtPoint_4__pOOOO ← {𝕊 ⟨this, p_associated
     l_point ↩ p_point
     l_scrollSelectionForm ↩ (Jm_getCurrentScrollSelectionForm_0 ⟨l_rtsPlayerLayerInterface⟩)
     "jR" ! 0 = jexc
-    l_index ↩ (Jm_getSelectedIndexForPoint_1__hO ⟨l_scrollSelectionForm, l_point⟩)
+    l_index ↩ (Jm_getSelectedIndexForPoint_1__hO__xGPoint ⟨l_scrollSelectionForm, l_point⟩)
     "jR" ! 0 = jexc
     ((0 ≠ (Jm_isStickyItemSelected_0 ⟨this⟩)) ◶ ⟨0, {𝕤 ⋄ (=´ ⟨l_associatedRtsLayer, (CollidableDestroyableDamageableLayer__s_getNullInstance_0 ⟨⟩)⟩)}⟩ @) ◶ ⟨{𝕤
       {𝕤
-        (Jm_processAtPoint_4__hOOOO ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), 1⟩), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point⟩)
+        (Jm_processAtPoint_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), 1⟩), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point⟩)
         "jR" ! 0 = jexc
       }⍟(>´ ⟨l_index, (Jr_aget ⟨(CompositeRTSFormInput__uget_itemIndex ⟨this⟩), 0⟩)⟩) @
     }, {𝕤
       {𝕤
-        (Jm_processAtPoint_4__hOOOO ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), 0⟩), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point⟩)
+        (Jm_processAtPoint_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), 0⟩), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point⟩)
         "jR" ! 0 = jexc
       }⍟(≤´ ⟨(Jm_getSelectedStickyItemIndex_0 ⟨this⟩), (Jr_aget ⟨(CompositeRTSFormInput__uget_itemIndex ⟨this⟩), 0⟩)⟩) @
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI ← {𝕊 ⟨this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_index⟩:
+CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ← {𝕊 ⟨this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_index⟩:
   l_associatedRtsLayer ← 0
   l_rtsPlayerLayerInterface ← 0
   l_layerManager ← 0
@@ -155,19 +155,19 @@ CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI ← {𝕊 ⟨this, p_asso
     "jR" ! 0 = jexc
     ((0 ≠ (Jm_isStickyItemSelected_0 ⟨this⟩)) ◶ ⟨0, {𝕤 ⋄ (=´ ⟨l_associatedRtsLayer, (CollidableDestroyableDamageableLayer__s_getNullInstance_0 ⟨⟩)⟩)}⟩ @) ◶ ⟨{𝕤
       {𝕤
-        (Jm_processGameSpecific_5__hOOOOI ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), 1⟩), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index⟩)
+        (Jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), 1⟩), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index⟩)
         "jR" ! 0 = jexc
       }⍟(>´ ⟨l_index, (Jr_aget ⟨(CompositeRTSFormInput__uget_itemIndex ⟨this⟩), 0⟩)⟩) @
     }, {𝕤
       {𝕤
-        (Jm_processGameSpecific_5__hOOOOI ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), 0⟩), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index⟩)
+        (Jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), 0⟩), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index⟩)
         "jR" ! 0 = jexc
       }⍟(≤´ ⟨(Jm_getSelectedStickyItemIndex_0 ⟨this⟩), (Jr_aget ⟨(CompositeRTSFormInput__uget_itemIndex ⟨this⟩), 0⟩)⟩) @
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CompositeRTSFormInput__m_processSticky_4__pOOOO ← {𝕊 ⟨this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_point⟩:
+CompositeRTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint ← {𝕊 ⟨this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_point⟩:
   l_associatedRtsLayer ← 0
   l_rtsPlayerLayerInterface ← 0
   l_layerManager ← 0
@@ -176,9 +176,9 @@ CompositeRTSFormInput__m_processSticky_4__pOOOO ← {𝕊 ⟨this, p_associatedR
   l_rtsPlayerLayerInterface ↩ p_rtsPlayerLayerInterface
   l_layerManager ↩ p_layerManager
   l_point ↩ p_point
-  (Jm_processSticky_4__hOOOO ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), 0⟩), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point⟩)
+  (Jm_processSticky_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), 0⟩), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point⟩)
 }
-CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI ← {𝕊 ⟨this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_index⟩:
+CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ← {𝕊 ⟨this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_index⟩:
   l_associatedRtsLayer ← 0
   l_rtsPlayerLayerInterface ← 0
   l_layerManager ← 0
@@ -191,7 +191,7 @@ CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI ← {𝕊 ⟨this, 
     l_layerManager ↩ p_layerManager
     l_item ↩ p_item
     l_index ↩ p_index
-    (Jm_processStickyGameSpecific_5__hOOOOI ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), 0⟩), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index⟩)
+    (Jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), 0⟩), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -215,12 +215,12 @@ CompositeRTSFormInput__m_setStickyItemSelected_1__pZ ← {𝕊 ⟨this, p_sticky
 CompositeRTSFormInput__m_getSelectedStickyItem_0 ← {𝕊 ⟨this⟩:
   (Jm_getSelectedStickyItem_0 ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), 0⟩)⟩)
 }
-CompositeRTSFormInput__m_setSelectedStickyItem_1__pO ← {𝕊 ⟨this, p_selectedStickyItem⟩:
+CompositeRTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem ← {𝕊 ⟨this, p_selectedStickyItem⟩:
   l_selectedStickyItem ← 0
   jrval ← 0
   {𝕤
     l_selectedStickyItem ↩ p_selectedStickyItem
-    (Jm_setSelectedStickyItem_1__hO ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), 0⟩), l_selectedStickyItem⟩)
+    (Jm_setSelectedStickyItem_1__hO__xABCustomItem ⟨(Jr_aget ⟨(CompositeRTSFormInput__uget_rtsFormInputArray ⟨this⟩), 0⟩), l_selectedStickyItem⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

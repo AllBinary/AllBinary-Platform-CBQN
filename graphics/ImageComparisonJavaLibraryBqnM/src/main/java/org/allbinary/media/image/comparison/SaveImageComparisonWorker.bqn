@@ -58,24 +58,24 @@ SaveImageComparisonWorker__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO ← {𝕊 ⟨this, p_imageComparisonResultsEvent⟩:
+SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent ← {𝕊 ⟨this, p_imageComparisonResultsEvent⟩:
   l_imageComparisonResultsEvent ← 0
   jrval ← 0
   {𝕤
     l_imageComparisonResultsEvent ↩ p_imageComparisonResultsEvent
-    (Jm_add_1__hO ⟨(SaveImageComparisonWorker__uget_imageComparisonInfoVector ⟨this⟩), l_imageComparisonResultsEvent⟩)
+    (Jm_add_1__hO__xImageComparisonResultsEvent ⟨(SaveImageComparisonWorker__uget_imageComparisonInfoVector ⟨this⟩), l_imageComparisonResultsEvent⟩)
     "jR" ! 0 = jexc
     (Jm_run_0 ⟨this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SaveImageComparisonWorker__m_onEvent_1__pO ← {𝕊 ⟨this, p_allBinaryEventObject⟩:
+SaveImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_allBinaryEventObject⟩:
   l_allBinaryEventObject ← 0
   jrval ← 0
   {𝕤
     l_allBinaryEventObject ↩ p_allBinaryEventObject
-    (Jm_onImageComparisonResultsEvent_1__hO ⟨this, l_allBinaryEventObject⟩)
+    (Jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent ⟨this, l_allBinaryEventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -128,7 +128,7 @@ SaveImageComparisonWorker__m_run_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_remove_1__hO ⟨(SaveImageComparisonWorker__uget_imageComparisonInfoVector ⟨this⟩), l_imageComparisonInfo⟩)
+          (Jm_remove_1__hO__xImageComparisonResult ⟨(SaveImageComparisonWorker__uget_imageComparisonInfoVector ⟨this⟩), l_imageComparisonInfo⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

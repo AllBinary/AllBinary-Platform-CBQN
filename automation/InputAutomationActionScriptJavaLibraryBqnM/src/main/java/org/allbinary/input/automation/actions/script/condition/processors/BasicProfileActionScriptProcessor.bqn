@@ -74,19 +74,19 @@ BasicProfileActionScriptProcessor__new_1 ← {𝕊 ⟨p_label⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicProfileActionScriptProcessor__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_actionEvent⟩:
+BasicProfileActionScriptProcessor__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_actionEvent⟩:
   l_actionEvent ← 0
   l_profileActionScriptConditionInterface ← 0
   jrval ← 0
   {𝕤
     l_actionEvent ↩ p_actionEvent
-    (ProfileActionScriptItem__m_actionPerformed_1__hO ⟨this, l_actionEvent⟩)
+    (ProfileActionScriptItem__m_actionPerformed_1__hO__xActionEvent ⟨this, l_actionEvent⟩)
     "jR" ! 0 = jexc
     {𝕤
       {𝕤
         l_profileActionScriptConditionInterface ↩ (Jm_getParent_0 ⟨this⟩)
         "jR" ! 0 = jexc
-        (Jm_removeProcessor_1__hO ⟨l_profileActionScriptConditionInterface, this⟩)
+        (Jm_removeProcessor_1__hO__xProfileActionScriptProcessorInterface ⟨l_profileActionScriptConditionInterface, this⟩)
         "jR" ! 0 = jexc
         (Jm_updateJTree_0 ⟨(Jm_getJTreeInterface_0 ⟨(JTreeInterfaceFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
         "jR" ! 0 = jexc
@@ -95,7 +95,7 @@ BasicProfileActionScriptProcessor__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicProfileActionScriptProcessor__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+BasicProfileActionScriptProcessor__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   jrval ← 0

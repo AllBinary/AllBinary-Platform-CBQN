@@ -51,7 +51,7 @@ WizardWebStoreAdminUserFactory__new_0 ← {𝕊 ⟨⟩:
 WizardWebStoreAdminUserFactory__m_getInstance_0 ← {𝕊 ⟨this⟩:
   (WizardWebStoreAdminUser__new_0 ⟨⟩)
 }
-WizardWebStoreAdminUserFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+WizardWebStoreAdminUserFactory__m_getInstance_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_hashMap ↩ p_hashMap
   (WizardWebStoreAdminUser__new_1 ⟨l_hashMap⟩)

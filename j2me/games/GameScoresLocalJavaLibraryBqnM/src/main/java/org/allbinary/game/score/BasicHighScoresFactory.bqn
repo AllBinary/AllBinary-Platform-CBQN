@@ -55,7 +55,7 @@ BasicHighScoresFactory__new_2 ← {𝕊 ⟨p_abeClientInformation, p_softwareInf
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicHighScoresFactory__m_fetchHighScores_2__pOO ← {𝕊 ⟨this, p_gameInfo, p_highScoresResultsListener⟩:
+BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener ← {𝕊 ⟨this, p_gameInfo, p_highScoresResultsListener⟩:
   l_gameInfo ← 0
   l_highScoresResultsListener ← 0
   jrval ← 0
@@ -64,12 +64,12 @@ BasicHighScoresFactory__m_fetchHighScores_2__pOO ← {𝕊 ⟨this, p_gameInfo, 
     l_highScoresResultsListener ↩ p_highScoresResultsListener
     (Jm_putF_3__hSOS ⟨(BasicHighScoresFactory__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_0ecc72e6000a2d22"⟩)⟩), this, (BasicHighScoresFactory__uget_FETCH ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_fetchHighScoresPreload_3__hOOZ ⟨this, l_gameInfo, l_highScoresResultsListener, 1⟩)
+    (Jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean ⟨this, l_gameInfo, l_highScoresResultsListener, 1⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ ← {𝕊 ⟨this, p_gameInfo, p_highScoresResultsListener, p_preload⟩:
+BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean ← {𝕊 ⟨this, p_gameInfo, p_highScoresResultsListener, p_preload⟩:
   l_gameInfo ← 0
   l_highScoresResultsListener ← 0
   l_preload ← 0

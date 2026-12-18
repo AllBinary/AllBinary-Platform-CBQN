@@ -409,7 +409,7 @@ FileLog__s_put_4__pSOSO ← {𝕊 ⟨p_specialMessage, p_anyType, p_functionName
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟((Jr_classNameOf ⟨l_anyType⟩) ≠ 0) @
-          l_message ↩ (Jm_get_4__hSSSO ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
+          l_message ↩ (Jm_get_4__hSSSO__xString_String_String_Throwable ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -502,7 +502,7 @@ FileLog__s_put_4__pSSSO ← {𝕊 ⟨p_specialMessage, p_className, p_functionNa
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(l_specialMessage = 0) @
-          l_message ↩ (Jm_get_4__hSSSO ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
+          l_message ↩ (Jm_get_4__hSSSO__xString_String_String_Exception ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

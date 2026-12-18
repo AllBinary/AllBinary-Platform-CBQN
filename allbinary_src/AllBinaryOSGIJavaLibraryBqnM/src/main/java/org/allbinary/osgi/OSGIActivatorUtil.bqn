@@ -77,7 +77,7 @@ OSGIActivatorUtil__s_registerAsService_4__pOOSO ← {𝕊 ⟨p_bundleContext, p_
     l_anyType ↩ p_anyType
     l_serviceName ↩ p_serviceName
     l_properties ↩ p_properties
-    l_serviceRegistration ↩ (Jm_registerService_3__hSOO ⟨l_bundleContext, l_serviceName, l_anyType, l_properties⟩)
+    l_serviceRegistration ↩ (Jm_registerService_3__hSOO__xString_Any_ABHashtable ⟨l_bundleContext, l_serviceName, l_anyType, l_properties⟩)
     "jR" ! 0 = jexc
     l_serviceReference ↩ (Jm_getReference_0 ⟨l_serviceRegistration⟩)
     "jR" ! 0 = jexc

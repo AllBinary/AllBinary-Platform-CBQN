@@ -62,7 +62,7 @@ ItemPaintableFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ItemPaintableFactory__clinit ⟨⟩)
   (ItemPaintableFactory__sget_instance ⟨⟩)
 }
-ItemPaintableFactory__m_getInstanceItemPaintable_1__pO ← {𝕊 ⟨this, p_paintableForm⟩:
+ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm ← {𝕊 ⟨this, p_paintableForm⟩:
   l_paintableForm ← 0
   l_paintableForm ↩ p_paintableForm
   (ItemPaintableFactory__sget_instance ⟨⟩)

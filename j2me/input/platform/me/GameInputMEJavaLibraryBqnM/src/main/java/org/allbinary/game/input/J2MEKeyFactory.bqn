@@ -98,7 +98,7 @@ J2MEKeyFactory__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-J2MEKeyFactory__m_isSubmission_1__pO ← {𝕊 ⟨this, p_input⟩:
+J2MEKeyFactory__m_isSubmission_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (Jgetf_FIRE ⟨(J2MEKeyFactory__uget_gameKeyFactory ⟨this⟩)⟩)⟩) ◶ ⟨{𝕤
@@ -107,7 +107,7 @@ J2MEKeyFactory__m_isSubmission_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-J2MEKeyFactory__m_isDelete_1__pO ← {𝕊 ⟨this, p_input⟩:
+J2MEKeyFactory__m_isDelete_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (Jgetf_GAME_D ⟨(J2MEKeyFactory__uget_gameKeyFactory ⟨this⟩)⟩)⟩) ◶ ⟨{𝕤
@@ -116,12 +116,12 @@ J2MEKeyFactory__m_isDelete_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-J2MEKeyFactory__m_isBackSpace_1__pO ← {𝕊 ⟨this, p_input⟩:
+J2MEKeyFactory__m_isBackSpace_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   0
 }
-J2MEKeyFactory__m_isUp_1__pO ← {𝕊 ⟨this, p_input⟩:
+J2MEKeyFactory__m_isUp_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (Jgetf_UP ⟨(J2MEKeyFactory__uget_gameKeyFactory ⟨this⟩)⟩)⟩) ◶ ⟨{𝕤
@@ -130,7 +130,7 @@ J2MEKeyFactory__m_isUp_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-J2MEKeyFactory__m_isDown_1__pO ← {𝕊 ⟨this, p_input⟩:
+J2MEKeyFactory__m_isDown_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (Jgetf_DOWN ⟨(J2MEKeyFactory__uget_gameKeyFactory ⟨this⟩)⟩)⟩) ◶ ⟨{𝕤
@@ -139,7 +139,7 @@ J2MEKeyFactory__m_isDown_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-J2MEKeyFactory__m_isLeft_1__pO ← {𝕊 ⟨this, p_input⟩:
+J2MEKeyFactory__m_isLeft_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (Jgetf_LEFT ⟨(J2MEKeyFactory__uget_gameKeyFactory ⟨this⟩)⟩)⟩) ◶ ⟨{𝕤
@@ -148,7 +148,7 @@ J2MEKeyFactory__m_isLeft_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-J2MEKeyFactory__m_isRight_1__pO ← {𝕊 ⟨this, p_input⟩:
+J2MEKeyFactory__m_isRight_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (Jgetf_RIGHT ⟨(J2MEKeyFactory__uget_gameKeyFactory ⟨this⟩)⟩)⟩) ◶ ⟨{𝕤
@@ -157,7 +157,7 @@ J2MEKeyFactory__m_isRight_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-J2MEKeyFactory__m_isEnter_1__pO ← {𝕊 ⟨this, p_input⟩:
+J2MEKeyFactory__m_isEnter_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (Jgetf_FIRE ⟨(J2MEKeyFactory__uget_gameKeyFactory ⟨this⟩)⟩)⟩) ◶ ⟨{𝕤

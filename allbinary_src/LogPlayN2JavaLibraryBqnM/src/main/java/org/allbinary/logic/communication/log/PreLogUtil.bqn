@@ -72,13 +72,13 @@ PreLogUtil__s_put_3__pSOS ← {𝕊 ⟨p_specialMessage, p_anyType, p_functionNa
     l_specialMessage ↩ p_specialMessage
     l_anyType ↩ p_anyType
     l_functionName ↩ p_functionName
-    l_className ↩ (PreLogUtil__s_getClassName_1__hO ⟨l_anyType⟩)
+    l_className ↩ (PreLogUtil__s_getClassName_1__hO__xAny ⟨l_anyType⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_className ↩ (Jgetf_EMPTY ⟨(CommonStrings__s_getInstance_0 ⟨⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(l_className = 0) @
-    l_className ↩ (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), l_className⟩), (Jgetf_FORWARD_SLASH ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_anyType⟩)⟩)⟩)
+    l_className ↩ (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), l_className⟩), (Jgetf_FORWARD_SLASH ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO__xAny ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_anyType⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_message ↩ (Jm_getS_3__hSSS ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage⟩)
     "jR" ! 0 = jexc
@@ -101,17 +101,17 @@ PreLogUtil__s_putOE_4__pSOSO ← {𝕊 ⟨p_specialMessage, p_anyType, p_functio
     l_anyType ↩ p_anyType
     l_functionName ↩ p_functionName
     l_exception ↩ p_exception
-    l_className ↩ (PreLogUtil__s_getClassName_1__hO ⟨l_anyType⟩)
+    l_className ↩ (PreLogUtil__s_getClassName_1__hO__xAny ⟨l_anyType⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_className ↩ (Jgetf_EMPTY ⟨(CommonStrings__s_getInstance_0 ⟨⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(l_className = 0) @
-    l_className ↩ (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), l_className⟩), (Jgetf_FORWARD_SLASH ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_anyType⟩)⟩)⟩)
+    l_className ↩ (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), l_className⟩), (Jgetf_FORWARD_SLASH ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO__xAny ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_anyType⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_message ↩ (Jm_get_4__hSSSO ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
+    l_message ↩ (Jm_get_4__hSSSO__xString_String_String_Any ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
     "jR" ! 0 = jexc
-    (Jm_error_2__hSO ⟨(Jm_log_0 ⟨(PlayN__s_getInstance_0 ⟨⟩)⟩), (Jr_concat ⟨(PreLogUtil__sget_LOG_SUCCESS ⟨⟩), l_message⟩), l_exception⟩)
+    (Jm_error_2__hSO__xString_Throwable ⟨(Jm_log_0 ⟨(PlayN__s_getInstance_0 ⟨⟩)⟩), (Jr_concat ⟨(PreLogUtil__sget_LOG_SUCCESS ⟨⟩), l_message⟩), l_exception⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -147,9 +147,9 @@ PreLogUtil__s_putSE_4__pSSSO ← {𝕊 ⟨p_specialMessage, p_className, p_funct
     l_className ↩ p_className
     l_functionName ↩ p_functionName
     l_exception ↩ p_exception
-    l_message ↩ (Jm_get_4__hSSSO ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
+    l_message ↩ (Jm_get_4__hSSSO__xString_String_String_Any ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
     "jR" ! 0 = jexc
-    (Jm_error_2__hSO ⟨(Jm_log_0 ⟨(PlayN__s_getInstance_0 ⟨⟩)⟩), (Jr_concat ⟨(PreLogUtil__sget_LOG_SUCCESS ⟨⟩), l_message⟩), l_exception⟩)
+    (Jm_error_2__hSO__xString_Throwable ⟨(Jm_log_0 ⟨(PlayN__s_getInstance_0 ⟨⟩)⟩), (Jr_concat ⟨(PreLogUtil__sget_LOG_SUCCESS ⟨⟩), l_message⟩), l_exception⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

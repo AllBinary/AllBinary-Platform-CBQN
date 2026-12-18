@@ -137,7 +137,7 @@ BuildingInfoHudPaintable__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BuildingInfoHudPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   l_totalLength ← 0
@@ -148,47 +148,47 @@ BuildingInfoHudPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphic
     "jR" ! 0 = jexc
     l_totalLength ↩ (Ji ⟨(+´ ⟨(Jm_length_0 ⟨(BuildingInfoHudPaintable__uget_HEALTH ⟨this⟩)⟩), (Jm_getTotalDigits_1__hI ⟨(MathUtil__s_getInstance_0 ⟨⟩), (BuildingInfoHudPaintable__uget_currentHealth ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setX_1__hU ⟨(BuildingInfoHudPaintable__uget_maxHealthHud ⟨this⟩), (Ji ⟨(+´ ⟨(BuildingInfoHudPaintable__uget_textX ⟨this⟩), (MyFontProcessor__s_defaultStringWidth_2__hOI ⟨l_font, l_totalLength⟩)⟩)⟩)⟩)
+    (Jm_setX_1__hU ⟨(BuildingInfoHudPaintable__uget_maxHealthHud ⟨this⟩), (Ji ⟨(+´ ⟨(BuildingInfoHudPaintable__uget_textX ⟨this⟩), (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int ⟨l_font, l_totalLength⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (BuildingInfoHudPaintable__uset_myFontProcessor ⟨this, (MyFontProcessor__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BuildingInfoHudPaintable__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   jrval ← 0
   {𝕤
     l_basicColor ↩ p_basicColor
-    (SelectionHudPaintable__m_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
-    (Jm_setBasicColorP_1__hO ⟨(BuildingInfoHudPaintable__uget_productivityHud ⟨this⟩), l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨(BuildingInfoHudPaintable__uget_productivityHud ⟨this⟩), l_basicColor⟩)
     "jR" ! 0 = jexc
-    (Jm_setBasicColorP_1__hO ⟨(BuildingInfoHudPaintable__uget_efficiencyHud ⟨this⟩), l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨(BuildingInfoHudPaintable__uget_efficiencyHud ⟨this⟩), l_basicColor⟩)
     "jR" ! 0 = jexc
-    (Jm_setBasicColorP_1__hO ⟨(BuildingInfoHudPaintable__uget_healthHud ⟨this⟩), l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨(BuildingInfoHudPaintable__uget_healthHud ⟨this⟩), l_basicColor⟩)
     "jR" ! 0 = jexc
-    (Jm_setBasicColorP_1__hO ⟨(BuildingInfoHudPaintable__uget_maxHealthHud ⟨this⟩), l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨(BuildingInfoHudPaintable__uget_maxHealthHud ⟨this⟩), l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BuildingInfoHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+BuildingInfoHudPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (SelectionHudPaintable__m_paint_1__hO ⟨this, l_graphics⟩)
+    (SelectionHudPaintable__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_process_1__hO ⟨(BuildingInfoHudPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(BuildingInfoHudPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(BuildingInfoHudPaintable__uget_productivityHud ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(BuildingInfoHudPaintable__uget_productivityHud ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(BuildingInfoHudPaintable__uget_efficiencyHud ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(BuildingInfoHudPaintable__uget_efficiencyHud ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(BuildingInfoHudPaintable__uget_healthHud ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(BuildingInfoHudPaintable__uget_healthHud ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(BuildingInfoHudPaintable__uget_maxHealthHud ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(BuildingInfoHudPaintable__uget_maxHealthHud ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_paintXY_3__hOUU ⟨(Jm_getAnimationInterface_0 ⟨this⟩), l_graphics, (BuildingInfoHudPaintable__uget_imageX ⟨this⟩), (BuildingInfoHudPaintable__uget_y ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -218,20 +218,20 @@ BuildingInfoHudPaintable__m_updateSelectionInfo_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BuildingInfoHudPaintable__m_setRtsLayer_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   l_rtsLayer ↩ p_rtsLayer
   (BuildingInfoHudPaintable__uset_rtsLayer ⟨this, l_rtsLayer⟩)
   0
 }
-# jclass BuildingNumberHud extends SelectionHudPaintable
+# jclass BuildingNumberHud extends NumberStringHud
 # jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 # jouter BuildingNumberHud BuildingInfoHudPaintable
 buildingNumberHud__sinit ← 0
 BuildingNumberHud__clinit ← {𝕊 ⟨⟩:
   (buildingNumberHud__sinit ≠ 0) ◶ ⟨{𝕤
     buildingNumberHud__sinit ↩ 1
-    (SelectionHudPaintable__clinit ⟨⟩)
+    (NumberStringHud__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -240,7 +240,7 @@ BuildingNumberHud__clinit ← {𝕊 ⟨⟩:
 BuildingNumberHud__initFields ← {𝕊 ⟨this⟩:
   0
 }
-BuildingInfoHudPaintable__init_9 ← {𝕊 ⟨this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement⟩:
+BuildingNumberHud__init_9 ← {𝕊 ⟨this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement⟩:
   l_label ← 0
   l_maximum ← 0
   l_basicHudFactory ← 0
@@ -261,48 +261,48 @@ BuildingInfoHudPaintable__init_9 ← {𝕊 ⟨this, p_label, p_maximum, p_basicH
     l_row ↩ p_row
     l_prefixLength ↩ p_prefixLength
     l_positionBeforeMeasurement ↩ p_positionBeforeMeasurement
-    (SelectionHudPaintable__init_6 ⟨this, l_label, l_maximum, (Jgetf_ABSOLUTE ⟨l_basicHudFactory⟩), (Jgetf_HORIZONTAL ⟨l_basicHudFactory⟩), 0, l_basicColor⟩)
+    (NumberStringHud__init_6 ⟨this, l_label, l_maximum, (Jgetf_ABSOLUTE ⟨l_basicHudFactory⟩), (Jgetf_HORIZONTAL ⟨l_basicHudFactory⟩), 0, l_basicColor⟩)
     "jR" ! 0 = jexc
-    (BuildingInfoHudPaintable__initFields ⟨this⟩)
-    (BuildingInfoHudPaintable__uset_baseTextX ⟨this, l_baseTextX⟩)
-    (BuildingInfoHudPaintable__uset_baseY ⟨this, l_baseY⟩)
-    (BuildingInfoHudPaintable__uset_row ⟨this, l_row⟩)
-    (BuildingInfoHudPaintable__uset_prefixLength ⟨this, l_prefixLength⟩)
-    (BuildingInfoHudPaintable__uset_positionBeforeMeasurement ⟨this, l_positionBeforeMeasurement⟩)
+    (BuildingNumberHud__initFields ⟨this⟩)
+    (BuildingNumberHud__uset_baseTextX ⟨this, l_baseTextX⟩)
+    (BuildingNumberHud__uset_baseY ⟨this, l_baseY⟩)
+    (BuildingNumberHud__uset_row ⟨this, l_row⟩)
+    (BuildingNumberHud__uset_prefixLength ⟨this, l_prefixLength⟩)
+    (BuildingNumberHud__uset_positionBeforeMeasurement ⟨this, l_positionBeforeMeasurement⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BuildingInfoHudPaintable__new_9 ← {𝕊 ⟨p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement⟩:
+BuildingNumberHud__new_9 ← {𝕊 ⟨p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (BuildingInfoHudPaintable__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_BuildingInfoHudPaintable, jsize_BuildingInfoHudPaintable⟩)
-    (BuildingInfoHudPaintable__init_9 ⟨this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement⟩)
+    (BuildingNumberHud__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_BuildingNumberHud, jsize_BuildingNumberHud⟩)
+    (BuildingNumberHud__init_9 ⟨this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BuildingInfoHudPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
     {𝕤
-      (SelectionHudPaintable__m_updateMeasurement_1__hO ⟨this, l_graphics⟩)
+      (NumberStringHud__m_updateMeasurement_1__hO__xGraphics ⟨this, l_graphics⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(BuildingInfoHudPaintable__uget_positionBeforeMeasurement ⟨this⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(BuildingNumberHud__uget_positionBeforeMeasurement ⟨this⟩)⟩)) @
     l_font ↩ (Jm_getFont_0 ⟨l_graphics⟩)
     "jR" ! 0 = jexc
-    (BuildingInfoHudPaintable__uset_updateMaxWidth ⟨this, (Ji ⟨(+´ ⟨(BuildingInfoHudPaintable__uget_baseTextX ⟨this⟩), (Ji ⟨(Jr_imul ⟨(BuildingInfoHudPaintable__uget_prefixLength ⟨this⟩), (Jm_getHeight_0 ⟨l_font⟩)⟩)⟩)⟩)⟩)⟩)
+    (BuildingNumberHud__uset_updateMaxWidth ⟨this, (Ji ⟨(+´ ⟨(BuildingNumberHud__uget_baseTextX ⟨this⟩), (Ji ⟨(Jr_imul ⟨(BuildingNumberHud__uget_prefixLength ⟨this⟩), (Jm_getHeight_0 ⟨l_font⟩)⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (BuildingInfoHudPaintable__uset_updateMaxHeight ⟨this, (Ji ⟨(+´ ⟨(BuildingInfoHudPaintable__uget_baseY ⟨this⟩), (Ji ⟨(Jr_imul ⟨(BuildingInfoHudPaintable__uget_row ⟨this⟩), (Jm_getHeight_0 ⟨l_font⟩)⟩)⟩)⟩)⟩)⟩)
+    (BuildingNumberHud__uset_updateMaxHeight ⟨this, (Ji ⟨(+´ ⟨(BuildingNumberHud__uget_baseY ⟨this⟩), (Ji ⟨(Jr_imul ⟨(BuildingNumberHud__uget_row ⟨this⟩), (Jm_getHeight_0 ⟨l_font⟩)⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (SelectionHudPaintable__m_updateMeasurement_1__hO ⟨this, l_graphics⟩)
+      (NumberStringHud__m_updateMeasurement_1__hO__xGraphics ⟨this, l_graphics⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (BuildingInfoHudPaintable__uget_positionBeforeMeasurement ⟨this⟩)) @
+    }⍟(0 ≠ (BuildingNumberHud__uget_positionBeforeMeasurement ⟨this⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }

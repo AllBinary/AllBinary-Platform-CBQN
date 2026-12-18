@@ -103,13 +103,13 @@ ImageCache__m_get_3__pSII ← {𝕊 ⟨this, p_caller, p_width, p_height⟩:
         "jR" ! 0 = jexc
         (ImageCache__uset_nextIndex ⟨this, (Ji ⟨((ImageCache__uget_nextIndex ⟨this⟩) + 1)⟩)⟩)
       }⍟(l_foundIndex = (- 1)) @
-      (Jm_add_1__hO ⟨(Jr_aget ⟨(ImageCache__uget_listOfList ⟨this⟩), l_foundIndex⟩), l_image⟩)
+      (Jm_add_1__hO__xImage ⟨(Jr_aget ⟨(ImageCache__uget_listOfList ⟨this⟩), l_foundIndex⟩), l_image⟩)
       "jR" ! 0 = jexc
     }⍟(=´ ⟨l_image, (NullImage__sget_NULL_IMAGE ⟨⟩)⟩) @
     l_image
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_get_1__pO ← {𝕊 ⟨this, p_key⟩:
+ImageCache__m_get_1__pO__xAny ← {𝕊 ⟨this, p_key⟩:
   l_key ← 0
   l_resourceUtil ← 0
   l_resourceId ← 0
@@ -121,9 +121,9 @@ ImageCache__m_get_1__pO ← {𝕊 ⟨this, p_key⟩:
     l_key ↩ p_key
     l_resourceUtil ↩ (ResourceUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_resourceId ↩ (Jm_getResourceId_1__hO ⟨l_resourceUtil, l_key⟩)
+    l_resourceId ↩ (Jm_getResourceId_1__hO__xString ⟨l_resourceUtil, l_key⟩)
     "jR" ! 0 = jexc
-    l_image ↩ (Jm_getImage_1__hO ⟨this, l_resourceId⟩)
+    l_image ↩ (Jm_getImage_1__hO__xInteger ⟨this, l_resourceId⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_inputStream ↩ 0
@@ -131,7 +131,7 @@ ImageCache__m_get_1__pO ← {𝕊 ⟨this, p_key⟩:
       {𝕤
         {𝕤
           (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-            l_image ↩ (Jm_createImage_2__hOO ⟨this, l_key, l_inputStream⟩)
+            l_image ↩ (Jm_createImage_2__hOO__xAny_InputStream ⟨this, l_key, l_inputStream⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -156,23 +156,23 @@ ImageCache__m_get_1__pO ← {𝕊 ⟨this, p_key⟩:
         "jR" ! 0 = jexc
         (Thread__s_sleep_1__hI ⟨100⟩)
         "jR" ! 0 = jexc
-        l_image ↩ (Jm_createImage_2__hOO ⟨this, l_key, l_inputStream⟩)
+        l_image ↩ (Jm_createImage_2__hOO__xAny_InputStream ⟨this, l_key, l_inputStream⟩)
         "jR" ! 0 = jexc
       }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
       "jR" ! 0 = jexc
-      (Jm_put_2__hOO ⟨(ImageCache__uget_hashtable ⟨this⟩), l_resourceId, l_image⟩)
+      (Jm_put_2__hOO__xInteger_Image ⟨(ImageCache__uget_hashtable ⟨this⟩), l_resourceId, l_image⟩)
       "jR" ! 0 = jexc
     }⍟(=´ ⟨l_image, (NullImage__sget_NULL_IMAGE ⟨⟩)⟩) @
     l_image
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_getIndex_1__pO ← {𝕊 ⟨this, p_key⟩:
+ImageCache__m_getIndex_1__pO__xAny ← {𝕊 ⟨this, p_key⟩:
   l_key ← 0
   l_gdResources ← 0
   l_resourceStringArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N77521 ← 0
+  jfirst_N77746 ← 0
   jrval ← 0
   {𝕤
     l_key ↩ p_key
@@ -181,11 +181,11 @@ ImageCache__m_getIndex_1__pO ← {𝕊 ⟨this, p_key⟩:
     l_resourceStringArray ↩ (Jgetf_resourceStringArray ⟨l_gdResources⟩)
     l_size ↩ (Jr_alen ⟨l_resourceStringArray⟩)
     l_index ↩ 0
-    jfirst_N77521 ↩ 1
+    jfirst_N77746 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77521)) @
-    jfirst_N77521 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N77746)) @
+    jfirst_N77746 ↩ 0
     {𝕤
       (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
         {𝕤
@@ -194,25 +194,25 @@ ImageCache__m_getIndex_1__pO ← {𝕊 ⟨this, p_key⟩:
         }⍟(=´ ⟨(Jr_aget ⟨l_resourceStringArray, l_index⟩), l_key⟩) @
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N77521)) @
-          jfirst_N77521 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N77746)) @
+          jfirst_N77746 ↩ 0
         1
       }⟩ @
     } •_while_ ⊢ 1
     "jR" ! 0 = jexc
-    (Jm_putF_3__hSOS ⟨(ImageCache__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_1d069fa4ad133694"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_key⟩)⟩)⟩), this, (Jgetf_RUN ⟨(ImageCache__uget_commonStrings ⟨this⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(ImageCache__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_1d069fa4ad133694"⟩)⟩)⟩), (Jm_toString_1__hO__xAny ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_key⟩)⟩)⟩), this, (Jgetf_RUN ⟨(ImageCache__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jthrow ⟨(RuntimeException__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_createImage_2__pOO ← {𝕊 ⟨this, p_key, p_inputStream⟩:
+ImageCache__m_createImage_2__pOO__xAny_InputStream ← {𝕊 ⟨this, p_key, p_inputStream⟩:
   l_key ← 0
   l_inputStream ← 0
   l_key ↩ p_key
   l_inputStream ↩ p_inputStream
-  (Image__s_createImageLater_3__hOII ⟨l_key, (- 1), (- 1)⟩)
+  (Image__s_createImageLater_3__hOII__xString_int_int ⟨l_key, (- 1), (- 1)⟩)
 }
 ImageCache__m_isLazy_0 ← {𝕊 ⟨this⟩:
   jrval ← 0

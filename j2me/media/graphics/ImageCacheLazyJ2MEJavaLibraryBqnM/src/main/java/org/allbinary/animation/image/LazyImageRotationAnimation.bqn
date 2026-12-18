@@ -75,7 +75,7 @@ LazyImageRotationAnimation__init_5 ← {𝕊 ⟨this, p_layoutIndex, p_instanceI
     (LazyImageRotationAnimation__uset_NULL_INDEX_ANIMATION ⟨this, (Jm_getInstance_1__hI ⟨(NullRotationAnimationFactory__s_getFactoryInstance_0 ⟨⟩), 0⟩)⟩)
     "jR" ! 0 = jexc
     # local class ActualRotationAnimation
-    (LazyImageRotationAnimation__uset_animation ⟨this, (ActualRotationAnimation__new_1 ⟨this⟩)⟩)
+    (LazyImageRotationAnimation__uset_animation ⟨this, (ActualRotationAnimation__initCaptured ⟨(ActualRotationAnimation__new_1 ⟨this⟩), l_animationBehavior⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -105,7 +105,7 @@ LazyImageRotationAnimation__m_setRealAnimation_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setState_1__hO ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_animation⟩)
+          (Jm_setState_1__hO__xIndexedAnimation ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_animation⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -141,12 +141,12 @@ LazyImageRotationAnimation__m_setScale_2__pDD ← {𝕊 ⟨this, p_scaleX, p_sca
 LazyImageRotationAnimation__m_getAnimationBehavior_0 ← {𝕊 ⟨this⟩:
   (Jm_getAnimationBehavior_0 ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩)⟩)
 }
-LazyImageRotationAnimation__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
+LazyImageRotationAnimation__m_set_1__pO__xGL ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   jrval ← 0
   {𝕤
     l_gl ↩ p_gl
-    (Jm_set_1__hO ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_gl⟩)
+    (Jm_set_1__hO__xGL ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_gl⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -253,12 +253,12 @@ LazyImageRotationAnimation__m_previousRotationZ_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LazyImageRotationAnimation__m_changeBasicColor_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+LazyImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   jrval ← 0
   {𝕤
     l_basicColor ↩ p_basicColor
-    (Jm_changeBasicColor_1__hO ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_basicColor⟩)
+    (Jm_changeBasicColor_1__hO__xBasicColor ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -330,12 +330,12 @@ LazyImageRotationAnimation__m_previousFrame_0 ← {𝕊 ⟨this⟩:
 LazyImageRotationAnimation__m_isLastFrame_0 ← {𝕊 ⟨this⟩:
   (Jm_isLastFrame_0 ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩)⟩)
 }
-LazyImageRotationAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequence⟩:
+LazyImageRotationAnimation__m_setSequence_1__pA__xintA ← {𝕊 ⟨this, p_sequence⟩:
   l_sequence ← 0
   jrval ← 0
   {𝕤
     l_sequence ↩ p_sequence
-    (Jm_setSequence_1__hA ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_sequence⟩)
+    (Jm_setSequence_1__hA__xintA ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_sequence⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -346,7 +346,7 @@ LazyImageRotationAnimation__m_getSequence_0 ← {𝕊 ⟨this⟩:
 LazyImageRotationAnimation__m_getWidth_0 ← {𝕊 ⟨this⟩:
   (Jm_getWidth_0 ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩)⟩)
 }
-LazyImageRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+LazyImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -356,12 +356,12 @@ LazyImageRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x
     l_graphics ↩ p_graphics
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_paintXY_3__hOII ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_graphics, l_x, l_y⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_graphics, l_x, l_y⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           "jB" ! 0
-            (Jm_paintXY_3__hOII ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_graphics, l_x, l_y⟩)
+            (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_graphics, l_x, l_y⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -376,7 +376,7 @@ LazyImageRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII ← {𝕊 ⟨this, p_graphics, p_x, p_y, p_z⟩:
+LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y, p_z⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -388,12 +388,12 @@ LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII ← {𝕊 ⟨this, p_graph
     l_x ↩ p_x
     l_y ↩ p_y
     l_z ↩ p_z
-    (Jm_paintThreedXYZ_4__hOIII ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_graphics, l_x, l_y, l_z⟩)
+    (Jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_graphics, l_x, l_y, l_z⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           "jB" ! 0
-            (Jm_paintThreedXYZ_4__hOIII ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_graphics, l_x, l_y, l_z⟩)
+            (Jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ⟨(LazyImageRotationAnimation__uget_animation ⟨this⟩), l_graphics, l_x, l_y, l_z⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -421,7 +421,15 @@ LazyImageRotationAnimation__m_toString_0 ← {𝕊 ⟨this⟩:
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 # jclass ActualRotationAnimation extends RotationAnimation
-# jfield ActualRotationAnimation lazyImageRotationAnimation index
+# jfield ActualRotationAnimation c_animationBehavior lazyImageRotationAnimation index
+ActualRotationAnimation__initCaptured ← {𝕊 ⟨this, p_c_animationBehavior⟩:
+  (this = 0) ◶ ⟨{𝕤
+    (ActualRotationAnimation__uset_c_animationBehavior ⟨this, p_c_animationBehavior⟩)
+    this
+  }, {𝕤
+    0
+  }⟩ @
+}
 # jouter ActualRotationAnimation LazyImageRotationAnimation
 actualRotationAnimation__sinit ← 0
 ActualRotationAnimation__clinit ← {𝕊 ⟨⟩:
@@ -436,39 +444,39 @@ ActualRotationAnimation__clinit ← {𝕊 ⟨⟩:
 ActualRotationAnimation__initFields ← {𝕊 ⟨this⟩:
   0
 }
-LazyImageRotationAnimation__init_1 ← {𝕊 ⟨this, p_lazyImageRotationAnimation⟩:
+ActualRotationAnimation__init_1 ← {𝕊 ⟨this, p_lazyImageRotationAnimation⟩:
   l_lazyImageRotationAnimation ← 0
   jrval ← 0
   {𝕤
     l_lazyImageRotationAnimation ↩ p_lazyImageRotationAnimation
-    (RotationAnimation__init_3 ⟨this, (AngleInfo__s_getInstance_1__hI ⟨(Jgetf_QUARTER_TOTAL_ANGLE ⟨(AngleFactory__s_getInstance_0 ⟨⟩)⟩)⟩), (CircularIndexUtil__s_createInstance_1__hI ⟨4⟩), (LazyImageRotationAnimation__uget_animationBehavior ⟨this⟩)⟩)
+    (RotationAnimation__init_3 ⟨this, (AngleInfo__s_getInstance_1__hI ⟨(Jgetf_QUARTER_TOTAL_ANGLE ⟨(AngleFactory__s_getInstance_0 ⟨⟩)⟩)⟩), (CircularIndexUtil__s_createInstance_1__hI ⟨4⟩), (ActualRotationAnimation__uget_c_animationBehavior ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (LazyImageRotationAnimation__initFields ⟨this⟩)
-    (LazyImageRotationAnimation__uset_lazyImageRotationAnimation ⟨this, l_lazyImageRotationAnimation⟩)
+    (ActualRotationAnimation__initFields ⟨this⟩)
+    (ActualRotationAnimation__uset_lazyImageRotationAnimation ⟨this, l_lazyImageRotationAnimation⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LazyImageRotationAnimation__new_1 ← {𝕊 ⟨p_lazyImageRotationAnimation⟩:
+ActualRotationAnimation__new_1 ← {𝕊 ⟨p_lazyImageRotationAnimation⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (LazyImageRotationAnimation__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_LazyImageRotationAnimation, jsize_LazyImageRotationAnimation⟩)
-    (LazyImageRotationAnimation__init_1 ⟨this, p_lazyImageRotationAnimation⟩)
+    (ActualRotationAnimation__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_ActualRotationAnimation, jsize_ActualRotationAnimation⟩)
+    (ActualRotationAnimation__init_1 ⟨this, p_lazyImageRotationAnimation⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LazyImageRotationAnimation__m_setFrame_1__pI ← {𝕊 ⟨this, p_index⟩:
+ActualRotationAnimation__m_setFrame_1__pI ← {𝕊 ⟨this, p_index⟩:
   l_index ← 0
   l_index ↩ p_index
-  (LazyImageRotationAnimation__uset_index ⟨this, l_index⟩)
+  (ActualRotationAnimation__uset_index ⟨this, l_index⟩)
   0
 }
-LazyImageRotationAnimation__m_getFrame_0 ← {𝕊 ⟨this⟩:
-  (LazyImageRotationAnimation__uget_index ⟨this⟩)
+ActualRotationAnimation__m_getFrame_0 ← {𝕊 ⟨this⟩:
+  (ActualRotationAnimation__uget_index ⟨this⟩)
 }
-LazyImageRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+ActualRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -479,13 +487,13 @@ LazyImageRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x
     l_graphics ↩ p_graphics
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_insertFirst_1__hO ⟨(ImageCacheFactory__s_getInstance_0 ⟨⟩), this⟩)
+    (Jm_insertFirst_1__hO ⟨(ImageCacheFactory__s_getInstance_0 ⟨⟩), (ActualRotationAnimation__uget_jouter ⟨this⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jsetf_animation ⟨(LazyImageRotationAnimation__uget_lazyImageRotationAnimation ⟨this⟩), (Jgetf_NULL_INDEX_ANIMATION ⟨(LazyImageRotationAnimation__uget_lazyImageRotationAnimation ⟨this⟩)⟩)⟩)
+          (Jsetf_animation ⟨(ActualRotationAnimation__uget_lazyImageRotationAnimation ⟨this⟩), (Jgetf_NULL_INDEX_ANIMATION ⟨(ActualRotationAnimation__uget_lazyImageRotationAnimation ⟨this⟩)⟩)⟩)
           "jB" ! 0
-            (Jm_insertFirst_1__hO ⟨(ImageCacheFactory__s_getInstance_0 ⟨⟩), this⟩)
+            (Jm_insertFirst_1__hO ⟨(ImageCacheFactory__s_getInstance_0 ⟨⟩), (ActualRotationAnimation__uget_jouter ⟨this⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -495,14 +503,14 @@ LazyImageRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x
       jexc ↩ 0
       l_logUtil ↩ (LogUtil__s_getInstance_0 ⟨⟩)
       "jR" ! 0 = jexc
-      (Jm_put_4__hSOSU ⟨l_logUtil, (Jgetf_EXCEPTION ⟨(LazyImageRotationAnimation__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_PROCESS ⟨(LazyImageRotationAnimation__uget_commonStrings ⟨this⟩)⟩), l_e⟩)
+      (Jm_put_4__hSOSU ⟨l_logUtil, (Jgetf_EXCEPTION ⟨(ActualRotationAnimation__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_PROCESS ⟨(ActualRotationAnimation__uget_commonStrings ⟨this⟩)⟩), l_e⟩)
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII ← {𝕊 ⟨this, p_graphics, p_x, p_y, p_z⟩:
+ActualRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y, p_z⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -515,13 +523,13 @@ LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII ← {𝕊 ⟨this, p_graph
     l_x ↩ p_x
     l_y ↩ p_y
     l_z ↩ p_z
-    (Jm_insertFirst_1__hO ⟨(ImageCacheFactory__s_getInstance_0 ⟨⟩), this⟩)
+    (Jm_insertFirst_1__hO ⟨(ImageCacheFactory__s_getInstance_0 ⟨⟩), (ActualRotationAnimation__uget_jouter ⟨this⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jsetf_animation ⟨(LazyImageRotationAnimation__uget_lazyImageRotationAnimation ⟨this⟩), (Jgetf_NULL_INDEX_ANIMATION ⟨(LazyImageRotationAnimation__uget_lazyImageRotationAnimation ⟨this⟩)⟩)⟩)
+          (Jsetf_animation ⟨(ActualRotationAnimation__uget_lazyImageRotationAnimation ⟨this⟩), (Jgetf_NULL_INDEX_ANIMATION ⟨(ActualRotationAnimation__uget_lazyImageRotationAnimation ⟨this⟩)⟩)⟩)
           "jB" ! 0
-            (Jm_insertFirst_1__hO ⟨(ImageCacheFactory__s_getInstance_0 ⟨⟩), this⟩)
+            (Jm_insertFirst_1__hO ⟨(ImageCacheFactory__s_getInstance_0 ⟨⟩), (ActualRotationAnimation__uget_jouter ⟨this⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -531,7 +539,7 @@ LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII ← {𝕊 ⟨this, p_graph
       jexc ↩ 0
       l_logUtil ↩ (LogUtil__s_getInstance_0 ⟨⟩)
       "jR" ! 0 = jexc
-      (Jm_put_4__hSOSU ⟨l_logUtil, (Jgetf_EXCEPTION ⟨(LazyImageRotationAnimation__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_PROCESS ⟨(LazyImageRotationAnimation__uget_commonStrings ⟨this⟩)⟩), l_e⟩)
+      (Jm_put_4__hSOSU ⟨l_logUtil, (Jgetf_EXCEPTION ⟨(ActualRotationAnimation__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_PROCESS ⟨(ActualRotationAnimation__uget_commonStrings ⟨this⟩)⟩), l_e⟩)
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
     "jR" ! 0 = jexc

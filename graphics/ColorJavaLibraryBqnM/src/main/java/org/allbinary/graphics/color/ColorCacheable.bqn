@@ -60,7 +60,7 @@ ColorCacheable__m_getKey_0 ← {𝕊 ⟨this⟩:
 ColorCacheable__m_getColor_0 ← {𝕊 ⟨this⟩:
   (ColorCacheable__uget_color ⟨this⟩)
 }
-ColorCacheable__m_setColor_1__pO ← {𝕊 ⟨this, p_color⟩:
+ColorCacheable__m_setColor_1__pO__xColor ← {𝕊 ⟨this, p_color⟩:
   l_color ← 0
   l_color ↩ p_color
   (ColorCacheable__uset_color ⟨this, l_color⟩)

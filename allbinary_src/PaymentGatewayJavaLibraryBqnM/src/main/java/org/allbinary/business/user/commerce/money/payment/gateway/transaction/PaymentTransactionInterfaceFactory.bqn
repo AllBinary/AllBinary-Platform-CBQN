@@ -69,7 +69,7 @@ PaymentTransactionInterfaceFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentTransactionInterfaceFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_orderReview⟩:
+PaymentTransactionInterfaceFactory__m_getInstance_1__pO__xOrderHistory ← {𝕊 ⟨this, p_orderReview⟩:
   l_orderReview ← 0
   l_gatewayName ← 0
   l_paymentType ← 0
@@ -93,7 +93,7 @@ PaymentTransactionInterfaceFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_ord
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            l_paymentTransactionInterface ↩ (Jm_getInstance_1__hO ⟨l_paymentTransactionInterfaceFactoryInterface, l_orderReview⟩)
+            l_paymentTransactionInterface ↩ (Jm_getInstance_1__hO__xOrderHistory ⟨l_paymentTransactionInterfaceFactoryInterface, l_orderReview⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

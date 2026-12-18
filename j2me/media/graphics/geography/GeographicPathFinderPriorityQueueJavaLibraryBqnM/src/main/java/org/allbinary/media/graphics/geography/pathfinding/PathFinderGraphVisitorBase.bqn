@@ -47,7 +47,7 @@ PathFinderGraphVisitorBase__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinderGraphVisitorBase__m_visit_3__pOOO ← {𝕊 ⟨this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList⟩:
+PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList ← {𝕊 ⟨this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList⟩:
   l_graph ← 0
   l_startPathFindingNodeList ← 0
   l_endPathFindingNodeList ← 0
@@ -61,7 +61,7 @@ PathFinderGraphVisitorBase__m_visit_3__pOOO ← {𝕊 ⟨this, p_graph, p_startP
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinderGraphVisitorBase__m_fixPath_3__pOOO ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList⟩:
+PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList⟩:
   l_startPathFindingNodeList ← 0
   l_endPathFindingNodeList ← 0
   l_pathList ← 0
@@ -75,7 +75,7 @@ PathFinderGraphVisitorBase__m_fixPath_3__pOOO ← {𝕊 ⟨this, p_startPathFind
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinderGraphVisitorBase__m_isValid_1__pO ← {𝕊 ⟨this, p_graphPath⟩:
+PathFinderGraphVisitorBase__m_isValid_1__pO__xAny ← {𝕊 ⟨this, p_graphPath⟩:
   l_graphPath ← 0
   jrval ← 0
   {𝕤
@@ -85,7 +85,7 @@ PathFinderGraphVisitorBase__m_isValid_1__pO ← {𝕊 ⟨this, p_graphPath⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinderGraphVisitorBase__m_getInvalidReason_1__pO ← {𝕊 ⟨this, p_graphPath⟩:
+PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny ← {𝕊 ⟨this, p_graphPath⟩:
   l_graphPath ← 0
   jrval ← 0
   {𝕤

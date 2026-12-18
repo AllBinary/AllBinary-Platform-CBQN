@@ -72,7 +72,7 @@ RTSLayerCostAnimation__new_2 ← {𝕊 ⟨p_image, p_layerInterfaceFactoryInterf
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerCostAnimation__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -89,7 +89,7 @@ RTSLayerCostAnimation__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerCostAnimation__m_onEvent_1__pO ← {𝕊 ⟨this, p_event⟩:
+RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_event⟩:
   l_event ← 0
   jrval ← 0
   {𝕤
@@ -99,7 +99,7 @@ RTSLayerCostAnimation__m_onEvent_1__pO ← {𝕊 ⟨this, p_event⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerCostAnimation__m_onTechEvent_1__pO ← {𝕊 ⟨this, p_event⟩:
+RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_event⟩:
   l_event ← 0
   l_e ← 0
   l_commonStrings ← 0
@@ -139,7 +139,7 @@ RTSLayerCostAnimation__m_update_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerCostAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -150,9 +150,9 @@ RTSLayerCostAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y
     l_graphics ↩ p_graphics
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_process_1__hO ⟨(RTSLayerCostAnimation__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(RTSLayerCostAnimation__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Animation__m_paintXY_3__hOII ⟨this, l_graphics, l_x, l_y⟩)
+    (Animation__m_paintXY_3__hOII__xGraphics_int_int ⟨this, l_graphics, l_x, l_y⟩)
     "jR" ! 0 = jexc
     l_adjustedCostY ↩ (Ji ⟨(-´ ⟨(Jm_getHeight_0 ⟨(RTSLayerCostAnimation__uget_image ⟨this⟩)⟩), (RTSLayerCostAnimation__uget_fontHeight ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc

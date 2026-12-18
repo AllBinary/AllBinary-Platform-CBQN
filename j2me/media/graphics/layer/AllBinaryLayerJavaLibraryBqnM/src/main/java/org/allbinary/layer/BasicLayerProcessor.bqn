@@ -67,19 +67,19 @@ BasicLayerProcessor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicLayerProcessor__m_add_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   jrval ← 0
   {𝕤
     l_layerInterface ↩ p_layerInterface
     {𝕤
-      (Jm_add_1__hO ⟨(BasicLayerProcessor__uget_list ⟨this⟩), l_layerInterface⟩)
+      (Jm_add_1__hO__xAllBinaryLayer ⟨(BasicLayerProcessor__uget_list ⟨this⟩), l_layerInterface⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(BasicLayerProcessor__uget_list ⟨this⟩), l_layerInterface⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xAllBinaryLayer ⟨(BasicLayerProcessor__uget_list ⟨this⟩), l_layerInterface⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicLayerProcessor__m_process_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   jrval ← 0
   {𝕤

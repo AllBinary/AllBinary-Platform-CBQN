@@ -103,25 +103,25 @@ TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS ← {𝕊 ⟨this, p_v
     "jR" ! 0 = jexc
     l_hashMap ↩ (Jm_createHashMap_0 ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_put_2__hAA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(Jr_concat ⟨l_viewName, l_SPACE⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
+    (Jm_put_2__hAA__xStringA_StringA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(Jr_concat ⟨l_viewName, l_SPACE⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
     "jR" ! 0 = jexc
-    (Jm_put_2__hAA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(Jr_concat ⟨l_storeName, l_SPACE⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
+    (Jm_put_2__hAA__xStringA_StringA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(Jr_concat ⟨l_storeName, l_SPACE⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
     "jR" ! 0 = jexc
-    (Jm_put_2__hAA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
+    (Jm_put_2__hAA__xStringA_StringA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
     "jR" ! 0 = jexc
-    (Jm_put_2__hAA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
+    (Jm_put_2__hAA__xStringA_StringA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
     "jR" ! 0 = jexc
-    (Jm_put_2__hAA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
+    (Jm_put_2__hAA__xStringA_StringA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
     "jR" ! 0 = jexc
-    (Jm_put_2__hAA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_GLOBALS_NEW ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
+    (Jm_put_2__hAA__xStringA_StringA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_GLOBALS_NEW ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
     "jR" ! 0 = jexc
-    (Jm_put_2__hAA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
+    (Jm_put_2__hAA__xStringA_StringA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
     "jR" ! 0 = jexc
-    (Jm_put_2__hAA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
+    (Jm_put_2__hAA__xStringA_StringA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
     "jR" ! 0 = jexc
-    (Jm_put_2__hAA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
+    (Jm_put_2__hAA__xStringA_StringA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
     "jR" ! 0 = jexc
-    (Jm_put_2__hAA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
+    (Jm_put_2__hAA__xStringA_StringA ⟨l_hashMap, (Jr_arrayOfL ⟨⟨(TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE ⟨this⟩)⟩⟩), l_ONE_EMPTY_STRING_ARRAY⟩)
     "jR" ! 0 = jexc
     l_replace ↩ 0
     l_rootViewName ↩ (Jm_all_1__hS ⟨l_replace, l_viewName⟩)

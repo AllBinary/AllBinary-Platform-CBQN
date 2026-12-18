@@ -71,7 +71,7 @@ OrderedIntArrayPermutationUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OrderedIntArrayPermutationUtil__m_getNext_1__pA ← {𝕊 ⟨this, p_data⟩:
+OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA ← {𝕊 ⟨this, p_data⟩:
   l_data ← 0
   l_length ← 0
   l_i ← 0
@@ -96,14 +96,14 @@ OrderedIntArrayPermutationUtil__m_getNext_1__pA ← {𝕊 ⟨this, p_data⟩:
       }⟩ @
     } •_while_ ⊢ 1
     "jR" ! 0 = jexc
-    (Jm_swap_3__hAII ⟨this, l_data, (Ji ⟨(l_i - 1)⟩), (Ji ⟨(l_j - 1)⟩)⟩)
+    (Jm_swap_3__hAII__xintA_int_int ⟨this, l_data, (Ji ⟨(l_i - 1)⟩), (Ji ⟨(l_j - 1)⟩)⟩)
     "jR" ! 0 = jexc
     l_i ↩ (Ji ⟨(l_i + 1)⟩)
     l_j ↩ l_length
     {𝕤
       {𝕤
         (l_i < l_j) ◶ ⟨0, {𝕤
-          (Jm_swap_3__hAII ⟨this, l_data, (Ji ⟨(l_i - 1)⟩), (Ji ⟨(l_j - 1)⟩)⟩)
+          (Jm_swap_3__hAII__xintA_int_int ⟨this, l_data, (Ji ⟨(l_i - 1)⟩), (Ji ⟨(l_j - 1)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -117,7 +117,7 @@ OrderedIntArrayPermutationUtil__m_getNext_1__pA ← {𝕊 ⟨this, p_data⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OrderedIntArrayPermutationUtil__m_swap_3__pAII ← {𝕊 ⟨this, p_data, p_a, p_b⟩:
+OrderedIntArrayPermutationUtil__m_swap_3__pAII__xintA_int_int ← {𝕊 ⟨this, p_data, p_a, p_b⟩:
   l_data ← 0
   l_a ← 0
   l_b ← 0
@@ -163,7 +163,7 @@ OrderedIntArrayPermutationUtil__m_factorial_1__pI ← {𝕊 ⟨this, p_dataLengt
   }⍟(l_dataLength > 1) @
   l_temp
 }
-OrderedIntArrayPermutationUtil__m_generate_2__pAO ← {𝕊 ⟨this, p_data, p_visitor⟩:
+OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor ← {𝕊 ⟨this, p_data, p_visitor⟩:
   l_data ← 0
   l_visitor ← 0
   l_iterations ← 0
@@ -188,7 +188,7 @@ OrderedIntArrayPermutationUtil__m_generate_2__pAO ← {𝕊 ⟨this, p_data, p_v
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_count, (Jlsub ⟨l_iterations, 1⟩)⟩))) ◶ ⟨0, {𝕤
-          (Jm_getNext_1__hA ⟨this, l_data⟩)
+          (Jm_getNext_1__hA__xintA ⟨this, l_data⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -252,9 +252,9 @@ OrderedIntArrayPermutationUtil__s_main_1__pA ← {𝕊 ⟨p_args⟩:
     l_ORIGINAL_DATA_LABEL ↩ (Jr_str ⟨(Jr_lit ⟨"jls_8667d26bcdcffcd1"⟩)⟩)
     (Jr_print ⟨l_ORIGINAL_DATA_LABEL⟩)
     "jR" ! 0 = jexc
-    (Jm_print_2__hAO ⟨l_permutationVisitor, l_data, (StringMaker__new_0 ⟨⟩)⟩)
+    (Jm_print_2__hAO__xintA_StringMaker ⟨l_permutationVisitor, l_data, (StringMaker__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_generate_2__hAO ⟨(OrderedIntArrayPermutationUtil__s_getInstance_0 ⟨⟩), l_data, l_permutationVisitor⟩)
+    (Jm_generate_2__hAO__xintA_IntPermutationVisitor ⟨(OrderedIntArrayPermutationUtil__s_getInstance_0 ⟨⟩), l_data, l_permutationVisitor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

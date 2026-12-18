@@ -38,7 +38,7 @@ HealLayerCircularStaticPool__init_2 ← {𝕊 ⟨this, p_allbinaryLayerFactoryIn
     (AllBinaryLayerCircularPool__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (HealLayerCircularStaticPool__initFields ⟨this⟩)
-    (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI ⟨this, l_allbinaryLayerFactoryInterface, l_total⟩)
+    (AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int ⟨this, l_allbinaryLayerFactoryInterface, l_total⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -54,7 +54,7 @@ HealLayerCircularStaticPool__new_2 ← {𝕊 ⟨p_allbinaryLayerFactoryInterface
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HealLayerCircularStaticPool__m_visit_1__pO ← {𝕊 ⟨this, p_sourceLayerInterface⟩:
+HealLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_sourceLayerInterface⟩:
   l_sourceLayerInterface ← 0
   l_healLayer ← 0
   l_healthInterfaceCompositeInterface ← 0
@@ -67,7 +67,7 @@ HealLayerCircularStaticPool__m_visit_1__pO ← {𝕊 ⟨this, p_sourceLayerInter
     l_healthInterfaceCompositeInterface ↩ l_sourceLayerInterface
     l_healthInterface ↩ (Jm_getHealthInterface_0 ⟨l_healthInterfaceCompositeInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_visit_1__hO ⟨l_healLayer, l_healthInterface⟩)
+    (Jm_visit_1__hO__xHealthInterface ⟨l_healLayer, l_healthInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -53,7 +53,7 @@ SensorGameUpdateProcessor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SensorGameUpdateProcessor__m_setInputSensor_1__pO ← {𝕊 ⟨this, p_inputSensor⟩:
+SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor ← {𝕊 ⟨this, p_inputSensor⟩:
   l_inputSensor ← 0
   l_inputSensor ↩ p_inputSensor
   (SensorGameUpdateProcessor__uset_inputSensor ⟨this, l_inputSensor⟩)
@@ -62,12 +62,12 @@ SensorGameUpdateProcessor__m_setInputSensor_1__pO ← {𝕊 ⟨this, p_inputSens
 SensorGameUpdateProcessor__m_getInputSensor_0 ← {𝕊 ⟨this⟩:
   (SensorGameUpdateProcessor__uget_inputSensor ⟨this⟩)
 }
-SensorGameUpdateProcessor__m_process_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+SensorGameUpdateProcessor__m_process_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
   0
 }
-SensorGameUpdateProcessor__m_sendNotifications_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
   0

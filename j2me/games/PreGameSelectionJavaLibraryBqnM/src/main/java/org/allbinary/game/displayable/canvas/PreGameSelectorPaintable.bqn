@@ -71,16 +71,16 @@ PreGameSelectorPaintable__m_update_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PreGameSelectorPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+PreGameSelectorPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
     (Jm_setColor_1__hI ⟨l_graphics, (Jm_intValue_0 ⟨(Jgetf_WHITE ⟨(BasicColorFactory__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_3__hOSI ⟨(PreGameSelectorPaintable__uget_canvasDrawLineString ⟨this⟩), l_graphics, (PreGameSelectorPaintable__uget_title ⟨this⟩), 0⟩)
+    (Jm_paint_3__hOSI__xGraphics_String_int ⟨(PreGameSelectorPaintable__uget_canvasDrawLineString ⟨this⟩), l_graphics, (PreGameSelectorPaintable__uget_title ⟨this⟩), 0⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(Jm_getPreGameSelectionForm_0 ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(Jm_getPreGameSelectionForm_0 ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

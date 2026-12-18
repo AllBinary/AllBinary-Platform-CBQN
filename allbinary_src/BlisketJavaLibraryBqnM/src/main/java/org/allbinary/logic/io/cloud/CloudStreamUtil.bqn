@@ -68,14 +68,14 @@ CloudStreamUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (CloudStreamUtil__clinit ⟨⟩)
   (CloudStreamUtil__sget_instance ⟨⟩)
 }
-CloudStreamUtil__m_getFile_1__pO ← {𝕊 ⟨this, p_file⟩:
+CloudStreamUtil__m_getFile_1__pO__xAbFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   l_inputStream ← 0
   l_available ← 0
   jrval ← 0
   {𝕤
     l_file ↩ p_file
-    l_inputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO ⟨l_file⟩)
+    l_inputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_file⟩)
     "jR" ! 0 = jexc
     l_available ↩ (Jm_available_0 ⟨l_inputStream⟩)
     "jR" ! 0 = jexc
@@ -88,7 +88,7 @@ CloudStreamUtil__m_getFile_1__pO ← {𝕊 ⟨this, p_file⟩:
     l_inputStream
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CloudStreamUtil__m_getFileAnyWhere_1__pO ← {𝕊 ⟨this, p_file⟩:
+CloudStreamUtil__m_getFileAnyWhere_1__pO__xAbFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   l_inputStream ← 0
   l_available ← 0
@@ -100,7 +100,7 @@ CloudStreamUtil__m_getFileAnyWhere_1__pO ← {𝕊 ⟨this, p_file⟩:
     l_available ↩ (Jm_available_0 ⟨l_inputStream⟩)
     "jR" ! 0 = jexc
     (l_available > 0) ◶ ⟨{𝕤
-      l_inputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO ⟨l_file⟩)
+      l_inputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_file⟩)
       "jR" ! 0 = jexc
       l_available ↩ (Jm_available_0 ⟨l_inputStream⟩)
       "jR" ! 0 = jexc
@@ -119,7 +119,7 @@ CloudStreamUtil__m_getFileAnyWhere_1__pO ← {𝕊 ⟨this, p_file⟩:
     l_inputStream
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CloudStreamUtil__m_getFileLocal_1__pO ← {𝕊 ⟨this, p_file⟩:
+CloudStreamUtil__m_getFileLocal_1__pO__xAbFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   l_inputStream ← 0
   l_available ← 0

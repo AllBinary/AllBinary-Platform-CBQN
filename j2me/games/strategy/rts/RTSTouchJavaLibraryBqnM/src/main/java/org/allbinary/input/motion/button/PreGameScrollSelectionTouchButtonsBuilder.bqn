@@ -96,15 +96,15 @@ PreGameScrollSelectionTouchButtonsBuilder__m_getList_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨l_list, l_LEFT⟩)
+          (Jm_add_1__hO__xTouchButton ⟨l_list, l_LEFT⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨l_list, l_RIGHT⟩)
+          (Jm_add_1__hO__xTouchButton ⟨l_list, l_RIGHT⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨l_list, l_START⟩)
+          (Jm_add_1__hO__xTouchButton ⟨l_list, l_START⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

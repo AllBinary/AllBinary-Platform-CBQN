@@ -127,7 +127,7 @@ XmlRpcAbeClient__new_2 ← {𝕊 ⟨p_clientInfo, p_remoteMethod⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-XmlRpcAbeClient__m_get_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+XmlRpcAbeClient__m_get_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   jrval ← 0
   {𝕤
@@ -137,7 +137,7 @@ XmlRpcAbeClient__m_get_1__pO ← {𝕊 ⟨this, p_anyType⟩:
     (Jgetf_NULL_OBJECT ⟨(NullUtil__s_getInstance_0 ⟨⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-XmlRpcAbeClient__m_tryAnother_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+XmlRpcAbeClient__m_tryAnother_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   jrval ← 0
   {𝕤
@@ -156,7 +156,7 @@ XmlRpcAbeClient__m_tryAnother_1__pO ← {𝕊 ⟨this, p_anyType⟩:
       "jR" ! 0 = jexc
       0
     }, {𝕤
-      (Jm_get_1__hO ⟨this, l_anyType⟩)
+      (Jm_get_1__hO__xAny ⟨this, l_anyType⟩)
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -166,7 +166,7 @@ XmlRpcAbeClient__m_getClientInfo_0 ← {𝕊 ⟨this⟩:
 XmlRpcAbeClient__m_getClient_0 ← {𝕊 ⟨this⟩:
   (XmlRpcAbeClient__uget_client ⟨this⟩)
 }
-XmlRpcAbeClient__m_setClient_1__pO ← {𝕊 ⟨this, p_client⟩:
+XmlRpcAbeClient__m_setClient_1__pO__xXmlRpcClient ← {𝕊 ⟨this, p_client⟩:
   l_client ← 0
   l_client ↩ p_client
   (XmlRpcAbeClient__uset_client ⟨this, l_client⟩)

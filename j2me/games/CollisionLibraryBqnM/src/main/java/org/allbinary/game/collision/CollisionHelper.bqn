@@ -52,7 +52,7 @@ CollisionHelper__new_1 ← {𝕊 ⟨p_sourceLayerInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollisionHelper__m_isCollidable_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_layerInterface ↩ p_layerInterface
   1
@@ -60,7 +60,7 @@ CollisionHelper__m_isCollidable_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
 CollisionHelper__m_getOwnerLayerInterface_0 ← {𝕊 ⟨this⟩:
   (CollisionHelper__uget_sourceLayerInterface ⟨this⟩)
 }
-CollisionHelper__m_setOwnerLayerInterface_1__pO ← {𝕊 ⟨this, p_sourceLayerInterface⟩:
+CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_sourceLayerInterface⟩:
   l_sourceLayerInterface ← 0
   l_sourceLayerInterface ↩ p_sourceLayerInterface
   (CollisionHelper__uset_sourceLayerInterface ⟨this, l_sourceLayerInterface⟩)

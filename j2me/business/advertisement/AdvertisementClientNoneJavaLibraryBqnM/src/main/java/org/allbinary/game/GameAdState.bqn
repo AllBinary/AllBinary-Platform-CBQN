@@ -52,17 +52,17 @@ GameAdState__new_1 ← {𝕊 ⟨p_adConfiguration⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameAdState__m_onVirtualKeyboardEvent_1__pO ← {𝕊 ⟨this, p_virtualKeyboardEvent⟩:
+GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent ← {𝕊 ⟨this, p_virtualKeyboardEvent⟩:
   l_virtualKeyboardEvent ← 0
   l_virtualKeyboardEvent ↩ p_virtualKeyboardEvent
   0
 }
-GameAdState__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+GameAdState__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
     l_eventObject ↩ p_eventObject
-    (GameAdStateBase__m_onEvent_1__hO ⟨this, l_eventObject⟩)
+    (GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject ⟨this, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

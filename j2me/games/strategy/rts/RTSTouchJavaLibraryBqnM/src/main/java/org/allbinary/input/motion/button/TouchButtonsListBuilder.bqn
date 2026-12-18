@@ -53,7 +53,7 @@ TouchButtonsListBuilder__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TouchButtonsListBuilder__m_addList_1__pO ← {𝕊 ⟨this, p_list⟩:
+TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_size ← 0
   l_baseTouchInput ← 0
@@ -94,12 +94,12 @@ TouchButtonsListBuilder__m_addList_1__pO ← {𝕊 ⟨this, p_list⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TouchButtonsListBuilder__m_add_1__pO ← {𝕊 ⟨this, p_baseTouchInput⟩:
+TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput ← {𝕊 ⟨this, p_baseTouchInput⟩:
   l_baseTouchInput ← 0
   jrval ← 0
   {𝕤
     l_baseTouchInput ↩ p_baseTouchInput
-    (Jm_add_1__hO ⟨(TouchButtonsListBuilder__uget_baseTouchInputList ⟨this⟩), l_baseTouchInput⟩)
+    (Jm_add_1__hO__xBaseTouchInput ⟨(TouchButtonsListBuilder__uget_baseTouchInputList ⟨this⟩), l_baseTouchInput⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

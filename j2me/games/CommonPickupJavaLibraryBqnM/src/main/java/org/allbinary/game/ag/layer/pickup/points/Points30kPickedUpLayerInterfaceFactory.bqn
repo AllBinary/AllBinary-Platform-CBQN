@@ -81,12 +81,12 @@ Points30kPickedUpLayerInterfaceFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (Points30kPickedUpLayerInterfaceFactory__clinit ⟨⟩)
   (Points30kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface ⟨⟩)
 }
-Points30kPickedUpLayerInterfaceFactory__m_process_1__pO ← {𝕊 ⟨this, p_sourceLayerInterface⟩:
+Points30kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_sourceLayerInterface⟩:
   l_sourceLayerInterface ← 0
   jrval ← 0
   {𝕤
     l_sourceLayerInterface ↩ p_sourceLayerInterface
-    (Jm_visit_1__hO ⟨(Points30kPickedUpLayerInterfaceFactory__uget_pool ⟨this⟩), l_sourceLayerInterface⟩)
+    (Jm_visit_1__hO__xAllBinaryLayer ⟨(Points30kPickedUpLayerInterfaceFactory__uget_pool ⟨this⟩), l_sourceLayerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

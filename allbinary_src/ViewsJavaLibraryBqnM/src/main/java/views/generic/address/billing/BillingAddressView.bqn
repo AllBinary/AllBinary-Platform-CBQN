@@ -61,7 +61,7 @@ BillingAddressView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
 BillingAddressView__m_getRequest_0 ← {𝕊 ⟨this⟩:
   (BillingAddressView__uget_request ⟨this⟩)
 }
-BillingAddressView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+BillingAddressView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_formNode ← 0
   l_e ← 0
@@ -72,7 +72,7 @@ BillingAddressView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_appendChild_1__hU ⟨l_formNode, (Jm_toXmlNode_1__hO ⟨(BillingAddressView__uget_streetAddress ⟨this⟩), l_document⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_formNode, (Jm_toXmlNode_1__hO__xDocument ⟨(BillingAddressView__uget_streetAddress ⟨this⟩), l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -101,9 +101,9 @@ BillingAddressView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
 BillingAddressView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, this⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, this⟩)
     "jR" ! 0 = jexc
-    (Jm_addDomNodeInterface_1__hO ⟨this, (StatesView__new_0 ⟨⟩)⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, (StatesView__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

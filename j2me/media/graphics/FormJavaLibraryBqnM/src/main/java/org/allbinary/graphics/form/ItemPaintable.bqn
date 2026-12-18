@@ -47,7 +47,7 @@ ItemPaintable__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ItemPaintable__m_paint_4__pOIII ← {𝕊 ⟨this, p_graphics, p_currentIndex, p_x, p_y⟩:
+ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int ← {𝕊 ⟨this, p_graphics, p_currentIndex, p_x, p_y⟩:
   l_graphics ← 0
   l_currentIndex ← 0
   l_x ← 0

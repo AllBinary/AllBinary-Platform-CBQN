@@ -62,12 +62,12 @@ SimulatedBuildingPropertiesFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (SimulatedBuildingPropertiesFactory__clinit ⟨⟩)
   (SimulatedBuildingPropertiesFactory__sget_instanceC ⟨⟩)
 }
-SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO ← {𝕊 ⟨this, p_buildingLayer⟩:
+SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer ← {𝕊 ⟨this, p_buildingLayer⟩:
   l_buildingLayer ← 0
   l_buildingLayer ↩ p_buildingLayer
   0
 }
-SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO ← {𝕊 ⟨this, p_buildingLayer⟩:
+SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer ← {𝕊 ⟨this, p_buildingLayer⟩:
   l_buildingLayer ← 0
   l_damageFloaters ← 0
   jrval ← 0
@@ -79,7 +79,7 @@ SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO ← {𝕊 ⟨this,
     l_damageFloaters
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO ← {𝕊 ⟨this, p_buildingLayer⟩:
+SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer ← {𝕊 ⟨this, p_buildingLayer⟩:
   l_buildingLayer ← 0
   l_buildingLayer ↩ p_buildingLayer
   (NullPaintable__s_getInstance_0 ⟨⟩)
@@ -87,7 +87,7 @@ SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO ← {𝕊 ⟨this, p_bu
 SimulatedBuildingPropertiesFactory__m_getHashtable_0 ← {𝕊 ⟨this⟩:
   (Jgetf_NULL_TABLE ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)
 }
-SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO ← {𝕊 ⟨this, p_buildingLayer⟩:
+SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer ← {𝕊 ⟨this, p_buildingLayer⟩:
   l_buildingLayer ← 0
   l_buildingLayer ↩ p_buildingLayer
   (TrackingEvent__new_1 ⟨(TrackingEventHandler__s_getInstance_0 ⟨⟩)⟩)

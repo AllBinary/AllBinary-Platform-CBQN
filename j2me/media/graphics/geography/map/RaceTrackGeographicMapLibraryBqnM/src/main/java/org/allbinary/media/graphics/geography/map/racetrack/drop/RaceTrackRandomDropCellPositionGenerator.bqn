@@ -77,7 +77,7 @@ RaceTrackRandomDropCellPositionGenerator__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO ← {𝕊 ⟨this, p_allBinaryGameLayerManager, p_geographicMapInterface⟩:
+RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap ← {𝕊 ⟨this, p_allBinaryGameLayerManager, p_geographicMapInterface⟩:
   l_allBinaryGameLayerManager ← 0
   l_geographicMapInterface ← 0
   l_tiledLayer ← 0
@@ -85,7 +85,7 @@ RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO ← {𝕊 ⟨this, p_a
   {𝕤
     l_allBinaryGameLayerManager ↩ p_allBinaryGameLayerManager
     l_geographicMapInterface ↩ p_geographicMapInterface
-    (RaceTrackDropCellPositionGenerator__m_update_2__hOO ⟨this, l_allBinaryGameLayerManager, l_geographicMapInterface⟩)
+    (RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap ⟨this, l_allBinaryGameLayerManager, l_geographicMapInterface⟩)
     "jR" ! 0 = jexc
     l_tiledLayer ↩ (Jm_getAllBinaryTiledLayer_0 ⟨l_geographicMapInterface⟩)
     "jR" ! 0 = jexc
@@ -96,7 +96,7 @@ RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO ← {𝕊 ⟨this, p_a
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI ← {𝕊 ⟨this, p_allBinaryLayerManager, p_index⟩:
+RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int ← {𝕊 ⟨this, p_allBinaryLayerManager, p_index⟩:
   l_allBinaryLayerManager ← 0
   l_index ← 0
   l_geographicMapCellPosition ← 0
@@ -131,9 +131,9 @@ RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI ← {𝕊 ⟨this, p_all
     "jR" ! 0 = jexc
     l_tiledLayer ↩ (Jm_getAllBinaryTiledLayer_0 ⟨(RaceTrackRandomDropCellPositionGenerator__uget_raceTrackGeographicMap ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    l_pickupLayer ↩ (Jm_getInstanceXYZ_4__hOIII ⟨(PickupLayerCircularStaticPool__s_getInstance_0 ⟨⟩), l_pickedUpLayerInterfaceFactory, l_x, l_y, (Ji ⟨((Jm_getZP_0 ⟨l_tiledLayer⟩) + 3)⟩)⟩)
+    l_pickupLayer ↩ (Jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int ⟨(PickupLayerCircularStaticPool__s_getInstance_0 ⟨⟩), l_pickedUpLayerInterfaceFactory, l_x, l_y, (Ji ⟨((Jm_getZP_0 ⟨l_tiledLayer⟩) + 3)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setTiledLayer_1__hO ⟨l_pickupLayer, l_tiledLayer⟩)
+    (Jm_setTiledLayer_1__hO__xAllBinaryTiledLayer ⟨l_pickupLayer, l_tiledLayer⟩)
     "jR" ! 0 = jexc
     (Jm_append_1 ⟨l_allBinaryLayerManager, (Jr_strOf ⟨l_pickupLayer⟩)⟩)
     "jR" ! 0 = jexc

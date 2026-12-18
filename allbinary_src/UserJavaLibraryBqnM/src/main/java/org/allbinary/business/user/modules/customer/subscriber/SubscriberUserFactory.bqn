@@ -51,7 +51,7 @@ SubscriberUserFactory__new_0 ← {𝕊 ⟨⟩:
 SubscriberUserFactory__m_getInstance_0 ← {𝕊 ⟨this⟩:
   (SubscriberUser__new_0 ⟨⟩)
 }
-SubscriberUserFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+SubscriberUserFactory__m_getInstance_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_hashMap ↩ p_hashMap
   (SubscriberUser__new_1 ⟨l_hashMap⟩)

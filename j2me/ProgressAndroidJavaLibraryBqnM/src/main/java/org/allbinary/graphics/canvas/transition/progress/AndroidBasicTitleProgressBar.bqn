@@ -77,7 +77,7 @@ AndroidBasicTitleProgressBar__init_3 ← {𝕊 ⟨this, p_title, p_backgroundBas
   l_foregroundBasicColor ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N86435 ← 0
+  jfirst_N86668 ← 0
   jrval ← 0
   {𝕤
     l_title ↩ p_title
@@ -92,11 +92,11 @@ AndroidBasicTitleProgressBar__init_3 ← {𝕊 ⟨this, p_title, p_backgroundBas
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨(AndroidBasicTitleProgressBar__uget_IMAGE ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N86435 ↩ 1
+    jfirst_N86668 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N86435)) @
-    jfirst_N86435 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N86668)) @
+    jfirst_N86668 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -106,8 +106,8 @@ AndroidBasicTitleProgressBar__init_3 ← {𝕊 ⟨this, p_title, p_backgroundBas
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N86435)) @
-            jfirst_N86435 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N86668)) @
+            jfirst_N86668 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -135,7 +135,7 @@ AndroidBasicTitleProgressBar__m_init_0 ← {𝕊 ⟨this⟩:
       {𝕤
         1 ◶ ⟨0, {𝕤
           {𝕤
-            (Jm_addResource_2__hSO ⟨(ResourceUtil__s_getInstance_0 ⟨⟩), (AndroidBasicTitleProgressBar__sget_RESOURCE ⟨⟩), (Integer__new_1 ⟨(AndroidBasicTitleProgressBar__sget_background ⟨⟩)⟩)⟩)
+            (Jm_addResource_2__hSO__xString_Integer ⟨(ResourceUtil__s_getInstance_0 ⟨⟩), (AndroidBasicTitleProgressBar__sget_RESOURCE ⟨⟩), (Integer__new_1 ⟨(AndroidBasicTitleProgressBar__sget_background ⟨⟩)⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -163,7 +163,7 @@ AndroidBasicTitleProgressBar__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidBasicTitleProgressBar__m_initActivity_1__pO ← {𝕊 ⟨this, p_activity⟩:
+AndroidBasicTitleProgressBar__m_initActivity_1__pO__xActivity ← {𝕊 ⟨this, p_activity⟩:
   l_activity ← 0
   l_e ← 0
   jrval ← 0
@@ -274,7 +274,7 @@ AndroidBasicTitleProgressBar__m_updateCurrent_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidBasicTitleProgressBar__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+AndroidBasicTitleProgressBar__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -284,7 +284,7 @@ AndroidBasicTitleProgressBar__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO ← {𝕊 ⟨this, p_displayChangeEvent⟩:
+AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ← {𝕊 ⟨this, p_displayChangeEvent⟩:
   l_displayChangeEvent ← 0
   l_e ← 0
   jrval ← 0
@@ -614,12 +614,12 @@ AndroidBasicTitleProgressBar__m_setImages_3__pIII ← {𝕊 ⟨this, p_index, p_
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidBasicTitleProgressBar__m_initOpenGL_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AndroidBasicTitleProgressBar__m_initOpenGL_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_preResourceImageUtil ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N91761 ← 0
+  jfirst_N91994 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
@@ -631,11 +631,11 @@ AndroidBasicTitleProgressBar__m_initOpenGL_1__pO ← {𝕊 ⟨this, p_graphics�
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨(AndroidBasicTitleProgressBar__uget_IMAGE ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N91761 ↩ 1
+    jfirst_N91994 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N91761)) @
-    jfirst_N91761 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N91994)) @
+    jfirst_N91994 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -647,8 +647,8 @@ AndroidBasicTitleProgressBar__m_initOpenGL_1__pO ← {𝕊 ⟨this, p_graphics�
           }⍟(≠´ ⟨(Jr_aget ⟨(AndroidBasicTitleProgressBar__uget_IMAGE ⟨this⟩), l_index⟩), (NullImage__sget_NULL_IMAGE ⟨⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N91761)) @
-            jfirst_N91761 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N91994)) @
+            jfirst_N91994 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -659,18 +659,18 @@ AndroidBasicTitleProgressBar__m_initOpenGL_1__pO ← {𝕊 ⟨this, p_graphics�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidBasicTitleProgressBar__m_update_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AndroidBasicTitleProgressBar__m_update_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_preResourceImageUtil ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N92276 ← 0
+  jfirst_N92509 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
     (Jm_putF_3__hSOS ⟨(AndroidBasicTitleProgressBar__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(AndroidBasicTitleProgressBar__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_UPDATE ⟨(AndroidBasicTitleProgressBar__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_initOpenGL_1__hO ⟨this, l_graphics⟩)
+    (Jm_initOpenGL_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     (AndroidBasicTitleProgressBar__uset_image ⟨this, (Jm_getWithKey_1__hS ⟨(GameFeatureImageCacheFactory__s_getInstance_0 ⟨⟩), (AndroidBasicTitleProgressBar__sget_RESOURCE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -678,11 +678,11 @@ AndroidBasicTitleProgressBar__m_update_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨(AndroidBasicTitleProgressBar__uget_IMAGE ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N92276 ↩ 1
+    jfirst_N92509 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N92276)) @
-    jfirst_N92276 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N92509)) @
+    jfirst_N92509 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -694,8 +694,8 @@ AndroidBasicTitleProgressBar__m_update_1__pO ← {𝕊 ⟨this, p_graphics⟩:
           }⍟(≠´ ⟨(Jr_aget ⟨(AndroidBasicTitleProgressBar__uget_IMAGE ⟨this⟩), l_index⟩), (NullImage__sget_NULL_IMAGE ⟨⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N92276)) @
-            jfirst_N92276 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N92509)) @
+            jfirst_N92509 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -721,22 +721,22 @@ AndroidBasicTitleProgressBar__m_getImage_1__pI ← {𝕊 ⟨this, p_index⟩:
     l_image
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidBasicTitleProgressBar__m_paint2_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AndroidBasicTitleProgressBar__m_paint2_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paintXY_3__hOII ⟨(AndroidBasicTitleProgressBar__uget_animation ⟨this⟩), l_graphics, 0, 20⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(AndroidBasicTitleProgressBar__uget_animation ⟨this⟩), l_graphics, 0, 20⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (ProgressCanvas__m_paint2_1__hO ⟨this, l_graphics⟩)
+          (ProgressCanvas__m_paint2_1__hO__xGraphics ⟨this, l_graphics⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            (Jm_paintXY_3__hOII ⟨(AndroidBasicTitleProgressBar__uget_animation ⟨this⟩), l_graphics, 0, 20⟩)
+            (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(AndroidBasicTitleProgressBar__uget_animation ⟨this⟩), l_graphics, 0, 20⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

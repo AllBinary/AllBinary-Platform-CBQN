@@ -53,7 +53,7 @@ DemoCanvasProgressUtil__s_showProgress_1__pO ← {𝕊 ⟨p_demoCanvas⟩:
   {𝕤
     (DemoCanvasProgressUtil__clinit ⟨⟩)
     l_demoCanvas ↩ p_demoCanvas
-    (DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ ⟨l_demoCanvas, 0⟩)
+    (DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean ⟨l_demoCanvas, 0⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -78,7 +78,7 @@ DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ ← {𝕊
     "jR" ! 0 = jexc
     (Jr_aset ⟨l_paintableArray, 1, (Jm_getDefaultPaintableInterface_0 ⟨l_demoCanvas⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setDefaultPaintableInterface_1__hO ⟨l_demoCanvas, (PaintableComposite__new_1 ⟨l_paintableArray⟩)⟩)
+    (Jm_setDefaultPaintableInterface_1__hO__xPaintableComposite ⟨l_demoCanvas, (PaintableComposite__new_1 ⟨l_paintableArray⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setPaintableInterface_1__hU ⟨l_demoCanvas, (Jm_getDefaultPaintableInterface_0 ⟨l_demoCanvas⟩)⟩)
     "jR" ! 0 = jexc

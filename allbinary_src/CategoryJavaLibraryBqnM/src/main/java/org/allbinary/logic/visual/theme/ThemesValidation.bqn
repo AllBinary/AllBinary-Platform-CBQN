@@ -104,17 +104,17 @@ ThemesValidation__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 ThemesValidation__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-ThemesValidation__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+ThemesValidation__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0
 }
-ThemesValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+ThemesValidation__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N68921 ← 0
+  jfirst_N70219 ← 0
   l_themeDomNodeInterface ← 0
   jrval ← 0
   {𝕤
@@ -124,11 +124,11 @@ ThemesValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     l_size ↩ (Jm_size_0 ⟨(ThemesValidation__uget_themeVector ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
-    jfirst_N68921 ↩ 1
+    jfirst_N70219 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N68921)) @
-    jfirst_N68921 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70219)) @
+    jfirst_N70219 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -136,14 +136,14 @@ ThemesValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_themeDomNodeInterface, l_document⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_themeDomNodeInterface, l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N68921)) @
-            jfirst_N68921 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70219)) @
+            jfirst_N70219 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

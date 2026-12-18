@@ -71,7 +71,7 @@ BasicPopupMenuPaintable__init_3 ← {𝕊 ⟨this, p_rectangle, p_backgroundBasi
       (BasicPopupMenuPaintable__uset_animationInterface ⟨this, (Jm_getInstance_1__hI ⟨(NullAnimationFactory__s_getFactoryInstance_0 ⟨⟩), 0⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
-    (Jm_init_1__hO ⟨this, l_rectangle⟩)
+    (Jm_init_1__hO__xRectangle ⟨this, l_rectangle⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -87,7 +87,7 @@ BasicPopupMenuPaintable__new_3 ← {𝕊 ⟨p_rectangle, p_backgroundBasicColor,
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicPopupMenuPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   l_features ← 0
@@ -102,19 +102,19 @@ BasicPopupMenuPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics
     "jR" ! 0 = jexc
     l_isOpenGL ↩ (Jm_isDefault_1__hU ⟨l_features, (Jgetf_OPENGL ⟨(OpenGLFeatureFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_updateMeasurement_2__hOS ⟨(BasicPopupMenuPaintable__uget_drawStringUtil ⟨this⟩), l_graphics, (BasicPopupMenuPaintable__uget_label ⟨this⟩)⟩)
+    (Jm_updateMeasurement_2__hOS__xGraphics_String ⟨(BasicPopupMenuPaintable__uget_drawStringUtil ⟨this⟩), l_graphics, (BasicPopupMenuPaintable__uget_label ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_BORDER ↩ 0
     ((0 ≠ (J2MEUtil__s_isHTML_0 ⟨⟩)) ∨ (0 ≠ l_isOpenGL)) ◶ ⟨{𝕤
       (((0 ≠ (AndroidUtil__s_isAndroid_0 ⟨⟩)) ◶ ⟨{𝕤 ⋄ (0 ≠ (J2MEUtil__s_isJ2SE_0 ⟨⟩))}, 1⟩ @) ◶ ⟨{𝕤 ⋄ (0 ≠ (SWTUtil__sget_isSWT ⟨⟩))}, 1⟩ @) ◶ ⟨{𝕤
-        l_BORDER ↩ (Ji ⟨(Jr_imul ⟨(MyFontProcessor__s_defaultCharWidth_1__hO ⟨l_font⟩), 2⟩)⟩)
+        l_BORDER ↩ (Ji ⟨(Jr_imul ⟨(MyFontProcessor__s_defaultCharWidth_1__hO__xFont ⟨l_font⟩), 2⟩)⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        l_BORDER ↩ (MyFontProcessor__s_defaultCharWidth_1__hO ⟨l_font⟩)
+        l_BORDER ↩ (MyFontProcessor__s_defaultCharWidth_1__hO__xFont ⟨l_font⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }, {𝕤
-      l_BORDER ↩ (Jidiv ⟨(MyFontProcessor__s_defaultCharWidth_1__hO ⟨l_font⟩), 2⟩)
+      l_BORDER ↩ (Jidiv ⟨(MyFontProcessor__s_defaultCharWidth_1__hO__xFont ⟨l_font⟩), 2⟩)
       "jR" ! 0 = jexc
     }⟩ @
     (BasicPopupMenuPaintable__uset_BORDER ⟨this, l_BORDER⟩)
@@ -138,7 +138,7 @@ BasicPopupMenuPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicPopupMenuPaintable__m_init_1__pO ← {𝕊 ⟨this, p_rectangle⟩:
+BasicPopupMenuPaintable__m_init_1__pO__xRectangle ← {𝕊 ⟨this, p_rectangle⟩:
   l_rectangle ← 0
   l_width ← 0
   l_height ← 0
@@ -162,7 +162,7 @@ BasicPopupMenuPaintable__m_init_1__pO ← {𝕊 ⟨this, p_rectangle⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicPopupMenuPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+BasicPopupMenuPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_point ← 0
   l_x ← 0
@@ -172,7 +172,7 @@ BasicPopupMenuPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(BasicPopupMenuPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(BasicPopupMenuPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     l_point ↩ (Jm_getPoint_0 ⟨(BasicPopupMenuPaintable__uget_rectangle ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -184,11 +184,11 @@ BasicPopupMenuPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     "jR" ! 0 = jexc
     l_height ↩ (Jm_getHeight_0 ⟨(BasicPopupMenuPaintable__uget_rectangle ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_paintXY_3__hOII ⟨(BasicPopupMenuPaintable__uget_animationInterface ⟨this⟩), l_graphics, l_x, l_y⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(BasicPopupMenuPaintable__uget_animationInterface ⟨this⟩), l_graphics, l_x, l_y⟩)
     "jR" ! 0 = jexc
     (Jm_setBasicColorP_2__hOO ⟨(BasicPopupMenuPaintable__uget_basicSetColorUtil ⟨this⟩), l_graphics, (BasicPopupMenuPaintable__uget_foregroundBasicColor ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_paintVerticle_5__hOSIII ⟨(BasicPopupMenuPaintable__uget_drawStringUtil ⟨this⟩), l_graphics, (BasicPopupMenuPaintable__uget_label ⟨this⟩), (Ji ⟨(+´ ⟨l_x, (BasicPopupMenuPaintable__uget_BORDER ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨l_y, (BasicPopupMenuPaintable__uget_offset ⟨this⟩)⟩)⟩), 0⟩)
+    (Jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int ⟨(BasicPopupMenuPaintable__uget_drawStringUtil ⟨this⟩), l_graphics, (BasicPopupMenuPaintable__uget_label ⟨this⟩), (Ji ⟨(+´ ⟨l_x, (BasicPopupMenuPaintable__uget_BORDER ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨l_y, (BasicPopupMenuPaintable__uget_offset ⟨this⟩)⟩)⟩), 0⟩)
     "jR" ! 0 = jexc
     (Jm_drawRect_4__hIIII ⟨l_graphics, l_x, l_y, l_width, l_height⟩)
     "jR" ! 0 = jexc

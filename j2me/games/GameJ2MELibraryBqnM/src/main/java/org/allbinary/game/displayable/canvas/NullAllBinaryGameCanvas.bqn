@@ -66,7 +66,7 @@ NullAllBinaryGameCanvas__m_getLayerManager_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullAllBinaryGameCanvas__m_addCommand_1__pO ← {𝕊 ⟨this, p_cmd⟩:
+NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand ← {𝕊 ⟨this, p_cmd⟩:
   l_cmd ← 0
   jrval ← 0
   {𝕤
@@ -92,7 +92,7 @@ NullAllBinaryGameCanvas__m_getWidth_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullAllBinaryGameCanvas__m_removeCommand_1__pO ← {𝕊 ⟨this, p_cmd⟩:
+NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand ← {𝕊 ⟨this, p_cmd⟩:
   l_cmd ← 0
   jrval ← 0
   {𝕤
@@ -102,7 +102,7 @@ NullAllBinaryGameCanvas__m_removeCommand_1__pO ← {𝕊 ⟨this, p_cmd⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullAllBinaryGameCanvas__m_setCommandListener_1__pO ← {𝕊 ⟨this, p_l⟩:
+NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener ← {𝕊 ⟨this, p_l⟩:
   l_l ← 0
   jrval ← 0
   {𝕤

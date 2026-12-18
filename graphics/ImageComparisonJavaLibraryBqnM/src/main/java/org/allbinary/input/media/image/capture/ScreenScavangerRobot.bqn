@@ -78,7 +78,7 @@ ScreenScavangerRobot__m_getScreenAsBufferedImages_0 ← {𝕊 ⟨this⟩:
     l_index ↩ 0
     l_inputRobotInterface ↩ (Jm_get_1__hS ⟨l_robotHashtable, (Jr_str ⟨(Jr_lit ⟨"jls_ebe210bac08c9ceb"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jr_aset ⟨l_bufferedImageArray, l_index, (Jm_createScreenCapture_1__hO ⟨l_inputRobotInterface, l_rectScreenSize⟩)⟩)
+    (Jr_aset ⟨l_bufferedImageArray, l_index, (Jm_createScreenCapture_1__hO__xRectangle ⟨l_inputRobotInterface, l_rectScreenSize⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(ScreenScavangerRobot__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_12ccedd7d4d72bfe"⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_5e0a3e67a6b3f09d"⟩)⟩)⟩)
     "jR" ! 0 = jexc

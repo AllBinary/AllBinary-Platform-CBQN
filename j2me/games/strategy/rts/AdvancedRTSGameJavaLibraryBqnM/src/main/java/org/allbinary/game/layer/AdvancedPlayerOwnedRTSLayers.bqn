@@ -67,120 +67,120 @@ AdvancedPlayerOwnedRTSLayers__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   jrval ← 0
   {𝕤
     l_rtsLayer ↩ p_rtsLayer
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_unitsList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_unitsList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   jrval ← 0
   {𝕤
     l_rtsLayer ↩ p_rtsLayer
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_waypointsList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_waypointsList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   jrval ← 0
   {𝕤
     l_rtsLayer ↩ p_rtsLayer
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_baseList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_baseList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_buildingList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_buildingList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   jrval ← 0
   {𝕤
     l_rtsLayer ↩ p_rtsLayer
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_garrisonList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_garrisonList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_buildingList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_buildingList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   jrval ← 0
   {𝕤
     l_rtsLayer ↩ p_rtsLayer
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_houseList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_houseList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_buildingList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_buildingList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   jrval ← 0
   {𝕤
     l_rtsLayer ↩ p_rtsLayer
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_labList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_labList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_buildingList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_buildingList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   jrval ← 0
   {𝕤
     l_rtsLayer ↩ p_rtsLayer
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_factoryList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_factoryList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_buildingList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_buildingList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_rtsLayer⟩)
+    (Jm_add_1__hO__xRTSLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO ← {𝕊 ⟨this, p_gameLayer⟩:
+AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer ← {𝕊 ⟨this, p_gameLayer⟩:
   l_gameLayer ← 0
   jrval ← 0
   {𝕤
     l_gameLayer ↩ p_gameLayer
-    (Jm_remove_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_unitsList ⟨this⟩), l_gameLayer⟩)
+    (Jm_remove_1__hO__xAllBinaryGameLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_unitsList ⟨this⟩), l_gameLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_remove_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_gameLayer⟩)
+    (Jm_remove_1__hO__xAllBinaryGameLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_gameLayer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO ← {𝕊 ⟨this, p_gameLayer⟩:
+AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer ← {𝕊 ⟨this, p_gameLayer⟩:
   l_gameLayer ← 0
   jrval ← 0
   {𝕤
     l_gameLayer ↩ p_gameLayer
-    (Jm_remove_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_waypointsList ⟨this⟩), l_gameLayer⟩)
+    (Jm_remove_1__hO__xAllBinaryGameLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_waypointsList ⟨this⟩), l_gameLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_remove_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_gameLayer⟩)
+    (Jm_remove_1__hO__xAllBinaryGameLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_gameLayer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -209,35 +209,35 @@ AdvancedPlayerOwnedRTSLayers__m_getFactoryList_0 ← {𝕊 ⟨this⟩:
 AdvancedPlayerOwnedRTSLayers__m_getTotalBuildings_0 ← {𝕊 ⟨this⟩:
   (Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨(Jm_size_0 ⟨(AdvancedPlayerOwnedRTSLayers__uget_baseList ⟨this⟩)⟩), (Jm_size_0 ⟨(AdvancedPlayerOwnedRTSLayers__uget_garrisonList ⟨this⟩)⟩)⟩)⟩), (Jm_size_0 ⟨(AdvancedPlayerOwnedRTSLayers__uget_houseList ⟨this⟩)⟩)⟩)⟩), (Jm_size_0 ⟨(AdvancedPlayerOwnedRTSLayers__uget_labList ⟨this⟩)⟩)⟩)⟩), (Jm_size_0 ⟨(AdvancedPlayerOwnedRTSLayers__uget_factoryList ⟨this⟩)⟩)⟩)⟩)
 }
-AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   jrval ← 0
   {𝕤
     l_layerInterface ↩ p_layerInterface
-    (Jm_add_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_buildingList ⟨this⟩), l_layerInterface⟩)
+    (Jm_add_1__hO__xAllBinaryGameLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_buildingList ⟨this⟩), l_layerInterface⟩)
     "jR" ! 0 = jexc
-    (0 ≠ (Jm_remove_1__hO ⟨(Jm_getBaseList_0 ⟨this⟩), l_layerInterface⟩)) ◶ ⟨{𝕤
-      (0 ≠ (Jm_remove_1__hO ⟨(Jm_getFactoryList_0 ⟨this⟩), l_layerInterface⟩)) ◶ ⟨{𝕤
-        (0 ≠ (Jm_remove_1__hO ⟨(Jm_getGarrisonList_0 ⟨this⟩), l_layerInterface⟩)) ◶ ⟨{𝕤
-          (0 ≠ (Jm_remove_1__hO ⟨(Jm_getLabList_0 ⟨this⟩), l_layerInterface⟩)) ◶ ⟨{𝕤
+    (0 ≠ (Jm_remove_1__hO__xAllBinaryGameLayer ⟨(Jm_getBaseList_0 ⟨this⟩), l_layerInterface⟩)) ◶ ⟨{𝕤
+      (0 ≠ (Jm_remove_1__hO__xAllBinaryGameLayer ⟨(Jm_getFactoryList_0 ⟨this⟩), l_layerInterface⟩)) ◶ ⟨{𝕤
+        (0 ≠ (Jm_remove_1__hO__xAllBinaryGameLayer ⟨(Jm_getGarrisonList_0 ⟨this⟩), l_layerInterface⟩)) ◶ ⟨{𝕤
+          (0 ≠ (Jm_remove_1__hO__xAllBinaryGameLayer ⟨(Jm_getLabList_0 ⟨this⟩), l_layerInterface⟩)) ◶ ⟨{𝕤
             {𝕤
-              (Jm_remove_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_layerInterface⟩)
+              (Jm_remove_1__hO__xAllBinaryGameLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_layerInterface⟩)
               "jR" ! 0 = jexc
-            }⍟(0 ≠ (Jm_remove_1__hO ⟨(Jm_getHouseList_0 ⟨this⟩), l_layerInterface⟩)) @
+            }⍟(0 ≠ (Jm_remove_1__hO__xAllBinaryGameLayer ⟨(Jm_getHouseList_0 ⟨this⟩), l_layerInterface⟩)) @
           }, {𝕤
-            (Jm_remove_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_layerInterface⟩)
+            (Jm_remove_1__hO__xAllBinaryGameLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_layerInterface⟩)
             "jR" ! 0 = jexc
           }⟩ @
         }, {𝕤
-          (Jm_remove_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_layerInterface⟩)
+          (Jm_remove_1__hO__xAllBinaryGameLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_layerInterface⟩)
           "jR" ! 0 = jexc
         }⟩ @
       }, {𝕤
-        (Jm_remove_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_layerInterface⟩)
+        (Jm_remove_1__hO__xAllBinaryGameLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_layerInterface⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }, {𝕤
-      (Jm_remove_1__hO ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_layerInterface⟩)
+      (Jm_remove_1__hO__xAllBinaryGameLayer ⟨(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList ⟨this⟩), l_layerInterface⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0

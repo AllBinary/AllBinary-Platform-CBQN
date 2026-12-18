@@ -62,7 +62,7 @@ ModifierOpenGLESImageProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ModifierOpenGLESImageProcessor__clinit ⟨⟩)
   (ModifierOpenGLESImageProcessor__sget_instanceC ⟨⟩)
 }
-ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD ← {𝕊 ⟨this, p_gl, p_red, p_green, p_blue, p_alpha⟩:
+ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float ← {𝕊 ⟨this, p_gl, p_red, p_green, p_blue, p_alpha⟩:
   l_gl ← 0
   l_red ← 0
   l_green ← 0

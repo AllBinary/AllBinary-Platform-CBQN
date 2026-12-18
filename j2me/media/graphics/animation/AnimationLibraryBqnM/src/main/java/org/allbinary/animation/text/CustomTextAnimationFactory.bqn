@@ -115,7 +115,7 @@ CustomTextAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨this, p_instanceId�
     l_customTextAnimation
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CustomTextAnimationFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+CustomTextAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   0

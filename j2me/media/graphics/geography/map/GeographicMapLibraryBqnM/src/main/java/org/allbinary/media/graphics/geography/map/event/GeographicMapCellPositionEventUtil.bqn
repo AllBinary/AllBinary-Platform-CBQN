@@ -58,7 +58,7 @@ GeographicMapCellPositionEventUtil__new_1 ← {𝕊 ⟨p_anyType⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellPositionEventUtil__m_update_1__pO ← {𝕊 ⟨this, p_geographicMapCellPositionTracking⟩:
+GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking ← {𝕊 ⟨this, p_geographicMapCellPositionTracking⟩:
   l_geographicMapCellPositionTracking ← 0
   jrval ← 0
   {𝕤
@@ -70,7 +70,7 @@ GeographicMapCellPositionEventUtil__m_update_1__pO ← {𝕊 ⟨this, p_geograph
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellPositionEventUtil__m_remove_1__pO ← {𝕊 ⟨this, p_geographicMapCellPositionTracking⟩:
+GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking ← {𝕊 ⟨this, p_geographicMapCellPositionTracking⟩:
   l_geographicMapCellPositionTracking ← 0
   jrval ← 0
   {𝕤

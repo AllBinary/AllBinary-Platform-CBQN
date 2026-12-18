@@ -47,7 +47,7 @@ NumberLayersSequenceAIFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO ← {𝕊 ⟨this, p_numberOfEnemiesLeft, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput⟩:
+NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput ← {𝕊 ⟨this, p_numberOfEnemiesLeft, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput⟩:
   l_numberOfEnemiesLeft ← 0
   l_artificialIntelligenceInterface ← 0
   l_ownerLayerInterface ← 0

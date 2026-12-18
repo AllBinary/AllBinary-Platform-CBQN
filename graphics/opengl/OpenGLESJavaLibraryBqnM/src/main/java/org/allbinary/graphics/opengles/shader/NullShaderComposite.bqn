@@ -103,7 +103,7 @@ NullShaderComposite_1__new_9 ← {𝕊 ⟨p_jouter, a1, a2, a3, a4, a5, a6, a7, 
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullShaderComposite_1__m_init_1__pO ← {𝕊 ⟨this, p_gl⟩:
+NullShaderComposite_1__m_init_1__pO__xGL10 ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_gl ↩ p_gl
   0

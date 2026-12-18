@@ -91,30 +91,30 @@ RotateJDialog__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(RotateJDialog__uget_jButton1 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_96a8ad6328eb7070"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(RotateJDialog__uget_jButton1 ⟨this⟩), (RotateJDialog_1__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(RotateJDialog__uget_jButton1 ⟨this⟩), (RotateJDialog_1__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_jPanel1Layout ↩ (GroupLayout__new_1 ⟨(RotateJDialog__uget_jPanel1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(RotateJDialog__uget_jPanel1 ⟨this⟩), l_jPanel1Layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(RotateJDialog__uget_jPanel1 ⟨this⟩), l_jPanel1Layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel1Layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel1Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_2__hII ⟨(Jm_addComponent_1__hO ⟨(Jm_addGap_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel1Layout⟩), 62, 62, 62⟩), (RotateJDialog__uget_jButton1 ⟨this⟩)⟩), 62, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel1Layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel1Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_2__hII ⟨(Jm_addComponent_1__hO__xJButton ⟨(Jm_addGap_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel1Layout⟩), 62, 62, 62⟩), (RotateJDialog__uget_jButton1 ⟨this⟩)⟩), 62, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_jPanel1Layout, (Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel1Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (RotateJDialog__uget_jButton1 ⟨this⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_jPanel1Layout, (Jm_addComponent_1__hO__xJButton ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel1Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (RotateJDialog__uget_jButton1 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_layout ↩ (GroupLayout__new_1 ⟨(RotateJDialog__u_getContentPane_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(RotateJDialog__u_getContentPane_0 ⟨this⟩), l_layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(RotateJDialog__u_getContentPane_0 ⟨this⟩), l_layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addComponent_5__hOUUUI ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (RotateJDialog__uget_jLabel1 ⟨this⟩)⟩), (RotateJDialog__uget_jLabel2 ⟨this⟩)⟩)⟩), (Jgetf_UNRELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_5__hOUUIU ⟨(Jm_addComponent_5__hOUUII ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (RotateJDialog__uget_totalRotationJTextField ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 31, (Short__sget_MAX_VALUE ⟨⟩)⟩), (RotateJDialog__uget_angleIncrementJTextField ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 31, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)⟩), (RotateJDialog__uget_jPanel1 ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addComponent_5__hOUUUI ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (RotateJDialog__uget_jLabel1 ⟨this⟩)⟩), (RotateJDialog__uget_jLabel2 ⟨this⟩)⟩)⟩), (Jgetf_UNRELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_5__hOUUIU ⟨(Jm_addComponent_5__hOUUII ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (RotateJDialog__uget_totalRotationJTextField ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 31, (Short__sget_MAX_VALUE ⟨⟩)⟩), (RotateJDialog__uget_angleIncrementJTextField ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 31, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)⟩), (RotateJDialog__uget_jPanel1 ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addPreferredGap_3__hUII ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (RotateJDialog__uget_angleIncrementJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (RotateJDialog__uget_jLabel1 ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (RotateJDialog__uget_totalRotationJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (RotateJDialog__uget_jLabel2 ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 16, (Short__sget_MAX_VALUE ⟨⟩)⟩), (RotateJDialog__uget_jPanel1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addPreferredGap_3__hUII ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (RotateJDialog__uget_angleIncrementJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (RotateJDialog__uget_jLabel1 ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (RotateJDialog__uget_totalRotationJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (RotateJDialog__uget_jLabel2 ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 16, (Short__sget_MAX_VALUE ⟨⟩)⟩), (RotateJDialog__uget_jPanel1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (RotateJDialog__u_pack_0 ⟨this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RotateJDialog__m_jButton1ActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+RotateJDialog__m_jButton1ActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_e ← 0
   l_commonStrings ← 0
@@ -161,7 +161,7 @@ RotateJDialog__s_main_1__pA ← {𝕊 ⟨p_args⟩:
   {𝕤
     (RotateJDialog__clinit ⟨⟩)
     l_args ↩ p_args
-    (EventQueue__s_invokeLater_1__hO ⟨(RotateJDialog_2__new_1 ⟨0⟩)⟩)
+    (EventQueue__s_invokeLater_1__hO__xARunnable ⟨(RotateJDialog_2__new_1 ⟨0⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -188,12 +188,12 @@ RotateJDialog_1__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RotateJDialog_1__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+RotateJDialog_1__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (RotateJDialog_1__u_jButton1ActionPerformed_1__hU ⟨this, l_evt⟩)
+    (RotateJDialog_1__u_jButton1ActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -226,7 +226,7 @@ RotateJDialog_2__m_run_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_dialog ↩ (RotateJDialog__new_2 ⟨(JFrame__new_0 ⟨⟩), 1⟩)
     "jR" ! 0 = jexc
-    (Jm_addWindowListener_1__hO ⟨l_dialog, (RotateJDialog_3__new_1 ⟨this⟩)⟩)
+    (Jm_addWindowListener_1__hO__xWindowAdapter ⟨l_dialog, (RotateJDialog_3__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setVisible_1__hZ ⟨l_dialog, 1⟩)
     "jR" ! 0 = jexc
@@ -255,7 +255,7 @@ RotateJDialog_3__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RotateJDialog_3__m_windowClosing_1__pO ← {𝕊 ⟨this, p_e⟩:
+RotateJDialog_3__m_windowClosing_1__pO__xAwtWindowEvent ← {𝕊 ⟨this, p_e⟩:
   l_e ← 0
   jrval ← 0
   {𝕤

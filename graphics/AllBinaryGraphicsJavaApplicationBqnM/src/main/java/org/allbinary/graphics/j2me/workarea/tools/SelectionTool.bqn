@@ -78,7 +78,7 @@ SelectionTool__new_1 ← {𝕊 ⟨p_canvasJPanel⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SelectionTool__m_setColor_1__pO ← {𝕊 ⟨this, p_color⟩:
+SelectionTool__m_setColor_1__pO__xColor ← {𝕊 ⟨this, p_color⟩:
   l_color ← 0
   l_color ↩ p_color
   0
@@ -89,7 +89,7 @@ SelectionTool__m_getTreeNode_0 ← {𝕊 ⟨this⟩:
 SelectionTool__m_getPointsInterface_0 ← {𝕊 ⟨this⟩:
   0
 }
-SelectionTool__m_setPointsInterface_1__pO ← {𝕊 ⟨this, p_points⟩:
+SelectionTool__m_setPointsInterface_1__pO__xPoints ← {𝕊 ⟨this, p_points⟩:
   l_points ← 0
   l_points ↩ p_points
   0
@@ -106,7 +106,7 @@ SelectionTool__m_deactivate_0 ← {𝕊 ⟨this⟩:
 SelectionTool__m_activate_0 ← {𝕊 ⟨this⟩:
   0
 }
-SelectionTool__m_setFulcrumPoint_1__pO ← {𝕊 ⟨this, p_point⟩:
+SelectionTool__m_setFulcrumPoint_1__pO__xGPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   l_point ↩ p_point
   0
@@ -150,7 +150,7 @@ SelectionTool__m_makeSelection_0 ← {𝕊 ⟨this⟩:
   l_graphicItemArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N77172 ← 0
+  jfirst_N78300 ← 0
   l_item ← 0
   jrval ← 0
   {𝕤
@@ -168,11 +168,11 @@ SelectionTool__m_makeSelection_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_graphicItemArray⟩)
     l_index ↩ 0
-    jfirst_N77172 ↩ 1
+    jfirst_N78300 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77172)) @
-    jfirst_N77172 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N78300)) @
+    jfirst_N78300 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -205,8 +205,8 @@ SelectionTool__m_makeSelection_0 ← {𝕊 ⟨this⟩:
           }⍟(=´ ⟨(Jm_getName_0 ⟨l_item⟩), (LinesGraphicItem__s_getStaticName_0 ⟨⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77172)) @
-            jfirst_N77172 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N78300)) @
+            jfirst_N78300 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -247,7 +247,7 @@ SelectionTool__m_getYRect_0 ← {𝕊 ⟨this⟩:
     l_yRect
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SelectionTool__m_paint_5__pOOOII ← {𝕊 ⟨this, p_g, p_canvasAngle, p_dimension, p_x, p_y⟩:
+SelectionTool__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int ← {𝕊 ⟨this, p_g, p_canvasAngle, p_dimension, p_x, p_y⟩:
   l_g ← 0
   l_canvasAngle ← 0
   l_dimension ← 0
@@ -279,7 +279,7 @@ SelectionTool__m_paint_5__pOOOII ← {𝕊 ⟨this, p_g, p_canvasAngle, p_dimens
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SelectionTool__m_toDom_1__pO ← {𝕊 ⟨this, p_canvasDom⟩:
+SelectionTool__m_toDom_1__pO__xCanvasDom ← {𝕊 ⟨this, p_canvasDom⟩:
   l_canvasDom ← 0
   l_canvasDom ↩ p_canvasDom
   0
@@ -287,7 +287,7 @@ SelectionTool__m_toDom_1__pO ← {𝕊 ⟨this, p_canvasDom⟩:
 SelectionTool__m_removePoint_0 ← {𝕊 ⟨this⟩:
   0
 }
-SelectionTool__m_addPoint_1__pO ← {𝕊 ⟨this, p_point⟩:
+SelectionTool__m_addPoint_1__pO__xGPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   l_point ↩ p_point
   0
@@ -299,7 +299,7 @@ SelectionTool__s_getStaticName_0 ← {𝕊 ⟨⟩:
   (SelectionTool__clinit ⟨⟩)
   (SelectionTool__sget_NAME ⟨⟩)
 }
-SelectionTool__m_mouseClicked_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
+SelectionTool__m_mouseClicked_3__pOII__xMouseEvent_int_int ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
   l_mouseEvent ← 0
   l_xPixelsPerCell ← 0
   l_yPixelsPerCell ← 0
@@ -308,7 +308,7 @@ SelectionTool__m_mouseClicked_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_xPixels
   l_yPixelsPerCell ↩ p_yPixelsPerCell
   0
 }
-SelectionTool__m_mouseMoved_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
+SelectionTool__m_mouseMoved_3__pOII__xMouseEvent_int_int ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
   l_mouseEvent ← 0
   l_xPixelsPerCell ← 0
   l_yPixelsPerCell ← 0
@@ -317,17 +317,17 @@ SelectionTool__m_mouseMoved_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPe
   l_yPixelsPerCell ↩ p_yPixelsPerCell
   0
 }
-SelectionTool__m_mouseEntered_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
+SelectionTool__m_mouseEntered_1__pO__xMouseEvent ← {𝕊 ⟨this, p_mouseEvent⟩:
   l_mouseEvent ← 0
   l_mouseEvent ↩ p_mouseEvent
   0
 }
-SelectionTool__m_mouseExited_1__pO ← {𝕊 ⟨this, p_mouseEvent⟩:
+SelectionTool__m_mouseExited_1__pO__xMouseEvent ← {𝕊 ⟨this, p_mouseEvent⟩:
   l_mouseEvent ← 0
   l_mouseEvent ↩ p_mouseEvent
   0
 }
-SelectionTool__m_mousePressed_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
+SelectionTool__m_mousePressed_3__pOII__xMouseEvent_int_int ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
   l_mouseEvent ← 0
   l_xPixelsPerCell ← 0
   l_yPixelsPerCell ← 0
@@ -344,7 +344,7 @@ SelectionTool__m_mousePressed_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_xPixels
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SelectionTool__m_mouseReleased_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
+SelectionTool__m_mouseReleased_3__pOII__xMouseEvent_int_int ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
   l_mouseEvent ← 0
   l_xPixelsPerCell ← 0
   l_yPixelsPerCell ← 0
@@ -363,7 +363,7 @@ SelectionTool__m_mouseReleased_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_xPixel
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SelectionTool__m_mouseDragged_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
+SelectionTool__m_mouseDragged_3__pOII__xMouseEvent_int_int ← {𝕊 ⟨this, p_mouseEvent, p_xPixelsPerCell, p_yPixelsPerCell⟩:
   l_mouseEvent ← 0
   l_xPixelsPerCell ← 0
   l_yPixelsPerCell ← 0
@@ -377,7 +377,7 @@ SelectionTool__m_mouseDragged_3__pOII ← {𝕊 ⟨this, p_mouseEvent, p_xPixels
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SelectionTool__m_keyPressed_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
+SelectionTool__m_keyPressed_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_keyEvent⟩:
   l_keyEvent ← 0
   l_keyEvent ↩ p_keyEvent
   {𝕤
@@ -385,7 +385,7 @@ SelectionTool__m_keyPressed_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
   }⍟(=´ ⟨(Jm_getKeyCode_0 ⟨l_keyEvent⟩), (Jgetf_VK_CONTROL ⟨l_keyEvent⟩)⟩) @
   0
 }
-SelectionTool__m_keyReleased_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
+SelectionTool__m_keyReleased_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_keyEvent⟩:
   l_keyEvent ← 0
   l_keyEvent ↩ p_keyEvent
   {𝕤
@@ -393,7 +393,7 @@ SelectionTool__m_keyReleased_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
   }⍟(=´ ⟨(Jm_getKeyCode_0 ⟨l_keyEvent⟩), (Jgetf_VK_CONTROL ⟨l_keyEvent⟩)⟩) @
   0
 }
-SelectionTool__m_keyTyped_1__pO ← {𝕊 ⟨this, p_keyEvent⟩:
+SelectionTool__m_keyTyped_1__pO__xAwtKeyEvent ← {𝕊 ⟨this, p_keyEvent⟩:
   l_keyEvent ← 0
   l_keyEvent ↩ p_keyEvent
   0

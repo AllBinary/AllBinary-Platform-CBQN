@@ -61,41 +61,41 @@ PlayerGameInput__new_3 ← {𝕊 ⟨p_gameKeyEventList, p_removalGameKeyEventLis
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PlayerGameInput__m_onPressGameKeyEvent_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
+PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent ← {𝕊 ⟨this, p_gameKeyEvent⟩:
   l_gameKeyEvent ← 0
   jrval ← 0
   {𝕤
     l_gameKeyEvent ↩ p_gameKeyEvent
-    (Jm_add_1__hO ⟨this, l_gameKeyEvent⟩)
+    (Jm_add_1__hO__xGameKeyEvent ⟨this, l_gameKeyEvent⟩)
     "jR" ! 0 = jexc
-    (Jm_addForRemoval_1__hO ⟨this, l_gameKeyEvent⟩)
+    (Jm_addForRemoval_1__hO__xGameKeyEvent ⟨this, l_gameKeyEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PlayerGameInput__m_onDownGameKeyEvent_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
+PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent ← {𝕊 ⟨this, p_gameKeyEvent⟩:
   l_gameKeyEvent ← 0
   jrval ← 0
   {𝕤
     l_gameKeyEvent ↩ p_gameKeyEvent
-    (Jm_add_1__hO ⟨this, l_gameKeyEvent⟩)
+    (Jm_add_1__hO__xGameKeyEvent ⟨this, l_gameKeyEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PlayerGameInput__m_onDownKeyEvent_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
+PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent ← {𝕊 ⟨this, p_gameKeyEvent⟩:
   l_gameKeyEvent ← 0
   jrval ← 0
   {𝕤
     l_gameKeyEvent ↩ p_gameKeyEvent
-    (Jm_add_1__hO ⟨this, l_gameKeyEvent⟩)
+    (Jm_add_1__hO__xGameKeyEvent ⟨this, l_gameKeyEvent⟩)
     "jR" ! 0 = jexc
-    (Jm_addForRemoval_1__hO ⟨this, l_gameKeyEvent⟩)
+    (Jm_addForRemoval_1__hO__xGameKeyEvent ⟨this, l_gameKeyEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PlayerGameInput__m_onDownKey_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
+PlayerGameInput__m_onDownKey_1__pO__xInteger ← {𝕊 ⟨this, p_gameKeyEvent⟩:
   l_gameKeyEvent ← 0
   jrval ← 0
   {𝕤
@@ -105,22 +105,22 @@ PlayerGameInput__m_onDownKey_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PlayerGameInput__m_onUpGameKeyEvent_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
+PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent ← {𝕊 ⟨this, p_gameKeyEvent⟩:
   l_gameKeyEvent ← 0
   jrval ← 0
   {𝕤
     l_gameKeyEvent ↩ p_gameKeyEvent
-    (Jm_addForRemoval_1__hO ⟨this, l_gameKeyEvent⟩)
+    (Jm_addForRemoval_1__hO__xGameKeyEvent ⟨this, l_gameKeyEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PlayerGameInput__m_onUpKeyEvent_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
+PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger ← {𝕊 ⟨this, p_gameKeyEvent⟩:
   l_gameKeyEvent ← 0
   l_gameKeyEvent ↩ p_gameKeyEvent
   0
 }
-PlayerGameInput__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤

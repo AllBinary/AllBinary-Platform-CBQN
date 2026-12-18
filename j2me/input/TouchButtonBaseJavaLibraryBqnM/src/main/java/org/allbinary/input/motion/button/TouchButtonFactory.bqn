@@ -84,7 +84,7 @@ TouchButtonFactory__m_defaultList_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TouchButtonFactory__m_toggle_2__pZO ← {𝕊 ⟨this, p_save, p_list⟩:
+TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList ← {𝕊 ⟨this, p_save, p_list⟩:
   l_save ← 0
   l_list ← 0
   l_save ↩ p_save
@@ -109,7 +109,7 @@ TouchButtonFactory__m_toggle_2__pZO ← {𝕊 ⟨this, p_save, p_list⟩:
   }⟩ @
   0
 }
-TouchButtonFactory__m_setList_1__pO ← {𝕊 ⟨this, p_list⟩:
+TouchButtonFactory__m_setList_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   jrval ← 0
   {𝕤

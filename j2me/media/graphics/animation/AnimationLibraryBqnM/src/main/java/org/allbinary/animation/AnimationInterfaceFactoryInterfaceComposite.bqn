@@ -60,7 +60,7 @@ AnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI ← {𝕊 ⟨th
 AnimationInterfaceFactoryInterfaceComposite__m_getAnimationInterfaceFactoryInterfaceArray_0 ← {𝕊 ⟨this⟩:
   (AnimationInterfaceFactoryInterfaceComposite__uget_animationInterfaceFactoryInterfaceArray ⟨this⟩)
 }
-AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   0

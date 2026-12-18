@@ -77,7 +77,7 @@ PressStartMenuPaintable__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PressStartMenuPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -87,14 +87,14 @@ PressStartMenuPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics
     "jR" ! 0 = jexc
     (PressStartMenuPaintable__uset_beginWidth ⟨this, (Jishr ⟨(Jm_stringWidth_1__hS ⟨(Jm_getFont_0 ⟨l_graphics⟩), (PressStartMenuPaintable__uget_startString ⟨this⟩)⟩), 1⟩)⟩)
     "jR" ! 0 = jexc
-    (PressStartMenuPaintable__uset_line ⟨this, (Ji ⟨(+´ ⟨(Ji ⟨(Jr_imul ⟨4, (MyFontProcessor__s_defaultCharWidth_1__hO ⟨l_font⟩)⟩)⟩), (Jishr ⟨(Jm_getHeight_0 ⟨l_font⟩), 1⟩)⟩)⟩)⟩)
+    (PressStartMenuPaintable__uset_line ⟨this, (Ji ⟨(+´ ⟨(Ji ⟨(Jr_imul ⟨4, (MyFontProcessor__s_defaultCharWidth_1__hO__xFont ⟨l_font⟩)⟩)⟩), (Jishr ⟨(Jm_getHeight_0 ⟨l_font⟩), 1⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (PressStartMenuPaintable__uset_myFontProcessor ⟨this, (MyFontProcessor__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PressStartMenuPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+PressStartMenuPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
@@ -109,7 +109,7 @@ PressStartMenuPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
       }⟩ @
     }⍟(0 ≠ (Jm_isTimeTNT_0 ⟨(PressStartMenuPaintable__uget_timeDelayHelper ⟨this⟩)⟩)) @
     {𝕤
-      (Jm_process_1__hO ⟨(PressStartMenuPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+      (Jm_process_1__hO__xGraphics ⟨(PressStartMenuPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
       "jR" ! 0 = jexc
       (Jm_drawString_4__hSIII ⟨l_graphics, (PressStartMenuPaintable__uget_startString ⟨this⟩), (Ji ⟨(-´ ⟨(Jm_getLastHalfWidth_0 ⟨(PressStartMenuPaintable__uget_displayInfo ⟨this⟩)⟩), (PressStartMenuPaintable__uget_beginWidth ⟨this⟩)⟩)⟩), (Ji ⟨(-´ ⟨(Jm_getLastHeight_0 ⟨(PressStartMenuPaintable__uget_displayInfo ⟨this⟩)⟩), (PressStartMenuPaintable__uget_line ⟨this⟩)⟩)⟩), (PressStartMenuPaintable__uget_anchor ⟨this⟩)⟩)
       "jR" ! 0 = jexc

@@ -70,12 +70,12 @@ StaticPagesRequestHelperFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StaticPagesRequestHelperFactory__m_getInstance_2__pOO ← {𝕊 ⟨this, p_hashMap, p_pageContext⟩:
+StaticPagesRequestHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext ← {𝕊 ⟨this, p_hashMap, p_pageContext⟩:
   l_hashMap ← 0
   l_pageContext ← 0
   l_hashMap ↩ p_hashMap
   l_pageContext ↩ p_pageContext
-  (HelperFactory__s_getInstance_4__hSSOO ⟨(StaticPagesRequestHelperFactory__uget_FACTORYNAME ⟨this⟩), (StaticPagesRequestHelperFactory__uget_CLASSNAME ⟨this⟩), l_hashMap, l_pageContext⟩)
+  (HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext ⟨(StaticPagesRequestHelperFactory__uget_FACTORYNAME ⟨this⟩), (StaticPagesRequestHelperFactory__uget_CLASSNAME ⟨this⟩), l_hashMap, l_pageContext⟩)
 }
 # The String literals (UTF-16 code units) of this file
 Jr_deflit ⟨"jls_07246f66754a0c17", ⟨97, 100, 109, 105, 110, 46, 116, 97, 103, 104, 101, 108, 112, 101, 114, 115, 46, 83, 116, 97, 116, 105, 99, 80, 97, 103, 101, 115, 82, 101, 113, 117, 101, 115, 116, 72, 101, 108, 112, 101, 114⟩⟩

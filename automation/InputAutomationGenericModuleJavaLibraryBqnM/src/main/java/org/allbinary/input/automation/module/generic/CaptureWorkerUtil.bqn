@@ -61,7 +61,7 @@ CaptureWorkerUtil__s_processProfileActionConditions_2__pOO ← {𝕊 ⟨p_vector
   l_commonStrings ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N68287 ← 0
+  jfirst_N68389 ← 0
   l_profileActionConditionInterface ← 0
   jrval ← 0
   {𝕤
@@ -77,11 +77,11 @@ CaptureWorkerUtil__s_processProfileActionConditions_2__pOO ← {𝕊 ⟨p_vector
     l_size ↩ (Jm_size_0 ⟨l_vector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N68287 ↩ 1
+    jfirst_N68389 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N68287)) @
-    jfirst_N68287 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N68389)) @
+    jfirst_N68389 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -89,17 +89,17 @@ CaptureWorkerUtil__s_processProfileActionConditions_2__pOO ← {𝕊 ⟨p_vector
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (0 ≠ (Jm_shouldProcess_1__hO ⟨l_profileActionConditionInterface, l_frame⟩)) ◶ ⟨{𝕤
+          (0 ≠ (Jm_shouldProcess_1__hO__xLong ⟨l_profileActionConditionInterface, l_frame⟩)) ◶ ⟨{𝕤
           }, {𝕤
-            (Jm_process_1__hO ⟨l_profileActionConditionInterface, l_frame⟩)
+            (Jm_process_1__hO__xLong ⟨l_profileActionConditionInterface, l_frame⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N68287)) @
-            jfirst_N68287 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N68389)) @
+            jfirst_N68389 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

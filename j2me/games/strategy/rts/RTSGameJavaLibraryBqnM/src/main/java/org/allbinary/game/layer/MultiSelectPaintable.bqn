@@ -62,13 +62,13 @@ MultiSelectPaintable__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultiSelectPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (SelectionHudPaintable__m_updateMeasurement_1__hO ⟨this, l_graphics⟩)
+    (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     l_font ↩ (Jm_getFont_0 ⟨l_graphics⟩)
     "jR" ! 0 = jexc
@@ -79,15 +79,15 @@ MultiSelectPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultiSelectPaintable__m_update_1__pO ← {𝕊 ⟨this, p_list⟩:
+MultiSelectPaintable__m_update_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N77804 ← 0
+  jfirst_N77819 ← 0
   l_rtsLayer ← 0
   l_COMMA_SEP ← 0
   l_stringBuffer ← 0
-  jfirst_N78161 ← 0
+  jfirst_N78176 ← 0
   l_rootName ← 0
   jrval ← 0
   {𝕤
@@ -99,11 +99,11 @@ MultiSelectPaintable__m_update_1__pO ← {𝕊 ⟨this, p_list⟩:
     (MultiSelectPaintable__uset_totalCharArray ⟨this, (Jm_getCharArray_1__hI ⟨(Jm_getPrimitiveLongUtil_0 ⟨this⟩), l_size⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_list⟩) - 1)⟩)
-    jfirst_N77804 ↩ 1
+    jfirst_N77819 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77804)) @
-    jfirst_N77804 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N77819)) @
+    jfirst_N77819 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -119,8 +119,8 @@ MultiSelectPaintable__m_update_1__pO ← {𝕊 ⟨this, p_list⟩:
           }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hS ⟨(MultiSelectPaintable__uget_rootNameList ⟨this⟩), (Jm_getRootName_0 ⟨l_rtsLayer⟩)⟩)⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77804)) @
-            jfirst_N77804 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N77819)) @
+            jfirst_N77819 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -131,11 +131,11 @@ MultiSelectPaintable__m_update_1__pO ← {𝕊 ⟨this, p_list⟩:
     l_stringBuffer ↩ (StringMaker__new_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨(MultiSelectPaintable__uget_rootNameList ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N78161 ↩ 1
+    jfirst_N78176 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N78161)) @
-    jfirst_N78161 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N78176)) @
+    jfirst_N78176 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -155,8 +155,8 @@ MultiSelectPaintable__m_update_1__pO ← {𝕊 ⟨this, p_list⟩:
           }⍟(l_index ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N78161)) @
-            jfirst_N78161 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N78176)) @
+            jfirst_N78176 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -175,7 +175,7 @@ MultiSelectPaintable__m_clear_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultiSelectPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+MultiSelectPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤

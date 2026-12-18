@@ -48,12 +48,12 @@ HealLayer__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HealLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+HealLayer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
 }
-HealLayer__m_visit_1__pO ← {𝕊 ⟨this, p_healthInterface⟩:
+HealLayer__m_visit_1__pO__xHealthInterface ← {𝕊 ⟨this, p_healthInterface⟩:
   l_healthInterface ← 0
   jrval ← 0
   {𝕤

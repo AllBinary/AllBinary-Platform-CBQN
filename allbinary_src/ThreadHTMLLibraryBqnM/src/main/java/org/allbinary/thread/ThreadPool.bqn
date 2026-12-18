@@ -132,7 +132,7 @@ ThreadPool__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ThreadPool__m_runTaskWithPriority_1__pO ← {𝕊 ⟨this, p_task⟩:
+ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable ← {𝕊 ⟨this, p_task⟩:
   l_task ← 0
   l_size ← 0
   l_runnable ← 0
@@ -178,19 +178,19 @@ ThreadPool__m_runTaskWithPriority_1__pO ← {𝕊 ⟨this, p_task⟩:
       } _jtryb @
       "jR" ! 0 = jexc
       (=´ ⟨l_lowerPriorityRunnable, (Jgetf_NULL_PRIORITY_RUNNABLE ⟨(ThreadPool__uget_threadObjectUtil ⟨this⟩)⟩)⟩) ◶ ⟨{𝕤
-        l_index ↩ (Jm_indexOf_1__hO ⟨(ThreadPool__uget_taskQueue ⟨this⟩), l_lowerPriorityRunnable⟩)
+        l_index ↩ (Jm_indexOf_1__hO__xPriorityRunnable ⟨(ThreadPool__uget_taskQueue ⟨this⟩), l_lowerPriorityRunnable⟩)
         "jR" ! 0 = jexc
-        (Jm_addAt_2__hIO ⟨(ThreadPool__uget_taskQueue ⟨this⟩), l_index, l_task⟩)
+        (Jm_addAt_2__hIO__xint_PriorityRunnable ⟨(ThreadPool__uget_taskQueue ⟨this⟩), l_index, l_task⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        (Jm_add_1__hO ⟨(ThreadPool__uget_taskQueue ⟨this⟩), l_task⟩)
+        (Jm_add_1__hO__xPriorityRunnable ⟨(ThreadPool__uget_taskQueue ⟨this⟩), l_task⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }⍟(l_task ≠ 0) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ThreadPool__m_runTask_1__pO ← {𝕊 ⟨this, p_task⟩:
+ThreadPool__m_runTask_1__pO__xRunnable ← {𝕊 ⟨this, p_task⟩:
   l_task ← 0
   jrval ← 0
   {𝕤
@@ -200,7 +200,7 @@ ThreadPool__m_runTask_1__pO ← {𝕊 ⟨this, p_task⟩:
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jnot ⟨(ThreadPool__uget_isAlive ⟨this⟩)⟩)) @
     {𝕤
-      (Jm_add_1__hO ⟨(ThreadPool__uget_taskQueue ⟨this⟩), l_task⟩)
+      (Jm_add_1__hO__xRunnable ⟨(ThreadPool__uget_taskQueue ⟨this⟩), l_task⟩)
       "jR" ! 0 = jexc
     }⍟(l_task ≠ 0) @
     0
@@ -273,12 +273,12 @@ ThreadPool__m_threadStopped_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ThreadPool__m_startTask_1__pO ← {𝕊 ⟨this, p_task⟩:
+ThreadPool__m_startTask_1__pO__xRunnable ← {𝕊 ⟨this, p_task⟩:
   l_task ← 0
   l_task ↩ p_task
   0
 }
-ThreadPool__m_completedTask_1__pO ← {𝕊 ⟨this, p_task⟩:
+ThreadPool__m_completedTask_1__pO__xRunnable ← {𝕊 ⟨this, p_task⟩:
   l_task ← 0
   l_task ↩ p_task
   0

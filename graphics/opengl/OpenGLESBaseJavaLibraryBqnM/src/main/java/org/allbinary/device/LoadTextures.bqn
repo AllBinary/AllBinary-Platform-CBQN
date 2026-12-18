@@ -47,7 +47,7 @@ LoadTextures__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LoadTextures__m_load_1__pO ← {𝕊 ⟨this, p_gl⟩:
+LoadTextures__m_load_1__pO__xGL10 ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_gl ↩ p_gl
   0

@@ -72,7 +72,7 @@ TextAnimation__new_2 ← {𝕊 ⟨p_text, p_animationBehavior⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TextAnimation__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+TextAnimation__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   l_adjustedFontHeight ← 0
@@ -98,7 +98,7 @@ TextAnimation__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
 TextAnimation__m_nextFrame_0 ← {𝕊 ⟨this⟩:
   0
 }
-TextAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+TextAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -107,14 +107,14 @@ TextAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
     l_graphics ↩ p_graphics
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_process_1__hO ⟨(TextAnimation__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(TextAnimation__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paintXYNoUpdate_3__hOII ⟨this, l_graphics, l_x, l_y⟩)
+    (Jm_paintXYNoUpdate_3__hOII__xGraphics_int_int ⟨this, l_graphics, l_x, l_y⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TextAnimation__m_paintXYNoUpdate_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -154,7 +154,7 @@ TextAnimation__m_paintXYNoUpdate_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TextAnimation__m_setTextWithOnMeasure_2__pSO ← {𝕊 ⟨this, p_text, p_textChangeListener⟩:
+TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener ← {𝕊 ⟨this, p_text, p_textChangeListener⟩:
   l_text ← 0
   l_textChangeListener ← 0
   jrval ← 0

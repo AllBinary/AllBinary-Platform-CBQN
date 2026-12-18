@@ -69,7 +69,7 @@ AbCryptUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbCryptUtil__m_decrypt_2__pOS ← {𝕊 ⟨this, p_inputStream, p_key⟩:
+AbCryptUtil__m_decrypt_2__pOS__xInputStream_String ← {𝕊 ⟨this, p_inputStream, p_key⟩:
   l_inputStream ← 0
   l_key ← 0
   l_outputStream ← 0
@@ -80,7 +80,7 @@ AbCryptUtil__m_decrypt_2__pOS ← {𝕊 ⟨this, p_inputStream, p_key⟩:
     l_inputStream ↩ p_inputStream
     l_key ↩ p_key
     l_outputStream ↩ 0
-    l_outputStream ↩ (Jm_get_3__hOOA ⟨(AbCryptUtil__uget_streamUtil ⟨this⟩), l_inputStream, (ByteArrayOutputStream__new_0 ⟨⟩), (Jr_newArray ⟨16384⟩)⟩)
+    l_outputStream ↩ (Jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA ⟨(AbCryptUtil__uget_streamUtil ⟨this⟩), l_inputStream, (ByteArrayOutputStream__new_0 ⟨⟩), (Jr_newArray ⟨16384⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -95,16 +95,16 @@ AbCryptUtil__m_decrypt_2__pOS ← {𝕊 ⟨this, p_inputStream, p_key⟩:
           jrval ↩ (Jm_decrypt_1__hU ⟨l_abCrypt, (Jm_toByteArray_0 ⟨l_outputStream⟩)⟩)
           "jR" ! 0
           "jB" ! 0
-            l_outputStream ↩ (Jm_get_3__hOOA ⟨(AbCryptUtil__uget_streamUtil ⟨this⟩), l_inputStream, (ByteArrayOutputStream__new_0 ⟨⟩), (Jr_newArray ⟨16384⟩)⟩)
+            l_outputStream ↩ (Jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA ⟨(AbCryptUtil__uget_streamUtil ⟨this⟩), l_inputStream, (ByteArrayOutputStream__new_0 ⟨⟩), (Jr_newArray ⟨16384⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     jsave_N68465 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨(AbCryptUtil__uget_streamUtil ⟨this⟩), l_outputStream⟩)
+    (Jm_close_1__hO__xByteArrayOutputStream ⟨(AbCryptUtil__uget_streamUtil ⟨this⟩), l_outputStream⟩)
     "jR" ! 0 = jexc
-    (Jm_close_1__hO ⟨(AbCryptUtil__uget_streamUtil ⟨this⟩), l_inputStream⟩)
+    (Jm_close_1__hO__xInputStream ⟨(AbCryptUtil__uget_streamUtil ⟨this⟩), l_inputStream⟩)
     "jR" ! 0 = jexc
     {𝕤
       jexc ↩ jsave_N68465

@@ -42,12 +42,12 @@ OpenGLESGraphics__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESGraphics__m_updateGL_1__pO ← {𝕊 ⟨this, p_gl⟩:
+OpenGLESGraphics__m_updateGL_1__pO__xGL ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_gl ↩ p_gl
   0
 }
-OpenGLESGraphics__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
+OpenGLESGraphics__m_set_1__pO__xGL ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_gl ↩ p_gl
   0
@@ -67,7 +67,7 @@ OpenGLESGraphics__m_setCameraMode_0 ← {𝕊 ⟨this⟩:
 OpenGLESGraphics__m_getGlP_0 ← {𝕊 ⟨this⟩:
   (OpenGLESGraphics__uget_gl ⟨this⟩)
 }
-OpenGLESGraphics__m_setFontDebug_2__pOO ← {𝕊 ⟨this, p_font, p_fontDebug⟩:
+OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase ← {𝕊 ⟨this, p_font, p_fontDebug⟩:
   l_font ← 0
   l_fontDebug ← 0
   jrval ← 0

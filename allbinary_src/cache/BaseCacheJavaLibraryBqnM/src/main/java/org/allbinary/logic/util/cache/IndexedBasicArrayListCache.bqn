@@ -117,27 +117,27 @@ IndexedBasicArrayListCache__m_getAt_1__pI ← {𝕊 ⟨this, p_index⟩:
 IndexedBasicArrayListCache__m_addDefault_0 ← {𝕊 ⟨this⟩:
   0
 }
-IndexedBasicArrayListCache__m_addObject_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+IndexedBasicArrayListCache__m_addObject_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   jrval ← 0
   {𝕤
     l_anyType ↩ p_anyType
-    (Jm_add_1__hO ⟨(IndexedBasicArrayListCache__uget_list ⟨this⟩), l_anyType⟩)
+    (Jm_add_1__hO__xAny ⟨(IndexedBasicArrayListCache__uget_list ⟨this⟩), l_anyType⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-IndexedBasicArrayListCache__m_add_1__pO ← {𝕊 ⟨this, p_cacheableInterface⟩:
+IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface ← {𝕊 ⟨this, p_cacheableInterface⟩:
   l_cacheableInterface ← 0
   jrval ← 0
   {𝕤
     l_cacheableInterface ↩ p_cacheableInterface
-    (Jm_add_1__hO ⟨(IndexedBasicArrayListCache__uget_list ⟨this⟩), l_cacheableInterface⟩)
+    (Jm_add_1__hO__xCacheableInterface ⟨(IndexedBasicArrayListCache__uget_list ⟨this⟩), l_cacheableInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-IndexedBasicArrayListCache__m_addArray_1__pA ← {𝕊 ⟨this, p_cacheableInterfaces⟩:
+IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA ← {𝕊 ⟨this, p_cacheableInterfaces⟩:
   l_cacheableInterfaces ← 0
   jrval ← 0
   {𝕤

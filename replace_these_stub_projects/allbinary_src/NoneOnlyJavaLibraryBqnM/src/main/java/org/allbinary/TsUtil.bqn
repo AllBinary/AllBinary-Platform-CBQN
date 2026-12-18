@@ -62,12 +62,12 @@ TsUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (TsUtil__clinit ⟨⟩)
   (TsUtil__sget_instance ⟨⟩)
 }
-TsUtil__m_hashCode_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+TsUtil__m_hashCode_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
   (Jm_hashCode_0 ⟨l_anyType⟩)
 }
-TsUtil__m_waitFor_2__pOL ← {𝕊 ⟨this, p_any, p_timeoutMillis⟩:
+TsUtil__m_waitFor_2__pOL__xAny_long ← {𝕊 ⟨this, p_any, p_timeoutMillis⟩:
   l_any ← 0
   l_timeoutMillis ← 0
   l_anyType ← 0
@@ -81,7 +81,7 @@ TsUtil__m_waitFor_2__pOL ← {𝕊 ⟨this, p_any, p_timeoutMillis⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TsUtil__m_getRecord_2__pOI ← {𝕊 ⟨this, p_anyType, p_recordId⟩:
+TsUtil__m_getRecord_2__pOI__xAny_int ← {𝕊 ⟨this, p_anyType, p_recordId⟩:
   l_anyType ← 0
   l_recordId ← 0
   l_anyType ↩ p_anyType
@@ -102,12 +102,12 @@ TsUtil__m_equalIgnoreCase_2__pSS ← {𝕊 ⟨this, p_a, p_b⟩:
   l_b ↩ p_b
   (Jm_equalsIgnoreCase_1__hS ⟨l_a, l_b⟩)
 }
-TsUtil__m_equalsNotstring_2__pOO ← {𝕊 ⟨this, p_anyType, p_object2⟩:
+TsUtil__m_equalsNotstring_2__pOO__xAny_Any ← {𝕊 ⟨this, p_anyType, p_object2⟩:
   l_anyType ← 0
   l_object2 ← 0
   l_anyType ↩ p_anyType
   l_object2 ↩ p_object2
-  (Jm_equals_1__hO ⟨l_anyType, l_object2⟩)
+  (Jm_equals_1__hO__xAny ⟨l_anyType, l_object2⟩)
 }
 TsUtil__m_toNumberFromChar_1__pC ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
@@ -124,12 +124,12 @@ TsUtil__m_getByteArray_1__pS ← {𝕊 ⟨this, p_string⟩:
   l_string ↩ p_string
   (Jm_getBytes_0 ⟨l_string⟩)
 }
-TsUtil__m_isItemListener_1__pO ← {𝕊 ⟨this, p_owner⟩:
+TsUtil__m_isItemListener_1__pO__xAny ← {𝕊 ⟨this, p_owner⟩:
   l_owner ← 0
   l_owner ↩ p_owner
   0
 }
-TsUtil__m_printAvailableMethods_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+TsUtil__m_printAvailableMethods_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
   0

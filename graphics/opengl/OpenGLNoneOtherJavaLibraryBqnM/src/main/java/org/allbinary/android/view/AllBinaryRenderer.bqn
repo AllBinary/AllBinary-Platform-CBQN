@@ -62,7 +62,7 @@ AllBinaryRenderer__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AllBinaryRenderer__clinit ⟨⟩)
   (AllBinaryRenderer__sget_instance ⟨⟩)
 }
-AllBinaryRenderer__m_setRunnable_1__pO ← {𝕊 ⟨this, p_runnable⟩:
+AllBinaryRenderer__m_setRunnable_1__pO__xRunnable ← {𝕊 ⟨this, p_runnable⟩:
   l_runnable ← 0
   l_runnable ↩ p_runnable
   0

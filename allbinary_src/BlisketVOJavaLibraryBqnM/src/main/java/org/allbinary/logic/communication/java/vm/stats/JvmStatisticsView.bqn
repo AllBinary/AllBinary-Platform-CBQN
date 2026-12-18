@@ -48,7 +48,7 @@ JvmStatisticsView__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JvmStatisticsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+JvmStatisticsView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   l_node ← 0
@@ -57,7 +57,7 @@ JvmStatisticsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     l_document ↩ p_document
     l_hashMap ↩ (Jm_toHashMap_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO ⟨l_document, (JvmStatisticsData__sget_NAME ⟨⟩), l_hashMap⟩)
+    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (JvmStatisticsData__sget_NAME ⟨⟩), l_hashMap⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

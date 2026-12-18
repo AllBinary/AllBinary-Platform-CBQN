@@ -73,7 +73,7 @@ CountedPickedUpLayerInterfaceFactory__new_3 ← {𝕊 ⟨p_pickeUpLayerType, p_i
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII ← {𝕊 ⟨this, p_hashtable, p_x, p_y, p_z⟩:
+CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int ← {𝕊 ⟨this, p_hashtable, p_x, p_y, p_z⟩:
   l_hashtable ← 0
   l_x ← 0
   l_y ← 0

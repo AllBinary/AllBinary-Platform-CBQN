@@ -70,12 +70,12 @@ HtmlRow__new_2 ← {𝕊 ⟨p_before, p_after⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HtmlRow__m_addCell_1__pO ← {𝕊 ⟨this, p_htmlCell⟩:
+HtmlRow__m_addCell_1__pO__xHtmlCell ← {𝕊 ⟨this, p_htmlCell⟩:
   l_htmlCell ← 0
   jrval ← 0
   {𝕤
     l_htmlCell ↩ p_htmlCell
-    (Jm_add_1__hO ⟨(HtmlRow__uget_htmlCellsVector ⟨this⟩), l_htmlCell⟩)
+    (Jm_add_1__hO__xHtmlCell ⟨(HtmlRow__uget_htmlCellsVector ⟨this⟩), l_htmlCell⟩)
     "jR" ! 0 = jexc
     (HtmlRow__uset_numberOfColumns ⟨this, (Ji ⟨((HtmlRow__uget_numberOfColumns ⟨this⟩) + 1)⟩)⟩)
     0

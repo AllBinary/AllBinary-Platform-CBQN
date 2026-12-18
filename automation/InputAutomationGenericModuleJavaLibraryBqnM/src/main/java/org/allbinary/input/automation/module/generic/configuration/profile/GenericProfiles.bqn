@@ -95,7 +95,7 @@ GenericProfiles__init_1 ← {𝕊 ⟨this, p_fileName⟩:
       "jR" ! 0 = jexc
       l_idFile ↩ (FileInputStream__new_1 ⟨l_fileName⟩)
       "jR" ! 0 = jexc
-      l_length ↩ (Jm_read_1__hA ⟨l_idFile, l_bytes⟩)
+      l_length ↩ (Jm_read_1__hA__xbyteA ⟨l_idFile, l_bytes⟩)
       "jR" ! 0 = jexc
       l_data ↩ (Jr_newString1 ⟨l_bytes⟩)
       "jR" ! 0 = jexc
@@ -133,11 +133,11 @@ GenericProfiles__new_1 ← {𝕊 ⟨p_fileName⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericProfiles__m_initProfiles_1__pO ← {𝕊 ⟨this, p_node⟩:
+GenericProfiles__m_initProfiles_1__pO__xNode ← {𝕊 ⟨this, p_node⟩:
   l_node ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N71762 ← 0
+  jfirst_N73060 ← 0
   l_profileNameNode ← 0
   l_genericProfile ← 0
   jrval ← 0
@@ -146,11 +146,11 @@ GenericProfiles__m_initProfiles_1__pO ← {𝕊 ⟨this, p_node⟩:
     l_nodeList ↩ (Jm_getChildNodes_0 ⟨l_node⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71762 ↩ 1
+    jfirst_N73060 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71762)) @
-    jfirst_N71762 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73060)) @
+    jfirst_N73060 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -163,7 +163,7 @@ GenericProfiles__m_initProfiles_1__pO ← {𝕊 ⟨this, p_node⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_put_2__hSO ⟨(GenericProfiles__uget_hashMap ⟨this⟩), (Jm_getName_0 ⟨l_genericProfile⟩), l_genericProfile⟩)
+            (Jm_put_2__hSO__xString_GenericProfile ⟨(GenericProfiles__uget_hashMap ⟨this⟩), (Jm_getName_0 ⟨l_genericProfile⟩), l_genericProfile⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -174,8 +174,8 @@ GenericProfiles__m_initProfiles_1__pO ← {𝕊 ⟨this, p_node⟩:
           }⍟((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_profileNameNode⟩), (GenericProfileData__sget_NAME ⟨⟩)⟩) = 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71762)) @
-            jfirst_N71762 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73060)) @
+            jfirst_N73060 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -210,7 +210,7 @@ GenericProfiles__m_add_1__pS ← {𝕊 ⟨this, p_name⟩:
   jrval ← 0
   {𝕤
     l_name ↩ p_name
-    (Jm_put_2__hSO ⟨(GenericProfiles__uget_hashMap ⟨this⟩), l_name, (GenericProfile__new_1 ⟨l_name⟩)⟩)
+    (Jm_put_2__hSO__xString_GenericProfile ⟨(GenericProfiles__uget_hashMap ⟨this⟩), l_name, (GenericProfile__new_1 ⟨l_name⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hS ⟨(Jm_getDefaultListModelHelper_0 ⟨this⟩), l_name⟩)
     "jR" ! 0 = jexc
@@ -237,14 +237,14 @@ GenericProfiles__m_remove_1__pS ← {𝕊 ⟨this, p_name⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericProfiles__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+GenericProfiles__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_set ← 0
   l_nameArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N73066 ← 0
+  jfirst_N74364 ← 0
   l_genericProfile ← 0
   jrval ← 0
   {𝕤
@@ -257,26 +257,26 @@ GenericProfiles__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_nameArray⟩)
     l_index ↩ 0
-    jfirst_N73066 ↩ 1
+    jfirst_N74364 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73066)) @
-    jfirst_N73066 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N74364)) @
+    jfirst_N74364 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          l_genericProfile ↩ (Jm_get_1__hO ⟨(GenericProfiles__uget_hashMap ⟨this⟩), (Jr_aget ⟨l_nameArray, l_index⟩)⟩)
+          l_genericProfile ↩ (Jm_get_1__hO__xString ⟨(GenericProfiles__uget_hashMap ⟨this⟩), (Jr_aget ⟨l_nameArray, l_index⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_genericProfile, l_document⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_genericProfile, l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73066)) @
-            jfirst_N73066 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N74364)) @
+            jfirst_N74364 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -292,9 +292,9 @@ GenericProfiles__m_toXmlDoc_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_document ↩ (DomDocumentHelper__s_create_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_node ↩ (Jm_toXmlNode_1__hO ⟨this, l_document⟩)
+    l_node ↩ (Jm_toXmlNode_1__hO__xDocument ⟨this, l_document⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_document, l_node⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_document, l_node⟩)
     "jR" ! 0 = jexc
     l_document
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -98,13 +98,13 @@ BaseRaceTrackGeographicMap__new_7 ← {𝕊 ⟨p_raceTrackInfo, p_raceTrackData,
 BaseRaceTrackGeographicMap__m_getRaceTrackInfo_0 ← {𝕊 ⟨this⟩:
   (BaseRaceTrackGeographicMap__uget_raceTrackInfo ⟨this⟩)
 }
-BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO ← {𝕊 ⟨this, p_aRaceTrackInfo⟩:
+BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo ← {𝕊 ⟨this, p_aRaceTrackInfo⟩:
   l_aRaceTrackInfo ← 0
   l_aRaceTrackInfo ↩ p_aRaceTrackInfo
   (BaseRaceTrackGeographicMap__uset_raceTrackInfo ⟨this, l_aRaceTrackInfo⟩)
   0
 }
-BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO ← {𝕊 ⟨this, p_miniBasicGeographicMap⟩:
+BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap ← {𝕊 ⟨this, p_miniBasicGeographicMap⟩:
   l_miniBasicGeographicMap ← 0
   l_miniBasicGeographicMap ↩ p_miniBasicGeographicMap
   (BaseRaceTrackGeographicMap__uset_miniGeographicMap ⟨this, l_miniBasicGeographicMap⟩)
@@ -116,7 +116,7 @@ BaseRaceTrackGeographicMap__m_getMiniBasicGeographicMap_0 ← {𝕊 ⟨this⟩:
 BaseRaceTrackGeographicMap__m_getRaceTrackData_0 ← {𝕊 ⟨this⟩:
   (BaseRaceTrackGeographicMap__uget_raceTrackData ⟨this⟩)
 }
-BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO ← {𝕊 ⟨this, p_raceTrackData⟩:
+BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData ← {𝕊 ⟨this, p_raceTrackData⟩:
   l_raceTrackData ← 0
   l_raceTrackData ↩ p_raceTrackData
   (BaseRaceTrackGeographicMap__uset_raceTrackData ⟨this, l_raceTrackData⟩)
@@ -144,10 +144,10 @@ BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI ← {𝕊 ⟨t
   l_cellTypeId ↩ p_cellTypeId
   (BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI ⟨this, l_cellTypeId⟩)
 }
-BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO ← {𝕊 ⟨this, p_cellPosition⟩:
+BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_cellPosition⟩:
   l_cellPosition ← 0
   l_cellPosition ↩ p_cellPosition
-  (BasicGeographicMap__m_getCellTypeAt_1__hO ⟨this, l_cellPosition⟩)
+  (BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition ⟨this, l_cellPosition⟩)
 }
 BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0 ← {𝕊 ⟨this⟩:
   (BasicGeographicMap__m_getForegroundBasicColor_0 ⟨this⟩)

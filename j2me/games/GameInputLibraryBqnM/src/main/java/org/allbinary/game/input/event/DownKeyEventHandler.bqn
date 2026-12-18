@@ -128,14 +128,14 @@ DownKeyEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   l_index ← 0
   jfirst_N67652 ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO ⟨this, l_eventListenerInterface⟩)
+    (DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jr_alen ⟨(DownKeyEventHandler__sget_instanceArray ⟨⟩)⟩) - 1)⟩)
     jfirst_N67652 ↩ 1
@@ -146,7 +146,7 @@ DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO ← {𝕊 ⟨this, p_e
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_removeListenerSingleThreaded_1__hO ⟨(Jr_aget ⟨(DownKeyEventHandler__sget_instanceArray ⟨⟩), l_index⟩), l_eventListenerInterface⟩)
+          (Jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface ⟨(Jr_aget ⟨(DownKeyEventHandler__sget_instanceArray ⟨⟩), l_index⟩), l_eventListenerInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -162,14 +162,14 @@ DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO ← {𝕊 ⟨this, p_e
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownKeyEventHandler__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   l_index ← 0
   jfirst_N67884 ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (DownKeyEventHandlerBase__m_removeListener_1__hO ⟨this, l_eventListenerInterface⟩)
+    (DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jr_alen ⟨(DownKeyEventHandler__sget_instanceArray ⟨⟩)⟩) - 1)⟩)
     jfirst_N67884 ↩ 1
@@ -180,7 +180,7 @@ DownKeyEventHandler__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListenerIn
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_removeListener_1__hO ⟨(Jr_aget ⟨(DownKeyEventHandler__sget_instanceArray ⟨⟩), l_index⟩), l_eventListenerInterface⟩)
+          (Jm_removeListener_1__hO__xEventListenerInterface ⟨(Jr_aget ⟨(DownKeyEventHandler__sget_instanceArray ⟨⟩), l_index⟩), l_eventListenerInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

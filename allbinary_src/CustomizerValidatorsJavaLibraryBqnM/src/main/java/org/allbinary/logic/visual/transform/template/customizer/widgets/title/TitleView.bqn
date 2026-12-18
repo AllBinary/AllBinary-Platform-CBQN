@@ -82,7 +82,7 @@ TitleView__init_1 ← {𝕊 ⟨this, p_node⟩:
     "jR" ! 0 = jexc
     l_valueNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(DomData__sget_VALUE ⟨⟩), (Jm_getChildNodes_0 ⟨l_titleTextNode⟩)⟩)
     "jR" ! 0 = jexc
-    (TitleView__uset_title ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_valueNode⟩)⟩)
+    (TitleView__uset_title ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_valueNode⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       (TitleView__uset_title ⟨this, (TitleView__sget_NAME ⟨⟩)⟩)
@@ -117,7 +117,7 @@ TitleView__init_b_1 ← {𝕊 ⟨this, p_hashMap⟩:
       (Jm_putF_3__hSOS ⟨(TitleView__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_b46d3375aab62504"⟩)⟩), (Jm_toString_0 ⟨l_hashMap⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(TitleView__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (Jm_getFormData_1__hO ⟨this, l_hashMap⟩)
+    (Jm_getFormData_1__hO__xHashMap ⟨this, l_hashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -136,7 +136,7 @@ TitleView__new_b_1 ← {𝕊 ⟨p_hashMap⟩:
 TitleView__m_getTitle_0 ← {𝕊 ⟨this⟩:
   (TitleView__uget_title ⟨this⟩)
 }
-TitleView__m_getFormData_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+TitleView__m_getFormData_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   jrval ← 0
   {𝕤
@@ -160,7 +160,7 @@ TitleView__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TitleView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+TitleView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   jrval ← 0
@@ -172,7 +172,7 @@ TitleView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
       (Jm_putF_3__hSOS ⟨(TitleView__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_ae1de9a7781dfb49"⟩)⟩), (Jm_toString_0 ⟨l_hashMap⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_dd783253a05324a0"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (ModDomHelper__s_createNameValueNodes_3__hOSO ⟨l_document, (Jgetf_NAME ⟨(TitleData__s_getInstance_0 ⟨⟩)⟩), l_hashMap⟩)
+    (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (Jgetf_NAME ⟨(TitleData__s_getInstance_0 ⟨⟩)⟩), l_hashMap⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 # The String literals (UTF-16 code units) of this file

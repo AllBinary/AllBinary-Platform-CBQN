@@ -102,7 +102,7 @@ FrameLog__m_addInfo_1__pS ← {𝕊 ⟨this, p_infoString⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FrameLog__m_addActions_1__pO ← {𝕊 ⟨this, p_vectorOfStrings⟩:
+FrameLog__m_addActions_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_vectorOfStrings⟩:
   l_vectorOfStrings ← 0
   l_size ← 0
   l_index ← 0
@@ -121,7 +121,7 @@ FrameLog__m_addActions_1__pO ← {𝕊 ⟨this, p_vectorOfStrings⟩:
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          (Jm_addAction_1__hO ⟨this, (Jm_get_1__hI ⟨l_vectorOfStrings, l_index⟩)⟩)
+          (Jm_addAction_1__hO__xString ⟨this, (Jm_get_1__hI ⟨l_vectorOfStrings, l_index⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

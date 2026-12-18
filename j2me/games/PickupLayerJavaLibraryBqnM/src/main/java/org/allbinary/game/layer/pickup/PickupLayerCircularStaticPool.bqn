@@ -63,7 +63,7 @@ PickupLayerCircularStaticPool__s_getInstance_0 ← {𝕊 ⟨⟩:
   (PickupLayerCircularStaticPool__clinit ⟨⟩)
   (PickupLayerCircularStaticPool__sget_SINGLETON ⟨⟩)
 }
-PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII ← {𝕊 ⟨this, p_pickedUpLayerInterfaceFactoryInterface, p_x, p_y, p_z⟩:
+PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int ← {𝕊 ⟨this, p_pickedUpLayerInterfaceFactoryInterface, p_x, p_y, p_z⟩:
   l_pickedUpLayerInterfaceFactoryInterface ← 0
   l_x ← 0
   l_y ← 0

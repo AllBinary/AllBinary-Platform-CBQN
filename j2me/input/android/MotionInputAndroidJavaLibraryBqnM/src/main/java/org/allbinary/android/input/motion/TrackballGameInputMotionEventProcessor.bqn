@@ -73,7 +73,7 @@ TrackballGameInputMotionEventProcessor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TrackballGameInputMotionEventProcessor__m_process_1__pO ← {𝕊 ⟨this, p_motionEvent⟩:
+TrackballGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent ← {𝕊 ⟨this, p_motionEvent⟩:
   l_motionEvent ← 0
   l_x ← 0
   l_y ← 0

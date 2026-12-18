@@ -93,12 +93,12 @@ DirectionUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DirectionUtil__m_getAngle_1__pO ← {𝕊 ⟨this, p_direction⟩:
+DirectionUtil__m_getAngle_1__pO__xDirection ← {𝕊 ⟨this, p_direction⟩:
   l_direction ← 0
   l_direction ↩ p_direction
   (Jr_aget ⟨(DirectionUtil__uget_directionArray2 ⟨this⟩), (Jm_getValue_0 ⟨l_direction⟩)⟩)
 }
-DirectionUtil__m_getFrameAngle_1__pO ← {𝕊 ⟨this, p_direction⟩:
+DirectionUtil__m_getFrameAngle_1__pO__xDirection ← {𝕊 ⟨this, p_direction⟩:
   l_direction ← 0
   l_direction ↩ p_direction
   (Jr_aget ⟨(DirectionUtil__uget_directionArray ⟨this⟩), (Jm_getValue_0 ⟨l_direction⟩)⟩)

@@ -70,7 +70,7 @@ TopViewGameLayerBehavior__m_gravity_0 ← {𝕊 ⟨this⟩:
   }⍟((TopViewGameLayerBehavior__uget_gravityActionIndex ⟨this⟩) = 0) @
   0
 }
-TopViewGameLayerBehavior__m_land_1__pO ← {𝕊 ⟨this, p_velocityProperties⟩:
+TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties ← {𝕊 ⟨this, p_velocityProperties⟩:
   l_velocityProperties ← 0
   jrval ← 0
   {𝕤
@@ -89,7 +89,7 @@ TopViewGameLayerBehavior__m_landReset_0 ← {𝕊 ⟨this⟩:
   (TopViewGameLayerBehavior__uset_isJumpOver ⟨this, 0⟩)
   0
 }
-TopViewGameLayerBehavior__m_up_4__pOOOI ← {𝕊 ⟨this, p_velocityProperties, p_acceleration, p_jumpBehavior, p_accelerationMultiplier⟩:
+TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int ← {𝕊 ⟨this, p_velocityProperties, p_acceleration, p_jumpBehavior, p_accelerationMultiplier⟩:
   l_velocityProperties ← 0
   l_acceleration ← 0
   l_jumpBehavior ← 0
@@ -122,7 +122,7 @@ TopViewGameLayerBehavior__m_up_4__pOOOI ← {𝕊 ⟨this, p_velocityProperties,
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TopViewGameLayerBehavior__m_inputFrames_1__pO ← {𝕊 ⟨this, p_velocityProperties⟩:
+TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties ← {𝕊 ⟨this, p_velocityProperties⟩:
   l_velocityProperties ← 0
   l_velocityProperties ↩ p_velocityProperties
   {𝕤

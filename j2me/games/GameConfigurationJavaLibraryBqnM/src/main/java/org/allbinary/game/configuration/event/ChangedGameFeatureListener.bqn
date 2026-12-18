@@ -62,9 +62,9 @@ ChangedGameFeatureListener__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ChangedGameFeatureListener__clinit ⟨⟩)
   (ChangedGameFeatureListener__sget_gameFeatureListener ⟨⟩)
 }
-ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO ← {𝕊 ⟨this, p_gameConfiguration⟩:
+ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration ← {𝕊 ⟨this, p_gameConfiguration⟩:
   l_gameConfiguration ← 0
   l_gameConfiguration ↩ p_gameConfiguration
-  (Jm_contains_1__hO ⟨(ChangedGameFeatureListener__uget_list ⟨this⟩), l_gameConfiguration⟩)
+  (Jm_contains_1__hO__xGameConfiguration ⟨(ChangedGameFeatureListener__uget_list ⟨this⟩), l_gameConfiguration⟩)
 }
 

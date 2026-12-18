@@ -78,7 +78,7 @@ PointsDomUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (PointsDomUtil__clinit ⟨⟩)
   (PointsDomUtil__sget_instance ⟨⟩)
 }
-PointsDomUtil__m_toDom_2__pOO ← {𝕊 ⟨this, p_canvasDom, p_pointVector⟩:
+PointsDomUtil__m_toDom_2__pOO__xCanvasDom_BasicArrayList ← {𝕊 ⟨this, p_canvasDom, p_pointVector⟩:
   l_canvasDom ← 0
   l_pointVector ← 0
   l_tempPointVector ← 0
@@ -135,41 +135,41 @@ PointsDomUtil__m_toDom_2__pOO ← {𝕊 ⟨this, p_canvasDom, p_pointVector⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_pointOneNode ↩ (Jm_getPointNode_2__hOS ⟨this, l_firstPoint, (PointsDomUtil__uget_POINTONE ⟨this⟩)⟩)
+          l_pointOneNode ↩ (Jm_getPointNode_2__hOS__xGPoint_String ⟨this, l_firstPoint, (PointsDomUtil__uget_POINTONE ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_pointTwoNode ↩ (Jm_getPointNode_2__hOS ⟨this, l_secondPoint, (PointsDomUtil__uget_POINTTWO ⟨this⟩)⟩)
+          l_pointTwoNode ↩ (Jm_getPointNode_2__hOS__xGPoint_String ⟨this, l_secondPoint, (PointsDomUtil__uget_POINTTWO ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_rotatedPointOneNode ↩ (Jm_getPointNode_2__hOS ⟨this, l_rotatedFirstPoint, (PointsDomUtil__uget_ROTATEDPOINTONE ⟨this⟩)⟩)
+          l_rotatedPointOneNode ↩ (Jm_getPointNode_2__hOS__xGPoint_String ⟨this, l_rotatedFirstPoint, (PointsDomUtil__uget_ROTATEDPOINTONE ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_rotatedPointTwoNode ↩ (Jm_getPointNode_2__hOS ⟨this, l_rotatedSecondPoint, (PointsDomUtil__uget_ROTATEDPOINTTWO ⟨this⟩)⟩)
+          l_rotatedPointTwoNode ↩ (Jm_getPointNode_2__hOS__xGPoint_String ⟨this, l_rotatedSecondPoint, (PointsDomUtil__uget_ROTATEDPOINTTWO ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_lineNode, l_pointOneNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_lineNode, l_pointOneNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_lineNode, l_pointTwoNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_lineNode, l_pointTwoNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_lineNode, l_rotatedPointOneNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_lineNode, l_rotatedPointOneNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_lineNode, l_rotatedPointTwoNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_lineNode, l_rotatedPointTwoNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_firstPoint ↩ l_secondPoint
           l_rotatedFirstPoint ↩ l_rotatedSecondPoint
-          (Jm_appendChild_1__hO ⟨l_linesNode, l_lineNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_linesNode, l_lineNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -182,7 +182,7 @@ PointsDomUtil__m_toDom_2__pOO ← {𝕊 ⟨this, p_canvasDom, p_pointVector⟩:
     l_linesNode
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PointsDomUtil__m_getPointNode_2__pOS ← {𝕊 ⟨this, p_point, p_pointName⟩:
+PointsDomUtil__m_getPointNode_2__pOS__xGPoint_String ← {𝕊 ⟨this, p_point, p_pointName⟩:
   l_point ← 0
   l_pointName ← 0
   l_document ← 0
@@ -203,17 +203,17 @@ PointsDomUtil__m_getPointNode_2__pOS ← {𝕊 ⟨this, p_point, p_pointName⟩:
     "jR" ! 0 = jexc
     l_xTextNode ↩ (Jm_createTextNode_1__hS ⟨l_document, (Jr_strOfLong ⟨(Jm_getX_0 ⟨l_point⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_xNode, l_xTextNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_xNode, l_xTextNode⟩)
     "jR" ! 0 = jexc
     l_yNode ↩ (Jm_createElement_1__hS ⟨l_document, (Jgetf_Y ⟨(PositionStrings__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_yTextNode ↩ (Jm_createTextNode_1__hS ⟨l_document, (Jr_strOfLong ⟨(Jm_getY_0 ⟨l_point⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_yNode, l_yTextNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_yNode, l_yTextNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_pointNode, l_xNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_pointNode, l_xNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_pointNode, l_yNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_pointNode, l_yNode⟩)
     "jR" ! 0 = jexc
     l_pointNode
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

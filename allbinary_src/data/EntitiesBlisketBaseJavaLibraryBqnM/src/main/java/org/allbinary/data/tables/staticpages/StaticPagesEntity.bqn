@@ -60,13 +60,13 @@ StaticPagesEntity__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StaticPagesEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
+StaticPagesEntity__m_insert_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_values ↩ p_values
-    (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+    (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -77,7 +77,7 @@ StaticPagesEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
           "jB" ! 0
-            (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+            (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -109,7 +109,7 @@ StaticPagesEntity__m_getFile_2__pSS ← {𝕊 ⟨this, p_store, p_keywords⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_whereHashMap, (Jgetf_KEYWORDS ⟨(StaticPagesEntity__uget_basicItemData ⟨this⟩)⟩), l_keywords⟩)
     "jR" ! 0 = jexc
-    l_file ↩ (AbSqlBean__m_getField_2__hOS ⟨this, l_whereHashMap, (SearchData__sget_PAGE ⟨⟩)⟩)
+    l_file ↩ (AbSqlBean__m_getField_2__hOS__xHashMap_String ⟨this, l_whereHashMap, (SearchData__sget_PAGE ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_file
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -133,12 +133,12 @@ StaticPagesEntity__m_dropTable_0 ← {𝕊 ⟨this⟩:
     l_returnStr
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StaticPagesEntity__m_update_1__pO ← {𝕊 ⟨this, p_updatedValues⟩:
+StaticPagesEntity__m_update_1__pO__xHashMap ← {𝕊 ⟨this, p_updatedValues⟩:
   l_updatedValues ← 0
   jrval ← 0
   {𝕤
     l_updatedValues ↩ p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSOO ⟨this, (Jgetf_KEYWORDS ⟨(StaticPagesEntity__uget_basicItemData ⟨this⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_KEYWORDS ⟨(StaticPagesEntity__uget_basicItemData ⟨this⟩)⟩)⟩), l_updatedValues⟩)
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap ⟨this, (Jgetf_KEYWORDS ⟨(StaticPagesEntity__uget_basicItemData ⟨this⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_KEYWORDS ⟨(StaticPagesEntity__uget_basicItemData ⟨this⟩)⟩)⟩), l_updatedValues⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

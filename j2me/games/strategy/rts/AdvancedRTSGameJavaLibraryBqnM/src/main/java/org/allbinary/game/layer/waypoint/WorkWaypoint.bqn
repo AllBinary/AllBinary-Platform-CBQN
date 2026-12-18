@@ -61,7 +61,7 @@ WorkWaypoint__new_1 ← {𝕊 ⟨p_ownerLayer⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkWaypoint__m_visit_1__pO ← {𝕊 ⟨this, p_unitLayer⟩:
+WorkWaypoint__m_visit_1__pO__xUnitLayer ← {𝕊 ⟨this, p_unitLayer⟩:
   l_unitLayer ← 0
   l_size ← 0
   l_occupyList ← 0
@@ -69,7 +69,7 @@ WorkWaypoint__m_visit_1__pO ← {𝕊 ⟨this, p_unitLayer⟩:
   l_geologicalGeographicMapCellPosition ← 0
   l_geologicalResource ← 0
   l_index ← 0
-  jfirst_N79331 ← 0
+  jfirst_N79346 ← 0
   l_maxResourceLoad ← 0
   l_waypointInfoHudPaintable ← 0
   l_unitWaypointBehavior ← 0
@@ -87,8 +87,8 @@ WorkWaypoint__m_visit_1__pO ← {𝕊 ⟨this, p_unitLayer⟩:
         l_geologicalGeographicMapCellPosition ↩ 0
         l_geologicalResource ↩ 0
         l_index ↩ (Jm_size_0 ⟨l_occupyList⟩)
-        jfirst_N79331 ↩ 1
-        jfirst_N79331 ↩ 0
+        jfirst_N79346 ↩ 1
+        jfirst_N79346 ↩ 0
         {𝕤
           {𝕤
             (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -115,7 +115,7 @@ WorkWaypoint__m_visit_1__pO ← {𝕊 ⟨this, p_unitLayer⟩:
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
               }⍟((Jm_getTotal_0 ⟨l_geologicalResource⟩) ≥ 1) @
-                jfirst_N79331 ↩ 0
+                jfirst_N79346 ↩ 0
               1
             }⟩ @
           } •_while_ ⊢ 1
@@ -139,13 +139,13 @@ WorkWaypoint__m_visit_1__pO ← {𝕊 ⟨this, p_unitLayer⟩:
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 (0 ≠ (Jm_isDestroyed_0 ⟨l_rtsLayer⟩)) ◶ ⟨{𝕤
-                  (Jm_insertWaypoint_2__hIO ⟨l_unitWaypointBehavior, 0, l_rtsLayer⟩)
+                  (Jm_insertWaypoint_2__hIO__xint_RTSLayer ⟨l_unitWaypointBehavior, 0, l_rtsLayer⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                   "jB" ! 0
                 }, {𝕤
-                  (Jm_remove_1__hO ⟨(Jm_getConnectedWaypointList_0 ⟨this⟩), l_rtsLayer⟩)
+                  (Jm_remove_1__hO__xRTSLayer ⟨(Jm_getConnectedWaypointList_0 ⟨this⟩), l_rtsLayer⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @

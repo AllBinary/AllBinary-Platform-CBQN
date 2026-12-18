@@ -132,7 +132,7 @@ AbSqlBasic__m_executeSQLStatement_1__pS ← {𝕊 ⟨this, p_statement⟩:
           }⍟(jexc ≠ 0) @
           l_tempConnection ↩ (AbSqlBasic__uget_conn ⟨this⟩)
           (AbSqlBasic__uset_conn ⟨this, 0⟩)
-          (Jm_add_2__hSO ⟨(AbSqlBasic__uget_sqlConnectionPool ⟨this⟩), (Jm_getUrl_0 ⟨(Jm_getDatabaseConnectionInfoInterface_0 ⟨this⟩)⟩), l_tempConnection⟩)
+          (Jm_add_2__hSO__xString_Connection ⟨(AbSqlBasic__uget_sqlConnectionPool ⟨this⟩), (Jm_getUrl_0 ⟨(Jm_getDatabaseConnectionInfoInterface_0 ⟨this⟩)⟩), l_tempConnection⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -317,7 +317,7 @@ AbSqlBasic__m_initialize_0 ← {𝕊 ⟨this⟩:
 AbSqlBasic__m_getDatabaseConnectionInfoInterface_0 ← {𝕊 ⟨this⟩:
   (AbSqlBasic__uget_databaseConnectionInfoInterface ⟨this⟩)
 }
-AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO ← {𝕊 ⟨this, p_databaseConnectionInfoInterface⟩:
+AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo ← {𝕊 ⟨this, p_databaseConnectionInfoInterface⟩:
   l_databaseConnectionInfoInterface ← 0
   l_databaseConnectionInfoInterface ↩ p_databaseConnectionInfoInterface
   (AbSqlBasic__uset_databaseConnectionInfoInterface ⟨this, l_databaseConnectionInfoInterface⟩)

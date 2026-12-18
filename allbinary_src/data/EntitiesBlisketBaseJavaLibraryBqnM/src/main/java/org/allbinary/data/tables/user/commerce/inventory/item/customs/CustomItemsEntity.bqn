@@ -60,13 +60,13 @@ CustomItemsEntity__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CustomItemsEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
+CustomItemsEntity__m_insert_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_values ↩ p_values
-    (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+    (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -77,7 +77,7 @@ CustomItemsEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
           "jB" ! 0
-            (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+            (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -142,12 +142,12 @@ CustomItemsEntity__m_createTableStatement_0 ← {𝕊 ⟨this⟩:
 CustomItemsEntity__m_createTable_0 ← {𝕊 ⟨this⟩:
   (AbSqlBean__m_createTable_1__hO ⟨this, (Jm_createTableStatement_0 ⟨this⟩)⟩)
 }
-CustomItemsEntity__m_update_1__pO ← {𝕊 ⟨this, p_updatedValues⟩:
+CustomItemsEntity__m_update_1__pO__xHashMap ← {𝕊 ⟨this, p_updatedValues⟩:
   l_updatedValues ← 0
   jrval ← 0
   {𝕤
     l_updatedValues ↩ p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSOO ⟨this, (Jgetf_ID ⟨(CustomItemsEntity__uget_basicItemData ⟨this⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_ID ⟨(CustomItemsEntity__uget_basicItemData ⟨this⟩)⟩)⟩), l_updatedValues⟩)
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap ⟨this, (Jgetf_ID ⟨(CustomItemsEntity__uget_basicItemData ⟨this⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_ID ⟨(CustomItemsEntity__uget_basicItemData ⟨this⟩)⟩)⟩), l_updatedValues⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

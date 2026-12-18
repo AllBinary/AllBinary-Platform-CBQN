@@ -123,7 +123,7 @@ InitializerDatabase__init_2 ← {𝕊 ⟨this, p_abeClientInformation, p_map⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_put_2__hOO ⟨l_hashMap, (Jr_newString1 ⟨l_key⟩), (Jr_newString1 ⟨(Jr_aget ⟨l_values, 0⟩)⟩)⟩)
+          (Jm_put_2__hOO__xString_String ⟨l_hashMap, (Jr_newString1 ⟨l_key⟩), (Jr_newString1 ⟨(Jr_aget ⟨l_values, 0⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -160,7 +160,7 @@ InitializerDatabase__init_2 ← {𝕊 ⟨this, p_abeClientInformation, p_map⟩:
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_getFormData_2__hOO ⟨this, l_abeClientInformation, l_hashMap⟩)
+    (Jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap ⟨this, l_abeClientInformation, l_hashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -186,7 +186,7 @@ InitializerDatabase__init_b_2 ← {𝕊 ⟨this, p_abeClientInformation, p_initH
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (InitializerDatabase__initFields ⟨this⟩)
-    (Jm_getFormData_2__hOO ⟨this, l_abeClientInformation, l_initHashMap⟩)
+    (Jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap ⟨this, l_abeClientInformation, l_initHashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -202,7 +202,7 @@ InitializerDatabase__new_b_2 ← {𝕊 ⟨p_abeClientInformation, p_initHashMap�
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InitializerDatabase__m_getFormData_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_hashMap⟩:
+InitializerDatabase__m_getFormData_2__pOO__xAbeClientInformationInterface_HashMap ← {𝕊 ⟨this, p_abeClientInformation, p_hashMap⟩:
   l_abeClientInformation ← 0
   l_hashMap ← 0
   l_initializerData ← 0
@@ -217,27 +217,27 @@ InitializerDatabase__m_getFormData_2__pOO ← {𝕊 ⟨this, p_abeClientInformat
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_setAdminDbUserName_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_DBUSER ⟨l_initializerData⟩)⟩)⟩)
+          (Jm_setAdminDbUserName_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_DBUSER ⟨l_initializerData⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setAdminDbPassword_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_DBPASSWORD ⟨l_initializerData⟩)⟩)⟩)
+          (Jm_setAdminDbPassword_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_DBPASSWORD ⟨l_initializerData⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setAdminJdbcDriver_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_ADMINJDBCDRIVER ⟨l_initializerData⟩)⟩)⟩)
+          (Jm_setAdminJdbcDriver_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_ADMINJDBCDRIVER ⟨l_initializerData⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setAdminSchema_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_ADMINSCHEMA ⟨l_initializerData⟩)⟩)⟩)
+          (Jm_setAdminSchema_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_ADMINSCHEMA ⟨l_initializerData⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setAdminServer_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_ADMINSERVER ⟨l_initializerData⟩)⟩)⟩)
+          (Jm_setAdminServer_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_ADMINSERVER ⟨l_initializerData⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setAdminPort_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_ADMINPORT ⟨l_initializerData⟩)⟩)⟩)
+          (Jm_setAdminPort_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_ADMINPORT ⟨l_initializerData⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

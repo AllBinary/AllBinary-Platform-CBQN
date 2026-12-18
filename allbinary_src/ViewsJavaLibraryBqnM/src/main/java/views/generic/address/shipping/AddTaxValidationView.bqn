@@ -63,7 +63,7 @@ AddTaxValidationView__m_isValid_0 ← {𝕊 ⟨this⟩:
   l_streetAddressList ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N75681 ← 0
+  jfirst_N76809 ← 0
   l_aStreetAddress ← 0
   l_e ← 0
   jrval ← 0
@@ -105,11 +105,11 @@ AddTaxValidationView__m_isValid_0 ← {𝕊 ⟨this⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N75681 ↩ 1
+          jfirst_N76809 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N75681)) @
-          jfirst_N75681 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N76809)) @
+          jfirst_N76809 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -123,8 +123,8 @@ AddTaxValidationView__m_isValid_0 ← {𝕊 ⟨this⟩:
                 }⍟((Jm_compareTo_1__hU ⟨(Jm_getName_0 ⟨l_aStreetAddress⟩), (ShippingAddressData__sget_TAX ⟨⟩)⟩) = 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N75681)) @
-                  jfirst_N75681 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N76809)) @
+                  jfirst_N76809 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -162,7 +162,7 @@ AddTaxValidationView__m_validationInfo_0 ← {𝕊 ⟨this⟩:
   l_streetAddressList ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N76638 ← 0
+  jfirst_N77766 ← 0
   l_aStreetAddress ← 0
   l_e ← 0
   jrval ← 0
@@ -205,11 +205,11 @@ AddTaxValidationView__m_validationInfo_0 ← {𝕊 ⟨this⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N76638 ↩ 1
+          jfirst_N77766 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N76638)) @
-          jfirst_N76638 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N77766)) @
+          jfirst_N77766 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -225,8 +225,8 @@ AddTaxValidationView__m_validationInfo_0 ← {𝕊 ⟨this⟩:
                 }⍟((Jm_compareTo_1__hU ⟨(Jm_getName_0 ⟨l_aStreetAddress⟩), (ShippingAddressData__sget_TAX ⟨⟩)⟩) = 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N76638)) @
-                  jfirst_N76638 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N77766)) @
+                  jfirst_N77766 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -259,7 +259,7 @@ AddTaxValidationView__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 AddTaxValidationView__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-AddTaxValidationView__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+AddTaxValidationView__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

@@ -48,7 +48,7 @@ AllCommandsVisitor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllCommandsVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+AllCommandsVisitor__m_visit_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
   (Jgetf_TRUE ⟨(BooleanFactory__s_getInstance_0 ⟨⟩)⟩)

@@ -58,7 +58,7 @@ CryptServiceFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CryptServiceFactory__m_getService_2__pOO ← {𝕊 ⟨this, p_bundle, p_registration⟩:
+CryptServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration ← {𝕊 ⟨this, p_bundle, p_registration⟩:
   l_bundle ← 0
   l_registration ← 0
   jrval ← 0
@@ -70,7 +70,7 @@ CryptServiceFactory__m_getService_2__pOO ← {𝕊 ⟨this, p_bundle, p_registra
     (CryptServiceFactory__uget_cryptService ⟨this⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CryptServiceFactory__m_ungetService_3__pOOO ← {𝕊 ⟨this, p_bundle, p_registration, p_service⟩:
+CryptServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any ← {𝕊 ⟨this, p_bundle, p_registration, p_service⟩:
   l_bundle ← 0
   l_registration ← 0
   l_service ← 0

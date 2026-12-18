@@ -55,14 +55,14 @@ InApplicationPurchaseFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InApplicationPurchaseFactory__m_init_2__pOO ← {𝕊 ⟨this, p_anyType, p_stateObject⟩:
+InApplicationPurchaseFactory__m_init_2__pOO__xAny_Any ← {𝕊 ⟨this, p_anyType, p_stateObject⟩:
   l_anyType ← 0
   l_stateObject ← 0
   l_anyType ↩ p_anyType
   l_stateObject ↩ p_stateObject
   0
 }
-InApplicationPurchaseFactory__m_onCreate_2__pOO ← {𝕊 ⟨this, p_anyType, p_stateObject⟩:
+InApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any ← {𝕊 ⟨this, p_anyType, p_stateObject⟩:
   l_anyType ← 0
   l_stateObject ← 0
   l_anyType ↩ p_anyType
@@ -72,7 +72,7 @@ InApplicationPurchaseFactory__m_onCreate_2__pOO ← {𝕊 ⟨this, p_anyType, p_
 InApplicationPurchaseFactory__m_onStart_0 ← {𝕊 ⟨this⟩:
   0
 }
-InApplicationPurchaseFactory__m_onResult_3__pIIO ← {𝕊 ⟨this, p_requestCode, p_resultCode, p_data⟩:
+InApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any ← {𝕊 ⟨this, p_requestCode, p_resultCode, p_data⟩:
   l_requestCode ← 0
   l_resultCode ← 0
   l_data ← 0
@@ -81,7 +81,7 @@ InApplicationPurchaseFactory__m_onResult_3__pIIO ← {𝕊 ⟨this, p_requestCod
   l_data ↩ p_data
   0
 }
-InApplicationPurchaseFactory__m_onSaveState_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+InApplicationPurchaseFactory__m_onSaveState_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
   0
@@ -92,17 +92,17 @@ InApplicationPurchaseFactory__m_onStop_0 ← {𝕊 ⟨this⟩:
 InApplicationPurchaseFactory__m_onDestroy_0 ← {𝕊 ⟨this⟩:
   0
 }
-InApplicationPurchaseFactory__m_purchase_1__pO ← {𝕊 ⟨this, p_lockableFeature⟩:
+InApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature ← {𝕊 ⟨this, p_lockableFeature⟩:
   l_lockableFeature ← 0
   l_lockableFeature ↩ p_lockableFeature
   0
 }
-InApplicationPurchaseFactory__m_isPurchased_1__pO ← {𝕊 ⟨this, p_lockableFeature⟩:
+InApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature ← {𝕊 ⟨this, p_lockableFeature⟩:
   l_lockableFeature ← 0
   l_lockableFeature ↩ p_lockableFeature
   1
 }
-InApplicationPurchaseFactory__m_add_1__pO ← {𝕊 ⟨this, p_lockableFeature⟩:
+InApplicationPurchaseFactory__m_add_1__pO__xLockableFeature ← {𝕊 ⟨this, p_lockableFeature⟩:
   l_lockableFeature ← 0
   l_lockableFeature ↩ p_lockableFeature
   0

@@ -55,7 +55,7 @@ RealTimeStoreFrontStatisticsView__new_2 ← {𝕊 ⟨p_storeFrontStatisticsInter
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_storeFrontAdvertisementsStatisticsInterface ← 0
@@ -75,26 +75,26 @@ RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_documen
     "jR" ! 0 = jexc
     l_storeFrontAdvertisementsStatisticsDomNodeInterface ↩ (StoreFrontAdvertisementsStatisticsView__new_1 ⟨l_storeFrontAdvertisementsStatisticsInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_storeFrontInventoryStatisticsInterface ↩ (Jm_getInventory_0 ⟨(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_storeFrontInventoryStatisticsDomNodeInterface ↩ (StoreFrontInventoryStatisticsView__new_1 ⟨l_storeFrontInventoryStatisticsInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_storeFrontInventoryStatisticsDomNodeInterface, l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_storeFrontInventoryStatisticsDomNodeInterface, l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_storeFrontOrdersHistoryStatisticsInterface ↩ (Jm_getOrders_0 ⟨(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_storeFrontOrdersHistoryStatisticsDomNodeInterface ↩ (StoreFrontOrdersHistoryStatisticsView__new_1 ⟨l_storeFrontOrdersHistoryStatisticsInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_storeFrontUsersStatisticsInterface ↩ (Jm_getUsers_0 ⟨(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface ⟨this⟩)⟩)
       "jR" ! 0 = jexc
       l_storeFrontUsersStatisticsDomNodeInterface ↩ (StoreFrontUsersStatisticsView__new_1 ⟨l_storeFrontUsersStatisticsInterface⟩)
       "jR" ! 0 = jexc
-      (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_storeFrontUsersStatisticsDomNodeInterface, l_document⟩)⟩)
+      (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_storeFrontUsersStatisticsDomNodeInterface, l_document⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(=´ ⟨(RealTimeStoreFrontStatisticsView__uget_userRole ⟨this⟩), (Jgetf_ADMINISTRATOR ⟨(UserRoleFactory__s_getInstance_0 ⟨⟩)⟩)⟩) @
     l_node

@@ -142,7 +142,7 @@ ImageCache__m_firstProcess_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_addListener_1__pO ← {𝕊 ⟨this, p_renderer⟩:
+ImageCache__m_addListener_1__pO__xAny ← {𝕊 ⟨this, p_renderer⟩:
   l_renderer ← 0
   l_renderer ↩ p_renderer
   0
@@ -186,15 +186,15 @@ ImageCache__m_loadImageForAnimation_0 ← {𝕊 ⟨this⟩:
       l_lazyImageRotationAnimation ↩ (Jm_get_1__hI ⟨(ImageCache__uget_loadNowList ⟨this⟩), 0⟩)
       "jR" ! 0 = jexc
       {𝕤
-        (Jm_remove_1__hO ⟨(ImageCache__uget_loadNowList ⟨this⟩), l_lazyImageRotationAnimation⟩)
+        (Jm_remove_1__hO__xLazyImageRotationAnimation ⟨(ImageCache__uget_loadNowList ⟨this⟩), l_lazyImageRotationAnimation⟩)
         "jR" ! 0 = jexc
         {𝕤
-          l_list ↩ (Jm_getAssociated_1__hO ⟨this, l_lazyImageRotationAnimation⟩)
+          l_list ↩ (Jm_getAssociated_1__hO__xLazyImageRotationAnimation ⟨this, l_lazyImageRotationAnimation⟩)
           "jR" ! 0 = jexc
           l_size ↩ (Jm_size_0 ⟨l_list⟩)
           "jR" ! 0 = jexc
           {𝕤
-            (Jm_addAllList_1__hO ⟨(ImageCache__uget_loadSoonList ⟨this⟩), l_list⟩)
+            (Jm_addAllList_1__hO__xBasicArrayList ⟨(ImageCache__uget_loadSoonList ⟨this⟩), l_list⟩)
             "jR" ! 0 = jexc
           }⍟(l_size > 0) @
         }⍟((Jgetf_layoutIndex ⟨l_lazyImageRotationAnimation⟩) ≠ 0) @
@@ -211,7 +211,7 @@ ImageCache__m_loadImageForAnimation_0 ← {𝕊 ⟨this⟩:
           (Jm_endFromInitialLazyLoadingComplete_0 ⟨l_progressCanvas⟩)
           "jR" ! 0 = jexc
         }⟩ @
-      }⍟(0 ≠ (Jm_loadImageForLazyAnimation_1__hO ⟨this, l_lazyImageRotationAnimation⟩)) @
+      }⍟(0 ≠ (Jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation ⟨this, l_lazyImageRotationAnimation⟩)) @
       0
     }, {𝕤
       (Jm_process_0 ⟨(ImageCache__uget_endProcessor ⟨this⟩)⟩)
@@ -220,17 +220,17 @@ ImageCache__m_loadImageForAnimation_0 ← {𝕊 ⟨this⟩:
         l_lazyImageRotationAnimation ↩ (Jm_get_1__hI ⟨(ImageCache__uget_loadSoonList ⟨this⟩), 0⟩)
         "jR" ! 0 = jexc
         {𝕤
-          (Jm_remove_1__hO ⟨(ImageCache__uget_loadSoonList ⟨this⟩), l_lazyImageRotationAnimation⟩)
+          (Jm_remove_1__hO__xLazyImageRotationAnimation ⟨(ImageCache__uget_loadSoonList ⟨this⟩), l_lazyImageRotationAnimation⟩)
           "jR" ! 0 = jexc
-        }⍟(0 ≠ (Jm_loadImageForLazyAnimation_1__hO ⟨this, l_lazyImageRotationAnimation⟩)) @
+        }⍟(0 ≠ (Jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation ⟨this, l_lazyImageRotationAnimation⟩)) @
       }, {𝕤
         (0 ≠ (Jm_isEmpty_0 ⟨(ImageCache__uget_loadAfterList ⟨this⟩)⟩)) ◶ ⟨{𝕤
           l_lazyImageRotationAnimation ↩ (Jm_get_1__hI ⟨(ImageCache__uget_loadAfterList ⟨this⟩), 0⟩)
           "jR" ! 0 = jexc
           {𝕤
-            (Jm_remove_1__hO ⟨(ImageCache__uget_loadAfterList ⟨this⟩), l_lazyImageRotationAnimation⟩)
+            (Jm_remove_1__hO__xLazyImageRotationAnimation ⟨(ImageCache__uget_loadAfterList ⟨this⟩), l_lazyImageRotationAnimation⟩)
             "jR" ! 0 = jexc
-          }⍟(0 ≠ (Jm_loadImageForLazyAnimation_1__hO ⟨this, l_lazyImageRotationAnimation⟩)) @
+          }⍟(0 ≠ (Jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation ⟨this, l_lazyImageRotationAnimation⟩)) @
         }, {𝕤
           (0 ≠ (ImageCache__uget_firstTime ⟨this⟩)) ◶ ⟨{𝕤
             (0 ≠ (Jgetf_newCanvas ⟨(ImageCache__uget_gameGlobalsFactory ⟨this⟩)⟩)) ◶ ⟨{𝕤
@@ -317,7 +317,7 @@ ImageCache__m_loadRemainingAnimations_0 ← {𝕊 ⟨this⟩:
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jnot ⟨(Jm_isEmpty_0 ⟨(ImageCache__uget_loadAfterList ⟨this⟩)⟩)⟩)) @
           {𝕤
-            (Jm_loadImageForLazyAnimation_1__hO ⟨this, l_lazyImageRotationAnimation⟩)
+            (Jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation ⟨this, l_lazyImageRotationAnimation⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -330,7 +330,7 @@ ImageCache__m_loadRemainingAnimations_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_loadImageForLazyAnimation_1__pO ← {𝕊 ⟨this, p_lazyImageRotationAnimation⟩:
+ImageCache__m_loadImageForLazyAnimation_1__pO__xLazyImageRotationAnimation ← {𝕊 ⟨this, p_lazyImageRotationAnimation⟩:
   l_lazyImageRotationAnimation ← 0
   l_image ← 0
   jrval ← 0
@@ -338,7 +338,7 @@ ImageCache__m_loadImageForLazyAnimation_1__pO ← {𝕊 ⟨this, p_lazyImageRota
     l_lazyImageRotationAnimation ↩ p_lazyImageRotationAnimation
     l_image ↩ (Jm_getImage_0 ⟨(Jgetf_animationInterfaceFactoryInterface ⟨l_lazyImageRotationAnimation⟩)⟩)
     "jR" ! 0 = jexc
-    (0 ≠ (Jm_loadImage_1__hO ⟨this, l_image⟩)) ◶ ⟨{𝕤
+    (0 ≠ (Jm_loadImage_1__hO__xImage ⟨this, l_image⟩)) ◶ ⟨{𝕤
       0
     }, {𝕤
       (Jm_setRealAnimation_0 ⟨l_lazyImageRotationAnimation⟩)
@@ -355,7 +355,7 @@ ImageCache__m_loadNextImage_0 ← {𝕊 ⟨this⟩:
     ((Jm_size_0 ⟨(ImageCache__uget_loadList ⟨this⟩)⟩) = 0) ◶ ⟨{𝕤
       l_image ↩ (Jm_removeAt_1__hI ⟨(ImageCache__uget_loadList ⟨this⟩), 0⟩)
       "jR" ! 0 = jexc
-      (Jm_loadImage_1__hO ⟨this, l_image⟩)
+      (Jm_loadImage_1__hO__xImage ⟨this, l_image⟩)
       "jR" ! 0 = jexc
       0
     }, {𝕤
@@ -363,7 +363,7 @@ ImageCache__m_loadNextImage_0 ← {𝕊 ⟨this⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_loadImage_1__pO ← {𝕊 ⟨this, p_image⟩:
+ImageCache__m_loadImage_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_key ← 0
   l_image2 ← 0
@@ -380,7 +380,7 @@ ImageCache__m_loadImage_1__pO ← {𝕊 ⟨this, p_image⟩:
           (Jm_setImage_1__hU ⟨l_image, (Jm_getImage_0 ⟨l_image2⟩)⟩)
           "jR" ! 0 = jexc
         }, {𝕤
-          (Jm_init_2__hOO ⟨this, l_image, l_image2⟩)
+          (Jm_init_2__hOO__xImage_Image ⟨this, l_image, l_image2⟩)
           "jR" ! 0 = jexc
           jrval ↩ 1
           "jR" ! 0
@@ -400,7 +400,7 @@ ImageCache__m_loadImage_1__pO ← {𝕊 ⟨this, p_image⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_init_2__pOO ← {𝕊 ⟨this, p_image, p_image2⟩:
+ImageCache__m_init_2__pOO__xImage_Image ← {𝕊 ⟨this, p_image, p_image2⟩:
   l_image ← 0
   l_image2 ← 0
   jrval ← 0
@@ -421,7 +421,7 @@ ImageCache__m_creatImage_1__pS ← {𝕊 ⟨this, p_key⟩:
     l_key ↩ p_key
     l_inputStream ↩ (Jm_getResourceAsStream_1__hS ⟨(ImageCache__uget_resourceUtil ⟨this⟩), l_key⟩)
     "jR" ! 0 = jexc
-    l_image ↩ (Jm_createImageFromInputStream_1__hO ⟨(ImageFactory__s_getInstance_0 ⟨⟩), l_inputStream⟩)
+    l_image ↩ (Jm_createImageFromInputStream_1__hO__xInputStream ⟨(ImageFactory__s_getInstance_0 ⟨⟩), l_inputStream⟩)
     "jR" ! 0 = jexc
     (Jm_setName_1__hS ⟨l_image, l_key⟩)
     "jR" ! 0 = jexc
@@ -461,14 +461,14 @@ ImageCache__m_get_3__pSII ← {𝕊 ⟨this, p_caller, p_width, p_height⟩:
           "jR" ! 0 = jexc
           (ImageCache__uset_nextIndex ⟨this, (Ji ⟨((ImageCache__uget_nextIndex ⟨this⟩) + 1)⟩)⟩)
         }⍟(l_foundIndex = (- 1)) @
-        (Jm_add_1__hO ⟨(Jr_aget ⟨(ImageCache__uget_listOfList ⟨this⟩), l_foundIndex⟩), l_image⟩)
+        (Jm_add_1__hO__xImage ⟨(Jr_aget ⟨(ImageCache__uget_listOfList ⟨this⟩), l_foundIndex⟩), l_image⟩)
         "jR" ! 0 = jexc
       }⍟(>´ ⟨(ImageCache__uget_nextIndex ⟨this⟩), (Ji ⟨((Jr_alen ⟨(ImageCache__uget_widths ⟨this⟩)⟩) - 1)⟩)⟩) @
     }⍟(=´ ⟨l_image, (NullImage__sget_NULL_IMAGE ⟨⟩)⟩) @
     l_image
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_getWithKey_1__pO ← {𝕊 ⟨this, p_key⟩:
+ImageCache__m_getWithKey_1__pO__xAny ← {𝕊 ⟨this, p_key⟩:
   l_key ← 0
   l_image ← 0
   l_inputStream ← 0
@@ -476,16 +476,16 @@ ImageCache__m_getWithKey_1__pO ← {𝕊 ⟨this, p_key⟩:
   jrval ← 0
   {𝕤
     l_key ↩ p_key
-    l_image ↩ (Jm_getImage_1__hO ⟨this, l_key⟩)
+    l_image ↩ (Jm_getImage_1__hO__xAny ⟨this, l_key⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_inputStream ↩ 0
-      l_image ↩ (Jm_createImageFromInputStream_2__hOO ⟨this, l_key, l_inputStream⟩)
+      l_image ↩ (Jm_createImageFromInputStream_2__hOO__xAny_InputStream ⟨this, l_key, l_inputStream⟩)
       {𝕤
         {𝕤
           (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
             "jB" ! 0
-              l_image ↩ (Jm_createImageFromInputStream_2__hOO ⟨this, l_key, l_inputStream⟩)
+              l_image ↩ (Jm_createImageFromInputStream_2__hOO__xAny_InputStream ⟨this, l_key, l_inputStream⟩)
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -495,7 +495,7 @@ ImageCache__m_getWithKey_1__pO ← {𝕊 ⟨this, p_key⟩:
         jexc ↩ 0
         (Jm_put_4__hSOSU ⟨(ImageCache__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_76750ffbe532dd46"⟩)⟩), this, (Jgetf_GET ⟨(ImageCache__uget_commonStrings ⟨this⟩)⟩), l_e⟩)
         "jR" ! 0 = jexc
-        (Jm_putF_3__hSOS ⟨(ImageCache__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_4ee0cde53ce6d175"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_inputStream⟩)⟩)⟩), this, (Jgetf_GET ⟨(ImageCache__uget_commonStrings ⟨this⟩)⟩)⟩)
+        (Jm_putF_3__hSOS ⟨(ImageCache__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_4ee0cde53ce6d175"⟩)⟩)⟩), (Jm_toString_1__hO__xInputStream ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_inputStream⟩)⟩)⟩), this, (Jgetf_GET ⟨(ImageCache__uget_commonStrings ⟨this⟩)⟩)⟩)
         "jR" ! 0 = jexc
         (Jm_gc_0 ⟨(ImageCache__uget_tsUtil ⟨this⟩)⟩)
         "jR" ! 0 = jexc
@@ -505,23 +505,23 @@ ImageCache__m_getWithKey_1__pO ← {𝕊 ⟨this, p_key⟩:
         "jR" ! 0 = jexc
         (Thread__s_sleep_1__hI ⟨100⟩)
         "jR" ! 0 = jexc
-        l_image ↩ (Jm_createImageFromInputStream_2__hOO ⟨this, l_key, l_inputStream⟩)
+        l_image ↩ (Jm_createImageFromInputStream_2__hOO__xAny_InputStream ⟨this, l_key, l_inputStream⟩)
         "jR" ! 0 = jexc
       }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
       "jR" ! 0 = jexc
-      (Jm_put_2__hOO ⟨(ImageCache__uget_hashtable ⟨this⟩), l_key, l_image⟩)
+      (Jm_put_2__hOO__xAny_Image ⟨(ImageCache__uget_hashtable ⟨this⟩), l_key, l_image⟩)
       "jR" ! 0 = jexc
     }⍟(=´ ⟨l_image, (NullImage__sget_NULL_IMAGE ⟨⟩)⟩) @
     l_image
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_getIndex_1__pO ← {𝕊 ⟨this, p_key⟩:
+ImageCache__m_getIndex_1__pO__xAny ← {𝕊 ⟨this, p_key⟩:
   l_key ← 0
   l_gdResources ← 0
   l_resourceStringArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N99331 ← 0
+  jfirst_N99486 ← 0
   jrval ← 0
   {𝕤
     l_key ↩ p_key
@@ -530,11 +530,11 @@ ImageCache__m_getIndex_1__pO ← {𝕊 ⟨this, p_key⟩:
     l_resourceStringArray ↩ (Jgetf_resourceStringArray ⟨l_gdResources⟩)
     l_size ↩ (Jr_alen ⟨l_resourceStringArray⟩)
     l_index ↩ 0
-    jfirst_N99331 ↩ 1
+    jfirst_N99486 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N99331)) @
-    jfirst_N99331 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N99486)) @
+    jfirst_N99486 ↩ 0
     {𝕤
       (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
         {𝕤
@@ -543,27 +543,27 @@ ImageCache__m_getIndex_1__pO ← {𝕊 ⟨this, p_key⟩:
         }⍟(=´ ⟨(Jr_aget ⟨l_resourceStringArray, l_index⟩), l_key⟩) @
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N99331)) @
-          jfirst_N99331 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N99486)) @
+          jfirst_N99486 ↩ 0
         1
       }⟩ @
     } •_while_ ⊢ 1
     "jR" ! 0 = jexc
-    (Jm_putF_3__hSOS ⟨(ImageCache__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_1d069fa4ad133694"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_key⟩)⟩)⟩), this, (Jgetf_RUN ⟨(ImageCache__uget_commonStrings ⟨this⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(ImageCache__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_1d069fa4ad133694"⟩)⟩)⟩), (Jm_toString_1__hO__xAny ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_key⟩)⟩)⟩), this, (Jgetf_RUN ⟨(ImageCache__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jthrow ⟨(RuntimeException__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_createImageFromInputStream_2__pOO ← {𝕊 ⟨this, p_key, p_inputStream⟩:
+ImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream ← {𝕊 ⟨this, p_key, p_inputStream⟩:
   l_key ← 0
   l_inputStream ← 0
   l_gdLazyResources ← 0
   l_resourceStringArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N99803 ← 0
+  jfirst_N99958 ← 0
   l_width ← 0
   l_height ← 0
   l_image ← 0
@@ -576,36 +576,36 @@ ImageCache__m_createImageFromInputStream_2__pOO ← {𝕊 ⟨this, p_key, p_inpu
     l_resourceStringArray ↩ (Jgetf_requiredResourcesBeforeLoadingArray ⟨l_gdLazyResources⟩)
     l_size ↩ (Jr_alen ⟨l_resourceStringArray⟩)
     l_index ↩ 0
-    jfirst_N99803 ↩ 1
+    jfirst_N99958 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N99803)) @
-    jfirst_N99803 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N99958)) @
+    jfirst_N99958 ↩ 0
     {𝕤
       (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
         {𝕤
-          jrval ↩ (Jm_creatImage_1__hO ⟨this, l_key⟩)
+          jrval ↩ (Jm_creatImage_1__hO__xString ⟨this, l_key⟩)
           "jR" ! 0
         }⍟(=´ ⟨l_key, (Jr_aget ⟨l_resourceStringArray, l_index⟩)⟩) @
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N99803)) @
-          jfirst_N99803 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N99958)) @
+          jfirst_N99958 ↩ 0
         1
       }⟩ @
     } •_while_ ⊢ 1
     "jR" ! 0 = jexc
     (Jm_runTask_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    l_index ↩ (Jm_getIndex_1__hO ⟨this, l_key⟩)
+    l_index ↩ (Jm_getIndex_1__hO__xAny ⟨this, l_key⟩)
     "jR" ! 0 = jexc
     l_width ↩ (Jr_aget ⟨(Jgetf_imageResourceWidthArray ⟨l_gdLazyResources⟩), l_index⟩)
     "jR" ! 0 = jexc
     l_height ↩ (Jr_aget ⟨(Jgetf_imageResourceHeightArray ⟨l_gdLazyResources⟩), l_index⟩)
     "jR" ! 0 = jexc
-    l_image ↩ (Jm_createImageLater_3__hOII ⟨this, l_key, l_width, l_height⟩)
+    l_image ↩ (Jm_createImageLater_3__hOII__xString_int_int ⟨this, l_key, l_width, l_height⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(ImageCache__uget_loadList ⟨this⟩), l_image⟩)
+    (Jm_add_1__hO__xImage ⟨(ImageCache__uget_loadList ⟨this⟩), l_image⟩)
     "jR" ! 0 = jexc
     l_image
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -619,15 +619,15 @@ ImageCache__m_createImageLater_3__pSII ← {𝕊 ⟨this, p_key, p_width, p_heig
   l_height ↩ p_height
   (Image__s_createImageLater_3__hSII ⟨l_key, l_width, l_height⟩)
 }
-ImageCache__m_getAssociated_1__pO ← {𝕊 ⟨this, p_lazyImageRotationAnimation⟩:
+ImageCache__m_getAssociated_1__pO__xLazyImageRotationAnimation ← {𝕊 ⟨this, p_lazyImageRotationAnimation⟩:
   l_lazyImageRotationAnimation ← 0
   l_list ← 0
   l_lazyImageRotationAnimation2 ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N100697 ← 0
+  jfirst_N100852 ← 0
   l_size2 ← 0
-  jfirst_N100955 ← 0
+  jfirst_N101110 ← 0
   jrval ← 0
   {𝕤
     l_lazyImageRotationAnimation ↩ p_lazyImageRotationAnimation
@@ -637,11 +637,11 @@ ImageCache__m_getAssociated_1__pO ← {𝕊 ⟨this, p_lazyImageRotationAnimatio
     l_size ↩ (Jm_size_0 ⟨(ImageCache__uget_loadAfterList ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N100697 ↩ 1
+    jfirst_N100852 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N100697)) @
-    jfirst_N100697 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N100852)) @
+    jfirst_N100852 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -650,15 +650,15 @@ ImageCache__m_getAssociated_1__pO ← {𝕊 ⟨this, p_lazyImageRotationAnimatio
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_add_1__hO ⟨l_list, l_lazyImageRotationAnimation2⟩)
+            (Jm_add_1__hO__xLazyImageRotationAnimation ⟨l_list, l_lazyImageRotationAnimation2⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(=´ ⟨(Jgetf_instanceId ⟨l_lazyImageRotationAnimation2⟩), (Jgetf_instanceId ⟨l_lazyImageRotationAnimation⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N100697)) @
-            jfirst_N100697 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N100852)) @
+            jfirst_N100852 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -667,11 +667,11 @@ ImageCache__m_getAssociated_1__pO ← {𝕊 ⟨this, p_lazyImageRotationAnimatio
     l_size2 ↩ (Jm_size_0 ⟨l_list⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N100955 ↩ 1
+    jfirst_N101110 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N100955)) @
-    jfirst_N100955 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N101110)) @
+    jfirst_N101110 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size2))) ◶ ⟨0, {𝕤
@@ -681,8 +681,8 @@ ImageCache__m_getAssociated_1__pO ← {𝕊 ⟨this, p_lazyImageRotationAnimatio
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N100955)) @
-            jfirst_N100955 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N101110)) @
+            jfirst_N101110 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -691,25 +691,25 @@ ImageCache__m_getAssociated_1__pO ← {𝕊 ⟨this, p_lazyImageRotationAnimatio
     l_list
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_add_1__pO ← {𝕊 ⟨this, p_lazyImageRotationAnimation⟩:
+ImageCache__m_add_1__pO__xLazyImageRotationAnimation ← {𝕊 ⟨this, p_lazyImageRotationAnimation⟩:
   l_lazyImageRotationAnimation ← 0
   jrval ← 0
   {𝕤
     l_lazyImageRotationAnimation ↩ p_lazyImageRotationAnimation
-    (Jm_add_1__hO ⟨(ImageCache__uget_loadAfterList ⟨this⟩), l_lazyImageRotationAnimation⟩)
+    (Jm_add_1__hO__xLazyImageRotationAnimation ⟨(ImageCache__uget_loadAfterList ⟨this⟩), l_lazyImageRotationAnimation⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_insertFirst_1__pO ← {𝕊 ⟨this, p_lazyImageRotationAnimation⟩:
+ImageCache__m_insertFirst_1__pO__xLazyImageRotationAnimation ← {𝕊 ⟨this, p_lazyImageRotationAnimation⟩:
   l_lazyImageRotationAnimation ← 0
   jrval ← 0
   {𝕤
     l_lazyImageRotationAnimation ↩ p_lazyImageRotationAnimation
-    (0 ≠ (Jm_contains_1__hO ⟨(ImageCache__uget_loadNowList ⟨this⟩), l_lazyImageRotationAnimation⟩)) ◶ ⟨{𝕤
-      (Jm_add_1__hO ⟨(ImageCache__uget_loadNowList ⟨this⟩), l_lazyImageRotationAnimation⟩)
+    (0 ≠ (Jm_contains_1__hO__xLazyImageRotationAnimation ⟨(ImageCache__uget_loadNowList ⟨this⟩), l_lazyImageRotationAnimation⟩)) ◶ ⟨{𝕤
+      (Jm_add_1__hO__xLazyImageRotationAnimation ⟨(ImageCache__uget_loadNowList ⟨this⟩), l_lazyImageRotationAnimation⟩)
       "jR" ! 0 = jexc
-      (Jm_remove_1__hO ⟨(ImageCache__uget_loadAfterList ⟨this⟩), l_lazyImageRotationAnimation⟩)
+      (Jm_remove_1__hO__xLazyImageRotationAnimation ⟨(ImageCache__uget_loadAfterList ⟨this⟩), l_lazyImageRotationAnimation⟩)
       "jR" ! 0 = jexc
     }, {𝕤
     }⟩ @
@@ -739,14 +739,14 @@ ImageCache__m_initProgress_0 ← {𝕊 ⟨this⟩:
 ImageCache__m_isLazy_0 ← {𝕊 ⟨this⟩:
   1
 }
-# jclass NotHTMLProcessor extends ImageCacheBase
+# jclass NotHTMLProcessor extends Processor
 # jfield NotHTMLProcessor jouter
 # jouter NotHTMLProcessor ImageCache
 notHTMLProcessor__sinit ← 0
 NotHTMLProcessor__clinit ← {𝕊 ⟨⟩:
   (notHTMLProcessor__sinit ≠ 0) ◶ ⟨{𝕤
     notHTMLProcessor__sinit ↩ 1
-    (ImageCacheBase__clinit ⟨⟩)
+    (Processor__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -759,7 +759,7 @@ NotHTMLProcessor__init_1 ← {𝕊 ⟨this, p_jouter⟩:
   jrval ← 0
   {𝕤
     (NotHTMLProcessor__uset_jouter ⟨this, p_jouter⟩)
-    (ImageCacheBase__init_0 ⟨this⟩)
+    (Processor__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (NotHTMLProcessor__initFields ⟨this⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -775,22 +775,22 @@ NotHTMLProcessor__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_process_0 ← {𝕊 ⟨this⟩:
+NotHTMLProcessor__m_process_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_runTask_0 ⟨(ImageCache__uget_concurrentImageLoadingProcessor ⟨this⟩)⟩)
+    (Jm_runTask_0 ⟨(NotHTMLProcessor__uget_concurrentImageLoadingProcessor ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass NotHTMLEndProcessor extends ImageCacheBase
+# jclass NotHTMLEndProcessor extends Processor
 # jfield NotHTMLEndProcessor jouter
 # jouter NotHTMLEndProcessor ImageCache
 notHTMLEndProcessor__sinit ← 0
 NotHTMLEndProcessor__clinit ← {𝕊 ⟨⟩:
   (notHTMLEndProcessor__sinit ≠ 0) ◶ ⟨{𝕤
     notHTMLEndProcessor__sinit ↩ 1
-    (ImageCacheBase__clinit ⟨⟩)
+    (Processor__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -803,7 +803,7 @@ NotHTMLEndProcessor__init_1 ← {𝕊 ⟨this, p_jouter⟩:
   jrval ← 0
   {𝕤
     (NotHTMLEndProcessor__uset_jouter ⟨this, p_jouter⟩)
-    (ImageCacheBase__init_0 ⟨this⟩)
+    (Processor__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (NotHTMLEndProcessor__initFields ⟨this⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -819,7 +819,7 @@ NotHTMLEndProcessor__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_process_0 ← {𝕊 ⟨this⟩:
+NotHTMLEndProcessor__m_process_0 ← {𝕊 ⟨this⟩:
   l_progressCanvas ← 0
   jrval ← 0
   {𝕤
@@ -830,14 +830,14 @@ ImageCache__m_process_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass HTMLEndProcessor extends ImageCacheBase
+# jclass HTMLEndProcessor extends Processor
 # jfield HTMLEndProcessor jouter
 # jouter HTMLEndProcessor ImageCache
 hTMLEndProcessor__sinit ← 0
 HTMLEndProcessor__clinit ← {𝕊 ⟨⟩:
   (hTMLEndProcessor__sinit ≠ 0) ◶ ⟨{𝕤
     hTMLEndProcessor__sinit ↩ 1
-    (ImageCacheBase__clinit ⟨⟩)
+    (Processor__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -850,7 +850,7 @@ HTMLEndProcessor__init_1 ← {𝕊 ⟨this, p_jouter⟩:
   jrval ← 0
   {𝕤
     (HTMLEndProcessor__uset_jouter ⟨this, p_jouter⟩)
-    (ImageCacheBase__init_0 ⟨this⟩)
+    (Processor__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (HTMLEndProcessor__initFields ⟨this⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -866,21 +866,21 @@ HTMLEndProcessor__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_process_0 ← {𝕊 ⟨this⟩:
+HTMLEndProcessor__m_process_0 ← {𝕊 ⟨this⟩:
   l_size ← 0
   l_progressCanvas ← 0
   jrval ← 0
   {𝕤
-    l_size ↩ (Jgetf_currentLayoutRequiredTotal ⟨(ImageCache__uget_gdResources ⟨this⟩)⟩)
+    l_size ↩ (Jgetf_currentLayoutRequiredTotal ⟨(HTMLEndProcessor__uget_gdResources ⟨this⟩)⟩)
     (l_size = 0) ◶ ⟨{𝕤
       {𝕤
         l_progressCanvas ↩ (ProgressCanvasFactory__s_getInstance_0 ⟨⟩)
         "jR" ! 0 = jexc
         (Jm_endIfPaintedSinceStart_0 ⟨l_progressCanvas⟩)
         "jR" ! 0 = jexc
-        (ImageCache__uset_endProcessor ⟨this, (NotHTMLEndProcessor__new_1 ⟨this⟩)⟩)
+        (HTMLEndProcessor__uset_endProcessor ⟨this, (NotHTMLEndProcessor__new_1 ⟨this⟩)⟩)
         "jR" ! 0 = jexc
-      }⍟(>´ ⟨(ImageCache__uget_totalLoaded ⟨this⟩), (Jidiv ⟨l_size, 12⟩)⟩) @
+      }⍟(>´ ⟨(HTMLEndProcessor__uget_totalLoaded ⟨this⟩), (Jidiv ⟨l_size, 12⟩)⟩) @
     }, {𝕤
       l_progressCanvas ↩ (ProgressCanvasFactory__s_getInstance_0 ⟨⟩)
       "jR" ! 0 = jexc
@@ -890,14 +890,14 @@ ImageCache__m_process_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass FirstProcessor extends ImageCacheBase
+# jclass FirstProcessor extends Processor
 # jfield FirstProcessor jouter
 # jouter FirstProcessor ImageCache
 firstProcessor__sinit ← 0
 FirstProcessor__clinit ← {𝕊 ⟨⟩:
   (firstProcessor__sinit ≠ 0) ◶ ⟨{𝕤
     firstProcessor__sinit ↩ 1
-    (ImageCacheBase__clinit ⟨⟩)
+    (Processor__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -910,7 +910,7 @@ FirstProcessor__init_1 ← {𝕊 ⟨this, p_jouter⟩:
   jrval ← 0
   {𝕤
     (FirstProcessor__uset_jouter ⟨this, p_jouter⟩)
-    (ImageCacheBase__init_0 ⟨this⟩)
+    (Processor__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (FirstProcessor__initFields ⟨this⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -926,10 +926,10 @@ FirstProcessor__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCache__m_process_0 ← {𝕊 ⟨this⟩:
+FirstProcessor__m_process_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_firstProcess_0 ⟨this⟩)
+    (Jm_firstProcess_0 ⟨(FirstProcessor__uget_jouter ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

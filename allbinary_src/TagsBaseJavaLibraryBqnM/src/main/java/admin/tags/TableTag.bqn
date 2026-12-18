@@ -76,7 +76,7 @@ TableTag__m_isEnabled_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TableTag__m_setTagHelperFactory_1__pO ← {𝕊 ⟨this, p_tagHelperFactoryInterface⟩:
+TableTag__m_setTagHelperFactory_1__pO__xTagHelperFactoryInterface ← {𝕊 ⟨this, p_tagHelperFactoryInterface⟩:
   l_tagHelperFactoryInterface ← 0
   l_tagHelperFactoryInterface ↩ p_tagHelperFactoryInterface
   (TableTag__uset_tagHelperFactoryInterface ⟨this, l_tagHelperFactoryInterface⟩)
@@ -85,7 +85,7 @@ TableTag__m_setTagHelperFactory_1__pO ← {𝕊 ⟨this, p_tagHelperFactoryInter
 TableTag__m_getTagHelperFactoryInterface_0 ← {𝕊 ⟨this⟩:
   (TableTag__uget_tagHelperFactoryInterface ⟨this⟩)
 }
-TableTag__m_setTagRequestHelperFactory_1__pO ← {𝕊 ⟨this, p_tagHelperFactoryInterface⟩:
+TableTag__m_setTagRequestHelperFactory_1__pO__xTagHelperFactoryInterface ← {𝕊 ⟨this, p_tagHelperFactoryInterface⟩:
   l_tagHelperFactoryInterface ← 0
   l_tagHelperFactoryInterface ↩ p_tagHelperFactoryInterface
   (TableTag__uset_tagRequestHelperFactoryInterface ⟨this, l_tagHelperFactoryInterface⟩)
@@ -94,7 +94,7 @@ TableTag__m_setTagRequestHelperFactory_1__pO ← {𝕊 ⟨this, p_tagHelperFacto
 TableTag__m_getTagRequestHelperFactoryInterface_0 ← {𝕊 ⟨this⟩:
   (TableTag__uget_tagRequestHelperFactoryInterface ⟨this⟩)
 }
-TableTag__m_setCurrent_1__pO ← {𝕊 ⟨this, p_current⟩:
+TableTag__m_setCurrent_1__pO__xInteger ← {𝕊 ⟨this, p_current⟩:
   l_current ← 0
   l_current ↩ p_current
   (TableTag__uset_current ⟨this, l_current⟩)
@@ -103,7 +103,7 @@ TableTag__m_setCurrent_1__pO ← {𝕊 ⟨this, p_current⟩:
 TableTag__m_getCurrent_0 ← {𝕊 ⟨this⟩:
   (TableTag__uget_current ⟨this⟩)
 }
-TableTag__m_setTotal_1__pO ← {𝕊 ⟨this, p_total⟩:
+TableTag__m_setTotal_1__pO__xInteger ← {𝕊 ⟨this, p_total⟩:
   l_total ← 0
   l_total ↩ p_total
   (TableTag__uset_total ⟨this, l_total⟩)

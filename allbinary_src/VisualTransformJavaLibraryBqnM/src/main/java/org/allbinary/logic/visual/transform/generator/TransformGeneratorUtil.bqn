@@ -69,7 +69,7 @@ TransformGeneratorUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformGeneratorUtil__m_generate_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface, p_ownerTransformInfoInterface⟩:
+TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface, p_ownerTransformInfoInterface⟩:
   l_abeClientInformation ← 0
   l_transformInfoInterface ← 0
   l_ownerTransformInfoInterface ← 0
@@ -92,7 +92,7 @@ TransformGeneratorUtil__m_generate_3__pOOO ← {𝕊 ⟨this, p_abeClientInforma
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-          l_componentInterface ↩ (Jm_getInstance_3__hOSO ⟨(TransformFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, (Jm_getName_0 ⟨l_transformInfoInterface⟩), l_ownerTransformInfoInterface⟩)
+          l_componentInterface ↩ (Jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface ⟨(TransformFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, (Jm_getName_0 ⟨l_transformInfoInterface⟩), l_ownerTransformInfoInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -142,7 +142,7 @@ TransformGeneratorUtil__m_generate_3__pOOO ← {𝕊 ⟨this, p_abeClientInforma
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformGeneratorUtil__m_generate_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoDomNode, p_ownerTransformInfoInterface⟩:
+TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoDomNode, p_ownerTransformInfoInterface⟩:
   l_abeClientInformation ← 0
   l_transformInfoDomNode ← 0
   l_ownerTransformInfoInterface ← 0

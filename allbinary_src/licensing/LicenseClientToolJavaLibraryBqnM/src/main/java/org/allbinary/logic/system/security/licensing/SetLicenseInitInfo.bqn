@@ -48,7 +48,7 @@ SetLicenseInitInfo__initFields ← {𝕊 ⟨this⟩:
 SetLicenseInitInfo__init_1 ← {𝕊 ⟨this, p_options⟩:
   l_options ← 0
   l_index ← 0
-  jfirst_N68790 ← 0
+  jfirst_N70439 ← 0
   jrval ← 0
   {𝕤
     l_options ↩ p_options
@@ -58,11 +58,11 @@ SetLicenseInitInfo__init_1 ← {𝕊 ⟨this, p_options⟩:
     (Jm_setFilePath_1__hS ⟨(LicenseInitInfoUtil__s_getInstance_0 ⟨⟩), (Jr_concat ⟨(PrintLicenseInitInfo__sget_PATH ⟨⟩), (Jgetf_INIT_PATH ⟨(PATH_GLOBALS__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 1
-    jfirst_N68790 ↩ 1
+    jfirst_N70439 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N68790)) @
-    jfirst_N68790 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70439)) @
+    jfirst_N70439 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_options⟩)⟩))) ◶ ⟨0, {𝕤
@@ -72,8 +72,8 @@ SetLicenseInitInfo__init_1 ← {𝕊 ⟨this, p_options⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N68790)) @
-            jfirst_N68790 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70439)) @
+            jfirst_N70439 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -106,7 +106,7 @@ SetLicenseInitInfo__m_getLicenseInitInfo_0 ← {𝕊 ⟨this⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO ← {𝕊 ⟨this, p_licenceServerVector⟩:
+SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_licenceServerVector⟩:
   l_licenceServerVector ← 0
   l_licenseInitInfo ← 0
   l_file ← 0
@@ -163,7 +163,7 @@ SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO ← {𝕊 ⟨this, p_licenc
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_write_1__hO ⟨(LicenseInitInfoUtil__s_getInstance_0 ⟨⟩), l_licenseInitInfo⟩)
+          (Jm_write_1__hO__xLicenseInitInfo ⟨(LicenseInitInfoUtil__s_getInstance_0 ⟨⟩), l_licenseInitInfo⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -197,7 +197,7 @@ SetLicenseInitInfo__s_main_1__pA ← {𝕊 ⟨p_args⟩:
     l_args ↩ p_args
     l_initInfo ↩ (SetLicenseInitInfo__new_1 ⟨l_args⟩)
     "jR" ! 0 = jexc
-    (Jm_createNewLicenseInitInfo_1__hO ⟨l_initInfo, (BasicArrayListD__new_0 ⟨⟩)⟩)
+    (Jm_createNewLicenseInitInfo_1__hO__xBasicArrayListD ⟨l_initInfo, (BasicArrayListD__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -64,7 +64,7 @@ GameInitializationUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInitializationUtil__m_initDemo_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface⟩:
+GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory ← {𝕊 ⟨this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface⟩:
   l_abeClientInformation ← 0
   l_canvas ← 0
   l_gameInitializationInterfaceFactoryInterface ← 0
@@ -97,7 +97,7 @@ GameInitializationUtil__m_initDemo_3__pOOO ← {𝕊 ⟨this, p_abeClientInforma
           "jR" ! 0 = jexc
         }⟩ @
       }, {𝕤
-        (Jm_initGame_3__hOOO ⟨this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface⟩)
+        (Jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory ⟨this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface⟩)
         "jR" ! 0 = jexc
       }⟩ @
       (Jm_fireEvent_1__hO ⟨(GameInitializedEventHandler__s_getInstance_0 ⟨⟩), (GameInitializationUtil__uget_EVENT ⟨this⟩)⟩)
@@ -106,7 +106,7 @@ GameInitializationUtil__m_initDemo_3__pOOO ← {𝕊 ⟨this, p_abeClientInforma
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInitializationUtil__m_initGame_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface⟩:
+GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory ← {𝕊 ⟨this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface⟩:
   l_abeClientInformation ← 0
   l_canvas ← 0
   l_gameInitializationInterfaceFactoryInterface ← 0

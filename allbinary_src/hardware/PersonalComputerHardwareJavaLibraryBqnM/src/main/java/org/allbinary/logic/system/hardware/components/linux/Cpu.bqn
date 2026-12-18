@@ -92,12 +92,12 @@ Cpu__m_init_1__pS ← {𝕊 ⟨this, p_filePath⟩:
   {𝕤
     l_filePath ↩ p_filePath
     l_lineNumberReader ↩ 0
-    (Jm_init_2__hOS ⟨this, l_lineNumberReader, l_filePath⟩)
+    (Jm_init_2__hOS__xLineNumberReader_String ⟨this, l_lineNumberReader, l_filePath⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           "jB" ! 0
-            (Jm_init_2__hOS ⟨this, l_lineNumberReader, l_filePath⟩)
+            (Jm_init_2__hOS__xLineNumberReader_String ⟨this, l_lineNumberReader, l_filePath⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -116,7 +116,7 @@ Cpu__m_init_1__pS ← {𝕊 ⟨this, p_filePath⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Cpu__m_init_2__pOS ← {𝕊 ⟨this, p_lineNumberReader, p_filePath⟩:
+Cpu__m_init_2__pOS__xLineNumberReader_String ← {𝕊 ⟨this, p_lineNumberReader, p_filePath⟩:
   l_lineNumberReader ← 0
   l_filePath ← 0
   l_fileReader ← 0
@@ -127,7 +127,7 @@ Cpu__m_init_2__pOS ← {𝕊 ⟨this, p_lineNumberReader, p_filePath⟩:
   l_key ← 0
   l_valueIndex ← 0
   l_value ← 0
-  jsave_N89439 ← 0
+  jsave_N89445 ← 0
   jrval ← 0
   {𝕤
     l_lineNumberReader ↩ p_lineNumberReader
@@ -255,14 +255,14 @@ Cpu__m_init_2__pOS ← {𝕊 ⟨this, p_lineNumberReader, p_filePath⟩:
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
-    jsave_N89439 ↩ jexc
+    jsave_N89445 ↩ jexc
     jexc ↩ 0
     {𝕤
       (Jm_close_0 ⟨l_lineNumberReader⟩)
       "jR" ! 0 = jexc
     }⍟(l_lineNumberReader ≠ 0) @
     {𝕤
-      jexc ↩ jsave_N89439
+      jexc ↩ jsave_N89445
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0
@@ -292,12 +292,12 @@ Cpu__m_getCpuSpeed_0 ← {𝕊 ⟨this⟩:
 Cpu__m_getCacheSize_0 ← {𝕊 ⟨this⟩:
   (Jm_get_1__hU ⟨(Cpu__uget_cpuHashMap ⟨this⟩), (CpuInfo__sget_CACHESIZE ⟨⟩)⟩)
 }
-Cpu__m_compareTo_1__pO ← {𝕊 ⟨this, p_cpuInterface⟩:
+Cpu__m_compareTo_1__pO__xCpuInterface ← {𝕊 ⟨this, p_cpuInterface⟩:
   l_cpuInterface ← 0
   l_cpuInterface ↩ p_cpuInterface
   1
 }
-Cpu__m_compareTo_1__pO ← {𝕊 ⟨this, p_componentInterface⟩:
+Cpu__m_compareTo_1__pO__xHardwareComponentInterface ← {𝕊 ⟨this, p_componentInterface⟩:
   l_componentInterface ← 0
   l_componentInterface ↩ p_componentInterface
   1

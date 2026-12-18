@@ -37,7 +37,7 @@ TimeCreatedView__init_1 ← {𝕊 ⟨this, p_timeCreated⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (TimeCreatedView__initFields ⟨this⟩)
-    (Jm_setTimeCreated_1__hO ⟨this, l_timeCreated⟩)
+    (Jm_setTimeCreated_1__hO__xTimeCreated ⟨this, l_timeCreated⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -61,7 +61,7 @@ TimeCreatedView__init_b_1 ← {𝕊 ⟨this, p_node⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (TimeCreatedView__initFields ⟨this⟩)
-    (Jm_setTimeCreated_1__hO ⟨this, (TimeCreated__new_1 ⟨(DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_node⟩)⟩)⟩)
+    (Jm_setTimeCreated_1__hO__xTimeCreated ⟨this, (TimeCreated__new_1 ⟨(DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_node⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -77,15 +77,15 @@ TimeCreatedView__new_b_1 ← {𝕊 ⟨p_node⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TimeCreatedView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+TimeCreatedView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
-  (ModDomHelper__s_createTextNode_3__hOSS ⟨l_document, (Jgetf_TIMECREATED ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩), (Jm_toString_0 ⟨(Jm_getTimeCreated_0 ⟨this⟩)⟩)⟩)
+  (ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ⟨l_document, (Jgetf_TIMECREATED ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩), (Jm_toString_0 ⟨(Jm_getTimeCreated_0 ⟨this⟩)⟩)⟩)
 }
 TimeCreatedView__m_getTimeCreated_0 ← {𝕊 ⟨this⟩:
   (TimeCreatedView__uget_timeCreated ⟨this⟩)
 }
-TimeCreatedView__m_setTimeCreated_1__pO ← {𝕊 ⟨this, p_timeCreated⟩:
+TimeCreatedView__m_setTimeCreated_1__pO__xTimeCreated ← {𝕊 ⟨this, p_timeCreated⟩:
   l_timeCreated ← 0
   l_timeCreated ↩ p_timeCreated
   (TimeCreatedView__uset_timeCreated ⟨this, l_timeCreated⟩)

@@ -43,11 +43,11 @@ EmailServerConfigurationView__init_1 ← {𝕊 ⟨this, p_node⟩:
     (EmailServerConfigurationView__initFields ⟨this⟩)
     l_childNodeList ↩ (Jm_getChildNodes_0 ⟨l_node⟩)
     "jR" ! 0 = jexc
-    l_server ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO ⟨(EmailServerConfigurationData__sget_SERVER ⟨⟩), l_childNodeList⟩)
+    l_server ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ⟨(EmailServerConfigurationData__sget_SERVER ⟨⟩), l_childNodeList⟩)
     "jR" ! 0 = jexc
-    l_accountName ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO ⟨(EmailServerConfigurationData__sget_ACCOUNT ⟨⟩), l_childNodeList⟩)
+    l_accountName ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ⟨(EmailServerConfigurationData__sget_ACCOUNT ⟨⟩), l_childNodeList⟩)
     "jR" ! 0 = jexc
-    l_password ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO ⟨(EmailServerConfigurationData__sget_PASSWORD ⟨⟩), l_childNodeList⟩)
+    l_password ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ⟨(EmailServerConfigurationData__sget_PASSWORD ⟨⟩), l_childNodeList⟩)
     "jR" ! 0 = jexc
     (EmailServerConfigurationView__uset_emailServerConfigurationInterface ⟨this, (EmailServerConfiguration__new_3 ⟨l_accountName, l_password, l_server⟩)⟩)
     "jR" ! 0 = jexc
@@ -91,7 +91,7 @@ EmailServerConfigurationView__new_b_1 ← {𝕊 ⟨p_emailServerConfigurationInt
 EmailServerConfigurationView__m_getEmailConfigurationInterface_0 ← {𝕊 ⟨this⟩:
   (EmailServerConfigurationView__uget_emailServerConfigurationInterface ⟨this⟩)
 }
-EmailServerConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+EmailServerConfigurationView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_emailConfigurationMapping ← 0
   l_hashMap ← 0
@@ -103,7 +103,7 @@ EmailServerConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩
     "jR" ! 0 = jexc
     l_hashMap ↩ (Jm_toHashMap_0 ⟨l_emailConfigurationMapping⟩)
     "jR" ! 0 = jexc
-    l_node ↩ (ModDomHelper__s_createNodeWithValueNodes_3__hOSO ⟨l_document, (EmailServerConfigurationData__sget_NAME ⟨⟩), l_hashMap⟩)
+    l_node ↩ (ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (EmailServerConfigurationData__sget_NAME ⟨⟩), l_hashMap⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

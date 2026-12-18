@@ -62,7 +62,7 @@ PathFinderGraphHackVisitor__new_4 ← {𝕊 ⟨p_geographicMapInterface, p_edgeM
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinderGraphHackVisitor__m_visit_3__pOOO ← {𝕊 ⟨this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList⟩:
+PathFinderGraphHackVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList ← {𝕊 ⟨this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList⟩:
   l_graph ← 0
   l_startPathFindingNodeList ← 0
   l_endPathFindingNodeList ← 0
@@ -71,22 +71,22 @@ PathFinderGraphHackVisitor__m_visit_3__pOOO ← {𝕊 ⟨this, p_graph, p_startP
     l_graph ↩ p_graph
     l_startPathFindingNodeList ↩ p_startPathFindingNodeList
     l_endPathFindingNodeList ↩ p_endPathFindingNodeList
-    (Jm_fixStart_2__hOO ⟨this, l_graph, l_startPathFindingNodeList⟩)
+    (Jm_fixStart_2__hOO__xSimpleWeightedGraph_BasicArrayList ⟨this, l_graph, l_startPathFindingNodeList⟩)
     "jR" ! 0 = jexc
-    (Jm_fixEnd_2__hOO ⟨this, l_graph, l_endPathFindingNodeList⟩)
+    (Jm_fixEnd_2__hOO__xSimpleWeightedGraph_BasicArrayList ⟨this, l_graph, l_endPathFindingNodeList⟩)
     "jR" ! 0 = jexc
-    (Jm_fixOverPassEdges_1__hO ⟨this, l_graph⟩)
+    (Jm_fixOverPassEdges_1__hO__xSimpleWeightedGraph ⟨this, l_graph⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinderGraphHackVisitor__m_fixStart_2__pOO ← {𝕊 ⟨this, p_graph, p_startPathFindingNodeList⟩:
+PathFinderGraphHackVisitor__m_fixStart_2__pOO__xSimpleWeightedGraph_BasicArrayList ← {𝕊 ⟨this, p_graph, p_startPathFindingNodeList⟩:
   l_graph ← 0
   l_startPathFindingNodeList ← 0
   l_geographicMapCellPositionFactory ← 0
   l_tiledLayer ← 0
   l_index ← 0
-  jfirst_N71733 ← 0
+  jfirst_N72942 ← 0
   l_startPathFindingNode ← 0
   l_geographicMapCellPosition ← 0
   l_column ← 0
@@ -102,11 +102,11 @@ PathFinderGraphHackVisitor__m_fixStart_2__pOO ← {𝕊 ⟨this, p_graph, p_star
     l_tiledLayer ↩ (Jm_getAllBinaryTiledLayer_0 ⟨(PathFinderGraphHackVisitor__uget_geographicMapInterface ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_startPathFindingNodeList⟩) - 1)⟩)
-    jfirst_N71733 ↩ 1
+    jfirst_N72942 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71733)) @
-    jfirst_N71733 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72942)) @
+    jfirst_N72942 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -129,15 +129,15 @@ PathFinderGraphHackVisitor__m_fixStart_2__pOO ← {𝕊 ⟨this, p_graph, p_star
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_removeEdge_2__hOO ⟨l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor⟩)
+            (Jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ⟨l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_isOnTileLayer_2__hII ⟨l_tiledLayer, l_column, l_nextRow⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71733)) @
-            jfirst_N71733 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72942)) @
+            jfirst_N72942 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -146,13 +146,13 @@ PathFinderGraphHackVisitor__m_fixStart_2__pOO ← {𝕊 ⟨this, p_graph, p_star
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinderGraphHackVisitor__m_fixEnd_2__pOO ← {𝕊 ⟨this, p_graph, p_endPathFindingNodeList⟩:
+PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xSimpleWeightedGraph_BasicArrayList ← {𝕊 ⟨this, p_graph, p_endPathFindingNodeList⟩:
   l_graph ← 0
   l_endPathFindingNodeList ← 0
   l_geographicMapCellPositionFactory ← 0
   l_tiledLayer ← 0
   l_index ← 0
-  jfirst_N72390 ← 0
+  jfirst_N73599 ← 0
   l_endPathFindingNode ← 0
   l_geographicMapCellPosition ← 0
   l_column ← 0
@@ -168,11 +168,11 @@ PathFinderGraphHackVisitor__m_fixEnd_2__pOO ← {𝕊 ⟨this, p_graph, p_endPat
     l_tiledLayer ↩ (Jm_getAllBinaryTiledLayer_0 ⟨(PathFinderGraphHackVisitor__uget_geographicMapInterface ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_endPathFindingNodeList⟩) - 1)⟩)
-    jfirst_N72390 ↩ 1
+    jfirst_N73599 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72390)) @
-    jfirst_N72390 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73599)) @
+    jfirst_N73599 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -181,7 +181,7 @@ PathFinderGraphHackVisitor__m_fixEnd_2__pOO ← {𝕊 ⟨this, p_graph, p_endPat
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_geographicMapCellPosition ↩ (Jgetf_geographicMapCellPosition ⟨l_endPathFindingNode⟩)
-          (Jm_addVertex_1__hO ⟨l_graph, l_geographicMapCellPosition⟩)
+          (Jm_addVertex_1__hO__xGeographicMapCellPosition ⟨l_graph, l_geographicMapCellPosition⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -199,15 +199,15 @@ PathFinderGraphHackVisitor__m_fixEnd_2__pOO ← {𝕊 ⟨this, p_graph, p_endPat
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_addEdge_2__hOO ⟨l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor⟩)
+            (Jm_addEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ⟨l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_isOnTileLayer_2__hII ⟨l_tiledLayer, l_column, l_nextRow⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72390)) @
-            jfirst_N72390 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73599)) @
+            jfirst_N73599 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -216,13 +216,13 @@ PathFinderGraphHackVisitor__m_fixEnd_2__pOO ← {𝕊 ⟨this, p_graph, p_endPat
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO ← {𝕊 ⟨this, p_graph⟩:
+PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xSimpleWeightedGraph ← {𝕊 ⟨this, p_graph⟩:
   l_graph ← 0
   l_geographicMapCellPositionFactory ← 0
   l_raceTrackGeographicMap ← 0
   l_CellPositionArray ← 0
   l_index ← 0
-  jfirst_N73138 ← 0
+  jfirst_N74347 ← 0
   l_overPassGeographicMapCellPosition ← 0
   l_underPassGeographicMapCellPosition ← 0
   l_rightUnderPassGeographicMapCellPosition ← 0
@@ -236,11 +236,11 @@ PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO ← {𝕊 ⟨this, p_graph�
     l_CellPositionArray ↩ (Jm_getOverPassGeographicMapCellPositionArray_0 ⟨(Jm_getRaceTrackData_0 ⟨l_raceTrackGeographicMap⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jr_alen ⟨l_CellPositionArray⟩) - 1)⟩)
-    jfirst_N73138 ↩ 1
+    jfirst_N74347 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73138)) @
-    jfirst_N73138 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N74347)) @
+    jfirst_N74347 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -264,30 +264,30 @@ PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO ← {𝕊 ⟨this, p_graph�
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_removeEdge_2__hOO ⟨l_graph, l_underPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition⟩)
+          (Jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ⟨l_graph, l_underPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_removeEdge_2__hOO ⟨l_graph, l_underPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition⟩)
+          (Jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ⟨l_graph, l_underPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addVertex_1__hO ⟨l_graph, l_overPassGeographicMapCellPosition⟩)
+          (Jm_addVertex_1__hO__xCellPosition ⟨l_graph, l_overPassGeographicMapCellPosition⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addEdge_2__hOO ⟨l_graph, l_overPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition⟩)
+          (Jm_addEdge_2__hOO__xCellPosition_GeographicMapCellPosition ⟨l_graph, l_overPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addEdge_2__hOO ⟨l_graph, l_overPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition⟩)
+          (Jm_addEdge_2__hOO__xCellPosition_GeographicMapCellPosition ⟨l_graph, l_overPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73138)) @
-            jfirst_N73138 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N74347)) @
+            jfirst_N74347 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -296,12 +296,12 @@ PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO ← {𝕊 ⟨this, p_graph�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinderGraphHackVisitor__m_fixPath_3__pOOO ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList⟩:
+PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList⟩:
   l_startPathFindingNodeList ← 0
   l_endPathFindingNodeList ← 0
   l_pathList ← 0
   l_index ← 0
-  jfirst_N73882 ← 0
+  jfirst_N75091 ← 0
   l_endPathFindingNode ← 0
   l_startPathFindingNode ← 0
   jrval ← 0
@@ -310,11 +310,11 @@ PathFinderGraphHackVisitor__m_fixPath_3__pOOO ← {𝕊 ⟨this, p_startPathFind
     l_endPathFindingNodeList ↩ p_endPathFindingNodeList
     l_pathList ↩ p_pathList
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_startPathFindingNodeList⟩) - 1)⟩)
-    jfirst_N73882 ↩ 1
+    jfirst_N75091 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73882)) @
-    jfirst_N73882 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75091)) @
+    jfirst_N75091 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -340,25 +340,25 @@ PathFinderGraphHackVisitor__m_fixPath_3__pOOO ← {𝕊 ⟨this, p_startPathFind
           }⍟(0 ≠ (Jm_isSameCellPosition_2__hUU ⟨(BasicGeographicMapUtil__s_getInstance_0 ⟨⟩), (Jgetf_geographicMapCellPosition ⟨l_startPathFindingNode⟩), (Jgetf_geographicMapCellPosition ⟨l_endPathFindingNode⟩)⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73882)) @
-            jfirst_N73882 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75091)) @
+            jfirst_N75091 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_removeOverPassEdges_1__hO ⟨this, l_pathList⟩)
+    (Jm_removeOverPassEdges_1__hO__xBasicArrayList ⟨this, l_pathList⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO ← {𝕊 ⟨this, p_pathList⟩:
+PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_pathList⟩:
   l_pathList ← 0
   l_geographicMapCellPositionFactory ← 0
   l_raceTrackGeographicMap ← 0
   l_CellPositionArray ← 0
   l_index ← 0
-  jfirst_N74583 ← 0
+  jfirst_N75792 ← 0
   l_overPassGeographicMapCellPosition ← 0
   l_underPassGeographicMapCellPosition ← 0
   l_indexOf ← 0
@@ -371,11 +371,11 @@ PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO ← {𝕊 ⟨this, p_pat
     l_CellPositionArray ↩ (Jm_getOverPassGeographicMapCellPositionArray_0 ⟨(Jm_getRaceTrackData_0 ⟨l_raceTrackGeographicMap⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jr_alen ⟨l_CellPositionArray⟩) - 1)⟩)
-    jfirst_N74583 ↩ 1
+    jfirst_N75792 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N74583)) @
-    jfirst_N74583 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75792)) @
+    jfirst_N75792 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -387,20 +387,20 @@ PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO ← {𝕊 ⟨this, p_pat
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_indexOf ↩ (Jm_indexOf_1__hO ⟨l_pathList, l_overPassGeographicMapCellPosition⟩)
+          l_indexOf ↩ (Jm_indexOf_1__hO__xCellPosition ⟨l_pathList, l_overPassGeographicMapCellPosition⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_set_2__hIO ⟨l_pathList, l_indexOf, l_underPassGeographicMapCellPosition⟩)
+            (Jm_set_2__hIO__xint_GeographicMapCellPosition ⟨l_pathList, l_indexOf, l_underPassGeographicMapCellPosition⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(l_indexOf ≠ (- 1)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74583)) @
-            jfirst_N74583 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75792)) @
+            jfirst_N75792 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -409,7 +409,7 @@ PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO ← {𝕊 ⟨this, p_pat
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinderGraphHackVisitor__m_isValid_1__pO ← {𝕊 ⟨this, p_graphPath⟩:
+PathFinderGraphHackVisitor__m_isValid_1__pO__xGraphPath ← {𝕊 ⟨this, p_graphPath⟩:
   l_graphPath ← 0
   l_graphPath ↩ p_graphPath
   (((>´ ⟨(Jm_size_0 ⟨(Jm_getEdgeList_0 ⟨l_graphPath⟩)⟩), (PathFinderGraphHackVisitor__uget_edgeMinimum ⟨this⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (<´ ⟨(Jm_getWeight_0 ⟨l_graphPath⟩), (PathFinderGraphHackVisitor__uget_maxPathWeight ⟨this⟩)⟩)}⟩ @) ◶ ⟨0, {𝕤 ⋄ (>´ ⟨(Jm_getWeight_0 ⟨l_graphPath⟩), (PathFinderGraphHackVisitor__uget_minPathWeight ⟨this⟩)⟩)}⟩ @) ◶ ⟨{𝕤

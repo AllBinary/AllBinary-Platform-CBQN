@@ -69,7 +69,7 @@ ScoreHudWidget__new_5 ← {𝕊 ⟨p_maxscore, p_location, p_direction, p_buffer
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ScoreHudWidget__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -79,7 +79,7 @@ ScoreHudWidget__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     "jR" ! 0 = jexc
     (ScoreHudWidget__uset_updateMaxWidth ⟨this, (Ji ⟨(Jr_imul ⟨(Jm_getSize_0 ⟨l_font⟩), 5⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (NumberStringHud__m_updateMeasurement_1__hO ⟨this, l_graphics⟩)
+    (NumberStringHud__m_updateMeasurement_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

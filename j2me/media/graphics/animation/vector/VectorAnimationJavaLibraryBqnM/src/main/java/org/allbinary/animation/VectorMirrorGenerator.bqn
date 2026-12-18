@@ -71,7 +71,7 @@ VectorMirrorGenerator__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorMirrorGenerator__m_getInstance_2__pAI ← {𝕊 ⟨this, p_points, p_width⟩:
+VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int ← {𝕊 ⟨this, p_points, p_width⟩:
   l_points ← 0
   l_width ← 0
   l_pointFactory ← 0
@@ -146,7 +146,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI ← {𝕊 ⟨this, p_points, p_width
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_add_1__hO ⟨l_pointsBasicArrayList, l_pointBasicArrayList⟩)
+                (Jm_add_1__hO__xBasicArrayList ⟨l_pointsBasicArrayList, l_pointBasicArrayList⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -170,7 +170,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI ← {𝕊 ⟨this, p_points, p_width
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_points⟩)⟩))) ◶ ⟨0, {𝕤
-                (Jm_add_1__hU ⟨l_pointsBasicArrayList, (Jm_getInstance_2__hOI ⟨this, (Jr_aget ⟨(Jgetf_objectArray ⟨l_pointsBasicArrayList⟩), l_index⟩), l_width⟩)⟩)
+                (Jm_add_1__hU ⟨l_pointsBasicArrayList, (Jm_getInstance_2__hOI__xBasicArrayList_int ⟨this, (Jr_aget ⟨(Jgetf_objectArray ⟨l_pointsBasicArrayList⟩), l_index⟩), l_width⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -185,7 +185,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI ← {𝕊 ⟨this, p_points, p_width
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_newPoints ↩ (Jm_toAnimationArrayFromListOfPointList_1__hO ⟨(VectorMirrorGenerator__uget_vectorAnimationUtil ⟨this⟩), l_pointsBasicArrayList⟩)
+          l_newPoints ↩ (Jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList ⟨(VectorMirrorGenerator__uget_vectorAnimationUtil ⟨this⟩), l_pointsBasicArrayList⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -211,7 +211,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI ← {𝕊 ⟨this, p_points, p_width
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorMirrorGenerator__m_getInstance_2__pOI ← {𝕊 ⟨this, p_pointBasicArrayList, p_width⟩:
+VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int ← {𝕊 ⟨this, p_pointBasicArrayList, p_width⟩:
   l_pointBasicArrayList ← 0
   l_width ← 0
   l_graphicsPipe ← 0

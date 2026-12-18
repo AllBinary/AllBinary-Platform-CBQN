@@ -47,9 +47,9 @@ BasicWorkFlow__init_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (BasicWorkFlow__uset_workFlowDoc ⟨this, (DomDocumentHelper__s_create_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    l_workFlowNode ↩ (Jm_createElement_1__hU ⟨(BasicWorkFlow__uget_workFlowDoc ⟨this⟩), (Jgetf_WORKFLOW ⟨(WorkFlowData__s_getInstance_0 ⟨⟩)⟩)⟩)
+    l_workFlowNode ↩ (Jm_createElement_1__hS ⟨(BasicWorkFlow__uget_workFlowDoc ⟨this⟩), (Jgetf_WORKFLOW ⟨(WorkFlowData__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨(BasicWorkFlow__uget_workFlowDoc ⟨this⟩), l_workFlowNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨(BasicWorkFlow__uget_workFlowDoc ⟨this⟩), l_workFlowNode⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -85,7 +85,7 @@ BasicWorkFlow__init_2 ← {𝕊 ⟨this, p_hashMap, p_pageContext⟩:
     "jR" ! 0 = jexc
     (BasicWorkFlow__uset_workFlowName ⟨this, (Jm_get_1__hS ⟨l_requestHashMap, (Jgetf_NAME ⟨(WorkFlowData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (BasicWorkFlow__uset_workFlowDoc ⟨this, (DomDocumentHelper__s_create_1__hO ⟨(Jm_get_1__hS ⟨l_requestHashMap, (Jgetf_DATA ⟨(WorkFlowData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)
+    (BasicWorkFlow__uset_workFlowDoc ⟨this, (DomDocumentHelper__s_create_1__hO__xString ⟨(Jm_get_1__hS ⟨l_requestHashMap, (Jgetf_DATA ⟨(WorkFlowData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -113,7 +113,7 @@ BasicWorkFlow__init_1 ← {𝕊 ⟨this, p_hashMap⟩:
     "jR" ! 0 = jexc
     (BasicWorkFlow__uset_storeName ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (BasicWorkFlow__uset_workFlowDoc ⟨this, (DomDocumentHelper__s_create_1__hO ⟨(Jm_get_1__hS ⟨l_hashMap, (Jgetf_DATA ⟨(WorkFlowData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)
+    (BasicWorkFlow__uset_workFlowDoc ⟨this, (DomDocumentHelper__s_create_1__hO__xString ⟨(Jm_get_1__hS ⟨l_hashMap, (Jgetf_DATA ⟨(WorkFlowData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -186,7 +186,7 @@ BasicWorkFlow__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicWorkFlow__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+BasicWorkFlow__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   l_keySet ← 0
@@ -194,7 +194,7 @@ BasicWorkFlow__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
   l_nameArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N74795 ← 0
+  jfirst_N76093 ← 0
   l_name ← 0
   l_value ← 0
   l_e ← 0
@@ -209,7 +209,7 @@ BasicWorkFlow__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_node ↩ (Jm_createElement_1__hU ⟨l_document, (Jgetf_WORKFLOW ⟨(WorkFlowData__s_getInstance_0 ⟨⟩)⟩)⟩)
+          l_node ↩ (Jm_createElement_1__hS ⟨l_document, (Jgetf_WORKFLOW ⟨(WorkFlowData__s_getInstance_0 ⟨⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -219,11 +219,11 @@ BasicWorkFlow__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           }⍟(jexc ≠ 0) @
           l_size ↩ (Jr_alen ⟨l_nameArray⟩)
           l_index ↩ 0
-          jfirst_N74795 ↩ 1
+          jfirst_N76093 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N74795)) @
-          jfirst_N74795 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N76093)) @
+          jfirst_N76093 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -235,14 +235,14 @@ BasicWorkFlow__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, l_name, l_value⟩)⟩)
+                (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, l_name, l_value⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N74795)) @
-                  jfirst_N74795 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N76093)) @
+                  jfirst_N76093 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -373,7 +373,7 @@ BasicWorkFlow__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 BasicWorkFlow__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-BasicWorkFlow__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+BasicWorkFlow__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

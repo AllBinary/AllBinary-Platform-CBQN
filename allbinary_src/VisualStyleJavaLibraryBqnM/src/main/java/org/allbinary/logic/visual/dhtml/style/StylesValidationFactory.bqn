@@ -69,16 +69,16 @@ StylesValidationFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StylesValidationFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_document⟩:
+StylesValidationFactory__m_getInstance_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_commonStrings ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N70095 ← 0
+  jfirst_N71223 ← 0
   l_stylesNode ← 0
   l_styleNodeList ← 0
   l_styleNodesIndex ← 0
-  jfirst_N70379 ← 0
+  jfirst_N71507 ← 0
   l_styleNode ← 0
   l_cssElementStyleNodeList ← 0
   jrval ← 0
@@ -89,7 +89,7 @@ StylesValidationFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_document⟩:
     l_nodeList ↩ (Jm_getElementsByTagName_1__hS ⟨l_document, (Jgetf_NAME ⟨(StylesData__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_putF_3__hSOS ⟨(StylesValidationFactory__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_32846b43f577ad99"⟩)⟩), (XmlDocumentHelper__s_toString_1__hO ⟨l_document⟩)⟩), this, (Jgetf_GET_INSTANCE ⟨l_commonStrings⟩)⟩)
+      (Jm_putF_3__hSOS ⟨(StylesValidationFactory__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_32846b43f577ad99"⟩)⟩), (XmlDocumentHelper__s_toString_1__hO__xDocument ⟨l_document⟩)⟩), this, (Jgetf_GET_INSTANCE ⟨l_commonStrings⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
     {𝕤
@@ -97,11 +97,11 @@ StylesValidationFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_document⟩:
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
     l_index ↩ 0
-    jfirst_N70095 ↩ 1
+    jfirst_N71223 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70095)) @
-    jfirst_N70095 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71223)) @
+    jfirst_N71223 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -120,11 +120,11 @@ StylesValidationFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_document⟩:
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
           l_styleNodesIndex ↩ 0
-          jfirst_N70379 ↩ 1
+          jfirst_N71507 ↩ 1
           {𝕤
             l_styleNodesIndex ↩ (Ji ⟨(l_styleNodesIndex + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N70379)) @
-          jfirst_N70379 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N71507)) @
+          jfirst_N71507 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_styleNodesIndex, (Jm_size_0 ⟨l_styleNodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -142,12 +142,12 @@ StylesValidationFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_document⟩:
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-                jrval ↩ (CssElementsValidationFactory__s_getInstance_1__hO ⟨l_cssElementStyleNodeList⟩)
+                jrval ↩ (CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList ⟨l_cssElementStyleNodeList⟩)
                 "jR" ! 0
                   {𝕤
                     l_styleNodesIndex ↩ (Ji ⟨(l_styleNodesIndex + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N70379)) @
-                  jfirst_N70379 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N71507)) @
+                  jfirst_N71507 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -157,8 +157,8 @@ StylesValidationFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_document⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70095)) @
-            jfirst_N70095 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71223)) @
+            jfirst_N71223 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -171,7 +171,7 @@ StylesValidationFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_document⟩:
     (BasicArrayListD__new_0 ⟨⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StylesValidationFactory__s_getInstance_1__pO ← {𝕊 ⟨p_hashMap⟩:
+StylesValidationFactory__s_getInstance_1__pO__xHashMap ← {𝕊 ⟨p_hashMap⟩:
   l_hashMap ← 0
   l_stylesDocument ← 0
   jrval ← 0
@@ -180,7 +180,7 @@ StylesValidationFactory__s_getInstance_1__pO ← {𝕊 ⟨p_hashMap⟩:
     l_hashMap ↩ p_hashMap
     l_stylesDocument ↩ (Jm_get_1__hS ⟨l_hashMap, (NameSpaceRequestParamData__sget_DOCUMENT ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_getInstance_1__hO ⟨(StylesValidationFactory__s_getInstance_0 ⟨⟩), l_stylesDocument⟩)
+    (Jm_getInstance_1__hO__xDocument ⟨(StylesValidationFactory__s_getInstance_0 ⟨⟩), l_stylesDocument⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 # The String literals (UTF-16 code units) of this file

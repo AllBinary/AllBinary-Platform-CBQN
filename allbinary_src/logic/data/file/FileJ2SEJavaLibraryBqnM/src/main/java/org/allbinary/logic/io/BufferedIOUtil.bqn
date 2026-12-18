@@ -60,9 +60,9 @@ BufferedIOUtil__s_copy_2__pOO ← {𝕊 ⟨p_backupFile, p_backupFileBak⟩:
     l_backupFileBak ↩ p_backupFileBak
     l_line ↩ (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    l_tmpOut ↩ (BufferedWriter__new_1 ⟨(FileWriter__new_1 ⟨(AbFileNativeUtil__s_get_1__hO ⟨l_backupFileBak⟩)⟩)⟩)
+    l_tmpOut ↩ (BufferedWriter__new_1 ⟨(FileWriter__new_1 ⟨(AbFileNativeUtil__s_get_1__hO__xAbFile ⟨l_backupFileBak⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_tmpIn ↩ (BufferedReader__new_1 ⟨(FileReader__new_1 ⟨(AbFileNativeUtil__s_get_1__hO ⟨l_backupFile⟩)⟩)⟩)
+    l_tmpIn ↩ (BufferedReader__new_1 ⟨(FileReader__new_1 ⟨(AbFileNativeUtil__s_get_1__hO__xAbFile ⟨l_backupFile⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       {𝕤

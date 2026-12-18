@@ -63,7 +63,7 @@ BoundsChangeEventHandler__s_getInstance_0 ← {𝕊 ⟨⟩:
   (BoundsChangeEventHandler__clinit ⟨⟩)
   (BoundsChangeEventHandler__sget_SINGLETON ⟨⟩)
 }
-BoundsChangeEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+BoundsChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_boundsChangeEventListener ← 0
@@ -72,7 +72,7 @@ BoundsChangeEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_e
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_boundsChangeEventListener ↩ l_eventListenerInterface
-    (Jm_onBoundsChangeEvent_1__hO ⟨l_boundsChangeEventListener, l_eventObject⟩)
+    (Jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent ⟨l_boundsChangeEventListener, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

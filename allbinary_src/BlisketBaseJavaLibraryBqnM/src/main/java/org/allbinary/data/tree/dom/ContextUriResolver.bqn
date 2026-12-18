@@ -151,7 +151,7 @@ ContextUriResolver__m_resolve_2__pSS ← {𝕊 ⟨this, p_href, p_base⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_XMLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-          jrval ↩ (StreamSource__new_1 ⟨(Jm_getInputStream_1__hO ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoTemplateData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoTemplateData__s_getInstance_0 ⟨⟩)⟩)⟩), l_fileAbPath⟩)⟩)
+          jrval ↩ (StreamSource__new_1 ⟨(Jm_getInputStream_1__hO__xAbPath ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoTemplateData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoTemplateData__s_getInstance_0 ⟨⟩)⟩)⟩), l_fileAbPath⟩)⟩)
           "jR" ! 0
           "jB" ! 0
             l_stringBuffer ↩ (StringMaker__new_0 ⟨⟩)

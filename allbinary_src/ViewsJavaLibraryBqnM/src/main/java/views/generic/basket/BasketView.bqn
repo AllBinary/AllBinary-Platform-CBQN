@@ -58,7 +58,7 @@ BasketView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+BasketView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_inventoryEntity ← 0
   l_basketInterface ← 0
@@ -69,7 +69,7 @@ BasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
   l_productArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N75319 ← 0
+  jfirst_N76447 ← 0
   l_product ← 0
   l_itemInterface ← 0
   l_basicItemView ← 0
@@ -114,11 +114,11 @@ BasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           }⍟(jexc ≠ 0) @
           l_size ↩ (Jr_alen ⟨l_productArray⟩)
           l_index ↩ 0
-          jfirst_N75319 ↩ 1
+          jfirst_N76447 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N75319)) @
-          jfirst_N75319 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N76447)) @
+          jfirst_N76447 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -140,7 +140,7 @@ BasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  l_node ↩ (Jm_toXmlNode_1__hO ⟨l_basicItemView, l_document⟩)
+                  l_node ↩ (Jm_toXmlNode_1__hO__xDocument ⟨l_basicItemView, l_document⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -148,7 +148,7 @@ BasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (BasketData__sget_ITEMTOTALINBASKET ⟨⟩), l_numberInBasket⟩)⟩)
+                  (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (BasketData__sget_ITEMTOTALINBASKET ⟨⟩), l_numberInBasket⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -164,11 +164,11 @@ BasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (BasketData__sget_ITEMTOTAL ⟨⟩), (Jm_toString_0 ⟨l_itemTotal⟩)⟩)⟩)
+                  (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (BasketData__sget_ITEMTOTAL ⟨⟩), (Jm_toString_0 ⟨l_itemTotal⟩)⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_appendChild_1__hO ⟨l_basketNode, l_node⟩)
+                  (Jm_appendChild_1__hO__xNode ⟨l_basketNode, l_node⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -176,8 +176,8 @@ BasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 l_numberOfResults ↩ (Ji ⟨(l_numberOfResults + 1)⟩)
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N75319)) @
-                  jfirst_N75319 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N76447)) @
+                  jfirst_N76447 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -193,7 +193,7 @@ BasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_totalNumberNode, l_totalNumberTextNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_totalNumberNode, l_totalNumberTextNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -205,7 +205,7 @@ BasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_totalWeightNode, l_totalWeightTextNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_totalWeightNode, l_totalWeightTextNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -217,19 +217,19 @@ BasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_subTotalNode, l_subTotalTextNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_subTotalNode, l_subTotalTextNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_basketNode, l_totalNumberNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_basketNode, l_totalNumberNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_basketNode, l_totalWeightNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_basketNode, l_totalWeightNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_basketNode, l_subTotalNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_basketNode, l_subTotalNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -258,7 +258,7 @@ BasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
 BasketView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, this⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

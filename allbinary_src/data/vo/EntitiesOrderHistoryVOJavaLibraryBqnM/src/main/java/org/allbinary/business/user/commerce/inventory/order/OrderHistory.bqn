@@ -87,13 +87,13 @@ OrderHistory__init_2 ← {𝕊 ⟨this, p_basketInterface, p_orderHistory⟩:
     "jR" ! 0 = jexc
     (OrderHistory__uset_total ⟨this, (Jm_getTotal_0 ⟨l_orderHistory⟩)⟩)
     "jR" ! 0 = jexc
-    (Order__m_setUserComments_1__hO ⟨this, (Jm_getUserComments_0 ⟨l_orderHistory⟩)⟩)
+    (Order__m_setUserComments_1__hO__xString ⟨this, (Jm_getUserComments_0 ⟨l_orderHistory⟩)⟩)
     "jR" ! 0 = jexc
-    (Order__m_setUserCancelComments_1__hO ⟨this, (Jm_getUserCancelComments_0 ⟨l_orderHistory⟩)⟩)
+    (Order__m_setUserCancelComments_1__hO__xString ⟨this, (Jm_getUserCancelComments_0 ⟨l_orderHistory⟩)⟩)
     "jR" ! 0 = jexc
-    (Order__m_setStoreComments_1__hO ⟨this, (Jm_getStoreComments_0 ⟨l_orderHistory⟩)⟩)
+    (Order__m_setStoreComments_1__hO__xString ⟨this, (Jm_getStoreComments_0 ⟨l_orderHistory⟩)⟩)
     "jR" ! 0 = jexc
-    (Order__m_setStoreCancelComments_1__hO ⟨this, (Jm_getStoreCancelComments_0 ⟨l_orderHistory⟩)⟩)
+    (Order__m_setStoreCancelComments_1__hO__xString ⟨this, (Jm_getStoreCancelComments_0 ⟨l_orderHistory⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -145,13 +145,13 @@ OrderHistory__init_b_2 ← {𝕊 ⟨this, p_basketInterface, p_orderHistoryHashM
     "jR" ! 0 = jexc
     (OrderHistory__uset_taxes ⟨this, (Money__new_1 ⟨(Jm_get_1__hS ⟨l_orderHistoryHashMap, (OrderHistoryData__sget_TAX ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Order__m_setUserComments_1__hO ⟨this, (Jm_get_1__hS ⟨l_orderHistoryHashMap, (OrderData__sget_CUSTOMERCOMMENT ⟨⟩)⟩)⟩)
+    (Order__m_setUserComments_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_orderHistoryHashMap, (OrderData__sget_CUSTOMERCOMMENT ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Order__m_setUserCancelComments_1__hO ⟨this, (Jm_get_1__hS ⟨l_orderHistoryHashMap, (OrderData__sget_CUSTOMERCANCELCOMMENT ⟨⟩)⟩)⟩)
+    (Order__m_setUserCancelComments_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_orderHistoryHashMap, (OrderData__sget_CUSTOMERCANCELCOMMENT ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Order__m_setStoreComments_1__hO ⟨this, (Jm_get_1__hS ⟨l_orderHistoryHashMap, (OrderData__sget_STORECOMMENT ⟨⟩)⟩)⟩)
+    (Order__m_setStoreComments_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_orderHistoryHashMap, (OrderData__sget_STORECOMMENT ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Order__m_setStoreCancelComments_1__hO ⟨this, (Jm_get_1__hS ⟨l_orderHistoryHashMap, (OrderData__sget_STORECANCELCOMMENT ⟨⟩)⟩)⟩)
+    (Order__m_setStoreCancelComments_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_orderHistoryHashMap, (OrderData__sget_STORECANCELCOMMENT ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -173,19 +173,19 @@ OrderHistory__m_setUserName_1__pS ← {𝕊 ⟨this, p_value⟩:
   (OrderHistory__uset_userName ⟨this, l_value⟩)
   0
 }
-OrderHistory__m_setDefaultShippingAddress_1__pO ← {𝕊 ⟨this, p_shippingAddress⟩:
+OrderHistory__m_setDefaultShippingAddress_1__pO__xStreetAddress ← {𝕊 ⟨this, p_shippingAddress⟩:
   l_shippingAddress ← 0
   l_shippingAddress ↩ p_shippingAddress
   (OrderHistory__uset_shippingAddress ⟨this, l_shippingAddress⟩)
   0
 }
-OrderHistory__m_setBillingAddress_1__pO ← {𝕊 ⟨this, p_billingAddress⟩:
+OrderHistory__m_setBillingAddress_1__pO__xStreetAddress ← {𝕊 ⟨this, p_billingAddress⟩:
   l_billingAddress ← 0
   l_billingAddress ↩ p_billingAddress
   (OrderHistory__uset_billingAddress ⟨this, l_billingAddress⟩)
   0
 }
-OrderHistory__m_setPaymentInfo_1__pO ← {𝕊 ⟨this, p_payment⟩:
+OrderHistory__m_setPaymentInfo_1__pO__xPayment ← {𝕊 ⟨this, p_payment⟩:
   l_payment ← 0
   l_payment ↩ p_payment
   (OrderHistory__uset_payment ⟨this, l_payment⟩)
@@ -221,25 +221,25 @@ OrderHistory__m_setStatus_1__pS ← {𝕊 ⟨this, p_value⟩:
   (OrderHistory__uset_status ⟨this, l_value⟩)
   0
 }
-OrderHistory__m_setSubTotal_1__pO ← {𝕊 ⟨this, p_value⟩:
+OrderHistory__m_setSubTotal_1__pO__xMoney ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
   (OrderHistory__uset_subTotal ⟨this, l_value⟩)
   0
 }
-OrderHistory__m_setShippingCost_1__pO ← {𝕊 ⟨this, p_value⟩:
+OrderHistory__m_setShippingCost_1__pO__xMoney ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
   (OrderHistory__uset_shippingCost ⟨this, l_value⟩)
   0
 }
-OrderHistory__m_setTaxes_1__pO ← {𝕊 ⟨this, p_value⟩:
+OrderHistory__m_setTaxes_1__pO__xMoney ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
   (OrderHistory__uset_taxes ⟨this, l_value⟩)
   0
 }
-OrderHistory__m_setTotal_1__pO ← {𝕊 ⟨this, p_value⟩:
+OrderHistory__m_setTotal_1__pO__xMoney ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
   (OrderHistory__uset_total ⟨this, l_value⟩)
@@ -321,7 +321,7 @@ OrderHistory__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OrderHistory__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+OrderHistory__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   l_keySet ← 0
@@ -331,7 +331,7 @@ OrderHistory__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
   l_billingAddressNode ← 0
   l_shippingAddressNode ← 0
   l_i ← 0
-  jfirst_N77759 ← 0
+  jfirst_N79057 ← 0
   l_name ← 0
   l_value ← 0
   jrval ← 0
@@ -346,28 +346,28 @@ OrderHistory__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     l_size ↩ (Jr_alen ⟨l_keyArray⟩)
     l_node ↩ (Jm_createElement_1__hS ⟨l_document, (OrderHistoryData__sget_ORDERHISTORY ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Order__m_toXmlNode_1__hO ⟨this, l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Order__m_toXmlNode_1__hO__xDocument ⟨this, l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_billingAddressNode ↩ (Jm_createElement_1__hS ⟨l_document, (BillingAddressData__sget_BILLINGADDRESS ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_billingAddressNode, (Jm_toXmlNode_1__hO ⟨(OrderHistory__uget_billingAddress ⟨this⟩), l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_billingAddressNode, (Jm_toXmlNode_1__hO__xDocument ⟨(OrderHistory__uget_billingAddress ⟨this⟩), l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_shippingAddressNode ↩ (Jm_createElement_1__hS ⟨l_document, (ShippingAddressData__sget_SHIPPINGADDRESS ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_shippingAddressNode, (Jm_toXmlNode_1__hO ⟨(OrderHistory__uget_shippingAddress ⟨this⟩), l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_shippingAddressNode, (Jm_toXmlNode_1__hO__xDocument ⟨(OrderHistory__uget_shippingAddress ⟨this⟩), l_document⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_node, l_billingAddressNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_node, l_billingAddressNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_node, l_shippingAddressNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_node, l_shippingAddressNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨(OrderHistory__uget_payment ⟨this⟩), l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨(OrderHistory__uget_payment ⟨this⟩), l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
-    jfirst_N77759 ↩ 1
+    jfirst_N79057 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77759)) @
-    jfirst_N77759 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N79057)) @
+    jfirst_N79057 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -383,14 +383,14 @@ OrderHistory__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, l_name, l_value⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, l_name, l_value⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77759)) @
-            jfirst_N77759 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79057)) @
+            jfirst_N79057 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

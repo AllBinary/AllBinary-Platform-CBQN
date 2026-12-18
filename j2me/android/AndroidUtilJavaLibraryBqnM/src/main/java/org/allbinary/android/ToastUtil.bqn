@@ -54,7 +54,7 @@ ToastUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ToastUtil__clinit ⟨⟩)
   (ToastUtil__sget_instance ⟨⟩)
 }
-ToastUtil__m_makeToast_4__pOOSI ← {𝕊 ⟨this, p_view, p_context, p_message, p_time⟩:
+ToastUtil__m_makeToast_4__pOOSI__xView_Context_String_int ← {𝕊 ⟨this, p_view, p_context, p_message, p_time⟩:
   l_view ← 0
   l_context ← 0
   l_message ← 0
@@ -65,7 +65,7 @@ ToastUtil__m_makeToast_4__pOOSI ← {𝕊 ⟨this, p_view, p_context, p_message,
     l_context ↩ p_context
     l_message ↩ p_message
     l_time ↩ p_time
-    (Jm_post_1__hO ⟨l_view, (MakeToast__new_3 ⟨l_context, l_message, l_time⟩)⟩)
+    (Jm_post_1__hO__xMakeToast ⟨l_view, (MakeToast__new_3 ⟨l_context, l_message, l_time⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -86,7 +86,7 @@ MakeToast__clinit ← {𝕊 ⟨⟩:
 MakeToast__initFields ← {𝕊 ⟨this⟩:
   0
 }
-ToastUtil__init_3 ← {𝕊 ⟨this, p_context, p_string, p_time⟩:
+MakeToast__init_3 ← {𝕊 ⟨this, p_context, p_string, p_time⟩:
   l_context ← 0
   l_string ← 0
   l_time ← 0
@@ -97,25 +97,25 @@ ToastUtil__init_3 ← {𝕊 ⟨this, p_context, p_string, p_time⟩:
     l_time ↩ p_time
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (ToastUtil__initFields ⟨this⟩)
-    (ToastUtil__uset_context ⟨this, l_context⟩)
-    (ToastUtil__uset_string ⟨this, l_string⟩)
-    (ToastUtil__uset_time ⟨this, l_time⟩)
+    (MakeToast__initFields ⟨this⟩)
+    (MakeToast__uset_context ⟨this, l_context⟩)
+    (MakeToast__uset_string ⟨this, l_string⟩)
+    (MakeToast__uset_time ⟨this, l_time⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ToastUtil__new_3 ← {𝕊 ⟨p_context, p_string, p_time⟩:
+MakeToast__new_3 ← {𝕊 ⟨p_context, p_string, p_time⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (ToastUtil__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_ToastUtil, jsize_ToastUtil⟩)
-    (ToastUtil__init_3 ⟨this, p_context, p_string, p_time⟩)
+    (MakeToast__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_MakeToast, jsize_MakeToast⟩)
+    (MakeToast__init_3 ⟨this, p_context, p_string, p_time⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ToastUtil__m_run_0 ← {𝕊 ⟨this⟩:
+MakeToast__m_run_0 ← {𝕊 ⟨this⟩:
   l_logUtil ← 0
   l_e ← 0
   l_commonStrings ← 0
@@ -123,12 +123,12 @@ ToastUtil__m_run_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_logUtil ↩ (LogUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_show_0 ⟨(Toast__s_makeText_3__hOSI ⟨(ToastUtil__uget_context ⟨this⟩), (ToastUtil__uget_string ⟨this⟩), (ToastUtil__uget_time ⟨this⟩)⟩)⟩)
+    (Jm_show_0 ⟨(Toast__s_makeText_3__hOSI ⟨(MakeToast__uget_context ⟨this⟩), (MakeToast__uget_string ⟨this⟩), (MakeToast__uget_time ⟨this⟩)⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           "jB" ! 0
-            (Jm_show_0 ⟨(Toast__s_makeText_3__hOSI ⟨(ToastUtil__uget_context ⟨this⟩), (ToastUtil__uget_string ⟨this⟩), (ToastUtil__uget_time ⟨this⟩)⟩)⟩)
+            (Jm_show_0 ⟨(Toast__s_makeText_3__hOSI ⟨(MakeToast__uget_context ⟨this⟩), (MakeToast__uget_string ⟨this⟩), (MakeToast__uget_time ⟨this⟩)⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

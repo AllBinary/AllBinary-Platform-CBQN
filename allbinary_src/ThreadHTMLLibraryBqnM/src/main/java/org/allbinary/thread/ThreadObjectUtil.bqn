@@ -54,24 +54,24 @@ ThreadObjectUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ThreadObjectUtil__clinit ⟨⟩)
   (ThreadObjectUtil__sget_instance ⟨⟩)
 }
-ThreadObjectUtil__m_notifyObject_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+ThreadObjectUtil__m_notifyObject_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
   0
 }
-ThreadObjectUtil__m_waitObject_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+ThreadObjectUtil__m_waitObject_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
   0
 }
-ThreadObjectUtil__m_waitObjectFor_2__pOL ← {𝕊 ⟨this, p_anyType, p_delay⟩:
+ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long ← {𝕊 ⟨this, p_anyType, p_delay⟩:
   l_anyType ← 0
   l_delay ← 0
   l_anyType ↩ p_anyType
   l_delay ↩ p_delay
   0
 }
-ThreadObjectUtil__m_processThread_1__pO ← {𝕊 ⟨this, p_runnable⟩:
+ThreadObjectUtil__m_processThread_1__pO__xRunnable ← {𝕊 ⟨this, p_runnable⟩:
   l_runnable ← 0
   jrval ← 0
   {𝕤

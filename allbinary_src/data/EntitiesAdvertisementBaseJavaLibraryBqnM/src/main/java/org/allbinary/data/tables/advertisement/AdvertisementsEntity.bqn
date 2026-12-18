@@ -110,7 +110,7 @@ AdvertisementsEntity__m_get_1__pS ← {𝕊 ⟨this, p_storeName⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_keysAndValues, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩), l_storeName⟩)
     "jR" ! 0 = jexc
-    l_hashMapVector ↩ (AbSqlBean__m_getRows_1__hO ⟨this, l_keysAndValues⟩)
+    l_hashMapVector ↩ (AbSqlBean__m_getRows_1__hO__xHashMap ⟨this, l_keysAndValues⟩)
     "jR" ! 0 = jexc
     l_vector ↩ (BasicArrayListD__new_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -156,7 +156,7 @@ AdvertisementsEntity__m_get_2__pSS ← {𝕊 ⟨this, p_storeName, p_advertismen
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_keysAndValues, (Jgetf_NAME ⟨(AdvertisementData__s_getInstance_0 ⟨⟩)⟩), l_advertismentName⟩)
     "jR" ! 0 = jexc
-    l_hashMap ↩ (AbSqlBean__m_getRow_1__hO ⟨this, l_keysAndValues⟩)
+    l_hashMap ↩ (AbSqlBean__m_getRow_1__hO__xHashMap ⟨this, l_keysAndValues⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -188,12 +188,12 @@ AdvertisementsEntity__m_createTable_0 ← {𝕊 ⟨this⟩:
     l_returnStr
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvertisementsEntity__m_update_1__pO ← {𝕊 ⟨this, p_updatedValues⟩:
+AdvertisementsEntity__m_update_1__pO__xHashMap ← {𝕊 ⟨this, p_updatedValues⟩:
   l_updatedValues ← 0
   jrval ← 0
   {𝕤
     l_updatedValues ↩ p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSOO ⟨this, (Jgetf_ID ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_ID ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩)⟩), l_updatedValues⟩)
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap ⟨this, (Jgetf_ID ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_ID ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩)⟩), l_updatedValues⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -201,12 +201,12 @@ AdvertisementsEntity__m_update_1__pO ← {𝕊 ⟨this, p_updatedValues⟩:
 AdvertisementsEntity__m_dropTable_0 ← {𝕊 ⟨this⟩:
   (AbSqlBean__m_dropTable_0 ⟨this⟩)
 }
-AdvertisementsEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
+AdvertisementsEntity__m_insert_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   jrval ← 0
   {𝕤
     l_values ↩ p_values
-    (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+    (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

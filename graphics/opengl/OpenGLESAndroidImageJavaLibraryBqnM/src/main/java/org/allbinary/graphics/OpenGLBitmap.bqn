@@ -38,7 +38,7 @@ OpenGLBitmap__new_1 ← {𝕊 ⟨p_bitmap⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLBitmap__m_getPixels_7__pAIIIIII ← {𝕊 ⟨this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height⟩:
+OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int ← {𝕊 ⟨this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height⟩:
   l_pixels ← 0
   l_offset ← 0
   l_stride ← 0
@@ -55,12 +55,12 @@ OpenGLBitmap__m_getPixels_7__pAIIIIII ← {𝕊 ⟨this, p_pixels, p_offset, p_s
     l_y ↩ p_y
     l_width ↩ p_width
     l_height ↩ p_height
-    (Jm_getPixels_7__hAIIIIII ⟨(OpenGLBitmap__uget_bitmap ⟨this⟩), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height⟩)
+    (Jm_getPixels_7__hAIIIIII__xintA_int_int_int_int_int_int ⟨(OpenGLBitmap__uget_bitmap ⟨this⟩), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLBitmap__m_setPixels_7__pAIIIIII ← {𝕊 ⟨this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height⟩:
+OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int ← {𝕊 ⟨this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height⟩:
   l_pixels ← 0
   l_offset ← 0
   l_stride ← 0
@@ -77,7 +77,7 @@ OpenGLBitmap__m_setPixels_7__pAIIIIII ← {𝕊 ⟨this, p_pixels, p_offset, p_s
     l_y ↩ p_y
     l_width ↩ p_width
     l_height ↩ p_height
-    (Jm_setPixels_7__hAIIIIII ⟨(OpenGLBitmap__uget_bitmap ⟨this⟩), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height⟩)
+    (Jm_setPixels_7__hAIIIIII__xintA_int_int_int_int_int_int ⟨(OpenGLBitmap__uget_bitmap ⟨this⟩), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

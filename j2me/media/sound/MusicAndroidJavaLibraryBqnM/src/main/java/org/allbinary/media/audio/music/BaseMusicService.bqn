@@ -55,7 +55,7 @@ BaseMusicService__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseMusicService__m_onBind_1__pO ← {𝕊 ⟨this, p_intent⟩:
+BaseMusicService__m_onBind_1__pO__xIntent ← {𝕊 ⟨this, p_intent⟩:
   l_intent ← 0
   jrval ← 0
   {𝕤
@@ -129,21 +129,21 @@ BaseMusicService__m_start_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseMusicService__m_onStart_2__pOI ← {𝕊 ⟨this, p_intent, p_startid⟩:
+BaseMusicService__m_onStart_2__pOI__xIntent_int ← {𝕊 ⟨this, p_intent, p_startid⟩:
   l_intent ← 0
   l_startid ← 0
   jrval ← 0
   {𝕤
     l_intent ↩ p_intent
     l_startid ↩ p_startid
-    (Jm_onStartCommandIntent_1__hO ⟨this, l_intent⟩)
+    (Jm_onStartCommandIntent_1__hO__xIntent ⟨this, l_intent⟩)
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(BaseMusicService__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(BaseMusicService__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_START ⟨(BaseMusicService__uget_commonStateStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseMusicService__m_onStartCommand_3__pOII ← {𝕊 ⟨this, p_intent, p_flags, p_startId⟩:
+BaseMusicService__m_onStartCommand_3__pOII__xIntent_int_int ← {𝕊 ⟨this, p_intent, p_flags, p_startId⟩:
   l_intent ← 0
   l_flags ← 0
   l_startId ← 0
@@ -152,12 +152,12 @@ BaseMusicService__m_onStartCommand_3__pOII ← {𝕊 ⟨this, p_intent, p_flags,
     l_intent ↩ p_intent
     l_flags ↩ p_flags
     l_startId ↩ p_startId
-    (Jm_onStartCommandIntent_1__hO ⟨this, l_intent⟩)
+    (Jm_onStartCommandIntent_1__hO__xIntent ⟨this, l_intent⟩)
     "jR" ! 0 = jexc
     (Service__sget_START_STICKY ⟨⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseMusicService__m_onStartCommandIntent_1__pO ← {𝕊 ⟨this, p_intent⟩:
+BaseMusicService__m_onStartCommandIntent_1__pO__xIntent ← {𝕊 ⟨this, p_intent⟩:
   l_intent ← 0
   l_musicStrings ← 0
   l_command ← 0
@@ -222,14 +222,14 @@ BaseMusicService__m_onStartCommandIntent_1__pO ← {𝕊 ⟨this, p_intent⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass MusicRunnable extends Service
+# jclass MusicRunnable extends ARunnable
 # jfield MusicRunnable baseMusicService player intent
 # jouter MusicRunnable BaseMusicService
 musicRunnable__sinit ← 0
 MusicRunnable__clinit ← {𝕊 ⟨⟩:
   (musicRunnable__sinit ≠ 0) ◶ ⟨{𝕤
     musicRunnable__sinit ↩ 1
-    (Service__clinit ⟨⟩)
+    (ARunnable__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -238,7 +238,7 @@ MusicRunnable__clinit ← {𝕊 ⟨⟩:
 MusicRunnable__initFields ← {𝕊 ⟨this⟩:
   0
 }
-BaseMusicService__init_3 ← {𝕊 ⟨this, p_baseMusicService, p_player, p_intent⟩:
+MusicRunnable__init_3 ← {𝕊 ⟨this, p_baseMusicService, p_player, p_intent⟩:
   l_baseMusicService ← 0
   l_player ← 0
   l_intent ← 0
@@ -247,27 +247,27 @@ BaseMusicService__init_3 ← {𝕊 ⟨this, p_baseMusicService, p_player, p_inte
     l_baseMusicService ↩ p_baseMusicService
     l_player ↩ p_player
     l_intent ↩ p_intent
-    (Service__init_0 ⟨this⟩)
+    (ARunnable__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (BaseMusicService__initFields ⟨this⟩)
-    (BaseMusicService__uset_baseMusicService ⟨this, l_baseMusicService⟩)
-    (BaseMusicService__uset_player ⟨this, l_player⟩)
-    (BaseMusicService__uset_intent ⟨this, l_intent⟩)
+    (MusicRunnable__initFields ⟨this⟩)
+    (MusicRunnable__uset_baseMusicService ⟨this, l_baseMusicService⟩)
+    (MusicRunnable__uset_player ⟨this, l_player⟩)
+    (MusicRunnable__uset_intent ⟨this, l_intent⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseMusicService__new_3 ← {𝕊 ⟨p_baseMusicService, p_player, p_intent⟩:
+MusicRunnable__new_3 ← {𝕊 ⟨p_baseMusicService, p_player, p_intent⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (BaseMusicService__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_BaseMusicService, jsize_BaseMusicService⟩)
-    (BaseMusicService__init_3 ⟨this, p_baseMusicService, p_player, p_intent⟩)
+    (MusicRunnable__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_MusicRunnable, jsize_MusicRunnable⟩)
+    (MusicRunnable__init_3 ⟨this, p_baseMusicService, p_player, p_intent⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseMusicService__m_run_0 ← {𝕊 ⟨this⟩:
+MusicRunnable__m_run_0 ← {𝕊 ⟨this⟩:
   l_logUtil ← 0
   l_commonStrings ← 0
   l_commonStateStrings ← 0
@@ -285,8 +285,8 @@ BaseMusicService__m_run_0 ← {𝕊 ⟨this⟩:
         1 ◶ ⟨0, {𝕤
           {𝕤
             {𝕤
-              (0 ≠ (Jm_isPlaying_0 ⟨(BaseMusicService__uget_player ⟨this⟩)⟩)) ◶ ⟨0, {𝕤
-                (Jm_putF_3__hSOS ⟨l_logUtil, (Jgetf_WAITING_FOR_MUSIC_TO_END ⟨(BaseMusicService__uget_baseMusicService ⟨this⟩)⟩), this, (Jgetf_ON_START_COMMAND ⟨l_commonStateStrings⟩)⟩)
+              (0 ≠ (Jm_isPlaying_0 ⟨(MusicRunnable__uget_player ⟨this⟩)⟩)) ◶ ⟨0, {𝕤
+                (Jm_putF_3__hSOS ⟨l_logUtil, (Jgetf_WAITING_FOR_MUSIC_TO_END ⟨(MusicRunnable__uget_baseMusicService ⟨this⟩)⟩), this, (Jgetf_ON_START_COMMAND ⟨l_commonStateStrings⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -301,7 +301,7 @@ BaseMusicService__m_run_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_onStartCommandIntent_1__hO ⟨(BaseMusicService__uget_baseMusicService ⟨this⟩), (BaseMusicService__uget_intent ⟨this⟩)⟩)
+          (Jm_onStartCommandIntent_1__hO ⟨(MusicRunnable__uget_baseMusicService ⟨this⟩), (MusicRunnable__uget_intent ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

@@ -52,9 +52,9 @@ InputAutomationServiceConsumer__init_3 ← {𝕊 ⟨this, p_registryName, p_bund
     (InputAutomationServiceConsumer__initFields ⟨this⟩)
     (Jm_setRegistryName_1__hS ⟨this, l_registryName⟩)
     "jR" ! 0 = jexc
-    (Jm_setBundleContext_1__hO ⟨this, l_bundleContext⟩)
+    (Jm_setBundleContext_1__hO__xBundleContext ⟨this, l_bundleContext⟩)
     "jR" ! 0 = jexc
-    (Jm_setOsgiServiceVisitorInterface_1__hO ⟨this, l_osgiServiceVisitorInterface⟩)
+    (Jm_setOsgiServiceVisitorInterface_1__hO__xOSGIServiceVisitorInterface ⟨this, l_osgiServiceVisitorInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -105,7 +105,7 @@ InputAutomationServiceConsumer__m_process_0 ← {𝕊 ⟨this⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-          }⍟(0 ≠ (Jnot ⟨(Jm_visit_1__hO ⟨(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0 ⟨this⟩), l_osgiServiceInterface⟩)⟩)) @
+          }⍟(0 ≠ (Jnot ⟨(Jm_visit_1__hO__xOSGIServiceInterface ⟨(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0 ⟨this⟩), l_osgiServiceInterface⟩)⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
             }⍟(¬ (0 ≠ jfirst_N68744)) @
@@ -124,7 +124,7 @@ InputAutomationServiceConsumer__m_getServiceReferences_0 ← {𝕊 ⟨this⟩:
 InputAutomationServiceConsumer__m_getBundleContext_0 ← {𝕊 ⟨this⟩:
   (InputAutomationServiceConsumer__uget_bundleContext ⟨this⟩)
 }
-InputAutomationServiceConsumer__m_setBundleContext_1__pO ← {𝕊 ⟨this, p_aBundleContext⟩:
+InputAutomationServiceConsumer__m_setBundleContext_1__pO__xBundleContext ← {𝕊 ⟨this, p_aBundleContext⟩:
   l_aBundleContext ← 0
   l_aBundleContext ↩ p_aBundleContext
   (InputAutomationServiceConsumer__uset_bundleContext ⟨this, l_aBundleContext⟩)
@@ -142,7 +142,7 @@ InputAutomationServiceConsumer__m_setRegistryName_1__pS ← {𝕊 ⟨this, p_reg
 InputAutomationServiceConsumer__m_getOsgiServiceVisitorInterface_0 ← {𝕊 ⟨this⟩:
   (InputAutomationServiceConsumer__uget_osgiServiceVisitorInterface ⟨this⟩)
 }
-InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO ← {𝕊 ⟨this, p_osgiServiceVisitorInterface⟩:
+InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO__xOSGIServiceVisitorInterface ← {𝕊 ⟨this, p_osgiServiceVisitorInterface⟩:
   l_osgiServiceVisitorInterface ← 0
   l_osgiServiceVisitorInterface ↩ p_osgiServiceVisitorInterface
   (InputAutomationServiceConsumer__uset_osgiServiceVisitorInterface ⟨this, l_osgiServiceVisitorInterface⟩)

@@ -75,7 +75,7 @@ VectorExplosionGenerator__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorExplosionGenerator__m_createList_3__pOIO ← {𝕊 ⟨this, p_list, p_howMuch, p_type⟩:
+VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType ← {𝕊 ⟨this, p_list, p_howMuch, p_type⟩:
   l_list ← 0
   l_howMuch ← 0
   l_type ← 0
@@ -124,10 +124,10 @@ VectorExplosionGenerator__m_createList_3__pOIO ← {𝕊 ⟨this, p_list, p_howM
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_createListFromPoints_4__hOAIO ⟨this, l_list, l_points, l_howMuch, l_type⟩)
+    (Jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType ⟨this, l_list, l_points, l_howMuch, l_type⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorExplosionGenerator__m_getInstance_3__pAIO ← {𝕊 ⟨this, p_points, p_howMuch, p_type⟩:
+VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType ← {𝕊 ⟨this, p_points, p_howMuch, p_type⟩:
   l_points ← 0
   l_howMuch ← 0
   l_type ← 0
@@ -139,16 +139,16 @@ VectorExplosionGenerator__m_getInstance_3__pAIO ← {𝕊 ⟨this, p_points, p_h
     l_points ↩ p_points
     l_howMuch ↩ p_howMuch
     l_type ↩ p_type
-    l_pointsBasicArrayList ↩ (Jm_getInstanceStartFrame_4__hAIOZ ⟨this, l_points, l_howMuch, l_type, 1⟩)
+    l_pointsBasicArrayList ↩ (Jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean ⟨this, l_points, l_howMuch, l_type, 1⟩)
     "jR" ! 0 = jexc
     l_tempBasicArrayList ↩ (Jr_aget ⟨(Jgetf_objectArray ⟨l_pointsBasicArrayList⟩), 0⟩)
     "jR" ! 0 = jexc
-    l_newPoints ↩ (Jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI ⟨(VectorExplosionGenerator__uget_vectorAnimationUtil ⟨this⟩), l_pointsBasicArrayList, (Jm_size_0 ⟨l_tempBasicArrayList⟩)⟩)
+    l_newPoints ↩ (Jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int ⟨(VectorExplosionGenerator__uget_vectorAnimationUtil ⟨this⟩), l_pointsBasicArrayList, (Jm_size_0 ⟨l_tempBasicArrayList⟩)⟩)
     "jR" ! 0 = jexc
     l_newPoints
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ ← {𝕊 ⟨this, p_points, p_howMuch, p_type, p_startFrame⟩:
+VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean ← {𝕊 ⟨this, p_points, p_howMuch, p_type, p_startFrame⟩:
   l_points ← 0
   l_howMuch ← 0
   l_type ← 0
@@ -168,7 +168,7 @@ VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ ← {𝕊 ⟨this, p_
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_add_1__hO ⟨l_pointsBasicArrayList, (Jm_createPointsBasicArrayList_1__hA ⟨this, l_points⟩)⟩)
+          (Jm_add_1__hO ⟨l_pointsBasicArrayList, (Jm_createPointsBasicArrayList_1__hA__xintAA ⟨this, l_points⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -182,11 +182,11 @@ VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ ← {𝕊 ⟨this, p_
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_pointBasicArrayList ↩ (Jm_createListFromPoints_4__hOAIO ⟨this, l_tempBasicArrayList, l_points, l_howMuch, l_type⟩)
+                l_pointBasicArrayList ↩ (Jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType ⟨this, l_tempBasicArrayList, l_points, l_howMuch, l_type⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_add_1__hO ⟨l_pointsBasicArrayList, l_pointBasicArrayList⟩)
+                (Jm_add_1__hO__xBasicArrayList ⟨l_pointsBasicArrayList, l_pointBasicArrayList⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -222,7 +222,7 @@ VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ ← {𝕊 ⟨this, p_
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorExplosionGenerator__m_createListFromPoints_4__pOAIO ← {𝕊 ⟨this, p_tempBasicArrayList, p_points, p_howMuch, p_type⟩:
+VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType ← {𝕊 ⟨this, p_tempBasicArrayList, p_points, p_howMuch, p_type⟩:
   l_tempBasicArrayList ← 0
   l_points ← 0
   l_howMuch ← 0
@@ -268,12 +268,12 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO ← {𝕊 ⟨this, p_t
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_sectionBasicArrayList ↩ (RandomTranslation__s_getInstance_2__hOI ⟨l_sectionBasicArrayList, l_howMuch⟩)
+          l_sectionBasicArrayList ↩ (RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int ⟨l_sectionBasicArrayList, l_howMuch⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            l_sectionBasicArrayList ↩ (Jm_getInstanceList_2__hOI ⟨(VectorExplosionGenerator__uget_randomRotationFactory ⟨this⟩), l_sectionBasicArrayList, l_howMuch⟩)
+            l_sectionBasicArrayList ↩ (Jm_getInstanceList_2__hOI__xBasicArrayList_int ⟨(VectorExplosionGenerator__uget_randomRotationFactory ⟨this⟩), l_sectionBasicArrayList, l_howMuch⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -325,7 +325,7 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO ← {𝕊 ⟨this, p_t
     l_pointBasicArrayList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA ← {𝕊 ⟨this, p_points⟩:
+VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA ← {𝕊 ⟨this, p_points⟩:
   l_points ← 0
   l_firstPointBasicArrayList ← 0
   l_pointFactory ← 0

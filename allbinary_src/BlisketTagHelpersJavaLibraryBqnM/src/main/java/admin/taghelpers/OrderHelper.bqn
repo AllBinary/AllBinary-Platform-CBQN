@@ -49,7 +49,7 @@ OrderHelper__init_2 ← {𝕊 ⟨this, p_propertiesHashMap, p_pageContext⟩:
     (OrderHelper__uset_pageContext ⟨this, l_pageContext⟩)
     (OrderHelper__uset_request ⟨this, (Jm_getRequest_0 ⟨l_pageContext⟩)⟩)
     "jR" ! 0 = jexc
-    l_storeName ↩ (Jm_get_1__hU ⟨l_propertiesHashMap, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)
+    l_storeName ↩ (Jm_get_1__hS ⟨l_propertiesHashMap, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       (OrderHelper__uset_storeFrontInterface ⟨this, (StoreFrontFactory__s_getInstance_1__hS ⟨l_storeName⟩)⟩)
@@ -118,7 +118,7 @@ OrderHelper__m_setPaymentGateway_0 ← {𝕊 ⟨this⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            l_paymentGatewayInterface ↩ (Jm_getPaymentGatewayInterface_2__hSO ⟨l_paymentGatewayEntityInterface, (Jm_getStoreName_0 ⟨(OrderHelper__uget_weblisketSession ⟨this⟩)⟩), l_paymentType⟩)
+            l_paymentGatewayInterface ↩ (Jm_getPaymentGatewayInterface_2__hSO__xString_BasicPaymentType ⟨l_paymentGatewayEntityInterface, (Jm_getStoreName_0 ⟨(OrderHelper__uget_weblisketSession ⟨this⟩)⟩), l_paymentType⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -237,7 +237,7 @@ OrderHelper__m_process_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_result ↩ (Jm_process_2__hSO ⟨(OrderProcessorUtil__s_getInstance_0 ⟨⟩), (Jm_getUserName_0 ⟨(OrderHelper__uget_weblisketSession ⟨this⟩)⟩), l_order⟩)
+          l_result ↩ (Jm_process_2__hSO__xString_Order ⟨(OrderProcessorUtil__s_getInstance_0 ⟨⟩), (Jm_getUserName_0 ⟨(OrderHelper__uget_weblisketSession ⟨this⟩)⟩), l_order⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

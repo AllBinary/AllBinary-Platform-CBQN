@@ -61,7 +61,7 @@ ImageModifierUtil__s_getInstanceOrCreate_0 ← {𝕊 ⟨⟩:
   (ImageModifierUtil__clinit ⟨⟩)
   (ImageModifierUtil__new_0 ⟨⟩)
 }
-ImageModifierUtil__m_setColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor⟩:
+ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor ← {𝕊 ⟨this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor⟩:
   l_unusedOriginalImage ← 0
   l_image ← 0
   l_imageIndex ← 0
@@ -72,7 +72,7 @@ ImageModifierUtil__m_setColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalImage,
   l_basicColor ↩ p_basicColor
   0
 }
-ImageModifierUtil__m_changeColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor⟩:
+ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor ← {𝕊 ⟨this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor⟩:
   l_unusedOriginalImage ← 0
   l_image ← 0
   l_imageIndex ← 0
@@ -83,7 +83,7 @@ ImageModifierUtil__m_changeColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalIma
   l_basicColor ↩ p_basicColor
   0
 }
-ImageModifierUtil__m_setAlpha_4__pOOII ← {𝕊 ⟨this, p_originalImage, p_image, p_imageIndex, p_alpha⟩:
+ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int ← {𝕊 ⟨this, p_originalImage, p_image, p_imageIndex, p_alpha⟩:
   l_originalImage ← 0
   l_image ← 0
   l_imageIndex ← 0
@@ -98,12 +98,12 @@ ImageModifierUtil__m_setAlpha_4__pOOII ← {𝕊 ⟨this, p_originalImage, p_ima
     l_alpha ↩ p_alpha
     l_alphaF ↩ (Jr_f32 ⟨l_alpha⟩)
     l_alphaFloat ↩ (Jr_f32 ⟨(l_alphaF ÷ 255.0)⟩)
-    (Jm_setAlphaF_4__hOOID ⟨this, l_originalImage, l_image, l_imageIndex, l_alphaFloat⟩)
+    (Jm_setAlphaF_4__hOOID__xImage_Image_int_float ⟨this, l_originalImage, l_image, l_imageIndex, l_alphaFloat⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil__m_setAlphaF_4__pOOID ← {𝕊 ⟨this, p_originalImage, p_image, p_imageIndex, p_alpha⟩:
+ImageModifierUtil__m_setAlphaF_4__pOOID__xImage_Image_int_float ← {𝕊 ⟨this, p_originalImage, p_image, p_imageIndex, p_alpha⟩:
   l_originalImage ← 0
   l_image ← 0
   l_imageIndex ← 0
@@ -117,13 +117,13 @@ ImageModifierUtil__m_setAlphaF_4__pOOID ← {𝕊 ⟨this, p_originalImage, p_im
     {𝕤
       (Jr_aset ⟨(ImageModifierUtil__uget_alphaArray ⟨this⟩), l_imageIndex, 0⟩)
       "jR" ! 0 = jexc
-      (Jm_setAlpha2_4__hOOID ⟨this, l_originalImage, l_image, l_imageIndex, l_alpha⟩)
+      (Jm_setAlpha2_4__hOOID__xImage_Image_int_float ⟨this, l_originalImage, l_image, l_imageIndex, l_alpha⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jr_aget ⟨(ImageModifierUtil__uget_alphaArray ⟨this⟩), l_imageIndex⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil__m_setAlpha2_4__pOOID ← {𝕊 ⟨this, p_originalImage, p_image, p_imageIndex, p_alpha⟩:
+ImageModifierUtil__m_setAlpha2_4__pOOID__xImage_Image_int_float ← {𝕊 ⟨this, p_originalImage, p_image, p_imageIndex, p_alpha⟩:
   l_originalImage ← 0
   l_image ← 0
   l_imageIndex ← 0
@@ -149,12 +149,12 @@ ImageModifierUtil__m_setAlpha2_4__pOOID ← {𝕊 ⟨this, p_originalImage, p_im
     "jR" ! 0 = jexc
     (Jm_setAlpha_1__hD ⟨l_canvas, l_alpha⟩)
     "jR" ! 0 = jexc
-    (Jm_drawImage_3__hOII ⟨l_canvas, l_originalPlaynImage, 0, 0⟩)
+    (Jm_drawImage_3__hOII__xImage_int_int ⟨l_canvas, l_originalPlaynImage, 0, 0⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil__m_setAlpha3_2__pOD ← {𝕊 ⟨this, p_image, p_alpha⟩:
+ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float ← {𝕊 ⟨this, p_image, p_alpha⟩:
   l_image ← 0
   l_alpha ← 0
   l_alphaF ← 0
@@ -178,12 +178,12 @@ ImageModifierUtil__m_setAlpha3_2__pOD ← {𝕊 ⟨this, p_image, p_alpha⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil__m_getImageArray_1__pA ← {𝕊 ⟨this, p_originalImageArray⟩:
+ImageModifierUtil__m_getImageArray_1__pA__xImageA ← {𝕊 ⟨this, p_originalImageArray⟩:
   l_originalImageArray ← 0
   l_size ← 0
   l_imageArray ← 0
   l_index ← 0
-  jfirst_N79743 ← 0
+  jfirst_N79848 ← 0
   jrval ← 0
   {𝕤
     l_originalImageArray ↩ p_originalImageArray
@@ -193,11 +193,11 @@ ImageModifierUtil__m_getImageArray_1__pA ← {𝕊 ⟨this, p_originalImageArray
     l_imageArray ↩ (Jr_newArray ⟨l_size⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N79743 ↩ 1
+    jfirst_N79848 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N79743)) @
-    jfirst_N79743 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N79848)) @
+    jfirst_N79848 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -211,8 +211,8 @@ ImageModifierUtil__m_getImageArray_1__pA ← {𝕊 ⟨this, p_originalImageArray
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N79743)) @
-            jfirst_N79743 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79848)) @
+            jfirst_N79848 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -221,7 +221,7 @@ ImageModifierUtil__m_getImageArray_1__pA ← {𝕊 ⟨this, p_originalImageArray
     l_imageArray
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil__m_handleImage_3__pAIO ← {𝕊 ⟨this, p_imageArray, p_index, p_image⟩:
+ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image ← {𝕊 ⟨this, p_imageArray, p_index, p_image⟩:
   l_imageArray ← 0
   l_index ← 0
   l_image ← 0
@@ -241,17 +241,17 @@ ImageModifierUtil__m_handleImage_3__pAIO ← {𝕊 ⟨this, p_imageArray, p_inde
       (((0 ≠ (Jm_isReady_0 ⟨l_image3⟩)) ◶ ⟨{𝕤 ⋄ ((Jladd ⟨(Jm_width_0 ⟨l_image3⟩), (Jm_height_0 ⟨l_image3⟩)⟩) ≤ 0)}, 1⟩ @) ◶ ⟨{𝕤 ⋄ (=´ ⟨(Jm_getName_0 ⟨l_image⟩), (Jgetf_FROM_DATA ⟨(ImageModifierUtil__uget_resourceCallbackStrings ⟨this⟩)⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤
         l_callback ↩ (ImageModifierUtil_1__new_5 ⟨this, l_image, l_imageArray, l_index, l_image3⟩)
         "jR" ! 0 = jexc
-        (Jm_addCallback_1__hO ⟨l_image3, l_callback⟩)
+        (Jm_addCallback_1__hO__xCallback ⟨l_image3, l_callback⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        (Jm_copy_4__hAIOO ⟨this, l_imageArray, l_index, l_image, l_image3⟩)
+        (Jm_copy_4__hAIOO__xImageA_int_Image_Image ⟨this, l_imageArray, l_index, l_image, l_image3⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil__m_copy_4__pAIOO ← {𝕊 ⟨this, p_imageArray, p_index, p_image, p_image3⟩:
+ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_playn_core_Image ← {𝕊 ⟨this, p_imageArray, p_index, p_image, p_image3⟩:
   l_imageArray ← 0
   l_index ← 0
   l_image ← 0
@@ -273,7 +273,7 @@ ImageModifierUtil__m_copy_4__pAIOO ← {𝕊 ⟨this, p_imageArray, p_index, p_i
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_drawImage_4__hOIII ⟨l_graphics, l_image, 0, 0, (Anchor__sget_TOP_LEFT ⟨⟩)⟩)
+          (Jm_drawImage_4__hOIII__xImage_int_int_int ⟨l_graphics, l_image, 0, 0, (Anchor__sget_TOP_LEFT ⟨⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -300,16 +300,16 @@ ImageModifierUtil__m_copy_4__pAIOO ← {𝕊 ⟨this, p_imageArray, p_index, p_i
 ImageModifierUtil__m_reset_0 ← {𝕊 ⟨this⟩:
   l_size ← 0
   l_index ← 0
-  jfirst_N81621 ← 0
+  jfirst_N81726 ← 0
   jrval ← 0
   {𝕤
     l_size ↩ (Jr_alen ⟨(ImageModifierUtil__uget_alphaArray ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N81621 ↩ 1
+    jfirst_N81726 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N81621)) @
-    jfirst_N81621 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N81726)) @
+    jfirst_N81726 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -319,8 +319,8 @@ ImageModifierUtil__m_reset_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N81621)) @
-            jfirst_N81621 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N81726)) @
+            jfirst_N81726 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -355,7 +355,7 @@ ImageModifierUtil_1__new_5 ← {𝕊 ⟨p_jouter, p_c_image, p_c_imageArray, p_c
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil_1__m_onSuccess_1__pO ← {𝕊 ⟨this, p_resource⟩:
+ImageModifierUtil_1__m_onSuccess_1__pO__xAny ← {𝕊 ⟨this, p_resource⟩:
   l_resource ← 0
   l_logUtil ← 0
   jrval ← 0
@@ -365,12 +365,12 @@ ImageModifierUtil_1__m_onSuccess_1__pO ← {𝕊 ⟨this, p_resource⟩:
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨l_logUtil, (Jr_concat ⟨(Jgetf_DONE ⟨(ImageModifierUtil_1__uget_resourceCallbackStrings ⟨this⟩)⟩), (Jm_getName_0 ⟨(ImageModifierUtil_1__uget_c_image ⟨this⟩)⟩)⟩), this, (Jgetf_HANDLE_IMAGE ⟨(ImageModifierUtil_1__uget_resourceCallbackStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (ImageModifierUtil_1__u_copy_4__hAIOO ⟨this, (ImageModifierUtil_1__uget_c_imageArray ⟨this⟩), (ImageModifierUtil_1__uget_c_index ⟨this⟩), (ImageModifierUtil_1__uget_c_image ⟨this⟩), (ImageModifierUtil_1__uget_c_image3 ⟨this⟩)⟩)
+    (ImageModifierUtil_1__u_copy_4__hAIOO__xImageA_int_Image_Image ⟨this, (ImageModifierUtil_1__uget_c_imageArray ⟨this⟩), (ImageModifierUtil_1__uget_c_index ⟨this⟩), (ImageModifierUtil_1__uget_c_image ⟨this⟩), (ImageModifierUtil_1__uget_c_image3 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil_1__m_onFailure_1__pO ← {𝕊 ⟨this, p_e⟩:
+ImageModifierUtil_1__m_onFailure_1__pO__xThrowable ← {𝕊 ⟨this, p_e⟩:
   l_e ← 0
   l_logUtil ← 0
   jrval ← 0

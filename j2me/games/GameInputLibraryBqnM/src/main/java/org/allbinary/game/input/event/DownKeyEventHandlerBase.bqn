@@ -76,15 +76,15 @@ DownKeyEventHandlerBase__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownKeyEventHandlerBase__m_addListener_1__pO ← {𝕊 ⟨this, p_playerGameInput⟩:
+DownKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput ← {𝕊 ⟨this, p_playerGameInput⟩:
   l_playerGameInput ← 0
   jrval ← 0
   {𝕤
     l_playerGameInput ↩ p_playerGameInput
     {𝕤
-      (Jm_add_1__hO ⟨(DownKeyEventHandlerBase__uget_list ⟨this⟩), l_playerGameInput⟩)
+      (Jm_add_1__hO__xPlayerGameInput ⟨(DownKeyEventHandlerBase__uget_list ⟨this⟩), l_playerGameInput⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(DownKeyEventHandlerBase__uget_list ⟨this⟩), l_playerGameInput⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xPlayerGameInput ⟨(DownKeyEventHandlerBase__uget_list ⟨this⟩), l_playerGameInput⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -98,31 +98,31 @@ DownKeyEventHandlerBase__m_removeAllListeners_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_remove_1__hO ⟨(DownKeyEventHandlerBase__uget_list ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_remove_1__hO__xEventListenerInterface ⟨(DownKeyEventHandlerBase__uget_list ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_removeListenerSingleThreaded_1__hO ⟨this, l_eventListenerInterface⟩)
+    (BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownKeyEventHandlerBase__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+DownKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_remove_1__hO ⟨(DownKeyEventHandlerBase__uget_list ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_remove_1__hO__xEventListenerInterface ⟨(DownKeyEventHandlerBase__uget_list ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_removeListener_1__hO ⟨this, l_eventListenerInterface⟩)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownKeyEventHandlerBase__m_fireEventI_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+DownKeyEventHandlerBase__m_fireEventI_1__pO__xInteger ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_index ← 0
   jfirst_N68394 ← 0
@@ -142,7 +142,7 @@ DownKeyEventHandlerBase__m_fireEventI_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_onDownKey_1__hO ⟨l_playerGameInput, l_eventObject⟩)
+                (Jm_onDownKey_1__hO__xInteger ⟨l_playerGameInput, l_eventObject⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -178,7 +178,7 @@ DownKeyEventHandlerBase__m_fireEventI_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_processI_2__hOO ⟨this, l_eventObject, l_eventListenerInterface⟩)
+                (Jm_processI_2__hOO__xInteger_EventListenerInterface ⟨this, l_eventObject, l_eventListenerInterface⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -208,7 +208,7 @@ DownKeyEventHandlerBase__m_fireEventI_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO__xGameKeyEvent ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_size ← 0
   l_index ← 0
@@ -231,7 +231,7 @@ DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO ← {𝕊 ⟨this, p_e
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_onDownKeyEvent_1__hO ⟨l_playerGameInput, l_eventObject⟩)
+                (Jm_onDownKeyEvent_1__hO__xGameKeyEvent ⟨l_playerGameInput, l_eventObject⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -267,7 +267,7 @@ DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO ← {𝕊 ⟨this, p_e
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_processEvent_2__hOO ⟨this, l_eventObject, l_eventListenerInterface⟩)
+                (Jm_processEvent_2__hOO__xGameKeyEvent_EventListenerInterface ⟨this, l_eventObject, l_eventListenerInterface⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -297,7 +297,7 @@ DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO ← {𝕊 ⟨this, p_e
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownKeyEventHandlerBase__m_processI_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+DownKeyEventHandlerBase__m_processI_2__pOO__xInteger_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_downKeyEventListenerInterface ← 0
@@ -306,12 +306,12 @@ DownKeyEventHandlerBase__m_processI_2__pOO ← {𝕊 ⟨this, p_eventObject, p_e
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_downKeyEventListenerInterface ↩ l_eventListenerInterface
-    (Jm_onDownKey_1__hO ⟨l_downKeyEventListenerInterface, l_eventObject⟩)
+    (Jm_onDownKey_1__hO__xInteger ⟨l_downKeyEventListenerInterface, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownKeyEventHandlerBase__m_processEvent_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+DownKeyEventHandlerBase__m_processEvent_2__pOO__xGameKeyEvent_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_downKeyEventListenerInterface ← 0
@@ -320,7 +320,7 @@ DownKeyEventHandlerBase__m_processEvent_2__pOO ← {𝕊 ⟨this, p_eventObject,
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_downKeyEventListenerInterface ↩ l_eventListenerInterface
-    (Jm_onDownKeyEvent_1__hO ⟨l_downKeyEventListenerInterface, l_eventObject⟩)
+    (Jm_onDownKeyEvent_1__hO__xGameKeyEvent ⟨l_downKeyEventListenerInterface, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

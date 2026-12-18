@@ -54,7 +54,7 @@ HighScoresBase__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresBase__m_fetchHighScores_2__pOO ← {𝕊 ⟨this, p_gameInfo, p_highScoresResultsListener⟩:
+HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener ← {𝕊 ⟨this, p_gameInfo, p_highScoresResultsListener⟩:
   l_gameInfo ← 0
   l_highScoresResultsListener ← 0
   jrval ← 0
@@ -66,7 +66,7 @@ HighScoresBase__m_fetchHighScores_2__pOO ← {𝕊 ⟨this, p_gameInfo, p_highSc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresBase__m_fetchHighScoresPreload_3__pOOZ ← {𝕊 ⟨this, p_gameInfo, p_highScoresResultsListener, p_preload⟩:
+HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean ← {𝕊 ⟨this, p_gameInfo, p_highScoresResultsListener, p_preload⟩:
   l_gameInfo ← 0
   l_highScoresResultsListener ← 0
   l_preload ← 0

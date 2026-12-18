@@ -69,13 +69,13 @@ ImageJ2MEScaleUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageJ2MEScaleUtil__m_scaleArray_3__pAII ← {𝕊 ⟨this, p_images, p_width, p_height⟩:
+ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int ← {𝕊 ⟨this, p_images, p_width, p_height⟩:
   l_images ← 0
   l_width ← 0
   l_height ← 0
   l_scaledImages ← 0
   l_index ← 0
-  jfirst_N71999 ← 0
+  jfirst_N72026 ← 0
   jrval ← 0
   {𝕤
     l_images ↩ p_images
@@ -84,8 +84,8 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII ← {𝕊 ⟨this, p_images, p_width, p
     l_scaledImages ↩ (Jr_newArray ⟨(Jr_alen ⟨l_images⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Jr_alen ⟨l_images⟩)
-    jfirst_N71999 ↩ 1
-    jfirst_N71999 ↩ 0
+    jfirst_N72026 ↩ 1
+    jfirst_N72026 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -93,7 +93,7 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII ← {𝕊 ⟨this, p_images, p_width, p
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N71999 ↩ 0
+            jfirst_N72026 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -102,7 +102,7 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII ← {𝕊 ⟨this, p_images, p_width, p
     l_scaledImages
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageJ2MEScaleUtil__m_scale_3__pOII ← {𝕊 ⟨this, p_image, p_width, p_height⟩:
+ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int ← {𝕊 ⟨this, p_image, p_width, p_height⟩:
   l_image ← 0
   l_width ← 0
   l_height ← 0
@@ -132,9 +132,9 @@ ImageJ2MEScaleUtil__m_scale_3__pOII ← {𝕊 ⟨this, p_image, p_width, p_heigh
     l_htmlImage ↩ l_scaledImage
     l_canvasImage ↩ (Jm_getImage_0 ⟨l_htmlImage⟩)
     "jR" ! 0 = jexc
-    l_canvasSurface ↩ (Jm_getCanvasSurface_1__hO ⟨l_htmlImage, l_canvasImage⟩)
+    l_canvasSurface ↩ (Jm_getCanvasSurface_1__hO__xCanvasImage ⟨l_htmlImage, l_canvasImage⟩)
     "jR" ! 0 = jexc
-    (Jm_drawImage_9__hOIIIIIIII ⟨l_canvasSurface, l_originalPlayNImage, 0, 0, (Jm_getWidth_0 ⟨l_scaledImage⟩), (Jm_getHeight_0 ⟨l_scaledImage⟩), 0, 0, (Jm_getWidth_0 ⟨l_image⟩), (Jm_getHeight_0 ⟨l_image⟩)⟩)
+    (Jm_drawImage_9__hOIIIIIIII__xImage_int_int_int_int_int_int_int_int ⟨l_canvasSurface, l_originalPlayNImage, 0, 0, (Jm_getWidth_0 ⟨l_scaledImage⟩), (Jm_getHeight_0 ⟨l_scaledImage⟩), 0, 0, (Jm_getWidth_0 ⟨l_image⟩), (Jm_getHeight_0 ⟨l_image⟩)⟩)
     "jR" ! 0 = jexc
     l_scaledImage
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

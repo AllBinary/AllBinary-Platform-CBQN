@@ -83,7 +83,7 @@ ImageUnifierUtil__m_getDefaultConfiguration_0 ← {𝕊 ⟨this⟩:
     (Jm_getDefaultConfiguration_0 ⟨l_gd⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageUnifierUtil__m_getImage_2__pAO ← {𝕊 ⟨this, p_bufferedImageArray, p_imageUnifierProperties⟩:
+ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties ← {𝕊 ⟨this, p_bufferedImageArray, p_imageUnifierProperties⟩:
   l_bufferedImageArray ← 0
   l_imageUnifierProperties ← 0
   l_newBufferedImage ← 0

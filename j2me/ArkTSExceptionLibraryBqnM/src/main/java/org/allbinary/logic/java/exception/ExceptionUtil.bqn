@@ -71,7 +71,7 @@ ExceptionUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ExceptionUtil__m_getStackTrace_1__pO ← {𝕊 ⟨this, p_e⟩:
+ExceptionUtil__m_getStackTrace_1__pO__xThrowable ← {𝕊 ⟨this, p_e⟩:
   l_e ← 0
   l_e ↩ p_e
   {𝕤

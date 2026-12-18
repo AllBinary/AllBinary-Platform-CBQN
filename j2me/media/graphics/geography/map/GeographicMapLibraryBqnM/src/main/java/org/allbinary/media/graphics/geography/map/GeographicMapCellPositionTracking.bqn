@@ -60,7 +60,7 @@ GeographicMapCellPositionTracking__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO ← {𝕊 ⟨this, p_geographicMap⟩:
+GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap ← {𝕊 ⟨this, p_geographicMap⟩:
   l_geographicMap ← 0
   l_geographicMapCellPosition ← 0
   jrval ← 0
@@ -68,13 +68,13 @@ GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO ← {𝕊 ⟨t
     l_geographicMap ↩ p_geographicMap
     l_geographicMapCellPosition ↩ (GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition ⟨this⟩)
     {𝕤
-      (GeographicMapCellPositionTracking__uset_currentCellType ⟨this, (Jm_getCellTypeAt_1__hO ⟨l_geographicMap, l_geographicMapCellPosition⟩)⟩)
+      (GeographicMapCellPositionTracking__uset_currentCellType ⟨this, (Jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ⟨l_geographicMap, l_geographicMapCellPosition⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(≠´ ⟨l_geographicMapCellPosition, (GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition ⟨this⟩)⟩) @
     (GeographicMapCellPositionTracking__uget_currentCellType ⟨this⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellPositionTracking__m_updateStart_2__pOO ← {𝕊 ⟨this, p_gameCanvasInterface, p_layer⟩:
+GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer ← {𝕊 ⟨this, p_gameCanvasInterface, p_layer⟩:
   l_gameCanvasInterface ← 0
   l_layer ← 0
   l_geographicMapCompositeInterface ← 0

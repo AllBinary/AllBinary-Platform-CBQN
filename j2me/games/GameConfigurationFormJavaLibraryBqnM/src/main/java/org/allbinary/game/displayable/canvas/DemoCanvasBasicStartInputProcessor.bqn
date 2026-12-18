@@ -57,7 +57,7 @@ DemoCanvasBasicStartInputProcessor__m_processInputList_0 ← {𝕊 ⟨this⟩:
   l_size ← 0
   l_gameKeyEvent ← 0
   l_index ← 0
-  jfirst_N76742 ← 0
+  jfirst_N76820 ← 0
   jrval ← 0
   {𝕤
     l_list ↩ (Jm_getGameKeyEventList_0 ⟨this⟩)
@@ -66,11 +66,11 @@ DemoCanvasBasicStartInputProcessor__m_processInputList_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_gameKeyEvent ↩ 0
     l_index ↩ 0
-    jfirst_N76742 ↩ 1
+    jfirst_N76820 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N76742)) @
-    jfirst_N76742 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N76820)) @
+    jfirst_N76820 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -78,14 +78,14 @@ DemoCanvasBasicStartInputProcessor__m_processInputList_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_putF_3__hSOS ⟨(DemoCanvasBasicStartInputProcessor__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_a4f2ceaccb466e7b"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_gameKeyEvent⟩)⟩)⟩), this, (Jgetf_PROCESS_INPUT ⟨(GameInputStrings__s_getInstance_0 ⟨⟩)⟩)⟩)
+          (Jm_putF_3__hSOS ⟨(DemoCanvasBasicStartInputProcessor__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_a4f2ceaccb466e7b"⟩)⟩)⟩), (Jm_toString_1__hO__xGameKeyEvent ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_gameKeyEvent⟩)⟩)⟩), this, (Jgetf_PROCESS_INPUT ⟨(GameInputStrings__s_getInstance_0 ⟨⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N76742)) @
-            jfirst_N76742 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76820)) @
+            jfirst_N76820 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -78,7 +78,7 @@ AdvertisementCampaign__m_setName_1__pS ← {𝕊 ⟨this, p_name⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvertisementCampaign__m_search_1__pO ← {𝕊 ⟨this, p_advertisementSearchInterface⟩:
+AdvertisementCampaign__m_search_1__pO__xAdvertisementSearchInterface ← {𝕊 ⟨this, p_advertisementSearchInterface⟩:
   l_advertisementSearchInterface ← 0
   l_advertisementSearchInterface ↩ p_advertisementSearchInterface
   0

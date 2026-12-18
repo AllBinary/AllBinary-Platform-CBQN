@@ -68,7 +68,7 @@ OrderProcessorUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (OrderProcessorUtil__clinit ⟨⟩)
   (OrderProcessorUtil__sget_instance ⟨⟩)
 }
-OrderProcessorUtil__m_process_2__pSO ← {𝕊 ⟨this, p_userName, p_order⟩:
+OrderProcessorUtil__m_process_2__pSO__xString_Order ← {𝕊 ⟨this, p_userName, p_order⟩:
   l_userName ← 0
   l_order ← 0
   l_orderItems ← 0

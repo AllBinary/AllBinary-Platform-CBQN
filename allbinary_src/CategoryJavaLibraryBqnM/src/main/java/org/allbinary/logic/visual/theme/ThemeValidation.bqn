@@ -157,17 +157,17 @@ ThemeValidation__init_b_2 ← {𝕊 ⟨this, p_storeThemeCategoryInterface, p_no
     "jR" ! 0 = jexc
     l_valueNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(DomData__sget_VALUE ⟨⟩), (Jm_getChildNodes_0 ⟨l_themeNameNode⟩)⟩)
     "jR" ! 0 = jexc
-    (ThemeValidation__uset_themeName ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_valueNode⟩)⟩)
+    (ThemeValidation__uset_themeName ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_valueNode⟩)⟩)
     "jR" ! 0 = jexc
     l_previewImageNameNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(Jgetf_PREVIEW_IMAGE_NAME ⟨(ThemeData__s_getInstance_0 ⟨⟩)⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
     l_previewImageNameValueNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(DomData__sget_VALUE ⟨⟩), (Jm_getChildNodes_0 ⟨l_previewImageNameNode⟩)⟩)
     "jR" ! 0 = jexc
-    (ThemeValidation__uset_themePreviewImageName ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_previewImageNameValueNode⟩)⟩)
+    (ThemeValidation__uset_themePreviewImageName ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_previewImageNameValueNode⟩)⟩)
     "jR" ! 0 = jexc
     (ThemeValidation__uset_webAppAbPath ⟨this, (Jm_getWebAppPath_0 ⟨l_storeThemeCategoryInterface⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_init_1__hO ⟨this, l_storeThemeCategoryInterface⟩)
+    (Jm_init_1__hO__xStoreThemeCategoryInterface ⟨this, l_storeThemeCategoryInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -191,16 +191,16 @@ ThemeValidation__m_init_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_categoryFactoryInterface ↩ (StoreThemeCategoryFactory__new_1 ⟨(Jm_getTransformInfoInterface_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    l_categoryLoaderInterface ↩ (CategoryLoaderFactory__s_getInstance_1__hO ⟨l_categoryFactoryInterface⟩)
+    l_categoryLoaderInterface ↩ (CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface ⟨l_categoryFactoryInterface⟩)
     "jR" ! 0 = jexc
     l_rootStoreThemeCategoryInterface ↩ (Jm_getRootInstance_0 ⟨l_categoryFactoryInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_init_1__hO ⟨this, l_rootStoreThemeCategoryInterface⟩)
+    (Jm_init_1__hO__xStoreThemeCategoryInterface ⟨this, l_rootStoreThemeCategoryInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ThemeValidation__m_init_1__pO ← {𝕊 ⟨this, p_storeThemeCategoryInterface⟩:
+ThemeValidation__m_init_1__pO__xStoreThemeCategoryInterface ← {𝕊 ⟨this, p_storeThemeCategoryInterface⟩:
   l_storeThemeCategoryInterface ← 0
   jrval ← 0
   {𝕤
@@ -238,7 +238,7 @@ ThemeValidation__m_getCssStyleValidation_0 ← {𝕊 ⟨this⟩:
       "jR" ! 0 = jexc
       l_cryptFileReader ↩ (CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(CategoryData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(CategoryData__s_getInstance_0 ⟨⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      l_document ↩ (DomDocumentHelper__s_create_1__hU ⟨(Jm_get_1__hO ⟨l_cryptFileReader, l_cssStyleFileAbPath⟩)⟩)
+      l_document ↩ (DomDocumentHelper__s_create_1__hU ⟨(Jm_get_1__hO__xAbPath ⟨l_cryptFileReader, l_cssStyleFileAbPath⟩)⟩)
       "jR" ! 0 = jexc
       (ThemeValidation__uset_styleValidationInterface ⟨this, (CssStyleValidation__new_1 ⟨l_document⟩)⟩)
       "jR" ! 0 = jexc
@@ -335,7 +335,7 @@ ThemeValidation__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 ThemeValidation__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-ThemeValidation__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+ThemeValidation__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0
@@ -380,7 +380,7 @@ ThemeValidation__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ThemeValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+ThemeValidation__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_domNodeInterface ← 0
@@ -391,7 +391,7 @@ ThemeValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     l_domNodeInterface ↩ (Jm_getCssStyleValidation_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_domNodeInterface, l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_domNodeInterface, l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

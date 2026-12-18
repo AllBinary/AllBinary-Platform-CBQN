@@ -94,7 +94,7 @@ GameCommandCanvas__init_4 ← {𝕊 ⟨this, p_cmdListener, p_name, p_background
     "jR" ! 0 = jexc
     (GameCommandCanvas__uset_backgroundColor ⟨this, (Jm_intValue_0 ⟨(GameCommandCanvas__uget_backgroundBasicColor ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_initCommands_1__hO ⟨this, l_cmdListener⟩)
+    (Jm_initCommands_1__hO__xCommandListener ⟨this, l_cmdListener⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_initMenu_0 ⟨this⟩)
@@ -133,7 +133,7 @@ GameCommandCanvas__new_4 ← {𝕊 ⟨p_cmdListener, p_name, p_backgroundBasicCo
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameCommandCanvas__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   l_rectangle ← 0
@@ -145,7 +145,7 @@ GameCommandCanvas__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_putF_3__hSOS ⟨(GameCommandCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START ⟨(GameCommandCanvas__uget_commonStrings ⟨this⟩)⟩)⟩), (Jgetf_FD_WIDTH ⟨(GameCommandCanvas__uget_canvasStrings ⟨this⟩)⟩)⟩), (MyFontProcessor__s_defaultCharWidth_1__hO ⟨l_font⟩)⟩), (Jgetf_FD_HEIGHT ⟨(GameCommandCanvas__uget_canvasStrings ⟨this⟩)⟩)⟩), (Jm_getHeight_0 ⟨l_font⟩)⟩)⟩), this, (Jgetf_UPDATE_MEASUREMENT ⟨(GameCommandCanvas__uget_canvasStrings ⟨this⟩)⟩)⟩)
+          (Jm_putF_3__hSOS ⟨(GameCommandCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START ⟨(GameCommandCanvas__uget_commonStrings ⟨this⟩)⟩)⟩), (Jgetf_FD_WIDTH ⟨(GameCommandCanvas__uget_canvasStrings ⟨this⟩)⟩)⟩), (MyFontProcessor__s_defaultCharWidth_1__hO__xFont ⟨l_font⟩)⟩), (Jgetf_FD_HEIGHT ⟨(GameCommandCanvas__uget_canvasStrings ⟨this⟩)⟩)⟩), (Jm_getHeight_0 ⟨l_font⟩)⟩)⟩), this, (Jgetf_UPDATE_MEASUREMENT ⟨(GameCommandCanvas__uget_canvasStrings ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -183,7 +183,7 @@ GameCommandCanvas__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameCommandCanvas__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -193,7 +193,7 @@ GameCommandCanvas__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameCommandCanvas__m_onDisplayChangeEvent_1__pO ← {𝕊 ⟨this, p_displayChangeEvent⟩:
+GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ← {𝕊 ⟨this, p_displayChangeEvent⟩:
   l_displayChangeEvent ← 0
   jrval ← 0
   {𝕤
@@ -204,7 +204,7 @@ GameCommandCanvas__m_onDisplayChangeEvent_1__pO ← {𝕊 ⟨this, p_displayChan
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameCommandCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+GameCommandCanvas__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   jrval ← 0
   {𝕤
@@ -213,7 +213,7 @@ GameCommandCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
     "jR" ! 0 = jexc
     (Jm_addCommand_1__hU ⟨this, (Jgetf_CLOSE_AND_SHOW_GAME_CANVAS ⟨(GameCommandsFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCommandListener_1__hO ⟨this, l_cmdListener⟩)
+    (Jm_setCommandListener_1__hO__xCommandListener ⟨this, l_cmdListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -226,7 +226,7 @@ GameCommandCanvas__m_initMenu_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (GameCommandCanvas__uset_menuForm ⟨this, l_form⟩)
     {𝕤
-      (Jm_setMenuInputProcessor_1__hO ⟨this, (ImmediateCommandFormInputProcessor__new_4 ⟨(BasicArrayListD__new_0 ⟨⟩), (- 1), this, l_form⟩)⟩)
+      (Jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor ⟨this, (ImmediateCommandFormInputProcessor__new_4 ⟨(BasicArrayListD__new_0 ⟨⟩), (- 1), this, l_form⟩)⟩)
       "jR" ! 0 = jexc
       (GameCommandCanvas__uset_menuPaintable ⟨this, (FormPaintable__new_1 ⟨l_form⟩)⟩)
       "jR" ! 0 = jexc
@@ -402,11 +402,11 @@ GameCommandCanvas__m_addGameKeyEvent_3__pIIZ ← {𝕊 ⟨this, p_keyCode, p_dev
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_fireEvent_1__hO ⟨(GameCommandCanvas__uget_downGameKeyEventHandler ⟨this⟩), l_gameKeyEvent⟩)
+            (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(GameCommandCanvas__uget_downGameKeyEventHandler ⟨this⟩), l_gameKeyEvent⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_fireEvent_1__hO ⟨(Jm_getInstanceForDevice_1__hI ⟨(GameCommandCanvas__uget_downGameKeyEventHandler ⟨this⟩), l_deviceId⟩), l_gameKeyEvent⟩)
+            (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(Jm_getInstanceForDevice_1__hI ⟨(GameCommandCanvas__uget_downGameKeyEventHandler ⟨this⟩), l_deviceId⟩), l_gameKeyEvent⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -453,11 +453,11 @@ GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ ← {𝕊 ⟨this, p_keyCode, p_
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_fireEvent_1__hO ⟨(GameCommandCanvas__uget_upGameKeyEventHandler ⟨this⟩), l_gameKeyEvent⟩)
+            (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(GameCommandCanvas__uget_upGameKeyEventHandler ⟨this⟩), l_gameKeyEvent⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_fireEvent_1__hO ⟨(Jm_getInstanceForDevice_1__hI ⟨(GameCommandCanvas__uget_upGameKeyEventHandler ⟨this⟩), l_deviceId⟩), l_gameKeyEvent⟩)
+            (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(Jm_getInstanceForDevice_1__hI ⟨(GameCommandCanvas__uget_upGameKeyEventHandler ⟨this⟩), l_deviceId⟩), l_gameKeyEvent⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -478,21 +478,21 @@ GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ ← {𝕊 ⟨this, p_keyCode, p_
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameCommandCanvas__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+GameCommandCanvas__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(GameCommandCanvas__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(GameCommandCanvas__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(GameCommandCanvas__uget_menuPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(GameCommandCanvas__uget_menuPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_repaint_1__hO ⟨(GameCommandCanvas__uget_repaintBehavior ⟨this⟩), this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameCommandCanvas__m_setMenuInputProcessor_1__pO ← {𝕊 ⟨this, p_menuInputProcessor⟩:
+GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor ← {𝕊 ⟨this, p_menuInputProcessor⟩:
   l_menuInputProcessor ← 0
   l_menuInputProcessor ↩ p_menuInputProcessor
   (GameCommandCanvas__uset_menuInputProcessor ⟨this, l_menuInputProcessor⟩)

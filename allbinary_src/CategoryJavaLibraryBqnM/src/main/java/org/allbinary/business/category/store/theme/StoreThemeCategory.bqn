@@ -106,7 +106,7 @@ StoreThemeCategory__init_b_4 ← {𝕊 ⟨this, p_transformInfoInterface, p_node
     (StoreThemeCategory__uset_transformInfoInterface ⟨this, l_transformInfoInterface⟩)
     (StoreThemeCategory__uset_themeVector ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addThemes_1__hO ⟨this, l_node⟩)
+    (Jm_addThemes_1__hO__xNode ⟨this, l_node⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -141,7 +141,7 @@ StoreThemeCategory__init_5 ← {𝕊 ⟨this, p_transformInfoInterface, p_node, 
     (StoreThemeCategory__uset_transformInfoInterface ⟨this, l_transformInfoInterface⟩)
     (StoreThemeCategory__uset_themeVector ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addThemes_1__hO ⟨this, l_node⟩)
+    (Jm_addThemes_1__hO__xNode ⟨this, l_node⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -160,12 +160,12 @@ StoreThemeCategory__new_5 ← {𝕊 ⟨p_transformInfoInterface, p_node, p_rootC
 StoreThemeCategory__m_getTransformInfoInterface_0 ← {𝕊 ⟨this⟩:
   (StoreThemeCategory__uget_transformInfoInterface ⟨this⟩)
 }
-StoreThemeCategory__m_addThemes_1__pO ← {𝕊 ⟨this, p_node⟩:
+StoreThemeCategory__m_addThemes_1__pO__xNode ← {𝕊 ⟨this, p_node⟩:
   l_node ← 0
   l_themesNode ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N71278 ← 0
+  jfirst_N72576 ← 0
   l_themeNode ← 0
   jrval ← 0
   {𝕤
@@ -175,11 +175,11 @@ StoreThemeCategory__m_addThemes_1__pO ← {𝕊 ⟨this, p_node⟩:
     l_nodeList ↩ (Jm_getChildNodes_0 ⟨l_themesNode⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71278 ↩ 1
+    jfirst_N72576 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71278)) @
-    jfirst_N71278 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72576)) @
+    jfirst_N72576 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -188,15 +188,15 @@ StoreThemeCategory__m_addThemes_1__pO ← {𝕊 ⟨this, p_node⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_add_1__hO ⟨(StoreThemeCategory__uget_themeVector ⟨this⟩), (ThemeValidation__new_2 ⟨this, l_themeNode⟩)⟩)
+            (Jm_add_1__hO__xThemeValidation ⟨(StoreThemeCategory__uget_themeVector ⟨this⟩), (ThemeValidation__new_2 ⟨this, l_themeNode⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_themeNode⟩), (Jgetf_NAME ⟨(ThemeData__s_getInstance_0 ⟨⟩)⟩)⟩) = 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71278)) @
-            jfirst_N71278 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72576)) @
+            jfirst_N72576 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -205,12 +205,12 @@ StoreThemeCategory__m_addThemes_1__pO ← {𝕊 ⟨this, p_node⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreThemeCategory__m_addTheme_1__pO ← {𝕊 ⟨this, p_themeValidation⟩:
+StoreThemeCategory__m_addTheme_1__pO__xThemeValidation ← {𝕊 ⟨this, p_themeValidation⟩:
   l_themeValidation ← 0
   jrval ← 0
   {𝕤
     l_themeValidation ↩ p_themeValidation
-    (Jm_add_1__hO ⟨(StoreThemeCategory__uget_themeVector ⟨this⟩), l_themeValidation⟩)
+    (Jm_add_1__hO__xThemeValidation ⟨(StoreThemeCategory__uget_themeVector ⟨this⟩), l_themeValidation⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

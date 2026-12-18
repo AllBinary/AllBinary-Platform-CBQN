@@ -96,7 +96,7 @@ ImageSegmentAnimation__m_getFrame_0 ← {𝕊 ⟨this⟩:
 ImageSegmentAnimation__m_getSize_0 ← {𝕊 ⟨this⟩:
   (Jm_getSize_0 ⟨(ImageSegmentAnimation__uget_circularIndexUtil ⟨this⟩)⟩)
 }
-ImageSegmentAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequenceArray⟩:
+ImageSegmentAnimation__m_setSequence_1__pA__xintA ← {𝕊 ⟨this, p_sequenceArray⟩:
   l_sequenceArray ← 0
   l_sequenceArray ↩ p_sequenceArray
   (ImageSegmentAnimation__uset_sequenceArray ⟨this, l_sequenceArray⟩)
@@ -105,7 +105,7 @@ ImageSegmentAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequenceArray⟩
 ImageSegmentAnimation__m_getSequence_0 ← {𝕊 ⟨this⟩:
   (ImageSegmentAnimation__uget_sequenceArray ⟨this⟩)
 }
-ImageSegmentAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0

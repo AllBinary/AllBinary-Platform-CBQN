@@ -173,14 +173,14 @@ NullGameCanvas__m_unPause_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullGameCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+NullGameCanvas__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   jrval ← 0
   {𝕤
     l_cmdListener ↩ p_cmdListener
     (Jm_removeAllCommands_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setCommandListener_1__hO ⟨this, l_cmdListener⟩)
+    (Jm_setCommandListener_1__hO__xCommandListener ⟨this, l_cmdListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -190,7 +190,7 @@ NullGameCanvas__m_buildGameInit_1__pZ ← {𝕊 ⟨this, p_isProgress⟩:
   l_isProgress ↩ p_isProgress
   0
 }
-NullGameCanvas__m_draw_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+NullGameCanvas__m_draw_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

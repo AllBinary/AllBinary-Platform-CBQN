@@ -70,13 +70,13 @@ MyFontProcessor__s_defaultStringWidth_2__pOI ← {𝕊 ⟨p_font, p_size⟩:
   (MyFontProcessor__clinit ⟨⟩)
   l_font ↩ p_font
   l_size ↩ p_size
-  (Ji ⟨(Jr_imul ⟨(MyFontProcessor__s_defaultCharWidth_1__hO ⟨l_font⟩), l_size⟩)⟩)
+  (Ji ⟨(Jr_imul ⟨(MyFontProcessor__s_defaultCharWidth_1__hO__xFont ⟨l_font⟩), l_size⟩)⟩)
 }
 MyFontProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (MyFontProcessor__clinit ⟨⟩)
   (MyFontProcessor__sget_instance ⟨⟩)
 }
-MyFontProcessor__m_process_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+MyFontProcessor__m_process_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

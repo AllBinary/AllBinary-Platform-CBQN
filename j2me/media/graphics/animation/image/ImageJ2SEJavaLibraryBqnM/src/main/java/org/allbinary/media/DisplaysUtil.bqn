@@ -80,7 +80,7 @@ DisplaysUtil__m_getScreenSizesAsRectangleArray_0 ← {𝕊 ⟨this⟩:
   l_size ← 0
   l_rectangleArray ← 0
   l_index ← 0
-  jfirst_N67116 ← 0
+  jfirst_N67128 ← 0
   jrval ← 0
   {𝕤
     l_graphicsEnvironment ↩ (GraphicsEnvironment__s_getLocalGraphicsEnvironment_0 ⟨⟩)
@@ -94,11 +94,11 @@ DisplaysUtil__m_getScreenSizesAsRectangleArray_0 ← {𝕊 ⟨this⟩:
     l_rectangleArray ↩ (Jr_newArray ⟨l_size⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N67116 ↩ 1
+    jfirst_N67128 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N67116)) @
-    jfirst_N67116 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N67128)) @
+    jfirst_N67128 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -120,8 +120,8 @@ DisplaysUtil__m_getScreenSizesAsRectangleArray_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N67116)) @
-            jfirst_N67116 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N67128)) @
+            jfirst_N67128 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

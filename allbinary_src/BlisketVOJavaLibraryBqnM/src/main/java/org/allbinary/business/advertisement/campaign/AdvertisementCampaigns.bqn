@@ -52,12 +52,12 @@ AdvertisementCampaigns__new_1 ← {𝕊 ⟨p_vector⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvertisementCampaigns__m_add_1__pO ← {𝕊 ⟨this, p_advertisementInterface⟩:
+AdvertisementCampaigns__m_add_1__pO__xAdvertisementInterface ← {𝕊 ⟨this, p_advertisementInterface⟩:
   l_advertisementInterface ← 0
   jrval ← 0
   {𝕤
     l_advertisementInterface ↩ p_advertisementInterface
-    (Jm_add_1__hO ⟨(AdvertisementCampaigns__uget_advertisementsVector ⟨this⟩), l_advertisementInterface⟩)
+    (Jm_add_1__hO__xAdvertisementInterface ⟨(AdvertisementCampaigns__uget_advertisementsVector ⟨this⟩), l_advertisementInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -73,7 +73,7 @@ AdvertisementCampaigns__m_size_0 ← {𝕊 ⟨this⟩:
 AdvertisementCampaigns__m_isEnabled_0 ← {𝕊 ⟨this⟩:
   1
 }
-AdvertisementCampaigns__m_search_1__pO ← {𝕊 ⟨this, p_advertisementSearchInterface⟩:
+AdvertisementCampaigns__m_search_1__pO__xAdvertisementSearchInterface ← {𝕊 ⟨this, p_advertisementSearchInterface⟩:
   l_advertisementSearchInterface ← 0
   l_advertisementSearchInterface ↩ p_advertisementSearchInterface
   0

@@ -72,7 +72,7 @@ MyFormUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (MyFormUtil__clinit ⟨⟩)
   (MyFormUtil__sget_instance ⟨⟩)
 }
-MyFormUtil__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+MyFormUtil__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   l_displayInfo ← 0
@@ -94,7 +94,7 @@ MyFormUtil__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     "jR" ! 0 = jexc
     l_TOTAL_CHAR_WIDTH ↩ (((0 ≠ (Jm_isJOGL_0 ⟨(SWTJOGLProcessor__s_getInstance_0 ⟨⟩)⟩)) ∧ (0 ≠ l_isOpenGL)) ◶ ⟨{𝕤 ⋄ 3}, {𝕤 ⋄ 2}⟩ @)
     "jR" ! 0 = jexc
-    l_width ↩ (MyFontProcessor__s_defaultStringWidth_2__hOI ⟨l_font, l_TOTAL_CHAR_WIDTH⟩)
+    l_width ↩ (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int ⟨l_font, l_TOTAL_CHAR_WIDTH⟩)
     "jR" ! 0 = jexc
     l_pointFactory ↩ (PointFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc

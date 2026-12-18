@@ -37,7 +37,7 @@ InputAutomationModuleService__init_1 ← {𝕊 ⟨this, p_inputAutomationModuleI
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (InputAutomationModuleService__initFields ⟨this⟩)
-    (Jm_setInputAutomationModuleInterfaceArray_1__hA ⟨this, l_inputAutomationModuleInterfaceArray⟩)
+    (Jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA ⟨this, l_inputAutomationModuleInterfaceArray⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -56,7 +56,7 @@ InputAutomationModuleService__new_1 ← {𝕊 ⟨p_inputAutomationModuleInterfac
 InputAutomationModuleService__m_getInputAutomationModuleInterfaceArray_0 ← {𝕊 ⟨this⟩:
   (InputAutomationModuleService__uget_inputAutomationModuleInterfaceArray ⟨this⟩)
 }
-InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA ← {𝕊 ⟨this, p_inputAutomationModuleInterfaceArray⟩:
+InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA ← {𝕊 ⟨this, p_inputAutomationModuleInterfaceArray⟩:
   l_inputAutomationModuleInterfaceArray ← 0
   l_inputAutomationModuleInterfaceArray ↩ p_inputAutomationModuleInterfaceArray
   (InputAutomationModuleService__uset_inputAutomationModuleInterfaceArray ⟨this, l_inputAutomationModuleInterfaceArray⟩)

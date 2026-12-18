@@ -48,7 +48,7 @@ ScreenRelationalUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ScreenRelationalUtil__clinit ⟨⟩)
   (ScreenRelationalUtil__sget_instance ⟨⟩)
 }
-ScreenRelationalUtil__m_getScaleImage_1__pO ← {𝕊 ⟨this, p_image⟩:
+ScreenRelationalUtil__m_getScaleImage_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_image ↩ p_image
   (Jm_getScaleWH_2__hII ⟨this, (Jm_getWidth_0 ⟨l_image⟩), (Jm_getHeight_0 ⟨l_image⟩)⟩)

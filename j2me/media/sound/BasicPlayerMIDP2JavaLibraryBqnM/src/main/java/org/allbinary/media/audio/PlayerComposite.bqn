@@ -66,22 +66,22 @@ PlayerComposite__new_2 ← {𝕊 ⟨p_player, p_repeatTime⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PlayerComposite__m_addPlayerListener_1__pO ← {𝕊 ⟨this, p_playerListener⟩:
+PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener ← {𝕊 ⟨this, p_playerListener⟩:
   l_playerListener ← 0
   jrval ← 0
   {𝕤
     l_playerListener ↩ p_playerListener
-    (Jm_addPlayerListener_1__hO ⟨(PlayerComposite__uget_player ⟨this⟩), l_playerListener⟩)
+    (Jm_addPlayerListener_1__hO__xPlayerListener ⟨(PlayerComposite__uget_player ⟨this⟩), l_playerListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PlayerComposite__m_removePlayerListener_1__pO ← {𝕊 ⟨this, p_playerListener⟩:
+PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener ← {𝕊 ⟨this, p_playerListener⟩:
   l_playerListener ← 0
   jrval ← 0
   {𝕤
     l_playerListener ↩ p_playerListener
-    (Jm_removePlayerListener_1__hO ⟨(PlayerComposite__uget_player ⟨this⟩), l_playerListener⟩)
+    (Jm_removePlayerListener_1__hO__xPlayerListener ⟨(PlayerComposite__uget_player ⟨this⟩), l_playerListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -114,12 +114,12 @@ PlayerComposite__m_getMediaTime_0 ← {𝕊 ⟨this⟩:
 PlayerComposite__m_getTimeBase_0 ← {𝕊 ⟨this⟩:
   (Jm_getTimeBase_0 ⟨(PlayerComposite__uget_player ⟨this⟩)⟩)
 }
-PlayerComposite__m_setTimeBase_1__pO ← {𝕊 ⟨this, p_timeBase⟩:
+PlayerComposite__m_setTimeBase_1__pO__xTimeBase ← {𝕊 ⟨this, p_timeBase⟩:
   l_timeBase ← 0
   jrval ← 0
   {𝕤
     l_timeBase ↩ p_timeBase
-    (Jm_setTimeBase_1__hO ⟨(PlayerComposite__uget_player ⟨this⟩), l_timeBase⟩)
+    (Jm_setTimeBase_1__hO__xTimeBase ⟨(PlayerComposite__uget_player ⟨this⟩), l_timeBase⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

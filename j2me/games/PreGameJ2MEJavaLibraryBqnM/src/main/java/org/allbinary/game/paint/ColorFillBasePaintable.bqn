@@ -42,7 +42,7 @@ ColorFillBasePaintable__init_1 ← {𝕊 ⟨this, p_basicColor⟩:
     (Paintable__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (ColorFillBasePaintable__initFields ⟨this⟩)
-    (Jm_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -58,7 +58,7 @@ ColorFillBasePaintable__new_1 ← {𝕊 ⟨p_basicColor⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ColorFillBasePaintable__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   jrval ← 0
   {𝕤
@@ -81,7 +81,7 @@ ColorFillBasePaintable__m_setColor_1__pI ← {𝕊 ⟨this, p_color⟩:
   (ColorFillBasePaintable__uset_colorP ⟨this, l_color⟩)
   0
 }
-ColorFillBasePaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+ColorFillBasePaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

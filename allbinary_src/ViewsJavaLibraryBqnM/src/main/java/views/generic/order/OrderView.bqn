@@ -77,7 +77,7 @@ OrderView__m_getFormData_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OrderView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+OrderView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_orderHistoryNode ← 0
   l_node ← 0
@@ -85,7 +85,7 @@ OrderView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
   jrval ← 0
   {𝕤
     l_document ↩ p_document
-    l_orderHistoryNode ↩ (Jm_toXmlNode_1__hO ⟨(OrderView__uget_orderHistory ⟨this⟩), l_document⟩)
+    l_orderHistoryNode ↩ (Jm_toXmlNode_1__hO__xDocument ⟨(OrderView__uget_orderHistory ⟨this⟩), l_document⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -93,18 +93,18 @@ OrderView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_orderHistoryNode, (Jm_toXmlNode_1__hO ⟨(OrderView__uget_basketReview ⟨this⟩), l_document⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_orderHistoryNode, (Jm_toXmlNode_1__hO__xDocument ⟨(OrderView__uget_basketReview ⟨this⟩), l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_node, l_orderHistoryNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_node, l_orderHistoryNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           jrval ↩ l_node
           "jR" ! 0
           "jB" ! 0
-            l_orderHistoryNode ↩ (Jm_toXmlNode_1__hO ⟨(OrderView__uget_orderHistory ⟨this⟩), l_document⟩)
+            l_orderHistoryNode ↩ (Jm_toXmlNode_1__hO__xDocument ⟨(OrderView__uget_orderHistory ⟨this⟩), l_document⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -126,7 +126,7 @@ OrderView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
 OrderView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, this⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

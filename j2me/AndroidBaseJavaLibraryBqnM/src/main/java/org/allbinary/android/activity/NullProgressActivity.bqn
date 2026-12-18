@@ -58,7 +58,7 @@ NullProgressActivity__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullProgressActivity__m_runOnUiThread_1__pO ← {𝕊 ⟨this, p_action⟩:
+NullProgressActivity__m_runOnUiThread_1__pO__xRunnable ← {𝕊 ⟨this, p_action⟩:
   l_action ← 0
   l_action ↩ p_action
   0

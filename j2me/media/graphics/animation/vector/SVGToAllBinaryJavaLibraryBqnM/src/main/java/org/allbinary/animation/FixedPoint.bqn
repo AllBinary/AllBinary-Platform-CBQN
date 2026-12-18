@@ -54,12 +54,12 @@ FixedPoint__s_getInstance_0 ← {𝕊 ⟨⟩:
   (FixedPoint__clinit ⟨⟩)
   (FixedPoint__sget_instance ⟨⟩)
 }
-FixedPoint__m_toFixed_1__pD ← {𝕊 ⟨this, p_val⟩:
+FixedPoint__m_toFixed_1__pD__xdouble ← {𝕊 ⟨this, p_val⟩:
   l_val ← 0
   l_val ↩ p_val
   (Jr_d2i ⟨(l_val × 65536.0)⟩)
 }
-FixedPoint__m_toFixed_1__pD ← {𝕊 ⟨this, p_val⟩:
+FixedPoint__m_toFixed_1__pD__xfloat ← {𝕊 ⟨this, p_val⟩:
   l_val ← 0
   l_val ↩ p_val
   (Jr_d2i ⟨(Jr_f32 ⟨(l_val × 65536.0)⟩)⟩)

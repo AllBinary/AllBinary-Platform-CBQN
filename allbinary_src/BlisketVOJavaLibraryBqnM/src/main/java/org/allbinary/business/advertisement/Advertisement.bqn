@@ -107,7 +107,7 @@ Advertisement__m_setFramedLink_1__pS ← {𝕊 ⟨this, p_framedLink⟩:
 Advertisement__m_getListPrice_0 ← {𝕊 ⟨this⟩:
   (Advertisement__uget_listPrice ⟨this⟩)
 }
-Advertisement__m_setListPrice_1__pO ← {𝕊 ⟨this, p_listPrice⟩:
+Advertisement__m_setListPrice_1__pO__xMoney ← {𝕊 ⟨this, p_listPrice⟩:
   l_listPrice ← 0
   l_listPrice ↩ p_listPrice
   (Advertisement__uset_listPrice ⟨this, l_listPrice⟩)
@@ -116,7 +116,7 @@ Advertisement__m_setListPrice_1__pO ← {𝕊 ⟨this, p_listPrice⟩:
 Advertisement__m_getOurPrice_0 ← {𝕊 ⟨this⟩:
   (Advertisement__uget_ourPrice ⟨this⟩)
 }
-Advertisement__m_setOurPrice_1__pO ← {𝕊 ⟨this, p_ourPrice⟩:
+Advertisement__m_setOurPrice_1__pO__xMoney ← {𝕊 ⟨this, p_ourPrice⟩:
   l_ourPrice ← 0
   l_ourPrice ↩ p_ourPrice
   (Advertisement__uset_ourPrice ⟨this, l_ourPrice⟩)
@@ -134,7 +134,7 @@ Advertisement__m_setRank_1__pI ← {𝕊 ⟨this, p_rank⟩:
 Advertisement__m_getImage_0 ← {𝕊 ⟨this⟩:
   (Advertisement__uget_image ⟨this⟩)
 }
-Advertisement__m_setImage_1__pO ← {𝕊 ⟨this, p_image⟩:
+Advertisement__m_setImage_1__pO__xAdvertisementImageInterface ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_image ↩ p_image
   (Advertisement__uset_image ⟨this, l_image⟩)
@@ -143,7 +143,7 @@ Advertisement__m_setImage_1__pO ← {𝕊 ⟨this, p_image⟩:
 Advertisement__m_getProduct_0 ← {𝕊 ⟨this⟩:
   (Advertisement__uget_product ⟨this⟩)
 }
-Advertisement__m_setProduct_1__pO ← {𝕊 ⟨this, p_product⟩:
+Advertisement__m_setProduct_1__pO__xAdvertisementProductInterface ← {𝕊 ⟨this, p_product⟩:
   l_product ← 0
   l_product ↩ p_product
   (Advertisement__uset_product ⟨this, l_product⟩)
@@ -152,7 +152,7 @@ Advertisement__m_setProduct_1__pO ← {𝕊 ⟨this, p_product⟩:
 Advertisement__m_getThumbnail_0 ← {𝕊 ⟨this⟩:
   (Advertisement__uget_thumbnail ⟨this⟩)
 }
-Advertisement__m_setThumbnail_1__pO ← {𝕊 ⟨this, p_thumbnail⟩:
+Advertisement__m_setThumbnail_1__pO__xAdvertisementThumbnailInterface ← {𝕊 ⟨this, p_thumbnail⟩:
   l_thumbnail ← 0
   l_thumbnail ↩ p_thumbnail
   (Advertisement__uset_thumbnail ⟨this, l_thumbnail⟩)

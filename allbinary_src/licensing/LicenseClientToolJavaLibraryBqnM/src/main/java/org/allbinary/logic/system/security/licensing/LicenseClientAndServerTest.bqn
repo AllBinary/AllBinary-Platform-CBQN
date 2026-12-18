@@ -164,7 +164,7 @@ LicenseClientAndServerTest__m_test_0 ← {𝕊 ⟨this⟩:
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
-                      (Jm_write_1__hO ⟨(LicenseInitInfoUtil__s_getInstance_0 ⟨⟩), l_licenseInitInfo⟩)
+                      (Jm_write_1__hO__xLicenseInitInfo ⟨(LicenseInitInfoUtil__s_getInstance_0 ⟨⟩), l_licenseInitInfo⟩)
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @

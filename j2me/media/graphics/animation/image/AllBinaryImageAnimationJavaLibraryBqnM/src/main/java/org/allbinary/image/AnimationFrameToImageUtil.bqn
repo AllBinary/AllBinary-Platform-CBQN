@@ -62,7 +62,7 @@ AnimationFrameToImageUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AnimationFrameToImageUtil__clinit ⟨⟩)
   (AnimationFrameToImageUtil__sget_instance ⟨⟩)
 }
-AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO ← {𝕊 ⟨this, p_width, p_height, p_animationInterface⟩:
+AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation ← {𝕊 ⟨this, p_width, p_height, p_animationInterface⟩:
   l_width ← 0
   l_height ← 0
   l_animationInterface ← 0
@@ -83,14 +83,14 @@ AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO ← {𝕊 ⟨this, p_w
     l_tranlateY ↩ (Jishr ⟨l_height, 2⟩)
     (Jm_translate_2__hII ⟨l_graphics, l_tranlateX, l_tranlateY⟩)
     "jR" ! 0 = jexc
-    (Jm_paintXY_3__hOII ⟨l_animationInterface, l_graphics, 0, 0⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨l_animationInterface, l_graphics, 0, 0⟩)
     "jR" ! 0 = jexc
     (Jm_translate_2__hII ⟨l_graphics, (Ji ⟨(0 - l_tranlateX)⟩), (Ji ⟨(0 - l_tranlateY)⟩)⟩)
     "jR" ! 0 = jexc
     l_image
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO ← {𝕊 ⟨this, p_width, p_height, p_animationInterface⟩:
+AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation ← {𝕊 ⟨this, p_width, p_height, p_animationInterface⟩:
   l_width ← 0
   l_height ← 0
   l_animationInterface ← 0
@@ -105,7 +105,7 @@ AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO ← {𝕊 ⟨this, p_width, p
     "jR" ! 0 = jexc
     l_graphics ↩ (Jm_getGraphics_0 ⟨l_image⟩)
     "jR" ! 0 = jexc
-    (Jm_paintXY_3__hOII ⟨l_animationInterface, l_graphics, 0, 0⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨l_animationInterface, l_graphics, 0, 0⟩)
     "jR" ! 0 = jexc
     l_image
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

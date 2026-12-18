@@ -39,7 +39,7 @@ TerrainEventListener__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TerrainEventListener__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+TerrainEventListener__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -49,14 +49,14 @@ TerrainEventListener__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TerrainEventListener__m_onTerrainEvent_1__pO ← {𝕊 ⟨this, p_terrainEvent⟩:
+TerrainEventListener__m_onTerrainEvent_1__pO__xTerrainEvent ← {𝕊 ⟨this, p_terrainEvent⟩:
   l_terrainEvent ← 0
   jrval ← 0
   {𝕤
     l_terrainEvent ↩ p_terrainEvent
     (Jm_clear_0 ⟨(TerrainEventListener__uget_list ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(TerrainEventListener__uget_list ⟨this⟩), l_terrainEvent⟩)
+    (Jm_add_1__hO__xTerrainEvent ⟨(TerrainEventListener__uget_list ⟨this⟩), l_terrainEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

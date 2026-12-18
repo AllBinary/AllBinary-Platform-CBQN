@@ -50,7 +50,7 @@ SpecialAnalogDownGameInputProcessor__new_1 ← {𝕊 ⟨p_collidableDestroyableD
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue⟩:
+SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue⟩:
   l_allbinaryLayerManager ← 0
   l_gameKeyEvent ← 0
   l_yAnalogValue ← 0

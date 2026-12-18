@@ -66,22 +66,22 @@ PlayerComposite__new_2 ← {𝕊 ⟨p_player, p_repeatTime⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PlayerComposite__m_addPlayerListener_1__pO ← {𝕊 ⟨this, p_playerListener⟩:
+PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener ← {𝕊 ⟨this, p_playerListener⟩:
   l_playerListener ← 0
   jrval ← 0
   {𝕤
     l_playerListener ↩ p_playerListener
-    (Jm_addPlayerListener_1__hO ⟨(PlayerComposite__uget_player ⟨this⟩), l_playerListener⟩)
+    (Jm_addPlayerListener_1__hO__xPlayerListener ⟨(PlayerComposite__uget_player ⟨this⟩), l_playerListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PlayerComposite__m_removePlayerListener_1__pO ← {𝕊 ⟨this, p_playerListener⟩:
+PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener ← {𝕊 ⟨this, p_playerListener⟩:
   l_playerListener ← 0
   jrval ← 0
   {𝕤
     l_playerListener ↩ p_playerListener
-    (Jm_removePlayerListener_1__hO ⟨(PlayerComposite__uget_player ⟨this⟩), l_playerListener⟩)
+    (Jm_removePlayerListener_1__hO__xPlayerListener ⟨(PlayerComposite__uget_player ⟨this⟩), l_playerListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -58,7 +58,7 @@ NullKeyInputViewComposite__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullKeyInputViewComposite__m_setKeyInputView_1__pO ← {𝕊 ⟨this, p_keyInputView⟩:
+NullKeyInputViewComposite__m_setKeyInputView_1__pO__xView ← {𝕊 ⟨this, p_keyInputView⟩:
   l_keyInputView ← 0
   l_keyInputView ↩ p_keyInputView
   0
@@ -79,7 +79,7 @@ NullKeyInputViewComposite__m_getView_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullKeyInputViewComposite__m_runOnUiThread_1__pO ← {𝕊 ⟨this, p_action⟩:
+NullKeyInputViewComposite__m_runOnUiThread_1__pO__xRunnable ← {𝕊 ⟨this, p_action⟩:
   l_action ← 0
   l_action ↩ p_action
   0

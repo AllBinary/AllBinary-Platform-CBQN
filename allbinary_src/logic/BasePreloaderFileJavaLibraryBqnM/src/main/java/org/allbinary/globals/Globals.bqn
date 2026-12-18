@@ -69,7 +69,7 @@ Globals__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Globals__m_init_2__pOS ← {𝕊 ⟨this, p_classLoader, p_pathString⟩:
+Globals__m_init_2__pOS__xClassLoader_String ← {𝕊 ⟨this, p_classLoader, p_pathString⟩:
   l_classLoader ← 0
   l_pathString ← 0
   l_commonStrings ← 0
@@ -86,9 +86,9 @@ Globals__m_init_2__pOS ← {𝕊 ⟨this, p_classLoader, p_pathString⟩:
     "jR" ! 0 = jexc
     (Jm_setWebappPath_1__hS ⟨l_appUrlGlobals, l_pathString⟩)
     "jR" ! 0 = jexc
-    (URLGLOBALS__s_init_1__hO ⟨l_appUrlGlobals⟩)
+    (URLGLOBALS__s_init_1__hO__xAppUrlGlobals ⟨l_appUrlGlobals⟩)
     "jR" ! 0 = jexc
-    (WebappClassLoaderInfo__s_setLoader_1__hO ⟨l_classLoader⟩)
+    (WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader ⟨l_classLoader⟩)
     "jR" ! 0 = jexc
     l_stringBuffer ↩ (StringMaker__new_0 ⟨⟩)
     "jR" ! 0 = jexc

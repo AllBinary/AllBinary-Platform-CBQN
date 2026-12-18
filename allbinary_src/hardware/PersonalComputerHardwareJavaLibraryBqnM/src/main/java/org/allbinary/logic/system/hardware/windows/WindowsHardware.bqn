@@ -223,7 +223,7 @@ WindowsHardware__m_toString_0 ← {𝕊 ⟨this⟩:
   l_hardwareBuffer ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N72061 ← 0
+  jfirst_N72104 ← 0
   l_componentInterface ← 0
   jrval ← 0
   {𝕤
@@ -232,11 +232,11 @@ WindowsHardware__m_toString_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨(WindowsHardware__uget_componentInterfaceVector ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N72061 ↩ 1
+    jfirst_N72104 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72061)) @
-    jfirst_N72061 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72104)) @
+    jfirst_N72104 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -254,8 +254,8 @@ WindowsHardware__m_toString_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72061)) @
-            jfirst_N72061 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72104)) @
+            jfirst_N72104 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -264,12 +264,12 @@ WindowsHardware__m_toString_0 ← {𝕊 ⟨this⟩:
     (Jm_toString_0 ⟨l_hardwareBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WindowsHardware__m_compareTo_1__pO ← {𝕊 ⟨this, p_hardwareInterface⟩:
+WindowsHardware__m_compareTo_1__pO__xHardwareInterface ← {𝕊 ⟨this, p_hardwareInterface⟩:
   l_hardwareInterface ← 0
   l_hardwareInterface ↩ p_hardwareInterface
   1
 }
-WindowsHardware__m_difference_1__pO ← {𝕊 ⟨this, p_hardwareInterface⟩:
+WindowsHardware__m_difference_1__pO__xHardwareInterface ← {𝕊 ⟨this, p_hardwareInterface⟩:
   l_hardwareInterface ← 0
   l_hardwareInterface ↩ p_hardwareInterface
   (Jgetf_NULL_TABLE ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)

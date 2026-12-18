@@ -97,7 +97,7 @@ PathFindingNodeCostInfo__m_addCostFromStart_1__pL ← {𝕊 ⟨this, p_cost⟩:
   (PathFindingNodeCostInfo__uset_costFromStartP ⟨this, (Jladd ⟨(PathFindingNodeCostInfo__uget_costFromStartP ⟨this⟩), l_cost⟩)⟩)
   0
 }
-PathFindingNodeCostInfo__m_compareTo_1__pO ← {𝕊 ⟨this, p_pathFindingNodeCostInfo⟩:
+PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo ← {𝕊 ⟨this, p_pathFindingNodeCostInfo⟩:
   l_pathFindingNodeCostInfo ← 0
   l_pathFindingNodeCostInfo ↩ p_pathFindingNodeCostInfo
   (<´ ⟨(PathFindingNodeCostInfo__uget_totalCostP ⟨this⟩), (Jgetf_totalCostP ⟨l_pathFindingNodeCostInfo⟩)⟩) ◶ ⟨{𝕤

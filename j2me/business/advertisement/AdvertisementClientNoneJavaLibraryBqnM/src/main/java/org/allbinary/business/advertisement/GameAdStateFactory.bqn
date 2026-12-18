@@ -59,7 +59,7 @@ GameAdStateFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
 GameAdStateFactory__m_getCurrentInstance_0 ← {𝕊 ⟨this⟩:
   (GameAdStateFactory__uget_gameAdState ⟨this⟩)
 }
-GameAdStateFactory__m_getInstanceForApp_1__pO ← {𝕊 ⟨this, p_softwareInformation⟩:
+GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation ← {𝕊 ⟨this, p_softwareInformation⟩:
   l_softwareInformation ← 0
   jrval ← 0
   {𝕤

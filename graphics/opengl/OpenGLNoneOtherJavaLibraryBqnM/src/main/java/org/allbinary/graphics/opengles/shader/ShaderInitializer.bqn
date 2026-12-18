@@ -68,7 +68,7 @@ ShaderInitializer__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ShaderInitializer__clinit ⟨⟩)
   (ShaderInitializer__sget_instance ⟨⟩)
 }
-ShaderInitializer__m_init_3__pOAA ← {𝕊 ⟨this, p_gl, p_shader, p_attributeArray⟩:
+ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA ← {𝕊 ⟨this, p_gl, p_shader, p_attributeArray⟩:
   l_gl ← 0
   l_shader ← 0
   l_attributeArray ← 0

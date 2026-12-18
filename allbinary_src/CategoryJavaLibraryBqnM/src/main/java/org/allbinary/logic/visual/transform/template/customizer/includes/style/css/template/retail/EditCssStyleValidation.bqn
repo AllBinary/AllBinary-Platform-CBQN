@@ -101,18 +101,18 @@ EditCssStyleValidation__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 EditCssStyleValidation__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-EditCssStyleValidation__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+EditCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0
 }
-EditCssStyleValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+EditCssStyleValidation__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_styleNode ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N68596 ← 0
+  jfirst_N69724 ← 0
   l_styleDomNodeInterface ← 0
   jrval ← 0
   {𝕤
@@ -121,18 +121,18 @@ EditCssStyleValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     l_styleNode ↩ (Jm_createElement_1__hS ⟨l_document, (Jgetf_NAME ⟨(StyleData__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_node, l_styleNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_node, l_styleNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_styleNode, (Jm_toXmlNode_1__hO ⟨(ColorsView__new_0 ⟨⟩), l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_styleNode, (Jm_toXmlNode_1__hO__xDocument ⟨(ColorsView__new_0 ⟨⟩), l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨(EditCssStyleValidation__uget_cssStyleElementVector ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
-    jfirst_N68596 ↩ 1
+    jfirst_N69724 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N68596)) @
-    jfirst_N68596 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69724)) @
+    jfirst_N69724 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -140,14 +140,14 @@ EditCssStyleValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_styleNode, (Jm_toXmlNode_1__hO ⟨l_styleDomNodeInterface, l_document⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_styleNode, (Jm_toXmlNode_1__hO__xDocument ⟨l_styleDomNodeInterface, l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N68596)) @
-            jfirst_N68596 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69724)) @
+            jfirst_N69724 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

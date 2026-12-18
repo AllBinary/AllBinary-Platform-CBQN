@@ -93,7 +93,7 @@ JavaHelpUtil__m_getHelpSet_1__pS ← {𝕊 ⟨this, p_filePath⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          jrval ↩ (Jm_getHelpSet_1__hO ⟨this, l_helpSetURL⟩)
+          jrval ↩ (Jm_getHelpSet_1__hO__xURL ⟨this, l_helpSetURL⟩)
           "jR" ! 0
           "jB" ! 0
             l_helpSetURI ↩ (Jm_toURI_0 ⟨(File__new_1 ⟨l_filePath⟩)⟩)
@@ -113,7 +113,7 @@ JavaHelpUtil__m_getHelpSet_1__pS ← {𝕊 ⟨this, p_filePath⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JavaHelpUtil__m_getHelpSet_1__pO ← {𝕊 ⟨this, p_url⟩:
+JavaHelpUtil__m_getHelpSet_1__pO__xURL ← {𝕊 ⟨this, p_url⟩:
   l_url ← 0
   l_e ← 0
   jrval ← 0
@@ -141,7 +141,7 @@ JavaHelpUtil__m_getHelpSet_1__pO ← {𝕊 ⟨this, p_url⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JavaHelpUtil__m_show_1__pO ← {𝕊 ⟨this, p_helpSet⟩:
+JavaHelpUtil__m_show_1__pO__xHelpSet ← {𝕊 ⟨this, p_helpSet⟩:
   l_helpSet ← 0
   l_helpBroker ← 0
   l_e ← 0

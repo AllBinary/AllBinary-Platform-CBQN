@@ -68,7 +68,7 @@ CreateUserFactory__s_getInstance_1__pO ← {𝕊 ⟨p_hashMap⟩:
       }, {𝕤
         l_role ↩ (UserRoleB__s_getRole_1__hS ⟨l_roleString⟩)
         "jR" ! 0 = jexc
-        jrval ↩ (Jm_getInstance_1__hO ⟨(Jm_getUserFactory_0 ⟨l_role⟩), l_hashMap⟩)
+        jrval ↩ (Jm_getInstance_1__hO__xHashMap ⟨(Jm_getUserFactory_0 ⟨l_role⟩), l_hashMap⟩)
         "jR" ! 0
       }⟩ @
     }⟩ @

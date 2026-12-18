@@ -79,7 +79,7 @@ ImageAnimation__m_getFrame_0 ← {𝕊 ⟨this⟩:
 ImageAnimation__m_getSize_0 ← {𝕊 ⟨this⟩:
   1
 }
-ImageAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequence⟩:
+ImageAnimation__m_setSequence_1__pA__xintA ← {𝕊 ⟨this, p_sequence⟩:
   l_sequence ← 0
   l_sequence ↩ p_sequence
   0
@@ -87,7 +87,7 @@ ImageAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequence⟩:
 ImageAnimation__m_getSequence_0 ← {𝕊 ⟨this⟩:
   (PrimitiveIntUtil__s_getArrayInstance_0 ⟨⟩)
 }
-ImageAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+ImageAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0

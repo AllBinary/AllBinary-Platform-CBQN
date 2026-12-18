@@ -63,12 +63,12 @@ Directory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Directory__m_create_1__pO ← {𝕊 ⟨this, p_directoryAbPath⟩:
+Directory__m_create_1__pO__xAbPath ← {𝕊 ⟨this, p_directoryAbPath⟩:
   l_directoryAbPath ← 0
   l_directoryAbPath ↩ p_directoryAbPath
   (Jm_create_1__hS ⟨this, (Jm_toFileSystemString_0 ⟨l_directoryAbPath⟩)⟩)
 }
-Directory__m_remove_1__pO ← {𝕊 ⟨this, p_existingDirectoryAbPath⟩:
+Directory__m_remove_1__pO__xAbPath ← {𝕊 ⟨this, p_existingDirectoryAbPath⟩:
   l_existingDirectoryAbPath ← 0
   jrval ← 0
   {𝕤
@@ -144,14 +144,14 @@ Directory__m_remove_1__pS ← {𝕊 ⟨this, p_existingDirectory⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Directory__m_search_2__pOO ← {𝕊 ⟨this, p_fileFilter, p_file⟩:
+Directory__m_search_2__pOO__xFileFilter_AbFile ← {𝕊 ⟨this, p_fileFilter, p_file⟩:
   l_fileFilter ← 0
   l_file ← 0
   l_fileFilter ↩ p_fileFilter
   l_file ↩ p_file
-  (Jm_search_3__hOOZ ⟨this, l_fileFilter, l_file, 0⟩)
+  (Jm_search_3__hOOZ__xFileFilter_AbFile_boolean ⟨this, l_fileFilter, l_file, 0⟩)
 }
-Directory__m_search_3__pOOZ ← {𝕊 ⟨this, p_fileFilter, p_file, p_isRecursiveSearch⟩:
+Directory__m_search_3__pOOZ__xFileFilter_AbFile_boolean ← {𝕊 ⟨this, p_fileFilter, p_file, p_isRecursiveSearch⟩:
   l_fileFilter ← 0
   l_file ← 0
   l_isRecursiveSearch ← 0
@@ -161,7 +161,7 @@ Directory__m_search_3__pOOZ ← {𝕊 ⟨this, p_fileFilter, p_file, p_isRecursi
   l_files ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N69872 ← 0
+  jfirst_N69992 ← 0
   jrval ← 0
   {𝕤
     l_fileFilter ↩ p_fileFilter
@@ -171,13 +171,13 @@ Directory__m_search_3__pOOZ ← {𝕊 ⟨this, p_fileFilter, p_file, p_isRecursi
     "jR" ! 0 = jexc
     l_recursiveFileList ↩ 0
     {𝕤
-      l_fileArray ↩ (Jm_listFilesFileFilter_1__hO ⟨l_file, l_fileFilter⟩)
+      l_fileArray ↩ (Jm_listFilesFileFilter_1__hO__xFileFilter ⟨l_file, l_fileFilter⟩)
       "jR" ! 0 = jexc
       {𝕤
         jrval ↩ l_fileList
         "jR" ! 0
       }⍟(l_fileArray = 0) @
-      l_files ↩ (FileWrapperUtil__s_wrapFiles_1__hA ⟨l_fileArray⟩)
+      l_files ↩ (FileWrapperUtil__s_wrapFiles_1__hA__xAnyA ⟨l_fileArray⟩)
       "jR" ! 0 = jexc
       {𝕤
         jrval ↩ l_fileList
@@ -185,11 +185,11 @@ Directory__m_search_3__pOOZ ← {𝕊 ⟨this, p_fileFilter, p_file, p_isRecursi
       }⍟(l_files = 0) @
       l_size ↩ (Jr_alen ⟨l_files⟩)
       l_index ↩ 0
-      jfirst_N69872 ↩ 1
+      jfirst_N69992 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N69872)) @
-      jfirst_N69872 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N69992)) @
+      jfirst_N69992 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -202,15 +202,15 @@ Directory__m_search_3__pOOZ ← {𝕊 ⟨this, p_fileFilter, p_file, p_isRecursi
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_addAllList_1__hO ⟨l_fileList, l_recursiveFileList⟩)
+              (Jm_addAllList_1__hO__xBasicArrayList ⟨l_fileList, l_recursiveFileList⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(0 ≠ l_isRecursiveSearch) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N69872)) @
-              jfirst_N69872 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N69992)) @
+              jfirst_N69992 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -220,12 +220,12 @@ Directory__m_search_3__pOOZ ← {𝕊 ⟨this, p_fileFilter, p_file, p_isRecursi
     l_fileList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Directory__m_search_1__pO ← {𝕊 ⟨this, p_file⟩:
+Directory__m_search_1__pO__xAbFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   l_file ↩ p_file
-  (Jm_search_2__hOZ ⟨this, l_file, 0⟩)
+  (Jm_search_2__hOZ__xAbFile_boolean ⟨this, l_file, 0⟩)
 }
-Directory__m_search_2__pOZ ← {𝕊 ⟨this, p_file, p_isRecursiveSearch⟩:
+Directory__m_search_2__pOZ__xAbFile_boolean ← {𝕊 ⟨this, p_file, p_isRecursiveSearch⟩:
   l_file ← 0
   l_isRecursiveSearch ← 0
   l_fileList ← 0
@@ -233,7 +233,7 @@ Directory__m_search_2__pOZ ← {𝕊 ⟨this, p_file, p_isRecursiveSearch⟩:
   l_fileArray ← 0
   l_files ← 0
   l_index ← 0
-  jfirst_N70609 ← 0
+  jfirst_N70729 ← 0
   jrval ← 0
   {𝕤
     l_file ↩ p_file
@@ -248,18 +248,18 @@ Directory__m_search_2__pOZ ← {𝕊 ⟨this, p_file, p_isRecursiveSearch⟩:
         jrval ↩ l_fileList
         "jR" ! 0
       }⍟(l_fileArray = 0) @
-      l_files ↩ (FileWrapperUtil__s_wrapFiles_1__hA ⟨l_fileArray⟩)
+      l_files ↩ (FileWrapperUtil__s_wrapFiles_1__hA__xAnyA ⟨l_fileArray⟩)
       "jR" ! 0 = jexc
       {𝕤
         jrval ↩ l_fileList
         "jR" ! 0
       }⍟(l_files = 0) @
       l_index ↩ 0
-      jfirst_N70609 ↩ 1
+      jfirst_N70729 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N70609)) @
-      jfirst_N70609 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N70729)) @
+      jfirst_N70729 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_files⟩)⟩))) ◶ ⟨0, {𝕤
@@ -272,15 +272,15 @@ Directory__m_search_2__pOZ ← {𝕊 ⟨this, p_file, p_isRecursiveSearch⟩:
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_addAllList_1__hO ⟨l_fileList, l_recursiveFileList⟩)
+              (Jm_addAllList_1__hO__xBasicArrayList ⟨l_fileList, l_recursiveFileList⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(0 ≠ l_isRecursiveSearch) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N70609)) @
-              jfirst_N70609 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N70729)) @
+              jfirst_N70729 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -290,14 +290,14 @@ Directory__m_search_2__pOZ ← {𝕊 ⟨this, p_file, p_isRecursiveSearch⟩:
     l_fileList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Directory__m_search_2__pSO ← {𝕊 ⟨this, p_searchValue, p_file⟩:
+Directory__m_search_2__pSO__xString_AbFile ← {𝕊 ⟨this, p_searchValue, p_file⟩:
   l_searchValue ← 0
   l_file ← 0
   l_searchValue ↩ p_searchValue
   l_file ↩ p_file
-  (Jm_search_3__hSOZ ⟨this, l_searchValue, l_file, 0⟩)
+  (Jm_search_3__hSOZ__xString_AbFile_boolean ⟨this, l_searchValue, l_file, 0⟩)
 }
-Directory__m_search_3__pSOZ ← {𝕊 ⟨this, p_searchValue, p_file, p_isRecursiveSearch⟩:
+Directory__m_search_3__pSOZ__xString_AbFile_boolean ← {𝕊 ⟨this, p_searchValue, p_file, p_isRecursiveSearch⟩:
   l_searchValue ← 0
   l_file ← 0
   l_isRecursiveSearch ← 0
@@ -306,7 +306,7 @@ Directory__m_search_3__pSOZ ← {𝕊 ⟨this, p_searchValue, p_file, p_isRecurs
   l_fileArray ← 0
   l_files ← 0
   l_index ← 0
-  jfirst_N71354 ← 0
+  jfirst_N71474 ← 0
   jrval ← 0
   {𝕤
     l_searchValue ↩ p_searchValue
@@ -322,18 +322,18 @@ Directory__m_search_3__pSOZ ← {𝕊 ⟨this, p_searchValue, p_file, p_isRecurs
         jrval ↩ l_fileList
         "jR" ! 0
       }⍟(l_fileArray = 0) @
-      l_files ↩ (FileWrapperUtil__s_wrapFiles_1__hA ⟨l_fileArray⟩)
+      l_files ↩ (FileWrapperUtil__s_wrapFiles_1__hA__xAnyA ⟨l_fileArray⟩)
       "jR" ! 0 = jexc
       {𝕤
         jrval ↩ l_fileList
         "jR" ! 0
       }⍟(l_files = 0) @
       l_index ↩ 0
-      jfirst_N71354 ↩ 1
+      jfirst_N71474 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N71354)) @
-      jfirst_N71354 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N71474)) @
+      jfirst_N71474 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_files⟩)⟩))) ◶ ⟨0, {𝕤
@@ -348,15 +348,15 @@ Directory__m_search_3__pSOZ ← {𝕊 ⟨this, p_searchValue, p_file, p_isRecurs
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_addAllList_1__hO ⟨l_fileList, l_recursiveFileList⟩)
+              (Jm_addAllList_1__hO__xBasicArrayList ⟨l_fileList, l_recursiveFileList⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(0 ≠ l_isRecursiveSearch) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N71354)) @
-              jfirst_N71354 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N71474)) @
+              jfirst_N71474 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -366,14 +366,14 @@ Directory__m_search_3__pSOZ ← {𝕊 ⟨this, p_searchValue, p_file, p_isRecurs
     l_fileList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Directory__m_search_2__pIO ← {𝕊 ⟨this, p_level, p_file⟩:
+Directory__m_search_2__pIO__xint_AbFile ← {𝕊 ⟨this, p_level, p_file⟩:
   l_level ← 0
   l_file ← 0
   l_level ↩ p_level
   l_file ↩ p_file
-  (Jm_search_3__hIOZ ⟨this, l_level, l_file, 0⟩)
+  (Jm_search_3__hIOZ__xint_AbFile_boolean ⟨this, l_level, l_file, 0⟩)
 }
-Directory__m_search_3__pIOZ ← {𝕊 ⟨this, p_level, p_file, p_isRecursiveSearch⟩:
+Directory__m_search_3__pIOZ__xint_AbFile_boolean ← {𝕊 ⟨this, p_level, p_file, p_isRecursiveSearch⟩:
   l_level ← 0
   l_file ← 0
   l_isRecursiveSearch ← 0
@@ -382,7 +382,7 @@ Directory__m_search_3__pIOZ ← {𝕊 ⟨this, p_level, p_file, p_isRecursiveSea
   l_fileArray ← 0
   l_files ← 0
   l_index ← 0
-  jfirst_N72194 ← 0
+  jfirst_N72314 ← 0
   jrval ← 0
   {𝕤
     l_level ↩ p_level
@@ -398,18 +398,18 @@ Directory__m_search_3__pIOZ ← {𝕊 ⟨this, p_level, p_file, p_isRecursiveSea
         jrval ↩ l_fileList
         "jR" ! 0
       }⍟(l_fileArray = 0) @
-      l_files ↩ (FileWrapperUtil__s_wrapFiles_1__hA ⟨l_fileArray⟩)
+      l_files ↩ (FileWrapperUtil__s_wrapFiles_1__hA__xAnyA ⟨l_fileArray⟩)
       "jR" ! 0 = jexc
       {𝕤
         jrval ↩ l_fileList
         "jR" ! 0
       }⍟(l_files = 0) @
       l_index ↩ 0
-      jfirst_N72194 ↩ 1
+      jfirst_N72314 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N72194)) @
-      jfirst_N72194 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N72314)) @
+      jfirst_N72314 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_files⟩)⟩))) ◶ ⟨0, {𝕤
@@ -425,14 +425,14 @@ Directory__m_search_3__pIOZ ← {𝕊 ⟨this, p_level, p_file, p_isRecursiveSea
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_addAllList_1__hO ⟨l_fileList, l_recursiveFileList⟩)
+            (Jm_addAllList_1__hO__xBasicArrayList ⟨l_fileList, l_recursiveFileList⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N72194)) @
-              jfirst_N72194 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N72314)) @
+              jfirst_N72314 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1

@@ -56,12 +56,12 @@ UsersView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UsersView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+UsersView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_usersNode ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N73523 ← 0
+  jfirst_N73468 ← 0
   l_userInterface ← 0
   l_node ← 0
   l_e ← 0
@@ -77,11 +77,11 @@ UsersView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N73523 ↩ 1
+          jfirst_N73468 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N73523)) @
-          jfirst_N73523 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N73468)) @
+          jfirst_N73468 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -95,19 +95,19 @@ UsersView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }, {𝕤
-                  l_node ↩ (Jm_toXmlNode_1__hO ⟨(UserDomNode__new_1 ⟨l_userInterface⟩), l_document⟩)
+                  l_node ↩ (Jm_toXmlNode_1__hO__xDocument ⟨(UserDomNode__new_1 ⟨l_userInterface⟩), l_document⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_appendChild_1__hO ⟨l_usersNode, l_node⟩)
+                  (Jm_appendChild_1__hO__xNode ⟨l_usersNode, l_node⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⟩ @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N73523)) @
-                  jfirst_N73523 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N73468)) @
+                  jfirst_N73468 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -140,7 +140,7 @@ UsersView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
 UsersView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, this⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

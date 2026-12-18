@@ -63,7 +63,7 @@ BasicColorSetUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicColorSetUtil__m_setBasicColorP_2__pOO ← {𝕊 ⟨this, p_graphics, p_basicColor⟩:
+BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor ← {𝕊 ⟨this, p_graphics, p_basicColor⟩:
   l_graphics ← 0
   l_basicColor ← 0
   jrval ← 0
@@ -75,7 +75,7 @@ BasicColorSetUtil__m_setBasicColorP_2__pOO ← {𝕊 ⟨this, p_graphics, p_basi
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicColorSetUtil__m_setBasicColorP3_3__pOOI ← {𝕊 ⟨this, p_graphics, p_basicColor, p_value⟩:
+BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int ← {𝕊 ⟨this, p_graphics, p_basicColor, p_value⟩:
   l_graphics ← 0
   l_basicColor ← 0
   l_value ← 0

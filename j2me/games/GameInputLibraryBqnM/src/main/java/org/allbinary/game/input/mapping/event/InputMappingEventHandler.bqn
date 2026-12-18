@@ -63,7 +63,7 @@ InputMappingEventHandler__s_getInstance_0 ← {𝕊 ⟨⟩:
   (InputMappingEventHandler__clinit ⟨⟩)
   (InputMappingEventHandler__sget_gameKeyEventHandler ⟨⟩)
 }
-InputMappingEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+InputMappingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_inputMappingEventListenerInterface ← 0
@@ -72,7 +72,7 @@ InputMappingEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_e
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_inputMappingEventListenerInterface ↩ l_eventListenerInterface
-    (Jm_onInputMappingEvent_1__hO ⟨l_inputMappingEventListenerInterface, l_eventObject⟩)
+    (Jm_onInputMappingEvent_1__hO__xInputMappingEvent ⟨l_inputMappingEventListenerInterface, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

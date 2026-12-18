@@ -71,7 +71,7 @@ HardwareFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HardwareFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_os⟩:
+HardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem ← {𝕊 ⟨this, p_os⟩:
   l_os ← 0
   l_operatingSystems ← 0
   l_e ← 0

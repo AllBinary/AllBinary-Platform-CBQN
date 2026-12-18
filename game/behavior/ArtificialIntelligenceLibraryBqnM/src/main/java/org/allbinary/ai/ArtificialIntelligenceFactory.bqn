@@ -47,7 +47,7 @@ ArtificialIntelligenceFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArtificialIntelligenceFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   jrval ← 0
   {𝕤

@@ -40,7 +40,7 @@ AnimationDamageFloaters__init_4 ← {𝕊 ⟨this, p_layerInterface, p_animation
   l_dx ← 0
   l_dy ← 0
   l_index ← 0
-  jfirst_N71420 ← 0
+  jfirst_N71435 ← 0
   jrval ← 0
   {𝕤
     l_layerInterface ↩ p_layerInterface
@@ -52,11 +52,11 @@ AnimationDamageFloaters__init_4 ← {𝕊 ⟨this, p_layerInterface, p_animation
     (AnimationDamageFloaters__initFields ⟨this⟩)
     (AnimationDamageFloaters__uset_animationInterfaceArray ⟨this, l_animationInterfaceArray⟩)
     l_index ↩ (Ji ⟨((Jr_alen ⟨(AnimationDamageFloaters__uget_animationInterfaceArray ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N71420 ↩ 1
+    jfirst_N71435 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71420)) @
-    jfirst_N71420 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71435)) @
+    jfirst_N71435 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -66,8 +66,8 @@ AnimationDamageFloaters__init_4 ← {𝕊 ⟨this, p_layerInterface, p_animation
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71420)) @
-            jfirst_N71420 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71435)) @
+            jfirst_N71435 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -107,13 +107,13 @@ AnimationDamageFloaters__m_add_1__pI ← {𝕊 ⟨this, p_damage⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnimationDamageFloaters__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AnimationDamageFloaters__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_viewPosition ← 0
   l_x ← 0
   l_y ← 0
   l_index ← 0
-  jfirst_N72148 ← 0
+  jfirst_N72163 ← 0
   l_animationInterface ← 0
   l_delta ← 0
   l_e ← 0
@@ -135,11 +135,11 @@ AnimationDamageFloaters__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N72148 ↩ 1
+          jfirst_N72163 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N72148)) @
-          jfirst_N72148 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N72163)) @
+          jfirst_N72163 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨(AnimationDamageFloaters__uget_animationInterfaceArray ⟨this⟩)⟩)⟩))) ◶ ⟨0, {𝕤
@@ -152,7 +152,7 @@ AnimationDamageFloaters__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_paintXY_3__hOII ⟨l_animationInterface, l_graphics, (Ji ⟨(+´ ⟨l_x, (AnimationDamageFloaters__uget_dx ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨(Ji ⟨(l_y - l_delta)⟩), (AnimationDamageFloaters__uget_dy ⟨this⟩)⟩)⟩)⟩)
+                  (Jm_paintXY_3__hOII__xGraphics_int_int ⟨l_animationInterface, l_graphics, (Ji ⟨(+´ ⟨l_x, (AnimationDamageFloaters__uget_dx ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨(Ji ⟨(l_y - l_delta)⟩), (AnimationDamageFloaters__uget_dy ⟨this⟩)⟩)⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -163,8 +163,8 @@ AnimationDamageFloaters__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
                 }⍟(<´ ⟨(Jm_getFrame_0 ⟨l_animationInterface⟩), (Ji ⟨((Jm_getAnimationSize_0 ⟨l_animationInterface⟩) - 1)⟩)⟩) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N72148)) @
-                  jfirst_N72148 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N72163)) @
+                  jfirst_N72163 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1

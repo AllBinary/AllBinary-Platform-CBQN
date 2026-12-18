@@ -106,7 +106,7 @@ LicenseInitInfo__m_addServer_1__pS ← {𝕊 ⟨this, p_value⟩:
 LicenseInitInfo__m_getServerList_0 ← {𝕊 ⟨this⟩:
   (LicenseInitInfo__uget_serverVector ⟨this⟩)
 }
-LicenseInitInfo__m_setServerList_1__pO ← {𝕊 ⟨this, p_servers⟩:
+LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_servers⟩:
   l_servers ← 0
   l_servers ↩ p_servers
   {𝕤

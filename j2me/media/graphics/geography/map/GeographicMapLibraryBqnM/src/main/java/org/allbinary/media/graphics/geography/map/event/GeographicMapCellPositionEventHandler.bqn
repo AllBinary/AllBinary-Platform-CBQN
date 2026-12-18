@@ -69,15 +69,15 @@ GeographicMapCellPositionEventHandler__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellPositionEventHandler__m_addListener_1__pO ← {𝕊 ⟨this, p_miniMapLayer⟩:
+GeographicMapCellPositionEventHandler__m_addListener_1__pO__xMiniMapLayer ← {𝕊 ⟨this, p_miniMapLayer⟩:
   l_miniMapLayer ← 0
   jrval ← 0
   {𝕤
     l_miniMapLayer ↩ p_miniMapLayer
     {𝕤
-      (Jm_add_1__hO ⟨(GeographicMapCellPositionEventHandler__uget_list ⟨this⟩), l_miniMapLayer⟩)
+      (Jm_add_1__hO__xMiniMapLayer ⟨(GeographicMapCellPositionEventHandler__uget_list ⟨this⟩), l_miniMapLayer⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(GeographicMapCellPositionEventHandler__uget_list ⟨this⟩), l_miniMapLayer⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xMiniMapLayer ⟨(GeographicMapCellPositionEventHandler__uget_list ⟨this⟩), l_miniMapLayer⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -91,30 +91,30 @@ GeographicMapCellPositionEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨this�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellPositionEventHandler__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+GeographicMapCellPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_remove_1__hO ⟨(GeographicMapCellPositionEventHandler__uget_list ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_remove_1__hO__xEventListenerInterface ⟨(GeographicMapCellPositionEventHandler__uget_list ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_removeListener_1__hO ⟨this, l_eventListenerInterface⟩)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellPositionEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_index ← 0
-  jfirst_N70512 ← 0
+  jfirst_N70527 ← 0
   l_miniMapLayer ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_eventObject ↩ p_eventObject
     l_index ↩ (Jm_size_0 ⟨(GeographicMapCellPositionEventHandler__uget_list ⟨this⟩)⟩)
-    jfirst_N70512 ↩ 1
-    jfirst_N70512 ↩ 0
+    jfirst_N70527 ↩ 1
+    jfirst_N70527 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -122,7 +122,7 @@ GeographicMapCellPositionEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_ev
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_onGeographicMapCellPositionEvent_1__hO ⟨l_miniMapLayer, l_eventObject⟩)
+                (Jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent ⟨l_miniMapLayer, l_eventObject⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -143,35 +143,35 @@ GeographicMapCellPositionEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_ev
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N70512 ↩ 0
+            jfirst_N70527 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_fireEvent_1__hO ⟨this, l_eventObject⟩)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject ⟨this, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_list ← 0
   l_index ← 0
-  jfirst_N70951 ← 0
+  jfirst_N70966 ← 0
   l_miniMapLayer ← 0
   l_e ← 0
   l_eventListenerInterface ← 0
   l_geographicMapCellPositionEventListenerInterface ← 0
   l_size ← 0
-  jfirst_N71359 ← 0
+  jfirst_N71374 ← 0
   jrval ← 0
   {𝕤
     l_eventObject ↩ p_eventObject
     l_list ↩ (GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList ⟨this⟩)
     l_index ↩ (Jm_size_0 ⟨(GeographicMapCellPositionEventHandler__uget_list ⟨this⟩)⟩)
-    jfirst_N70951 ↩ 1
-    jfirst_N70951 ↩ 0
+    jfirst_N70966 ↩ 1
+    jfirst_N70966 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -179,7 +179,7 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO ← {𝕊 ⟨this
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_onRemoveGeographicMapCellPositionEvent_1__hO ⟨l_miniMapLayer, l_eventObject⟩)
+                (Jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent ⟨l_miniMapLayer, l_eventObject⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -200,7 +200,7 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO ← {𝕊 ⟨this
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N70951 ↩ 0
+            jfirst_N70966 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -211,11 +211,11 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO ← {𝕊 ⟨this
     l_size ↩ (Jm_size_0 ⟨l_list⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71359 ↩ 1
+    jfirst_N71374 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71359)) @
-    jfirst_N71359 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71374)) @
+    jfirst_N71374 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -224,7 +224,7 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO ← {𝕊 ⟨this
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
                 l_geographicMapCellPositionEventListenerInterface ↩ l_eventListenerInterface
-                (Jm_onRemoveGeographicMapCellPositionEvent_1__hO ⟨l_geographicMapCellPositionEventListenerInterface, l_eventObject⟩)
+                (Jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent ⟨l_geographicMapCellPositionEventListenerInterface, l_eventObject⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -247,8 +247,8 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO ← {𝕊 ⟨this
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71359)) @
-            jfirst_N71359 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71374)) @
+            jfirst_N71374 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -257,7 +257,7 @@ GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO ← {𝕊 ⟨this
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellPositionEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+GeographicMapCellPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_geographicMapCellPositionEventListenerInterface ← 0
@@ -266,7 +266,7 @@ GeographicMapCellPositionEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eve
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_geographicMapCellPositionEventListenerInterface ↩ l_eventListenerInterface
-    (Jm_onGeographicMapCellPositionEvent_1__hO ⟨l_geographicMapCellPositionEventListenerInterface, l_eventObject⟩)
+    (Jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent ⟨l_geographicMapCellPositionEventListenerInterface, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

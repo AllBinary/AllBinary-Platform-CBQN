@@ -61,7 +61,7 @@ GamePerformanceInitUpdatePaintable__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -69,7 +69,7 @@ GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this,
     l_graphics ↩ p_graphics
     l_font ↩ (Jm_getFont_0 ⟨l_graphics⟩)
     "jR" ! 0 = jexc
-    (GamePerformanceInitUpdatePaintable__uset_defaultStringWidth ⟨this, (MyFontProcessor__s_defaultStringWidth_2__hOI ⟨l_font, 2⟩)⟩)
+    (GamePerformanceInitUpdatePaintable__uset_defaultStringWidth ⟨this, (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int ⟨l_font, 2⟩)⟩)
     "jR" ! 0 = jexc
     (GamePerformanceInitUpdatePaintable__uset_myFontProcessor ⟨this, (MyFontProcessor__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
@@ -87,7 +87,7 @@ GamePerformanceInitUpdatePaintable__m_update_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GamePerformanceInitUpdatePaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_charArray ← 0
   l_charArray2 ← 0
@@ -99,7 +99,7 @@ GamePerformanceInitUpdatePaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics�
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(GamePerformanceInitUpdatePaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(GamePerformanceInitUpdatePaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_setColor_1__hI ⟨l_graphics, (GamePerformanceInitUpdatePaintable__uget_RED ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -127,11 +127,11 @@ GamePerformanceInitUpdatePaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics�
           }⍟(jexc ≠ 0) @
           l_size2 ↩ (Jr_alen ⟨l_charArray⟩)
           l_size3 ↩ (Jr_alen ⟨l_charArray2⟩)
-          (Jm_drawChars_6__hAIIIII ⟨l_graphics, l_charArray, 0, l_size2, 0, (Jr_aget ⟨(GamePerformanceInitUpdatePaintable__uget_yArray ⟨this⟩), l_index⟩), 0⟩)
+          (Jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ⟨l_graphics, l_charArray, 0, l_size2, 0, (Jr_aget ⟨(GamePerformanceInitUpdatePaintable__uget_yArray ⟨this⟩), l_index⟩), 0⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_drawChars_6__hAIIIII ⟨l_graphics, l_charArray2, 0, l_size3, (Ji ⟨(Jr_imul ⟨l_size2, (GamePerformanceInitUpdatePaintable__uget_defaultStringWidth ⟨this⟩)⟩)⟩), (Jr_aget ⟨(GamePerformanceInitUpdatePaintable__uget_yArray ⟨this⟩), (Ji ⟨(l_index + 1)⟩)⟩), 0⟩)
+          (Jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ⟨l_graphics, l_charArray2, 0, l_size3, (Ji ⟨(Jr_imul ⟨l_size2, (GamePerformanceInitUpdatePaintable__uget_defaultStringWidth ⟨this⟩)⟩)⟩), (Jr_aget ⟨(GamePerformanceInitUpdatePaintable__uget_yArray ⟨this⟩), (Ji ⟨(l_index + 1)⟩)⟩), 0⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

@@ -62,7 +62,7 @@ TransformInfoBasic__m_getStoreName_0 ← {𝕊 ⟨this⟩:
 TransformInfoBasic__m_log_0 ← {𝕊 ⟨this⟩:
   (Jgetf_NOT_IMPLEMENTED ⟨(TransformInfoBasic__uget_commonStrings ⟨this⟩)⟩)
 }
-TransformInfoBasic__m_override_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+TransformInfoBasic__m_override_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_hashMap ↩ p_hashMap
   0
@@ -79,7 +79,7 @@ TransformInfoBasic__m_getObject_0 ← {𝕊 ⟨this⟩:
 TransformInfoBasic__m_getObjectConfigInterface_0 ← {𝕊 ⟨this⟩:
   0
 }
-TransformInfoBasic__m_setObjectConfigInterface_1__pO ← {𝕊 ⟨this, p_transformInfoObjectConfigInterface⟩:
+TransformInfoBasic__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface ← {𝕊 ⟨this, p_transformInfoObjectConfigInterface⟩:
   l_transformInfoObjectConfigInterface ← 0
   l_transformInfoObjectConfigInterface ↩ p_transformInfoObjectConfigInterface
   0
@@ -122,7 +122,7 @@ TransformInfoBasic__m_setObjectFile_1__pS ← {𝕊 ⟨this, p_value⟩:
   l_value ↩ p_value
   0
 }
-TransformInfoBasic__m_setObject_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+TransformInfoBasic__m_setObject_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
   0

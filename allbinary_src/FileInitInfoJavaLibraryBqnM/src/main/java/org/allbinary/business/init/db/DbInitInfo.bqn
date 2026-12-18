@@ -107,11 +107,11 @@ DbInitInfo__m_write_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_PATH ↩ (AbPath__new_2 ⟨(Jr_concat ⟨(URLGLOBALS__s_getWebappPath_0 ⟨⟩), (DbInitInfo__uget_PACKAGE ⟨this⟩)⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_create_1__hO ⟨(DbInitInfo__uget_directory ⟨this⟩), l_PATH⟩)
+    (Jm_create_1__hO__xAbPath ⟨(DbInitInfo__uget_directory ⟨this⟩), l_PATH⟩)
     "jR" ! 0 = jexc
     l_FILEABPATH ↩ (AbPath__new_2 ⟨(Jr_concat ⟨(URLGLOBALS__s_getWebappPath_0 ⟨⟩), (DbInitInfo__uget_PACKAGE ⟨this⟩)⟩), (DbInitInfo__uget_initFileName ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    l_newFile ↩ (AbFile__s_createAbFileFromAbPath_1__hO ⟨l_FILEABPATH⟩)
+    l_newFile ↩ (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨l_FILEABPATH⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -119,7 +119,7 @@ DbInitInfo__m_write_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_dataOutputStream ↩ (Jm_getInstanceForAbFile_1__hO ⟨(DataOutputStreamFactory__s_getInstance_0 ⟨⟩), l_newFile⟩)
+          l_dataOutputStream ↩ (Jm_getInstanceForAbFile_1__hO__xAbFile ⟨(DataOutputStreamFactory__s_getInstance_0 ⟨⟩), l_newFile⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -151,31 +151,31 @@ DbInitInfo__m_write_0 ← {𝕊 ⟨this⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA ⟨l_cryptedJdbcDriver⟩)⟩)
+                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA__xbyteA ⟨l_cryptedJdbcDriver⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA ⟨l_cryptedName⟩)⟩)
+                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA__xbyteA ⟨l_cryptedName⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA ⟨l_cryptedUserName⟩)⟩)
+                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA__xbyteA ⟨l_cryptedUserName⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA ⟨l_cryptedPassword⟩)⟩)
+                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA__xbyteA ⟨l_cryptedPassword⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA ⟨l_cryptedSchema⟩)⟩)
+                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA__xbyteA ⟨l_cryptedSchema⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA ⟨l_cryptedServer⟩)⟩)
+                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA__xbyteA ⟨l_cryptedServer⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA ⟨l_cryptedPort⟩)⟩)
+                (Jm_writeUTF_1__hS ⟨l_dataOutputStream, (DatabaseEncoder__s_encode_1__hA__xbyteA ⟨l_cryptedPort⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -188,7 +188,7 @@ DbInitInfo__m_write_0 ← {𝕊 ⟨this⟩:
           } _jtryb @
           jsave_N73701 ↩ jexc
           jexc ↩ 0
-          (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataOutputStream⟩)
+          (Jm_close_1__hO__xAbDataOutputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataOutputStream⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -199,7 +199,7 @@ DbInitInfo__m_write_0 ← {𝕊 ⟨this⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            l_newFile ↩ (AbFile__s_createAbFileFromAbPath_1__hO ⟨l_FILEABPATH⟩)
+            l_newFile ↩ (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨l_FILEABPATH⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -235,7 +235,7 @@ DbInitInfo__m_load_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_FILEABPATH ↩ (AbPath__new_2 ⟨(Jr_concat ⟨(URLGLOBALS__s_getWebappPath_0 ⟨⟩), (DbInitInfo__uget_PACKAGE ⟨this⟩)⟩), (DbInitInfo__uget_initFileName ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO ⟨l_FILEABPATH⟩)
+    l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨l_FILEABPATH⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -248,7 +248,7 @@ DbInitInfo__m_load_0 ← {𝕊 ⟨this⟩:
               }⍟(jexc ≠ 0) @
             }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_PRELOADER ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
           }, {𝕤
-            l_iFile ↩ (AbFileInputStream__s_createFromAbFile_1__hO ⟨l_file⟩)
+            l_iFile ↩ (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_file⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -324,7 +324,7 @@ DbInitInfo__m_load_0 ← {𝕊 ⟨this⟩:
             } _jtryb @
             jsave_N75381 ↩ jexc
             jexc ↩ 0
-            (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_iData⟩)
+            (Jm_close_1__hO__xAbDataInputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_iData⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -336,7 +336,7 @@ DbInitInfo__m_load_0 ← {𝕊 ⟨this⟩:
             }⍟(jexc ≠ 0) @
           }⟩ @
           "jB" ! 0
-            l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO ⟨l_FILEABPATH⟩)
+            l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨l_FILEABPATH⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

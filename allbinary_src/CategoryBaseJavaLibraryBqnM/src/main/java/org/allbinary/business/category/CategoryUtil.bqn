@@ -79,7 +79,7 @@ CategoryUtil__s_getNameFromNode_1__pO ← {𝕊 ⟨p_node⟩:
       (l_labelNode ≠ 0) ◶ ⟨{𝕤
         (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)
       }, {𝕤
-        (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_labelNode⟩)
+        (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_labelNode⟩)
       }⟩ @
     }, {𝕤
       (Jm_getValue_0 ⟨l_attrNode⟩)

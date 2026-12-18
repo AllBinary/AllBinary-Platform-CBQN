@@ -62,7 +62,7 @@ Waypoint2LogHelper__s_getInstance_0 ← {𝕊 ⟨⟩:
   (Waypoint2LogHelper__clinit ⟨⟩)
   (Waypoint2LogHelper__sget_instance ⟨⟩)
 }
-Waypoint2LogHelper__m_initRange_3__pOII ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_closeRange, p_sensorRange⟩:
+Waypoint2LogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_closeRange, p_sensorRange⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_closeRange ← 0
   l_sensorRange ← 0
@@ -71,7 +71,7 @@ Waypoint2LogHelper__m_initRange_3__pOII ← {𝕊 ⟨this, p_associatedAdvancedR
   l_sensorRange ↩ p_sensorRange
   0
 }
-Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance, p_isShorterThanCurrentTargetDistance, p_isCurrentTargetDestroyed⟩:
+Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance, p_isShorterThanCurrentTargetDistance, p_isCurrentTargetDestroyed⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_unitWaypointBehavior2 ← 0
   l_layerInterface ← 0
@@ -86,7 +86,7 @@ Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ ← {𝕊 ⟨this, p_asso
   l_isCurrentTargetDestroyed ↩ p_isCurrentTargetDestroyed
   0
 }
-Waypoint2LogHelper__m_processSetTarget_4__pOOOI ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance⟩:
+Waypoint2LogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_unitWaypointBehavior2 ← 0
   l_layerInterface ← 0
@@ -97,7 +97,7 @@ Waypoint2LogHelper__m_processSetTarget_4__pOOOI ← {𝕊 ⟨this, p_associatedA
   l_anotherTargetDistance ↩ p_anotherTargetDistance
   0
 }
-Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance⟩:
+Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_unitWaypointBehavior2 ← 0
   l_layerInterface ← 0
@@ -108,7 +108,7 @@ Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI ← {𝕊 ⟨this, p_
   l_anotherTargetDistance ↩ p_anotherTargetDistance
   0
 }
-Waypoint2LogHelper__m_setTarget_4__pOOOI ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance⟩:
+Waypoint2LogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_layerInterface, p_anotherTargetDistance⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_unitWaypointBehavior2 ← 0
   l_layerInterface ← 0
@@ -119,19 +119,19 @@ Waypoint2LogHelper__m_setTarget_4__pOOOI ← {𝕊 ⟨this, p_associatedAdvanced
   l_anotherTargetDistance ↩ p_anotherTargetDistance
   0
 }
-Waypoint2LogHelper__m_setTargetPath_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+Waypoint2LogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   0
 }
-Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2⟩:
+Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_unitWaypointBehavior2 ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   l_unitWaypointBehavior2 ↩ p_unitWaypointBehavior2
   0
 }
-Waypoint2LogHelper__m_processWaypoint_4__pOOOI ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_targetLayer, p_size⟩:
+Waypoint2LogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_targetLayer, p_size⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_unitWaypointBehavior2 ← 0
   l_targetLayer ← 0
@@ -142,47 +142,38 @@ Waypoint2LogHelper__m_processWaypoint_4__pOOOI ← {𝕊 ⟨this, p_associatedAd
   l_size ↩ p_size
   0
 }
-Waypoint2LogHelper__m_processWaypointTracked_2__pOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2⟩:
+Waypoint2LogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_unitWaypointBehavior2 ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   l_unitWaypointBehavior2 ↩ p_unitWaypointBehavior2
   0
 }
-Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_geographicMapCellPosition⟩:
+Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_geographicMapCellPosition⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_geographicMapCellPosition ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   l_geographicMapCellPosition ↩ p_geographicMapCellPosition
   0
 }
-Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_reason⟩:
+Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_reason⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_reason ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   l_reason ↩ p_reason
   0
 }
-Waypoint2LogHelper__m_wander_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+Waypoint2LogHelper__m_wander_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   0
 }
-Waypoint2LogHelper__m_targetDestroyed_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+Waypoint2LogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   0
 }
-Waypoint2LogHelper__m_processTargeting_3__pOII ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_dx, p_dy⟩:
-  l_associatedAdvancedRTSGameLayer ← 0
-  l_dx ← 0
-  l_dy ← 0
-  l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
-  l_dx ↩ p_dx
-  l_dy ↩ p_dy
-  0
-}
-Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_dx, p_dy⟩:
+Waypoint2LogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_dx, p_dy⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_dx ← 0
   l_dy ← 0
@@ -191,7 +182,16 @@ Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII ← {𝕊 ⟨this, p_a
   l_dy ↩ p_dy
   0
 }
-Waypoint2LogHelper__m_removeWaypoint_4__pOOOS ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_waypointLayer, p_reason⟩:
+Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_dx, p_dy⟩:
+  l_associatedAdvancedRTSGameLayer ← 0
+  l_dx ← 0
+  l_dy ← 0
+  l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
+  l_dx ↩ p_dx
+  l_dy ↩ p_dy
+  0
+}
+Waypoint2LogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_waypointLayer, p_reason⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_unitWaypointBehavior2 ← 0
   l_waypointLayer ← 0
@@ -202,7 +202,7 @@ Waypoint2LogHelper__m_removeWaypoint_4__pOOOS ← {𝕊 ⟨this, p_associatedAdv
   l_reason ↩ p_reason
   0
 }
-Waypoint2LogHelper__m_removeWaypointList_3__pOOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_list⟩:
+Waypoint2LogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior2, p_list⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_unitWaypointBehavior2 ← 0
   l_list ← 0
@@ -211,24 +211,24 @@ Waypoint2LogHelper__m_removeWaypointList_3__pOOO ← {𝕊 ⟨this, p_associated
   l_list ↩ p_list
   0
 }
-Waypoint2LogHelper__m_removeWaypointClear_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+Waypoint2LogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   0
 }
-Waypoint2LogHelper__m_clearTarget_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+Waypoint2LogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   0
 }
-Waypoint2LogHelper__m_addWaypointFromUser_2__pOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer⟩:
+Waypoint2LogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_advancedRTSGameLayer ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   l_advancedRTSGameLayer ↩ p_advancedRTSGameLayer
   0
 }
-Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   0

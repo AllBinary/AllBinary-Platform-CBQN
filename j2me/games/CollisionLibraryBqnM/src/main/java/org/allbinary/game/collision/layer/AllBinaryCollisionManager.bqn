@@ -63,13 +63,13 @@ AllBinaryCollisionManager__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AllBinaryCollisionManager__clinit ⟨⟩)
   (AllBinaryCollisionManager__sget_allBinaryCollisionManager ⟨⟩)
 }
-AllBinaryCollisionManager__m_process_3__pOOI ← {𝕊 ⟨this, p_layerManager, p_collidableInterfaceCompositeInterface, p_startIndex⟩:
+AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int ← {𝕊 ⟨this, p_layerManager, p_collidableInterfaceCompositeInterface, p_startIndex⟩:
   l_layerManager ← 0
   l_collidableInterfaceCompositeInterface ← 0
   l_startIndex ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N69963 ← 0
+  jfirst_N69978 ← 0
   l_collidableInterfaceCompositeInterface2 ← 0
   jrval ← 0
   {𝕤
@@ -79,11 +79,11 @@ AllBinaryCollisionManager__m_process_3__pOOI ← {𝕊 ⟨this, p_layerManager, 
     l_size ↩ (Jm_getSize_0 ⟨l_layerManager⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨(l_startIndex + 1)⟩)
-    jfirst_N69963 ↩ 1
+    jfirst_N69978 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69963)) @
-    jfirst_N69963 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69978)) @
+    jfirst_N69978 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -91,14 +91,14 @@ AllBinaryCollisionManager__m_process_3__pOOI ← {𝕊 ⟨this, p_layerManager, 
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_collide_3__hOOO ⟨this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2⟩)
+          (Jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface ⟨this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69963)) @
-            jfirst_N69963 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69978)) @
+            jfirst_N69978 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -107,7 +107,7 @@ AllBinaryCollisionManager__m_process_3__pOOI ← {𝕊 ⟨this, p_layerManager, 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryCollisionManager__m_collide_3__pOOO ← {𝕊 ⟨this, p_layerManager, p_collidableInterfaceCompositeInterface, p_collidableInterfaceCompositeInterface2⟩:
+AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface ← {𝕊 ⟨this, p_layerManager, p_collidableInterfaceCompositeInterface, p_collidableInterfaceCompositeInterface2⟩:
   l_layerManager ← 0
   l_collidableInterfaceCompositeInterface ← 0
   l_collidableInterfaceCompositeInterface2 ← 0
@@ -124,12 +124,12 @@ AllBinaryCollisionManager__m_collide_3__pOOO ← {𝕊 ⟨this, p_layerManager, 
     "jR" ! 0 = jexc
     {𝕤
       {𝕤
-        (Jm_collideInterface_2__hOO ⟨l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2⟩)
+        (Jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ⟨l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2⟩)
         "jR" ! 0 = jexc
-        (Jm_collideInterface_2__hOO ⟨l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface⟩)
+        (Jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ⟨l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface⟩)
         "jR" ! 0 = jexc
-      }⍟(0 ≠ (Jm_isCollisionInterface_2__hOO ⟨l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2⟩)) @
-    }⍟(0 ≠ (Jm_isCollidable_1__hO ⟨l_collidableBase2, l_collidableInterfaceCompositeInterface⟩)) @
+      }⍟(0 ≠ (Jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ⟨l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2⟩)) @
+    }⍟(0 ≠ (Jm_isCollidable_1__hO__xCollidableCompositeLayer ⟨l_collidableBase2, l_collidableInterfaceCompositeInterface⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }

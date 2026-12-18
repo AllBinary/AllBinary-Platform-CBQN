@@ -68,14 +68,14 @@ CommandUriAction__s_getInstance_0 ← {𝕊 ⟨⟩:
   (CommandUriAction__clinit ⟨⟩)
   (CommandUriAction__sget_instance ⟨⟩)
 }
-CommandUriAction__m_add_2__pOS ← {𝕊 ⟨this, p_command, p_url⟩:
+CommandUriAction__m_add_2__pOS__xCommand_String ← {𝕊 ⟨this, p_command, p_url⟩:
   l_command ← 0
   l_url ← 0
   l_command ↩ p_command
   l_url ↩ p_url
   0
 }
-CommandUriAction__m_process_1__pO ← {𝕊 ⟨this, p_command⟩:
+CommandUriAction__m_process_1__pO__xCommand ← {𝕊 ⟨this, p_command⟩:
   l_command ← 0
   l_command ↩ p_command
   0

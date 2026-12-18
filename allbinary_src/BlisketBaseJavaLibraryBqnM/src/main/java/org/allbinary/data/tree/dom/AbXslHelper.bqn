@@ -62,14 +62,14 @@ AbXslHelper__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AbXslHelper__clinit ⟨⟩)
   (AbXslHelper__sget_instance ⟨⟩)
 }
-AbXslHelper__m_translate_2__pOO ← {𝕊 ⟨this, p_xslFile, p_xmlFile⟩:
+AbXslHelper__m_translate_2__pOO__xAbFile_AbFile ← {𝕊 ⟨this, p_xslFile, p_xmlFile⟩:
   l_xslFile ← 0
   l_xmlFile ← 0
   l_xslFile ↩ p_xslFile
   l_xmlFile ↩ p_xmlFile
   (Jm_translate_2__hSS ⟨this, (Jm_getAbsolutePath_0 ⟨l_xslFile⟩), (Jm_getAbsolutePath_0 ⟨l_xmlFile⟩)⟩)
 }
-AbXslHelper__m_translate_2__pOO ← {𝕊 ⟨this, p_xslPath, p_xmlPath⟩:
+AbXslHelper__m_translate_2__pOO__xAbPath_AbPath ← {𝕊 ⟨this, p_xslPath, p_xmlPath⟩:
   l_xslPath ← 0
   l_xmlPath ← 0
   l_xslPath ↩ p_xslPath
@@ -89,7 +89,7 @@ AbXslHelper__m_translate_2__pSS ← {𝕊 ⟨this, p_xsltFilePath, p_xmlFilePath
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          jrval ↩ (Jm_toString_0 ⟨(Jm_translate_3__hOOO ⟨(XslHelper__s_getInstance_0 ⟨⟩), (StreamSource__new_1 ⟨l_xsltFilePath⟩), (StreamSource__new_1 ⟨l_xmlFilePath⟩), (StreamResult__new_1 ⟨l_outputStream⟩)⟩)⟩)
+          jrval ↩ (Jm_toString_0 ⟨(Jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult ⟨(XslHelper__s_getInstance_0 ⟨⟩), (StreamSource__new_1 ⟨l_xsltFilePath⟩), (StreamSource__new_1 ⟨l_xmlFilePath⟩), (StreamResult__new_1 ⟨l_outputStream⟩)⟩)⟩)
           "jR" ! 0
           "jB" ! 0
             l_outputStream ↩ (ByteArrayOutputStream__new_0 ⟨⟩)

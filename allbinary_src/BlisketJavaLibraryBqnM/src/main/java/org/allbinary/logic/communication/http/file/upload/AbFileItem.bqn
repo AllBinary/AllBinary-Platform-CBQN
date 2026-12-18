@@ -121,7 +121,7 @@ AbFileItem__m_getString_0 ← {𝕊 ⟨this⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbFileItem__m_write_1__pO ← {𝕊 ⟨this, p_file⟩:
+AbFileItem__m_write_1__pO__xFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   jrval ← 0
   {𝕤
@@ -131,7 +131,7 @@ AbFileItem__m_write_1__pO ← {𝕊 ⟨this, p_file⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbFileItem__m_write_1__pO ← {𝕊 ⟨this, p_file⟩:
+AbFileItem__m_write_1__pO__xAbFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   jrval ← 0
   {𝕤
@@ -186,7 +186,7 @@ AbFileItem__m_getHeaders_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbFileItem__m_setHeaders_1__pO ← {𝕊 ⟨this, p_fih⟩:
+AbFileItem__m_setHeaders_1__pO__xFileItemHeaders ← {𝕊 ⟨this, p_fih⟩:
   l_fih ← 0
   jrval ← 0
   {𝕤

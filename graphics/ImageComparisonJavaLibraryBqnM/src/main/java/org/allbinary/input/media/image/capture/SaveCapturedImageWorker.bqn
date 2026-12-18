@@ -67,24 +67,24 @@ SaveCapturedImageWorker__m_setRunning_1__pZ ← {𝕊 ⟨this, p_running⟩:
   (SaveCapturedImageWorker__uset_running ⟨this, l_running⟩)
   0
 }
-SaveCapturedImageWorker__m_onCaptureEvent_1__pO ← {𝕊 ⟨this, p_capturedImageEvent⟩:
+SaveCapturedImageWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent ← {𝕊 ⟨this, p_capturedImageEvent⟩:
   l_capturedImageEvent ← 0
   jrval ← 0
   {𝕤
     l_capturedImageEvent ↩ p_capturedImageEvent
-    (Jm_add_1__hO ⟨(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector ⟨this⟩), l_capturedImageEvent⟩)
+    (Jm_add_1__hO__xCapturedImageWorkerResultsEvent ⟨(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector ⟨this⟩), l_capturedImageEvent⟩)
     "jR" ! 0 = jexc
     (Jm_run_0 ⟨this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SaveCapturedImageWorker__m_onEvent_1__pO ← {𝕊 ⟨this, p_allBinaryEventObject⟩:
+SaveCapturedImageWorker__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_allBinaryEventObject⟩:
   l_allBinaryEventObject ← 0
   jrval ← 0
   {𝕤
     l_allBinaryEventObject ↩ p_allBinaryEventObject
-    (Jm_onCaptureEvent_1__hO ⟨this, l_allBinaryEventObject⟩)
+    (Jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent ⟨this, l_allBinaryEventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -124,7 +124,7 @@ SaveCapturedImageWorker__m_run_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_remove_1__hO ⟨(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector ⟨this⟩), l_capturedImageWorkerResultsEvent⟩)
+          (Jm_remove_1__hO__xCapturedImageWorkerResultsEvent ⟨(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector ⟨this⟩), l_capturedImageWorkerResultsEvent⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

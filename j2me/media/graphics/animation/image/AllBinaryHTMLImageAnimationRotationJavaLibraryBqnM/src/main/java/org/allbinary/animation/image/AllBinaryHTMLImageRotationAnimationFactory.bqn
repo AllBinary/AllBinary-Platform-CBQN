@@ -106,7 +106,7 @@ AllBinaryHTMLImageRotationAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨thi
     l_instanceId ↩ p_instanceId
     l_scaledImage ↩ (Jm_createImage_5__hUIIII ⟨(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil ⟨this⟩), (Jm_getImage_0 ⟨this⟩), (Jgetf_width ⟨(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩), (Jgetf_height ⟨(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩), (Jgetf_scaleWidth ⟨(AllBinaryHTMLImageRotationAnimationFactory__uget_scaleProperties ⟨this⟩)⟩), (Jgetf_scaleHeight ⟨(AllBinaryHTMLImageRotationAnimationFactory__uget_scaleProperties ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_copyOfScaledImage ↩ (Jm_createImage_1__hO ⟨(ImageCopyUtil__s_getInstance_0 ⟨⟩), l_scaledImage⟩)
+    l_copyOfScaledImage ↩ (Jm_createImage_1__hO__xImage ⟨(ImageCopyUtil__s_getInstance_0 ⟨⟩), l_scaledImage⟩)
     "jR" ! 0 = jexc
     (((Jgetf_dx ⟨(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩) ≠ 0) ◶ ⟨{𝕤 ⋄ ((Jgetf_dy ⟨(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩) ≠ 0)}, 1⟩ @) ◶ ⟨{𝕤
       (AllBinaryHTMLImageRotationAnimation__new_5 ⟨l_scaledImage, l_copyOfScaledImage, (AngleInfo__s_getInstance_1__hI ⟨(AllBinaryHTMLImageRotationAnimationFactory__uget_angleIncrement ⟨this⟩)⟩), (Jgetf_TOTAL_ANGLE ⟨(AngleFactory__s_getInstance_0 ⟨⟩)⟩), (Jm_getOrCreateInstance_0 ⟨(AllBinaryHTMLImageRotationAnimationFactory__uget_animationBehaviorFactory ⟨this⟩)⟩)⟩)

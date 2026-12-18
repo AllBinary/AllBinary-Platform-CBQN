@@ -130,7 +130,7 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO ← {𝕊 ⟨this, p_gl, p_filename, p_cellSize, p_basicColor⟩:
+TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor ← {𝕊 ⟨this, p_gl, p_filename, p_cellSize, p_basicColor⟩:
   l_gl ← 0
   l_filename ← 0
   l_cellSize ← 0
@@ -151,7 +151,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO ← {𝕊 ⟨this, p_gl, p_filename
   l_x ← 0
   l_y ← 0
   l_index ← 0
-  jfirst_N84472 ← 0
+  jfirst_N84697 ← 0
   l_image ← 0
   jrval ← 0
   {𝕤
@@ -177,7 +177,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO ← {𝕊 ⟨this, p_gl, p_filename
       "jR" ! 0 = jexc
       l_paint ↩ (Paint__new_0 ⟨⟩)
       "jR" ! 0 = jexc
-      (Jm_setTypeface_1__hO ⟨l_paint, l_typeface⟩)
+      (Jm_setTypeface_1__hO__xTypeface ⟨l_paint, l_typeface⟩)
       "jR" ! 0 = jexc
       (Jm_setTextSize_1__hD ⟨l_paint, (Jr_f32 ⟨(TrueTypeFontUtil__uget_realFontSize ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
@@ -191,11 +191,11 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO ← {𝕊 ⟨this, p_gl, p_filename
       l_x ↩ 0
       l_y ↩ 0
       l_index ↩ 0
-      jfirst_N84472 ↩ 1
+      jfirst_N84697 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N84472)) @
-      jfirst_N84472 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N84697)) @
+      jfirst_N84697 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (TrueTypeFontUtil__uget_size ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
@@ -250,8 +250,8 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO ← {𝕊 ⟨this, p_gl, p_filename
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N84472)) @
-              jfirst_N84472 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N84697)) @
+              jfirst_N84697 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -259,9 +259,9 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO ← {𝕊 ⟨this, p_gl, p_filename
       "jR" ! 0 = jexc
       (Jm_save_0 ⟨l_canvas⟩)
       "jR" ! 0 = jexc
-      l_image ↩ (AndroidImmutableImage__s_create_1__hO ⟨l_bitmap⟩)
+      l_image ↩ (AndroidImmutableImage__s_create_1__hO__xBitmap ⟨l_bitmap⟩)
       "jR" ! 0 = jexc
-      (TrueTypeFontUtil__uset_fontImage ⟨this, (Jm_encapsulate_1__hO ⟨(TrueTypeFontUtil__uget_preResourceImageUtil ⟨this⟩), l_image⟩)⟩)
+      (TrueTypeFontUtil__uset_fontImage ⟨this, (Jm_encapsulate_1__hO__xImage ⟨(TrueTypeFontUtil__uget_preResourceImageUtil ⟨this⟩), l_image⟩)⟩)
       "jR" ! 0 = jexc
       (TrueTypeFontUtil__uget_fontImage ⟨this⟩)
     }⟩ @
@@ -274,7 +274,7 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI ← {𝕊 ⟨this, p_filename, p_fontSi
   l_paint ← 0
   l_bounds ← 0
   l_index ← 0
-  jfirst_N86100 ← 0
+  jfirst_N86325 ← 0
   jrval ← 0
   {𝕤
     l_filename ↩ p_filename
@@ -282,7 +282,7 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI ← {𝕊 ⟨this, p_filename, p_fontSi
     l_typeface ↩ (Typeface__sget_DEFAULT ⟨⟩)
     l_paint ↩ (Paint__new_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_setTypeface_1__hO ⟨l_paint, l_typeface⟩)
+    (Jm_setTypeface_1__hO__xTypeface ⟨l_paint, l_typeface⟩)
     "jR" ! 0 = jexc
     (Jm_setTextSize_1__hD ⟨l_paint, (Jr_f32 ⟨l_fontSize⟩)⟩)
     "jR" ! 0 = jexc
@@ -291,11 +291,11 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI ← {𝕊 ⟨this, p_filename, p_fontSi
     l_bounds ↩ (Rect__new_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N86100 ↩ 1
+    jfirst_N86325 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N86100)) @
-    jfirst_N86100 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N86325)) @
+    jfirst_N86325 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (TrueTypeFontUtil__uget_size ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
@@ -418,8 +418,8 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI ← {𝕊 ⟨this, p_filename, p_fontSi
           }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N86100)) @
-            jfirst_N86100 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N86325)) @
+            jfirst_N86325 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

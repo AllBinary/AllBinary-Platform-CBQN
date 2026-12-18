@@ -48,7 +48,7 @@ OptimizedGameInputLayerProcessorForCollidableLayer__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OptimizedGameInputLayerProcessorForCollidableLayer__m_processAt_3__pOOI ← {𝕊 ⟨this, p_allBinaryLayerManager, p_layerInterface, p_index⟩:
+OptimizedGameInputLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int ← {𝕊 ⟨this, p_allBinaryLayerManager, p_layerInterface, p_index⟩:
   l_allBinaryLayerManager ← 0
   l_layerInterface ← 0
   l_index ← 0
@@ -59,12 +59,12 @@ OptimizedGameInputLayerProcessorForCollidableLayer__m_processAt_3__pOOI ← {�
     l_layerInterface ↩ p_layerInterface
     l_index ↩ p_index
     l_gameInputInterface ↩ l_layerInterface
-    (Jm_processInput_1__hO ⟨l_gameInputInterface, l_allBinaryLayerManager⟩)
+    (Jm_processInput_1__hO__xAllBinaryLayerManager ⟨l_gameInputInterface, l_allBinaryLayerManager⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OptimizedGameInputLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+OptimizedGameInputLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_layerInterface ↩ p_layerInterface
   (0 ≠ (Jm_implmentsGameInputInterface_0 ⟨l_layerInterface⟩)) ◶ ⟨{𝕤

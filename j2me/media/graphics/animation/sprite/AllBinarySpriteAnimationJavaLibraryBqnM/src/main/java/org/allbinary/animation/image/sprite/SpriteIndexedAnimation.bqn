@@ -67,19 +67,19 @@ SpriteIndexedAnimation__new_4 ← {𝕊 ⟨p_sprite, p_image, p_basicColorArray,
 SpriteIndexedAnimation__m_getAnimationSize_0 ← {𝕊 ⟨this⟩:
   (Jm_getSize_0 ⟨this⟩)
 }
-SpriteIndexedAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_index ← 0
-  jfirst_N73762 ← 0
+  jfirst_N73789 ← 0
   jrval ← 0
   {𝕤
     l_basicColor ↩ p_basicColor
     l_index ↩ 0
-    jfirst_N73762 ↩ 1
+    jfirst_N73789 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73762)) @
-    jfirst_N73762 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73789)) @
+    jfirst_N73789 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨(SpriteIndexedAnimation__uget_basicColorArray ⟨this⟩)⟩)⟩))) ◶ ⟨0, {𝕤
@@ -92,8 +92,8 @@ SpriteIndexedAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor�
           }⍟(=´ ⟨l_basicColor, (Jr_aget ⟨(SpriteIndexedAnimation__uget_basicColorArray ⟨this⟩), l_index⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73762)) @
-            jfirst_N73762 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73789)) @
+            jfirst_N73789 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -109,7 +109,7 @@ SpriteIndexedAnimation__m_getBasicColorP_0 ← {𝕊 ⟨this⟩:
     (Jr_aget ⟨(SpriteIndexedAnimation__uget_basicColorArray ⟨this⟩), (Jm_getFrame_0 ⟨this⟩)⟩)
   }⟩ @
 }
-SpriteIndexedAnimation__m_paintFrame_4__pOIII ← {𝕊 ⟨this, p_graphics, p_frame, p_x, p_y⟩:
+SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int ← {𝕊 ⟨this, p_graphics, p_frame, p_x, p_y⟩:
   l_graphics ← 0
   l_frame ← 0
   l_x ← 0
@@ -124,12 +124,12 @@ SpriteIndexedAnimation__m_paintFrame_4__pOIII ← {𝕊 ⟨this, p_graphics, p_f
     "jR" ! 0 = jexc
     (Jm_setPosition_2__hII ⟨(SpriteIndexedAnimation__uget_sprite ⟨this⟩), l_x, l_y⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(SpriteIndexedAnimation__uget_sprite ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(SpriteIndexedAnimation__uget_sprite ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpriteIndexedAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -140,17 +140,17 @@ SpriteIndexedAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_
     l_y ↩ p_y
     (Jm_setPosition_2__hII ⟨(SpriteIndexedAnimation__uget_sprite ⟨this⟩), l_x, l_y⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(SpriteIndexedAnimation__uget_sprite ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(SpriteIndexedAnimation__uget_sprite ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpriteIndexedAnimation__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+SpriteIndexedAnimation__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(SpriteIndexedAnimation__uget_sprite ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(SpriteIndexedAnimation__uget_sprite ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -197,7 +197,7 @@ SpriteIndexedAnimation__m_isLastFrame_0 ← {𝕊 ⟨this⟩:
 SpriteIndexedAnimation__m_getLastFrame_0 ← {𝕊 ⟨this⟩:
   (Jm_getSize_0 ⟨this⟩)
 }
-SpriteIndexedAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequence⟩:
+SpriteIndexedAnimation__m_setSequence_1__pA__xintA ← {𝕊 ⟨this, p_sequence⟩:
   l_sequence ← 0
   l_sequence ↩ p_sequence
   0

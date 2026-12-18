@@ -78,7 +78,7 @@ GameConfigurationUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (GameConfigurationUtil__clinit ⟨⟩)
   (GameConfigurationUtil__sget_instance ⟨⟩)
 }
-GameConfigurationUtil__m_change_2__pOO ← {𝕊 ⟨this, p_gameOptionsForm, p_gauge⟩:
+GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge ← {𝕊 ⟨this, p_gameOptionsForm, p_gauge⟩:
   l_gameOptionsForm ← 0
   l_gauge ← 0
   l_gameConfigurationSingleton ← 0
@@ -87,18 +87,18 @@ GameConfigurationUtil__m_change_2__pOO ← {𝕊 ⟨this, p_gameOptionsForm, p_g
   {𝕤
     l_gameOptionsForm ↩ p_gameOptionsForm
     l_gauge ↩ p_gauge
-    (Jm_update_1__hO ⟨this, l_gauge⟩)
+    (Jm_update_1__hO__xGameConfigurationGauge ⟨this, l_gauge⟩)
     "jR" ! 0 = jexc
     l_gameConfigurationSingleton ↩ (GameConfigurationSingleton__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_gameConfiguration ↩ (Jm_getInstanceByName_1__hS ⟨l_gameConfigurationSingleton, (Jm_getLabel_0 ⟨l_gauge⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_updateChallange_2__hOO ⟨this, l_gameOptionsForm, l_gameConfiguration⟩)
+    (Jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration ⟨this, l_gameOptionsForm, l_gameConfiguration⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameConfigurationUtil__m_update_1__pO ← {𝕊 ⟨this, p_gauge⟩:
+GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge ← {𝕊 ⟨this, p_gauge⟩:
   l_gauge ← 0
   l_gameConfigurationSingleton ← 0
   l_gameConfiguration ← 0
@@ -132,12 +132,12 @@ GameConfigurationUtil__m_update_1__pO ← {𝕊 ⟨this, p_gauge⟩:
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(GameConfigurationUtil__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, (Jgetf_UPDATE ⟨(GameConfigurationUtil__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setValue_1__hO ⟨l_gameConfiguration, l_value⟩)
+    (Jm_setValue_1__hO__xInteger ⟨l_gameConfiguration, l_value⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameConfigurationUtil__m_setDefault_1__pO ← {𝕊 ⟨this, p_gauge⟩:
+GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge ← {𝕊 ⟨this, p_gauge⟩:
   l_gauge ← 0
   l_gameConfigurationSingleton ← 0
   l_gameConfiguration ← 0
@@ -168,14 +168,14 @@ GameConfigurationUtil__m_setDefault_1__pO ← {𝕊 ⟨this, p_gauge⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameConfigurationUtil__m_updateChallange_2__pOO ← {𝕊 ⟨this, p_gameOptionsForm, p_gameConfiguration⟩:
+GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration ← {𝕊 ⟨this, p_gameOptionsForm, p_gameConfiguration⟩:
   l_gameOptionsForm ← 0
   l_gameConfiguration ← 0
   l_gameConfigurationSingleton ← 0
   l_gameConfigurationCentral ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N79827 ← 0
+  jfirst_N81035 ← 0
   l_item ← 0
   l_gauge ← 0
   l_name ← 0
@@ -202,11 +202,11 @@ GameConfigurationUtil__m_updateChallange_2__pOO ← {𝕊 ⟨this, p_gameOptions
       l_size ↩ (Jm_size_0 ⟨l_gameOptionsForm⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N79827 ↩ 1
+      jfirst_N81035 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N79827)) @
-      jfirst_N79827 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N81035)) @
+      jfirst_N81035 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -254,8 +254,8 @@ GameConfigurationUtil__m_updateChallange_2__pOO ← {𝕊 ⟨this, p_gameOptions
             }⍟(0 ≠ (Jisa ⟨(Jclass ⟨l_item⟩), jcid_GameConfigurationGauge⟩)) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N79827)) @
-              jfirst_N79827 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N81035)) @
+              jfirst_N81035 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1

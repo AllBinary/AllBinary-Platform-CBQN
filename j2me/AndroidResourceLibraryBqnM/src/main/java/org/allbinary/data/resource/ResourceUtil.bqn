@@ -90,13 +90,13 @@ ResourceUtil__m_setLoadingPaths_2__pSS ← {𝕊 ⟨this, p_path, p_ext⟩:
 ResourceUtil__m_getContext_0 ← {𝕊 ⟨this⟩:
   (ResourceUtil__uget_context ⟨this⟩)
 }
-ResourceUtil__m_setContextFromActivity_1__pO ← {𝕊 ⟨this, p_activity⟩:
+ResourceUtil__m_setContextFromActivity_1__pO__xActivity ← {𝕊 ⟨this, p_activity⟩:
   l_activity ← 0
   l_activity ↩ p_activity
   (ResourceUtil__uset_context ⟨this, l_activity⟩)
   0
 }
-ResourceUtil__m_setContext_1__pO ← {𝕊 ⟨this, p_aContext⟩:
+ResourceUtil__m_setContext_1__pO__xContext ← {𝕊 ⟨this, p_aContext⟩:
   l_aContext ← 0
   l_aContext ↩ p_aContext
   (ResourceUtil__uset_context ⟨this, l_aContext⟩)
@@ -117,7 +117,7 @@ ResourceUtil__m_getResourceId_1__pS ← {𝕊 ⟨this, p_resource⟩:
     l_value
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResourceUtil__m_addResource_2__pSO ← {𝕊 ⟨this, p_resource, p_value⟩:
+ResourceUtil__m_addResource_2__pSO__xString_Integer ← {𝕊 ⟨this, p_resource, p_value⟩:
   l_resource ← 0
   l_value ← 0
   jrval ← 0
@@ -130,19 +130,19 @@ ResourceUtil__m_addResource_2__pSO ← {𝕊 ⟨this, p_resource, p_value⟩:
       {𝕤
         (ForcedLogUtil__s_log_2__hSO ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_14abb34095e2678c"⟩)⟩)⟩), l_resource⟩)⟩), this⟩)
         "jR" ! 0 = jexc
-      }⍟(0 ≠ (Jm_containsDuplicate_2__hSO ⟨this, l_resource, l_value⟩)) @
+      }⍟(0 ≠ (Jm_containsDuplicate_2__hSO__xString_Integer ⟨this, l_resource, l_value⟩)) @
     }⍟(≠´ ⟨(DebugFactory__s_getInstance_0 ⟨⟩), (NoDebug__s_getInstance_0 ⟨⟩)⟩) @
-    (Jm_put_2__hSO ⟨(ResourceUtil__uget_hashMap ⟨this⟩), l_resource, l_value⟩)
+    (Jm_put_2__hSO__xString_Integer ⟨(ResourceUtil__uget_hashMap ⟨this⟩), l_resource, l_value⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResourceUtil__m_containsDuplicate_2__pSO ← {𝕊 ⟨this, p_resource, p_value⟩:
+ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer ← {𝕊 ⟨this, p_resource, p_value⟩:
   l_resource ← 0
   l_value ← 0
   l_objectArray ← 0
   l_index ← 0
-  jfirst_N72382 ← 0
+  jfirst_N73928 ← 0
   l_integer ← 0
   jrval ← 0
   {𝕤
@@ -151,12 +151,12 @@ ResourceUtil__m_containsDuplicate_2__pSO ← {𝕊 ⟨this, p_resource, p_value�
     l_objectArray ↩ (Jm_getKeysAsArray_1__hO ⟨(HashtableUtil__s_getInstance_0 ⟨⟩), (ResourceUtil__uget_hashMap ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Jr_alen ⟨l_objectArray⟩)
-    jfirst_N72382 ↩ 1
-    jfirst_N72382 ↩ 0
+    jfirst_N73928 ↩ 1
+    jfirst_N73928 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
-          l_integer ↩ (Jm_get_1__hO ⟨(ResourceUtil__uget_hashMap ⟨this⟩), (Jr_aget ⟨l_objectArray, l_index⟩)⟩)
+          l_integer ↩ (Jm_get_1__hO__xAny ⟨(ResourceUtil__uget_hashMap ⟨this⟩), (Jr_aget ⟨l_objectArray, l_index⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -168,7 +168,7 @@ ResourceUtil__m_containsDuplicate_2__pSO ← {𝕊 ⟨this, p_resource, p_value�
               }⍟(=´ ⟨(Jm_intValue_0 ⟨l_value⟩), (Jm_intValue_0 ⟨l_integer⟩)⟩) @
             }⍟(l_value ≠ l_integer) @
           }⍟(≠´ ⟨l_resource, (Jr_aget ⟨l_objectArray, l_index⟩)⟩) @
-            jfirst_N72382 ↩ 0
+            jfirst_N73928 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -177,7 +177,7 @@ ResourceUtil__m_containsDuplicate_2__pSO ← {𝕊 ⟨this, p_resource, p_value�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResourceUtil__m_setResources_1__pO ← {𝕊 ⟨this, p_resources⟩:
+ResourceUtil__m_setResources_1__pO__xResources ← {𝕊 ⟨this, p_resources⟩:
   l_resources ← 0
   jrval ← 0
   {𝕤

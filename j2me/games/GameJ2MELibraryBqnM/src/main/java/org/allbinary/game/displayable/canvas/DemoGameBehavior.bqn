@@ -71,22 +71,22 @@ DemoGameBehavior__s_getInstance_0 ← {𝕊 ⟨⟩:
 DemoGameBehavior__m_init_0 ← {𝕊 ⟨this⟩:
   0
 }
-DemoGameBehavior__m_pause_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+DemoGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   l_allBinaryGameCanvas ↩ p_allBinaryGameCanvas
   0
 }
-DemoGameBehavior__m_unPause_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+DemoGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   l_allBinaryGameCanvas ↩ p_allBinaryGameCanvas
   0
 }
-DemoGameBehavior__m_updateTouch_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+DemoGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   l_allBinaryGameCanvas ↩ p_allBinaryGameCanvas
   0
 }
-DemoGameBehavior__m_updateScreenButtonPaintable_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+DemoGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   jrval ← 0
   {𝕤
@@ -96,27 +96,27 @@ DemoGameBehavior__m_updateScreenButtonPaintable_1__pO ← {𝕊 ⟨this, p_allBi
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DemoGameBehavior__m_setGameState_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+DemoGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   l_allBinaryGameCanvas ↩ p_allBinaryGameCanvas
   0
 }
-DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   l_allBinaryGameCanvas ↩ p_allBinaryGameCanvas
   0
 }
-DemoGameBehavior__m_updateEndGameProcessor_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+DemoGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   l_allBinaryGameCanvas ↩ p_allBinaryGameCanvas
   0
 }
-DemoGameBehavior__m_buildGame_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+DemoGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   l_allBinaryGameCanvas ↩ p_allBinaryGameCanvas
   0
 }
-DemoGameBehavior__m_run_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+DemoGameBehavior__m_run_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   l_commonStrings ← 0
   jrval ← 0
@@ -129,7 +129,7 @@ DemoGameBehavior__m_run_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DemoGameBehavior__m_setHighScore_6__pOOSLZZ ← {𝕊 ⟨this, p_abeClientInformation, p_allBinaryGameCanvas, p_name, p_score, p_autoSubmit, p_isLast⟩:
+DemoGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean ← {𝕊 ⟨this, p_abeClientInformation, p_allBinaryGameCanvas, p_name, p_score, p_autoSubmit, p_isLast⟩:
   l_abeClientInformation ← 0
   l_allBinaryGameCanvas ← 0
   l_name ← 0

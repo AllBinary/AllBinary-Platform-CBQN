@@ -140,7 +140,7 @@ CustomTextBox__m_keyPressedByDevice_2__pII ← {𝕊 ⟨this, p_keyCode, p_devic
   {𝕤
     l_keyCode ↩ p_keyCode
     l_deviceId ↩ p_deviceId
-    (Jm_putF_3__hSOU ⟨(CustomTextBox__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hU ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), l_keyCode⟩)⟩), this, (Jgetf_KEY_PRESSED ⟨(CustomTextBox__uget_gameInputStrings ⟨this⟩)⟩)⟩)
+    (Jm_putF_3__hSOU ⟨(CustomTextBox__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), l_keyCode⟩)⟩), this, (Jgetf_KEY_PRESSED ⟨(CustomTextBox__uget_gameInputStrings ⟨this⟩)⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -152,7 +152,7 @@ CustomTextBox__m_keyPressedByDevice_2__pII ← {𝕊 ⟨this, p_keyCode, p_devic
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (0 ≠ (Jm_isSubmission_1__hO ⟨l_platformKeyFactory, l_input⟩)) ◶ ⟨{𝕤
+          (0 ≠ (Jm_isSubmission_1__hO__xInput ⟨l_platformKeyFactory, l_input⟩)) ◶ ⟨{𝕤
             (Jm_keyPressed_1__hI ⟨(CustomTextBox__uget_textFieldItem ⟨this⟩), l_keyCode⟩)
             {𝕤
               "jB" ! 0
@@ -164,7 +164,7 @@ CustomTextBox__m_keyPressedByDevice_2__pII ← {𝕊 ⟨this, p_keyCode, p_devic
             }⍟(jexc ≠ 0) @
           }⟩ @
           "jB" ! 0
-            (Jm_putF_3__hSOU ⟨(CustomTextBox__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hU ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), l_keyCode⟩)⟩), this, (Jgetf_KEY_PRESSED ⟨(CustomTextBox__uget_gameInputStrings ⟨this⟩)⟩)⟩)
+            (Jm_putF_3__hSOU ⟨(CustomTextBox__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), l_keyCode⟩)⟩), this, (Jgetf_KEY_PRESSED ⟨(CustomTextBox__uget_gameInputStrings ⟨this⟩)⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -186,7 +186,7 @@ CustomTextBox__m_keyReleasedByDevice_2__pII ← {𝕊 ⟨this, p_keyCode, p_devi
   l_deviceId ↩ p_deviceId
   0
 }
-CustomTextBox__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+CustomTextBox__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
@@ -201,14 +201,14 @@ CustomTextBox__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
       (Jm_drawString_4__hUIII ⟨l_graphics, (Jm_getTitle_0 ⟨this⟩), 8, 1, 0⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jnot ⟨(J2MEUtil__s_isJ2ME_0 ⟨⟩)⟩)) @
-    (Jm_paintXY_3__hOII ⟨this, l_graphics, 8, (Ji ⟨((Jm_getHeight_0 ⟨(Jm_getFont_0 ⟨l_graphics⟩)⟩) + 2)⟩)⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨this, l_graphics, 8, (Ji ⟨((Jm_getHeight_0 ⟨(Jm_getFont_0 ⟨l_graphics⟩)⟩) + 2)⟩)⟩)
     "jR" ! 0 = jexc
-    (GameCommandCanvas__m_paint_1__hO ⟨this, l_graphics⟩)
+    (GameCommandCanvas__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CustomTextBox__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -217,7 +217,7 @@ CustomTextBox__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
     l_graphics ↩ p_graphics
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_paintXY_3__hOII ⟨(CustomTextBox__uget_textFieldItem ⟨this⟩), l_graphics, l_x, l_y⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(CustomTextBox__uget_textFieldItem ⟨this⟩), l_graphics, l_x, l_y⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

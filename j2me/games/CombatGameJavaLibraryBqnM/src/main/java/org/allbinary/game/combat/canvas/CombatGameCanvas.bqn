@@ -79,14 +79,14 @@ CombatGameCanvas__m_CombatGameCanvas_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CombatGameCanvas__m_initApp_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   jrval ← 0
   {𝕤
     l_abeClientInformation ↩ p_abeClientInformation
     (Jm_CombatGameCanvas_init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (AllBinaryGameCanvas__m_initApp_1__hO ⟨this, l_abeClientInformation⟩)
+    (AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -124,14 +124,14 @@ CombatGameCanvas__m_initConfigurablePortion_1__pI ← {𝕊 ⟨this, p_portion�
 }
 CombatGameCanvas__m_processPlayingGame_0 ← {𝕊 ⟨this⟩:
   l_index ← 0
-  jfirst_N84425 ← 0
+  jfirst_N84503 ← 0
   jrval ← 0
   {𝕤
     (AllBinaryGameCanvas__m_processPlayingGame_0 ⟨this⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Jr_alen ⟨(CombatGameCanvas__sget_basicLayerProcessor ⟨⟩)⟩)
-    jfirst_N84425 ↩ 1
-    jfirst_N84425 ↩ 0
+    jfirst_N84503 ↩ 1
+    jfirst_N84503 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -139,7 +139,7 @@ CombatGameCanvas__m_processPlayingGame_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N84425 ↩ 0
+            jfirst_N84503 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -150,14 +150,14 @@ CombatGameCanvas__m_processPlayingGame_0 ← {𝕊 ⟨this⟩:
 }
 CombatGameCanvas__m_cleanupGame_0 ← {𝕊 ⟨this⟩:
   l_index ← 0
-  jfirst_N84620 ← 0
+  jfirst_N84698 ← 0
   jrval ← 0
   {𝕤
     (AllBinaryGameCanvas__m_cleanupGame_0 ⟨this⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Jr_alen ⟨(CombatGameCanvas__sget_basicLayerProcessor ⟨⟩)⟩)
-    jfirst_N84620 ↩ 1
-    jfirst_N84620 ↩ 0
+    jfirst_N84698 ↩ 1
+    jfirst_N84698 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -165,7 +165,7 @@ CombatGameCanvas__m_cleanupGame_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N84620 ↩ 0
+            jfirst_N84698 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

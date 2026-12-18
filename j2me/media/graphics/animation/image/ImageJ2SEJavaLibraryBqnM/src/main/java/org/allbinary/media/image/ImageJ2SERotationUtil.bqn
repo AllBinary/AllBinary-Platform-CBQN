@@ -73,14 +73,14 @@ ImageJ2SERotationUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageJ2SERotationUtil__m_getRotatedImage_2__pOI ← {𝕊 ⟨this, p_bufferedImage, p_totalAngle⟩:
+ImageJ2SERotationUtil__m_getRotatedImage_2__pOI__xImage_int ← {𝕊 ⟨this, p_bufferedImage, p_totalAngle⟩:
   l_bufferedImage ← 0
   l_totalAngle ← 0
   l_bufferedImage ↩ p_bufferedImage
   l_totalAngle ↩ p_totalAngle
-  (Jm_getRotatedImageRadians_2__hOD ⟨this, l_bufferedImage, ((×´ ⟨(ImageJ2SERotationUtil__uget_TWO_PIE ⟨this⟩), l_totalAngle⟩) ÷ 360.0)⟩)
+  (Jm_getRotatedImageRadians_2__hOD__xImage_double ⟨this, l_bufferedImage, ((×´ ⟨(ImageJ2SERotationUtil__uget_TWO_PIE ⟨this⟩), l_totalAngle⟩) ÷ 360.0)⟩)
 }
-ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD ← {𝕊 ⟨this, p_bufferedImage, p_radians⟩:
+ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD__xImage_double ← {𝕊 ⟨this, p_bufferedImage, p_radians⟩:
   l_bufferedImage ← 0
   l_radians ← 0
   l_newBufferedImage ← 0
@@ -93,7 +93,7 @@ ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD ← {𝕊 ⟨this, p_buff
     (Jm_drawRotatedImageRadians_4__hOOUD ⟨this, l_bufferedImage, l_newBufferedImage, (Jm_createGraphics_0 ⟨l_newBufferedImage⟩), l_radians⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD ← {𝕊 ⟨this, p_bufferedImage, p_newBufferedImage, p_g, p_radians⟩:
+ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD__xImage_BufferedImage_Graphics2D_double ← {𝕊 ⟨this, p_bufferedImage, p_newBufferedImage, p_g, p_radians⟩:
   l_bufferedImage ← 0
   l_newBufferedImage ← 0
   l_g ← 0
@@ -113,7 +113,7 @@ ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD ← {𝕊 ⟨this, p_b
     l_newBufferedImage
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageJ2SERotationUtil__m_rotateImage_3__pOOI ← {𝕊 ⟨this, p_bufferedImage, p_newBufferedImage, p_totalAngle⟩:
+ImageJ2SERotationUtil__m_rotateImage_3__pOOI__xImage_BufferedImage_int ← {𝕊 ⟨this, p_bufferedImage, p_newBufferedImage, p_totalAngle⟩:
   l_bufferedImage ← 0
   l_newBufferedImage ← 0
   l_totalAngle ← 0
@@ -129,10 +129,10 @@ ImageJ2SERotationUtil__m_rotateImage_3__pOOI ← {𝕊 ⟨this, p_bufferedImage,
     "jR" ! 0 = jexc
     (Jm_clearRect_4__hIIII ⟨l_g, 0, 0, (Jm_getWidth_0 ⟨l_newBufferedImage⟩), (Jm_getHeight_0 ⟨l_newBufferedImage⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_drawRotatedImageRadians_4__hOOOD ⟨this, l_bufferedImage, l_newBufferedImage, l_g, ((×´ ⟨(ImageJ2SERotationUtil__uget_TWO_PIE ⟨this⟩), l_totalAngle⟩) ÷ 360.0)⟩)
+    (Jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double ⟨this, l_bufferedImage, l_newBufferedImage, l_g, ((×´ ⟨(ImageJ2SERotationUtil__uget_TWO_PIE ⟨this⟩), l_totalAngle⟩) ÷ 360.0)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI ← {𝕊 ⟨this, p_bufferedImage, p_newBufferedImage, p_totalAngle⟩:
+ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI__xImage_BufferedImage_int ← {𝕊 ⟨this, p_bufferedImage, p_newBufferedImage, p_totalAngle⟩:
   l_bufferedImage ← 0
   l_newBufferedImage ← 0
   l_totalAngle ← 0
@@ -144,10 +144,10 @@ ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI ← {𝕊 ⟨this, p_buffere
     l_totalAngle ↩ p_totalAngle
     l_g ↩ (Jm_createGraphics_0 ⟨l_newBufferedImage⟩)
     "jR" ! 0 = jexc
-    (Jm_drawRotatedImageRadians_4__hOOOD ⟨this, l_bufferedImage, l_newBufferedImage, l_g, ((×´ ⟨(ImageJ2SERotationUtil__uget_TWO_PIE ⟨this⟩), l_totalAngle⟩) ÷ 360.0)⟩)
+    (Jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double ⟨this, l_bufferedImage, l_newBufferedImage, l_g, ((×´ ⟨(ImageJ2SERotationUtil__uget_TWO_PIE ⟨this⟩), l_totalAngle⟩) ÷ 360.0)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageJ2SERotationUtil__m_getRotatedImages_3__pOII ← {𝕊 ⟨this, p_bufferedImage, p_numberOfFrames, p_totalAngle⟩:
+ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int ← {𝕊 ⟨this, p_bufferedImage, p_numberOfFrames, p_totalAngle⟩:
   l_bufferedImage ← 0
   l_numberOfFrames ← 0
   l_totalAngle ← 0
@@ -155,7 +155,7 @@ ImageJ2SERotationUtil__m_getRotatedImages_3__pOII ← {𝕊 ⟨this, p_bufferedI
   l_arc ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N72905 ← 0
+  jfirst_N72932 ← 0
   l_radians ← 0
   jrval ← 0
   {𝕤
@@ -167,23 +167,23 @@ ImageJ2SERotationUtil__m_getRotatedImages_3__pOII ← {𝕊 ⟨this, p_bufferedI
     l_arc ↩ ((×´ ⟨(ImageJ2SERotationUtil__uget_TWO_PIE ⟨this⟩), l_totalAngle⟩) ÷ 360.0)
     l_size ↩ (Jr_alen ⟨l_bufferedImageArray⟩)
     l_index ↩ 0
-    jfirst_N72905 ↩ 1
+    jfirst_N72932 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72905)) @
-    jfirst_N72905 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72932)) @
+    jfirst_N72932 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
           l_radians ↩ ((l_arc ÷ l_size) × l_index)
-          (Jr_aset ⟨l_bufferedImageArray, l_index, (Jm_getRotatedImageRadians_2__hOD ⟨this, l_bufferedImage, l_radians⟩)⟩)
+          (Jr_aset ⟨l_bufferedImageArray, l_index, (Jm_getRotatedImageRadians_2__hOD__xImage_double ⟨this, l_bufferedImage, l_radians⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72905)) @
-            jfirst_N72905 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72932)) @
+            jfirst_N72932 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -192,7 +192,7 @@ ImageJ2SERotationUtil__m_getRotatedImages_3__pOII ← {𝕊 ⟨this, p_bufferedI
     l_bufferedImageArray
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageJ2SERotationUtil__m_createSpriteImage_1__pA ← {𝕊 ⟨this, p_bufferedImageArray⟩:
+ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA ← {𝕊 ⟨this, p_bufferedImageArray⟩:
   l_bufferedImageArray ← 0
   l_columns ← 0
   l_rows ← 0
@@ -204,7 +204,7 @@ ImageJ2SERotationUtil__m_createSpriteImage_1__pA ← {𝕊 ⟨this, p_bufferedIm
   l_rowIndex ← 0
   l_nextBufferedImage ← 0
   l_index ← 0
-  jfirst_N73792 ← 0
+  jfirst_N73819 ← 0
   jrval ← 0
   {𝕤
     l_bufferedImageArray ↩ p_bufferedImageArray
@@ -228,11 +228,11 @@ ImageJ2SERotationUtil__m_createSpriteImage_1__pA ← {𝕊 ⟨this, p_bufferedIm
     l_rowIndex ↩ 0
     l_nextBufferedImage ↩ 0
     l_index ↩ 0
-    jfirst_N73792 ↩ 1
+    jfirst_N73819 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73792)) @
-    jfirst_N73792 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73819)) @
+    jfirst_N73819 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -251,8 +251,8 @@ ImageJ2SERotationUtil__m_createSpriteImage_1__pA ← {𝕊 ⟨this, p_bufferedIm
           l_columnIndex ↩ (Ji ⟨(l_columnIndex + 1)⟩)
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73792)) @
-            jfirst_N73792 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73819)) @
+            jfirst_N73819 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

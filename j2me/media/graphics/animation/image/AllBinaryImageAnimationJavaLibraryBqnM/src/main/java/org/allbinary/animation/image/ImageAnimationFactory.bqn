@@ -77,7 +77,7 @@ ImageAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨this, p_instanceId⟩:
     "jR" ! 0 = jexc
     l_openGLUtil ↩ (OpenGLUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_scaledImage ↩ (Jm_addImage_1__hO ⟨l_openGLUtil, l_scaledImage⟩)
+    l_scaledImage ↩ (Jm_addImage_1__hO__xImage ⟨l_openGLUtil, l_scaledImage⟩)
     "jR" ! 0 = jexc
     (((Jgetf_dx ⟨(ImageAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩) ≠ 0) ◶ ⟨{𝕤 ⋄ ((Jgetf_dy ⟨(ImageAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩) ≠ 0)}, 1⟩ @) ◶ ⟨{𝕤
       (ImageAnimation__new_2 ⟨l_scaledImage, (Jm_getOrCreateInstance_0 ⟨(ImageAnimationFactory__uget_animationBehaviorFactory ⟨this⟩)⟩)⟩)

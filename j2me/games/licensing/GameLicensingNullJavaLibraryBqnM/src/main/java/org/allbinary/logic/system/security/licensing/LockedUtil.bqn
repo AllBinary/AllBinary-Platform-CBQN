@@ -65,7 +65,7 @@ LockedUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
 LockedUtil__m_isLocked_0 ← {𝕊 ⟨this⟩:
   1
 }
-LockedUtil__m_isLockedFeature_1__pO ← {𝕊 ⟨this, p_lockableFeatrue⟩:
+LockedUtil__m_isLockedFeature_1__pO__xLockableFeature ← {𝕊 ⟨this, p_lockableFeatrue⟩:
   l_lockableFeatrue ← 0
   l_lockableFeatrue ↩ p_lockableFeatrue
   1

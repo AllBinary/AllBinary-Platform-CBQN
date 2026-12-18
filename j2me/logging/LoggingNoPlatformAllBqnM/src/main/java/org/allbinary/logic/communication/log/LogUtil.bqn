@@ -63,7 +63,7 @@ LogUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogUtil__m_putL_1__pO ← {𝕊 ⟨this, p_log⟩:
+LogUtil__m_putL_1__pO__xLog ← {𝕊 ⟨this, p_log⟩:
   l_log ← 0
   l_specialMessage ← 0
   l_anyType ← 0
@@ -85,7 +85,7 @@ LogUtil__m_putL_1__pO ← {𝕊 ⟨this, p_log⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogUtil__m_putF_3__pSOS ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName⟩:
+LogUtil__m_putF_3__pSOS__xString_Any_String ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName⟩:
   l_specialMessage ← 0
   l_anyType ← 0
   l_functionName ← 0
@@ -113,7 +113,7 @@ LogUtil__m_putFS_3__pSSS ← {𝕊 ⟨this, p_specialMessage, p_className, p_fun
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogUtil__m_put_4__pSOSO ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName, p_exception⟩:
+LogUtil__m_put_4__pSOSO__xString_Any_String_Any ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName, p_exception⟩:
   l_specialMessage ← 0
   l_anyType ← 0
   l_functionName ← 0

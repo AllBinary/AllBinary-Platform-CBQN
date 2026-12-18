@@ -79,7 +79,7 @@ TestInputAutomationActionWorker__m_process_0 ← {𝕊 ⟨this⟩:
   l_inputTypeNameArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71549 ← 0
+  jfirst_N71592 ← 0
   l_inputTypeNameString ← 0
   l_robot ← 0
   jrval ← 0
@@ -94,11 +94,11 @@ TestInputAutomationActionWorker__m_process_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_inputTypeNameArray⟩)
     l_index ↩ 0
-    jfirst_N71549 ↩ 1
+    jfirst_N71592 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71549)) @
-    jfirst_N71549 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71592)) @
+    jfirst_N71592 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -118,8 +118,8 @@ TestInputAutomationActionWorker__m_process_0 ← {𝕊 ⟨this⟩:
           }⍟((TestInputAutomationActionWorker__uget_sleep ⟨this⟩) > 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71549)) @
-            jfirst_N71549 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71592)) @
+            jfirst_N71592 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

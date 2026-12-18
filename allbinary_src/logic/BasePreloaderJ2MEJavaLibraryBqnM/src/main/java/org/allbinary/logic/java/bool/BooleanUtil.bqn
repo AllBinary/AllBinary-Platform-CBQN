@@ -118,7 +118,7 @@ BooleanUtil__m_isStringBoolean_1__pS ← {𝕊 ⟨this, p_booleanString⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BooleanUtil__m_toStringFromBooleanArray_1__pA ← {𝕊 ⟨this, p_booleanArray⟩:
+BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA ← {𝕊 ⟨this, p_booleanArray⟩:
   l_booleanArray ← 0
   l_stringMaker ← 0
   l_size ← 0

@@ -42,9 +42,9 @@ HtmlPasswordInput__init_4 ← {𝕊 ⟨this, p_before, p_name, p_value, p_after�
     (HtmlLengthInput__init_5 ⟨this, l_before, (Jgetf_PASSWORD ⟨(HtmlInputData__s_getInstance_0 ⟨⟩)⟩), l_name, l_value, l_after⟩)
     "jR" ! 0 = jexc
     (HtmlPasswordInput__initFields ⟨this⟩)
-    (HtmlPasswordInput__u_setSize_1__hO ⟨this, (Integer__new_1 ⟨32⟩)⟩)
+    (HtmlPasswordInput__u_setSize_1__hO__xInteger ⟨this, (Integer__new_1 ⟨32⟩)⟩)
     "jR" ! 0 = jexc
-    (HtmlPasswordInput__u_setMaxLength_1__hO ⟨this, (Integer__new_1 ⟨128⟩)⟩)
+    (HtmlPasswordInput__u_setMaxLength_1__hO__xInteger ⟨this, (Integer__new_1 ⟨128⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -57,7 +57,7 @@ LockablePaintable__new_1 ← {𝕊 ⟨p_lockedIndex⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LockablePaintable__m_paint_4__pOIII ← {𝕊 ⟨this, p_graphics, p_currentIndex, p_x, p_y⟩:
+LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int ← {𝕊 ⟨this, p_graphics, p_currentIndex, p_x, p_y⟩:
   l_graphics ← 0
   l_currentIndex ← 0
   l_x ← 0
@@ -69,7 +69,7 @@ LockablePaintable__m_paint_4__pOIII ← {𝕊 ⟨this, p_graphics, p_currentInde
     l_x ↩ p_x
     l_y ↩ p_y
     {𝕤
-      (Jm_paintXY_3__hOII ⟨(Jm_getAnimation_0 ⟨this⟩), l_graphics, l_x, l_y⟩)
+      (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(Jm_getAnimation_0 ⟨this⟩), l_graphics, l_x, l_y⟩)
       "jR" ! 0 = jexc
     }⍟((0 ≠ (Jm_isLocked_0 ⟨(LockedUtil__s_getInstance_0 ⟨⟩)⟩)) ◶ ⟨0, {𝕤 ⋄ (≥´ ⟨l_currentIndex, (Jm_getLockedIndex_0 ⟨this⟩)⟩)}⟩ @) @
     0

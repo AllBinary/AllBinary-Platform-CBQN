@@ -68,7 +68,7 @@ LevelLayersFinder__s_getInstance_0 ← {𝕊 ⟨⟩:
   (LevelLayersFinder__clinit ⟨⟩)
   (LevelLayersFinder__sget_instance ⟨⟩)
 }
-LevelLayersFinder__m_get_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
+LevelLayersFinder__m_get_1__pO__xABHashtable ← {𝕊 ⟨this, p_hashtable⟩:
   l_hashtable ← 0
   l_smallIntegerSingletonFactory ← 0
   l_list ← 0
@@ -90,12 +90,12 @@ LevelLayersFinder__m_get_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
     l_cachedIntegerCanBeNull ↩ 0
     {𝕤
       {𝕤
-        (0 ≠ (Jm_hasMoreElements_1__hO ⟨(LevelLayersFinder__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
-          l_layerHashtableCanBeNull ↩ (Jm_get_1__hO ⟨l_hashtable, (Jm_nextElement_1__hO ⟨(LevelLayersFinder__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)⟩)
+        (0 ≠ (Jm_hasMoreElements_1__hO__xEnumeration ⟨(LevelLayersFinder__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
+          l_layerHashtableCanBeNull ↩ (Jm_get_1__hO__xAny ⟨l_hashtable, (Jm_nextElement_1__hO__xEnumeration ⟨(LevelLayersFinder__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_integerCanBeNull ↩ (Jm_get_1__hO ⟨l_layerHashtableCanBeNull, (Layer__sget_ID ⟨⟩)⟩)
+          l_integerCanBeNull ↩ (Jm_get_1__hO__xAny ⟨l_layerHashtableCanBeNull, (Layer__sget_ID ⟨⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -104,11 +104,11 @@ LevelLayersFinder__m_get_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_add_1__hO ⟨l_list, l_cachedIntegerCanBeNull⟩)
+            (Jm_add_1__hO__xInteger ⟨l_list, l_cachedIntegerCanBeNull⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-          }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨l_list, l_cachedIntegerCanBeNull⟩)⟩)) @
+          }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xInteger ⟨l_list, l_cachedIntegerCanBeNull⟩)⟩)) @
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -47,7 +47,7 @@ OpenGLESStrings__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESStrings__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
+OpenGLESStrings__m_set_1__pO__xGL10 ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   jrval ← 0
   {𝕤
@@ -57,21 +57,7 @@ OpenGLESStrings__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESStrings__m_initFont_3__pOII ← {𝕊 ⟨this, p_gl, p_width, p_height⟩:
-  l_gl ← 0
-  l_width ← 0
-  l_height ← 0
-  jrval ← 0
-  {𝕤
-    l_gl ↩ p_gl
-    l_width ↩ p_width
-    l_height ↩ p_height
-    (Jthrow ⟨(RuntimeException__new_0 ⟨⟩)⟩)
-    "jR" ! 0 = jexc
-    0
-  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
-}
-OpenGLESStrings__m_update_3__pOII ← {𝕊 ⟨this, p_gl, p_width, p_height⟩:
+OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int ← {𝕊 ⟨this, p_gl, p_width, p_height⟩:
   l_gl ← 0
   l_width ← 0
   l_height ← 0
@@ -85,7 +71,21 @@ OpenGLESStrings__m_update_3__pOII ← {𝕊 ⟨this, p_gl, p_width, p_height⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESStrings__m_drawChar_6__pOOCIII ← {𝕊 ⟨this, p_gl, p_graphics, p_character, p_x, p_y, p_anchor⟩:
+OpenGLESStrings__m_update_3__pOII__xGL10_int_int ← {𝕊 ⟨this, p_gl, p_width, p_height⟩:
+  l_gl ← 0
+  l_width ← 0
+  l_height ← 0
+  jrval ← 0
+  {𝕤
+    l_gl ↩ p_gl
+    l_width ↩ p_width
+    l_height ↩ p_height
+    (Jthrow ⟨(RuntimeException__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
+    0
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int ← {𝕊 ⟨this, p_gl, p_graphics, p_character, p_x, p_y, p_anchor⟩:
   l_gl ← 0
   l_graphics ← 0
   l_character ← 0
@@ -105,7 +105,7 @@ OpenGLESStrings__m_drawChar_6__pOOCIII ← {𝕊 ⟨this, p_gl, p_graphics, p_ch
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESStrings__m_drawChars_8__pOOAIIIII ← {𝕊 ⟨this, p_gl, p_graphics, p_data, p_offset, p_length, p_x, p_y, p_anchor⟩:
+OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int ← {𝕊 ⟨this, p_gl, p_graphics, p_data, p_offset, p_length, p_x, p_y, p_anchor⟩:
   l_gl ← 0
   l_graphics ← 0
   l_data ← 0
@@ -129,7 +129,7 @@ OpenGLESStrings__m_drawChars_8__pOOAIIIII ← {𝕊 ⟨this, p_gl, p_graphics, p
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESStrings__m_drawString_6__pOOSIII ← {𝕊 ⟨this, p_gl, p_graphics, p_string, p_x, p_y, p_anchor⟩:
+OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int ← {𝕊 ⟨this, p_gl, p_graphics, p_string, p_x, p_y, p_anchor⟩:
   l_gl ← 0
   l_graphics ← 0
   l_string ← 0
@@ -149,7 +149,7 @@ OpenGLESStrings__m_drawString_6__pOOSIII ← {𝕊 ⟨this, p_gl, p_graphics, p_
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESStrings__m_drawSubstring_8__pOOSIIIII ← {𝕊 ⟨this, p_gl, p_graphics, p_string, p_offset, p_len, p_x, p_y, p_anchor⟩:
+OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int ← {𝕊 ⟨this, p_gl, p_graphics, p_string, p_offset, p_len, p_x, p_y, p_anchor⟩:
   l_gl ← 0
   l_graphics ← 0
   l_string ← 0
@@ -183,7 +183,7 @@ OpenGLESStrings__m_charWidth_1__pC ← {𝕊 ⟨this, p_ch⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESStrings__m_charsWidth_3__pAII ← {𝕊 ⟨this, p_ch, p_offset, p_length⟩:
+OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int ← {𝕊 ⟨this, p_ch, p_offset, p_length⟩:
   l_ch ← 0
   l_offset ← 0
   l_length ← 0

@@ -179,7 +179,7 @@ MultipassWaypointPathRunnable__m_processFirstRunnable_0 ← {𝕊 ⟨this⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(l_geographicMapCellPosition = 0) @
-          (MultipassWaypointPathRunnable__uset_pathFindingInfo ⟨this, (Jm_getPathFindingInfo_1__hO ⟨(Jm_getWaypoint_0 ⟨(Jm_getWaypointBehavior_0 ⟨(MultipassWaypointPathRunnable__uget_targetPathFindingLayer ⟨this⟩)⟩)⟩), l_geographicMapCellPosition⟩)⟩)
+          (MultipassWaypointPathRunnable__uset_pathFindingInfo ⟨this, (Jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition ⟨(Jm_getWaypoint_0 ⟨(Jm_getWaypointBehavior_0 ⟨(MultipassWaypointPathRunnable__uget_targetPathFindingLayer ⟨this⟩)⟩)⟩), l_geographicMapCellPosition⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -302,14 +302,14 @@ MultipassWaypointPathRunnable__m_processEndRunnable_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass FirstRunnable extends WaypointPathRunnableBase
+# jclass FirstRunnable extends ARunnable
 # jfield FirstRunnable jouter multipassWaypointPathRunnable
 # jouter FirstRunnable MultipassWaypointPathRunnable
 firstRunnable__sinit ← 0
 FirstRunnable__clinit ← {𝕊 ⟨⟩:
   (firstRunnable__sinit ≠ 0) ◶ ⟨{𝕤
     firstRunnable__sinit ↩ 1
-    (WaypointPathRunnableBase__clinit ⟨⟩)
+    (ARunnable__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -318,45 +318,46 @@ FirstRunnable__clinit ← {𝕊 ⟨⟩:
 FirstRunnable__initFields ← {𝕊 ⟨this⟩:
   0
 }
-MultipassWaypointPathRunnable__init_1 ← {𝕊 ⟨this, p_multipassWaypointPathRunnable⟩:
+FirstRunnable__init_2 ← {𝕊 ⟨this, p_jouter, p_multipassWaypointPathRunnable⟩:
   l_multipassWaypointPathRunnable ← 0
   jrval ← 0
   {𝕤
+    (FirstRunnable__uset_jouter ⟨this, p_jouter⟩)
     l_multipassWaypointPathRunnable ↩ p_multipassWaypointPathRunnable
-    (WaypointPathRunnableBase__init_0 ⟨this⟩)
+    (ARunnable__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (MultipassWaypointPathRunnable__initFields ⟨this⟩)
-    (MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable ⟨this, l_multipassWaypointPathRunnable⟩)
+    (FirstRunnable__initFields ⟨this⟩)
+    (FirstRunnable__uset_multipassWaypointPathRunnable ⟨this, l_multipassWaypointPathRunnable⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultipassWaypointPathRunnable__new_1 ← {𝕊 ⟨p_multipassWaypointPathRunnable⟩:
+FirstRunnable__new_2 ← {𝕊 ⟨p_jouter, p_multipassWaypointPathRunnable⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (MultipassWaypointPathRunnable__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable⟩)
-    (MultipassWaypointPathRunnable__init_1 ⟨this, p_multipassWaypointPathRunnable⟩)
+    (FirstRunnable__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_FirstRunnable, jsize_FirstRunnable⟩)
+    (FirstRunnable__init_2 ⟨this, p_jouter, p_multipassWaypointPathRunnable⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultipassWaypointPathRunnable__m_run_0 ← {𝕊 ⟨this⟩:
+FirstRunnable__m_run_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_processFirstRunnable_0 ⟨(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable ⟨this⟩)⟩)
+    (Jm_processFirstRunnable_0 ⟨(FirstRunnable__uget_multipassWaypointPathRunnable ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass SecondRunnable extends WaypointPathRunnableBase
+# jclass SecondRunnable extends ARunnable
 # jfield SecondRunnable jouter multipassWaypointPathRunnable
 # jouter SecondRunnable MultipassWaypointPathRunnable
 secondRunnable__sinit ← 0
 SecondRunnable__clinit ← {𝕊 ⟨⟩:
   (secondRunnable__sinit ≠ 0) ◶ ⟨{𝕤
     secondRunnable__sinit ↩ 1
-    (WaypointPathRunnableBase__clinit ⟨⟩)
+    (ARunnable__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -365,45 +366,46 @@ SecondRunnable__clinit ← {𝕊 ⟨⟩:
 SecondRunnable__initFields ← {𝕊 ⟨this⟩:
   0
 }
-MultipassWaypointPathRunnable__init_1 ← {𝕊 ⟨this, p_multipassWaypointPathRunnable⟩:
+SecondRunnable__init_2 ← {𝕊 ⟨this, p_jouter, p_multipassWaypointPathRunnable⟩:
   l_multipassWaypointPathRunnable ← 0
   jrval ← 0
   {𝕤
+    (SecondRunnable__uset_jouter ⟨this, p_jouter⟩)
     l_multipassWaypointPathRunnable ↩ p_multipassWaypointPathRunnable
-    (WaypointPathRunnableBase__init_0 ⟨this⟩)
+    (ARunnable__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (MultipassWaypointPathRunnable__initFields ⟨this⟩)
-    (MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable ⟨this, l_multipassWaypointPathRunnable⟩)
+    (SecondRunnable__initFields ⟨this⟩)
+    (SecondRunnable__uset_multipassWaypointPathRunnable ⟨this, l_multipassWaypointPathRunnable⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultipassWaypointPathRunnable__new_1 ← {𝕊 ⟨p_multipassWaypointPathRunnable⟩:
+SecondRunnable__new_2 ← {𝕊 ⟨p_jouter, p_multipassWaypointPathRunnable⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (MultipassWaypointPathRunnable__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable⟩)
-    (MultipassWaypointPathRunnable__init_1 ⟨this, p_multipassWaypointPathRunnable⟩)
+    (SecondRunnable__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_SecondRunnable, jsize_SecondRunnable⟩)
+    (SecondRunnable__init_2 ⟨this, p_jouter, p_multipassWaypointPathRunnable⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultipassWaypointPathRunnable__m_run_0 ← {𝕊 ⟨this⟩:
+SecondRunnable__m_run_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_processSecondRunnable_0 ⟨(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable ⟨this⟩)⟩)
+    (Jm_processSecondRunnable_0 ⟨(SecondRunnable__uget_multipassWaypointPathRunnable ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass EndRunnable extends WaypointPathRunnableBase
+# jclass EndRunnable extends ARunnable
 # jfield EndRunnable jouter multipassWaypointPathRunnable
 # jouter EndRunnable MultipassWaypointPathRunnable
 endRunnable__sinit ← 0
 EndRunnable__clinit ← {𝕊 ⟨⟩:
   (endRunnable__sinit ≠ 0) ◶ ⟨{𝕤
     endRunnable__sinit ↩ 1
-    (WaypointPathRunnableBase__clinit ⟨⟩)
+    (ARunnable__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -412,33 +414,34 @@ EndRunnable__clinit ← {𝕊 ⟨⟩:
 EndRunnable__initFields ← {𝕊 ⟨this⟩:
   0
 }
-MultipassWaypointPathRunnable__init_1 ← {𝕊 ⟨this, p_multipassWaypointPathRunnable⟩:
+EndRunnable__init_2 ← {𝕊 ⟨this, p_jouter, p_multipassWaypointPathRunnable⟩:
   l_multipassWaypointPathRunnable ← 0
   jrval ← 0
   {𝕤
+    (EndRunnable__uset_jouter ⟨this, p_jouter⟩)
     l_multipassWaypointPathRunnable ↩ p_multipassWaypointPathRunnable
-    (WaypointPathRunnableBase__init_0 ⟨this⟩)
+    (ARunnable__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (MultipassWaypointPathRunnable__initFields ⟨this⟩)
-    (MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable ⟨this, l_multipassWaypointPathRunnable⟩)
+    (EndRunnable__initFields ⟨this⟩)
+    (EndRunnable__uset_multipassWaypointPathRunnable ⟨this, l_multipassWaypointPathRunnable⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultipassWaypointPathRunnable__new_1 ← {𝕊 ⟨p_multipassWaypointPathRunnable⟩:
+EndRunnable__new_2 ← {𝕊 ⟨p_jouter, p_multipassWaypointPathRunnable⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (MultipassWaypointPathRunnable__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable⟩)
-    (MultipassWaypointPathRunnable__init_1 ⟨this, p_multipassWaypointPathRunnable⟩)
+    (EndRunnable__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_EndRunnable, jsize_EndRunnable⟩)
+    (EndRunnable__init_2 ⟨this, p_jouter, p_multipassWaypointPathRunnable⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultipassWaypointPathRunnable__m_run_0 ← {𝕊 ⟨this⟩:
+EndRunnable__m_run_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_processEndRunnable_0 ⟨(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable ⟨this⟩)⟩)
+    (Jm_processEndRunnable_0 ⟨(EndRunnable__uget_multipassWaypointPathRunnable ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

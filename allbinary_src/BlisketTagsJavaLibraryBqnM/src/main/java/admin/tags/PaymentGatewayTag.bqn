@@ -40,9 +40,9 @@ PaymentGatewayTag__init_0 ← {𝕊 ⟨this⟩:
     (TableTag__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (PaymentGatewayTag__initFields ⟨this⟩)
-    (Jm_setTagHelperFactory_1__hO ⟨this, (PaymentGatewayHelperFactory__new_0 ⟨⟩)⟩)
+    (Jm_setTagHelperFactory_1__hO__xPaymentGatewayHelperFactory ⟨this, (PaymentGatewayHelperFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setTagRequestHelperFactory_1__hO ⟨this, (PaymentGatewayHelperFactory__new_0 ⟨⟩)⟩)
+    (Jm_setTagRequestHelperFactory_1__hO__xPaymentGatewayHelperFactory ⟨this, (PaymentGatewayHelperFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

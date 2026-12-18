@@ -68,17 +68,17 @@ ThreadFactoryUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ThreadFactoryUtil__clinit ⟨⟩)
   (ThreadFactoryUtil__sget_instance ⟨⟩)
 }
-ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO ← {𝕊 ⟨this, p_runnable⟩:
+ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface ← {𝕊 ⟨this, p_runnable⟩:
   l_runnable ← 0
   l_runnable ↩ p_runnable
-  (Jm_getInstanceType_2__hOI ⟨this, l_runnable, (Jm_getType_0 ⟨l_runnable⟩)⟩)
+  (Jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int ⟨this, l_runnable, (Jm_getType_0 ⟨l_runnable⟩)⟩)
 }
-ThreadFactoryUtil__m_getInstanceForRunnable_1__pO ← {𝕊 ⟨this, p_runnable⟩:
+ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable ← {𝕊 ⟨this, p_runnable⟩:
   l_runnable ← 0
   l_runnable ↩ p_runnable
-  (Jm_getInstanceType_2__hOI ⟨this, l_runnable, (Jm_getType_0 ⟨l_runnable⟩)⟩)
+  (Jm_getInstanceType_2__hOI__xABRunnable_int ⟨this, l_runnable, (Jm_getType_0 ⟨l_runnable⟩)⟩)
 }
-ThreadFactoryUtil__m_getInstanceType_2__pOI ← {𝕊 ⟨this, p_runnable, p_type⟩:
+ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int ← {𝕊 ⟨this, p_runnable, p_type⟩:
   l_runnable ← 0
   l_type ← 0
   l_commonStrings ← 0
@@ -93,20 +93,20 @@ ThreadFactoryUtil__m_getInstanceType_2__pOI ← {𝕊 ⟨this, p_runnable, p_typ
     "jR" ! 0 = jexc
     {𝕤
       ((=´ ⟨l_type, (DemoCanvas__sget_TYPE ⟨⟩)⟩) ◶ ⟨{𝕤 ⋄ (=´ ⟨l_type, (AllBinaryGameCanvas__sget_TYPE ⟨⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤
-        (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_5d7dbc3ff0239ef0"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_runnable⟩)⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨l_commonStrings⟩)⟩)
+        (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_5d7dbc3ff0239ef0"⟩)⟩)⟩), (Jm_toString_1__hO__xRunnable ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_runnable⟩)⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨l_commonStrings⟩)⟩)
         "jR" ! 0 = jexc
         l_primaryThreadPool ↩ (PrimaryThreadPool__s_getInstance_0 ⟨⟩)
         "jR" ! 0 = jexc
-        (Jm_runTask_1__hO ⟨l_primaryThreadPool, l_runnable⟩)
+        (Jm_runTask_1__hO__xRunnable ⟨l_primaryThreadPool, l_runnable⟩)
         "jR" ! 0 = jexc
       }, {𝕤
         l_demoGameSingleThreadStartRunnable ↩ (RunnableCanvasSingleThreadStartRunnable__new_1 ⟨l_runnable⟩)
         "jR" ! 0 = jexc
-        (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f3b8e0761c17e851"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_runnable⟩)⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨l_commonStrings⟩)⟩)
+        (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f3b8e0761c17e851"⟩)⟩)⟩), (Jm_toString_1__hO__xRunnable ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_runnable⟩)⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨l_commonStrings⟩)⟩)
         "jR" ! 0 = jexc
         l_primaryThreadPool ↩ (PrimaryThreadPool__s_getInstance_0 ⟨⟩)
         "jR" ! 0 = jexc
-        (Jm_runTask_1__hO ⟨l_primaryThreadPool, l_demoGameSingleThreadStartRunnable⟩)
+        (Jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable ⟨l_primaryThreadPool, l_demoGameSingleThreadStartRunnable⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }⍟(0 ≠ (J2MEUtil__s_isHTML_0 ⟨⟩)) @
@@ -117,7 +117,7 @@ ThreadFactoryUtil__m_getInstanceType_2__pOI ← {𝕊 ⟨this, p_runnable, p_typ
     l_thread
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ThreadFactoryUtil__m_start_1__pO ← {𝕊 ⟨this, p_thread⟩:
+ThreadFactoryUtil__m_start_1__pO__xThread ← {𝕊 ⟨this, p_thread⟩:
   l_thread ← 0
   jrval ← 0
   {𝕤

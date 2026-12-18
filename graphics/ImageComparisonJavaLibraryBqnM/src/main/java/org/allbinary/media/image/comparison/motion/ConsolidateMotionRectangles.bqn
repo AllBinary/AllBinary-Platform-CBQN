@@ -50,7 +50,7 @@ ConsolidateMotionRectangles__init_1 ← {𝕊 ⟨this, p_motionRectangles⟩:
   l_vector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N69119 ← 0
+  jfirst_N69146 ← 0
   l_motionRectangle ← 0
   jrval ← 0
   {𝕤
@@ -63,11 +63,11 @@ ConsolidateMotionRectangles__init_1 ← {𝕊 ⟨this, p_motionRectangles⟩:
     l_size ↩ (Jm_size_0 ⟨l_vector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N69119 ↩ 1
+    jfirst_N69146 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69119)) @
-    jfirst_N69119 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69146)) @
+    jfirst_N69146 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -81,8 +81,8 @@ ConsolidateMotionRectangles__init_1 ← {𝕊 ⟨this, p_motionRectangles⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69119)) @
-            jfirst_N69119 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69146)) @
+            jfirst_N69146 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -109,10 +109,10 @@ ConsolidateMotionRectangles__m_consolidateMotionRectangles_0 ← {𝕊 ⟨this�
   l_removeVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N69561 ← 0
+  jfirst_N69588 ← 0
   l_motionRectangle ← 0
   l_i ← 0
-  jfirst_N69635 ← 0
+  jfirst_N69662 ← 0
   l_motionRectangle2 ← 0
   l_rectangle ← 0
   l_rectangle2 ← 0
@@ -131,11 +131,11 @@ ConsolidateMotionRectangles__m_consolidateMotionRectangles_0 ← {𝕊 ⟨this�
     l_size ↩ (Jm_size_0 ⟨l_vector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N69561 ↩ 1
+    jfirst_N69588 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69561)) @
-    jfirst_N69561 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69588)) @
+    jfirst_N69588 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -144,11 +144,11 @@ ConsolidateMotionRectangles__m_consolidateMotionRectangles_0 ← {𝕊 ⟨this�
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_i ↩ (Ji ⟨(l_index + 1)⟩)
-          jfirst_N69635 ↩ 1
+          jfirst_N69662 ↩ 1
           {𝕤
             l_i ↩ (Ji ⟨(l_i + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N69635)) @
-          jfirst_N69635 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N69662)) @
+          jfirst_N69662 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_i, (Jm_size_0 ⟨l_vector⟩)⟩))) ◶ ⟨0, {𝕤
@@ -169,15 +169,15 @@ ConsolidateMotionRectangles__m_consolidateMotionRectangles_0 ← {𝕊 ⟨this�
                 l_rightX ↩ (Ji ⟨(+´ ⟨(Jgetf_x ⟨l_rectangle2⟩), (Jgetf_width ⟨l_rectangle2⟩)⟩)⟩)
                 l_bottomY ↩ (Ji ⟨(+´ ⟨(Jgetf_y ⟨l_rectangle2⟩), (Jgetf_height ⟨l_rectangle2⟩)⟩)⟩)
                 {𝕤
-                  (Jm_add_1__hO ⟨l_removeVector, l_motionRectangle2⟩)
+                  (Jm_add_1__hO__xMotionRectangle ⟨l_removeVector, l_motionRectangle2⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⍟((((≤´ ⟨(Jgetf_x ⟨l_rectangle⟩), (Jgetf_x ⟨l_rectangle2⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (≤´ ⟨(Jgetf_y ⟨l_rectangle⟩), (Jgetf_y ⟨l_rectangle2⟩)⟩)}⟩ @) ∧ (l_x2 ≥ l_rightX)) ∧ (l_y2 ≥ l_bottomY)) @
                   {𝕤
                     l_i ↩ (Ji ⟨(l_i + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N69635)) @
-                  jfirst_N69635 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N69662)) @
+                  jfirst_N69662 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -187,24 +187,24 @@ ConsolidateMotionRectangles__m_consolidateMotionRectangles_0 ← {𝕊 ⟨this�
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69561)) @
-            jfirst_N69561 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69588)) @
+            jfirst_N69588 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_remove_1__hO ⟨this, l_removeVector⟩)
+    (Jm_remove_1__hO__xBasicArrayList ⟨this, l_removeVector⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ConsolidateMotionRectangles__m_remove_1__pO ← {𝕊 ⟨this, p_removeVector⟩:
+ConsolidateMotionRectangles__m_remove_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_removeVector⟩:
   l_removeVector ← 0
   l_vector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N70515 ← 0
+  jfirst_N70542 ← 0
   jrval ← 0
   {𝕤
     l_removeVector ↩ p_removeVector
@@ -213,11 +213,11 @@ ConsolidateMotionRectangles__m_remove_1__pO ← {𝕊 ⟨this, p_removeVector⟩
     l_size ↩ (Jm_size_0 ⟨l_removeVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N70515 ↩ 1
+    jfirst_N70542 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70515)) @
-    jfirst_N70515 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70542)) @
+    jfirst_N70542 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -227,8 +227,8 @@ ConsolidateMotionRectangles__m_remove_1__pO ← {𝕊 ⟨this, p_removeVector⟩
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70515)) @
-            jfirst_N70515 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70542)) @
+            jfirst_N70542 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

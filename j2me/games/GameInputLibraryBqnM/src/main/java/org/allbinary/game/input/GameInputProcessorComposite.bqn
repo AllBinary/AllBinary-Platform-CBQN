@@ -69,7 +69,7 @@ GameInputProcessorComposite__m_update_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_onInput_1__hO ⟨(GameInputProcessorComposite__uget_gameInputProcessorInterface ⟨this⟩), l_list⟩)
+          (Jm_onInput_1__hO__xBasicArrayList ⟨(GameInputProcessorComposite__uget_gameInputProcessorInterface ⟨this⟩), l_list⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

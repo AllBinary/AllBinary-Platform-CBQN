@@ -58,7 +58,7 @@ NullEventListener__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullEventListener__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_eventObject ↩ p_eventObject
   0

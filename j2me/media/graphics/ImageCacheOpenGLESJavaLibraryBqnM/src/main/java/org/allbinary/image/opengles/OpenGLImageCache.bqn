@@ -64,27 +64,27 @@ OpenGLImageCache__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLImageCache__m_addListener_1__pO ← {𝕊 ⟨this, p_renderer⟩:
+OpenGLImageCache__m_addListener_1__pO__xAny ← {𝕊 ⟨this, p_renderer⟩:
   l_renderer ← 0
   l_renderer ↩ p_renderer
   (OpenGLImageCache__uset_renderer ⟨this, l_renderer⟩)
   0
 }
-OpenGLImageCache__m_update_1__pO ← {𝕊 ⟨this, p_gl⟩:
+OpenGLImageCache__m_update_1__pO__xGL10 ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_index ← 0
-  jfirst_N77471 ← 0
+  jfirst_N77576 ← 0
   l_openGLESImage ← 0
   jrval ← 0
   {𝕤
     l_gl ↩ p_gl
     (OpenGLImageCache__uset_gl ⟨this, l_gl⟩)
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨(OpenGLImageCache__uget_list ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N77471 ↩ 1
+    jfirst_N77576 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77471)) @
-    jfirst_N77471 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N77576)) @
+    jfirst_N77576 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -93,15 +93,15 @@ OpenGLImageCache__m_update_1__pO ← {𝕊 ⟨this, p_gl⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_set_1__hO ⟨l_openGLESImage, l_gl⟩)
+            (Jm_set_1__hO__xGL10 ⟨l_openGLESImage, l_gl⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(≠´ ⟨l_openGLESImage, (OpenGLESImage__sget_NULL_OPENGL_IMAGE ⟨⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77471)) @
-            jfirst_N77471 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N77576)) @
+            jfirst_N77576 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -136,16 +136,16 @@ OpenGLImageCache__m_createImage_3__pSII ← {𝕊 ⟨this, p_caller, p_width, p_
     l_height ↩ l_textureSize
     l_image2 ↩ (Jm_get_3__hSII ⟨(OpenGLImageCache__uget_imageCache ⟨this⟩), l_caller, l_width, l_height⟩)
     "jR" ! 0 = jexc
-    l_image ↩ (Jm_encapsulate_1__hO ⟨(OpenGLImageCache__uget_preResourceImageUtil ⟨this⟩), l_image2⟩)
+    l_image ↩ (Jm_encapsulate_1__hO__xImage ⟨(OpenGLImageCache__uget_preResourceImageUtil ⟨this⟩), l_image2⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_add_1__hO ⟨(OpenGLImageCache__uget_list ⟨this⟩), l_image⟩)
+      (Jm_add_1__hO__xImage ⟨(OpenGLImageCache__uget_list ⟨this⟩), l_image⟩)
       "jR" ! 0 = jexc
     }⍟(≠´ ⟨l_image, (NullImage__sget_NULL_IMAGE ⟨⟩)⟩) @
     l_image
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLImageCache__m_createImageFromInputStream_2__pOO ← {𝕊 ⟨this, p_key, p_inputStream⟩:
+OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream ← {𝕊 ⟨this, p_key, p_inputStream⟩:
   l_key ← 0
   l_inputStream ← 0
   l_cachedImage ← 0
@@ -154,12 +154,12 @@ OpenGLImageCache__m_createImageFromInputStream_2__pOO ← {𝕊 ⟨this, p_key, 
   {𝕤
     l_key ↩ p_key
     l_inputStream ↩ p_inputStream
-    l_cachedImage ↩ (Jm_getWithKey_1__hO ⟨(OpenGLImageCache__uget_imageCache ⟨this⟩), l_key⟩)
+    l_cachedImage ↩ (Jm_getWithKey_1__hO__xAny ⟨(OpenGLImageCache__uget_imageCache ⟨this⟩), l_key⟩)
     "jR" ! 0 = jexc
-    l_image ↩ (Jm_encapsulate_1__hO ⟨(OpenGLImageCache__uget_preResourceImageUtil ⟨this⟩), l_cachedImage⟩)
+    l_image ↩ (Jm_encapsulate_1__hO__xImage ⟨(OpenGLImageCache__uget_preResourceImageUtil ⟨this⟩), l_cachedImage⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_add_1__hO ⟨(OpenGLImageCache__uget_list ⟨this⟩), l_image⟩)
+      (Jm_add_1__hO__xImage ⟨(OpenGLImageCache__uget_list ⟨this⟩), l_image⟩)
       "jR" ! 0 = jexc
     }⍟(≠´ ⟨l_image, (NullImage__sget_NULL_IMAGE ⟨⟩)⟩) @
     l_image
@@ -168,7 +168,7 @@ OpenGLImageCache__m_createImageFromInputStream_2__pOO ← {𝕊 ⟨this, p_key, 
 OpenGLImageCache__m_getGlP_0 ← {𝕊 ⟨this⟩:
   (OpenGLImageCache__uget_gl ⟨this⟩)
 }
-OpenGLImageCache__m_init_1__pO ← {𝕊 ⟨this, p_image⟩:
+OpenGLImageCache__m_init_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_e ← 0
   jrval ← 0
@@ -182,12 +182,12 @@ OpenGLImageCache__m_init_1__pO ← {𝕊 ⟨this, p_image⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-          }⍟(0 ≠ (Jm_contains_1__hO ⟨(OpenGLImageCache__uget_list ⟨this⟩), l_image⟩)) @
-          (Jm_add_1__hO ⟨(OpenGLImageCache__uget_list ⟨this⟩), l_image⟩)
+          }⍟(0 ≠ (Jm_contains_1__hO__xImage ⟨(OpenGLImageCache__uget_list ⟨this⟩), l_image⟩)) @
+          (Jm_add_1__hO__xImage ⟨(OpenGLImageCache__uget_list ⟨this⟩), l_image⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(OpenGLImageCache__uget_renderer ⟨this⟩), l_image⟩)
+          (Jm_add_1__hO__xImage ⟨(OpenGLImageCache__uget_renderer ⟨this⟩), l_image⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

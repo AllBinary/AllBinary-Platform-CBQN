@@ -76,7 +76,7 @@ TestingInputSingleton__new_0 ← {𝕊 ⟨⟩:
 TestingInputSingleton__m_initInputProcessors_0 ← {𝕊 ⟨this⟩:
   0
 }
-TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO ← {𝕊 ⟨this, p_aTestInputInterface⟩:
+TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface ← {𝕊 ⟨this, p_aTestInputInterface⟩:
   l_aTestInputInterface ← 0
   l_testInputInterface ← 0
   jrval ← 0
@@ -101,14 +101,14 @@ TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO ← {𝕊 ⟨this
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TestingInputSingleton__m_processInputList_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_list⟩:
+TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList ← {𝕊 ⟨this, p_allbinaryLayerManager, p_list⟩:
   l_allbinaryLayerManager ← 0
   l_list ← 0
   l_key ← 0
   l_gameKeyEvent ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N79115 ← 0
+  jfirst_N79235 ← 0
   jrval ← 0
   {𝕤
     l_allbinaryLayerManager ↩ p_allbinaryLayerManager
@@ -118,11 +118,11 @@ TestingInputSingleton__m_processInputList_2__pOO ← {𝕊 ⟨this, p_allbinaryL
     l_size ↩ (Jm_size_0 ⟨l_list⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N79115 ↩ 1
+    jfirst_N79235 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N79115)) @
-    jfirst_N79115 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N79235)) @
+    jfirst_N79235 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -140,8 +140,8 @@ TestingInputSingleton__m_processInputList_2__pOO ← {𝕊 ⟨this, p_allbinaryL
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N79115)) @
-            jfirst_N79115 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79235)) @
+            jfirst_N79235 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -150,7 +150,7 @@ TestingInputSingleton__m_processInputList_2__pOO ← {𝕊 ⟨this, p_allbinaryL
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TestingInputSingleton__m_processInput_1__pO ← {𝕊 ⟨this, p_allbinaryLayerManager⟩:
+TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allbinaryLayerManager⟩:
   l_allbinaryLayerManager ← 0
   jrval ← 0
   {𝕤
@@ -162,12 +162,12 @@ TestingInputSingleton__m_processInput_1__pO ← {𝕊 ⟨this, p_allbinaryLayerM
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TestingInputSingleton__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+TestingInputSingleton__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(TestingInputSingleton__uget_testInputPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(TestingInputSingleton__uget_testInputPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -198,7 +198,7 @@ TestingInputSingleton_1__new_2 ← {𝕊 ⟨p_jouter, p_c_testInputInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TestingInputSingleton_1__m_processEvent_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
+TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
   l_allbinaryLayerManager ← 0
   l_gameKeyEvent ← 0
   jrval ← 0
@@ -233,7 +233,7 @@ TestingInputSingleton_2__new_2 ← {𝕊 ⟨p_jouter, p_c_testInputInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TestingInputSingleton_2__m_processEvent_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
+TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
   l_allbinaryLayerManager ← 0
   l_gameKeyEvent ← 0
   jrval ← 0
@@ -268,7 +268,7 @@ TestingInputSingleton_3__new_2 ← {𝕊 ⟨p_jouter, p_c_testInputInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TestingInputSingleton_3__m_processEvent_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
+TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
   l_allbinaryLayerManager ← 0
   l_gameKeyEvent ← 0
   jrval ← 0
@@ -303,7 +303,7 @@ TestingInputSingleton_4__new_2 ← {𝕊 ⟨p_jouter, p_c_testInputInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TestingInputSingleton_4__m_processEvent_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
+TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
   l_allbinaryLayerManager ← 0
   l_gameKeyEvent ← 0
   jrval ← 0
@@ -338,7 +338,7 @@ TestingInputSingleton_5__new_2 ← {𝕊 ⟨p_jouter, p_c_testInputInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TestingInputSingleton_5__m_processEvent_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
+TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
   l_allbinaryLayerManager ← 0
   l_gameKeyEvent ← 0
   jrval ← 0
@@ -373,7 +373,7 @@ TestingInputSingleton_6__new_2 ← {𝕊 ⟨p_jouter, p_c_testInputInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TestingInputSingleton_6__m_processEvent_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
+TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
   l_allbinaryLayerManager ← 0
   l_gameKeyEvent ← 0
   jrval ← 0

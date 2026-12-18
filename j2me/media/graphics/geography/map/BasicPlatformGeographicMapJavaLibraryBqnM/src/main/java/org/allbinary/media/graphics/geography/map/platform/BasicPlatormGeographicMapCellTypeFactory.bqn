@@ -76,8 +76,8 @@ BasicPlatormGeographicMapCellTypeFactory__init_2 ← {𝕊 ⟨this, p_tileTypeTo
     l_basicPlatormGeographicMapCellType ↩ 0
     {𝕤
       {𝕤
-        (0 ≠ (Jm_hasMoreElements_1__hO ⟨(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
-          l_key ↩ (Jm_nextElement_1__hO ⟨(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)
+        (0 ≠ (Jm_hasMoreElements_1__hO__xEnumeration ⟨(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
+          l_key ↩ (Jm_nextElement_1__hO__xEnumeration ⟨(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -137,7 +137,7 @@ BasicPlatormGeographicMapCellTypeFactory__m_getEndType_0 ← {𝕊 ⟨this⟩:
 BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0 ← {𝕊 ⟨this⟩:
   0
 }
-BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO ← {𝕊 ⟨this, p_cellType⟩:
+BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType ← {𝕊 ⟨this, p_cellType⟩:
   l_cellType ← 0
   l_cellType ↩ p_cellType
   ((Jm_getType_0 ⟨l_cellType⟩) = 0) ◶ ⟨{𝕤

@@ -70,12 +70,12 @@ PaymentTransactionResultHelperFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentTransactionResultHelperFactory__m_getInstance_2__pOO ← {𝕊 ⟨this, p_hashMap, p_pageContext⟩:
+PaymentTransactionResultHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext ← {𝕊 ⟨this, p_hashMap, p_pageContext⟩:
   l_hashMap ← 0
   l_pageContext ← 0
   l_hashMap ↩ p_hashMap
   l_pageContext ↩ p_pageContext
-  (HelperFactory__s_getInstance_4__hSSOO ⟨(PaymentTransactionResultHelperFactory__uget_FACTORYNAME ⟨this⟩), (PaymentTransactionResultHelperFactory__uget_CLASSNAME ⟨this⟩), l_hashMap, l_pageContext⟩)
+  (HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext ⟨(PaymentTransactionResultHelperFactory__uget_FACTORYNAME ⟨this⟩), (PaymentTransactionResultHelperFactory__uget_CLASSNAME ⟨this⟩), l_hashMap, l_pageContext⟩)
 }
 # The String literals (UTF-16 code units) of this file
 Jr_deflit ⟨"jls_96d703adb3f93858", ⟨97, 100, 109, 105, 110, 46, 116, 97, 103, 104, 101, 108, 112, 101, 114, 115, 46, 80, 97, 121, 109, 101, 110, 116, 84, 114, 97, 110, 115, 97, 99, 116, 105, 111, 110, 82, 101, 115, 117, 108, 116, 72, 101, 108, 112, 101, 114⟩⟩

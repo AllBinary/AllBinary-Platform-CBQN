@@ -74,18 +74,18 @@ HttpComponentView__m_getTypeId_0 ← {𝕊 ⟨this⟩:
 HttpComponentView__m_getTransformDocumentInterface_0 ← {𝕊 ⟨this⟩:
   (HttpComponentView__uget_transformDocumentInterface ⟨this⟩)
 }
-HttpComponentView__m_setTransformDocumentInterface_1__pO ← {𝕊 ⟨this, p_transformDocumentInterface⟩:
+HttpComponentView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface ← {𝕊 ⟨this, p_transformDocumentInterface⟩:
   l_transformDocumentInterface ← 0
   l_transformDocumentInterface ↩ p_transformDocumentInterface
   (HttpComponentView__uset_transformDocumentInterface ⟨this, l_transformDocumentInterface⟩)
   0
 }
-HttpComponentView__m_addDomNodeInterface_1__pO ← {𝕊 ⟨this, p_domNodeInterface⟩:
+HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface ← {𝕊 ⟨this, p_domNodeInterface⟩:
   l_domNodeInterface ← 0
   jrval ← 0
   {𝕤
     l_domNodeInterface ↩ p_domNodeInterface
-    (Jm_add_1__hO ⟨(HttpComponentView__uget_domNodeInterfaceVector ⟨this⟩), l_domNodeInterface⟩)
+    (Jm_add_1__hO__xDomNodeInterface ⟨(HttpComponentView__uget_domNodeInterfaceVector ⟨this⟩), l_domNodeInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -93,7 +93,7 @@ HttpComponentView__m_addDomNodeInterface_1__pO ← {𝕊 ⟨this, p_domNodeInter
 HttpComponentView__m_toXmlDoc_0 ← {𝕊 ⟨this⟩:
   l_size ← 0
   l_index ← 0
-  jfirst_N72441 ← 0
+  jfirst_N73569 ← 0
   l_domNodeInterface ← 0
   l_e ← 0
   jrval ← 0
@@ -103,11 +103,11 @@ HttpComponentView__m_toXmlDoc_0 ← {𝕊 ⟨this⟩:
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           l_index ↩ 0
-          jfirst_N72441 ↩ 1
+          jfirst_N73569 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N72441)) @
-          jfirst_N72441 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N73569)) @
+          jfirst_N73569 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -121,8 +121,8 @@ HttpComponentView__m_toXmlDoc_0 ← {𝕊 ⟨this⟩:
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N72441)) @
-                  jfirst_N72441 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N73569)) @
+                  jfirst_N73569 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -160,13 +160,13 @@ HttpComponentView__m_getDoc_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_document ↩ (Jm_getDataDocument_0 ⟨(Jm_getTransformInfoInterface_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    l_node ↩ (DomNodeHelper__s_getFirstChildElement_1__hO ⟨l_document⟩)
+    l_node ↩ (DomNodeHelper__s_getFirstChildElement_1__hO__xDocument ⟨l_document⟩)
     "jR" ! 0 = jexc
     {𝕤
-      l_dataNode ↩ (Jm_importNode_2__hOZ ⟨(Jm_getDoc_0 ⟨(Jm_getTransformDocumentInterface_0 ⟨this⟩)⟩), l_node, 1⟩)
+      l_dataNode ↩ (Jm_importNode_2__hOZ__xNode_boolean ⟨(Jm_getDoc_0 ⟨(Jm_getTransformDocumentInterface_0 ⟨this⟩)⟩), l_node, 1⟩)
       "jR" ! 0 = jexc
       {𝕤
-        (Jm_appendChild_1__hO ⟨(Jm_getBaseNode_0 ⟨(Jm_getTransformDocumentInterface_0 ⟨this⟩)⟩), l_dataNode⟩)
+        (Jm_appendChild_1__hO__xNode ⟨(Jm_getBaseNode_0 ⟨(Jm_getTransformDocumentInterface_0 ⟨this⟩)⟩), l_dataNode⟩)
         "jR" ! 0 = jexc
       }⍟(l_dataNode ≠ 0) @
     }⍟(l_node ≠ 0) @

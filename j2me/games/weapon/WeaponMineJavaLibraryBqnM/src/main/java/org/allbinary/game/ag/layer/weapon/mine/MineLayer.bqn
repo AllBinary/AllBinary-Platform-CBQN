@@ -78,7 +78,7 @@ MineLayer__m_initXYZ_3__pIII ← {𝕊 ⟨this, p_x, p_y, p_z⟩:
     l_z ↩ p_z
     (Jm_setPosition_3__hIII ⟨this, (Ji ⟨(l_x + 5)⟩), (Ji ⟨(l_y + 5)⟩), l_z⟩)
     "jR" ! 0 = jexc
-    (Jm_addListener_1__hO ⟨(MineLayer__uget_viewPositionEventHandler ⟨this⟩), this⟩)
+    (Jm_addListener_1__hO__xAllBinaryLayer ⟨(MineLayer__uget_viewPositionEventHandler ⟨this⟩), this⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hU ⟨(SecondaryPlayerQueueFactory__s_getInstance_0 ⟨⟩), (DropWeaponSound__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc

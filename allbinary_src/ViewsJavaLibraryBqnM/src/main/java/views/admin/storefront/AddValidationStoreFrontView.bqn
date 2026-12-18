@@ -79,7 +79,7 @@ AddValidationStoreFrontView__m_isValid_0 ← {𝕊 ⟨this⟩:
           }⍟((StoreFrontFactory__s_getInstance_1__hS ⟨(Jm_getName_0 ⟨(AddValidationStoreFrontView__uget_newStoreFrontInterface ⟨this⟩)⟩)⟩) ≠ 0) @
           {𝕤
             l_valid ↩ 0
-          }⍟(0 ≠ (Jm_isFile_0 ⟨(AbFile__s_createAbFileFromAbPath_1__hO ⟨(AbPath__new_2 ⟨(Jm_getStoreViewsPath_0 ⟨this⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)) @
+          }⍟(0 ≠ (Jm_isFile_0 ⟨(AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨(AbPath__new_2 ⟨(Jm_getStoreViewsPath_0 ⟨this⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)) @
           jrval ↩ l_valid
           "jR" ! 0
           "jB" ! 0
@@ -142,7 +142,7 @@ AddValidationStoreFrontView__m_validationInfo_0 ← {𝕊 ⟨this⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-          }⍟(0 ≠ (Jm_isFile_0 ⟨(AbFile__s_createAbFileFromAbPath_1__hO ⟨(AbPath__new_2 ⟨(Jm_getStoreViewsPath_0 ⟨this⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)) @
+          }⍟(0 ≠ (Jm_isFile_0 ⟨(AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨(AbPath__new_2 ⟨(Jm_getStoreViewsPath_0 ⟨this⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)) @
           jrval ↩ (Jm_toString_0 ⟨l_stringBuffer⟩)
           "jR" ! 0
           "jB" ! 0
@@ -168,7 +168,7 @@ AddValidationStoreFrontView__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 AddValidationStoreFrontView__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-AddValidationStoreFrontView__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+AddValidationStoreFrontView__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

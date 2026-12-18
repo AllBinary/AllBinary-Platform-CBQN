@@ -101,19 +101,19 @@ BasicTouchButtonsBuilder__m_getList_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨l_list, l_UP⟩)
+          (Jm_add_1__hO__xTouchButton ⟨l_list, l_UP⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨l_list, l_LEFT⟩)
+          (Jm_add_1__hO__xTouchButton ⟨l_list, l_LEFT⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨l_list, l_RIGHT⟩)
+          (Jm_add_1__hO__xTouchButton ⟨l_list, l_RIGHT⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨l_list, l_DOWN⟩)
+          (Jm_add_1__hO__xTouchButton ⟨l_list, l_DOWN⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

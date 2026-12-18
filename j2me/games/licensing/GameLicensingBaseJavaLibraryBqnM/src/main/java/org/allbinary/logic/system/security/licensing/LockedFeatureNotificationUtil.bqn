@@ -78,14 +78,14 @@ LockedFeatureNotificationUtil__m_fire_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LockedFeatureNotificationUtil__m_fireWithColor_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   jrval ← 0
   {𝕤
     l_basicColor ↩ p_basicColor
     (Jm_add_1__hU ⟨(PrimaryPlayerQueueFactory__s_getInstance_0 ⟨⟩), (ErrorSound__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setBasicColorP_1__hO ⟨(LockedFeatureNotificationUtil__uget_gameNotificationEvent ⟨this⟩), l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨(LockedFeatureNotificationUtil__uget_gameNotificationEvent ⟨this⟩), l_basicColor⟩)
     "jR" ! 0 = jexc
     (Jm_fireEvent_1__hO ⟨(GameNotificationEventHandler__s_getInstance_0 ⟨⟩), (LockedFeatureNotificationUtil__uget_gameNotificationEvent ⟨this⟩)⟩)
     "jR" ! 0 = jexc

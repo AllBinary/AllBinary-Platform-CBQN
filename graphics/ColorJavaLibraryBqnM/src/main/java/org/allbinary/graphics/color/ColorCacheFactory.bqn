@@ -42,7 +42,7 @@ ColorCacheFactory__clinit ← {𝕊 ⟨⟩:
       l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
       "jR" ! 0 = jexc
       l_STATIC_BLOCK ↩ (Jr_str ⟨(Jr_lit ⟨"jls_f42c51e765af93c8"⟩)⟩)
-      (Jm_putF_3__hSUS ⟨l_logUtil, (Jgetf_START ⟨l_commonStrings⟩), (Jr_str ⟨(Jr_lit ⟨"jls_fab3c2445f7d7ce4"⟩)⟩), l_STATIC_BLOCK⟩)
+      (Jm_putF_3__hSUS__xString_Class_String ⟨l_logUtil, (Jgetf_START ⟨l_commonStrings⟩), (Jr_str ⟨(Jr_lit ⟨"jls_fab3c2445f7d7ce4"⟩)⟩), l_STATIC_BLOCK⟩)
       {𝕤
         {𝕤
           (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -50,12 +50,12 @@ ColorCacheFactory__clinit ← {𝕊 ⟨⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_putF_3__hSUS ⟨l_logUtil, (Jgetf_END ⟨l_commonStrings⟩), (Jr_str ⟨(Jr_lit ⟨"jls_fab3c2445f7d7ce4"⟩)⟩), l_STATIC_BLOCK⟩)
+            (Jm_putF_3__hSUS__xString_Class_String ⟨l_logUtil, (Jgetf_END ⟨l_commonStrings⟩), (Jr_str ⟨(Jr_lit ⟨"jls_fab3c2445f7d7ce4"⟩)⟩), l_STATIC_BLOCK⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             "jB" ! 0
-              (Jm_putF_3__hSUS ⟨l_logUtil, (Jgetf_START ⟨l_commonStrings⟩), (Jr_str ⟨(Jr_lit ⟨"jls_fab3c2445f7d7ce4"⟩)⟩), l_STATIC_BLOCK⟩)
+              (Jm_putF_3__hSUS__xString_Class_String ⟨l_logUtil, (Jgetf_START ⟨l_commonStrings⟩), (Jr_str ⟨(Jr_lit ⟨"jls_fab3c2445f7d7ce4"⟩)⟩), l_STATIC_BLOCK⟩)
             1
           }⟩ @
         } •_while_ ⊢ 1

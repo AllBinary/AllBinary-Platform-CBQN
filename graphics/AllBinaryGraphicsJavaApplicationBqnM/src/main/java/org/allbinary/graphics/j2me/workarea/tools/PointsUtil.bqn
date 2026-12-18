@@ -62,7 +62,7 @@ PointsUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (PointsUtil__clinit ⟨⟩)
   (PointsUtil__sget_instance ⟨⟩)
 }
-PointsUtil__m_doTransforms_3__pOOO ← {𝕊 ⟨this, p_pointVector, p_angle, p_fulcrumPoint⟩:
+PointsUtil__m_doTransforms_3__pOOO__xBasicArrayList_Double_GPoint ← {𝕊 ⟨this, p_pointVector, p_angle, p_fulcrumPoint⟩:
   l_pointVector ← 0
   l_angle ← 0
   l_fulcrumPoint ← 0

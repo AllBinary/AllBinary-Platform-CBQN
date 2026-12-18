@@ -71,7 +71,7 @@ TransformFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformFactory__m_getInstance_3__pOSO ← {𝕊 ⟨this, p_abeClientInformation, p_viewName, p_ownerTransformInfoInterface⟩:
+TransformFactory__m_getInstance_3__pOSO__xAbeClientInformationInterface_String_TransformInfoInterface ← {𝕊 ⟨this, p_abeClientInformation, p_viewName, p_ownerTransformInfoInterface⟩:
   l_abeClientInformation ← 0
   l_viewName ← 0
   l_ownerTransformInfoInterface ← 0
@@ -113,7 +113,7 @@ TransformFactory__m_getInstance_3__pOSO ← {𝕊 ⟨this, p_abeClientInformatio
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_anyType ↩ (Jm_getInstance_2__hOO ⟨(TransformInfoObjectFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_transformInfoInterface⟩)
+          l_anyType ↩ (Jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface ⟨(TransformInfoObjectFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_transformInfoInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -144,7 +144,7 @@ TransformFactory__m_getInstance_3__pOSO ← {𝕊 ⟨this, p_abeClientInformatio
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation, p_propertiesHashMap, p_pageContext⟩:
+TransformFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext ← {𝕊 ⟨this, p_abeClientInformation, p_propertiesHashMap, p_pageContext⟩:
   l_abeClientInformation ← 0
   l_propertiesHashMap ← 0
   l_pageContext ← 0
@@ -173,22 +173,22 @@ TransformFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_abeClientInformatio
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_transformInfoInterface ↩ (Jm_get_3__hOOO ⟨l_transformInfoEntity, (Jm_get_1__hS ⟨l_propertiesHashMap, (Jgetf_NAME ⟨l_transformInfoData⟩)⟩), l_propertiesHashMap, l_pageContext⟩)
+          l_transformInfoInterface ↩ (Jm_get_3__hOOO__xString_HashMap_PageContext ⟨l_transformInfoEntity, (Jm_get_1__hS ⟨l_propertiesHashMap, (Jgetf_NAME ⟨l_transformInfoData⟩)⟩), l_propertiesHashMap, l_pageContext⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           (l_transformInfoInterface ≠ 0) ◶ ⟨{𝕤
-            l_transformInfoInterface ↩ (TransformInfoHttpFactory__s_getInstance_2__hOO ⟨l_propertiesHashMap, l_pageContext⟩)
+            l_transformInfoInterface ↩ (TransformInfoHttpFactory__s_getInstance_2__hOO__xHashMap_PageContext ⟨l_propertiesHashMap, l_pageContext⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }, {𝕤
-            (Jm_override_1__hO ⟨l_transformInfoInterface, l_propertiesHashMap⟩)
+            (Jm_override_1__hO__xHashMap ⟨l_transformInfoInterface, l_propertiesHashMap⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⟩ @
-          l_anyType ↩ (Jm_getInstance_2__hOO ⟨(TransformInfoObjectFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_transformInfoInterface⟩)
+          l_anyType ↩ (Jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface ⟨(TransformInfoObjectFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_transformInfoInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -228,7 +228,7 @@ TransformFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_abeClientInformatio
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformFactory__m_getInstance_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface⟩:
+TransformFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface⟩:
   l_abeClientInformation ← 0
   l_transformInfoInterface ← 0
   l_anyType ← 0
@@ -246,7 +246,7 @@ TransformFactory__m_getInstance_2__pOO ← {𝕊 ⟨this, p_abeClientInformation
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_TAGHELPERFACTORY ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-          l_anyType ↩ (Jm_getInstance_2__hOO ⟨(TransformInfoObjectFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_transformInfoInterface⟩)
+          l_anyType ↩ (Jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface ⟨(TransformInfoObjectFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_transformInfoInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

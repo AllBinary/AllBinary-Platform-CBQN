@@ -44,11 +44,11 @@ ContextConfigurationView__init_1 ← {𝕊 ⟨this, p_node⟩:
     "jR" ! 0 = jexc
     (ContextConfigurationView__uset_contextConfigurationInterface ⟨this, (ContextConfiguration__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    l_emailConfigurationNode ↩ (DomSearchHelper__s_getNode_2__hSO ⟨(EmailServerConfigurationData__sget_NAME ⟨⟩), l_childNodeList⟩)
+    l_emailConfigurationNode ↩ (DomSearchHelper__s_getNode_2__hSO__xString_NodeList ⟨(EmailServerConfigurationData__sget_NAME ⟨⟩), l_childNodeList⟩)
     "jR" ! 0 = jexc
     l_emailServerConfigurationView ↩ (EmailServerConfigurationView__new_1 ⟨l_emailConfigurationNode⟩)
     "jR" ! 0 = jexc
-    (Jm_setEmailServerConfigurationInterface_1__hO ⟨(ContextConfigurationView__uget_contextConfigurationInterface ⟨this⟩), (Jm_getEmailConfigurationInterface_0 ⟨l_emailServerConfigurationView⟩)⟩)
+    (Jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface ⟨(ContextConfigurationView__uget_contextConfigurationInterface ⟨this⟩), (Jm_getEmailConfigurationInterface_0 ⟨l_emailServerConfigurationView⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -90,7 +90,7 @@ ContextConfigurationView__new_b_1 ← {𝕊 ⟨p_contextConfigurationInterface�
 ContextConfigurationView__m_getContextConfigurationInterface_0 ← {𝕊 ⟨this⟩:
   (ContextConfigurationView__uget_contextConfigurationInterface ⟨this⟩)
 }
-ContextConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+ContextConfigurationView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_emailServerConfigurationView ← 0
@@ -101,7 +101,7 @@ ContextConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     l_emailServerConfigurationView ↩ (EmailServerConfigurationView__new_1 ⟨(Jm_getEmailServerConfigurationInterface_0 ⟨(Jm_getContextConfigurationInterface_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_emailServerConfigurationView, l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_emailServerConfigurationView, l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

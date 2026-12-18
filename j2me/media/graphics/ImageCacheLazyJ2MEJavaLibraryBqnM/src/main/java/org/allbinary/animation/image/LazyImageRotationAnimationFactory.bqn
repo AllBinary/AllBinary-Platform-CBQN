@@ -82,7 +82,7 @@ LazyImageRotationAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨this, p_inst
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LazyImageRotationAnimationFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+LazyImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   (LazyImageRotationAnimationFactory__uset_scaleProperties ⟨this, l_scaleProperties⟩)

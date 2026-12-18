@@ -69,14 +69,14 @@ StoreCustomizerComponentUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreCustomizerComponentUtil__m_generate_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface⟩:
+StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_TransformInfoInterface ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface⟩:
   l_abeClientInformation ← 0
   l_transformInfoInterface ← 0
   l_customizerUtil ← 0
   l_allCustomizedViews ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N70557 ← 0
+  jfirst_N70659 ← 0
   l_nextTransformInfoInterface ← 0
   l_allViewsToBeModified ← 0
   jrval ← 0
@@ -89,16 +89,16 @@ StoreCustomizerComponentUtil__m_generate_2__pOO ← {𝕊 ⟨this, p_abeClientIn
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
     l_customizerUtil ↩ (CustomizerUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_allCustomizedViews ↩ (Jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO ⟨l_customizerUtil, l_transformInfoInterface⟩)
+    l_allCustomizedViews ↩ (Jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface ⟨l_customizerUtil, l_transformInfoInterface⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨l_allCustomizedViews⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N70557 ↩ 1
+    jfirst_N70659 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70557)) @
-    jfirst_N70557 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70659)) @
+    jfirst_N70659 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -106,7 +106,7 @@ StoreCustomizerComponentUtil__m_generate_2__pOO ← {𝕊 ⟨this, p_abeClientIn
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_allViewsToBeModified ↩ (Jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO ⟨l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface⟩)
+          l_allViewsToBeModified ↩ (Jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO__xTransformInfoInterface_TransformInfo ⟨l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -116,14 +116,14 @@ StoreCustomizerComponentUtil__m_generate_2__pOO ← {𝕊 ⟨this, p_abeClientIn
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-          (Jm_generate_3__hOOO ⟨this, l_abeClientInformation, l_transformInfoInterface, l_allViewsToBeModified⟩)
+          (Jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList ⟨this, l_abeClientInformation, l_transformInfoInterface, l_allViewsToBeModified⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70557)) @
-            jfirst_N70557 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70659)) @
+            jfirst_N70659 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -132,14 +132,14 @@ StoreCustomizerComponentUtil__m_generate_2__pOO ← {𝕊 ⟨this, p_abeClientIn
     (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreCustomizerComponentUtil__m_generate_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface, p_allViewsToBeModifiedVector⟩:
+StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface, p_allViewsToBeModifiedVector⟩:
   l_abeClientInformation ← 0
   l_transformInfoInterface ← 0
   l_allViewsToBeModifiedVector ← 0
   l_customizerUtil ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71134 ← 0
+  jfirst_N71236 ← 0
   l_nextTransformInfoInterface ← 0
   l_specifiedTransformInfoInterface ← 0
   jrval ← 0
@@ -152,11 +152,11 @@ StoreCustomizerComponentUtil__m_generate_3__pOOO ← {𝕊 ⟨this, p_abeClientI
     l_size ↩ (Jm_size_0 ⟨l_allViewsToBeModifiedVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71134 ↩ 1
+    jfirst_N71236 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71134)) @
-    jfirst_N71134 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71236)) @
+    jfirst_N71236 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -164,7 +164,7 @@ StoreCustomizerComponentUtil__m_generate_3__pOOO ← {𝕊 ⟨this, p_abeClientI
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_specifiedTransformInfoInterface ↩ (Jm_getTransformInfoInterfaceToCustomize_2__hOO ⟨l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface⟩)
+          l_specifiedTransformInfoInterface ↩ (Jm_getTransformInfoInterfaceToCustomize_2__hOO__xTransformInfoInterface_TransformInfo ⟨l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -174,14 +174,14 @@ StoreCustomizerComponentUtil__m_generate_3__pOOO ← {𝕊 ⟨this, p_abeClientI
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-          (Jm_generate_3__hOOO ⟨(TransformGeneratorUtil__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface⟩)
+          (Jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfo_TransformInfoInterface ⟨(TransformGeneratorUtil__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71134)) @
-            jfirst_N71134 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71236)) @
+            jfirst_N71236 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

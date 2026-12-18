@@ -48,12 +48,12 @@ DirectoryFileVisitor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DirectoryFileVisitor__m_accept_1__pO ← {𝕊 ⟨this, p_arg0⟩:
+DirectoryFileVisitor__m_accept_1__pO__xFile ← {𝕊 ⟨this, p_arg0⟩:
   l_arg0 ← 0
   l_arg0 ↩ p_arg0
-  (Jm_booleanValue_0 ⟨(Jm_visit_1__hO ⟨this, l_arg0⟩)⟩)
+  (Jm_booleanValue_0 ⟨(Jm_visit_1__hO__xAny ⟨this, l_arg0⟩)⟩)
 }
-DirectoryFileVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+DirectoryFileVisitor__m_visit_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_file ← 0
   l_index ← 0

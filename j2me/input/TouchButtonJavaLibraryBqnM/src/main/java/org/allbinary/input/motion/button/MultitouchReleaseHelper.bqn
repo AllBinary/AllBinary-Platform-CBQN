@@ -50,7 +50,7 @@ MultitouchReleaseHelper__new_1 ← {𝕊 ⟨p_touchButtonRecognizer⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultitouchReleaseHelper__m_release_2__pOI ← {𝕊 ⟨this, p_touchButtonInput, p_deviceId⟩:
+MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int ← {𝕊 ⟨this, p_touchButtonInput, p_deviceId⟩:
   l_touchButtonInput ← 0
   l_deviceId ← 0
   l_cancelTouchButtonInput ← 0
@@ -62,7 +62,7 @@ MultitouchReleaseHelper__m_release_2__pOI ← {𝕊 ⟨this, p_touchButtonInput,
   {𝕤
     l_touchButtonInput ↩ p_touchButtonInput
     l_deviceId ↩ p_deviceId
-    l_cancelTouchButtonInput ↩ (Jm_getCancel_1__hO ⟨(CancelTouchButtonInputFactory__s_getInstance_0 ⟨⟩), l_touchButtonInput⟩)
+    l_cancelTouchButtonInput ↩ (Jm_getCancel_1__hO__xTouchButtonInput ⟨(CancelTouchButtonInputFactory__s_getInstance_0 ⟨⟩), l_touchButtonInput⟩)
     "jR" ! 0 = jexc
     l_nextTouchButtonInput ↩ 0
     l_gameKeyEvent ↩ 0
@@ -84,11 +84,11 @@ MultitouchReleaseHelper__m_release_2__pOI ← {𝕊 ⟨this, p_touchButtonInput,
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_fireEvent_1__hO ⟨(Jgetf_upGameKeyEventHandler ⟨(MultitouchReleaseHelper__uget_touchButtonRecognizer ⟨this⟩)⟩), l_gameKeyEvent⟩)
+            (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(Jgetf_upGameKeyEventHandler ⟨(MultitouchReleaseHelper__uget_touchButtonRecognizer ⟨this⟩)⟩), l_gameKeyEvent⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_fireEvent_1__hO ⟨(Jm_getInstanceForDevice_1__hI ⟨(Jgetf_upGameKeyEventHandler ⟨(MultitouchReleaseHelper__uget_touchButtonRecognizer ⟨this⟩)⟩), l_deviceId⟩), l_gameKeyEvent⟩)
+            (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(Jm_getInstanceForDevice_1__hI ⟨(Jgetf_upGameKeyEventHandler ⟨(MultitouchReleaseHelper__uget_touchButtonRecognizer ⟨this⟩)⟩), l_deviceId⟩), l_gameKeyEvent⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

@@ -64,7 +64,7 @@ CategoryAbstractFactory__m_getRootInstance_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryAbstractFactory__m_getRootInstance_1__pO ← {𝕊 ⟨this, p_categoryAbPath⟩:
+CategoryAbstractFactory__m_getRootInstance_1__pO__xAbPath ← {𝕊 ⟨this, p_categoryAbPath⟩:
   l_categoryAbPath ← 0
   jrval ← 0
   {𝕤
@@ -74,7 +74,7 @@ CategoryAbstractFactory__m_getRootInstance_1__pO ← {𝕊 ⟨this, p_categoryAb
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO ← {𝕊 ⟨this, p_node⟩:
+CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO__xNode ← {𝕊 ⟨this, p_node⟩:
   l_node ← 0
   jrval ← 0
   {𝕤
@@ -125,7 +125,7 @@ CategoryAbstractFactory__m_getInstance_1__pS ← {𝕊 ⟨this, p_categoryName�
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryAbstractFactory__m_getInstance_3__pOOS ← {𝕊 ⟨this, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryName⟩:
+CategoryAbstractFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String ← {𝕊 ⟨this, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryName⟩:
   l_rootCategoryInterface ← 0
   l_parentCategoryInterface ← 0
   l_categoryName ← 0
@@ -170,7 +170,7 @@ CategoryAbstractFactory__m_getInstance_3__pOOS ← {𝕊 ⟨this, p_rootCategory
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryAbstractFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_node⟩:
+CategoryAbstractFactory__m_getInstance_1__pO__xNode ← {𝕊 ⟨this, p_node⟩:
   l_node ← 0
   l_categoryPropertiesFactoryInterface ← 0
   l_e ← 0
@@ -211,7 +211,7 @@ CategoryAbstractFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_node⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryAbstractFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_rootCategoryInterface, p_parentCategoryInterface, p_node⟩:
+CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node ← {𝕊 ⟨this, p_rootCategoryInterface, p_parentCategoryInterface, p_node⟩:
   l_rootCategoryInterface ← 0
   l_parentCategoryInterface ← 0
   l_node ← 0
@@ -256,7 +256,7 @@ CategoryAbstractFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_rootCategory
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryAbstractFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryPropertiesHashMap⟩:
+CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap ← {𝕊 ⟨this, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryPropertiesHashMap⟩:
   l_rootCategoryInterface ← 0
   l_parentCategoryInterface ← 0
   l_categoryPropertiesHashMap ← 0

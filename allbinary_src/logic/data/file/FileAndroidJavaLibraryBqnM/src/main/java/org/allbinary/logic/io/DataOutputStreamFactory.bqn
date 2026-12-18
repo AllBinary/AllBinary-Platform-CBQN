@@ -62,14 +62,14 @@ DataOutputStreamFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (DataOutputStreamFactory__clinit ⟨⟩)
   (DataOutputStreamFactory__sget_instance ⟨⟩)
 }
-DataOutputStreamFactory__m_getInstanceForAbFile_1__pO ← {𝕊 ⟨this, p_file⟩:
+DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   l_idFileOutputStream ← 0
   l_idOutData ← 0
   jrval ← 0
   {𝕤
     l_file ↩ p_file
-    l_idFileOutputStream ↩ (AbFileOutputStream__s_createFromAbFile_1__hO ⟨l_file⟩)
+    l_idFileOutputStream ↩ (AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_file⟩)
     "jR" ! 0 = jexc
     l_idOutData ↩ (AbDataOutputStream__new_1 ⟨l_idFileOutputStream⟩)
     "jR" ! 0 = jexc

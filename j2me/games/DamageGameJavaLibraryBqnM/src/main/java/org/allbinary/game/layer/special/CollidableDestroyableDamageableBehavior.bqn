@@ -56,7 +56,7 @@ CollidableDestroyableDamageableBehavior__new_1 ← {𝕊 ⟨p_collidable⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collisionLayer⟩:
+CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_collisionLayer⟩:
   l_ownerLayer ← 0
   l_collisionLayer ← 0
   l_ownerLayer ↩ p_ownerLayer
@@ -64,10 +64,10 @@ CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO ← {𝕊 ⟨this,
   (≠´ ⟨(Jr_aget ⟨(Jm_getGroupInterface_0 ⟨l_ownerLayer⟩), 0⟩), (Jr_aget ⟨(Jm_getGroupInterface_0 ⟨l_collisionLayer⟩), 0⟩)⟩) ◶ ⟨{𝕤
     0
   }, {𝕤
-    (CollidableBaseBehavior__m_isCollision_2__hOO ⟨this, l_ownerLayer, l_collisionLayer⟩)
+    (CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ⟨this, l_ownerLayer, l_collisionLayer⟩)
   }⟩ @
 }
-CollidableDestroyableDamageableBehavior__m_collide_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   l_ownerCollidableDestroyableDamageableLayer ← 0
@@ -83,7 +83,7 @@ CollidableDestroyableDamageableBehavior__m_collide_2__pOO ← {𝕊 ⟨this, p_o
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   jrval ← 0
@@ -95,7 +95,7 @@ CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO ← {𝕊
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   jrval ← 0

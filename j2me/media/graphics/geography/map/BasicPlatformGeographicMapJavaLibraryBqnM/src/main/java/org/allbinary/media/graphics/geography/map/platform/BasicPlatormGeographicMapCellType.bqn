@@ -115,7 +115,7 @@ BasicPlatormGeographicMapCellType__new_1 ← {𝕊 ⟨p_types⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicPlatormGeographicMapCellType__m_isType_1__pO ← {𝕊 ⟨this, p_type⟩:
+BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType ← {𝕊 ⟨this, p_type⟩:
   l_type ← 0
   l_type ↩ p_type
   (Jm_hasType_1__hI ⟨this, (Jm_getType_0 ⟨l_type⟩)⟩)

@@ -65,7 +65,7 @@ Waypoint__new_2 ← {𝕊 ⟨p_ownerLayer, p_sound⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Waypoint__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
+Waypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
   l_allBinaryGameLayerManager ← 0
   l_geographicMapCompositeInterface ← 0
   l_geographicMapInterface ← 0
@@ -73,7 +73,7 @@ Waypoint__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGam
   jrval ← 0
   {𝕤
     l_allBinaryGameLayerManager ↩ p_allBinaryGameLayerManager
-    (WaypointBase__m_setAllBinaryGameLayerManager_1__hO ⟨this, l_allBinaryGameLayerManager⟩)
+    (WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ⟨this, l_allBinaryGameLayerManager⟩)
     "jR" ! 0 = jexc
     l_geographicMapCompositeInterface ↩ l_allBinaryGameLayerManager
     l_geographicMapInterface ↩ (Jr_aget ⟨(Jm_getGeographicMapInterface_0 ⟨l_geographicMapCompositeInterface⟩), 0⟩)
@@ -95,21 +95,21 @@ Waypoint__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGam
 }
 Waypoint__m_releaseCachedPaths_0 ← {𝕊 ⟨this⟩:
   l_columnIndex ← 0
-  jfirst_N80662 ← 0
+  jfirst_N80677 ← 0
   l_rowIndex ← 0
-  jfirst_N80670 ← 0
+  jfirst_N80685 ← 0
   l_pathsList ← 0
   jrval ← 0
   {𝕤
     l_columnIndex ↩ (Jr_alen ⟨(Waypoint__uget_paths ⟨this⟩)⟩)
-    jfirst_N80662 ↩ 1
-    jfirst_N80662 ↩ 0
+    jfirst_N80677 ↩ 1
+    jfirst_N80677 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_columnIndex ↩ (Ji ⟨l_columnIndex - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
           l_rowIndex ↩ (Jr_alen ⟨(Waypoint__uget_paths ⟨this⟩)⟩)
-          jfirst_N80670 ↩ 1
-          jfirst_N80670 ↩ 0
+          jfirst_N80685 ↩ 1
+          jfirst_N80685 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ ((l_rowIndex ↩ (Ji ⟨l_rowIndex - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -118,12 +118,12 @@ Waypoint__m_releaseCachedPaths_0 ← {𝕊 ⟨this⟩:
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 {𝕤
-                  (Jm_release_1__hO ⟨(BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0 ⟨⟩), l_pathsList⟩)
+                  (Jm_release_1__hO__xBasicArrayList ⟨(BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0 ⟨⟩), l_pathsList⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⍟(≠´ ⟨l_pathsList, (Jm_getImmutableInstance_0 ⟨(Waypoint__uget_basicArrayListUtil ⟨this⟩)⟩)⟩) @
-                  jfirst_N80670 ↩ 0
+                  jfirst_N80685 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -131,7 +131,7 @@ Waypoint__m_releaseCachedPaths_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N80662 ↩ 0
+            jfirst_N80677 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -140,12 +140,12 @@ Waypoint__m_releaseCachedPaths_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Waypoint__m_getPathsListFromCacheOnly_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+Waypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   l_geographicMapCellPosition ↩ p_geographicMapCellPosition
   (Jr_aget ⟨(Jr_aget ⟨(Waypoint__uget_paths ⟨this⟩), (Jm_getColumn_0 ⟨l_geographicMapCellPosition⟩)⟩), (Jm_getRow_0 ⟨l_geographicMapCellPosition⟩)⟩)
 }
-Waypoint__m_getPathsListRunnable_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+Waypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   l_pathsList ← 0
   jrval ← 0
@@ -154,7 +154,7 @@ Waypoint__m_getPathsListRunnable_1__pO ← {𝕊 ⟨this, p_geographicMapCellPos
     l_pathsList ↩ (Jr_aget ⟨(Jr_aget ⟨(Waypoint__uget_paths ⟨this⟩), (Jm_getColumn_0 ⟨l_geographicMapCellPosition⟩)⟩), (Jm_getRow_0 ⟨l_geographicMapCellPosition⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
-      l_pathsList ↩ (Jm_createPaths_1__hO ⟨this, l_geographicMapCellPosition⟩)
+      l_pathsList ↩ (Jm_createPaths_1__hO__xGeographicMapCellPosition ⟨this, l_geographicMapCellPosition⟩)
       "jR" ! 0 = jexc
       (Jr_aset ⟨(Jr_aget ⟨(Waypoint__uget_paths ⟨this⟩), (Jm_getColumn_0 ⟨l_geographicMapCellPosition⟩)⟩), (Jm_getRow_0 ⟨l_geographicMapCellPosition⟩), l_pathsList⟩)
       "jR" ! 0 = jexc
@@ -162,11 +162,11 @@ Waypoint__m_getPathsListRunnable_1__pO ← {𝕊 ⟨this, p_geographicMapCellPos
     l_pathsList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Waypoint__m_getEndGeographicMapCellPosition_1__pO ← {𝕊 ⟨this, p_startGeographicMapCellPosition⟩:
+Waypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_startGeographicMapCellPosition⟩:
   l_startGeographicMapCellPosition ← 0
   l_endGeographicMapCellPosition ← 0
   l_index ← 0
-  jfirst_N81540 ← 0
+  jfirst_N81555 ← 0
   jrval ← 0
   {𝕤
     l_startGeographicMapCellPosition ↩ p_startGeographicMapCellPosition
@@ -174,11 +174,11 @@ Waypoint__m_getEndGeographicMapCellPosition_1__pO ← {𝕊 ⟨this, p_startGeog
     "jR" ! 0 = jexc
     {𝕤
       l_index ↩ (Ji ⟨((Jm_size_0 ⟨(Waypoint__uget_endList ⟨this⟩)⟩) - 1)⟩)
-      jfirst_N81540 ↩ 1
+      jfirst_N81555 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index - 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N81540)) @
-      jfirst_N81540 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N81555)) @
+      jfirst_N81555 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -191,8 +191,8 @@ Waypoint__m_getEndGeographicMapCellPosition_1__pO ← {𝕊 ⟨this, p_startGeog
             }⍟(l_startGeographicMapCellPosition ≠ l_endGeographicMapCellPosition) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index - 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N81540)) @
-              jfirst_N81540 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N81555)) @
+              jfirst_N81555 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -202,7 +202,7 @@ Waypoint__m_getEndGeographicMapCellPosition_1__pO ← {𝕊 ⟨this, p_startGeog
     l_endGeographicMapCellPosition
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Waypoint__m_createPaths_1__pO ← {𝕊 ⟨this, p_startGeographicMapCellPosition⟩:
+Waypoint__m_createPaths_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_startGeographicMapCellPosition⟩:
   l_startGeographicMapCellPosition ← 0
   l_endGeographicMapCellPosition ← 0
   l_geographicMapCompositeInterface ← 0
@@ -217,7 +217,7 @@ Waypoint__m_createPaths_1__pO ← {𝕊 ⟨this, p_startGeographicMapCellPositio
   {𝕤
     l_startGeographicMapCellPosition ↩ p_startGeographicMapCellPosition
     ((Jm_size_0 ⟨(Waypoint__uget_endList ⟨this⟩)⟩) = 0) ◶ ⟨{𝕤
-      l_endGeographicMapCellPosition ↩ (Jm_getEndGeographicMapCellPosition_1__hO ⟨this, l_startGeographicMapCellPosition⟩)
+      l_endGeographicMapCellPosition ↩ (Jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition ⟨this, l_startGeographicMapCellPosition⟩)
       "jR" ! 0 = jexc
       (l_endGeographicMapCellPosition = 0) ◶ ⟨{𝕤
         {𝕤
@@ -245,9 +245,9 @@ Waypoint__m_createPaths_1__pO ← {𝕊 ⟨this, p_startGeographicMapCellPositio
         "jR" ! 0 = jexc
         (Jr_aset ⟨(Jr_aget ⟨l_customMapArray, (Jm_getRow_0 ⟨l_endGeographicMapCellPosition⟩)⟩), (Jm_getColumn_0 ⟨l_endGeographicMapCellPosition⟩), (Jm_getEndType_0 ⟨l_raceTrackGeographicMapCellTypeFactory⟩)⟩)
         "jR" ! 0 = jexc
-        l_pathFindingInfo ↩ (Jm_getInstancePathFindingInfo_2__hOA ⟨(PathFindingInfoFactory__s_getInstance_0 ⟨⟩), l_raceTrackGeographicMap, l_customMapArray⟩)
+        l_pathFindingInfo ↩ (Jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA ⟨(PathFindingInfoFactory__s_getInstance_0 ⟨⟩), l_raceTrackGeographicMap, l_customMapArray⟩)
         "jR" ! 0 = jexc
-        l_list ↩ (Jm_getInstanceNoCache_3__hOOI ⟨(PathGenerator__s_getInstance_0 ⟨⟩), l_geographicMapInterface, l_pathFindingInfo, 2⟩)
+        l_list ↩ (Jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int ⟨(PathGenerator__s_getInstance_0 ⟨⟩), l_geographicMapInterface, l_pathFindingInfo, 2⟩)
         "jR" ! 0 = jexc
         {𝕤
           (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_68f9016931c132b1"⟩)⟩)⟩)⟩)
@@ -262,7 +262,7 @@ Waypoint__m_createPaths_1__pO ← {𝕊 ⟨this, p_startGeographicMapCellPositio
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Waypoint__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+Waypoint__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -272,7 +272,7 @@ Waypoint__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Waypoint__m_onBuildingEvent_1__pO ← {𝕊 ⟨this, p_event⟩:
+Waypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent ← {𝕊 ⟨this, p_event⟩:
   l_event ← 0
   jrval ← 0
   {𝕤
@@ -284,20 +284,20 @@ Waypoint__m_onBuildingEvent_1__pO ← {𝕊 ⟨this, p_event⟩:
 }
 Waypoint__m_clearPaths_0 ← {𝕊 ⟨this⟩:
   l_columnIndex ← 0
-  jfirst_N83161 ← 0
+  jfirst_N83176 ← 0
   l_rowIndex ← 0
-  jfirst_N83169 ← 0
+  jfirst_N83184 ← 0
   jrval ← 0
   {𝕤
     l_columnIndex ↩ (Jr_alen ⟨(Waypoint__uget_paths ⟨this⟩)⟩)
-    jfirst_N83161 ↩ 1
-    jfirst_N83161 ↩ 0
+    jfirst_N83176 ↩ 1
+    jfirst_N83176 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_columnIndex ↩ (Ji ⟨l_columnIndex - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
           l_rowIndex ↩ (Jr_alen ⟨(Waypoint__uget_paths ⟨this⟩)⟩)
-          jfirst_N83169 ↩ 1
-          jfirst_N83169 ↩ 0
+          jfirst_N83184 ↩ 1
+          jfirst_N83184 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ ((l_rowIndex ↩ (Ji ⟨l_rowIndex - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -305,7 +305,7 @@ Waypoint__m_clearPaths_0 ← {𝕊 ⟨this⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                  jfirst_N83169 ↩ 0
+                  jfirst_N83184 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -313,7 +313,7 @@ Waypoint__m_clearPaths_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N83161 ↩ 0
+            jfirst_N83176 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -332,7 +332,7 @@ Waypoint__m_reset_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Waypoint__m_visit_1__pO ← {𝕊 ⟨this, p_unitLayer⟩:
+Waypoint__m_visit_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_unitLayer⟩:
   l_unitLayer ← 0
   l_size ← 0
   l_unitWaypointBehavior ← 0
@@ -358,13 +358,13 @@ Waypoint__m_visit_1__pO ← {𝕊 ⟨this, p_unitLayer⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_insertWaypoint_2__hIO ⟨l_unitWaypointBehavior, 0, l_rtsLayer⟩)
+                (Jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer ⟨l_unitWaypointBehavior, 0, l_rtsLayer⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 "jB" ! 0
               }, {𝕤
-                (Jm_remove_1__hO ⟨(Jm_getConnectedWaypointList_0 ⟨this⟩), l_rtsLayer⟩)
+                (Jm_remove_1__hO__xCollidableDestroyableDamageableLayer ⟨(Jm_getConnectedWaypointList_0 ⟨this⟩), l_rtsLayer⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @

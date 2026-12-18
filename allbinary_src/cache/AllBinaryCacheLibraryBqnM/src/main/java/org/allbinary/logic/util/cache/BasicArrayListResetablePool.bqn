@@ -53,7 +53,7 @@ BasicArrayListResetablePool__new_1 ← {𝕊 ⟨p_cacheableInterfaceFactoryInter
 BasicArrayListResetablePool__m_clear_0 ← {𝕊 ⟨this⟩:
   0
 }
-BasicArrayListResetablePool__m_remove_1__pO ← {𝕊 ⟨this, p_key⟩:
+BasicArrayListResetablePool__m_remove_1__pO__xAny ← {𝕊 ⟨this, p_key⟩:
   l_key ← 0
   l_size ← 0
   jrval ← 0
@@ -62,7 +62,7 @@ BasicArrayListResetablePool__m_remove_1__pO ← {𝕊 ⟨this, p_key⟩:
     l_size ↩ (Jm_size_0 ⟨(BasicArrayListResetablePool__uget_buffers ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (l_size > 0) ◶ ⟨{𝕤
-      (Jm_getInstance_1__hO ⟨(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface ⟨this⟩), l_key⟩)
+      (Jm_getInstance_1__hO__xAny ⟨(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface ⟨this⟩), l_key⟩)
     }, {𝕤
       (Jm_removeAt_1__hI ⟨(BasicArrayListResetablePool__uget_buffers ⟨this⟩), (Ji ⟨(l_size - 1)⟩)⟩)
     }⟩ @

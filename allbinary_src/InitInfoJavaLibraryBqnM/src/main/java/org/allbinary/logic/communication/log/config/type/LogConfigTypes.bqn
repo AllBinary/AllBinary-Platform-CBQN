@@ -106,7 +106,7 @@ LogConfigTypes__s_init_0 ← {𝕊 ⟨⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addAllList_1__hO ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), l_logConfigTypeVector⟩)
+          (Jm_addAllList_1__hO__xBasicArrayList ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), l_logConfigTypeVector⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -140,19 +140,19 @@ LogConfigTypes__s_getInstance_1__pO ← {𝕊 ⟨p_node⟩:
   l_size ← 0
   l_logConfigType ← 0
   l_index ← 0
-  jfirst_N69269 ← 0
+  jfirst_N70397 ← 0
   jrval ← 0
   {𝕤
     (LogConfigTypes__clinit ⟨⟩)
     l_node ↩ p_node
     l_nameValueNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(Jgetf_NAME ⟨(LogConfigTypeData__s_getInstance_0 ⟨⟩)⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
-    l_name ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_nameValueNode⟩)
+    l_name ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_nameValueNode⟩)
     "jR" ! 0 = jexc
     l_descriptionValueNode ↩ (DomSearchHelper__s_getNodeNoThrow_2__hSU ⟨(Jgetf_DESCRIPTION ⟨(LogConfigTypeData__s_getInstance_0 ⟨⟩)⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
-      l_description ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_descriptionValueNode⟩)
+      l_description ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_descriptionValueNode⟩)
       "jR" ! 0 = jexc
     }⍟(l_descriptionValueNode ≠ 0) @
     l_availableLogConfigTypes ↩ (LogConfigType__sget_availableLogConfigTypes ⟨⟩)
@@ -160,11 +160,11 @@ LogConfigTypes__s_getInstance_1__pO ← {𝕊 ⟨p_node⟩:
     "jR" ! 0 = jexc
     l_logConfigType ↩ 0
     l_index ↩ 0
-    jfirst_N69269 ↩ 1
+    jfirst_N70397 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69269)) @
-    jfirst_N69269 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70397)) @
+    jfirst_N70397 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -178,8 +178,8 @@ LogConfigTypes__s_getInstance_1__pO ← {𝕊 ⟨p_node⟩:
           }⍟((Jm_compareTo_1__hS ⟨(Jm_getName_0 ⟨l_logConfigType⟩), l_name⟩) = 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69269)) @
-            jfirst_N69269 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70397)) @
+            jfirst_N70397 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

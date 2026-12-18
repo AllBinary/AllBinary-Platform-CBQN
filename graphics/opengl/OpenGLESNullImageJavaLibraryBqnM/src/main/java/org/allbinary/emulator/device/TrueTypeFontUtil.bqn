@@ -89,7 +89,7 @@ TrueTypeFontUtil__m_getCellSize_1__pI ← {𝕊 ⟨this, p_cellSize⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TrueTypeFontUtil__m_getFontBitmap_4__pSIIO ← {𝕊 ⟨this, p_filename, p_fontSize, p_cellSize, p_basicColor⟩:
+TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor ← {𝕊 ⟨this, p_filename, p_fontSize, p_cellSize, p_basicColor⟩:
   l_filename ← 0
   l_fontSize ← 0
   l_cellSize ← 0
@@ -108,7 +108,7 @@ TrueTypeFontUtil__m_getFontBitmap_4__pSIIO ← {𝕊 ⟨this, p_filename, p_font
 TrueTypeFontUtil__m_saveFontAtlasAsFile_0 ← {𝕊 ⟨this⟩:
   0
 }
-TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO ← {𝕊 ⟨this, p_gl, p_filename, p_cellSize, p_basicColor⟩:
+TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor ← {𝕊 ⟨this, p_gl, p_filename, p_cellSize, p_basicColor⟩:
   l_gl ← 0
   l_filename ← 0
   l_cellSize ← 0

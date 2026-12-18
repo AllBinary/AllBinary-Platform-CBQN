@@ -121,12 +121,12 @@ AffiliateSalesEntity__m_createTable_0 ← {𝕊 ⟨this⟩:
     l_returnStr
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AffiliateSalesEntity__m_update_1__pO ← {𝕊 ⟨this, p_updatedValues⟩:
+AffiliateSalesEntity__m_update_1__pO__xHashMap ← {𝕊 ⟨this, p_updatedValues⟩:
   l_updatedValues ← 0
   jrval ← 0
   {𝕤
     l_updatedValues ↩ p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSOO ⟨this, (Jgetf_ID ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_ID ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩)⟩), l_updatedValues⟩)
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap ⟨this, (Jgetf_ID ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_ID ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩)⟩), l_updatedValues⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -134,12 +134,12 @@ AffiliateSalesEntity__m_update_1__pO ← {𝕊 ⟨this, p_updatedValues⟩:
 AffiliateSalesEntity__m_dropTable_0 ← {𝕊 ⟨this⟩:
   (AbSqlBean__m_dropTable_0 ⟨this⟩)
 }
-AffiliateSalesEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
+AffiliateSalesEntity__m_insert_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   jrval ← 0
   {𝕤
     l_values ↩ p_values
-    (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+    (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

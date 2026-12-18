@@ -52,7 +52,7 @@ BasicComponentView__init_1 ← {𝕊 ⟨this, p_transformInfoInterface⟩:
       (Jm_putF_3__hSOS ⟨(BasicComponentView__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_e4f46b16719eda3a"⟩)⟩), (Jm_getName_0 ⟨l_transformInfoInterface⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(BasicComponentView__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (Jm_setTransformInfoInterface_1__hO ⟨this, l_transformInfoInterface⟩)
+    (Jm_setTransformInfoInterface_1__hO__xTransformInfoInterface ⟨this, l_transformInfoInterface⟩)
     "jR" ! 0 = jexc
     (Jm_setTransformDocumentInterface_1__hU ⟨this, (TransformDocumentFactory__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
@@ -76,7 +76,7 @@ BasicComponentView__m_getTypeId_0 ← {𝕊 ⟨this⟩:
 BasicComponentView__m_getTransformDocumentInterface_0 ← {𝕊 ⟨this⟩:
   (BasicComponentView__uget_transformDocumentInterface ⟨this⟩)
 }
-BasicComponentView__m_setTransformDocumentInterface_1__pO ← {𝕊 ⟨this, p_transformDocumentInterface⟩:
+BasicComponentView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface ← {𝕊 ⟨this, p_transformDocumentInterface⟩:
   l_transformDocumentInterface ← 0
   l_transformDocumentInterface ↩ p_transformDocumentInterface
   (BasicComponentView__uset_transformDocumentInterface ⟨this, l_transformDocumentInterface⟩)
@@ -85,7 +85,7 @@ BasicComponentView__m_setTransformDocumentInterface_1__pO ← {𝕊 ⟨this, p_t
 BasicComponentView__m_getTransformInfoInterface_0 ← {𝕊 ⟨this⟩:
   (BasicComponentView__uget_transformInfoInterface ⟨this⟩)
 }
-BasicComponentView__m_setTransformInfoInterface_1__pO ← {𝕊 ⟨this, p_transformInfoInterface⟩:
+BasicComponentView__m_setTransformInfoInterface_1__pO__xTransformInfoInterface ← {𝕊 ⟨this, p_transformInfoInterface⟩:
   l_transformInfoInterface ← 0
   l_transformInfoInterface ↩ p_transformInfoInterface
   (BasicComponentView__uset_transformInfoInterface ⟨this, l_transformInfoInterface⟩)
@@ -104,7 +104,7 @@ BasicComponentView__m_getDoc_0 ← {𝕊 ⟨this⟩:
     l_dataNode ↩ (Jm_importNode_2__hUZ ⟨(Jm_getDoc_0 ⟨(Jm_getTransformDocumentInterface_0 ⟨this⟩)⟩), (Jm_getFirstChild_0 ⟨l_document⟩), 1⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_appendChild_1__hO ⟨(Jm_getBaseNode_0 ⟨(Jm_getTransformDocumentInterface_0 ⟨this⟩)⟩), l_dataNode⟩)
+      (Jm_appendChild_1__hO__xNode ⟨(Jm_getBaseNode_0 ⟨(Jm_getTransformDocumentInterface_0 ⟨this⟩)⟩), l_dataNode⟩)
       "jR" ! 0 = jexc
     }⍟(l_dataNode ≠ 0) @
     (Jm_getDoc_0 ⟨(Jm_getTransformDocumentInterface_0 ⟨this⟩)⟩)

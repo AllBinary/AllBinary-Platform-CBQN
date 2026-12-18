@@ -90,7 +90,7 @@ NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA ← {𝕊 ⟨this, p_layer, p_currentCellPositionArray, p_cellPositionArray⟩:
+NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA ← {𝕊 ⟨this, p_layer, p_currentCellPositionArray, p_cellPositionArray⟩:
   l_layer ← 0
   l_currentCellPositionArray ← 0
   l_cellPositionArray ← 0
@@ -150,7 +150,7 @@ NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII ← {𝕊 ⟨this, p_x, p_y
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   jrval ← 0
   {𝕤
@@ -200,7 +200,7 @@ NullRaceTrackGeographicMap__m_getRaceTrackInfo_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO ← {𝕊 ⟨this, p_aRaceTrackInfo⟩:
+NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo ← {𝕊 ⟨this, p_aRaceTrackInfo⟩:
   l_aRaceTrackInfo ← 0
   jrval ← 0
   {𝕤
@@ -218,7 +218,7 @@ NullRaceTrackGeographicMap__m_getRaceTrackData_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO ← {𝕊 ⟨this, p_raceTrackData⟩:
+NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData ← {𝕊 ⟨this, p_raceTrackData⟩:
   l_raceTrackData ← 0
   jrval ← 0
   {𝕤

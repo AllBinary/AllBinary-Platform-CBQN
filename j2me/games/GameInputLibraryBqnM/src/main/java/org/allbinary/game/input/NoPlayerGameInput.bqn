@@ -63,12 +63,12 @@ NoPlayerGameInput__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoPlayerGameInput__m_onDownGameKeyEvent_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
+NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent ← {𝕊 ⟨this, p_gameKeyEvent⟩:
   l_gameKeyEvent ← 0
   l_gameKeyEvent ↩ p_gameKeyEvent
   0
 }
-NoPlayerGameInput__m_onUpGameKeyEvent_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
+NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent ← {𝕊 ⟨this, p_gameKeyEvent⟩:
   l_gameKeyEvent ← 0
   l_gameKeyEvent ↩ p_gameKeyEvent
   0

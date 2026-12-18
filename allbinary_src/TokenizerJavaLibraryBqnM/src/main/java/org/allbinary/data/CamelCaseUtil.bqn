@@ -68,7 +68,7 @@ CamelCaseUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (CamelCaseUtil__clinit ⟨⟩)
   (CamelCaseUtil__sget_instance ⟨⟩)
 }
-CamelCaseUtil__m_getAsCamelCase_2__pSO ← {𝕊 ⟨this, p_string, p_stringBuilder⟩:
+CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker ← {𝕊 ⟨this, p_string, p_stringBuilder⟩:
   l_string ← 0
   l_stringBuilder ← 0
   l_stringValidationUtil ← 0
@@ -77,7 +77,7 @@ CamelCaseUtil__m_getAsCamelCase_2__pSO ← {𝕊 ⟨this, p_string, p_stringBuil
   l_size ← 0
   l_word ← 0
   l_i ← 0
-  jfirst_N68086 ← 0
+  jfirst_N69269 ← 0
   jrval ← 0
   {𝕤
     l_string ↩ p_string
@@ -90,17 +90,17 @@ CamelCaseUtil__m_getAsCamelCase_2__pSO ← {𝕊 ⟨this, p_string, p_stringBuil
     "jR" ! 0 = jexc
     l_tokenizer ↩ (Tokenizer__new_1 ⟨(Jgetf_UNDERSCORE ⟨(CamelCaseUtil__uget_commonSeps ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_getTokensFromString_2__hSO ⟨l_tokenizer, l_string, l_list⟩)
+    (Jm_getTokensFromString_2__hSO__xString_BasicArrayList ⟨l_tokenizer, l_string, l_list⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨l_list⟩)
     "jR" ! 0 = jexc
     l_word ↩ 0
     l_i ↩ 0
-    jfirst_N68086 ↩ 1
+    jfirst_N69269 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N68086)) @
-    jfirst_N68086 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69269)) @
+    jfirst_N69269 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -118,8 +118,8 @@ CamelCaseUtil__m_getAsCamelCase_2__pSO ← {𝕊 ⟨this, p_string, p_stringBuil
           }⍟(jexc ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N68086)) @
-            jfirst_N68086 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69269)) @
+            jfirst_N69269 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

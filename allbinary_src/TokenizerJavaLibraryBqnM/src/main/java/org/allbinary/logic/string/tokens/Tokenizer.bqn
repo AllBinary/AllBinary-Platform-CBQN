@@ -121,7 +121,7 @@ Tokenizer__m_getInsideSep_1__pS ← {𝕊 ⟨this, p_string⟩:
     l_tokenList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Tokenizer__m_getTokensFromString_2__pSO ← {𝕊 ⟨this, p_string, p_tokenVector⟩:
+Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList ← {𝕊 ⟨this, p_string, p_tokenVector⟩:
   l_string ← 0
   l_tokenVector ← 0
   l_index ← 0
@@ -163,14 +163,14 @@ Tokenizer__m_getTokensFromString_2__pSO ← {𝕊 ⟨this, p_string, p_tokenVect
     l_tokenVector
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Tokenizer__m_getTokens_1__pO ← {𝕊 ⟨this, p_stringVector⟩:
+Tokenizer__m_getTokens_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_stringVector⟩:
   l_stringVector ← 0
   l_tokenHashtable ← 0
   l_string ← 0
   l_end ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N69647 ← 0
+  jfirst_N70873 ← 0
   jrval ← 0
   {𝕤
     l_stringVector ↩ p_stringVector
@@ -182,11 +182,11 @@ Tokenizer__m_getTokens_1__pO ← {𝕊 ⟨this, p_stringVector⟩:
     l_size ↩ (Jm_size_0 ⟨l_stringVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N69647 ↩ 1
+    jfirst_N70873 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69647)) @
-    jfirst_N69647 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70873)) @
+    jfirst_N70873 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -206,8 +206,8 @@ Tokenizer__m_getTokens_1__pO ← {𝕊 ⟨this, p_stringVector⟩:
           }⍟(l_end ≥ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69647)) @
-            jfirst_N69647 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70873)) @
+            jfirst_N70873 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

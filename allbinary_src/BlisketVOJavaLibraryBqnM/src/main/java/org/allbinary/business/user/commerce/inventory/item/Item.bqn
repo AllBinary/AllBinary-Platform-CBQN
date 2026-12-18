@@ -37,7 +37,7 @@ Item__init_1 ← {𝕊 ⟨this, p_itemHashMap⟩:
     (BasicItem__init_1 ⟨this, l_itemHashMap⟩)
     "jR" ! 0 = jexc
     (Item__initFields ⟨this⟩)
-    (Jm_setData_1__hO ⟨this, l_itemHashMap⟩)
+    (Jm_setData_1__hO__xHashMap ⟨this, l_itemHashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -82,7 +82,7 @@ Item__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Item__m_setData_1__pO ← {𝕊 ⟨this, p_itemHashMap⟩:
+Item__m_setData_1__pO__xHashMap ← {𝕊 ⟨this, p_itemHashMap⟩:
   l_itemHashMap ← 0
   jrval ← 0
   {𝕤
@@ -138,7 +138,7 @@ Item__m_setShippingCost_1__pS ← {𝕊 ⟨this, p_value⟩:
   (Item__uset_shippingCost ⟨this, l_value⟩)
   0
 }
-Item__m_setShippingAddress_1__pO ← {𝕊 ⟨this, p_value⟩:
+Item__m_setShippingAddress_1__pO__xStreetAddress ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
   (Item__uset_shippingAddress ⟨this, l_value⟩)

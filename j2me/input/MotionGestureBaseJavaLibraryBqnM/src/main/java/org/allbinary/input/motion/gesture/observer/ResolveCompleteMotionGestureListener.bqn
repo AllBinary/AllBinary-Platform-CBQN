@@ -45,7 +45,7 @@ ResolveCompleteMotionGestureListener__init_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(ResolveCompleteMotionGestureListener__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_0c968e9e561d2786"⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨l_commonStrings⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addListener_1__hO ⟨(CompleteMotionGestureInputEventHandler__s_getInstance_0 ⟨⟩), (GameKeyFromMotionGestureEventListener__new_0 ⟨⟩)⟩)
+    (Jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener ⟨(CompleteMotionGestureInputEventHandler__s_getInstance_0 ⟨⟩), (GameKeyFromMotionGestureEventListener__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -61,7 +61,7 @@ ResolveCompleteMotionGestureListener__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO ← {𝕊 ⟨this, p_list⟩:
+ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_configuration ← 0
   l_commandActionsList ← 0
@@ -97,12 +97,12 @@ ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO ← {𝕊
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_fireEvent_1__hO ⟨(CompleteMotionGestureInputEventHandler__s_getInstance_0 ⟨⟩), l_completeMotionGestureInputEvent⟩)
+            (Jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent ⟨(CompleteMotionGestureInputEventHandler__s_getInstance_0 ⟨⟩), l_completeMotionGestureInputEvent⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             "jB" ! 0
-          }⍟((Jm_isMotionGestureArrayEquals_1__hO ⟨l_association, l_list⟩) = 1) @
+          }⍟((Jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList ⟨l_association, l_list⟩) = 1) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
             }⍟(¬ (0 ≠ jfirst_N69522)) @

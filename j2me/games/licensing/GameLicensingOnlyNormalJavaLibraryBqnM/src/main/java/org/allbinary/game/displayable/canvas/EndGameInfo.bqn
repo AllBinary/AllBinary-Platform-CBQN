@@ -60,7 +60,7 @@ EndGameInfo__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-EndGameInfo__m_update_2__pOO ← {𝕊 ⟨this, p_gameInfo, p_myCanvas⟩:
+EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas ← {𝕊 ⟨this, p_gameInfo, p_myCanvas⟩:
   l_gameInfo ← 0
   l_myCanvas ← 0
   jrval ← 0

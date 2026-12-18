@@ -70,7 +70,7 @@ InventoryColumnUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (InventoryColumnUtil__clinit ⟨⟩)
   (InventoryColumnUtil__sget_instance ⟨⟩)
 }
-InventoryColumnUtil__m_getColumnWhereLike_3__pOSS ← {𝕊 ⟨this, p_inventoryEntity, p_category, p_column⟩:
+InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String ← {𝕊 ⟨this, p_inventoryEntity, p_category, p_column⟩:
   l_inventoryEntity ← 0
   l_category ← 0
   l_column ← 0

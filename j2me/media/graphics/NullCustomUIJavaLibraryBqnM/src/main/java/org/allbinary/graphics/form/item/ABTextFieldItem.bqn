@@ -80,12 +80,12 @@ ABTextFieldItem__m_setFocus_1__pZ ← {𝕊 ⟨this, p_state⟩:
 ABTextFieldItem__m_getFontHeight_0 ← {𝕊 ⟨this⟩:
   (Jm_getHeight_0 ⟨(ABTextFieldItem__uget_font ⟨this⟩)⟩)
 }
-ABTextFieldItem__m_setBackgroundBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_basicColor ↩ p_basicColor
   0
 }
-ABTextFieldItem__m_setForegroundBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_basicColor ↩ p_basicColor
   0

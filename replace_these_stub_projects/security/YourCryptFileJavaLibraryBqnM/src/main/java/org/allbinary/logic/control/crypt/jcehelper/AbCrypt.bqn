@@ -52,17 +52,17 @@ AbCrypt__new_2 ← {𝕊 ⟨p_algorithm, p_key⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbCrypt__m_encrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
+AbCrypt__m_encrypt_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_array ↩ p_array
   0
 }
-AbCrypt__m_decrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
+AbCrypt__m_decrypt_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_array ↩ p_array
   0
 }
-AbCrypt__m_mutilate_1__pA ← {𝕊 ⟨this, p_array⟩:
+AbCrypt__m_mutilate_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_array ↩ p_array
   0

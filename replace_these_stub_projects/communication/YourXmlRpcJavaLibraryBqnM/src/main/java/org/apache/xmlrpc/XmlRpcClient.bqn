@@ -49,14 +49,14 @@ XmlRpcClient__m_setBasicAuthentication_2__pSS ← {𝕊 ⟨this, p_user, p_passw
   l_password ↩ p_password
   0
 }
-XmlRpcClient__m_execute_2__pSO ← {𝕊 ⟨this, p_method, p_params⟩:
+XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList ← {𝕊 ⟨this, p_method, p_params⟩:
   l_method ← 0
   l_params ← 0
   l_method ↩ p_method
   l_params ↩ p_params
   (Jgetf_NULL_OBJECT ⟨(NullUtil__s_getInstance_0 ⟨⟩)⟩)
 }
-XmlRpcClient__m_executeWithCrypt_3__pSOO ← {𝕊 ⟨this, p_method, p_params, p_cryptInterface⟩:
+XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface ← {𝕊 ⟨this, p_method, p_params, p_cryptInterface⟩:
   l_method ← 0
   l_params ← 0
   l_cryptInterface ← 0

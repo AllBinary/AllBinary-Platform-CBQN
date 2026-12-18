@@ -78,7 +78,7 @@ VelocityWidget__new_4 ← {𝕊 ⟨p_powerOfTenVelocity, p_location, p_direction
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VelocityWidget__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+VelocityWidget__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -88,11 +88,11 @@ VelocityWidget__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     "jR" ! 0 = jexc
     (VelocityWidget__uset_updateMaxWidth ⟨this, (Ji ⟨(Jr_imul ⟨(Jm_getSize_0 ⟨l_font⟩), (Ji ⟨((Ji ⟨(5 + (Jm_getTotalDigits_1__hI ⟨(MathUtil__s_getInstance_0 ⟨⟩), (VelocityWidget__uget_powerOfTenVelocity ⟨this⟩)⟩))⟩) + 1)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (BasicHud__m_updateMeasurement_1__hO ⟨this, l_graphics⟩)
+    (BasicHud__m_updateMeasurement_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
-    (VelocityWidget__uset_offset ⟨this, (Ji ⟨(+´ ⟨(MyFontProcessor__s_defaultStringWidth_2__hOI ⟨l_font, (Jm_getMaxDigits_0 ⟨(VelocityWidget__uget_primitiveLongUtil ⟨this⟩)⟩)⟩), (MyFontProcessor__s_defaultStringWidth_2__hOI ⟨l_font, 2⟩)⟩)⟩)⟩)
+    (VelocityWidget__uset_offset ⟨this, (Ji ⟨(+´ ⟨(MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int ⟨l_font, (Jm_getMaxDigits_0 ⟨(VelocityWidget__uget_primitiveLongUtil ⟨this⟩)⟩)⟩), (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int ⟨l_font, 2⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (VelocityWidget__uset_offset2 ⟨this, (Ji ⟨(-´ ⟨(Ji ⟨(-´ ⟨(VelocityWidget__uget_offset ⟨this⟩), (MyFontProcessor__s_defaultStringWidth_2__hOI ⟨l_font, (VelocityWidget__uget_totalDigits ⟨this⟩)⟩)⟩)⟩), (MyFontProcessor__s_defaultStringWidth_2__hOI ⟨l_font, 2⟩)⟩)⟩)⟩)
+    (VelocityWidget__uset_offset2 ⟨this, (Ji ⟨(-´ ⟨(Ji ⟨(-´ ⟨(VelocityWidget__uget_offset ⟨this⟩), (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int ⟨l_font, (VelocityWidget__uget_totalDigits ⟨this⟩)⟩)⟩)⟩), (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int ⟨l_font, 2⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -146,7 +146,7 @@ VelocityWidget__m_reduce_1__pI ← {𝕊 ⟨this, p_value⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VelocityWidget__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+VelocityWidget__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤

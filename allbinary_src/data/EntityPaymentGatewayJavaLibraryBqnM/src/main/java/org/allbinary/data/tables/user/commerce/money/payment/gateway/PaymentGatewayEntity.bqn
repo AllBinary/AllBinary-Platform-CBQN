@@ -62,7 +62,7 @@ PaymentGatewayEntity__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentGatewayEntity__m_add_1__pO ← {𝕊 ⟨this, p_paymentGatewayInterface⟩:
+PaymentGatewayEntity__m_add_1__pO__xPaymentGatewayInterface ← {𝕊 ⟨this, p_paymentGatewayInterface⟩:
   l_paymentGatewayInterface ← 0
   l_vector ← 0
   l_calendar ← 0
@@ -108,7 +108,7 @@ PaymentGatewayEntity__m_add_1__pO ← {𝕊 ⟨this, p_paymentGatewayInterface�
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (AbSqlBean__m_insert_1__hO ⟨this, l_vector⟩)
+          (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_vector⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -135,7 +135,7 @@ PaymentGatewayEntity__m_add_1__pO ← {𝕊 ⟨this, p_paymentGatewayInterface�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentGatewayEntity__m_update_1__pO ← {𝕊 ⟨this, p_paymentGatewayInterface⟩:
+PaymentGatewayEntity__m_update_1__pO__xPaymentGatewayInterface ← {𝕊 ⟨this, p_paymentGatewayInterface⟩:
   l_paymentGatewayInterface ← 0
   l_calendar ← 0
   l_time ← 0
@@ -179,7 +179,7 @@ PaymentGatewayEntity__m_update_1__pO ← {𝕊 ⟨this, p_paymentGatewayInterfac
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (AbSqlBean__m_updateWhere_2__hOO ⟨this, l_whereKeyValuePairs, l_updateHashMap⟩)
+          (AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap ⟨this, l_whereKeyValuePairs, l_updateHashMap⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -207,7 +207,7 @@ PaymentGatewayEntity__m_update_1__pO ← {𝕊 ⟨this, p_paymentGatewayInterfac
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO ← {𝕊 ⟨this, p_storeName, p_paymentType⟩:
+PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentType ← {𝕊 ⟨this, p_storeName, p_paymentType⟩:
   l_storeName ← 0
   l_paymentType ← 0
   l_paymentGatewayHashMap ← 0
@@ -246,12 +246,12 @@ PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO ← {𝕊 ⟨this, p_s
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_paymentGatewayHashMap ↩ (AbSqlBean__m_getRow_1__hO ⟨this, l_whereKeyAndValue⟩)
+          l_paymentGatewayHashMap ↩ (AbSqlBean__m_getRow_1__hO__xHashMap ⟨this, l_whereKeyAndValue⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           (l_paymentGatewayHashMap ≠ 0) ◶ ⟨{𝕤
-            jrval ↩ (Jm_getInstance_1__hO ⟨(PaymentGatewayInterfaceFactory__new_0 ⟨⟩), l_paymentType⟩)
+            jrval ↩ (Jm_getInstance_1__hO__xBasicPaymentType ⟨(PaymentGatewayInterfaceFactory__new_0 ⟨⟩), l_paymentType⟩)
             "jR" ! 0
           }, {𝕤
             l_userName ↩ (Jm_get_1__hS ⟨l_paymentGatewayHashMap, (Jm_toString_0 ⟨(UserData__sget_USERNAME ⟨⟩)⟩)⟩)
@@ -346,7 +346,7 @@ PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO ← {𝕊 ⟨this, p_s
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            l_paymentGatewayInterface ↩ (Jm_getInstance_1__hO ⟨(PaymentGatewayInterfaceFactory__new_0 ⟨⟩), l_paymentGatewayHashMap⟩)
+            l_paymentGatewayInterface ↩ (Jm_getInstance_1__hO__xHashMap ⟨(PaymentGatewayInterfaceFactory__new_0 ⟨⟩), l_paymentGatewayHashMap⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -429,7 +429,7 @@ PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS ← {𝕊 ⟨this, p_
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_add_1__hO ⟨l_paymentGatewayVector, l_paymentType⟩)
+                  (Jm_add_1__hO__xBasicPaymentType ⟨l_paymentGatewayVector, l_paymentType⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -473,7 +473,7 @@ PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS ← {𝕊 ⟨this, p_
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentGatewayEntity__m_remove_2__pSO ← {𝕊 ⟨this, p_storeName, p_paymentType⟩:
+PaymentGatewayEntity__m_remove_2__pSO__xString_BasicPaymentType ← {𝕊 ⟨this, p_storeName, p_paymentType⟩:
   l_storeName ← 0
   l_paymentType ← 0
   l_whereHashMap ← 0
@@ -494,7 +494,7 @@ PaymentGatewayEntity__m_remove_2__pSO ← {𝕊 ⟨this, p_storeName, p_paymentT
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (AbSqlBean__m_deleteWhere_1__hO ⟨this, l_whereHashMap⟩)
+          (AbSqlBean__m_deleteWhere_1__hO__xHashMap ⟨this, l_whereHashMap⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -542,7 +542,7 @@ PaymentGatewayEntity__m_createTableStatement_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jgetf_MAX_CHAR_COLUMN_NOT_NULL ⟨(PaymentGatewayEntity__uget_sqlTypeStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_append_1__hU ⟨l_stringBuffer, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)
+    (Jm_append_1__hS ⟨l_stringBuffer, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jgetf_MAX_CHAR_COLUMN_NOT_NULL ⟨(PaymentGatewayEntity__uget_sqlTypeStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc

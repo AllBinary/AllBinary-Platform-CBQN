@@ -72,7 +72,7 @@ InventorySearchProductUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (InventorySearchProductUtil__clinit ⟨⟩)
   (InventorySearchProductUtil__sget_instance ⟨⟩)
 }
-InventorySearchProductUtil__m_getProduct_3__pOOS ← {𝕊 ⟨this, p_abeClientInformation, p_searchRequest, p_product⟩:
+InventorySearchProductUtil__m_getProduct_3__pOOS__xAbeClientInformationInterface_SearchRequest_String ← {𝕊 ⟨this, p_abeClientInformation, p_searchRequest, p_product⟩:
   l_abeClientInformation ← 0
   l_searchRequest ← 0
   l_product ← 0
@@ -99,7 +99,7 @@ InventorySearchProductUtil__m_getProduct_3__pOOS ← {𝕊 ⟨this, p_abeClientI
             jrval ↩ (InventorySearchProductUtil__uget_ITEM_NOT_FOUND ⟨this⟩)
             "jR" ! 0
           }, {𝕤
-            l_viewDocumentInterface ↩ (TransformStoreDocumentFactory__s_getInstance_1__hO ⟨l_searchRequest⟩)
+            l_viewDocumentInterface ↩ (TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest ⟨l_searchRequest⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

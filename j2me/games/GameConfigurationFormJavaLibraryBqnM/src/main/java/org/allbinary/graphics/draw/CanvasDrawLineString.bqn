@@ -75,7 +75,7 @@ CanvasDrawLineString__new_2 ← {𝕊 ⟨p_x, p_y⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasDrawLineString__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -90,7 +90,7 @@ CanvasDrawLineString__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasDrawLineString__m_paint_3__pOSI ← {𝕊 ⟨this, p_graphics, p_string, p_line⟩:
+CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int ← {𝕊 ⟨this, p_graphics, p_string, p_line⟩:
   l_graphics ← 0
   l_string ← 0
   l_line ← 0
@@ -99,9 +99,9 @@ CanvasDrawLineString__m_paint_3__pOSI ← {𝕊 ⟨this, p_graphics, p_string, p
     l_graphics ↩ p_graphics
     l_string ↩ p_string
     l_line ↩ p_line
-    (Jm_process_1__hO ⟨(CanvasDrawLineString__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(CanvasDrawLineString__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_drawCenterString_6__hOSIIII ⟨(CanvasDrawLineString__uget_drawStringUtil ⟨this⟩), l_graphics, l_string, 0, (Jm_length_0 ⟨l_string⟩), (CanvasDrawLineString__uget_x ⟨this⟩), (Ji ⟨(+´ ⟨(CanvasDrawLineString__uget_y ⟨this⟩), (Ji ⟨(Jr_imul ⟨l_line, (CanvasDrawLineString__uget_fontHeight ⟨this⟩)⟩)⟩)⟩)⟩)⟩)
+    (Jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int ⟨(CanvasDrawLineString__uget_drawStringUtil ⟨this⟩), l_graphics, l_string, 0, (Jm_length_0 ⟨l_string⟩), (CanvasDrawLineString__uget_x ⟨this⟩), (Ji ⟨(+´ ⟨(CanvasDrawLineString__uget_y ⟨this⟩), (Ji ⟨(Jr_imul ⟨l_line, (CanvasDrawLineString__uget_fontHeight ⟨this⟩)⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

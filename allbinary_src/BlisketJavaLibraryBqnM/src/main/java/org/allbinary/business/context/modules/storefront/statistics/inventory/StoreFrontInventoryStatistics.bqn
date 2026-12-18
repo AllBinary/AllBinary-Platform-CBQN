@@ -49,7 +49,7 @@ StoreFrontInventoryStatistics__init_1 ← {𝕊 ⟨this, p_storeFrontInterface�
     "jR" ! 0 = jexc
     l_inventoryEntityInterface ↩ (Jm_getInventoryEntityInstance_0 ⟨(InventoryEntityFactory__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    l_itemVector ↩ (Jm_getItems_1__hO ⟨l_inventoryEntityInterface, l_storeFrontInterface⟩)
+    l_itemVector ↩ (Jm_getItems_1__hO__xStoreFrontInterface ⟨l_inventoryEntityInterface, l_storeFrontInterface⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨l_itemVector⟩)
     "jR" ! 0 = jexc

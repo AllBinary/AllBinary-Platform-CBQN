@@ -95,7 +95,7 @@ ProgressCanvas__new_3 ← {𝕊 ⟨p_title, p_backgroundBasicColor, p_foreground
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ProgressCanvas__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+ProgressCanvas__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -110,18 +110,18 @@ ProgressCanvas__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ProgressCanvas__m_init_1__pO ← {𝕊 ⟨this, p_gameMidlet⟩:
+ProgressCanvas__m_init_1__pO__xAllBinaryMidlet ← {𝕊 ⟨this, p_gameMidlet⟩:
   l_gameMidlet ← 0
   l_gameMidlet ↩ p_gameMidlet
   (ProgressCanvas__uset_allbinaryMidlet ⟨this, l_gameMidlet⟩)
   0
 }
-ProgressCanvas__m_update_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+ProgressCanvas__m_update_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
 }
-ProgressCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+ProgressCanvas__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   l_cmdListener ↩ p_cmdListener
   0
@@ -291,34 +291,34 @@ ProgressCanvas__m_setValue_1__pI ← {𝕊 ⟨this, p_value⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ProgressCanvas__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+ProgressCanvas__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(ProgressCanvas__uget_paintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(ProgressCanvas__uget_paintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ProgressCanvas__m_paint2_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+ProgressCanvas__m_paint2_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(ProgressCanvas__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(ProgressCanvas__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_setColor_1__hI ⟨l_graphics, (Jm_intValue_0 ⟨(ProgressCanvas__uget_backgroundBasicColor ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_fillRect_4__hIIII ⟨l_graphics, 0, 0, (Jm_getLastWidth_0 ⟨(ProgressCanvas__uget_displayInfo ⟨this⟩)⟩), (Jm_getLastHeight_0 ⟨(ProgressCanvas__uget_displayInfo ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_paintXY_3__hOII ⟨(ProgressCanvas__uget_gauge ⟨this⟩), l_graphics, 0, 0⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(ProgressCanvas__uget_gauge ⟨this⟩), l_graphics, 0, 0⟩)
     "jR" ! 0 = jexc
     (ProgressCanvas__uset_hasPainted ⟨this, 1⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ProgressCanvas__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+ProgressCanvas__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

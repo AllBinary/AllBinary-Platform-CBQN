@@ -43,7 +43,7 @@ ImageComparatorConstraints__init_1 ← {𝕊 ⟨this, p_doImageComparisonEveryNt
     "jR" ! 0 = jexc
     (ImageComparatorConstraints__initFields ⟨this⟩)
     (ImageComparatorConstraints__uset_doImageComparisonEveryNthFrame ⟨this, l_doImageComparisonEveryNthFrame⟩)
-    (Jm_setAvoidVector_1__hO ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
+    (Jm_setAvoidVector_1__hO__xBasicArrayListD ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -62,7 +62,7 @@ ImageComparatorConstraints__new_1 ← {𝕊 ⟨p_doImageComparisonEveryNthFrame�
 ImageComparatorConstraints__m_getAvoidVector_0 ← {𝕊 ⟨this⟩:
   (ImageComparatorConstraints__uget_avoidVector ⟨this⟩)
 }
-ImageComparatorConstraints__m_isColorAllowed_3__pIOO ← {𝕊 ⟨this, p_frame, p_point, p_color⟩:
+ImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color ← {𝕊 ⟨this, p_frame, p_point, p_color⟩:
   l_frame ← 0
   l_point ← 0
   l_color ← 0
@@ -76,13 +76,13 @@ ImageComparatorConstraints__m_isColorAllowed_3__pIOO ← {𝕊 ⟨this, p_frame,
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO ← {𝕊 ⟨this, p_rectangle⟩:
+ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectangle ← {𝕊 ⟨this, p_rectangle⟩:
   l_rectangle ← 0
   l_isCollsionWithAvoidRectangles ← 0
   l_avoidVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N69179 ← 0
+  jfirst_N69206 ← 0
   l_avoidRectangle ← 0
   jrval ← 0
   {𝕤
@@ -93,11 +93,11 @@ ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO ← {𝕊 ⟨
     l_size ↩ (Jm_size_0 ⟨l_avoidVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N69179 ↩ 1
+    jfirst_N69206 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69179)) @
-    jfirst_N69179 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69206)) @
+    jfirst_N69206 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -107,11 +107,11 @@ ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO ← {𝕊 ⟨
           }⍟(jexc ≠ 0) @
           {𝕤
             l_isCollsionWithAvoidRectangles ↩ 1
-          }⍟(0 ≠ (RectangleCollisionUtil__s_isCollision_2__hOO ⟨l_avoidRectangle, l_rectangle⟩)) @
+          }⍟(0 ≠ (RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_Rectangle ⟨l_avoidRectangle, l_rectangle⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69179)) @
-            jfirst_N69179 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69206)) @
+            jfirst_N69206 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -120,13 +120,13 @@ ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO ← {𝕊 ⟨
     l_isCollsionWithAvoidRectangles
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO ← {𝕊 ⟨this, p_point⟩:
+ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   l_isCollsionWithAvoidRectangles ← 0
   l_avoidVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N69566 ← 0
+  jfirst_N69593 ← 0
   l_avoidRectangle ← 0
   jrval ← 0
   {𝕤
@@ -137,11 +137,11 @@ ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO ← {𝕊 ⟨
     l_size ↩ (Jm_size_0 ⟨l_avoidVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N69566 ↩ 1
+    jfirst_N69593 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69566)) @
-    jfirst_N69566 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69593)) @
+    jfirst_N69593 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -152,11 +152,11 @@ ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO ← {𝕊 ⟨
           {𝕤
             l_isCollsionWithAvoidRectangles ↩ 1
             "jB" ! 0
-          }⍟(0 ≠ (RectangleCollisionUtil__s_isCollision_2__hOO ⟨l_avoidRectangle, l_point⟩)) @
+          }⍟(0 ≠ (RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_GPoint ⟨l_avoidRectangle, l_point⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69566)) @
-            jfirst_N69566 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69593)) @
+            jfirst_N69593 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -165,7 +165,7 @@ ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO ← {𝕊 ⟨
     l_isCollsionWithAvoidRectangles
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageComparatorConstraints__m_setAvoidVector_1__pO ← {𝕊 ⟨this, p_avoidVector⟩:
+ImageComparatorConstraints__m_setAvoidVector_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_avoidVector⟩:
   l_avoidVector ← 0
   l_avoidVector ↩ p_avoidVector
   (ImageComparatorConstraints__uset_avoidVector ⟨this, l_avoidVector⟩)
@@ -196,7 +196,7 @@ ImageComparatorConstraints__m_isFrameAllowed_1__pI ← {𝕊 ⟨this, p_frame⟩
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageComparatorConstraints__m_isImageValid_1__pO ← {𝕊 ⟨this, p_bufferedImage⟩:
+ImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage ← {𝕊 ⟨this, p_bufferedImage⟩:
   l_bufferedImage ← 0
   jrval ← 0
   {𝕤
@@ -210,7 +210,7 @@ ImageComparatorConstraints__m_log_0 ← {𝕊 ⟨this⟩:
   l_avoidVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N70439 ← 0
+  jfirst_N70466 ← 0
   l_avoidRectangle ← 0
   jrval ← 0
   {𝕤
@@ -219,11 +219,11 @@ ImageComparatorConstraints__m_log_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨l_avoidVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N70439 ↩ 1
+    jfirst_N70466 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70439)) @
-    jfirst_N70439 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70466)) @
+    jfirst_N70466 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -237,8 +237,8 @@ ImageComparatorConstraints__m_log_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70439)) @
-            jfirst_N70439 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70466)) @
+            jfirst_N70466 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

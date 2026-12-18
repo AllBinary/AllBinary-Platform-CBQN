@@ -64,7 +64,7 @@ StoreFrontView__new_1 ← {𝕊 ⟨p_storeFrontInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreFrontView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+StoreFrontView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   l_storeFrontData ← 0
@@ -86,7 +86,7 @@ StoreFrontView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_hashMap, (BasketData__sget_NAME ⟨⟩), (Jm_getBasketName_0 ⟨(StoreFrontView__uget_storeFrontInterface ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO ⟨l_document, (Jgetf_NAME ⟨l_storeFrontData⟩), l_hashMap⟩)
+    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (Jgetf_NAME ⟨l_storeFrontData⟩), l_hashMap⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

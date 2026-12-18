@@ -47,7 +47,7 @@ RectangleFilledAdjustedAnimation__init_5 ← {𝕊 ⟨this, p_width, p_height, p
     (RectangleFilledAdjustedAnimation__initFields ⟨this⟩)
     (RectangleFilledAdjustedAnimation__uset_offsetX ⟨this, l_offsetX⟩)
     (RectangleFilledAdjustedAnimation__uset_offsetY ⟨this, l_offsetY⟩)
-    (Jm_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -66,7 +66,7 @@ RectangleFilledAdjustedAnimation__new_5 ← {𝕊 ⟨p_width, p_height, p_offset
 RectangleFilledAdjustedAnimation__m_nextFrame_0 ← {𝕊 ⟨this⟩:
   0
 }
-RectangleFilledAdjustedAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+RectangleFilledAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -77,7 +77,7 @@ RectangleFilledAdjustedAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphic
     l_y ↩ p_y
     (Jm_setBasicColorP3_3__hOOI ⟨(RectangleFilledAdjustedAnimation__uget_basicSetColorUtil ⟨this⟩), l_graphics, (Jm_getBasicColorP_0 ⟨this⟩), (Jm_getColor_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (RectangleFilledAnimation__m_paintXY_3__hOII ⟨this, l_graphics, (Ji ⟨(+´ ⟨l_x, (RectangleFilledAdjustedAnimation__uget_offsetX ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨l_y, (RectangleFilledAdjustedAnimation__uget_offsetY ⟨this⟩)⟩)⟩)⟩)
+    (RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int ⟨this, l_graphics, (Ji ⟨(+´ ⟨l_x, (RectangleFilledAdjustedAnimation__uget_offsetX ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨l_y, (RectangleFilledAdjustedAnimation__uget_offsetY ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -97,12 +97,12 @@ RectangleFilledAdjustedAnimation__m_setOffsetY_1__pI ← {𝕊 ⟨this, p_offset
 RectangleFilledAdjustedAnimation__m_getBasicColorP_0 ← {𝕊 ⟨this⟩:
   (RectangleFilledAnimation__m_getBasicColorP_0 ⟨this⟩)
 }
-RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   jrval ← 0
   {𝕤
     l_basicColor ↩ p_basicColor
-    (RectangleFilledAnimation__m_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

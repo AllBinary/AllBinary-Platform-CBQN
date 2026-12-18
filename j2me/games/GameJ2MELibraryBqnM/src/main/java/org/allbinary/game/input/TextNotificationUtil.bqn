@@ -116,7 +116,7 @@ TextNotificationUtil__m_fire_1__pS ← {𝕊 ⟨this, p_message⟩:
     l_message ↩ p_message
     l_gameNotificationEvent ↩ (GameNotificationEvent__new_5 ⟨this, l_message, (TextNotificationUtil__uget_TWO ⟨this⟩), (Jgetf_RED ⟨(BasicColorFactory__s_getInstance_0 ⟨⟩)⟩), (TextNotificationUtil__uget_FALSE ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_fireEvent_1__hO ⟨(TextNotificationUtil__uget_gameNotificationEventHandler ⟨this⟩), l_gameNotificationEvent⟩)
+    (Jm_fireEvent_1__hO__xGameNotificationEvent ⟨(TextNotificationUtil__uget_gameNotificationEventHandler ⟨this⟩), l_gameNotificationEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

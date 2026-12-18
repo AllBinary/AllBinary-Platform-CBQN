@@ -50,7 +50,7 @@ CollidableRTSBehavior__new_1 ← {𝕊 ⟨p_collidable⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableRTSBehavior__m_isCollision_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   l_collisionTypeFactory ← 0
@@ -61,7 +61,7 @@ CollidableRTSBehavior__m_isCollision_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_c
     l_collidableInterfaceCompositeInterface ↩ p_collidableInterfaceCompositeInterface
     l_collisionTypeFactory ↩ (CollisionTypeFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_collisionType ↩ (Jm_getCollisionTypeWith_1__hO ⟨(Jm_getCollidableInferface_0 ⟨l_collidableInterfaceCompositeInterface⟩), l_ownerLayer⟩)
+    l_collisionType ↩ (Jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer ⟨(Jm_getCollidableInferface_0 ⟨l_collidableInterfaceCompositeInterface⟩), l_ownerLayer⟩)
     "jR" ! 0 = jexc
     (=´ ⟨l_collisionType, (Jgetf_PICKUP ⟨l_collisionTypeFactory⟩)⟩) ◶ ⟨{𝕤
       (=´ ⟨l_collisionType, (Jgetf_COLLISION ⟨l_collisionTypeFactory⟩)⟩) ◶ ⟨{𝕤
@@ -71,14 +71,14 @@ CollidableRTSBehavior__m_isCollision_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_c
           0
         }⟩ @
       }, {𝕤
-        (CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO ⟨this, l_ownerLayer, l_collidableInterfaceCompositeInterface⟩)
+        (CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ⟨this, l_ownerLayer, l_collidableInterfaceCompositeInterface⟩)
       }⟩ @
     }, {𝕤
       0
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableRTSBehavior__m_collide_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   l_collisionTypeFactory ← 0
@@ -89,14 +89,14 @@ CollidableRTSBehavior__m_collide_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_colli
     l_collidableInterfaceCompositeInterface ↩ p_collidableInterfaceCompositeInterface
     l_collisionTypeFactory ↩ (CollisionTypeFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_collisionType ↩ (Jm_getCollisionTypeWith_1__hO ⟨(Jm_getCollidableInferface_0 ⟨l_collidableInterfaceCompositeInterface⟩), l_ownerLayer⟩)
+    l_collisionType ↩ (Jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer ⟨(Jm_getCollidableInferface_0 ⟨l_collidableInterfaceCompositeInterface⟩), l_ownerLayer⟩)
     "jR" ! 0 = jexc
     (=´ ⟨l_collisionType, (Jgetf_PICKUP ⟨l_collisionTypeFactory⟩)⟩) ◶ ⟨{𝕤
       (=´ ⟨l_collisionType, (Jgetf_COLLISION ⟨l_collisionTypeFactory⟩)⟩) ◶ ⟨{𝕤
-        (Jm_collideNone_2__hOO ⟨this, l_ownerLayer, l_collidableInterfaceCompositeInterface⟩)
+        (Jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ⟨this, l_ownerLayer, l_collidableInterfaceCompositeInterface⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        (CollidableDestroyableDamageableBehavior__m_collide_2__hOO ⟨this, l_ownerLayer, l_collidableInterfaceCompositeInterface⟩)
+        (CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ⟨this, l_ownerLayer, l_collidableInterfaceCompositeInterface⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }, {𝕤
@@ -104,7 +104,7 @@ CollidableRTSBehavior__m_collide_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_colli
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableRTSBehavior__m_collideNone_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterface⟩:
+CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterface ← 0
   l_ownerLayer ↩ p_ownerLayer

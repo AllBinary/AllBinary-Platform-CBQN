@@ -58,13 +58,13 @@ QuoteRequestEntity__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-QuoteRequestEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
+QuoteRequestEntity__m_insert_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_values ↩ p_values
-    (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+    (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -75,7 +75,7 @@ QuoteRequestEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
           "jB" ! 0
-            (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+            (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -107,7 +107,7 @@ QuoteRequestEntity__m_get_2__pSI ← {𝕊 ⟨this, p_userName, p_id⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_row, (Jgetf_ID ⟨(QuoteRequestData__s_getInstance_0 ⟨⟩)⟩), (Jr_strOfLong ⟨l_id⟩)⟩)
     "jR" ! 0 = jexc
-    l_quoteRequestHashMap ↩ (AbSqlBean__m_getRow_1__hO ⟨this, l_row⟩)
+    l_quoteRequestHashMap ↩ (AbSqlBean__m_getRow_1__hO__xHashMap ⟨this, l_row⟩)
     "jR" ! 0 = jexc
     (l_quoteRequestHashMap ≠ 0) ◶ ⟨{𝕤
       0
@@ -223,14 +223,14 @@ QuoteRequestEntity__m_dropTable_0 ← {𝕊 ⟨this⟩:
     l_result
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-QuoteRequestEntity__m_update_2__pSO ← {𝕊 ⟨this, p_userName, p_updatedValues⟩:
+QuoteRequestEntity__m_update_2__pSO__xString_HashMap ← {𝕊 ⟨this, p_userName, p_updatedValues⟩:
   l_userName ← 0
   l_updatedValues ← 0
   jrval ← 0
   {𝕤
     l_userName ↩ p_userName
     l_updatedValues ↩ p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSSO ⟨this, (UserData__sget_USERNAME ⟨⟩), l_userName, l_updatedValues⟩)
+    (AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap ⟨this, (UserData__sget_USERNAME ⟨⟩), l_userName, l_updatedValues⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -48,7 +48,7 @@ OpenGLThreadUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (OpenGLThreadUtil__clinit ⟨⟩)
   (OpenGLThreadUtil__sget_instance ⟨⟩)
 }
-OpenGLThreadUtil__m_set_1__pO ← {𝕊 ⟨this, p_glSurfaceView⟩:
+OpenGLThreadUtil__m_set_1__pO__xAny ← {𝕊 ⟨this, p_glSurfaceView⟩:
   l_glSurfaceView ← 0
   l_glSurfaceView ↩ p_glSurfaceView
   0

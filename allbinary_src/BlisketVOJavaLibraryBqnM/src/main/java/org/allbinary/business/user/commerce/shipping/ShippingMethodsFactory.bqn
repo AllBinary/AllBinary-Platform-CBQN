@@ -80,7 +80,7 @@ ShippingMethodsFactory__init_2 ← {𝕊 ⟨this, p_abeClientInformation, p_stor
   l_data ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N72554 ← 0
+  jfirst_N73852 ← 0
   l_node ← 0
   l_shippingMethodNodeChildren ← 0
   l_shippingMethodNameNode ← 0
@@ -112,7 +112,7 @@ ShippingMethodsFactory__init_2 ← {𝕊 ⟨this, p_abeClientInformation, p_stor
     "jR" ! 0 = jexc
     l_abPath ↩ (AbPath__new_2 ⟨(Jm_toString_0 ⟨l_stringBuffer⟩), (ShippingMethodsFactory__uget_SHIPPINGMETHODSFILENAME ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    l_data ↩ (Jm_get_1__hO ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩)⟩), l_abPath⟩)
+    l_data ↩ (Jm_get_1__hO__xAbPath ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩)⟩), l_abPath⟩)
     "jR" ! 0 = jexc
     (ShippingMethodsFactory__uset_document ⟨this, (DomDocumentHelper__s_create_1__hS ⟨l_data⟩)⟩)
     "jR" ! 0 = jexc
@@ -121,11 +121,11 @@ ShippingMethodsFactory__init_2 ← {𝕊 ⟨this, p_abeClientInformation, p_stor
     l_nodeList ↩ (Jm_getElementsByTagName_1__hS ⟨(ShippingMethodsFactory__uget_document ⟨this⟩), (ShippingMethodsData__sget_NAME ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N72554 ↩ 1
+    jfirst_N73852 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72554)) @
-    jfirst_N72554 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73852)) @
+    jfirst_N73852 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -137,7 +137,7 @@ ShippingMethodsFactory__init_2 ← {𝕊 ⟨this, p_abeClientInformation, p_stor
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_shippingMethodNameNode ↩ (DomSearchHelper__s_getNode_2__hSO ⟨(ShippingMethodData__sget_NAME ⟨⟩), l_shippingMethodNodeChildren⟩)
+          l_shippingMethodNameNode ↩ (DomSearchHelper__s_getNode_2__hSO__xString_NodeList ⟨(ShippingMethodData__sget_NAME ⟨⟩), l_shippingMethodNodeChildren⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -145,15 +145,15 @@ ShippingMethodsFactory__init_2 ← {𝕊 ⟨this, p_abeClientInformation, p_stor
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_shippingMethodClassName ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_classNameNode⟩)
+          l_shippingMethodClassName ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_classNameNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_shippingMethodInterface ↩ (Jm_getInstance_2__hOS ⟨(AbeFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_shippingMethodClassName⟩)
+          l_shippingMethodInterface ↩ (Jm_getInstance_2__hOS__xAbeClientInformationInterface_String ⟨(AbeFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_shippingMethodClassName⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(ShippingMethodsFactory__uget_shippingVector ⟨this⟩), l_shippingMethodInterface⟩)
+          (Jm_add_1__hO__xShippingInterface ⟨(ShippingMethodsFactory__uget_shippingVector ⟨this⟩), l_shippingMethodInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -161,7 +161,7 @@ ShippingMethodsFactory__init_2 ← {𝕊 ⟨this, p_abeClientInformation, p_stor
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_defaultShippingMethodNameNodeValue ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_defaultShippingMethodNameNode⟩)
+          l_defaultShippingMethodNameNodeValue ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_defaultShippingMethodNameNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -170,8 +170,8 @@ ShippingMethodsFactory__init_2 ← {𝕊 ⟨this, p_abeClientInformation, p_stor
           }⍟((l_defaultShippingMethodNameNodeValue ≠ 0) ◶ ⟨0, {𝕤 ⋄ ((Jm_compareTo_1__hS ⟨l_defaultShippingMethodNameNodeValue, (ShippingMethodData__sget_DEFAULT ⟨⟩)⟩) = 0)}⟩ @) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72554)) @
-            jfirst_N72554 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73852)) @
+            jfirst_N73852 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -182,7 +182,7 @@ ShippingMethodsFactory__init_2 ← {𝕊 ⟨this, p_abeClientInformation, p_stor
       "jR" ! 0 = jexc
       (Jm_add_1__hO ⟨(ShippingMethodsFactory__uget_shippingVector ⟨this⟩), (ShippingMethodsFactory__uget_defaultShippingMethodInterface ⟨this⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_add_1__hO ⟨(ShippingMethodsFactory__uget_shippingVector ⟨this⟩), (NoShippingModuleView__new_0 ⟨⟩)⟩)
+      (Jm_add_1__hO__xNoShippingModuleView ⟨(ShippingMethodsFactory__uget_shippingVector ⟨this⟩), (NoShippingModuleView__new_0 ⟨⟩)⟩)
       "jR" ! 0 = jexc
     }⍟((Jm_size_0 ⟨(ShippingMethodsFactory__uget_shippingVector ⟨this⟩)⟩) < 1) @
     0

@@ -45,9 +45,9 @@ MotionRectangles__init_2 ← {𝕊 ⟨this, p_name, p_imageComparisonResult⟩:
     "jR" ! 0 = jexc
     (MotionRectangles__initFields ⟨this⟩)
     (MotionRectangles__uset_name ⟨this, l_name⟩)
-    (Jm_setImageComparisonResult_1__hO ⟨this, l_imageComparisonResult⟩)
+    (Jm_setImageComparisonResult_1__hO__xImageComparisonResult ⟨this, l_imageComparisonResult⟩)
     "jR" ! 0 = jexc
-    (Jm_setVector_1__hO ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
+    (Jm_setVector_1__hO__xBasicArrayListD ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -66,7 +66,7 @@ MotionRectangles__new_2 ← {𝕊 ⟨p_name, p_imageComparisonResult⟩:
 MotionRectangles__m_getVector_0 ← {𝕊 ⟨this⟩:
   (MotionRectangles__uget_rectangleVector ⟨this⟩)
 }
-MotionRectangles__m_setVector_1__pO ← {𝕊 ⟨this, p_rectangleVector⟩:
+MotionRectangles__m_setVector_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_rectangleVector⟩:
   l_rectangleVector ← 0
   l_rectangleVector ↩ p_rectangleVector
   (MotionRectangles__uset_rectangleVector ⟨this, l_rectangleVector⟩)
@@ -78,7 +78,7 @@ MotionRectangles__m_getName_0 ← {𝕊 ⟨this⟩:
 MotionRectangles__m_getImageComparisonResult_0 ← {𝕊 ⟨this⟩:
   (MotionRectangles__uget_imageComparisonResult ⟨this⟩)
 }
-MotionRectangles__m_setImageComparisonResult_1__pO ← {𝕊 ⟨this, p_imageComparisonResult⟩:
+MotionRectangles__m_setImageComparisonResult_1__pO__xImageComparisonResult ← {𝕊 ⟨this, p_imageComparisonResult⟩:
   l_imageComparisonResult ← 0
   l_imageComparisonResult ↩ p_imageComparisonResult
   (MotionRectangles__uset_imageComparisonResult ⟨this, l_imageComparisonResult⟩)

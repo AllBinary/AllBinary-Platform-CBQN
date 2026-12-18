@@ -210,7 +210,7 @@ Order__m_viewOrder_1__pS ← {𝕊 ⟨this, p_paymentMethod⟩:
   l_paymentMethod ↩ p_paymentMethod
   (Jr_str ⟨(Jr_lit ⟨"jls_09ed3e3be00718c9"⟩)⟩)
 }
-Order__m_emailOrder_3__pSSO ← {𝕊 ⟨this, p_userName, p_paymentMethod, p_storeFrontInterface⟩:
+Order__m_emailOrder_3__pSSO__xString_String_StoreFrontInterface ← {𝕊 ⟨this, p_userName, p_paymentMethod, p_storeFrontInterface⟩:
   l_userName ← 0
   l_paymentMethod ← 0
   l_storeFrontInterface ← 0
@@ -246,7 +246,7 @@ Order__m_toHashMapOrder_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Order__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+Order__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   l_keySet ← 0
@@ -254,7 +254,7 @@ Order__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
   l_size ← 0
   l_node ← 0
   l_i ← 0
-  jfirst_N73811 ← 0
+  jfirst_N75109 ← 0
   l_name ← 0
   l_value ← 0
   jrval ← 0
@@ -270,11 +270,11 @@ Order__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     l_node ↩ (Jm_createElement_1__hS ⟨l_document, (OrderData__sget_ORDER ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
-    jfirst_N73811 ↩ 1
+    jfirst_N75109 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73811)) @
-    jfirst_N73811 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75109)) @
+    jfirst_N75109 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -290,14 +290,14 @@ Order__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, l_name, l_value⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, l_name, l_value⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73811)) @
-            jfirst_N73811 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75109)) @
+            jfirst_N75109 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

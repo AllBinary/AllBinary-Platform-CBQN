@@ -48,7 +48,7 @@ PolygonRasterizer__s_getInstance_0 ← {𝕊 ⟨⟩:
   (PolygonRasterizer__clinit ⟨⟩)
   (PolygonRasterizer__sget_instance ⟨⟩)
 }
-PolygonRasterizer__m_getPixelBuffer_6__pSAAAII ← {𝕊 ⟨this, p_svgPath, p_pathX, p_pathY, p_pixelBuffer, p_width, p_height⟩:
+PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int ← {𝕊 ⟨this, p_svgPath, p_pathX, p_pathY, p_pixelBuffer, p_width, p_height⟩:
   l_svgPath ← 0
   l_pathX ← 0
   l_pathY ← 0
@@ -66,7 +66,7 @@ PolygonRasterizer__m_getPixelBuffer_6__pSAAAII ← {𝕊 ⟨this, p_svgPath, p_p
     l_pixelBuffer ↩ p_pixelBuffer
     l_width ↩ p_width
     l_height ↩ p_height
-    l_pointCount ↩ (PathParser__s_parsePath_4__hSAAI ⟨l_svgPath, l_pathX, l_pathY, (Jr_alen ⟨l_pathX⟩)⟩)
+    l_pointCount ↩ (PathParser__s_parsePath_4__hSAAI__xString_intA_intA_int ⟨l_svgPath, l_pathX, l_pathY, (Jr_alen ⟨l_pathX⟩)⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
     jfirst_N66157 ↩ 1
@@ -90,12 +90,12 @@ PolygonRasterizer__m_getPixelBuffer_6__pSAAAII ← {𝕊 ⟨this, p_svgPath, p_p
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_fillPolygon_7__hAAIAIII ⟨(PolygonRasterizer__s_getInstance_0 ⟨⟩), l_pathX, l_pathY, l_pointCount, l_pixelBuffer, l_width, l_height, (Ji ⟨4294902015⟩)⟩)
+    (Jm_fillPolygon_7__hAAIAIII__xintA_intA_int_intA_int_int_int ⟨(PolygonRasterizer__s_getInstance_0 ⟨⟩), l_pathX, l_pathY, l_pointCount, l_pixelBuffer, l_width, l_height, (Ji ⟨4294902015⟩)⟩)
     "jR" ! 0 = jexc
     l_pixelBuffer
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PolygonRasterizer__m_fillPolygon_7__pAAIAIII ← {𝕊 ⟨this, p_polyX, p_polyY, p_numPoints, p_buffer, p_width, p_height, p_colorRGB⟩:
+PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int ← {𝕊 ⟨this, p_polyX, p_polyY, p_numPoints, p_buffer, p_width, p_height, p_colorRGB⟩:
   l_polyX ← 0
   l_polyY ← 0
   l_numPoints ← 0
@@ -376,7 +376,7 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII ← {𝕊 ⟨this, p_polyX, p_polyY
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PolygonRasterizer__m_main_1__pA ← {𝕊 ⟨this, p_args⟩:
+PolygonRasterizer__m_main_1__pA__xStringA ← {𝕊 ⟨this, p_args⟩:
   l_args ← 0
   l_width ← 0
   l_height ← 0
@@ -396,7 +396,7 @@ PolygonRasterizer__m_main_1__pA ← {𝕊 ⟨this, p_args⟩:
     l_pixelBuffer ↩ (Jr_newArray ⟨(Ji ⟨(Jr_imul ⟨l_width, l_height⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_svgPath ↩ (Jr_str ⟨(Jr_lit ⟨"jls_a672600a2b3c2d68"⟩)⟩)
-    (Jm_getPixelBuffer_6__hSAAAII ⟨(PolygonRasterizer__s_getInstance_0 ⟨⟩), l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height⟩)
+    (Jm_getPixelBuffer_6__hSAAAII__xString_intA_intA_intA_int_int ⟨(PolygonRasterizer__s_getInstance_0 ⟨⟩), l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

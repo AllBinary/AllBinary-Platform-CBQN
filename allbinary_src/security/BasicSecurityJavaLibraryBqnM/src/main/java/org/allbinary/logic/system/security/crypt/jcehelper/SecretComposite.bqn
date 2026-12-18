@@ -63,29 +63,29 @@ SecretComposite__new_3 ← {𝕊 ⟨p_secretKey, p_cipher, p_key⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SecretComposite__m_encrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
+SecretComposite__m_encrypt_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   jrval ← 0
   {𝕤
     l_array ↩ p_array
-    l_array ↩ (Jm_mutilate_1__hA ⟨this, l_array⟩)
+    l_array ↩ (Jm_mutilate_1__hA__xbyteA ⟨this, l_array⟩)
     "jR" ! 0 = jexc
     (Jm_init_2__hUO ⟨(SecretComposite__uget_cipher ⟨this⟩), (Cipher__sget_ENCRYPT_MODE ⟨⟩), (SecretComposite__uget_secretKey ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_doFinal_1__hA ⟨(SecretComposite__uget_cipher ⟨this⟩), l_array⟩)
+    (Jm_doFinal_1__hA__xbyteA ⟨(SecretComposite__uget_cipher ⟨this⟩), l_array⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SecretComposite__m_decrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
+SecretComposite__m_decrypt_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   jrval ← 0
   {𝕤
     l_array ↩ p_array
     (Jm_init_2__hUO ⟨(SecretComposite__uget_cipher ⟨this⟩), (Cipher__sget_DECRYPT_MODE ⟨⟩), (SecretComposite__uget_secretKey ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_mutilate_1__hU ⟨this, (Jm_doFinal_1__hA ⟨(SecretComposite__uget_cipher ⟨this⟩), l_array⟩)⟩)
+    (Jm_mutilate_1__hU ⟨this, (Jm_doFinal_1__hA__xbyteA ⟨(SecretComposite__uget_cipher ⟨this⟩), l_array⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SecretComposite__m_mutilate_1__pA ← {𝕊 ⟨this, p_array⟩:
+SecretComposite__m_mutilate_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_index ← 0
   jfirst_N66844 ← 0
@@ -107,7 +107,7 @@ SecretComposite__m_mutilate_1__pA ← {𝕊 ⟨this, p_array⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            l_array ↩ (Jm_xorByte_2__hAI ⟨(SecretComposite__uget_byteUtil ⟨this⟩), l_array, l_value⟩)
+            l_array ↩ (Jm_xorByte_2__hAI__xbyteA_int ⟨(SecretComposite__uget_byteUtil ⟨this⟩), l_array, l_value⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

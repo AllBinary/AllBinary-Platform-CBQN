@@ -65,7 +65,7 @@ WeblisketSession__init_b_2 ← {𝕊 ⟨this, p_hashMap, p_httpServletRequest⟩
     (WeblisketSession__uset_session ⟨this, (Jm_getSession_1__hZ ⟨l_request, 1⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_setStoreName_1__hO ⟨this, (Jm_get_1__hU ⟨l_propertiesHashMap, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+      (Jm_setStoreName_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_propertiesHashMap, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟((Jm_getStoreName_0 ⟨this⟩) = 0) @
     0
@@ -123,22 +123,22 @@ WeblisketSession__m_setAuthenticated_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WeblisketSession__m_setRole_1__pO ← {𝕊 ⟨this, p_aRole⟩:
+WeblisketSession__m_setRole_1__pO__xUserRole ← {𝕊 ⟨this, p_aRole⟩:
   l_aRole ← 0
   jrval ← 0
   {𝕤
     l_aRole ↩ p_aRole
-    (Jm_setAttribute_2__hSO ⟨(WeblisketSession__uget_session ⟨this⟩), (Jm_toString_0 ⟨(UserRoleData__sget_NAME ⟨⟩)⟩), l_aRole⟩)
+    (Jm_setAttribute_2__hSO__xString_UserRole ⟨(WeblisketSession__uget_session ⟨this⟩), (Jm_toString_0 ⟨(UserRoleData__sget_NAME ⟨⟩)⟩), l_aRole⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WeblisketSession__m_setAttempts_1__pO ← {𝕊 ⟨this, p_value⟩:
+WeblisketSession__m_setAttempts_1__pO__xInteger ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   jrval ← 0
   {𝕤
     l_value ↩ p_value
-    (Jm_setAttribute_2__hSO ⟨(WeblisketSession__uget_session ⟨this⟩), (WeblisketSessionData__sget_ATTEMPTS ⟨⟩), l_value⟩)
+    (Jm_setAttribute_2__hSO__xString_Integer ⟨(WeblisketSession__uget_session ⟨this⟩), (WeblisketSessionData__sget_ATTEMPTS ⟨⟩), l_value⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -158,7 +158,7 @@ WeblisketSession__m_setStoreName_1__pS ← {𝕊 ⟨this, p_value⟩:
   jrval ← 0
   {𝕤
     l_value ↩ p_value
-    (Jm_setAttribute_2__hUS ⟨(WeblisketSession__uget_session ⟨this⟩), (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩), l_value⟩)
+    (Jm_setAttribute_2__hSS ⟨(WeblisketSession__uget_session ⟨this⟩), (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩), l_value⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -185,7 +185,7 @@ WeblisketSession__m_getTimeout_0 ← {𝕊 ⟨this⟩:
   (Jm_getAttribute_1__hU ⟨(WeblisketSession__uget_session ⟨this⟩), (WeblisketSessionData__sget_TIMEOUT ⟨⟩)⟩)
 }
 WeblisketSession__m_getStoreName_0 ← {𝕊 ⟨this⟩:
-  (Jm_getAttribute_1__hU ⟨(WeblisketSession__uget_session ⟨this⟩), (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)
+  (Jm_getAttribute_1__hS ⟨(WeblisketSession__uget_session ⟨this⟩), (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)
 }
 WeblisketSession__m_getRole_0 ← {𝕊 ⟨this⟩:
   l_userRole ← 0
@@ -221,7 +221,7 @@ WeblisketSession__m_getOrder_0 ← {𝕊 ⟨this⟩:
         l_orderInterface ↩ (Order__new_1 ⟨(Basket__new_0 ⟨⟩)⟩)
         "jR" ! 0 = jexc
       }⍟(l_orderInterface = 0) @
-      (Jm_setAttribute_2__hSO ⟨(WeblisketSession__uget_session ⟨this⟩), l_basketName, l_orderInterface⟩)
+      (Jm_setAttribute_2__hSO__xString_OrderInterface ⟨(WeblisketSession__uget_session ⟨this⟩), l_basketName, l_orderInterface⟩)
       "jR" ! 0 = jexc
       l_orderInterface
     }⟩ @

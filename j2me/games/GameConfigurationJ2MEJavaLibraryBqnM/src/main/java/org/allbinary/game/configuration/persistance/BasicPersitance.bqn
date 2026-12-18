@@ -67,17 +67,17 @@ BasicPersitance__new_1 ← {𝕊 ⟨p_recordId⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicPersitance__m_deleteRecoreStore_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   jrval ← 0
   {𝕤
     l_abeClientInformation ↩ p_abeClientInformation
-    (RecordStore__s_deleteRecordStore_1__hO ⟨(Jm_getRecordId_1__hO ⟨this, l_abeClientInformation⟩)⟩)
+    (RecordStore__s_deleteRecordStore_1__hO ⟨(Jm_getRecordId_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicPersitance__m_deleteAll_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   l_size ← 0
   l_index ← 0
@@ -101,7 +101,7 @@ BasicPersitance__m_deleteAll_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_delete_2__hOI ⟨this, l_abeClientInformation, (Jm_intValue_0 ⟨l_integer⟩)⟩)
+          (Jm_delete_2__hOI__xAbeClientInformationInterface_int ⟨this, l_abeClientInformation, (Jm_intValue_0 ⟨l_integer⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -119,7 +119,7 @@ BasicPersitance__m_deleteAll_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicPersitance__m_delete_2__pOI ← {𝕊 ⟨this, p_abeClientInformation, p_deleteId⟩:
+BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int ← {𝕊 ⟨this, p_abeClientInformation, p_deleteId⟩:
   l_abeClientInformation ← 0
   l_deleteId ← 0
   l_recordStore ← 0
@@ -134,7 +134,7 @@ BasicPersitance__m_delete_2__pOI ← {𝕊 ⟨this, p_abeClientInformation, p_de
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_recordStore ↩ (RecordStore__s_openRecordStore_2__hOZ ⟨(Jm_getRecordId_1__hO ⟨this, l_abeClientInformation⟩), 1⟩)
+          l_recordStore ↩ (RecordStore__s_openRecordStore_2__hOZ ⟨(Jm_getRecordId_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩), 1⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -169,10 +169,10 @@ BasicPersitance__m_delete_2__pOI ← {𝕊 ⟨this, p_abeClientInformation, p_de
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicPersitance__m_getRecordId_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   l_abeClientInformation ↩ p_abeClientInformation
-  (Jm_getRecordId_2__hOS ⟨(BasicPersitance__uget_platformRecordIdUtil ⟨this⟩), l_abeClientInformation, (BasicPersitance__uget_recordId ⟨this⟩)⟩)
+  (Jm_getRecordId_2__hOS__xAbeClientInformationInterface_String ⟨(BasicPersitance__uget_platformRecordIdUtil ⟨this⟩), l_abeClientInformation, (BasicPersitance__uget_recordId ⟨this⟩)⟩)
 }
 BasicPersitance__m_getList_0 ← {𝕊 ⟨this⟩:
   (BasicPersitance__uget_valueList ⟨this⟩)

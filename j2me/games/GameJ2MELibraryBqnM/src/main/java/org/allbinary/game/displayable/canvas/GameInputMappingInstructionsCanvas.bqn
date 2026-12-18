@@ -101,7 +101,7 @@ GameInputMappingInstructionsCanvas__new_2 ← {𝕊 ⟨p_commandListener, p_allB
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInputMappingInstructionsCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   jrval ← 0
   {𝕤
@@ -110,21 +110,21 @@ GameInputMappingInstructionsCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cm
     "jR" ! 0 = jexc
     (Jm_addCommand_1__hO ⟨this, (GameInputMappingInstructionsCanvas__sget_CLOSE ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCommandListener_1__hO ⟨this, l_cmdListener⟩)
+    (Jm_setCommandListener_1__hO__xCommandListener ⟨this, l_cmdListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInputMappingInstructionsCanvas__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_halfWidth ← 0
   l_beginWidth ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(GameInputMappingInstructionsCanvas__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(GameInputMappingInstructionsCanvas__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(GameInputMappingInstructionsCanvas__uget_colorFillPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(GameInputMappingInstructionsCanvas__uget_colorFillPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     l_halfWidth ↩ (Jm_getLastHalfWidth_0 ⟨(GameInputMappingInstructionsCanvas__uget_displayInfo ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -136,7 +136,7 @@ GameInputMappingInstructionsCanvas__m_paint_1__pO ← {𝕊 ⟨this, p_graphics�
     "jR" ! 0 = jexc
     (Jm_drawCenterStrings_6__hOAIUIU ⟨(GameInputMappingInstructionsCanvas__uget_drawStringUtil ⟨this⟩), l_graphics, (GameInputMappingInstructionsCanvas__uget_instructions ⟨this⟩), (Jm_getLastWidth_0 ⟨(GameInputMappingInstructionsCanvas__uget_displayInfo ⟨this⟩)⟩), (GameInputMappingInstructionsCanvas__uget_fontHeight ⟨this⟩), l_halfWidth, (Ji ⟨(Jr_imul ⟨3, (GameInputMappingInstructionsCanvas__uget_fontHeight ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (GameCommandCanvas__m_paint_1__hO ⟨this, l_graphics⟩)
+    (GameCommandCanvas__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

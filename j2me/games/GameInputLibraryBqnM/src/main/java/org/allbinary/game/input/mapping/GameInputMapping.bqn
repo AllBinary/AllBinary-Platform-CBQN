@@ -48,7 +48,7 @@ GameInputMapping__init_2 ← {𝕊 ⟨this, p_name, p_gameKey⟩:
     (GameInputMapping__initFields ⟨this⟩)
     (Jm_setName_1__hS ⟨this, l_name⟩)
     "jR" ! 0 = jexc
-    (Jm_setGameKey_1__hO ⟨this, l_gameKey⟩)
+    (Jm_setGameKey_1__hO__xGameKey ⟨this, l_gameKey⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -64,7 +64,7 @@ GameInputMapping__new_2 ← {𝕊 ⟨p_name, p_gameKey⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInputMapping__m_setGameKey_1__pO ← {𝕊 ⟨this, p_gameKey⟩:
+GameInputMapping__m_setGameKey_1__pO__xGameKey ← {𝕊 ⟨this, p_gameKey⟩:
   l_gameKey ← 0
   l_gameKey ↩ p_gameKey
   (GameInputMapping__uset_gameKey ⟨this, l_gameKey⟩)

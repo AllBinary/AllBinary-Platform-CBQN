@@ -63,16 +63,16 @@ AdvancedRTSGameLayerPositionFinder__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   l_layerInterface ← 0
   jrval ← 0
   {𝕤
     l_geographicMapCellPosition ↩ p_geographicMapCellPosition
-    l_layerInterface ↩ (Jm_getLayerInterface_1__hO ⟨(DropCellPositionHistory__s_getInstance_0 ⟨⟩), l_geographicMapCellPosition⟩)
+    l_layerInterface ↩ (Jm_getLayerInterface_1__hO__xGeographicMapCellPosition ⟨(DropCellPositionHistory__s_getInstance_0 ⟨⟩), l_geographicMapCellPosition⟩)
     "jR" ! 0 = jexc
     {𝕤
-      l_layerInterface ↩ (Jm_getLayerInterface_1__hO ⟨(WaypointCellPositionHistory__s_getInstance_0 ⟨⟩), l_geographicMapCellPosition⟩)
+      l_layerInterface ↩ (Jm_getLayerInterface_1__hO__xGeographicMapCellPosition ⟨(WaypointCellPositionHistory__s_getInstance_0 ⟨⟩), l_geographicMapCellPosition⟩)
       "jR" ! 0 = jexc
     }⍟(=´ ⟨l_layerInterface, (AllBinaryLayer__sget_NULL_ALLBINARY_LAYER ⟨⟩)⟩) @
     l_layerInterface

@@ -134,7 +134,7 @@ TitleNotRequiredValidation__m_isValid_0 ← {𝕊 ⟨this⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_appendboolean_1__hO ⟨l_stringBuffer, l_valid⟩)
+            (Jm_appendboolean_1__hO__xBoolean ⟨l_stringBuffer, l_valid⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -202,7 +202,7 @@ TitleNotRequiredValidation__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 TitleNotRequiredValidation__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-TitleNotRequiredValidation__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+TitleNotRequiredValidation__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

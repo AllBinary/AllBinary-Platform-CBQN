@@ -40,7 +40,7 @@ BufferedImageFrameCacheable__init_2 ← {𝕊 ⟨this, p_bufferedImage, p_frame�
     "jR" ! 0 = jexc
     (BufferedImageFrameCacheable__initFields ⟨this⟩)
     (BufferedImageFrameCacheable__uset_frame ⟨this, l_frame⟩)
-    (Jm_setBufferedImage_1__hO ⟨this, l_bufferedImage⟩)
+    (Jm_setBufferedImage_1__hO__xBufferedImage ⟨this, l_bufferedImage⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -62,7 +62,7 @@ BufferedImageFrameCacheable__m_getKey_0 ← {𝕊 ⟨this⟩:
 BufferedImageFrameCacheable__m_getBufferedImage_0 ← {𝕊 ⟨this⟩:
   (BufferedImageFrameCacheable__uget_bufferedImage ⟨this⟩)
 }
-BufferedImageFrameCacheable__m_setBufferedImage_1__pO ← {𝕊 ⟨this, p_bufferedImage⟩:
+BufferedImageFrameCacheable__m_setBufferedImage_1__pO__xBufferedImage ← {𝕊 ⟨this, p_bufferedImage⟩:
   l_bufferedImage ← 0
   l_bufferedImage ↩ p_bufferedImage
   (BufferedImageFrameCacheable__uset_bufferedImage ⟨this, l_bufferedImage⟩)
@@ -71,7 +71,7 @@ BufferedImageFrameCacheable__m_setBufferedImage_1__pO ← {𝕊 ⟨this, p_buffe
 BufferedImageFrameCacheable__m_getFrame_0 ← {𝕊 ⟨this⟩:
   (BufferedImageFrameCacheable__uget_frame ⟨this⟩)
 }
-BufferedImageFrameCacheable__m_setFrame_1__pO ← {𝕊 ⟨this, p_frame⟩:
+BufferedImageFrameCacheable__m_setFrame_1__pO__xLong ← {𝕊 ⟨this, p_frame⟩:
   l_frame ← 0
   l_frame ↩ p_frame
   (BufferedImageFrameCacheable__uset_frame ⟨this, l_frame⟩)

@@ -62,7 +62,7 @@ ColorFillPaintableFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ColorFillPaintableFactory__clinit ⟨⟩)
   (ColorFillPaintableFactory__sget_instance ⟨⟩)
 }
-ColorFillPaintableFactory__m_getInstance_2__pOZ ← {𝕊 ⟨this, p_basicColor, p_forThreedCanvas⟩:
+ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean ← {𝕊 ⟨this, p_basicColor, p_forThreedCanvas⟩:
   l_basicColor ← 0
   l_forThreedCanvas ← 0
   l_operatingSystem ← 0

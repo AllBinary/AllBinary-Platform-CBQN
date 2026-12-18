@@ -62,7 +62,7 @@ NotificationUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (NotificationUtil__clinit ⟨⟩)
   (NotificationUtil__sget_SINGLETON ⟨⟩)
 }
-NotificationUtil__m_notify_3__pOSS ← {𝕊 ⟨this, p_command, p_resource, p_message⟩:
+NotificationUtil__m_notify_3__pOSS__xCommand_String_String ← {𝕊 ⟨this, p_command, p_resource, p_message⟩:
   l_command ← 0
   l_resource ← 0
   l_message ← 0

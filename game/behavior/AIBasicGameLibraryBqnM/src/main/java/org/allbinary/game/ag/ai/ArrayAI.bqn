@@ -56,32 +56,32 @@ ArrayAI__new_3 ← {𝕊 ⟨p_artificialIntelligenceInterface, p_ownerLayerInter
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArrayAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N70194 ← 0
+  jfirst_N70209 ← 0
   jrval ← 0
   {𝕤
     l_allBinaryLayerManager ↩ p_allBinaryLayerManager
     l_size ↩ (Jr_alen ⟨(ArrayAI__uget_artificialIntelligenceInterfaceArray ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N70194 ↩ 1
+    jfirst_N70209 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70194)) @
-    jfirst_N70194 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70209)) @
+    jfirst_N70209 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          (Jm_processAI_1__hO ⟨(Jr_aget ⟨(ArrayAI__uget_artificialIntelligenceInterfaceArray ⟨this⟩), l_index⟩), l_allBinaryLayerManager⟩)
+          (Jm_processAI_1__hO__xAllBinaryLayerManager ⟨(Jr_aget ⟨(ArrayAI__uget_artificialIntelligenceInterfaceArray ⟨this⟩), l_index⟩), l_allBinaryLayerManager⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70194)) @
-            jfirst_N70194 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70209)) @
+            jfirst_N70209 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -168,7 +168,7 @@ AuthenticationRequestHelper__m_newPassword_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_update_2__hSO ⟨(UserEntityFactory__s_getInstance_0 ⟨⟩), l_userName, l_newPasswordHashMap⟩)
+          (Jm_update_2__hSO__xString_HashMap ⟨(UserEntityFactory__s_getInstance_0 ⟨⟩), l_userName, l_newPasswordHashMap⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -291,7 +291,7 @@ AuthenticationRequestHelper__m_changePassword_0 ← {𝕊 ⟨this⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_update_2__hSO ⟨(UserEntityFactory__s_getInstance_0 ⟨⟩), l_userName, l_newPasswordHashMap⟩)
+            (Jm_update_2__hSO__xString_HashMap ⟨(UserEntityFactory__s_getInstance_0 ⟨⟩), l_userName, l_newPasswordHashMap⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -330,7 +330,7 @@ AuthenticationRequestHelper__m_changePassword_0 ← {𝕊 ⟨this⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AuthenticationRequestHelper__m_isRoleValid_3__pSSO ← {𝕊 ⟨this, p_userName, p_password, p_roles⟩:
+AuthenticationRequestHelper__m_isRoleValid_3__pSSO__xString_String_BasicArrayList ← {𝕊 ⟨this, p_userName, p_password, p_roles⟩:
   l_userName ← 0
   l_password ← 0
   l_roles ← 0
@@ -339,7 +339,7 @@ AuthenticationRequestHelper__m_isRoleValid_3__pSSO ← {𝕊 ⟨this, p_userName
   l_basicUserRoleArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N76388 ← 0
+  jfirst_N76490 ← 0
   l_nextRole ← 0
   l_stringBuffer ← 0
   l_e ← 0
@@ -372,11 +372,11 @@ AuthenticationRequestHelper__m_isRoleValid_3__pSSO ← {𝕊 ⟨this, p_userName
           }⍟(jexc ≠ 0) @
           l_size ↩ (Jr_alen ⟨l_basicUserRoleArray⟩)
           l_index ↩ 0
-          jfirst_N76388 ↩ 1
+          jfirst_N76490 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N76388)) @
-          jfirst_N76388 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N76490)) @
+          jfirst_N76490 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -385,7 +385,7 @@ AuthenticationRequestHelper__m_isRoleValid_3__pSSO ← {𝕊 ⟨this, p_userName
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 {𝕤
-                  (Jm_validateSession_1__hO ⟨l_userInterface, (AuthenticationRequestHelper__uget_weblisketSession ⟨this⟩)⟩)
+                  (Jm_validateSession_1__hO__xWeblisketSessionInterface ⟨l_userInterface, (AuthenticationRequestHelper__uget_weblisketSession ⟨this⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -399,11 +399,11 @@ AuthenticationRequestHelper__m_isRoleValid_3__pSSO ← {𝕊 ⟨this, p_userName
                   }⍟(jexc ≠ 0) @
                   jrval ↩ 1
                   "jR" ! 0
-                }⍟(0 ≠ (Jm_equals_1__hO ⟨(Jm_getBasicUserRole_0 ⟨(Jm_getRole_0 ⟨l_userInterface⟩)⟩), l_nextRole⟩)) @
+                }⍟(0 ≠ (Jm_equals_1__hO__xBasicUserRole ⟨(Jm_getBasicUserRole_0 ⟨(Jm_getRole_0 ⟨l_userInterface⟩)⟩), l_nextRole⟩)) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N76388)) @
-                  jfirst_N76388 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N76490)) @
+                  jfirst_N76490 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1

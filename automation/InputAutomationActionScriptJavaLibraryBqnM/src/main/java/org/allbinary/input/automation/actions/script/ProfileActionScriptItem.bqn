@@ -227,7 +227,7 @@ ProfileActionScriptItem__m_init_0 ← {𝕊 ⟨this⟩:
   l_jMenuItemDelete ← 0
   jrval ← 0
   {𝕤
-    (Jm_setJPopupMenu_1__hO ⟨this, (JPopupMenu__new_0 ⟨⟩)⟩)
+    (Jm_setJPopupMenu_1__hO__xJPopupMenu ⟨this, (JPopupMenu__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_jMenuItemEdit ↩ (JMenuItem__new_1 ⟨(ProfileActionScriptItem__uget_EDIT ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -237,14 +237,14 @@ ProfileActionScriptItem__m_init_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_addActionListener_1__hO ⟨l_jMenuItemDelete, this⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(Jm_getJPopupMenu_0 ⟨this⟩), l_jMenuItemEdit⟩)
+    (Jm_add_1__hO__xJMenuItem ⟨(Jm_getJPopupMenu_0 ⟨this⟩), l_jMenuItemEdit⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(Jm_getJPopupMenu_0 ⟨this⟩), l_jMenuItemDelete⟩)
+    (Jm_add_1__hO__xJMenuItem ⟨(Jm_getJPopupMenu_0 ⟨this⟩), l_jMenuItemDelete⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ProfileActionScriptItem__m_process_1__pO ← {𝕊 ⟨this, p_frame⟩:
+ProfileActionScriptItem__m_process_1__pO__xLong ← {𝕊 ⟨this, p_frame⟩:
   l_frame ← 0
   jrval ← 0
   {𝕤
@@ -265,7 +265,7 @@ ProfileActionScriptItem__m_showDialog_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ProfileActionScriptItem__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_actionEvent⟩:
+ProfileActionScriptItem__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_actionEvent⟩:
   l_actionEvent ← 0
   jrval ← 0
   {𝕤
@@ -277,7 +277,7 @@ ProfileActionScriptItem__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_actionEven
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ProfileActionScriptItem__m_setJPopupMenu_1__pO ← {𝕊 ⟨this, p_jPopupMenu⟩:
+ProfileActionScriptItem__m_setJPopupMenu_1__pO__xJPopupMenu ← {𝕊 ⟨this, p_jPopupMenu⟩:
   l_jPopupMenu ← 0
   l_jPopupMenu ↩ p_jPopupMenu
   (ProfileActionScriptItem__uset_jPopupMenu ⟨this, l_jPopupMenu⟩)

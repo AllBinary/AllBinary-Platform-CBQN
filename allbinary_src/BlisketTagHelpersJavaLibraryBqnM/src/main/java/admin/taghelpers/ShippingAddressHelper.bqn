@@ -168,7 +168,7 @@ ShippingAddressHelper__m_restore_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
     l_success ↩ (Jr_str ⟨(Jr_lit ⟨"jls_ed952f0208971c4d"⟩)⟩)
-    l_result ↩ (Jm_restoreTable_2__hOO ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (ShippingAddressesEntity__new_1 ⟨(Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩), (ShippingAddressHelper__uget_portion ⟨this⟩)⟩)
+    l_result ↩ (Jm_restoreTable_2__hOO__xShippingAddressesEntity_Portion ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (ShippingAddressesEntity__new_1 ⟨(Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩), (ShippingAddressHelper__uget_portion ⟨this⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -182,7 +182,7 @@ ShippingAddressHelper__m_restore_0 ← {𝕊 ⟨this⟩:
           "jR" ! 0
           "jB" ! 0
             l_success ↩ (Jr_str ⟨(Jr_lit ⟨"jls_ed952f0208971c4d"⟩)⟩)
-            l_result ↩ (Jm_restoreTable_2__hOO ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (ShippingAddressesEntity__new_1 ⟨(Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩), (ShippingAddressHelper__uget_portion ⟨this⟩)⟩)
+            l_result ↩ (Jm_restoreTable_2__hOO__xShippingAddressesEntity_Portion ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (ShippingAddressesEntity__new_1 ⟨(Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩), (ShippingAddressHelper__uget_portion ⟨this⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -210,7 +210,7 @@ ShippingAddressHelper__m_backup_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
     l_success ↩ (Jr_str ⟨(Jr_lit ⟨"jls_343cbc7789356141"⟩)⟩)
-    l_result ↩ (Jm_backupTable_1__hO ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (ShippingAddressesEntity__new_1 ⟨(Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+    l_result ↩ (Jm_backupTable_1__hO__xShippingAddressesEntity ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (ShippingAddressesEntity__new_1 ⟨(Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -224,7 +224,7 @@ ShippingAddressHelper__m_backup_0 ← {𝕊 ⟨this⟩:
           "jR" ! 0
           "jB" ! 0
             l_success ↩ (Jr_str ⟨(Jr_lit ⟨"jls_343cbc7789356141"⟩)⟩)
-            l_result ↩ (Jm_backupTable_1__hO ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (ShippingAddressesEntity__new_1 ⟨(Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+            l_result ↩ (Jm_backupTable_1__hO__xShippingAddressesEntity ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (ShippingAddressesEntity__new_1 ⟨(Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -340,7 +340,7 @@ ShippingAddressHelper__m_setToBillingAddress_0 ← {𝕊 ⟨this⟩:
             jrval ↩ (Jr_str ⟨(Jr_lit ⟨"jls_8e2048797f866951"⟩)⟩)
             "jR" ! 0
           }, {𝕤
-            (Jm_add_1__hO ⟨(Jm_getInstance_1__hS ⟨(ShippingAddressesEntityFactory__s_getInstance_0 ⟨⟩), (Jm_getUserName_0 ⟨(ShippingAddressHelper__uget_weblisketSession ⟨this⟩)⟩)⟩), l_streetAddress⟩)
+            (Jm_add_1__hO__xStreetAddress ⟨(Jm_getInstance_1__hS ⟨(ShippingAddressesEntityFactory__s_getInstance_0 ⟨⟩), (Jm_getUserName_0 ⟨(ShippingAddressHelper__uget_weblisketSession ⟨this⟩)⟩)⟩), l_streetAddress⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -375,7 +375,7 @@ ShippingAddressHelper__m_delete_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
     l_success ↩ (Jr_str ⟨(Jr_lit ⟨"jls_0852c07e4222b1b6"⟩)⟩)
-    (Jm_remove_1__hO ⟨(Jm_getInstance_1__hS ⟨(ShippingAddressesEntityFactory__s_getInstance_0 ⟨⟩), (Jm_getUserName_0 ⟨(ShippingAddressHelper__uget_weblisketSession ⟨this⟩)⟩)⟩), (Integer__new_1 ⟨(Jm_getId_0 ⟨(ShippingAddressHelper__uget_streetAddress ⟨this⟩)⟩)⟩)⟩)
+    (Jm_remove_1__hO__xInteger ⟨(Jm_getInstance_1__hS ⟨(ShippingAddressesEntityFactory__s_getInstance_0 ⟨⟩), (Jm_getUserName_0 ⟨(ShippingAddressHelper__uget_weblisketSession ⟨this⟩)⟩)⟩), (Integer__new_1 ⟨(Jm_getId_0 ⟨(ShippingAddressHelper__uget_streetAddress ⟨this⟩)⟩)⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -389,7 +389,7 @@ ShippingAddressHelper__m_delete_0 ← {𝕊 ⟨this⟩:
           "jR" ! 0
           "jB" ! 0
             l_success ↩ (Jr_str ⟨(Jr_lit ⟨"jls_0852c07e4222b1b6"⟩)⟩)
-            (Jm_remove_1__hO ⟨(Jm_getInstance_1__hS ⟨(ShippingAddressesEntityFactory__s_getInstance_0 ⟨⟩), (Jm_getUserName_0 ⟨(ShippingAddressHelper__uget_weblisketSession ⟨this⟩)⟩)⟩), (Integer__new_1 ⟨(Jm_getId_0 ⟨(ShippingAddressHelper__uget_streetAddress ⟨this⟩)⟩)⟩)⟩)
+            (Jm_remove_1__hO__xInteger ⟨(Jm_getInstance_1__hS ⟨(ShippingAddressesEntityFactory__s_getInstance_0 ⟨⟩), (Jm_getUserName_0 ⟨(ShippingAddressHelper__uget_weblisketSession ⟨this⟩)⟩)⟩), (Integer__new_1 ⟨(Jm_getId_0 ⟨(ShippingAddressHelper__uget_streetAddress ⟨this⟩)⟩)⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

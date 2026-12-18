@@ -75,12 +75,12 @@ CollidableBaseBehavior__m_setCollidable_1__pZ ← {𝕊 ⟨this, p_collidable⟩
   (CollidableBaseBehavior__uset_collidable ⟨this, l_collidable⟩)
   0
 }
-CollidableBaseBehavior__m_isCollidable_1__pO ← {𝕊 ⟨this, p_ownerLayer⟩:
+CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer⟩:
   l_ownerLayer ← 0
   l_ownerLayer ↩ p_ownerLayer
   (CollidableBaseBehavior__uget_collidable ⟨this⟩)
 }
-CollidableBaseBehavior__m_collide_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_allbinaryCollidableLayer⟩:
+CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_allbinaryCollidableLayer⟩:
   l_ownerLayer ← 0
   l_allbinaryCollidableLayer ← 0
   jrval ← 0
@@ -92,21 +92,21 @@ CollidableBaseBehavior__m_collide_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_allb
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableBaseBehavior__m_isCollision_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collisionLayer⟩:
+CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_collisionLayer⟩:
   l_ownerLayer ← 0
   l_collisionLayer ← 0
   l_ownerLayer ↩ p_ownerLayer
   l_collisionLayer ↩ p_collisionLayer
-  (Jm_isCollision_2__hOO ⟨(CollidableBaseBehavior__uget_layerCollisionUtil ⟨this⟩), l_ownerLayer, l_collisionLayer⟩)
+  (Jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ⟨(CollidableBaseBehavior__uget_layerCollisionUtil ⟨this⟩), l_ownerLayer, l_collisionLayer⟩)
 }
-CollidableBaseBehavior__m_isCollisionInterface_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   l_ownerLayer ↩ p_ownerLayer
   l_collidableInterfaceCompositeInterface ↩ p_collidableInterfaceCompositeInterface
-  (Jm_isCollision_2__hOO ⟨(CollidableBaseBehavior__uget_layerCollisionUtil ⟨this⟩), l_ownerLayer, l_collidableInterfaceCompositeInterface⟩)
+  (Jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer ⟨(CollidableBaseBehavior__uget_layerCollisionUtil ⟨this⟩), l_ownerLayer, l_collidableInterfaceCompositeInterface⟩)
 }
-CollidableBaseBehavior__m_collideInterface_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   jrval ← 0
@@ -118,14 +118,14 @@ CollidableBaseBehavior__m_collideInterface_2__pOO ← {𝕊 ⟨this, p_ownerLaye
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableBaseBehavior__m_paint_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_graphics⟩:
+CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics ← {𝕊 ⟨this, p_ownerLayer, p_graphics⟩:
   l_ownerLayer ← 0
   l_graphics ← 0
   l_ownerLayer ↩ p_ownerLayer
   l_graphics ↩ p_graphics
   0
 }
-CollidableBaseBehavior__m_getCollisionTypeWith_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_layerInterface ↩ p_layerInterface
   (Jgetf_NONE ⟨(CollisionTypeFactory__s_getInstance_0 ⟨⟩)⟩)

@@ -62,7 +62,7 @@ AndroidImageUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AndroidImageUtil__clinit ⟨⟩)
   (AndroidImageUtil__sget_instance ⟨⟩)
 }
-AndroidImageUtil__m_paintBitmap_3__pOOO ← {𝕊 ⟨this, p_bitmap, p_originalBitmap, p_paint⟩:
+AndroidImageUtil__m_paintBitmap_3__pOOO__xBitmap_Bitmap_Paint ← {𝕊 ⟨this, p_bitmap, p_originalBitmap, p_paint⟩:
   l_bitmap ← 0
   l_originalBitmap ← 0
   l_paint ← 0
@@ -76,14 +76,14 @@ AndroidImageUtil__m_paintBitmap_3__pOOO ← {𝕊 ⟨this, p_bitmap, p_originalB
     "jR" ! 0 = jexc
     l_canvas ↩ (Canvas__new_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_setBitmap_1__hO ⟨l_canvas, l_bitmap⟩)
+    (Jm_setBitmap_1__hO__xBitmap ⟨l_canvas, l_bitmap⟩)
     "jR" ! 0 = jexc
-    (Jm_drawBitmap_4__hODDO ⟨l_canvas, l_originalBitmap, 0.0, 0.0, l_paint⟩)
+    (Jm_drawBitmap_4__hODDO__xBitmap_float_float_Paint ⟨l_canvas, l_originalBitmap, 0.0, 0.0, l_paint⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidImageUtil__m_paint_3__pOOO ← {𝕊 ⟨this, p_image, p_originalImage, p_paint⟩:
+AndroidImageUtil__m_paint_3__pOOO__xImage_Image_Paint ← {𝕊 ⟨this, p_image, p_originalImage, p_paint⟩:
   l_image ← 0
   l_originalImage ← 0
   l_paint ← 0
@@ -106,7 +106,7 @@ AndroidImageUtil__m_paint_3__pOOO ← {𝕊 ⟨this, p_image, p_originalImage, p
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidImageUtil__m_rotate_4__pOOOO ← {𝕊 ⟨this, p_image, p_originalImage, p_matrix, p_paint⟩:
+AndroidImageUtil__m_rotate_4__pOOOO__xImage_Image_Matrix_Paint ← {𝕊 ⟨this, p_image, p_originalImage, p_matrix, p_paint⟩:
   l_image ← 0
   l_originalImage ← 0
   l_matrix ← 0
@@ -125,7 +125,7 @@ AndroidImageUtil__m_rotate_4__pOOOO ← {𝕊 ⟨this, p_image, p_originalImage,
     "jR" ! 0 = jexc
     l_canvas ↩ (Jm_getCanvas_0 ⟨l_androidImage⟩)
     "jR" ! 0 = jexc
-    (Jm_concat_1__hO ⟨l_canvas, l_matrix⟩)
+    (Jm_concat_1__hO__xMatrix ⟨l_canvas, l_matrix⟩)
     "jR" ! 0 = jexc
     l_originalAndroidImage ↩ l_originalImage
     (Jm_drawBitmap_4__hUDDO ⟨l_canvas, (Jm_getBitmap_0 ⟨l_originalAndroidImage⟩), 0.0, 0.0, l_paint⟩)

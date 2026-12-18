@@ -58,7 +58,7 @@ PathFinderGraphHackVisitorFactory__new_3 ← {𝕊 ⟨p_edgeMinimum, p_minPathWe
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinderGraphHackVisitorFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_geographicMapInterface⟩:
+PathFinderGraphHackVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap ← {𝕊 ⟨this, p_geographicMapInterface⟩:
   l_geographicMapInterface ← 0
   l_geographicMapInterface ↩ p_geographicMapInterface
   (PathFinderGraphHackVisitor__new_4 ⟨l_geographicMapInterface, (PathFinderGraphHackVisitorFactory__uget_edgeMinimum ⟨this⟩), (PathFinderGraphHackVisitorFactory__uget_minPathWeight ⟨this⟩), (PathFinderGraphHackVisitorFactory__uget_maxPathWeight ⟨this⟩)⟩)

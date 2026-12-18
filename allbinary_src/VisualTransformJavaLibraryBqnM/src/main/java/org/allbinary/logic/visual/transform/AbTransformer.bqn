@@ -62,13 +62,13 @@ AbTransformer__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
 AbTransformer__m_getTransformInfoInterface_0 ← {𝕊 ⟨this⟩:
   (AbTransformer__uget_transformInfoInterface ⟨this⟩)
 }
-AbTransformer__m_setInputStream_1__pO ← {𝕊 ⟨this, p_inputStream⟩:
+AbTransformer__m_setInputStream_1__pO__xInputStream ← {𝕊 ⟨this, p_inputStream⟩:
   l_inputStream ← 0
   l_inputStream ↩ p_inputStream
   (AbTransformer__uset_inputStream ⟨this, l_inputStream⟩)
   0
 }
-AbTransformer__m_setURIResolver_1__pO ← {𝕊 ⟨this, p_uriResolver⟩:
+AbTransformer__m_setURIResolver_1__pO__xURIResolver ← {𝕊 ⟨this, p_uriResolver⟩:
   l_uriResolver ← 0
   l_uriResolver ↩ p_uriResolver
   (AbTransformer__uset_uriResolver ⟨this, l_uriResolver⟩)

@@ -112,7 +112,7 @@ AllBinaryGameLayerManager__m_init_0 ← {𝕊 ⟨this⟩:
 AllBinaryGameLayerManager__m_getBackgroundBasicColor_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameLayerManager__uget_backgroundBasicColor ⟨this⟩)
 }
-AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO ← {𝕊 ⟨this, p_backgroundBasicColor⟩:
+AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_backgroundBasicColor⟩:
   l_backgroundBasicColor ← 0
   jrval ← 0
   {𝕤
@@ -126,7 +126,7 @@ AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO ← {𝕊 ⟨this, p_
 AllBinaryGameLayerManager__m_getForegroundBasicColor_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameLayerManager__uget_foregroundBasicColor ⟨this⟩)
 }
-AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO ← {𝕊 ⟨this, p_foregroundBasicColor⟩:
+AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_foregroundBasicColor⟩:
   l_foregroundBasicColor ← 0
   jrval ← 0
   {𝕤
@@ -140,13 +140,13 @@ AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO ← {𝕊 ⟨this, p_
 AllBinaryGameLayerManager__m_getGameInfo_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameLayerManager__uget_gameInfo ⟨this⟩)
 }
-AllBinaryGameLayerManager__m_setGameInfo_1__pO ← {𝕊 ⟨this, p_gameInfo⟩:
+AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo ← {𝕊 ⟨this, p_gameInfo⟩:
   l_gameInfo ← 0
   l_gameInfo ↩ p_gameInfo
   (AllBinaryGameLayerManager__uset_gameInfo ⟨this, l_gameInfo⟩)
   0
 }
-AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO ← {𝕊 ⟨this, p_list⟩:
+AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_layerProcessorInterfaceArray ← 0
   l_size ← 0
@@ -180,12 +180,12 @@ AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO ← {𝕊 ⟨this, p_li
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_setLayerProcessorArray_1__hA ⟨this, l_layerProcessorInterfaceArray⟩)
+    (Jm_setLayerProcessorArray_1__hA__xLayerProcessorA ⟨this, l_layerProcessorInterfaceArray⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO ← {𝕊 ⟨this, p_playerGameInputCompositeInterface⟩:
+AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface ← {𝕊 ⟨this, p_playerGameInputCompositeInterface⟩:
   l_playerGameInputCompositeInterface ← 0
   l_playerGameInputCompositeInterface ↩ p_playerGameInputCompositeInterface
   (AllBinaryGameLayerManager__uset_playerGameInputCompositeInterface ⟨this, l_playerGameInputCompositeInterface⟩)

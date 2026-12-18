@@ -65,7 +65,7 @@ NullCanvas__m_getCommandStack_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullCanvas__m_isCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
+NullCanvas__m_isCommand_1__pO__xCommand ← {𝕊 ⟨this, p_command⟩:
   l_command ← 0
   jrval ← 0
   {𝕤
@@ -75,12 +75,12 @@ NullCanvas__m_isCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullCanvas__m_addCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
+NullCanvas__m_addCommand_1__pO__xCommand ← {𝕊 ⟨this, p_command⟩:
   l_command ← 0
   l_command ↩ p_command
   0
 }
-NullCanvas__m_removeCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
+NullCanvas__m_removeCommand_1__pO__xCommand ← {𝕊 ⟨this, p_command⟩:
   l_command ← 0
   l_command ↩ p_command
   0
@@ -88,7 +88,7 @@ NullCanvas__m_removeCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
 NullCanvas__m_removeAllCommands_0 ← {𝕊 ⟨this⟩:
   0
 }
-NullCanvas__m_setCommandListener_1__pO ← {𝕊 ⟨this, p_l⟩:
+NullCanvas__m_setCommandListener_1__pO__xCommandListener ← {𝕊 ⟨this, p_l⟩:
   l_l ← 0
   l_l ↩ p_l
   0
@@ -121,7 +121,7 @@ NullCanvas__m_unPause_0 ← {𝕊 ⟨this⟩:
 NullCanvas__m_process_0 ← {𝕊 ⟨this⟩:
   0
 }
-NullCanvas__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+NullCanvas__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

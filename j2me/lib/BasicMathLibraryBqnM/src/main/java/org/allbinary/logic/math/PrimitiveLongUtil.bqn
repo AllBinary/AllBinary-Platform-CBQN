@@ -52,7 +52,7 @@ PrimitiveLongUtil__s_createPowerOfTen_1__pI ← {𝕊 ⟨p_powerOfTen⟩:
       "jR" ! 0 = jexc
       l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
       "jR" ! 0 = jexc
-      (Jm_put_4__hSOSO ⟨l_logUtil, (Jgetf_EXCEPTION ⟨l_commonStrings⟩), l_primitiveLongUtil, (Jgetf_CONSTRUCTOR ⟨l_commonStrings⟩), (Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_5562642738f2d11f"⟩)⟩)⟩)⟩)
+      (Jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception ⟨l_logUtil, (Jgetf_EXCEPTION ⟨l_commonStrings⟩), l_primitiveLongUtil, (Jgetf_CONSTRUCTOR ⟨l_commonStrings⟩), (Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_5562642738f2d11f"⟩)⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟((Jirem ⟨l_powerOfTen, 10⟩) ≠ 0) @
     l_primitiveLongUtil

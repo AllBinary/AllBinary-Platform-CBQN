@@ -76,12 +76,12 @@ AbCrypt__m_init_1__pS ← {𝕊 ⟨this, p_keyAsString⟩:
     {𝕤
       {𝕤
         1 ◶ ⟨0, {𝕤
-          (Security__s_addProvider_1__hO ⟨(BouncyCastleProvider__new_0 ⟨⟩)⟩)
+          (Security__s_addProvider_1__hO__xBouncyCastleProvider ⟨(BouncyCastleProvider__new_0 ⟨⟩)⟩)
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
                 "jB" ! 0
-                  (Security__s_addProvider_1__hO ⟨(BouncyCastleProvider__new_0 ⟨⟩)⟩)
+                  (Security__s_addProvider_1__hO__xBouncyCastleProvider ⟨(BouncyCastleProvider__new_0 ⟨⟩)⟩)
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -101,7 +101,7 @@ AbCrypt__m_init_1__pS ← {𝕊 ⟨this, p_keyAsString⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_keySpec ↩ (Jm_getInstance_2__hSA ⟨(KeySpecFactory__s_getInstance_0 ⟨⟩), (AbCrypt__uget_algorithm ⟨this⟩), l_key⟩)
+          l_keySpec ↩ (Jm_getInstance_2__hSA__xString_byteA ⟨(KeySpecFactory__s_getInstance_0 ⟨⟩), (AbCrypt__uget_algorithm ⟨this⟩), l_key⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -109,7 +109,7 @@ AbCrypt__m_init_1__pS ← {𝕊 ⟨this, p_keyAsString⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_secretKey ↩ (Jm_generateSecret_1__hO ⟨l_keyFactory, l_keySpec⟩)
+          l_secretKey ↩ (Jm_generateSecret_1__hO__xKeySpec ⟨l_keyFactory, l_keySpec⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -136,7 +136,7 @@ AbCrypt__m_init_1__pS ← {𝕊 ⟨this, p_keyAsString⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbCrypt__m_encrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
+AbCrypt__m_encrypt_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_e ← 0
   jrval ← 0
@@ -145,7 +145,7 @@ AbCrypt__m_encrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
     {𝕤
       {𝕤
         1 ◶ ⟨0, {𝕤
-          jrval ↩ (Jm_encrypt_1__hA ⟨(AbCrypt__uget_secretComposite ⟨this⟩), l_array⟩)
+          jrval ↩ (Jm_encrypt_1__hA__xbyteA ⟨(AbCrypt__uget_secretComposite ⟨this⟩), l_array⟩)
           "jR" ! 0
           "jB" ! 0
           1
@@ -164,7 +164,7 @@ AbCrypt__m_encrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbCrypt__m_decrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
+AbCrypt__m_decrypt_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_e ← 0
   jrval ← 0
@@ -173,7 +173,7 @@ AbCrypt__m_decrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
     {𝕤
       {𝕤
         1 ◶ ⟨0, {𝕤
-          jrval ↩ (Jm_decrypt_1__hA ⟨(AbCrypt__uget_secretComposite ⟨this⟩), l_array⟩)
+          jrval ↩ (Jm_decrypt_1__hA__xbyteA ⟨(AbCrypt__uget_secretComposite ⟨this⟩), l_array⟩)
           "jR" ! 0
           "jB" ! 0
           1

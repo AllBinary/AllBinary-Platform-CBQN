@@ -57,7 +57,7 @@ ImageModifierUtil__s_getInstanceOrCreate_0 ← {𝕊 ⟨⟩:
   (ImageModifierUtil__clinit ⟨⟩)
   (ImageModifierUtil__new_0 ⟨⟩)
 }
-ImageModifierUtil__m_setColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor⟩:
+ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor ← {𝕊 ⟨this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor⟩:
   l_unusedOriginalImage ← 0
   l_image ← 0
   l_imageIndex ← 0
@@ -68,12 +68,12 @@ ImageModifierUtil__m_setColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalImage,
     l_image ↩ p_image
     l_imageIndex ↩ p_imageIndex
     l_basicColor ↩ p_basicColor
-    (Jm_setColorFilter_1__hO ⟨(ImageModifierUtil__uget_paint ⟨this⟩), (PorterDuffColorFilter__new_2 ⟨(Jm_intValue_0 ⟨l_basicColor⟩), (Jgetf_SRC_IN ⟨(PorterDuff__sget_Mode ⟨⟩)⟩)⟩)⟩)
+    (Jm_setColorFilter_1__hO__xPorterDuffColorFilter ⟨(ImageModifierUtil__uget_paint ⟨this⟩), (PorterDuffColorFilter__new_2 ⟨(Jm_intValue_0 ⟨l_basicColor⟩), (Jgetf_SRC_IN ⟨(PorterDuff__sget_Mode ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil__m_changeColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor⟩:
+ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor ← {𝕊 ⟨this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor⟩:
   l_unusedOriginalImage ← 0
   l_image ← 0
   l_imageIndex ← 0
@@ -84,12 +84,12 @@ ImageModifierUtil__m_changeColor_4__pOOIO ← {𝕊 ⟨this, p_unusedOriginalIma
     l_image ↩ p_image
     l_imageIndex ↩ p_imageIndex
     l_basicColor ↩ p_basicColor
-    (Jm_setColorFilter_1__hO ⟨(ImageModifierUtil__uget_paint ⟨this⟩), (PorterDuffColorFilter__new_2 ⟨(Jm_intValue_0 ⟨l_basicColor⟩), (Jgetf_SRC_IN ⟨(PorterDuff__sget_Mode ⟨⟩)⟩)⟩)⟩)
+    (Jm_setColorFilter_1__hO__xPorterDuffColorFilter ⟨(ImageModifierUtil__uget_paint ⟨this⟩), (PorterDuffColorFilter__new_2 ⟨(Jm_intValue_0 ⟨l_basicColor⟩), (Jgetf_SRC_IN ⟨(PorterDuff__sget_Mode ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil__m_setAlpha_4__pOOII ← {𝕊 ⟨this, p_originalImage, p_image, p_imageIndex, p_alphaInt⟩:
+ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int ← {𝕊 ⟨this, p_originalImage, p_image, p_imageIndex, p_alphaInt⟩:
   l_originalImage ← 0
   l_image ← 0
   l_imageIndex ← 0
@@ -107,12 +107,12 @@ ImageModifierUtil__m_setAlpha_4__pOOII ← {𝕊 ⟨this, p_originalImage, p_ima
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageModifierUtil__m_getImageArray_1__pA ← {𝕊 ⟨this, p_originalImageArray⟩:
+ImageModifierUtil__m_getImageArray_1__pA__xImageA ← {𝕊 ⟨this, p_originalImageArray⟩:
   l_originalImageArray ← 0
   l_originalImageArray ↩ p_originalImageArray
   l_originalImageArray
 }
-ImageModifierUtil__m_handleImage_3__pAIO ← {𝕊 ⟨this, p_imageArray, p_index, p_image⟩:
+ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image ← {𝕊 ⟨this, p_imageArray, p_index, p_image⟩:
   l_imageArray ← 0
   l_index ← 0
   l_image ← 0

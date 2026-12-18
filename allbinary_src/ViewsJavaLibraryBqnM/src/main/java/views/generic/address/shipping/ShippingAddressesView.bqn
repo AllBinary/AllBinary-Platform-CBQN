@@ -64,18 +64,18 @@ ShippingAddressesView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
 ShippingAddressesView__m_getRequest_0 ← {𝕊 ⟨this⟩:
   (ShippingAddressesView__uget_request ⟨this⟩)
 }
-ShippingAddressesView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+ShippingAddressesView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_billingAddressesNode ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71362 ← 0
+  jfirst_N72490 ← 0
   l_streetAddress ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_document ↩ p_document
-    l_billingAddressesNode ↩ (Jm_createElement_1__hS ⟨l_document, (ShippingAddressData__sget_MULTIPLE ⟨⟩)⟩)
+    l_billingAddressesNode ↩ (Jm_createElement_1__hU ⟨l_document, (ShippingAddressData__sget_MULTIPLE ⟨⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -84,11 +84,11 @@ ShippingAddressesView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N71362 ↩ 1
+          jfirst_N72490 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N71362)) @
-          jfirst_N71362 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N72490)) @
+          jfirst_N72490 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -96,14 +96,14 @@ ShippingAddressesView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_appendChild_1__hU ⟨l_billingAddressesNode, (Jm_toXmlNode_1__hO ⟨l_streetAddress, l_document⟩)⟩)
+                (Jm_appendChild_1__hU ⟨l_billingAddressesNode, (Jm_toXmlNode_1__hO__xDocument ⟨l_streetAddress, l_document⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N71362)) @
-                  jfirst_N71362 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N72490)) @
+                  jfirst_N72490 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -111,14 +111,14 @@ ShippingAddressesView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_billingAddressesNode, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (StreetAddressData__sget_NUMBEROFADDRESSES ⟨⟩), (Jm_toString_0 ⟨(Integer__new_1 ⟨(Jm_size_0 ⟨(ShippingAddressesView__uget_streetAddressList ⟨this⟩)⟩)⟩)⟩)⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_billingAddressesNode, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (StreetAddressData__sget_NUMBEROFADDRESSES ⟨⟩), (Jm_toString_0 ⟨(Integer__new_1 ⟨(Jm_size_0 ⟨(ShippingAddressesView__uget_streetAddressList ⟨this⟩)⟩)⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           jrval ↩ l_billingAddressesNode
           "jR" ! 0
           "jB" ! 0
-            l_billingAddressesNode ↩ (Jm_createElement_1__hS ⟨l_document, (ShippingAddressData__sget_MULTIPLE ⟨⟩)⟩)
+            l_billingAddressesNode ↩ (Jm_createElement_1__hU ⟨l_document, (ShippingAddressData__sget_MULTIPLE ⟨⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -140,7 +140,7 @@ ShippingAddressesView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
 ShippingAddressesView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, this⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

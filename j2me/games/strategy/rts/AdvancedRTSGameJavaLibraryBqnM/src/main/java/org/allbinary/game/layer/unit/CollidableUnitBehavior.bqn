@@ -58,7 +58,7 @@ CollidableUnitBehavior__new_1 ← {𝕊 ⟨p_collidable⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableUnitBehavior__m_collideNone_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableUnitBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   l_rtsLayer ← 0
@@ -66,17 +66,17 @@ CollidableUnitBehavior__m_collideNone_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_
   {𝕤
     l_ownerLayer ↩ p_ownerLayer
     l_collidableInterfaceCompositeInterface ↩ p_collidableInterfaceCompositeInterface
-    (Jm_chase_2__hOO ⟨this, l_ownerLayer, l_collidableInterfaceCompositeInterface⟩)
+    (Jm_chase_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ⟨this, l_ownerLayer, l_collidableInterfaceCompositeInterface⟩)
     "jR" ! 0 = jexc
     l_rtsLayer ↩ l_collidableInterfaceCompositeInterface
     {𝕤
-      (Jm_collideUnit_2__hOO ⟨this, l_ownerLayer, l_rtsLayer⟩)
+      (Jm_collideUnit_2__hOO__xCollidableCompositeLayer_UnitLayer ⟨this, l_ownerLayer, l_rtsLayer⟩)
       "jR" ! 0 = jexc
     }⍟(=´ ⟨(Jm_getType_0 ⟨l_rtsLayer⟩), (UnitLayer__s_getStaticType_0 ⟨⟩)⟩) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableUnitBehavior__m_steer_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableUnitBehavior__m_steer_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   l_ownerUnitLayer ← 0
@@ -111,7 +111,7 @@ CollidableUnitBehavior__m_steer_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collid
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableUnitBehavior__m_chase_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableUnitBehavior__m_chase_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   l_rtsLayer ← 0
@@ -124,9 +124,9 @@ CollidableUnitBehavior__m_chase_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collid
     l_rtsLayer ↩ l_collidableInterfaceCompositeInterface
     {𝕤
       {𝕤
-        (Jm_add_1__hO ⟨(Jm_getList_0 ⟨(CollidableUnitBehavior__uget_simpleSteeringVisitor ⟨this⟩)⟩), l_collidableInterfaceCompositeInterface⟩)
+        (Jm_add_1__hO__xCollidableCompositeLayer ⟨(Jm_getList_0 ⟨(CollidableUnitBehavior__uget_simpleSteeringVisitor ⟨this⟩)⟩), l_collidableInterfaceCompositeInterface⟩)
         "jR" ! 0 = jexc
-      }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(Jm_getList_0 ⟨(CollidableUnitBehavior__uget_simpleSteeringVisitor ⟨this⟩)⟩), l_collidableInterfaceCompositeInterface⟩)⟩)) @
+      }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xCollidableCompositeLayer ⟨(Jm_getList_0 ⟨(CollidableUnitBehavior__uget_simpleSteeringVisitor ⟨this⟩)⟩), l_collidableInterfaceCompositeInterface⟩)⟩)) @
       l_ownerUnitLayer ↩ l_ownerLayer
       l_list ↩ (Jm_getSteeringVisitorList_0 ⟨(Jm_getUnitWaypointBehavior_0 ⟨l_ownerUnitLayer⟩)⟩)
       "jR" ! 0 = jexc
@@ -138,7 +138,7 @@ CollidableUnitBehavior__m_chase_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collid
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableUnitBehavior__m_collideUnit_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_unitLayer⟩:
+CollidableUnitBehavior__m_collideUnit_2__pOO__xCollidableCompositeLayer_UnitLayer ← {𝕊 ⟨this, p_ownerLayer, p_unitLayer⟩:
   l_ownerLayer ← 0
   l_unitLayer ← 0
   l_ownerUnitLayer ← 0
@@ -172,78 +172,78 @@ CollidableUnitBehavior__m_collideUnit_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_
     {𝕤
       l_diff ↩ (Ji ⟨((Jm_getWidth_0 ⟨l_ownerLayer⟩) + 1)⟩)
       "jR" ! 0 = jexc
-      (Jm_getAllDXY_5__hOOIIO ⟨(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil ⟨this⟩), l_basicGeographicMap, l_ownerLayer, (Ji ⟨(0 - l_diff)⟩), 0, l_partialPositionList⟩)
+      (Jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList ⟨(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil ⟨this⟩), l_basicGeographicMap, l_ownerLayer, (Ji ⟨(0 - l_diff)⟩), 0, l_partialPositionList⟩)
       "jR" ! 0 = jexc
       {𝕤
         l_x ↩ (Ji ⟨(-´ ⟨(Jm_getXP_0 ⟨l_unitLayer⟩), l_diff⟩)⟩)
         "jR" ! 0 = jexc
         l_y ↩ (Jm_getYP_0 ⟨l_ownerLayer⟩)
         "jR" ! 0 = jexc
-        l_x ↩ (Jm_keepOnMapX_3__hOII ⟨l_tiledLayerUtil, l_tiledLayer, l_x, (Jm_getWidth_0 ⟨l_ownerLayer⟩)⟩)
+        l_x ↩ (Jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int ⟨l_tiledLayerUtil, l_tiledLayer, l_x, (Jm_getWidth_0 ⟨l_ownerLayer⟩)⟩)
         "jR" ! 0 = jexc
-        l_y ↩ (Jm_keepOnMapY_3__hOII ⟨l_tiledLayerUtil, l_tiledLayer, l_y, (Jm_getHeight_0 ⟨l_ownerLayer⟩)⟩)
+        l_y ↩ (Jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int ⟨l_tiledLayerUtil, l_tiledLayer, l_y, (Jm_getHeight_0 ⟨l_ownerLayer⟩)⟩)
         "jR" ! 0 = jexc
         (Jm_setPosition_3__hIII ⟨l_ownerLayer, l_x, l_y, (Jm_getZP_0 ⟨l_ownerLayer⟩)⟩)
         "jR" ! 0 = jexc
-      }⍟(0 ≠ (Jnot ⟨(Jm_anyCellPositionWithDrop_1__hO ⟨l_dropCellPositionHistory, l_partialPositionList⟩)⟩)) @
-      (Jm_getAllDXY_5__hOOIIO ⟨(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil ⟨this⟩), l_basicGeographicMap, l_unitLayer, l_diff, 0, l_partialPositionList⟩)
+      }⍟(0 ≠ (Jnot ⟨(Jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ⟨l_dropCellPositionHistory, l_partialPositionList⟩)⟩)) @
+      (Jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList ⟨(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil ⟨this⟩), l_basicGeographicMap, l_unitLayer, l_diff, 0, l_partialPositionList⟩)
       "jR" ! 0 = jexc
       {𝕤
         l_x ↩ (Ji ⟨(+´ ⟨(Jm_getXP_0 ⟨l_unitLayer⟩), l_diff⟩)⟩)
         "jR" ! 0 = jexc
         l_y ↩ (Jm_getYP_0 ⟨l_unitLayer⟩)
         "jR" ! 0 = jexc
-        l_x ↩ (Jm_keepOnMapX_3__hOII ⟨l_tiledLayerUtil, l_tiledLayer, l_x, (Jm_getWidth_0 ⟨l_unitLayer⟩)⟩)
+        l_x ↩ (Jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int ⟨l_tiledLayerUtil, l_tiledLayer, l_x, (Jm_getWidth_0 ⟨l_unitLayer⟩)⟩)
         "jR" ! 0 = jexc
-        l_y ↩ (Jm_keepOnMapY_3__hOII ⟨l_tiledLayerUtil, l_tiledLayer, l_y, (Jm_getHeight_0 ⟨l_unitLayer⟩)⟩)
+        l_y ↩ (Jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int ⟨l_tiledLayerUtil, l_tiledLayer, l_y, (Jm_getHeight_0 ⟨l_unitLayer⟩)⟩)
         "jR" ! 0 = jexc
         (Jm_setPosition_3__hIII ⟨l_unitLayer, l_x, l_y, (Jm_getZP_0 ⟨l_unitLayer⟩)⟩)
         "jR" ! 0 = jexc
-      }⍟(0 ≠ (Jnot ⟨(Jm_anyCellPositionWithDrop_1__hO ⟨l_dropCellPositionHistory, l_partialPositionList⟩)⟩)) @
+      }⍟(0 ≠ (Jnot ⟨(Jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ⟨l_dropCellPositionHistory, l_partialPositionList⟩)⟩)) @
     }⍟((<´ ⟨(Jm_getXP_0 ⟨l_ownerLayer⟩), (Jm_getXP_0 ⟨l_unitLayer⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (>´ ⟨(Jm_getX2_0 ⟨l_ownerLayer⟩), (Jm_getXP_0 ⟨l_unitLayer⟩)⟩)}⟩ @) @
     {𝕤
       l_diff ↩ (Ji ⟨((Jm_getHeight_0 ⟨l_ownerLayer⟩) + 1)⟩)
       "jR" ! 0 = jexc
-      (Jm_getAllDXY_5__hOOIIO ⟨(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil ⟨this⟩), l_basicGeographicMap, l_ownerLayer, 0, (Ji ⟨(0 - l_diff)⟩), l_partialPositionList⟩)
+      (Jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList ⟨(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil ⟨this⟩), l_basicGeographicMap, l_ownerLayer, 0, (Ji ⟨(0 - l_diff)⟩), l_partialPositionList⟩)
       "jR" ! 0 = jexc
       {𝕤
         l_x ↩ (Jm_getXP_0 ⟨l_ownerLayer⟩)
         "jR" ! 0 = jexc
         l_y ↩ (Ji ⟨(-´ ⟨(Jm_getYP_0 ⟨l_unitLayer⟩), l_diff⟩)⟩)
         "jR" ! 0 = jexc
-        l_x ↩ (Jm_keepOnMapX_3__hOII ⟨l_tiledLayerUtil, l_tiledLayer, l_x, (Jm_getWidth_0 ⟨l_ownerLayer⟩)⟩)
+        l_x ↩ (Jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int ⟨l_tiledLayerUtil, l_tiledLayer, l_x, (Jm_getWidth_0 ⟨l_ownerLayer⟩)⟩)
         "jR" ! 0 = jexc
-        l_y ↩ (Jm_keepOnMapY_3__hOII ⟨l_tiledLayerUtil, l_tiledLayer, l_y, (Jm_getHeight_0 ⟨l_ownerLayer⟩)⟩)
+        l_y ↩ (Jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int ⟨l_tiledLayerUtil, l_tiledLayer, l_y, (Jm_getHeight_0 ⟨l_ownerLayer⟩)⟩)
         "jR" ! 0 = jexc
         (Jm_setPosition_3__hIII ⟨l_ownerLayer, l_x, l_y, (Jm_getZP_0 ⟨l_ownerLayer⟩)⟩)
         "jR" ! 0 = jexc
-      }⍟(0 ≠ (Jnot ⟨(Jm_anyCellPositionWithDrop_1__hO ⟨l_dropCellPositionHistory, l_partialPositionList⟩)⟩)) @
-      (Jm_getAllDXY_5__hOOIIO ⟨(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil ⟨this⟩), l_basicGeographicMap, l_unitLayer, 0, l_diff, l_partialPositionList⟩)
+      }⍟(0 ≠ (Jnot ⟨(Jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ⟨l_dropCellPositionHistory, l_partialPositionList⟩)⟩)) @
+      (Jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList ⟨(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil ⟨this⟩), l_basicGeographicMap, l_unitLayer, 0, l_diff, l_partialPositionList⟩)
       "jR" ! 0 = jexc
       {𝕤
         l_x ↩ (Jm_getXP_0 ⟨l_unitLayer⟩)
         "jR" ! 0 = jexc
         l_y ↩ (Ji ⟨(+´ ⟨(Jm_getYP_0 ⟨l_unitLayer⟩), l_diff⟩)⟩)
         "jR" ! 0 = jexc
-        l_x ↩ (Jm_keepOnMapX_3__hOII ⟨l_tiledLayerUtil, l_tiledLayer, l_x, (Jm_getWidth_0 ⟨l_unitLayer⟩)⟩)
+        l_x ↩ (Jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int ⟨l_tiledLayerUtil, l_tiledLayer, l_x, (Jm_getWidth_0 ⟨l_unitLayer⟩)⟩)
         "jR" ! 0 = jexc
-        l_y ↩ (Jm_keepOnMapY_3__hOII ⟨l_tiledLayerUtil, l_tiledLayer, l_y, (Jm_getHeight_0 ⟨l_unitLayer⟩)⟩)
+        l_y ↩ (Jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int ⟨l_tiledLayerUtil, l_tiledLayer, l_y, (Jm_getHeight_0 ⟨l_unitLayer⟩)⟩)
         "jR" ! 0 = jexc
         (Jm_setPosition_3__hIII ⟨l_unitLayer, l_x, l_y, (Jm_getZP_0 ⟨l_unitLayer⟩)⟩)
         "jR" ! 0 = jexc
-      }⍟(0 ≠ (Jnot ⟨(Jm_anyCellPositionWithDrop_1__hO ⟨l_dropCellPositionHistory, l_partialPositionList⟩)⟩)) @
+      }⍟(0 ≠ (Jnot ⟨(Jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ⟨l_dropCellPositionHistory, l_partialPositionList⟩)⟩)) @
     }⍟((<´ ⟨(Jm_getYP_0 ⟨l_ownerLayer⟩), (Jm_getYP_0 ⟨l_unitLayer⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (>´ ⟨(Jm_getY2_0 ⟨l_ownerLayer⟩), (Jm_getYP_0 ⟨l_unitLayer⟩)⟩)}⟩ @) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass SimpleSteeringVisitor extends CollidableRTSBehavior
+# jclass SimpleSteeringVisitor extends SteeringVisitor
 # jfield SimpleSteeringVisitor jouter
 # jouter SimpleSteeringVisitor CollidableUnitBehavior
 simpleSteeringVisitor__sinit ← 0
 SimpleSteeringVisitor__clinit ← {𝕊 ⟨⟩:
   (simpleSteeringVisitor__sinit ≠ 0) ◶ ⟨{𝕤
     simpleSteeringVisitor__sinit ↩ 1
-    (CollidableRTSBehavior__clinit ⟨⟩)
+    (SteeringVisitor__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -256,7 +256,7 @@ SimpleSteeringVisitor__init_1 ← {𝕊 ⟨this, p_jouter⟩:
   jrval ← 0
   {𝕤
     (SimpleSteeringVisitor__uset_jouter ⟨this, p_jouter⟩)
-    (CollidableRTSBehavior__init_0 ⟨this⟩)
+    (SteeringVisitor__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (SimpleSteeringVisitor__initFields ⟨this⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -272,7 +272,7 @@ SimpleSteeringVisitor__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableUnitBehavior__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+SimpleSteeringVisitor__m_visit_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_logUtil ← 0
   l_ownerLayer ← 0
@@ -294,7 +294,7 @@ CollidableUnitBehavior__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            l_clear ↩ (Jm_steer_2__hOO ⟨this, l_ownerLayer, l_allbinaryLayer⟩)
+            l_clear ↩ (Jm_steer_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ⟨(SimpleSteeringVisitor__uget_jouter ⟨this⟩), l_ownerLayer, l_allbinaryLayer⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

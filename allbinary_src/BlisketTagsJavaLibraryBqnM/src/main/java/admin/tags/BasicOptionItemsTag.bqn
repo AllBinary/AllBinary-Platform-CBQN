@@ -35,9 +35,9 @@ BasicOptionItemsTag__init_0 ← {𝕊 ⟨this⟩:
     (TableTag__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (BasicOptionItemsTag__initFields ⟨this⟩)
-    (Jm_setTagHelperFactory_1__hO ⟨this, (BasicOptionItemsHelperFactory__new_0 ⟨⟩)⟩)
+    (Jm_setTagHelperFactory_1__hO__xBasicOptionItemsHelperFactory ⟨this, (BasicOptionItemsHelperFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setTagRequestHelperFactory_1__hO ⟨this, (BasicOptionItemsRequestHelperFactory__new_0 ⟨⟩)⟩)
+    (Jm_setTagRequestHelperFactory_1__hO__xBasicOptionItemsRequestHelperFactory ⟨this, (BasicOptionItemsRequestHelperFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

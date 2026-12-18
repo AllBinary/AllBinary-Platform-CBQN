@@ -53,7 +53,7 @@ TransformInfoObjectConfigAndManipulatorFactoryBase__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface, p_objectConfigFileAbPath⟩:
+TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface, p_objectConfigFileAbPath⟩:
   l_abeClientInformation ← 0
   l_transformInfoInterface ← 0
   l_objectConfigFileAbPath ← 0
@@ -67,7 +67,7 @@ TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO ← {�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface⟩:
+TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface⟩:
   l_abeClientInformation ← 0
   l_transformInfoInterface ← 0
   jrval ← 0
@@ -79,7 +79,7 @@ TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO ← {�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface, p_document⟩:
+TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface, p_document⟩:
   l_abeClientInformation ← 0
   l_transformInfoInterface ← 0
   l_document ← 0

@@ -44,7 +44,7 @@ ContextConfiguration__init_0 ← {𝕊 ⟨this⟩:
     (ContextConfiguration__initFields ⟨this⟩)
     (Jm_putF_3__hSOS ⟨(ContextConfiguration__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(ContextConfiguration__uget_commonStrings ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_ca9a1a2330aa50a7"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setEmailServerConfigurationInterface_1__hO ⟨this, (EmailServerConfiguration__new_0 ⟨⟩)⟩)
+    (Jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface ⟨this, (EmailServerConfiguration__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -70,7 +70,7 @@ ContextConfiguration__init_1 ← {𝕊 ⟨this, p_hashMap⟩:
     (ContextConfiguration__initFields ⟨this⟩)
     (Jm_putF_3__hSOS ⟨(ContextConfiguration__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(ContextConfiguration__uget_commonStrings ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_be145eef9a6fc759"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setEmailServerConfigurationInterface_1__hO ⟨this, (EmailServerConfiguration__new_1 ⟨l_hashMap⟩)⟩)
+    (Jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface ⟨this, (EmailServerConfiguration__new_1 ⟨l_hashMap⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -89,7 +89,7 @@ ContextConfiguration__new_1 ← {𝕊 ⟨p_hashMap⟩:
 ContextConfiguration__m_getEmailServerConfigurationInterface_0 ← {𝕊 ⟨this⟩:
   (ContextConfiguration__uget_emailServerConfigurationInterface ⟨this⟩)
 }
-ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO ← {𝕊 ⟨this, p_emailServerConfigurationInterface⟩:
+ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface ← {𝕊 ⟨this, p_emailServerConfigurationInterface⟩:
   l_emailServerConfigurationInterface ← 0
   l_emailServerConfigurationInterface ↩ p_emailServerConfigurationInterface
   (ContextConfiguration__uset_emailServerConfigurationInterface ⟨this, l_emailServerConfigurationInterface⟩)

@@ -75,7 +75,7 @@ UserNameOrderHistoryView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
 UserNameOrderHistoryView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, this⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -110,14 +110,14 @@ UserNameOrderHistoryView__m_view_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserNameOrderHistoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+UserNameOrderHistoryView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_orderHistoryEntity ← 0
   l_orderReviewVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N77180 ← 0
+  jfirst_N78308 ← 0
   l_orderHistory ← 0
   l_orderHistoryNode ← 0
   l_orderNode ← 0
@@ -142,11 +142,11 @@ UserNameOrderHistoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N77180 ↩ 1
+          jfirst_N78308 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N77180)) @
-          jfirst_N77180 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N78308)) @
+          jfirst_N78308 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -154,7 +154,7 @@ UserNameOrderHistoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_orderHistoryNode ↩ (Jm_toXmlNode_1__hO ⟨l_orderHistory, l_document⟩)
+                l_orderHistoryNode ↩ (Jm_toXmlNode_1__hO__xDocument ⟨l_orderHistory, l_document⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -162,14 +162,14 @@ UserNameOrderHistoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_orderHistory, l_document⟩)⟩)
+                (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_orderHistory, l_document⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N77180)) @
-                  jfirst_N77180 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N78308)) @
+                  jfirst_N78308 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -183,23 +183,23 @@ UserNameOrderHistoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (OrderHistoryData__sget_PREPROCESSINGNAME ⟨⟩), (OrderHistoryData__sget_PREPROCESSING ⟨⟩)⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (OrderHistoryData__sget_PREPROCESSINGNAME ⟨⟩), (OrderHistoryData__sget_PREPROCESSING ⟨⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (OrderHistoryData__sget_PROCESSINGNAME ⟨⟩), (OrderHistoryData__sget_PROCESSING ⟨⟩)⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (OrderHistoryData__sget_PROCESSINGNAME ⟨⟩), (OrderHistoryData__sget_PROCESSING ⟨⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (OrderHistoryData__sget_CANCELLEDNAME ⟨⟩), (OrderHistoryData__sget_CANCELLED ⟨⟩)⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (OrderHistoryData__sget_CANCELLEDNAME ⟨⟩), (OrderHistoryData__sget_CANCELLED ⟨⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (OrderHistoryData__sget_PARTIALLYSHIPPEDNAME ⟨⟩), (OrderHistoryData__sget_PARTIALLYSHIPPED ⟨⟩)⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (OrderHistoryData__sget_PARTIALLYSHIPPEDNAME ⟨⟩), (OrderHistoryData__sget_PARTIALLYSHIPPED ⟨⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (OrderHistoryData__sget_SHIPPEDNAME ⟨⟩), (OrderHistoryData__sget_SHIPPED ⟨⟩)⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (OrderHistoryData__sget_SHIPPEDNAME ⟨⟩), (OrderHistoryData__sget_SHIPPED ⟨⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -246,7 +246,7 @@ UserNameOrderHistoryView__m_isValid_0 ← {𝕊 ⟨this⟩:
 UserNameOrderHistoryView__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-UserNameOrderHistoryView__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+UserNameOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

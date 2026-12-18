@@ -53,7 +53,7 @@ CompositeSound__new_1 ← {𝕊 ⟨p_resource⟩:
 CompositeSound__m_init_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_setPlayerP_1__hO ⟨this, (PlayerComposite__new_2 ⟨(AllBinaryMediaManager__s_createPlayer_1__hU ⟨(Jm_getResource_0 ⟨this⟩)⟩), 570⟩)⟩)
+    (Jm_setPlayerP_1__hO__xPlayerComposite ⟨this, (PlayerComposite__new_2 ⟨(AllBinaryMediaManager__s_createPlayer_1__hU ⟨(Jm_getResource_0 ⟨this⟩)⟩), 570⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

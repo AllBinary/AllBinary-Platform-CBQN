@@ -318,19 +318,19 @@ TimeTypeTest__m_getInstance_returns_same_singleton_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_b ↩ (TimeTypeUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Assertions__s_assertSame_2__hOO ⟨l_a, l_b⟩)
+    (Assertions__s_assertSame_2__hOO__xTimeTypeUtil_TimeTypeUtil ⟨l_a, l_b⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass TestableTimeTypeUtil extends Object
+# jclass TestableTimeTypeUtil extends TimeTypeUtil
 # jfield TestableTimeTypeUtil hour
 # jouter TestableTimeTypeUtil TimeTypeTest
 testableTimeTypeUtil__sinit ← 0
 TestableTimeTypeUtil__clinit ← {𝕊 ⟨⟩:
   (testableTimeTypeUtil__sinit ≠ 0) ◶ ⟨{𝕤
     testableTimeTypeUtil__sinit ↩ 1
-    (Object__clinit ⟨⟩)
+    (TimeTypeUtil__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -339,31 +339,31 @@ TestableTimeTypeUtil__clinit ← {𝕊 ⟨⟩:
 TestableTimeTypeUtil__initFields ← {𝕊 ⟨this⟩:
   0
 }
-TimeTypeTest__init_1 ← {𝕊 ⟨this, p_hour⟩:
+TestableTimeTypeUtil__init_1 ← {𝕊 ⟨this, p_hour⟩:
   l_hour ← 0
   jrval ← 0
   {𝕤
     l_hour ↩ p_hour
-    (Object__init_0 ⟨this⟩)
+    (TimeTypeUtil__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (TimeTypeTest__initFields ⟨this⟩)
-    (TimeTypeTest__uset_hour ⟨this, l_hour⟩)
+    (TestableTimeTypeUtil__initFields ⟨this⟩)
+    (TestableTimeTypeUtil__uset_hour ⟨this, l_hour⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TimeTypeTest__new_1 ← {𝕊 ⟨p_hour⟩:
+TestableTimeTypeUtil__new_1 ← {𝕊 ⟨p_hour⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (TimeTypeTest__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_TimeTypeTest, jsize_TimeTypeTest⟩)
-    (TimeTypeTest__init_1 ⟨this, p_hour⟩)
+    (TestableTimeTypeUtil__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_TestableTimeTypeUtil, jsize_TestableTimeTypeUtil⟩)
+    (TestableTimeTypeUtil__init_1 ⟨this, p_hour⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TimeTypeTest__m_getHourOfDay_0 ← {𝕊 ⟨this⟩:
-  (TimeTypeTest__uget_hour ⟨this⟩)
+TestableTimeTypeUtil__m_getHourOfDay_0 ← {𝕊 ⟨this⟩:
+  (TestableTimeTypeUtil__uget_hour ⟨this⟩)
 }
 # The String literals (UTF-16 code units) of this file
 Jr_deflit ⟨"jls_705d356cdd9597ac", ⟨69, 120, 112, 101, 99, 116, 101, 100, 32, 110, 105, 103, 104, 116, 32, 102, 111, 114, 32, 104, 111, 117, 114, 61⟩⟩

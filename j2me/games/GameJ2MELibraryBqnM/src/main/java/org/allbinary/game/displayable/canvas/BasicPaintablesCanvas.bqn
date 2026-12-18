@@ -60,40 +60,40 @@ BasicPaintablesCanvas__new_4 ← {𝕊 ⟨p_cmdListener, p_name, p_allBinaryGame
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicPaintablesCanvas__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+BasicPaintablesCanvas__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_index ← 0
-  jfirst_N78999 ← 0
+  jfirst_N79104 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(BasicPaintablesCanvas__uget_colorFillPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(BasicPaintablesCanvas__uget_colorFillPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_setColor_1__hU ⟨l_graphics, (BasicPaintablesCanvas__uget_foregroundColor ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jr_alen ⟨(BasicPaintablesCanvas__uget_paintableArray ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N78999 ↩ 1
+    jfirst_N79104 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N78999)) @
-    jfirst_N78999 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N79104)) @
+    jfirst_N79104 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_paint_1__hO ⟨(Jr_aget ⟨(BasicPaintablesCanvas__uget_paintableArray ⟨this⟩), l_index⟩), l_graphics⟩)
+          (Jm_paint_1__hO__xGraphics ⟨(Jr_aget ⟨(BasicPaintablesCanvas__uget_paintableArray ⟨this⟩), l_index⟩), l_graphics⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N78999)) @
-            jfirst_N78999 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79104)) @
+            jfirst_N79104 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (GameCommandCanvas__m_paint_1__hO ⟨this, l_graphics⟩)
+    (GameCommandCanvas__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

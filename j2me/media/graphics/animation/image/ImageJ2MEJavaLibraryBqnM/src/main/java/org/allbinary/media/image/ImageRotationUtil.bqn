@@ -69,7 +69,7 @@ ImageRotationUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageRotationUtil__m_createRotatedImage_2__pOI ← {𝕊 ⟨this, p_originalImage, p_rotationInDegrees⟩:
+ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int ← {𝕊 ⟨this, p_originalImage, p_rotationInDegrees⟩:
   l_originalImage ← 0
   l_rotationInDegrees ← 0
   l_originalImage ↩ p_originalImage

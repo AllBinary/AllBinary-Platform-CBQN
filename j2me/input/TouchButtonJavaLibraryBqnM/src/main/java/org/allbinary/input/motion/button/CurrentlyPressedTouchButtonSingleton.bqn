@@ -77,27 +77,27 @@ CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI ← {𝕊 ⟨this, p_inde
   l_index ↩ p_index
   (Jm_removeAt_1__hI ⟨(CurrentlyPressedTouchButtonSingleton__uget_list ⟨this⟩), l_index⟩)
 }
-CurrentlyPressedTouchButtonSingleton__m_remove_1__pO ← {𝕊 ⟨this, p_touchButtonInput⟩:
+CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput ← {𝕊 ⟨this, p_touchButtonInput⟩:
   l_touchButtonInput ← 0
   l_touchButtonInput ↩ p_touchButtonInput
-  (Jm_remove_1__hO ⟨(CurrentlyPressedTouchButtonSingleton__uget_list ⟨this⟩), l_touchButtonInput⟩)
+  (Jm_remove_1__hO__xTouchButtonInput ⟨(CurrentlyPressedTouchButtonSingleton__uget_list ⟨this⟩), l_touchButtonInput⟩)
 }
 CurrentlyPressedTouchButtonSingleton__m_get_1__pI ← {𝕊 ⟨this, p_index⟩:
   l_index ← 0
   l_index ↩ p_index
   (Jr_aget ⟨(Jgetf_objectArray ⟨(CurrentlyPressedTouchButtonSingleton__uget_list ⟨this⟩)⟩), l_index⟩)
 }
-CurrentlyPressedTouchButtonSingleton__m_contains_1__pO ← {𝕊 ⟨this, p_touchButtonInput⟩:
+CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput ← {𝕊 ⟨this, p_touchButtonInput⟩:
   l_touchButtonInput ← 0
   l_touchButtonInput ↩ p_touchButtonInput
-  (Jm_contains_1__hO ⟨(CurrentlyPressedTouchButtonSingleton__uget_list ⟨this⟩), l_touchButtonInput⟩)
+  (Jm_contains_1__hO__xTouchButtonInput ⟨(CurrentlyPressedTouchButtonSingleton__uget_list ⟨this⟩), l_touchButtonInput⟩)
 }
-CurrentlyPressedTouchButtonSingleton__m_add_1__pO ← {𝕊 ⟨this, p_touchButtonInput⟩:
+CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput ← {𝕊 ⟨this, p_touchButtonInput⟩:
   l_touchButtonInput ← 0
   jrval ← 0
   {𝕤
     l_touchButtonInput ↩ p_touchButtonInput
-    (Jm_add_1__hO ⟨(CurrentlyPressedTouchButtonSingleton__uget_list ⟨this⟩), l_touchButtonInput⟩)
+    (Jm_add_1__hO__xTouchButtonInput ⟨(CurrentlyPressedTouchButtonSingleton__uget_list ⟨this⟩), l_touchButtonInput⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

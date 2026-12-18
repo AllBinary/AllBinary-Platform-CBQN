@@ -79,7 +79,7 @@ ShaderManager__new_2 ← {𝕊 ⟨p_GL_VERTEX_SHADER, p_GL_FRAGMENT_SHADER⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ShaderManager__m_load_4__pOSAI ← {𝕊 ⟨this, p_gl, p_resource, p_shaderAsStringArray, p_shaderType⟩:
+ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int ← {𝕊 ⟨this, p_gl, p_resource, p_shaderAsStringArray, p_shaderType⟩:
   l_gl ← 0
   l_resource ← 0
   l_shaderAsStringArray ← 0
@@ -90,7 +90,7 @@ ShaderManager__m_load_4__pOSAI ← {𝕊 ⟨this, p_gl, p_resource, p_shaderAsSt
   l_shaderType ↩ p_shaderType
   (- 1)
 }
-ShaderManager__m_loadShader_4__pOSOI ← {𝕊 ⟨this, p_gl, p_resource, p_stringList, p_shaderType⟩:
+ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int ← {𝕊 ⟨this, p_gl, p_resource, p_stringList, p_shaderType⟩:
   l_gl ← 0
   l_resource ← 0
   l_stringList ← 0

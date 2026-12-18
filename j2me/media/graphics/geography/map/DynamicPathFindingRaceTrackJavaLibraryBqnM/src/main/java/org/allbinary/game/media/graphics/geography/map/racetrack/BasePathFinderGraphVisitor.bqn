@@ -61,7 +61,7 @@ BasePathFinderGraphVisitor__new_4 ← {𝕊 ⟨p_geographicMapInterface, p_edgeM
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasePathFinderGraphVisitor__m_visit_3__pOOO ← {𝕊 ⟨this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList⟩:
+BasePathFinderGraphVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList ← {𝕊 ⟨this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList⟩:
   l_graph ← 0
   l_startPathFindingNodeList ← 0
   l_endPathFindingNodeList ← 0
@@ -70,12 +70,12 @@ BasePathFinderGraphVisitor__m_visit_3__pOOO ← {𝕊 ⟨this, p_graph, p_startP
   l_endPathFindingNodeList ↩ p_endPathFindingNodeList
   0
 }
-BasePathFinderGraphVisitor__m_fixPath_3__pOOO ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList⟩:
+BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList⟩:
   l_startPathFindingNodeList ← 0
   l_endPathFindingNodeList ← 0
   l_pathList ← 0
   l_index ← 0
-  jfirst_N69098 ← 0
+  jfirst_N70307 ← 0
   l_startPathFindingNode ← 0
   jrval ← 0
   {𝕤
@@ -83,11 +83,11 @@ BasePathFinderGraphVisitor__m_fixPath_3__pOOO ← {𝕊 ⟨this, p_startPathFind
     l_endPathFindingNodeList ↩ p_endPathFindingNodeList
     l_pathList ↩ p_pathList
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_startPathFindingNodeList⟩) - 1)⟩)
-    jfirst_N69098 ↩ 1
+    jfirst_N70307 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69098)) @
-    jfirst_N69098 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70307)) @
+    jfirst_N70307 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -105,8 +105,8 @@ BasePathFinderGraphVisitor__m_fixPath_3__pOOO ← {𝕊 ⟨this, p_startPathFind
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69098)) @
-            jfirst_N69098 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70307)) @
+            jfirst_N70307 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -115,7 +115,7 @@ BasePathFinderGraphVisitor__m_fixPath_3__pOOO ← {𝕊 ⟨this, p_startPathFind
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasePathFinderGraphVisitor__m_isValid_1__pO ← {𝕊 ⟨this, p_graphPath⟩:
+BasePathFinderGraphVisitor__m_isValid_1__pO__xGraphPath ← {𝕊 ⟨this, p_graphPath⟩:
   l_graphPath ← 0
   l_graphPath ↩ p_graphPath
   (((>´ ⟨(Jm_size_0 ⟨(Jm_getEdgeList_0 ⟨l_graphPath⟩)⟩), (BasePathFinderGraphVisitor__uget_edgeMinimum ⟨this⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (<´ ⟨(Jm_getWeight_0 ⟨l_graphPath⟩), (BasePathFinderGraphVisitor__uget_maxPathWeight ⟨this⟩)⟩)}⟩ @) ◶ ⟨0, {𝕤 ⋄ (>´ ⟨(Jm_getWeight_0 ⟨l_graphPath⟩), (BasePathFinderGraphVisitor__uget_minPathWeight ⟨this⟩)⟩)}⟩ @) ◶ ⟨{𝕤
@@ -124,7 +124,7 @@ BasePathFinderGraphVisitor__m_isValid_1__pO ← {𝕊 ⟨this, p_graphPath⟩:
     1
   }⟩ @
 }
-BasePathFinderGraphVisitor__m_getInvalidReason_1__pO ← {𝕊 ⟨this, p_graphPath⟩:
+BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xGraphPath ← {𝕊 ⟨this, p_graphPath⟩:
   l_graphPath ← 0
   l_stringBuffer ← 0
   jrval ← 0

@@ -83,7 +83,7 @@ VisibleCellPositionsSingleton__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VisibleCellPositionsSingleton__m_init_1__pO ← {𝕊 ⟨this, p_simpleTiledLayer⟩:
+VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer ← {𝕊 ⟨this, p_simpleTiledLayer⟩:
   l_simpleTiledLayer ← 0
   l_rows ← 0
   l_columns ← 0
@@ -102,12 +102,12 @@ VisibleCellPositionsSingleton__m_init_1__pO ← {𝕊 ⟨this, p_simpleTiledLaye
     "jR" ! 0 = jexc
     (VisibleCellPositionsSingleton__uset_currentlyVisibleCellPositions ⟨this, (Jr_newArray2 ⟨l_rows, l_columns⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setSimpleTiledLayer_1__hO ⟨this, l_simpleTiledLayer⟩)
+    (Jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer ⟨this, l_simpleTiledLayer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VisibleCellPositionsSingleton__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -117,13 +117,13 @@ VisibleCellPositionsSingleton__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO ← {𝕊 ⟨this, p_event⟩:
+VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent ← {𝕊 ⟨this, p_event⟩:
   l_event ← 0
   l_event ↩ p_event
   (VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer ⟨this, (VisibleCellPositionsSingleton__uget_simpleTiledLayer ⟨this⟩)⟩)
   0
 }
-VisibleCellPositionsSingleton__m_onMoveEvent_1__pO ← {𝕊 ⟨this, p_scrollMapEvent⟩:
+VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent ← {𝕊 ⟨this, p_scrollMapEvent⟩:
   l_scrollMapEvent ← 0
   jrval ← 0
   {𝕤
@@ -133,7 +133,7 @@ VisibleCellPositionsSingleton__m_onMoveEvent_1__pO ← {𝕊 ⟨this, p_scrollMa
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO ← {𝕊 ⟨this, p_list⟩:
+VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_index ← 0
   jfirst_N71092 ← 0
@@ -170,7 +170,7 @@ VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO ← {𝕊 ⟨t
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO ← {𝕊 ⟨this, p_list⟩:
+VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_index ← 0
   jfirst_N71354 ← 0
@@ -276,7 +276,7 @@ VisibleCellPositionsSingleton__m_shouldProcess_0 ← {𝕊 ⟨this⟩:
     1
   }⟩ @
 }
-VisibleCellPositionsSingleton__m_addCellPositions_1__pO ← {𝕊 ⟨this, p_list⟩:
+VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_index ← 0
   jfirst_N72216 ← 0
@@ -313,7 +313,7 @@ VisibleCellPositionsSingleton__m_addCellPositions_1__pO ← {𝕊 ⟨this, p_lis
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VisibleCellPositionsSingleton__m_isVisible_1__pO ← {𝕊 ⟨this, p_cellPosition⟩:
+VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition ← {𝕊 ⟨this, p_cellPosition⟩:
   l_cellPosition ← 0
   l_cellPosition ↩ p_cellPosition
   ((Jr_aget ⟨(Jr_aget ⟨(VisibleCellPositionsSingleton__uget_visibleCellPositions ⟨this⟩), (Jm_getRow_0 ⟨l_cellPosition⟩)⟩), (Jm_getColumn_0 ⟨l_cellPosition⟩)⟩) > 0) ◶ ⟨{𝕤
@@ -334,7 +334,7 @@ VisibleCellPositionsSingleton__m_move_2__pII ← {𝕊 ⟨this, p_dx, p_dy⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VisibleCellPositionsSingleton__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
@@ -344,7 +344,7 @@ VisibleCellPositionsSingleton__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO ← {𝕊 ⟨this, p_simpleTiledLayer⟩:
+VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer ← {𝕊 ⟨this, p_simpleTiledLayer⟩:
   l_simpleTiledLayer ← 0
   l_simpleTiledLayer ↩ p_simpleTiledLayer
   (VisibleCellPositionsSingleton__uset_simpleTiledLayer ⟨this, l_simpleTiledLayer⟩)

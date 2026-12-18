@@ -61,7 +61,7 @@ GameSkill__init_3 ← {𝕊 ⟨this, p_gameSkillType, p_extra, p_time⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (GameSkill__initFields ⟨this⟩)
-    (Jm_setGameSkillType_1__hO ⟨this, l_gameSkillType⟩)
+    (Jm_setGameSkillType_1__hO__xGameSkillType ⟨this, l_gameSkillType⟩)
     "jR" ! 0 = jexc
     (Jm_setExtra_1__hS ⟨this, l_extra⟩)
     "jR" ! 0 = jexc
@@ -88,7 +88,7 @@ GameSkill__new_3 ← {𝕊 ⟨p_gameSkillType, p_extra, p_time⟩:
 GameSkill__m_getGameSkillType_0 ← {𝕊 ⟨this⟩:
   (GameSkill__uget_gameSkillType ⟨this⟩)
 }
-GameSkill__m_setGameSkillType_1__pO ← {𝕊 ⟨this, p_gameSkillType⟩:
+GameSkill__m_setGameSkillType_1__pO__xGameSkillType ← {𝕊 ⟨this, p_gameSkillType⟩:
   l_gameSkillType ← 0
   l_gameSkillType ↩ p_gameSkillType
   (GameSkill__uset_gameSkillType ⟨this, l_gameSkillType⟩)
@@ -112,12 +112,12 @@ GameSkill__m_setTime_1__pI ← {𝕊 ⟨this, p_time⟩:
   (GameSkill__uset_time ⟨this, l_time⟩)
   0
 }
-GameSkill__m_addProperty_1__pO ← {𝕊 ⟨this, p_gameSkillPropertyInterface⟩:
+GameSkill__m_addProperty_1__pO__xGameSkillPropertyInterface ← {𝕊 ⟨this, p_gameSkillPropertyInterface⟩:
   l_gameSkillPropertyInterface ← 0
   jrval ← 0
   {𝕤
     l_gameSkillPropertyInterface ↩ p_gameSkillPropertyInterface
-    (Jm_add_1__hO ⟨(GameSkill__uget_vector ⟨this⟩), l_gameSkillPropertyInterface⟩)
+    (Jm_add_1__hO__xGameSkillPropertyInterface ⟨(GameSkill__uget_vector ⟨this⟩), l_gameSkillPropertyInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -130,7 +130,7 @@ BasicTopViewGeographicMapCellType__new_3 ← {𝕊 ⟨p_name, p_types, p_cost⟩
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicTopViewGeographicMapCellType__m_isType_1__pO ← {𝕊 ⟨this, p_type⟩:
+BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType ← {𝕊 ⟨this, p_type⟩:
   l_type ← 0
   l_type ↩ p_type
   (Jm_hasType_1__hI ⟨this, (Jm_getType_0 ⟨l_type⟩)⟩)

@@ -78,15 +78,15 @@ WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0 ← {𝕊 ⟨⟩:
 }
 WeaponLayerArrayLayerCircularStaticPool__m_init_0 ← {𝕊 ⟨this⟩:
   l_index ← 0
-  jfirst_N72117 ← 0
+  jfirst_N72132 ← 0
   jrval ← 0
   {𝕤
     l_index ↩ 0
-    jfirst_N72117 ↩ 1
+    jfirst_N72132 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72117)) @
-    jfirst_N72117 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72132)) @
+    jfirst_N72132 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (WeaponLayerArrayLayerCircularStaticPool__uget_MAX ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
@@ -104,8 +104,8 @@ WeaponLayerArrayLayerCircularStaticPool__m_init_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72117)) @
-            jfirst_N72117 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72132)) @
+            jfirst_N72132 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

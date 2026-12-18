@@ -105,7 +105,7 @@ GameKeyCompleteMotionGestureInputEvent__m_update_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
+GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent ← {𝕊 ⟨this, p_gameKeyEvent⟩:
   l_gameKeyEvent ← 0
   l_gameKeyEvent ↩ p_gameKeyEvent
   (GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent ⟨this, l_gameKeyEvent⟩)
@@ -114,7 +114,7 @@ GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO ← {𝕊 ⟨thi
 GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0 ← {𝕊 ⟨this⟩:
   (GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent ⟨this⟩)
 }
-GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO ← {𝕊 ⟨this, p_gameKey⟩:
+GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey ← {𝕊 ⟨this, p_gameKey⟩:
   l_gameKey ← 0
   l_gameKey ↩ p_gameKey
   (GameKeyCompleteMotionGestureInputEvent__uset_gameKey ⟨this, l_gameKey⟩)

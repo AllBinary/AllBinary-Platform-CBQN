@@ -97,7 +97,7 @@ UserEmailEventsConfiguration__m_init_0 ← {𝕊 ⟨this⟩:
 UserEmailEventsConfiguration__m_getEventConfigurationHashMap_0 ← {𝕊 ⟨this⟩:
   (UserEmailEventsConfiguration__uget_emailEventHashMap ⟨this⟩)
 }
-UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO ← {𝕊 ⟨this, p_userEmailEventConfigurationInterface⟩:
+UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO__xUserEmailEventConfigurationInterface ← {𝕊 ⟨this, p_userEmailEventConfigurationInterface⟩:
   l_userEmailEventConfigurationInterface ← 0
   jrval ← 0
   {𝕤
@@ -106,12 +106,12 @@ UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO ← {𝕊 �
       (Jm_putF_3__hSOS ⟨(UserEmailEventsConfiguration__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_4532221ac64acce7"⟩)⟩), (Jm_log_0 ⟨l_userEmailEventConfigurationInterface⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_bd9a012a335c99b0"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_EMAILLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (Jm_put_2__hSO ⟨(UserEmailEventsConfiguration__uget_emailEventHashMap ⟨this⟩), (Jm_getName_0 ⟨l_userEmailEventConfigurationInterface⟩), l_userEmailEventConfigurationInterface⟩)
+    (Jm_put_2__hSO__xString_UserEmailEventConfigurationInterface ⟨(UserEmailEventsConfiguration__uget_emailEventHashMap ⟨this⟩), (Jm_getName_0 ⟨l_userEmailEventConfigurationInterface⟩), l_userEmailEventConfigurationInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserEmailEventsConfiguration__m_getEventListener_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation, p_userEmailEventNameData, p_userInterface⟩:
+UserEmailEventsConfiguration__m_getEventListener_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface ← {𝕊 ⟨this, p_abeClientInformation, p_userEmailEventNameData, p_userInterface⟩:
   l_abeClientInformation ← 0
   l_userEmailEventNameData ← 0
   l_userInterface ← 0
@@ -123,7 +123,7 @@ UserEmailEventsConfiguration__m_getEventListener_3__pOOO ← {𝕊 ⟨this, p_ab
     l_userInterface ↩ p_userInterface
     l_userEmailEventConfigurationInterface ↩ (Jm_get_1__hS ⟨(UserEmailEventsConfiguration__uget_emailEventHashMap ⟨this⟩), (Jm_toString_0 ⟨l_userEmailEventNameData⟩)⟩)
     "jR" ! 0 = jexc
-    (UserEmailEventListenerFactory__s_getInstance_3__hOOO ⟨l_abeClientInformation, l_userEmailEventConfigurationInterface, l_userInterface⟩)
+    (UserEmailEventListenerFactory__s_getInstance_3__hOOO__xAbeClientInformationInterface_UserEmailEventConfigurationInterface_UserInterface ⟨l_abeClientInformation, l_userEmailEventConfigurationInterface, l_userInterface⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 # The String literals (UTF-16 code units) of this file

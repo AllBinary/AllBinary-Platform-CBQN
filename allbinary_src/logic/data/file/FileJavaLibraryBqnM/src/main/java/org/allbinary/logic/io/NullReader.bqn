@@ -61,7 +61,7 @@ NullReader__new_0 ← {𝕊 ⟨⟩:
 NullReader__m_read_0 ← {𝕊 ⟨this⟩:
   (- 1)
 }
-NullReader__m_read_3__pAII ← {𝕊 ⟨this, p_cbuf, p_off, p_len⟩:
+NullReader__m_read_3__pAII__xcharA_int_int ← {𝕊 ⟨this, p_cbuf, p_off, p_len⟩:
   l_cbuf ← 0
   l_off ← 0
   l_len ← 0

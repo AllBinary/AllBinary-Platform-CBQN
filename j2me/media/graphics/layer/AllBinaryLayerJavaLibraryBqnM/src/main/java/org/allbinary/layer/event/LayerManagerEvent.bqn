@@ -62,7 +62,7 @@ LayerManagerEvent__new_2 ← {𝕊 ⟨p_layerManager, p_crud⟩:
 LayerManagerEvent__m_getLayerInterface_0 ← {𝕊 ⟨this⟩:
   (LayerManagerEvent__uget_layerInterface ⟨this⟩)
 }
-LayerManagerEvent__m_setLayerInterface_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_layerInterface ↩ p_layerInterface
   (LayerManagerEvent__uset_layerInterface ⟨this, l_layerInterface⟩)

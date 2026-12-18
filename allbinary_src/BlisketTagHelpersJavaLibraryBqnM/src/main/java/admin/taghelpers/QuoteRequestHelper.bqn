@@ -89,7 +89,7 @@ QuoteRequestHelper__m_insert_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_insert_1__hO ⟨(Jm_getQuoteRequestEntityInstance_0 ⟨(QuoteRequestEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
+          (Jm_insert_1__hO__xBasicArrayList ⟨(Jm_getQuoteRequestEntityInstance_0 ⟨(QuoteRequestEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -134,7 +134,7 @@ QuoteRequestHelper__m_update_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_update_2__hSO ⟨(Jm_getQuoteRequestEntityInstance_0 ⟨(QuoteRequestEntityFactory__s_getInstance_0 ⟨⟩)⟩), (Jm_getUserName_0 ⟨(QuoteRequestHelper__uget_quoteRequest ⟨this⟩)⟩), l_values⟩)
+          (Jm_update_2__hSO__xString_HashMap ⟨(Jm_getQuoteRequestEntityInstance_0 ⟨(QuoteRequestEntityFactory__s_getInstance_0 ⟨⟩)⟩), (Jm_getUserName_0 ⟨(QuoteRequestHelper__uget_quoteRequest ⟨this⟩)⟩), l_values⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

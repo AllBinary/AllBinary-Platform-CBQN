@@ -209,7 +209,7 @@ AllBinaryGameCanvas__init_5 ← {𝕊 ⟨this, p_commandListener, p_gameLayerMan
     (AllBinaryGameCanvas__uset_highScoresHelper ⟨this, (Jm_createHighScoresHelper_0 ⟨l_highScoresFactoryInterface⟩)⟩)
     "jR" ! 0 = jexc
     (AllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface ⟨this, l_gameInitializationInterfaceFactoryInterface⟩)
-    (Jm_init_2__hOZ ⟨this, l_gameLayerManager, l_buffered⟩)
+    (Jm_init_2__hOZ__xAllBinaryGameLayerManager_boolean ⟨this, l_gameLayerManager, l_buffered⟩)
     "jR" ! 0 = jexc
     (AllBinaryGameCanvas__uset_highScoresFactoryInterface ⟨this, l_highScoresFactoryInterface⟩)
     ((=´ ⟨(Jm_getGameType_0 ⟨(Jm_getGameInfo_0 ⟨(AllBinaryGameCanvas__uget_gameLayerManager ⟨this⟩)⟩)⟩), (Jgetf_BOT ⟨(AllBinaryGameCanvas__uget_gameTypeFactory ⟨this⟩)⟩)⟩) ◶ ⟨{𝕤 ⋄ (=´ ⟨(Jm_getGameType_0 ⟨(Jm_getGameInfo_0 ⟨(AllBinaryGameCanvas__uget_gameLayerManager ⟨this⟩)⟩)⟩), (Jgetf_NONE ⟨(AllBinaryGameCanvas__uget_gameTypeFactory ⟨this⟩)⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤
@@ -245,7 +245,7 @@ AllBinaryGameCanvas__new_5 ← {𝕊 ⟨p_commandListener, p_gameLayerManager, p
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   l_popupMenuRectangle ← 0
@@ -259,7 +259,7 @@ AllBinaryGameCanvas__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_putF_3__hSOS ⟨(AllBinaryGameCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START ⟨(AllBinaryGameCanvas__uget_commonStrings ⟨this⟩)⟩)⟩), (Jgetf_FD_WIDTH ⟨(AllBinaryGameCanvas__uget_canvasStrings ⟨this⟩)⟩)⟩), (MyFontProcessor__s_defaultCharWidth_1__hO ⟨l_font⟩)⟩), (Jgetf_FD_HEIGHT ⟨(AllBinaryGameCanvas__uget_canvasStrings ⟨this⟩)⟩)⟩), (Jm_getHeight_0 ⟨l_font⟩)⟩)⟩), this, (Jgetf_UPDATE_MEASUREMENT ⟨(AllBinaryGameCanvas__uget_canvasStrings ⟨this⟩)⟩)⟩)
+          (Jm_putF_3__hSOS ⟨(AllBinaryGameCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START ⟨(AllBinaryGameCanvas__uget_commonStrings ⟨this⟩)⟩)⟩), (Jgetf_FD_WIDTH ⟨(AllBinaryGameCanvas__uget_canvasStrings ⟨this⟩)⟩)⟩), (MyFontProcessor__s_defaultCharWidth_1__hO__xFont ⟨l_font⟩)⟩), (Jgetf_FD_HEIGHT ⟨(AllBinaryGameCanvas__uget_canvasStrings ⟨this⟩)⟩)⟩), (Jm_getHeight_0 ⟨l_font⟩)⟩)⟩), this, (Jgetf_UPDATE_MEASUREMENT ⟨(AllBinaryGameCanvas__uget_canvasStrings ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -267,7 +267,7 @@ AllBinaryGameCanvas__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_updateMeasurement_1__hO ⟨(AllBinaryGameCanvas__uget_myFormUtil ⟨this⟩), l_graphics⟩)
+          (Jm_updateMeasurement_1__hO__xGraphics ⟨(AllBinaryGameCanvas__uget_myFormUtil ⟨this⟩), l_graphics⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -279,7 +279,7 @@ AllBinaryGameCanvas__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_init_1__hO ⟨l_basicPopupMenuPaintable, l_popupMenuRectangle⟩)
+          (Jm_init_1__hO__xRectangle ⟨l_basicPopupMenuPaintable, l_popupMenuRectangle⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -288,7 +288,7 @@ AllBinaryGameCanvas__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_init_1__hO ⟨l_popupMenuInputProcessor, l_popupMenuRectangle⟩)
+            (Jm_init_1__hO__xRectangle ⟨l_popupMenuInputProcessor, l_popupMenuRectangle⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -329,7 +329,7 @@ AllBinaryGameCanvas__m_setCurrentThread_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -339,7 +339,7 @@ AllBinaryGameCanvas__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO ← {𝕊 ⟨this, p_displayChangeEvent⟩:
+AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ← {𝕊 ⟨this, p_displayChangeEvent⟩:
   l_displayChangeEvent ← 0
   l_e ← 0
   jrval ← 0
@@ -370,7 +370,7 @@ AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO ← {𝕊 ⟨this, p_displayCh
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO ← {𝕊 ⟨this, p_displayChangeEvent⟩:
+AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent ← {𝕊 ⟨this, p_displayChangeEvent⟩:
   l_displayChangeEvent ← 0
   l_formType ← 0
   l_rectangle ← 0
@@ -381,7 +381,7 @@ AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO ← {𝕊 ⟨this, p_displayCha
     "jR" ! 0 = jexc
     l_rectangle ↩ (Jm_createFormRectangle_0 ⟨(AllBinaryGameCanvas__uget_formUtil ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_init_2__hOO ⟨(AllBinaryGameCanvas__uget_menuForm ⟨this⟩), l_rectangle, l_formType⟩)
+    (Jm_init_2__hOO__xRectangle_FormType ⟨(AllBinaryGameCanvas__uget_menuForm ⟨this⟩), l_rectangle, l_formType⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_toggle_2__hZU ⟨(AllBinaryGameCanvas__uget_touchButtonFactory ⟨this⟩), (Jm_isPaused_0 ⟨this⟩), (Jm_getList_0 ⟨(AllBinaryGameCanvas__uget_currentTouchInputFactory ⟨this⟩)⟩)⟩)
@@ -421,9 +421,9 @@ AllBinaryGameCanvas__m_initPopupMenu_0 ← {𝕊 ⟨this⟩:
       l_popupMenuRectangle ↩ (Jm_getPopupMenuRectangle_0 ⟨(AllBinaryGameCanvas__uget_myFormUtil ⟨this⟩)⟩)
       "jR" ! 0 = jexc
       {𝕤
-        (Jm_setOpenMenuPaintable_1__hO ⟨this, (BasicPopupMenuPaintable__new_3 ⟨l_popupMenuRectangle, (Jm_getBackgroundBasicColor_0 ⟨(AllBinaryGameCanvas__uget_gameLayerManager ⟨this⟩)⟩), (Jm_getForegroundBasicColor_0 ⟨(AllBinaryGameCanvas__uget_gameLayerManager ⟨this⟩)⟩)⟩)⟩)
+        (Jm_setOpenMenuPaintable_1__hO__xBasicPopupMenuPaintable ⟨this, (BasicPopupMenuPaintable__new_3 ⟨l_popupMenuRectangle, (Jm_getBackgroundBasicColor_0 ⟨(AllBinaryGameCanvas__uget_gameLayerManager ⟨this⟩)⟩), (Jm_getForegroundBasicColor_0 ⟨(AllBinaryGameCanvas__uget_gameLayerManager ⟨this⟩)⟩)⟩)⟩)
         "jR" ! 0 = jexc
-        (Jm_setPopupMenuInputProcessor_1__hO ⟨this, (PopupMenuInputProcessor__new_4 ⟨(BasicArrayListD__new_0 ⟨⟩), (- 1), this, l_popupMenuRectangle⟩)⟩)
+        (Jm_setPopupMenuInputProcessor_1__hO__xPopupMenuInputProcessor ⟨this, (PopupMenuInputProcessor__new_4 ⟨(BasicArrayListD__new_0 ⟨⟩), (- 1), this, l_popupMenuRectangle⟩)⟩)
         "jR" ! 0 = jexc
       }⍟(0 ≠ (Jm_isFeature_1__hU ⟨l_features, (Jgetf_TOUCH_ENABLED ⟨(AllBinaryGameCanvas__uget_touchFeatureFactory ⟨this⟩)⟩)⟩)) @
     }⟩ @
@@ -491,7 +491,7 @@ AllBinaryGameCanvas__m_initMenu2_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (≠´ ⟨l_scrollSelectionForm, (ScrollSelectionFormNoneFactory__s_getInstance_0 ⟨⟩)⟩) ◶ ⟨{𝕤
     }, {𝕤
-      (Jm_setFormPaintable_1__hO ⟨this, (FormPaintable__new_1 ⟨l_scrollSelectionForm⟩)⟩)
+      (Jm_setFormPaintable_1__hO__xFormPaintable ⟨this, (FormPaintable__new_1 ⟨l_scrollSelectionForm⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
     (Jm_closeMenu_0 ⟨this⟩)
@@ -530,7 +530,7 @@ AllBinaryGameCanvas__m_updateMenu2_0 ← {𝕊 ⟨this⟩:
   l_items ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N112075 ← 0
+  jfirst_N112531 ← 0
   l_formType ← 0
   l_rectangle ← 0
   jrval ← 0
@@ -547,11 +547,11 @@ AllBinaryGameCanvas__m_updateMenu2_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_items⟩)
     l_index ↩ 0
-    jfirst_N112075 ↩ 1
+    jfirst_N112531 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N112075)) @
-    jfirst_N112075 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N112531)) @
+    jfirst_N112531 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -561,8 +561,8 @@ AllBinaryGameCanvas__m_updateMenu2_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N112075)) @
-            jfirst_N112075 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N112531)) @
+            jfirst_N112531 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -572,7 +572,7 @@ AllBinaryGameCanvas__m_updateMenu2_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_rectangle ↩ (Jm_createFormRectangle_0 ⟨(AllBinaryGameCanvas__uget_formUtil ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_init_2__hOO ⟨l_scrollSelectionForm, l_rectangle, l_formType⟩)
+    (Jm_init_2__hOO__xRectangle_FormType ⟨l_scrollSelectionForm, l_rectangle, l_formType⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -724,7 +724,7 @@ AllBinaryGameCanvas__m_processorInit_0 ← {𝕊 ⟨this⟩:
 AllBinaryGameCanvas__m_setProcessGameProcessorInit_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_setProcessGameProcessor_1__hO ⟨this, (GameProcessor__new_1 ⟨this⟩)⟩)
+    (Jm_setProcessGameProcessor_1__hO__xGameProcessor ⟨this, (GameProcessor__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -737,7 +737,7 @@ AllBinaryGameCanvas__m_initSpecialPaint_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_init_2__pOZ ← {𝕊 ⟨this, p_gameLayerManager, p_buffered⟩:
+AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean ← {𝕊 ⟨this, p_gameLayerManager, p_buffered⟩:
   l_gameLayerManager ← 0
   l_buffered ← 0
   l_BUFF_MESSAGE ← 0
@@ -750,7 +750,7 @@ AllBinaryGameCanvas__m_init_2__pOZ ← {𝕊 ⟨this, p_gameLayerManager, p_buff
     "jR" ! 0 = jexc
     (Jm_setHighScoreSubmitted_1__hZ ⟨this, 0⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayerManager_1__hO ⟨this, l_gameLayerManager⟩)
+    (Jm_setLayerManager_1__hO__xAllBinaryGameLayerManager ⟨this, l_gameLayerManager⟩)
     "jR" ! 0 = jexc
     (0 ≠ (Jnot ⟨l_buffered⟩)) ◶ ⟨{𝕤
       (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_8fa35d5afc55a84c"⟩)⟩)⟩)⟩)
@@ -783,7 +783,7 @@ AllBinaryGameCanvas__m_init_2__pOZ ← {𝕊 ⟨this, p_gameLayerManager, p_buff
     "jR" ! 0 = jexc
     (AllBinaryGameCanvas__uset_startIntermissionProcessor ⟨this, (Processor__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setEndGameStatePaintable_1__hO ⟨this, (EndGamePaintable__new_1 ⟨this⟩)⟩)
+    (Jm_setEndGameStatePaintable_1__hO__xEndGamePaintable ⟨this, (EndGamePaintable__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setEndGamePaintable_1__hU ⟨this, (NullPaintable__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
@@ -823,7 +823,7 @@ AllBinaryGameCanvas__m_mediaInit_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_initConfigurable_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   l_progressCanvas ← 0
   l_gameFeatureFactory ← 0
@@ -871,12 +871,12 @@ AllBinaryGameCanvas__m_initConfigurable_1__pO ← {𝕊 ⟨this, p_abeClientInfo
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_initApp_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   jrval ← 0
   {𝕤
     l_abeClientInformation ↩ p_abeClientInformation
-    (Jm_initConfigurable_1__hO ⟨this, l_abeClientInformation⟩)
+    (Jm_initConfigurable_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩)
     "jR" ! 0 = jexc
     (Jm_processorInit_0 ⟨this⟩)
     "jR" ! 0 = jexc
@@ -900,7 +900,7 @@ AllBinaryGameCanvas__m_initTouch_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setResourceLoadingLevel_1__hU ⟨l_gameInitializedEvent, (Jgetf_LOAD_TOUCH ⟨l_resourceLoadingLevelFactory⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_fireEvent_1__hO ⟨(GameInitializedEventHandler__s_getInstance_0 ⟨⟩), l_gameInitializedEvent⟩)
+    (Jm_fireEvent_1__hO__xGameInitializedEvent ⟨(GameInitializedEventHandler__s_getInstance_0 ⟨⟩), l_gameInitializedEvent⟩)
     "jR" ! 0 = jexc
     (Jm_defaultList_0 ⟨(AllBinaryGameCanvas__uget_touchButtonFactory ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -911,7 +911,7 @@ AllBinaryGameCanvas__m_initTouch_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO ← {𝕊 ⟨this, p_nextTouchInput⟩:
+AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput ← {𝕊 ⟨this, p_nextTouchInput⟩:
   l_nextTouchInput ← 0
   jrval ← 0
   {𝕤
@@ -959,7 +959,7 @@ AllBinaryGameCanvas__m_postInitTouch_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   jrval ← 0
   {𝕤
@@ -968,7 +968,7 @@ AllBinaryGameCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
     "jR" ! 0 = jexc
     (Jm_addCommands_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setCommandListener_1__hO ⟨this, l_cmdListener⟩)
+    (Jm_setCommandListener_1__hO__xCommandListener ⟨this, l_cmdListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1014,7 +1014,7 @@ AllBinaryGameCanvas__m_addCommands_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_itemStateChanged_1__pO ← {𝕊 ⟨this, p_item⟩:
+AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem ← {𝕊 ⟨this, p_item⟩:
   l_item ← 0
   l_itemLabel ← 0
   l_gameFeatureUtil ← 0
@@ -1036,12 +1036,12 @@ AllBinaryGameCanvas__m_itemStateChanged_1__pO ← {𝕊 ⟨this, p_item⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             (0 ≠ (Jm_isExclusive_1__hS ⟨l_gameFeatureUtil, l_itemLabel⟩)) ◶ ⟨{𝕤
-              (Jm_updateMultiple_1__hO ⟨l_gameFeatureUtil, l_item⟩)
+              (Jm_updateMultiple_1__hO__xChoiceGroup ⟨l_gameFeatureUtil, l_item⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }, {𝕤
-              (Jm_updateExclusiveForChoiceGroup_1__hO ⟨l_gameFeatureUtil, l_item⟩)
+              (Jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup ⟨l_gameFeatureUtil, l_item⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -1118,7 +1118,7 @@ AllBinaryGameCanvas__m_updateScreenButtonPaintable2_0 ← {𝕊 ⟨this⟩:
 AllBinaryGameCanvas__m_getLayerManager_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_gameLayerManager ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setLayerManager_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
+AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager ← {𝕊 ⟨this, p_layerManager⟩:
   l_layerManager ← 0
   l_layerManager ↩ p_layerManager
   (AllBinaryGameCanvas__uset_gameLayerManager ⟨this, l_layerManager⟩)
@@ -1170,12 +1170,12 @@ AllBinaryGameCanvas__m_setHighScoreSubmitted_1__pZ ← {𝕊 ⟨this, p_highScor
 AllBinaryGameCanvas__m_getGameState_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_gameState ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setGameState_1__pO ← {𝕊 ⟨this, p_gameState⟩:
+AllBinaryGameCanvas__m_setGameState_1__pO__xGameState ← {𝕊 ⟨this, p_gameState⟩:
   l_gameState ← 0
   jrval ← 0
   {𝕤
     l_gameState ↩ p_gameState
-    (Jm_putF_3__hSOS ⟨(AllBinaryGameCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_GAME_STATE ⟨(AllBinaryGameCanvas__uget_gameStrings ⟨this⟩)⟩)⟩), (Jm_toString_1__hO ⟨(AllBinaryGameCanvas__uget_stringUtil ⟨this⟩), l_gameState⟩)⟩)⟩), this, (Jgetf_SET_GAME_STATE ⟨(AllBinaryGameCanvas__uget_gameStrings ⟨this⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(AllBinaryGameCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_GAME_STATE ⟨(AllBinaryGameCanvas__uget_gameStrings ⟨this⟩)⟩)⟩), (Jm_toString_1__hO__xGameState ⟨(AllBinaryGameCanvas__uget_stringUtil ⟨this⟩), l_gameState⟩)⟩)⟩), this, (Jgetf_SET_GAME_STATE ⟨(AllBinaryGameCanvas__uget_gameStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (AllBinaryGameCanvas__uset_gameState ⟨this, l_gameState⟩)
     (Jm_setStartTimeTNT_0 ⟨(AllBinaryGameCanvas__uget_gameStateTimeHelper ⟨this⟩)⟩)
@@ -1228,18 +1228,18 @@ AllBinaryGameCanvas__m_removeAllGameKeyInputListeners_0 ← {𝕊 ⟨this⟩:
 }
 AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 ← {𝕊 ⟨this⟩:
   l_index ← 0
-  jfirst_N120916 ← 0
+  jfirst_N121372 ← 0
   l_playerGameInput ← 0
   jrval ← 0
   {𝕤
     (Jm_putF_3__hSOS ⟨(AllBinaryGameCanvas__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_45ec409956035912"⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_b7633a2b25d1df9b"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨(AllBinaryGameCanvas__uget_localPlayerGameInputList ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N120916 ↩ 1
+    jfirst_N121372 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N120916)) @
-    jfirst_N120916 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N121372)) @
+    jfirst_N121372 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -1247,7 +1247,7 @@ AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_removeKeyInputListener_1__hO ⟨this, l_playerGameInput⟩)
+          (Jm_removeKeyInputListener_1__hO__xPlayerGameInput ⟨this, l_playerGameInput⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -1257,8 +1257,8 @@ AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N120916)) @
-            jfirst_N120916 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N121372)) @
+            jfirst_N121372 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -1267,12 +1267,12 @@ AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_removeKeyInputListener_1__pO ← {𝕊 ⟨this, p_playerGameInput⟩:
+AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput ← {𝕊 ⟨this, p_playerGameInput⟩:
   l_playerGameInput ← 0
   jrval ← 0
   {𝕤
     l_playerGameInput ↩ p_playerGameInput
-    (Jm_removeListener_1__hO ⟨(AllBinaryGameCanvas__uget_gameKeyEventHandler ⟨this⟩), l_playerGameInput⟩)
+    (Jm_removeListener_1__hO__xPlayerGameInput ⟨(AllBinaryGameCanvas__uget_gameKeyEventHandler ⟨this⟩), l_playerGameInput⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1322,7 +1322,7 @@ AllBinaryGameCanvas__m_cleanupGame_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO ← {𝕊 ⟨this, p_resourceLoadingLevel⟩:
+AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel ← {𝕊 ⟨this, p_resourceLoadingLevel⟩:
   l_resourceLoadingLevel ← 0
   l_gameInitializedEvent ← 0
   jrval ← 0
@@ -1330,9 +1330,9 @@ AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO ← {𝕊 ⟨this, p_resou
     l_resourceLoadingLevel ↩ p_resourceLoadingLevel
     l_gameInitializedEvent ↩ (Jgetf_EVENT ⟨(GameInitializationUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setResourceLoadingLevel_1__hO ⟨l_gameInitializedEvent, l_resourceLoadingLevel⟩)
+    (Jm_setResourceLoadingLevel_1__hO__xResourceLoadingLevel ⟨l_gameInitializedEvent, l_resourceLoadingLevel⟩)
     "jR" ! 0 = jexc
-    (Jm_fireEvent_1__hO ⟨(GameInitializedEventHandler__s_getInstance_0 ⟨⟩), l_gameInitializedEvent⟩)
+    (Jm_fireEvent_1__hO__xGameInitializedEvent ⟨(GameInitializedEventHandler__s_getInstance_0 ⟨⟩), l_gameInitializedEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1347,7 +1347,7 @@ AllBinaryGameCanvas__m_loadResources_1__pI ← {𝕊 ⟨this, p_level⟩:
     "jR" ! 0 = jexc
     (Jm_setLevel_1__hI ⟨l_gameInitializedEvent, l_level⟩)
     "jR" ! 0 = jexc
-    (Jm_fireEvent_1__hO ⟨(GameInitializedEventHandler__s_getInstance_0 ⟨⟩), l_gameInitializedEvent⟩)
+    (Jm_fireEvent_1__hO__xGameInitializedEvent ⟨(GameInitializedEventHandler__s_getInstance_0 ⟨⟩), l_gameInitializedEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1434,18 +1434,18 @@ AllBinaryGameCanvas__m_buildGame_1__pI ← {𝕊 ⟨this, p_portion⟩:
 AllBinaryGameCanvas__m_buildGame2_0 ← {𝕊 ⟨this⟩:
   l_playerGameInput ← 0
   l_index ← 0
-  jfirst_N123512 ← 0
+  jfirst_N123968 ← 0
   jrval ← 0
   {𝕤
     (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_ENABLE_PLAYER_GAME_INPUTS ⟨(AllBinaryGameCanvas__uget_gameInputStrings ⟨this⟩)⟩)⟩), (Jm_size_0 ⟨(AllBinaryGameCanvas__uget_localPlayerGameInputList ⟨this⟩)⟩)⟩)⟩), this, (AllBinaryGameCanvas__uget_BUILD_GAME ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_playerGameInput ↩ 0
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨(AllBinaryGameCanvas__uget_localPlayerGameInputList ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N123512 ↩ 1
+    jfirst_N123968 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N123512)) @
-    jfirst_N123512 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N123968)) @
+    jfirst_N123968 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -1461,14 +1461,14 @@ AllBinaryGameCanvas__m_buildGame2_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addKeyInputListener_1__hO ⟨this, l_playerGameInput⟩)
+          (Jm_addKeyInputListener_1__hO__xPlayerGameInput ⟨this, l_playerGameInput⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N123512)) @
-            jfirst_N123512 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N123968)) @
+            jfirst_N123968 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -1477,17 +1477,17 @@ AllBinaryGameCanvas__m_buildGame2_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_addKeyInputListener_1__pO ← {𝕊 ⟨this, p_playerGameInput⟩:
+AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput ← {𝕊 ⟨this, p_playerGameInput⟩:
   l_playerGameInput ← 0
   jrval ← 0
   {𝕤
     l_playerGameInput ↩ p_playerGameInput
-    (Jm_addListenerForPlayer_2__hOI ⟨(GameKeyEventHandler__s_getInstance_0 ⟨⟩), l_playerGameInput, (Jm_getPlayerInputId_0 ⟨l_playerGameInput⟩)⟩)
+    (Jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int ⟨(GameKeyEventHandler__s_getInstance_0 ⟨⟩), l_playerGameInput, (Jm_getPlayerInputId_0 ⟨l_playerGameInput⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO ← {𝕊 ⟨this, p_gameCanvasStartListener⟩:
+AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface ← {𝕊 ⟨this, p_gameCanvasStartListener⟩:
   l_gameCanvasStartListener ← 0
   l_gameCanvasStartListener ↩ p_gameCanvasStartListener
   (AllBinaryGameCanvas__uset_gameCanvasStartListener ⟨this, l_gameCanvasStartListener⟩)
@@ -1505,7 +1505,7 @@ AllBinaryGameCanvas__m_loadState_0 ← {𝕊 ⟨this⟩:
     l_hashtable ↩ (Jm_getLoadStateHashtable_0 ⟨this⟩)
     "jR" ! 0 = jexc
     {𝕤
-      l_levelAsString ↩ (Jm_get_1__hO ⟨l_hashtable, (GameInfo__sget_LEVEL_NAME ⟨⟩)⟩)
+      l_levelAsString ↩ (Jm_get_1__hO__xAny ⟨l_hashtable, (GameInfo__sget_LEVEL_NAME ⟨⟩)⟩)
       "jR" ! 0 = jexc
       l_level ↩ (Jm_intValue_0 ⟨(Integer__s_valueOfString_1 ⟨l_levelAsString⟩)⟩)
       "jR" ! 0 = jexc
@@ -1525,12 +1525,12 @@ AllBinaryGameCanvas__m_getLoadStateHashtable_0 ← {𝕊 ⟨this⟩:
     (AllBinaryGameCanvas__uget_hashtable ⟨this⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
+AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable ← {𝕊 ⟨this, p_hashtable⟩:
   l_hashtable ← 0
   jrval ← 0
   {𝕤
     l_hashtable ↩ p_hashtable
-    (Jm_putF_3__hSOS ⟨(AllBinaryGameCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START_LABEL ⟨(AllBinaryGameCanvas__uget_commonLabels ⟨this⟩)⟩)⟩), (Jm_toString_1__hO ⟨(AllBinaryGameCanvas__uget_stringUtil ⟨this⟩), l_hashtable⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_e48f269ad7358895"⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(AllBinaryGameCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START_LABEL ⟨(AllBinaryGameCanvas__uget_commonLabels ⟨this⟩)⟩)⟩), (Jm_toString_1__hO__xABHashtable ⟨(AllBinaryGameCanvas__uget_stringUtil ⟨this⟩), l_hashtable⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_e48f269ad7358895"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (AllBinaryGameCanvas__uset_hashtable ⟨this, l_hashtable⟩)
     0
@@ -1547,12 +1547,12 @@ AllBinaryGameCanvas__m_getCurrentStateHashtable_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_hashtable, (Jm_toString_0 ⟨(GameInfo__sget_LEVEL_NAME ⟨⟩)⟩), (Jr_strOfLong ⟨l_level⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_putF_3__hSOS ⟨(AllBinaryGameCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_1ea65a061fba19a8"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(AllBinaryGameCanvas__uget_stringUtil ⟨this⟩), l_hashtable⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_c945a774a27a7f75"⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(AllBinaryGameCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_1ea65a061fba19a8"⟩)⟩)⟩), (Jm_toString_1__hO__xABHashtable ⟨(AllBinaryGameCanvas__uget_stringUtil ⟨this⟩), l_hashtable⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_c945a774a27a7f75"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_hashtable
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_paintGameOver_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
@@ -1562,49 +1562,49 @@ AllBinaryGameCanvas__m_paintGameOver_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_draw_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryGameCanvas__m_draw_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(AllBinaryGameCanvas__uget_colorFillPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(AllBinaryGameCanvas__uget_colorFillPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_setBasicColorP_2__hOU ⟨(AllBinaryGameCanvas__uget_basicSetColorUtil ⟨this⟩), l_graphics, (Jm_getForegroundBasicColor_0 ⟨(AllBinaryGameCanvas__uget_gameLayerManager ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(AllBinaryGameCanvas__uget_gameSpecificPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(AllBinaryGameCanvas__uget_gameSpecificPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_clear_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryGameCanvas__m_clear_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(AllBinaryGameCanvas__uget_colorFillPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(AllBinaryGameCanvas__uget_colorFillPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryGameCanvas__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(AllBinaryGameCanvas__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(AllBinaryGameCanvas__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_nextRefresh_0 ⟨(AllBinaryGameCanvas__uget_baseGameStatistics ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_draw_1__hO ⟨this, l_graphics⟩)
+    (Jm_draw_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(AllBinaryGameCanvas__uget_menuPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(AllBinaryGameCanvas__uget_menuPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(AllBinaryGameCanvas__uget_progressPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(AllBinaryGameCanvas__uget_progressPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
@@ -1612,23 +1612,23 @@ AllBinaryGameCanvas__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
 AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0 ← {𝕊 ⟨this⟩:
   0
 }
-AllBinaryGameCanvas__m_nonBotPaint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(AllBinaryGameCanvas__uget_endGamePaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(AllBinaryGameCanvas__uget_endGamePaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(AllBinaryGameCanvas__uget_intermissionPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(AllBinaryGameCanvas__uget_intermissionPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paintIntermission_1__hO ⟨this, l_graphics⟩)
+    (Jm_paintIntermission_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(AllBinaryGameCanvas__uget_touchPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(AllBinaryGameCanvas__uget_touchPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_paintIntermission_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
@@ -2075,7 +2075,7 @@ AllBinaryGameCanvas__m_createHighScore_1__pL ← {𝕊 ⟨this, p_score⟩:
     (HighScore__new_4 ⟨0, (Jr_str ⟨(Jr_lit ⟨"jls_e383c7aef9fcc5e3"⟩)⟩), (GameInfo__new_5 ⟨(Jm_getGameType_0 ⟨l_gameInfo⟩), (Jm_getGameMode_0 ⟨l_gameInfo⟩), (Jgetf_PLAYER_TYPE_ONE ⟨(PlayerTypesFactory__s_getInstance_0 ⟨⟩)⟩), 0, 0⟩), l_score⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ ← {𝕊 ⟨this, p_abeClientInformation, p_name, p_score, p_autoSubmit, p_isLast⟩:
+AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean ← {𝕊 ⟨this, p_abeClientInformation, p_name, p_score, p_autoSubmit, p_isLast⟩:
   l_abeClientInformation ← 0
   l_name ← 0
   l_score ← 0
@@ -2093,7 +2093,7 @@ AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ ← {𝕊 ⟨this, p_abeClientInfo
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ ← {𝕊 ⟨this, p_abeClientInformation, p_name, p_score, p_autoSubmit, p_isLast⟩:
+AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean ← {𝕊 ⟨this, p_abeClientInformation, p_name, p_score, p_autoSubmit, p_isLast⟩:
   l_abeClientInformation ← 0
   l_name ← 0
   l_score ← 0
@@ -2117,7 +2117,7 @@ AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ ← {𝕊 ⟨this, p_abeClientInf
       "jR" ! 0 = jexc
     }⍟(0 ≠ l_isLast) @
     {𝕤
-      (Jm_runTask_1__hO ⟨(SecondaryThreadPool__s_getInstance_0 ⟨⟩), (SaveHighScoreRunnable__new_2 ⟨l_isLast, l_textBox⟩)⟩)
+      (Jm_runTask_1__hO__xSaveHighScoreRunnable ⟨(SecondaryThreadPool__s_getInstance_0 ⟨⟩), (SaveHighScoreRunnable__new_2 ⟨l_isLast, l_textBox⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ l_autoSubmit) @
     0
@@ -2138,7 +2138,7 @@ AllBinaryGameCanvas__m_isInitialized_0 ← {𝕊 ⟨this⟩:
 AllBinaryGameCanvas__m_getSourceId_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__sget_id ⟨⟩)
 }
-AllBinaryGameCanvas__m_setProgressPaintable_1__pO ← {𝕊 ⟨this, p_paintable⟩:
+AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface ← {𝕊 ⟨this, p_paintable⟩:
   l_paintable ← 0
   l_paintable ↩ p_paintable
   (AllBinaryGameCanvas__uset_progressPaintable ⟨this, l_paintable⟩)
@@ -2150,7 +2150,7 @@ AllBinaryGameCanvas__m_getStartIntermissionInterface_0 ← {𝕊 ⟨this⟩:
 AllBinaryGameCanvas__m_getEndLevelIntermissionInterface_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_endLevelIntermissionInterface ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setTouchPaintableP_1__pO ← {𝕊 ⟨this, p_paintable⟩:
+AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable ← {𝕊 ⟨this, p_paintable⟩:
   l_paintable ← 0
   l_paintable ↩ p_paintable
   (AllBinaryGameCanvas__uset_touchPaintable ⟨this, l_paintable⟩)
@@ -2159,7 +2159,7 @@ AllBinaryGameCanvas__m_setTouchPaintableP_1__pO ← {𝕊 ⟨this, p_paintable�
 AllBinaryGameCanvas__m_getTouchPaintableP_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_touchPaintable ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setEndGamePaintable_1__pO ← {𝕊 ⟨this, p_endGamePaintable⟩:
+AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable ← {𝕊 ⟨this, p_endGamePaintable⟩:
   l_endGamePaintable ← 0
   l_endGamePaintable ↩ p_endGamePaintable
   (AllBinaryGameCanvas__uset_endGamePaintable ⟨this, l_endGamePaintable⟩)
@@ -2168,7 +2168,7 @@ AllBinaryGameCanvas__m_setEndGamePaintable_1__pO ← {𝕊 ⟨this, p_endGamePai
 AllBinaryGameCanvas__m_getEndGamePaintable_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_endGamePaintable ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO ← {𝕊 ⟨this, p_intermissionPaintable⟩:
+AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable ← {𝕊 ⟨this, p_intermissionPaintable⟩:
   l_intermissionPaintable ← 0
   l_intermissionPaintable ↩ p_intermissionPaintable
   (AllBinaryGameCanvas__uset_intermissionPaintable ⟨this, l_intermissionPaintable⟩)
@@ -2180,7 +2180,7 @@ AllBinaryGameCanvas__m_getIntermissionPaintable_0 ← {𝕊 ⟨this⟩:
 AllBinaryGameCanvas__m_getEndGameInfoP_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_endGameInfo ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO ← {𝕊 ⟨this, p_highScoresPaintable⟩:
+AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable ← {𝕊 ⟨this, p_highScoresPaintable⟩:
   l_highScoresPaintable ← 0
   l_highScoresPaintable ↩ p_highScoresPaintable
   (AllBinaryGameCanvas__uset_highScoresPaintable ⟨this, l_highScoresPaintable⟩)
@@ -2195,16 +2195,16 @@ AllBinaryGameCanvas__m_getRealHighScoresPaintable_0 ← {𝕊 ⟨this⟩:
 AllBinaryGameCanvas__m_clearPlayerGameInputList_0 ← {𝕊 ⟨this⟩:
   l_playerGameInput ← 0
   l_index ← 0
-  jfirst_N132911 ← 0
+  jfirst_N133367 ← 0
   jrval ← 0
   {𝕤
     l_playerGameInput ↩ 0
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨(AllBinaryGameCanvas__uget_localPlayerGameInputList ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N132911 ↩ 1
+    jfirst_N133367 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N132911)) @
-    jfirst_N132911 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N133367)) @
+    jfirst_N133367 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -2212,14 +2212,14 @@ AllBinaryGameCanvas__m_clearPlayerGameInputList_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_removeListener_1__hO ⟨(AllBinaryGameCanvas__uget_gameKeyEventHandler ⟨this⟩), l_playerGameInput⟩)
+          (Jm_removeListener_1__hO__xPlayerGameInput ⟨(AllBinaryGameCanvas__uget_gameKeyEventHandler ⟨this⟩), l_playerGameInput⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N132911)) @
-            jfirst_N132911 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N133367)) @
+            jfirst_N133367 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -2230,17 +2230,17 @@ AllBinaryGameCanvas__m_clearPlayerGameInputList_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_addPlayerGameInput_1__pO ← {𝕊 ⟨this, p_playerGameInput⟩:
+AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput ← {𝕊 ⟨this, p_playerGameInput⟩:
   l_playerGameInput ← 0
   jrval ← 0
   {𝕤
     l_playerGameInput ↩ p_playerGameInput
-    (Jm_add_1__hO ⟨(AllBinaryGameCanvas__uget_localPlayerGameInputList ⟨this⟩), l_playerGameInput⟩)
+    (Jm_add_1__hO__xPlayerGameInput ⟨(AllBinaryGameCanvas__uget_localPlayerGameInputList ⟨this⟩), l_playerGameInput⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO ← {𝕊 ⟨this, p_menuInputProcessor⟩:
+AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor ← {𝕊 ⟨this, p_menuInputProcessor⟩:
   l_menuInputProcessor ← 0
   l_menuInputProcessor ↩ p_menuInputProcessor
   (AllBinaryGameCanvas__uset_menuInputProcessor ⟨this, l_menuInputProcessor⟩)
@@ -2252,7 +2252,7 @@ AllBinaryGameCanvas__m_getMenuInputProcessor_0 ← {𝕊 ⟨this⟩:
 AllBinaryGameCanvas__m_getMenuForm_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_menuForm ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setMenuForm_1__pO ← {𝕊 ⟨this, p_menuForm⟩:
+AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm ← {𝕊 ⟨this, p_menuForm⟩:
   l_menuForm ← 0
   l_menuForm ↩ p_menuForm
   (AllBinaryGameCanvas__uset_menuForm ⟨this, l_menuForm⟩)
@@ -2267,7 +2267,7 @@ AllBinaryGameCanvas__m_setStartLevel_1__pI ← {𝕊 ⟨this, p_startLevel⟩:
   (AllBinaryGameCanvas__uset_startLevel ⟨this, l_startLevel⟩)
   0
 }
-AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO ← {𝕊 ⟨this, p_touchButtonsPaintable⟩:
+AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable ← {𝕊 ⟨this, p_touchButtonsPaintable⟩:
   l_touchButtonsPaintable ← 0
   l_touchButtonsPaintable ↩ p_touchButtonsPaintable
   (AllBinaryGameCanvas__uset_touchButtonsPaintable ⟨this, l_touchButtonsPaintable⟩)
@@ -2276,7 +2276,7 @@ AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO ← {𝕊 ⟨this, p_touch
 AllBinaryGameCanvas__m_getTouchButtonsPaintable_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_touchButtonsPaintable ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setGameInputProcessor_1__pO ← {𝕊 ⟨this, p_gameInputProcessor⟩:
+AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor ← {𝕊 ⟨this, p_gameInputProcessor⟩:
   l_gameInputProcessor ← 0
   l_gameInputProcessor ↩ p_gameInputProcessor
   (AllBinaryGameCanvas__uset_gameInputProcessor ⟨this, l_gameInputProcessor⟩)
@@ -2285,7 +2285,7 @@ AllBinaryGameCanvas__m_setGameInputProcessor_1__pO ← {𝕊 ⟨this, p_gameInpu
 AllBinaryGameCanvas__m_getGameInputProcessor_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_gameInputProcessor ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setEndGameProcessor_1__pO ← {𝕊 ⟨this, p_endGameProcessor⟩:
+AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor ← {𝕊 ⟨this, p_endGameProcessor⟩:
   l_endGameProcessor ← 0
   l_endGameProcessor ↩ p_endGameProcessor
   (AllBinaryGameCanvas__uset_endGameProcessor ⟨this, l_endGameProcessor⟩)
@@ -2294,7 +2294,7 @@ AllBinaryGameCanvas__m_setEndGameProcessor_1__pO ← {𝕊 ⟨this, p_endGamePro
 AllBinaryGameCanvas__m_getEndGameProcessor_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_endGameProcessor ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO ← {𝕊 ⟨this, p_endGameStatePaintable⟩:
+AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable ← {𝕊 ⟨this, p_endGameStatePaintable⟩:
   l_endGameStatePaintable ← 0
   l_endGameStatePaintable ↩ p_endGameStatePaintable
   (AllBinaryGameCanvas__uset_endGameStatePaintable ⟨this, l_endGameStatePaintable⟩)
@@ -2303,7 +2303,7 @@ AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO ← {𝕊 ⟨this, p_endGa
 AllBinaryGameCanvas__m_getEndGameStatePaintable_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_endGameStatePaintable ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO ← {𝕊 ⟨this, p_nonBotPaintable⟩:
+AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable ← {𝕊 ⟨this, p_nonBotPaintable⟩:
   l_nonBotPaintable ← 0
   l_nonBotPaintable ↩ p_nonBotPaintable
   (AllBinaryGameCanvas__uset_nonBotPaintable ⟨this, l_nonBotPaintable⟩)
@@ -2312,7 +2312,7 @@ AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO ← {𝕊 ⟨this, p_nonBotPain
 AllBinaryGameCanvas__m_getNonBotPaintableP_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_nonBotPaintable ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO ← {𝕊 ⟨this, p_startIntermissionPaintable⟩:
+AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable ← {𝕊 ⟨this, p_startIntermissionPaintable⟩:
   l_startIntermissionPaintable ← 0
   l_startIntermissionPaintable ↩ p_startIntermissionPaintable
   (AllBinaryGameCanvas__uset_startIntermissionPaintable ⟨this, l_startIntermissionPaintable⟩)
@@ -2321,7 +2321,7 @@ AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO ← {𝕊 ⟨this, p_
 AllBinaryGameCanvas__m_getStartIntermissionPaintable_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_startIntermissionPaintable ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setMainStateProcessor_1__pO ← {𝕊 ⟨this, p_mainStateProcessor⟩:
+AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor ← {𝕊 ⟨this, p_mainStateProcessor⟩:
   l_mainStateProcessor ← 0
   l_mainStateProcessor ↩ p_mainStateProcessor
   (AllBinaryGameCanvas__uset_mainStateProcessor ⟨this, l_mainStateProcessor⟩)
@@ -2330,7 +2330,7 @@ AllBinaryGameCanvas__m_setMainStateProcessor_1__pO ← {𝕊 ⟨this, p_mainStat
 AllBinaryGameCanvas__m_getMainStateProcessor_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_mainStateProcessor ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO ← {𝕊 ⟨this, p_processGameProcessor⟩:
+AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor ← {𝕊 ⟨this, p_processGameProcessor⟩:
   l_processGameProcessor ← 0
   l_processGameProcessor ↩ p_processGameProcessor
   (AllBinaryGameCanvas__uset_processGameProcessor ⟨this, l_processGameProcessor⟩)
@@ -2339,7 +2339,7 @@ AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO ← {𝕊 ⟨this, p_proces
 AllBinaryGameCanvas__m_getProcessGameProcessor_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_processGameProcessor ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO ← {𝕊 ⟨this, p_openMenuPaintable⟩:
+AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable ← {𝕊 ⟨this, p_openMenuPaintable⟩:
   l_openMenuPaintable ← 0
   l_openMenuPaintable ↩ p_openMenuPaintable
   (AllBinaryGameCanvas__uset_openMenuPaintable ⟨this, l_openMenuPaintable⟩)
@@ -2348,7 +2348,7 @@ AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO ← {𝕊 ⟨this, p_openMenuP
 AllBinaryGameCanvas__m_getOpenMenuPaintable_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_openMenuPaintable ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO ← {𝕊 ⟨this, p_popupMenuInputProcessor⟩:
+AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor ← {𝕊 ⟨this, p_popupMenuInputProcessor⟩:
   l_popupMenuInputProcessor ← 0
   l_popupMenuInputProcessor ↩ p_popupMenuInputProcessor
   (AllBinaryGameCanvas__uset_popupMenuInputProcessor ⟨this, l_popupMenuInputProcessor⟩)
@@ -2366,7 +2366,7 @@ AllBinaryGameCanvas__m_getRawGameInputProcessor_0 ← {𝕊 ⟨this⟩:
 AllBinaryGameCanvas__m_getRawInputProcessor_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_rawInputProcessor ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setInputProcessor_1__pO ← {𝕊 ⟨this, p_inputProcessor⟩:
+AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor ← {𝕊 ⟨this, p_inputProcessor⟩:
   l_inputProcessor ← 0
   l_inputProcessor ↩ p_inputProcessor
   (AllBinaryGameCanvas__uset_inputProcessor ⟨this, l_inputProcessor⟩)
@@ -2375,7 +2375,7 @@ AllBinaryGameCanvas__m_setInputProcessor_1__pO ← {𝕊 ⟨this, p_inputProcess
 AllBinaryGameCanvas__m_getInputProcessor_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_inputProcessor ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setMenuPaintable_1__pO ← {𝕊 ⟨this, p_menuPaintable⟩:
+AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable ← {𝕊 ⟨this, p_menuPaintable⟩:
   l_menuPaintable ← 0
   l_menuPaintable ↩ p_menuPaintable
   (AllBinaryGameCanvas__uset_menuPaintable ⟨this, l_menuPaintable⟩)
@@ -2384,7 +2384,7 @@ AllBinaryGameCanvas__m_setMenuPaintable_1__pO ← {𝕊 ⟨this, p_menuPaintable
 AllBinaryGameCanvas__m_getMenuPaintable_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_menuPaintable ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setFormPaintable_1__pO ← {𝕊 ⟨this, p_formPaintable⟩:
+AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable ← {𝕊 ⟨this, p_formPaintable⟩:
   l_formPaintable ← 0
   l_formPaintable ↩ p_formPaintable
   (AllBinaryGameCanvas__uset_formPaintable ⟨this, l_formPaintable⟩)
@@ -2393,7 +2393,7 @@ AllBinaryGameCanvas__m_setFormPaintable_1__pO ← {𝕊 ⟨this, p_formPaintable
 AllBinaryGameCanvas__m_getFormPaintable_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameCanvas__uget_formPaintable ⟨this⟩)
 }
-AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO ← {𝕊 ⟨this, p_gameSpecificPaintable⟩:
+AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable ← {𝕊 ⟨this, p_gameSpecificPaintable⟩:
   l_gameSpecificPaintable ← 0
   l_gameSpecificPaintable ↩ p_gameSpecificPaintable
   (AllBinaryGameCanvas__uset_gameSpecificPaintable ⟨this, l_gameSpecificPaintable⟩)

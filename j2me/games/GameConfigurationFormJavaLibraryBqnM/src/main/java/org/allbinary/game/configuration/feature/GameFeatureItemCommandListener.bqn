@@ -57,7 +57,7 @@ GameFeatureItemCommandListener__new_1 ← {𝕊 ⟨p_gameOptionsForm⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameFeatureItemCommandListener__m_commandAction_2__pOO ← {𝕊 ⟨this, p_command, p_item⟩:
+GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem ← {𝕊 ⟨this, p_command, p_item⟩:
   l_command ← 0
   l_item ← 0
   l_itemLabel ← 0

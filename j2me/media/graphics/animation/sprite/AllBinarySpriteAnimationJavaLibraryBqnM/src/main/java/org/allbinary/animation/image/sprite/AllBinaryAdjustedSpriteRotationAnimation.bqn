@@ -61,7 +61,7 @@ AllBinaryAdjustedSpriteRotationAnimation__new_5 ← {𝕊 ⟨p_sprite, p_image, 
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_g, p_x, p_y⟩:
+AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_g, p_x, p_y⟩:
   l_g ← 0
   l_x ← 0
   l_y ← 0
@@ -72,7 +72,7 @@ AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p
     l_y ↩ p_y
     (Jm_setPosition_2__hII ⟨(AllBinaryAdjustedSpriteRotationAnimation__uget_sprite ⟨this⟩), (Ji ⟨(+´ ⟨l_x, (AllBinaryAdjustedSpriteRotationAnimation__uget_dx ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨l_y, (AllBinaryAdjustedSpriteRotationAnimation__uget_dy ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨this, l_g⟩)
+    (Jm_paint_1__hO__xGraphics ⟨this, l_g⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

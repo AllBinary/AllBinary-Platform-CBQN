@@ -73,7 +73,7 @@ SystemHardwareFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SystemHardwareFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_operatingSystemInterface⟩:
+SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem ← {𝕊 ⟨this, p_operatingSystemInterface⟩:
   l_operatingSystemInterface ← 0
   l_e ← 0
   jrval ← 0
@@ -83,7 +83,7 @@ SystemHardwareFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_operatingSystemI
       {𝕤
         1 ◶ ⟨0, {𝕤
           {𝕤
-            (SystemHardwareFactory__uset_hardwareInterface ⟨this, (Jm_getInstance_1__hO ⟨(HardwareFactory__s_getInstance_0 ⟨⟩), l_operatingSystemInterface⟩)⟩)
+            (SystemHardwareFactory__uset_hardwareInterface ⟨this, (Jm_getInstance_1__hO__xGenericOperatingSystem ⟨(HardwareFactory__s_getInstance_0 ⟨⟩), l_operatingSystemInterface⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

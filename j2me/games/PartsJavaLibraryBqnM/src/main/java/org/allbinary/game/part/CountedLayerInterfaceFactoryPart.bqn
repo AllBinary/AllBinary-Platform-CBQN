@@ -65,7 +65,7 @@ CountedLayerInterfaceFactoryPart__init_2 ← {𝕊 ⟨this, p_total, p_countedPi
     (CountedLayerInterfaceFactoryPart__initFields ⟨this⟩)
     (CountedLayerInterfaceFactoryPart__uset_primitiveLongUtil ⟨this, (PrimitiveLongUtil__s_createPowerOfTen_1__hI ⟨1000⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_init_2__hIO ⟨this, l_total, l_countedPickedUpLayerInterfaceFactory⟩)
+    (Jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory ⟨this, l_total, l_countedPickedUpLayerInterfaceFactory⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -81,7 +81,7 @@ CountedLayerInterfaceFactoryPart__new_2 ← {𝕊 ⟨p_total, p_countedPickedUpL
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -96,20 +96,20 @@ CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CountedLayerInterfaceFactoryPart__m_init_2__pIO ← {𝕊 ⟨this, p_total, p_countedPickedUpLayerInterfaceFactory⟩:
+CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory ← {𝕊 ⟨this, p_total, p_countedPickedUpLayerInterfaceFactory⟩:
   l_total ← 0
   l_countedPickedUpLayerInterfaceFactory ← 0
   jrval ← 0
   {𝕤
     l_total ↩ p_total
     l_countedPickedUpLayerInterfaceFactory ↩ p_countedPickedUpLayerInterfaceFactory
-    (Jm_setCountedPickedUpLayerInterfaceFactory_1__hO ⟨this, l_countedPickedUpLayerInterfaceFactory⟩)
+    (Jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory ⟨this, l_countedPickedUpLayerInterfaceFactory⟩)
     "jR" ! 0 = jexc
     (CountedLayerInterfaceFactoryPart__uset_total ⟨this, l_total⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII ← {𝕊 ⟨this, p_hashtable, p_x, p_y, p_z⟩:
+CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int ← {𝕊 ⟨this, p_hashtable, p_x, p_y, p_z⟩:
   l_hashtable ← 0
   l_x ← 0
   l_y ← 0
@@ -127,7 +127,7 @@ CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII ← {𝕊 ⟨this, p_ha
     }, {𝕤
       (Jm_setTotal_1__hI ⟨this, (Ji ⟨((CountedLayerInterfaceFactoryPart__uget_total ⟨this⟩) - 1)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_getNextInstance_4__hOIII ⟨(Jm_getCountedPickedUpLayerInterfaceFactory_0 ⟨this⟩), l_hashtable, l_x, l_y, l_z⟩)
+      (Jm_getNextInstance_4__hOIII__xABHashtable_int_int_int ⟨(Jm_getCountedPickedUpLayerInterfaceFactory_0 ⟨this⟩), l_hashtable, l_x, l_y, l_z⟩)
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -146,17 +146,17 @@ CountedLayerInterfaceFactoryPart__m_setTotal_1__pI ← {𝕊 ⟨this, p_total⟩
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CountedLayerInterfaceFactoryPart__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(CountedLayerInterfaceFactoryPart__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(CountedLayerInterfaceFactoryPart__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
@@ -164,7 +164,7 @@ CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graph
 CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0 ← {𝕊 ⟨this⟩:
   (CountedLayerInterfaceFactoryPart__uget_animationInterface ⟨this⟩)
 }
-CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO ← {𝕊 ⟨this, p_animationInterface⟩:
+CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation ← {𝕊 ⟨this, p_animationInterface⟩:
   l_animationInterface ← 0
   l_animationInterface ↩ p_animationInterface
   (CountedLayerInterfaceFactoryPart__uset_animationInterface ⟨this, l_animationInterface⟩)
@@ -185,7 +185,7 @@ CountedLayerInterfaceFactoryPart__m_getTotalString_0 ← {𝕊 ⟨this⟩:
 CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFactory_0 ← {𝕊 ⟨this⟩:
   (CountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory ⟨this⟩)
 }
-CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO ← {𝕊 ⟨this, p_countedPickedUpLayerInterfaceFactory⟩:
+CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory ← {𝕊 ⟨this, p_countedPickedUpLayerInterfaceFactory⟩:
   l_countedPickedUpLayerInterfaceFactory ← 0
   l_countedPickedUpLayerInterfaceFactory ↩ p_countedPickedUpLayerInterfaceFactory
   (CountedLayerInterfaceFactoryPart__uset_countedPickedUpLayerInterfaceFactory ⟨this, l_countedPickedUpLayerInterfaceFactory⟩)

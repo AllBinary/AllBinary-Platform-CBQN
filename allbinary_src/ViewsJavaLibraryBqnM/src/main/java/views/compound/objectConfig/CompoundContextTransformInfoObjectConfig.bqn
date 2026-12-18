@@ -128,7 +128,7 @@ CompoundContextTransformInfoObjectConfig__m_get_0 ← {𝕊 ⟨this⟩:
   l_endXMLHeader ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N73973 ← 0
+  jfirst_N75101 ← 0
   l_objectConfigTransformInfoDomNode ← 0
   l_templateKey ← 0
   l_componentInterface ← 0
@@ -141,7 +141,7 @@ CompoundContextTransformInfoObjectConfig__m_get_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_httpTransformInfoInterface ↩ (Jm_getTransformInfoInterface_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    l_templateNameOverride ↩ (Jm_getNonNull_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), (Jm_get_1__hS ⟨(Jm_getPropertiesHashMap_0 ⟨l_httpTransformInfoInterface⟩), (Jgetf_PARTIAL ⟨(TransformInfoData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+    l_templateNameOverride ↩ (Jm_getNonNull_1__hO__xString ⟨(StringUtil__s_getInstance_0 ⟨⟩), (Jm_get_1__hS ⟨(Jm_getPropertiesHashMap_0 ⟨l_httpTransformInfoInterface⟩), (Jgetf_PARTIAL ⟨(TransformInfoData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_stringBuffer ↩ (StringMaker__new_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -168,11 +168,11 @@ CompoundContextTransformInfoObjectConfig__m_get_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨l_viewVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N73973 ↩ 1
+    jfirst_N75101 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73973)) @
-    jfirst_N73973 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75101)) @
+    jfirst_N75101 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -252,8 +252,8 @@ CompoundContextTransformInfoObjectConfig__m_get_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73973)) @
-            jfirst_N73973 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75101)) @
+            jfirst_N75101 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

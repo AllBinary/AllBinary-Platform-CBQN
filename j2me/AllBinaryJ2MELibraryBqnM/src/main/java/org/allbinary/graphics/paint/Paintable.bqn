@@ -47,17 +47,17 @@ Paintable__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Paintable__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+Paintable__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_basicColor ↩ p_basicColor
   0
 }
-Paintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+Paintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
 }
-Paintable__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+Paintable__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

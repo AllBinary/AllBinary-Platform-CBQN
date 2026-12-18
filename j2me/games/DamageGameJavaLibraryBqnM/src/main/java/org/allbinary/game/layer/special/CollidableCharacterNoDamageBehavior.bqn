@@ -50,7 +50,7 @@ CollidableCharacterNoDamageBehavior__new_1 ← {𝕊 ⟨p_collidable⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableCharacterNoDamageBehavior__m_collide_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableCharacterNoDamageBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   l_collisionTypeFactory ← 0
@@ -62,18 +62,18 @@ CollidableCharacterNoDamageBehavior__m_collide_2__pOO ← {𝕊 ⟨this, p_owner
     l_collidableInterfaceCompositeInterface ↩ p_collidableInterfaceCompositeInterface
     l_collisionTypeFactory ↩ (CollisionTypeFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_collisionType ↩ (Jm_getCollisionTypeWith_1__hO ⟨(Jm_getCollidableInferface_0 ⟨l_collidableInterfaceCompositeInterface⟩), l_ownerLayer⟩)
+    l_collisionType ↩ (Jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer ⟨(Jm_getCollidableInferface_0 ⟨l_collidableInterfaceCompositeInterface⟩), l_ownerLayer⟩)
     "jR" ! 0 = jexc
     (=´ ⟨l_collisionType, (Jgetf_PICKUP ⟨l_collisionTypeFactory⟩)⟩) ◶ ⟨{𝕤
     }, {𝕤
       l_collidableDestroyableDamageableLayer ↩ l_ownerLayer
-      (Jm_doPickupLayer_1__hO ⟨(Jm_getPickupBehavior_0 ⟨l_collidableDestroyableDamageableLayer⟩), l_collidableInterfaceCompositeInterface⟩)
+      (Jm_doPickupLayer_1__hO__xPickedUpLayerInterface ⟨(Jm_getPickupBehavior_0 ⟨l_collidableDestroyableDamageableLayer⟩), l_collidableInterfaceCompositeInterface⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   jrval ← 0

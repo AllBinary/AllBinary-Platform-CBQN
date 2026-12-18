@@ -83,13 +83,13 @@ PathFindingNodeCost__new_3 ← {𝕊 ⟨p_parent, p_geographicMapCellPosition, p
 PathFindingNodeCost__m_getPathFindingNodeCostInfo_0 ← {𝕊 ⟨this⟩:
   (PathFindingNodeCost__uget_pathFindingNodeCostInfoP ⟨this⟩)
 }
-PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO ← {𝕊 ⟨this, p_pathFindingNodeCostInfo⟩:
+PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo ← {𝕊 ⟨this, p_pathFindingNodeCostInfo⟩:
   l_pathFindingNodeCostInfo ← 0
   l_pathFindingNodeCostInfo ↩ p_pathFindingNodeCostInfo
   (PathFindingNodeCost__uset_pathFindingNodeCostInfoP ⟨this, l_pathFindingNodeCostInfo⟩)
   0
 }
-PathFindingNodeCost__m_compareTo_1__pO ← {𝕊 ⟨this, p_pathFindingNodeCost⟩:
+PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost ← {𝕊 ⟨this, p_pathFindingNodeCost⟩:
   l_pathFindingNodeCost ← 0
   l_pathFindingNodeCost ↩ p_pathFindingNodeCost
   (Jm_compareTo_1__hU ⟨(PathFindingNodeCost__uget_pathFindingNodeCostInfoP ⟨this⟩), (Jgetf_pathFindingNodeCostInfoP ⟨l_pathFindingNodeCost⟩)⟩)

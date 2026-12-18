@@ -70,7 +70,7 @@ PropertyInitUtil__s_getInstance_1__pI ← {𝕊 ⟨p_value⟩:
     "jR" ! 0 = jexc
     l_logUtil ↩ (LogUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_putF_3__hSOS ⟨l_logUtil, (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f62e09e4168f1061"⟩)⟩)⟩), l_value⟩)⟩), l_logUtil, (Jgetf_CONSTRUCTOR ⟨l_commonStrings⟩)⟩)
+    (Jm_putF_3__hSOS__xString_LogUtil_String ⟨l_logUtil, (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f62e09e4168f1061"⟩)⟩)⟩), l_value⟩)⟩), l_logUtil, (Jgetf_CONSTRUCTOR ⟨l_commonStrings⟩)⟩)
     "jR" ! 0 = jexc
     (PropertyInitUtil__sget_instance ⟨⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

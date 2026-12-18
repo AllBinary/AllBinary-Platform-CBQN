@@ -54,7 +54,7 @@ IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO ← {𝕊 ⟨p_width, p_
   l_size ← 0
   l_imageArray ← 0
   l_index ← 0
-  jfirst_N71234 ← 0
+  jfirst_N71261 ← 0
   jrval ← 0
   {𝕤
     (IndexedAnimationToImageArrayUtil__clinit ⟨⟩)
@@ -66,11 +66,11 @@ IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO ← {𝕊 ⟨p_width, p_
     l_imageArray ↩ (Jr_newArray ⟨l_size⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71234 ↩ 1
+    jfirst_N71261 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71234)) @
-    jfirst_N71234 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71261)) @
+    jfirst_N71261 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -78,14 +78,14 @@ IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO ← {𝕊 ⟨p_width, p_
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jr_aset ⟨l_imageArray, l_index, (Jm_getInstanceWH_3__hIIO ⟨(AnimationFrameToImageUtil__s_getInstance_0 ⟨⟩), l_width, l_height, l_sequentialAnimationInterface⟩)⟩)
+          (Jr_aset ⟨l_imageArray, l_index, (Jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation ⟨(AnimationFrameToImageUtil__s_getInstance_0 ⟨⟩), l_width, l_height, l_sequentialAnimationInterface⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71234)) @
-            jfirst_N71234 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71261)) @
+            jfirst_N71261 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -51,7 +51,7 @@ AllBinaryScreenRelationalImageAnimationInterfaceFactory__init_2 ← {𝕊 ⟨thi
       (Jm_recycle_0 ⟨(Jm_getBitmap_0 ⟨l_androidImageInterface⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(≠´ ⟨(AllBinaryScreenRelationalImageAnimationInterfaceFactory__uget_lastImage ⟨this⟩), (NullImage__sget_NULL_IMAGE ⟨⟩)⟩) @
-    l_scale ↩ (Jm_getScaleImage_1__hO ⟨(ScreenRelationalUtil__s_getInstance_0 ⟨⟩), l_image⟩)
+    l_scale ↩ (Jm_getScaleImage_1__hO__xImage ⟨(ScreenRelationalUtil__s_getInstance_0 ⟨⟩), l_image⟩)
     "jR" ! 0 = jexc
     (AllBinaryScreenRelationalImageAnimationInterfaceFactory__uset_lastImage ⟨this, (Jm_createImage_5__hUUDDZ ⟨(ImageScaleUtil__s_getInstance_0 ⟨⟩), (GameFeatureImageCacheFactory__s_getInstance_0 ⟨⟩), (Jm_getImage_0 ⟨this⟩), l_scale, l_scale, 0⟩)⟩)
     "jR" ! 0 = jexc

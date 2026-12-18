@@ -106,7 +106,7 @@ ApplicationConfiguration__m_read_0 ← {𝕊 ⟨this⟩:
 ApplicationConfiguration__m_write_0 ← {𝕊 ⟨this⟩:
   0
 }
-ApplicationConfiguration__m_update_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
+ApplicationConfiguration__m_update_1__pO__xFeature ← {𝕊 ⟨this, p_gameFeature⟩:
   l_gameFeature ← 0
   l_features ← 0
   jrval ← 0
@@ -115,7 +115,7 @@ ApplicationConfiguration__m_update_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
     {𝕤
       l_features ↩ (Features__s_getInstance_0 ⟨⟩)
       "jR" ! 0 = jexc
-      (0 ≠ (Jm_isFeature_1__hO ⟨l_features, l_gameFeature⟩)) ◶ ⟨{𝕤
+      (0 ≠ (Jm_isFeature_1__hO__xFeature ⟨l_features, l_gameFeature⟩)) ◶ ⟨{𝕤
         {𝕤
           (Jm_setFullscreen_1__hZ ⟨this, 0⟩)
           "jR" ! 0 = jexc

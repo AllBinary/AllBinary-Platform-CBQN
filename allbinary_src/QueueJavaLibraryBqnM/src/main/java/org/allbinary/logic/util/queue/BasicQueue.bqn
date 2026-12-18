@@ -54,22 +54,22 @@ BasicQueue__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicQueue__m_offer_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+BasicQueue__m_offer_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   jrval ← 0
   {𝕤
     l_anyType ↩ p_anyType
-    (Jm_add_1__hO ⟨(BasicQueue__uget_queueVector ⟨this⟩), l_anyType⟩)
+    (Jm_add_1__hO__xAny ⟨(BasicQueue__uget_queueVector ⟨this⟩), l_anyType⟩)
     "jR" ! 0 = jexc
     1
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicQueue__m_remove_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+BasicQueue__m_remove_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   jrval ← 0
   {𝕤
     l_anyType ↩ p_anyType
-    (Jm_remove_1__hO ⟨(BasicQueue__uget_queueVector ⟨this⟩), l_anyType⟩)
+    (Jm_remove_1__hO__xAny ⟨(BasicQueue__uget_queueVector ⟨this⟩), l_anyType⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -80,7 +80,7 @@ BasicQueue__m_removeLast_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_anyType ↩ (Jm_get_1__hI ⟨(BasicQueue__uget_queueVector ⟨this⟩), (Ji ⟨((Jm_size_0 ⟨(BasicQueue__uget_queueVector ⟨this⟩)⟩) - 1)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_remove_1__hO ⟨(BasicQueue__uget_queueVector ⟨this⟩), l_anyType⟩)
+    (Jm_remove_1__hO__xAny ⟨(BasicQueue__uget_queueVector ⟨this⟩), l_anyType⟩)
     "jR" ! 0 = jexc
     l_anyType
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

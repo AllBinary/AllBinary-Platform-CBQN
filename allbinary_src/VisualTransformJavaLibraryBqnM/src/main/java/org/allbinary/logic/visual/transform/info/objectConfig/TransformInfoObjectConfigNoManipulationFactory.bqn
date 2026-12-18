@@ -69,7 +69,7 @@ TransformInfoObjectConfigNoManipulationFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO ← {𝕊 ⟨this, p_transformInfoInterface, p_objectConfigFileAbPath⟩:
+TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO__xTransformInfoInterface_AbPath ← {𝕊 ⟨this, p_transformInfoInterface, p_objectConfigFileAbPath⟩:
   l_transformInfoInterface ← 0
   l_objectConfigFileAbPath ← 0
   l_transformInfoObjectConfigData ← 0
@@ -84,7 +84,7 @@ TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO ← {𝕊 �
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_data ↩ (Jm_get_1__hO ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨l_transformInfoObjectConfigData⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(Jm_getInstance_0 ⟨l_transformInfoObjectConfigData⟩)⟩)⟩), l_objectConfigFileAbPath⟩)
+          l_data ↩ (Jm_get_1__hO__xAbPath ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨l_transformInfoObjectConfigData⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(Jm_getInstance_0 ⟨l_transformInfoObjectConfigData⟩)⟩)⟩), l_objectConfigFileAbPath⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

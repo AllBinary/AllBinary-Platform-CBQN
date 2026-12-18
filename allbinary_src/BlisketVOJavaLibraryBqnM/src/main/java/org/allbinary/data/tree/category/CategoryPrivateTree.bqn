@@ -64,7 +64,7 @@ CategoryPrivateTree__new_1 ← {𝕊 ⟨p_categoryFactoryInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryPrivateTree__m_save_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
+CategoryPrivateTree__m_save_1__pO__xCategoryInterface ← {𝕊 ⟨this, p_categoryInterface⟩:
   l_categoryInterface ← 0
   l_document ← 0
   l_cryptFileWriter ← 0
@@ -88,7 +88,7 @@ CategoryPrivateTree__m_save_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryPrivateTree__m_delete_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
+CategoryPrivateTree__m_delete_1__pO__xCategoryInterface ← {𝕊 ⟨this, p_categoryInterface⟩:
   l_categoryInterface ← 0
   l_categoryFile ← 0
   jrval ← 0

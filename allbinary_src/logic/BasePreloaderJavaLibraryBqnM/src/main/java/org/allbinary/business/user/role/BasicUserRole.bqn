@@ -101,7 +101,7 @@ BasicUserRole__m_getSessionTimeout_0 ← {𝕊 ⟨this⟩:
 BasicUserRole__m_getSessionInactivityTimeout_0 ← {𝕊 ⟨this⟩:
   (BasicUserRole__uget_sessionInactivityTimeout ⟨this⟩)
 }
-BasicUserRole__m_equals_1__pO ← {𝕊 ⟨this, p_basicUserRole⟩:
+BasicUserRole__m_equals_1__pO__xBasicUserRole ← {𝕊 ⟨this, p_basicUserRole⟩:
   l_basicUserRole ← 0
   l_basicUserRole ↩ p_basicUserRole
   (=´ ⟨(Jm_getRoleId_0 ⟨this⟩), (Jm_getRoleId_0 ⟨l_basicUserRole⟩)⟩) ◶ ⟨{𝕤

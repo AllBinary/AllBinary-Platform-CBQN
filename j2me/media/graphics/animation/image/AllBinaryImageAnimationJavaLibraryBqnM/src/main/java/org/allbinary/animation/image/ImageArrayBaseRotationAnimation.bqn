@@ -51,7 +51,7 @@ ImageArrayBaseRotationAnimation__init_3 ← {𝕊 ⟨this, p_originalImageArray,
     "jR" ! 0 = jexc
     (ImageArrayBaseRotationAnimation__initFields ⟨this⟩)
     (ImageArrayBaseRotationAnimation__uset_originalImageArray ⟨this, l_originalImageArray⟩)
-    (Jm_setImageArray_1__hU ⟨this, (Jm_getImageArray_1__hA ⟨(ImageArrayBaseRotationAnimation__uget_imageModifierUtil ⟨this⟩), l_originalImageArray⟩)⟩)
+    (Jm_setImageArray_1__hU ⟨this, (Jm_getImageArray_1__hA__xImageA ⟨(ImageArrayBaseRotationAnimation__uget_imageModifierUtil ⟨this⟩), l_originalImageArray⟩)⟩)
     "jR" ! 0 = jexc
     (ImageArrayBaseRotationAnimation__uset_currentImage ⟨this, (Jr_aget ⟨(ImageArrayBaseRotationAnimation__uget_imageArray ⟨this⟩), (Jm_getIndex_0 ⟨(ImageArrayBaseRotationAnimation__uget_circularIndexUtil ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -138,7 +138,7 @@ ImageArrayBaseRotationAnimation__m_setFrame_1__pI ← {𝕊 ⟨this, p_index2⟩
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageArrayBaseRotationAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequence⟩:
+ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA ← {𝕊 ⟨this, p_sequence⟩:
   l_sequence ← 0
   l_sequence ↩ p_sequence
   0
@@ -146,7 +146,7 @@ ImageArrayBaseRotationAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequen
 ImageArrayBaseRotationAnimation__m_getSequence_0 ← {𝕊 ⟨this⟩:
   (PrimitiveIntUtil__s_getArrayInstance_0 ⟨⟩)
 }
-ImageArrayBaseRotationAnimation__m_setImageArray_1__pA ← {𝕊 ⟨this, p_imageArray⟩:
+ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA ← {𝕊 ⟨this, p_imageArray⟩:
   l_imageArray ← 0
   jrval ← 0
   {𝕤
@@ -158,7 +158,7 @@ ImageArrayBaseRotationAnimation__m_setImageArray_1__pA ← {𝕊 ⟨this, p_imag
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageArrayBaseRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -176,20 +176,20 @@ ImageArrayBaseRotationAnimation__m_close_0 ← {𝕊 ⟨this⟩:
   l_disposalUtil ← 0
   l_size2 ← 0
   l_index ← 0
-  jfirst_N75155 ← 0
+  jfirst_N75182 ← 0
   l_size ← 0
-  jfirst_N75324 ← 0
+  jfirst_N75351 ← 0
   jrval ← 0
   {𝕤
     l_disposalUtil ↩ (DisposalUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_size2 ↩ (Jr_alen ⟨(ImageArrayBaseRotationAnimation__uget_imageArray ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N75155 ↩ 1
+    jfirst_N75182 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75155)) @
-    jfirst_N75155 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75182)) @
+    jfirst_N75182 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size2))) ◶ ⟨0, {𝕤
@@ -199,8 +199,8 @@ ImageArrayBaseRotationAnimation__m_close_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75155)) @
-            jfirst_N75155 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75182)) @
+            jfirst_N75182 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -208,11 +208,11 @@ ImageArrayBaseRotationAnimation__m_close_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨(ImageArrayBaseRotationAnimation__uget_originalImageArray ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N75324 ↩ 1
+    jfirst_N75351 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75324)) @
-    jfirst_N75324 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75351)) @
+    jfirst_N75351 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -222,8 +222,8 @@ ImageArrayBaseRotationAnimation__m_close_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75324)) @
-            jfirst_N75324 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75351)) @
+            jfirst_N75351 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -238,20 +238,20 @@ ImageArrayBaseRotationAnimation__m_finalize_0 ← {𝕊 ⟨this⟩:
   l_disposalUtil ← 0
   l_size2 ← 0
   l_index ← 0
-  jfirst_N75613 ← 0
+  jfirst_N75640 ← 0
   l_size ← 0
-  jfirst_N75782 ← 0
+  jfirst_N75809 ← 0
   jrval ← 0
   {𝕤
     l_disposalUtil ↩ (DisposalUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_size2 ↩ (Jr_alen ⟨(ImageArrayBaseRotationAnimation__uget_imageArray ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N75613 ↩ 1
+    jfirst_N75640 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75613)) @
-    jfirst_N75613 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75640)) @
+    jfirst_N75640 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size2))) ◶ ⟨0, {𝕤
@@ -261,8 +261,8 @@ ImageArrayBaseRotationAnimation__m_finalize_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75613)) @
-            jfirst_N75613 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75640)) @
+            jfirst_N75640 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -270,11 +270,11 @@ ImageArrayBaseRotationAnimation__m_finalize_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨(ImageArrayBaseRotationAnimation__uget_originalImageArray ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N75782 ↩ 1
+    jfirst_N75809 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75782)) @
-    jfirst_N75782 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75809)) @
+    jfirst_N75809 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -284,8 +284,8 @@ ImageArrayBaseRotationAnimation__m_finalize_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75782)) @
-            jfirst_N75782 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75809)) @
+            jfirst_N75809 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

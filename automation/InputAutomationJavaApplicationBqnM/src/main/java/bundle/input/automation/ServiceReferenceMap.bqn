@@ -58,34 +58,34 @@ ServiceReferenceMap__m_size_0 ← {𝕊 ⟨this⟩:
 ServiceReferenceMap__m_isEmpty_0 ← {𝕊 ⟨this⟩:
   0
 }
-ServiceReferenceMap__m_containsKey_1__pO ← {𝕊 ⟨this, p_key⟩:
+ServiceReferenceMap__m_containsKey_1__pO__xAny ← {𝕊 ⟨this, p_key⟩:
   l_key ← 0
   l_key ↩ p_key
   0
 }
-ServiceReferenceMap__m_containsValue_1__pO ← {𝕊 ⟨this, p_value⟩:
+ServiceReferenceMap__m_containsValue_1__pO__xAny ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
   0
 }
-ServiceReferenceMap__m_get_1__pO ← {𝕊 ⟨this, p_key⟩:
+ServiceReferenceMap__m_get_1__pO__xAny ← {𝕊 ⟨this, p_key⟩:
   l_key ← 0
   l_key ↩ p_key
-  (Jm_getProperty_1__hO ⟨(ServiceReferenceMap__uget_serviceReference ⟨this⟩), l_key⟩)
+  (Jm_getProperty_1__hO__xString ⟨(ServiceReferenceMap__uget_serviceReference ⟨this⟩), l_key⟩)
 }
-ServiceReferenceMap__m_put_2__pOO ← {𝕊 ⟨this, p_key, p_value⟩:
+ServiceReferenceMap__m_put_2__pOO__xAny_Any ← {𝕊 ⟨this, p_key, p_value⟩:
   l_key ← 0
   l_value ← 0
   l_key ↩ p_key
   l_value ↩ p_value
   0
 }
-ServiceReferenceMap__m_remove_1__pO ← {𝕊 ⟨this, p_key⟩:
+ServiceReferenceMap__m_remove_1__pO__xAny ← {𝕊 ⟨this, p_key⟩:
   l_key ← 0
   l_key ↩ p_key
   0
 }
-ServiceReferenceMap__m_putAll_1__pO ← {𝕊 ⟨this, p_m⟩:
+ServiceReferenceMap__m_putAll_1__pO__xMap ← {𝕊 ⟨this, p_m⟩:
   l_m ← 0
   l_m ↩ p_m
   0

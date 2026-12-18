@@ -56,7 +56,7 @@ KeyboardActionScriptInputJPanel__init_1 ← {𝕊 ⟨this, p_keyActionScriptInpu
     "jR" ! 0 = jexc
     (Jm_addElement_1__hS ⟨l_defaultComboBoxModel, (InputRobot__sget_NAME ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setModel_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), l_defaultComboBoxModel⟩)
+    (Jm_setModel_1__hO__xDefaultComboBoxModel ⟨(KeyboardActionScriptInputJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), l_defaultComboBoxModel⟩)
     "jR" ! 0 = jexc
     (Jm_setModel_1__hU ⟨(KeyboardActionScriptInputJPanel__uget_keyNameJComboBox ⟨this⟩), (KeyNameDefaultComboBoxModelFactory__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
@@ -183,7 +183,7 @@ KeyboardActionScriptInputJPanel__m_update_0 ← {𝕊 ⟨this⟩:
 KeyboardActionScriptInputJPanel__m_getKeyActionJDialog_0 ← {𝕊 ⟨this⟩:
   (KeyboardActionScriptInputJPanel__uget_keyActionJDialog ⟨this⟩)
 }
-KeyboardActionScriptInputJPanel__m_setKeyActionJDialog_1__pO ← {𝕊 ⟨this, p_keyActionJDialog⟩:
+KeyboardActionScriptInputJPanel__m_setKeyActionJDialog_1__pO__xJDialog ← {𝕊 ⟨this, p_keyActionJDialog⟩:
   l_keyActionJDialog ← 0
   l_keyActionJDialog ↩ p_keyActionJDialog
   (KeyboardActionScriptInputJPanel__uset_keyActionJDialog ⟨this, l_keyActionJDialog⟩)
@@ -238,7 +238,7 @@ KeyboardActionScriptInputJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (KeyboardActionScriptInputJPanel__uset_jLabel1 ⟨this, (JLabel__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMinimumSize_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_keyActionJDialog ⟨this⟩), (Dimension__new_2 ⟨255, 280⟩)⟩)
+    (Jm_setMinimumSize_1__hO__xDimension ⟨(KeyboardActionScriptInputJPanel__uget_keyActionJDialog ⟨this⟩), (Dimension__new_2 ⟨255, 280⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setHorizontalAlignment_1__hU ⟨(KeyboardActionScriptInputJPanel__uget_titleJLabel ⟨this⟩), (SwingConstants__sget_CENTER ⟨⟩)⟩)
     "jR" ! 0 = jexc
@@ -246,7 +246,7 @@ KeyboardActionScriptInputJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(KeyboardActionScriptInputJPanel__uget_addKeyJLabel ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_d100407d8ac0fb29"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_keyNameJComboBox ⟨this⟩), (KeyboardActionScriptInputJPanel_1__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(KeyboardActionScriptInputJPanel__uget_keyNameJComboBox ⟨this⟩), (KeyboardActionScriptInputJPanel_1__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(KeyboardActionScriptInputJPanel__uget_timeJTextField ⟨this⟩), (Jgetf_ZERO ⟨(CommonPhoneStrings__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -266,17 +266,17 @@ KeyboardActionScriptInputJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setBorder_1__hU ⟨(KeyboardActionScriptInputJPanel__uget_pressJRadioButton ⟨this⟩), (BorderFactory__s_createEmptyBorder_4__hIIII ⟨0, 0, 0, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMargin_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_pressJRadioButton ⟨this⟩), (Insets__new_4 ⟨0, 0, 0, 0⟩)⟩)
+    (Jm_setMargin_1__hO__xInsets ⟨(KeyboardActionScriptInputJPanel__uget_pressJRadioButton ⟨this⟩), (Insets__new_4 ⟨0, 0, 0, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_pressJRadioButton ⟨this⟩), (KeyboardActionScriptInputJPanel_2__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(KeyboardActionScriptInputJPanel__uget_pressJRadioButton ⟨this⟩), (KeyboardActionScriptInputJPanel_2__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(KeyboardActionScriptInputJPanel__uget_releaseJRadioButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_6e7c9bdda1755f0b"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setBorder_1__hU ⟨(KeyboardActionScriptInputJPanel__uget_releaseJRadioButton ⟨this⟩), (BorderFactory__s_createEmptyBorder_4__hIIII ⟨0, 0, 0, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMargin_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_releaseJRadioButton ⟨this⟩), (Insets__new_4 ⟨0, 0, 0, 0⟩)⟩)
+    (Jm_setMargin_1__hO__xInsets ⟨(KeyboardActionScriptInputJPanel__uget_releaseJRadioButton ⟨this⟩), (Insets__new_4 ⟨0, 0, 0, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_releaseJRadioButton ⟨this⟩), (KeyboardActionScriptInputJPanel_3__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(KeyboardActionScriptInputJPanel__uget_releaseJRadioButton ⟨this⟩), (KeyboardActionScriptInputJPanel_3__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setSelected_1__hZ ⟨(KeyboardActionScriptInputJPanel__uget_normalJRadioButton ⟨this⟩), 1⟩)
     "jR" ! 0 = jexc
@@ -284,9 +284,9 @@ KeyboardActionScriptInputJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setBorder_1__hU ⟨(KeyboardActionScriptInputJPanel__uget_normalJRadioButton ⟨this⟩), (BorderFactory__s_createEmptyBorder_4__hIIII ⟨0, 0, 0, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMargin_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_normalJRadioButton ⟨this⟩), (Insets__new_4 ⟨0, 0, 0, 0⟩)⟩)
+    (Jm_setMargin_1__hO__xInsets ⟨(KeyboardActionScriptInputJPanel__uget_normalJRadioButton ⟨this⟩), (Insets__new_4 ⟨0, 0, 0, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_normalJRadioButton ⟨this⟩), (KeyboardActionScriptInputJPanel_4__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(KeyboardActionScriptInputJPanel__uget_normalJRadioButton ⟨this⟩), (KeyboardActionScriptInputJPanel_4__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setSelected_1__hZ ⟨(KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton ⟨this⟩), 1⟩)
     "jR" ! 0 = jexc
@@ -294,56 +294,56 @@ KeyboardActionScriptInputJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setBorder_1__hU ⟨(KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton ⟨this⟩), (BorderFactory__s_createEmptyBorder_4__hIIII ⟨0, 0, 0, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMargin_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton ⟨this⟩), (Insets__new_4 ⟨0, 0, 0, 0⟩)⟩)
+    (Jm_setMargin_1__hO__xInsets ⟨(KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton ⟨this⟩), (Insets__new_4 ⟨0, 0, 0, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton ⟨this⟩), (KeyboardActionScriptInputJPanel_5__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton ⟨this⟩), (KeyboardActionScriptInputJPanel_5__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_51fbbf05bc0b4cc6"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setBorder_1__hU ⟨(KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton ⟨this⟩), (BorderFactory__s_createEmptyBorder_4__hIIII ⟨0, 0, 0, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMargin_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton ⟨this⟩), (Insets__new_4 ⟨0, 0, 0, 0⟩)⟩)
+    (Jm_setMargin_1__hO__xInsets ⟨(KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton ⟨this⟩), (Insets__new_4 ⟨0, 0, 0, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton ⟨this⟩), (KeyboardActionScriptInputJPanel_6__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton ⟨this⟩), (KeyboardActionScriptInputJPanel_6__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(KeyboardActionScriptInputJPanel__uget_okJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_96a8ad6328eb7070"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setHorizontalTextPosition_1__hU ⟨(KeyboardActionScriptInputJPanel__uget_okJButton ⟨this⟩), (SwingConstants__sget_CENTER ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_okJButton ⟨this⟩), (KeyboardActionScriptInputJPanel_7__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(KeyboardActionScriptInputJPanel__uget_okJButton ⟨this⟩), (KeyboardActionScriptInputJPanel_7__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_jPanel1 ⟨this⟩), (KeyboardActionScriptInputJPanel__uget_okJButton ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox ⟨this⟩), (KeyboardActionScriptInputJPanel_8__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox ⟨this⟩), (KeyboardActionScriptInputJPanel_8__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_keyActionJDialogLayout ↩ (GroupLayout__new_1 ⟨(Jm_getContentPane_0 ⟨(KeyboardActionScriptInputJPanel__uget_keyActionJDialog ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(Jm_getContentPane_0 ⟨(KeyboardActionScriptInputJPanel__uget_keyActionJDialog ⟨this⟩)⟩), l_keyActionJDialogLayout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(Jm_getContentPane_0 ⟨(KeyboardActionScriptInputJPanel__uget_keyActionJDialog ⟨this⟩)⟩), l_keyActionJDialogLayout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_keyActionJDialogLayout, (Jm_addComponent_4__hOUII ⟨(Jm_addComponent_5__hOUUII ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addGroup_2__hUU ⟨(Jm_addGroup_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩), (Jm_addComponent_4__hOUUI ⟨(Jm_addComponent_4__hOUUI ⟨(Jm_createParallelGroup_2__hUZ ⟨l_keyActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), 0⟩), (KeyboardActionScriptInputJPanel__uget_addKeyJLabel ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (KeyboardActionScriptInputJPanel__uget_inputTypeJLabel ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addComponent_5__hOUUII ⟨(Jm_addComponent_4__hOIII ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), 0, 148, (Short__sget_MAX_VALUE ⟨⟩)⟩), (KeyboardActionScriptInputJPanel__uget_textJTextField ⟨this⟩), (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 148, (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOIII ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩), (KeyboardActionScriptInputJPanel__uget_keyNameJComboBox ⟨this⟩), 0, 101, (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 41, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_testJLabel ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 60, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jm_addPreferredGap_3__hUIU ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩), (KeyboardActionScriptInputJPanel__uget_normalJRadioButton ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_pressJRadioButton ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_releaseJRadioButton ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 48, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addComponent_4__hOUII ⟨(Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩), (KeyboardActionScriptInputJPanel__uget_holdTimeJLabel ⟨this⟩)⟩), 22, 22, 22⟩), (KeyboardActionScriptInputJPanel__uget_timeJTextField ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 113, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_3__hUII ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩), (KeyboardActionScriptInputJPanel__uget_delayBetweenJLabel ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 15, (Short__sget_MAX_VALUE ⟨⟩)⟩), (KeyboardActionScriptInputJPanel__uget_delayJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 68, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩), (KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton ⟨this⟩)⟩)⟩)⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_titleJLabel ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 229, (Short__sget_MAX_VALUE ⟨⟩)⟩), (KeyboardActionScriptInputJPanel__uget_jPanel1 ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 229, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_keyActionJDialogLayout, (Jm_addComponent_4__hOUII ⟨(Jm_addComponent_5__hOUUII ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addGroup_2__hUU ⟨(Jm_addGroup_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩), (Jm_addComponent_4__hOUUI ⟨(Jm_addComponent_4__hOUUI ⟨(Jm_createParallelGroup_2__hUZ ⟨l_keyActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), 0⟩), (KeyboardActionScriptInputJPanel__uget_addKeyJLabel ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (KeyboardActionScriptInputJPanel__uget_inputTypeJLabel ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addComponent_5__hOUUII ⟨(Jm_addComponent_4__hOIII__xJComboBox_int_int_short ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), 0, 148, (Short__sget_MAX_VALUE ⟨⟩)⟩), (KeyboardActionScriptInputJPanel__uget_textJTextField ⟨this⟩), (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 148, (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOIII__xJComboBox_int_int_short ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩), (KeyboardActionScriptInputJPanel__uget_keyNameJComboBox ⟨this⟩), 0, 101, (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 41, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_testJLabel ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 60, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jm_addPreferredGap_3__hUIU ⟨(Jm_addComponent_1__hO__xJRadioButton ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJRadioButton ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJRadioButton ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩), (KeyboardActionScriptInputJPanel__uget_normalJRadioButton ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_pressJRadioButton ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_releaseJRadioButton ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 48, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addComponent_4__hOUII ⟨(Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩), (KeyboardActionScriptInputJPanel__uget_holdTimeJLabel ⟨this⟩)⟩), 22, 22, 22⟩), (KeyboardActionScriptInputJPanel__uget_timeJTextField ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 113, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_3__hUII ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩), (KeyboardActionScriptInputJPanel__uget_delayBetweenJLabel ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 15, (Short__sget_MAX_VALUE ⟨⟩)⟩), (KeyboardActionScriptInputJPanel__uget_delayJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 68, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJRadioButton ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJRadioButton ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩), (KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton ⟨this⟩)⟩)⟩)⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_titleJLabel ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 229, (Short__sget_MAX_VALUE ⟨⟩)⟩), (KeyboardActionScriptInputJPanel__uget_jPanel1 ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 229, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_keyActionJDialogLayout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩), (KeyboardActionScriptInputJPanel__uget_titleJLabel ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_inputTypeJLabel ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_addKeyJLabel ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (KeyboardActionScriptInputJPanel__uget_keyNameJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_testJLabel ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_textJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_pressJRadioButton ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_normalJRadioButton ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_releaseJRadioButton ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_holdTimeJLabel ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_timeJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_delayBetweenJLabel ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_delayJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_jPanel1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_keyActionJDialogLayout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_keyActionJDialogLayout⟩), (KeyboardActionScriptInputJPanel__uget_titleJLabel ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_inputTypeJLabel ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_addKeyJLabel ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (KeyboardActionScriptInputJPanel__uget_keyNameJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_testJLabel ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_textJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJRadioButton ⟨(Jm_addComponent_1__hO__xJRadioButton ⟨(Jm_addComponent_1__hO__xJRadioButton ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_pressJRadioButton ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_normalJRadioButton ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_releaseJRadioButton ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_holdTimeJLabel ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_timeJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_delayBetweenJLabel ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_delayJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJRadioButton ⟨(Jm_addComponent_1__hO__xJRadioButton ⟨(Jm_createParallelGroup_1__hU ⟨l_keyActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_jPanel1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (KeyboardActionScriptInputJPanel__u_setMinimumSize_1__hO ⟨this, (Dimension__new_2 ⟨100, 0⟩)⟩)
+    (KeyboardActionScriptInputJPanel__u_setMinimumSize_1__hO__xDimension ⟨this, (Dimension__new_2 ⟨100, 0⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(KeyboardActionScriptInputJPanel__uget_keyActionJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f525d889371896f4"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(KeyboardActionScriptInputJPanel__uget_keyActionJButton ⟨this⟩), (KeyboardActionScriptInputJPanel_9__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(KeyboardActionScriptInputJPanel__uget_keyActionJButton ⟨this⟩), (KeyboardActionScriptInputJPanel_9__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(KeyboardActionScriptInputJPanel__uget_jLabel1 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_62b071f2ef28020d"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_layout ↩ (GroupLayout__new_1 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨this, l_layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨this, l_layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_3__hUII ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (KeyboardActionScriptInputJPanel__uget_jLabel1 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 49, (Short__sget_MAX_VALUE ⟨⟩)⟩), (KeyboardActionScriptInputJPanel__uget_keyActionJButton ⟨this⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addPreferredGap_3__hUII ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (KeyboardActionScriptInputJPanel__uget_jLabel1 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 49, (Short__sget_MAX_VALUE ⟨⟩)⟩), (KeyboardActionScriptInputJPanel__uget_keyActionJButton ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_jLabel1 ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_keyActionJButton ⟨this⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (KeyboardActionScriptInputJPanel__uget_jLabel1 ⟨this⟩)⟩), (KeyboardActionScriptInputJPanel__uget_keyActionJButton ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel__m_prependText_1__pO ← {𝕊 ⟨this, p_integer⟩:
+KeyboardActionScriptInputJPanel__m_prependText_1__pO__xInteger ← {𝕊 ⟨this, p_integer⟩:
   l_integer ← 0
   l_newKey ← 0
   jrval ← 0
@@ -358,7 +358,7 @@ KeyboardActionScriptInputJPanel__m_prependText_1__pO ← {𝕊 ⟨this, p_intege
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -370,7 +370,7 @@ KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerformed_1__pO ← 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -384,7 +384,7 @@ KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerformed_1__pO ←
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel__m_simultaneousJRadioButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel__m_simultaneousJRadioButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -398,7 +398,7 @@ KeyboardActionScriptInputJPanel__m_simultaneousJRadioButtonActionPerformed_1__pO
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_integer ← 0
   jrval ← 0
@@ -406,14 +406,14 @@ KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__pO ← {�
     l_evt ↩ p_evt
     l_integer ↩ (Jm_getSelectedKey_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_prependText_1__hO ⟨this, l_integer⟩)
+    (Jm_prependText_1__hO__xInteger ⟨this, l_integer⟩)
     "jR" ! 0 = jexc
     (Jm_setSelectedIndex_1__hU ⟨(KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox ⟨this⟩), (Jm_getSelectedIndex_0 ⟨(KeyboardActionScriptInputJPanel__uget_keyNameJComboBox ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_e ← 0
   jrval ← 0
@@ -443,7 +443,7 @@ KeyboardActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO ← {𝕊 ⟨t
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel__m_keyActionJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel__m_keyActionJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -453,7 +453,7 @@ KeyboardActionScriptInputJPanel__m_keyActionJButtonActionPerformed_1__pO ← {�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -469,7 +469,7 @@ KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerformed_1__pO ← {
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -487,7 +487,7 @@ KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerformed_1__pO ← 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel__m_pressJRadioButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel__m_pressJRadioButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -527,12 +527,12 @@ KeyboardActionScriptInputJPanel_1__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel_1__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel_1__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (KeyboardActionScriptInputJPanel_1__u_keyNameJComboBoxActionPerformed_1__hU ⟨this, l_evt⟩)
+    (KeyboardActionScriptInputJPanel_1__u_keyNameJComboBoxActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -559,12 +559,12 @@ KeyboardActionScriptInputJPanel_2__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel_2__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel_2__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (KeyboardActionScriptInputJPanel_2__u_pressJRadioButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (KeyboardActionScriptInputJPanel_2__u_pressJRadioButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -591,12 +591,12 @@ KeyboardActionScriptInputJPanel_3__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel_3__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel_3__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (KeyboardActionScriptInputJPanel_3__u_releaseJRadioButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (KeyboardActionScriptInputJPanel_3__u_releaseJRadioButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -623,12 +623,12 @@ KeyboardActionScriptInputJPanel_4__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel_4__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel_4__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (KeyboardActionScriptInputJPanel_4__u_normalJRadioButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (KeyboardActionScriptInputJPanel_4__u_normalJRadioButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -655,12 +655,12 @@ KeyboardActionScriptInputJPanel_5__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel_5__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel_5__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (KeyboardActionScriptInputJPanel_5__u_simultaneousJRadioButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (KeyboardActionScriptInputJPanel_5__u_simultaneousJRadioButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -687,12 +687,12 @@ KeyboardActionScriptInputJPanel_6__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel_6__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel_6__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (KeyboardActionScriptInputJPanel_6__u_sequenceJRadioButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (KeyboardActionScriptInputJPanel_6__u_sequenceJRadioButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -719,12 +719,12 @@ KeyboardActionScriptInputJPanel_7__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel_7__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel_7__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (KeyboardActionScriptInputJPanel_7__u_okJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (KeyboardActionScriptInputJPanel_7__u_okJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -751,12 +751,12 @@ KeyboardActionScriptInputJPanel_8__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel_8__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel_8__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (KeyboardActionScriptInputJPanel_8__u_keyIntegerJComboBoxActionPerformed_1__hU ⟨this, l_evt⟩)
+    (KeyboardActionScriptInputJPanel_8__u_keyIntegerJComboBoxActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -783,12 +783,12 @@ KeyboardActionScriptInputJPanel_9__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-KeyboardActionScriptInputJPanel_9__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+KeyboardActionScriptInputJPanel_9__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (KeyboardActionScriptInputJPanel_9__u_keyActionJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (KeyboardActionScriptInputJPanel_9__u_keyActionJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

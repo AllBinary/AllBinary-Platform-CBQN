@@ -79,7 +79,7 @@ ScreenCaptureImagesWorker__m_setRunning_1__pZ ← {𝕊 ⟨this, p_running⟩:
   (ScreenCaptureImagesWorker__uset_running ⟨this, l_running⟩)
   0
 }
-ScreenCaptureImagesWorker__m_setThread_1__pO ← {𝕊 ⟨this, p_thread⟩:
+ScreenCaptureImagesWorker__m_setThread_1__pO__xThread ← {𝕊 ⟨this, p_thread⟩:
   l_thread ← 0
   l_thread ↩ p_thread
   0
@@ -120,7 +120,7 @@ ScreenCaptureImagesWorker__m_run_0 ← {𝕊 ⟨this⟩:
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 (ScreenCaptureImagesWorker__sset_index ⟨(Jladd ⟨(ScreenCaptureImagesWorker__sget_index ⟨⟩), 1⟩)⟩)
-                (Jm_add_1__hO ⟨(CapturedBufferedImagesCacheSingleton__s_getInstance_0 ⟨⟩), (BufferedImageFrameCacheable__new_2 ⟨l_bufferedImage, l_frame⟩)⟩)
+                (Jm_add_1__hO__xBufferedImageFrameCacheable ⟨(CapturedBufferedImagesCacheSingleton__s_getInstance_0 ⟨⟩), (BufferedImageFrameCacheable__new_2 ⟨l_bufferedImage, l_frame⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -128,7 +128,7 @@ ScreenCaptureImagesWorker__m_run_0 ← {𝕊 ⟨this⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (ScreenCaptureImagesWorker__u_fireEvent_1__hO ⟨this, l_capturedImageEvent⟩)
+                (ScreenCaptureImagesWorker__u_fireEvent_1__hO__xCapturedImageWorkerResultsEvent ⟨this, l_capturedImageEvent⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @

@@ -62,7 +62,7 @@ BasicErrorNodeUtil__s_get_2__pOS ← {𝕊 ⟨p_document, p_errorText⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (Jgetf_TEXT ⟨(ErrorData__s_getInstance_0 ⟨⟩)⟩), l_errorText⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (Jgetf_TEXT ⟨(ErrorData__s_getInstance_0 ⟨⟩)⟩), l_errorText⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

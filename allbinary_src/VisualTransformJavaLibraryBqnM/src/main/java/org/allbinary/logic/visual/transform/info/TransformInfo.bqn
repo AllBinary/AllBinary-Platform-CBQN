@@ -126,7 +126,7 @@ TransformInfo__new_5 ← {𝕊 ⟨p_name, p_objectFileName, p_objectConfigFileNa
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfo__m_override_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+TransformInfo__m_override_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_transformInfoData ← 0
   l_stringValidationUtil ← 0
@@ -198,7 +198,7 @@ TransformInfo__m_override_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
         (Jm_putF_3__hSOS ⟨(TransformInfo__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_6e49b961d2cba66f"⟩)⟩), (Jm_getName_0 ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_19dd715dd277af4a"⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-      l_fileDataString ↩ (Jm_get_1__hO ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoObjectData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoObjectData__s_getInstance_0 ⟨⟩)⟩)⟩), (AbPath__new_2 ⟨(Jm_toString_0 ⟨l_fileAbPath⟩), l_aObject⟩)⟩)
+      l_fileDataString ↩ (Jm_get_1__hO__xAbPath ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoObjectData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoObjectData__s_getInstance_0 ⟨⟩)⟩)⟩), (AbPath__new_2 ⟨(Jm_toString_0 ⟨l_fileAbPath⟩), l_aObject⟩)⟩)
       "jR" ! 0 = jexc
       {𝕤
         (TransformInfo__uset_anyType ⟨this, l_fileDataString⟩)
@@ -209,9 +209,9 @@ TransformInfo__m_override_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
         (Jm_putF_3__hSOS ⟨(TransformInfo__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_96ba694f038c572f"⟩)⟩), (Jm_getName_0 ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_19dd715dd277af4a"⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-      (Jm_setObjectConfig_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_OBJECTCONFIG ⟨l_transformInfoData⟩)⟩)⟩)
+      (Jm_setObjectConfig_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_OBJECTCONFIG ⟨l_transformInfoData⟩)⟩)⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_isEmpty_1__hO ⟨l_stringValidationUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_OBJECTCONFIG ⟨l_transformInfoData⟩)⟩)⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_isEmpty_1__hO__xString ⟨l_stringValidationUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_OBJECTCONFIG ⟨l_transformInfoData⟩)⟩)⟩)⟩)) @
     l_objectConfigFileName ↩ (Jm_get_1__hS ⟨l_hashMap, (Jgetf_OBJECTCONFIGFILENAME ⟨l_transformInfoData⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
@@ -226,7 +226,7 @@ TransformInfo__m_override_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
     "jR" ! 0 = jexc
     {𝕤
       {𝕤
-        (Jm_setObjectConfigInterface_1__hO ⟨this, (TransformInfoObjectConfig__new_1 ⟨this⟩)⟩)
+        (Jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfig ⟨this, (TransformInfoObjectConfig__new_1 ⟨this⟩)⟩)
         "jR" ! 0 = jexc
       }⍟((Jm_getObjectConfigInterface_0 ⟨this⟩) = 0) @
       (Jm_setOutputTypeName_1__hS ⟨(Jm_getObjectConfigInterface_0 ⟨this⟩), l_type⟩)
@@ -244,7 +244,7 @@ TransformInfo__m_override_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
         (Jm_putF_3__hSOS ⟨(TransformInfo__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_d156b2168ba9e126"⟩)⟩), (Jm_getName_0 ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_19dd715dd277af4a"⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-      l_fileDataString ↩ (Jm_get_1__hO ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoTemplateData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoTemplateData__s_getInstance_0 ⟨⟩)⟩)⟩), (AbPath__new_2 ⟨(Jm_toString_0 ⟨l_fileAbPath⟩), l_aTemplate⟩)⟩)
+      l_fileDataString ↩ (Jm_get_1__hO__xAbPath ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoTemplateData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoTemplateData__s_getInstance_0 ⟨⟩)⟩)⟩), (AbPath__new_2 ⟨(Jm_toString_0 ⟨l_fileAbPath⟩), l_aTemplate⟩)⟩)
       "jR" ! 0 = jexc
       {𝕤
         (TransformInfo__uset_template ⟨this, l_fileDataString⟩)
@@ -262,7 +262,7 @@ TransformInfo__m_override_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
         (Jm_putF_3__hSOS ⟨(TransformInfo__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_9152c62754151f25"⟩)⟩), (Jm_getName_0 ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_19dd715dd277af4a"⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-      l_fileDataString ↩ (Jm_get_1__hO ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoDataData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoDataData__s_getInstance_0 ⟨⟩)⟩)⟩), (AbPath__new_2 ⟨(Jm_toString_0 ⟨l_fileAbPath⟩), l_aData⟩)⟩)
+      l_fileDataString ↩ (Jm_get_1__hO__xAbPath ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoDataData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoDataData__s_getInstance_0 ⟨⟩)⟩)⟩), (AbPath__new_2 ⟨(Jm_toString_0 ⟨l_fileAbPath⟩), l_aData⟩)⟩)
       "jR" ! 0 = jexc
       {𝕤
         (TransformInfo__uset_data ⟨this, l_fileDataString⟩)
@@ -367,7 +367,7 @@ TransformInfo__m_setStoreName_1__pS ← {𝕊 ⟨this, p_value⟩:
 TransformInfo__m_getStoreName_0 ← {𝕊 ⟨this⟩:
   (TransformInfo__uget_storeName ⟨this⟩)
 }
-TransformInfo__m_setObject_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+TransformInfo__m_setObject_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
   (TransformInfo__uset_anyType ⟨this, l_anyType⟩)
@@ -685,7 +685,7 @@ TransformInfo__m_isChild_0 ← {𝕊 ⟨this⟩:
 TransformInfo__m_getObjectConfigInterface_0 ← {𝕊 ⟨this⟩:
   (TransformInfo__uget_objectConfigInterface ⟨this⟩)
 }
-TransformInfo__m_setObjectConfigInterface_1__pO ← {𝕊 ⟨this, p_objectConfigInterface⟩:
+TransformInfo__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface ← {𝕊 ⟨this, p_objectConfigInterface⟩:
   l_objectConfigInterface ← 0
   l_objectConfigInterface ↩ p_objectConfigInterface
   (TransformInfo__uset_objectConfigInterface ⟨this, l_objectConfigInterface⟩)

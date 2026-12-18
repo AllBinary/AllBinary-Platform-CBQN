@@ -62,48 +62,48 @@ RTSLayer2LogHelper__s_getInstance_0 ← {𝕊 ⟨⟩:
   (RTSLayer2LogHelper__clinit ⟨⟩)
   (RTSLayer2LogHelper__sget_instance ⟨⟩)
 }
-RTSLayer2LogHelper__m_steeringUp_1__pO ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
+RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
   l_pathFindingLayerInterface ← 0
   l_pathFindingLayerInterface ↩ p_pathFindingLayerInterface
   0
 }
-RTSLayer2LogHelper__m_steeringFireOrStop_1__pO ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
+RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
   l_pathFindingLayerInterface ← 0
   l_pathFindingLayerInterface ↩ p_pathFindingLayerInterface
   0
 }
-RTSLayer2LogHelper__m_buildingAbove_1__pO ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
+RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
   l_pathFindingLayerInterface ← 0
   l_pathFindingLayerInterface ↩ p_pathFindingLayerInterface
   0
 }
-RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI ← {𝕊 ⟨this, p_pathFindingLayerInterface, p_angle⟩:
-  l_pathFindingLayerInterface ← 0
-  l_angle ← 0
-  l_pathFindingLayerInterface ↩ p_pathFindingLayerInterface
-  l_angle ↩ p_angle
-  0
-}
-RTSLayer2LogHelper__m_buildingChaseRight_2__pOI ← {𝕊 ⟨this, p_pathFindingLayerInterface, p_angle⟩:
+RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int ← {𝕊 ⟨this, p_pathFindingLayerInterface, p_angle⟩:
   l_pathFindingLayerInterface ← 0
   l_angle ← 0
   l_pathFindingLayerInterface ↩ p_pathFindingLayerInterface
   l_angle ↩ p_angle
   0
 }
-RTSLayer2LogHelper__m_buildingDown_1__pO ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
-  l_pathFindingLayerInterface ← 0
-  l_pathFindingLayerInterface ↩ p_pathFindingLayerInterface
-  0
-}
-RTSLayer2LogHelper__m_buildingChaseDown_2__pOI ← {𝕊 ⟨this, p_pathFindingLayerInterface, p_angle⟩:
+RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int ← {𝕊 ⟨this, p_pathFindingLayerInterface, p_angle⟩:
   l_pathFindingLayerInterface ← 0
   l_angle ← 0
   l_pathFindingLayerInterface ↩ p_pathFindingLayerInterface
   l_angle ↩ p_angle
   0
 }
-RTSLayer2LogHelper__m_buildingChaseUp_2__pOI ← {𝕊 ⟨this, p_pathFindingLayerInterface, p_angle⟩:
+RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
+  l_pathFindingLayerInterface ← 0
+  l_pathFindingLayerInterface ↩ p_pathFindingLayerInterface
+  0
+}
+RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int ← {𝕊 ⟨this, p_pathFindingLayerInterface, p_angle⟩:
+  l_pathFindingLayerInterface ← 0
+  l_angle ← 0
+  l_pathFindingLayerInterface ↩ p_pathFindingLayerInterface
+  l_angle ↩ p_angle
+  0
+}
+RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int ← {𝕊 ⟨this, p_pathFindingLayerInterface, p_angle⟩:
   l_pathFindingLayerInterface ← 0
   l_angle ← 0
   l_pathFindingLayerInterface ↩ p_pathFindingLayerInterface

@@ -93,7 +93,7 @@ RaceTrackData__new_7 ← {𝕊 ⟨p_id, p_cellWidth, p_cellHeight, p_miniCellWid
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RaceTrackData__m_setMapArray_1__pA ← {𝕊 ⟨this, p_mapArray⟩:
+RaceTrackData__m_setMapArray_1__pA__xintAA ← {𝕊 ⟨this, p_mapArray⟩:
   l_mapArray ← 0
   l_mapArray ↩ p_mapArray
   (RaceTrackData__uset_mapArray ⟨this, l_mapArray⟩)
@@ -102,7 +102,7 @@ RaceTrackData__m_setMapArray_1__pA ← {𝕊 ⟨this, p_mapArray⟩:
 RaceTrackData__m_getMapArray_0 ← {𝕊 ⟨this⟩:
   (RaceTrackData__uget_mapArray ⟨this⟩)
 }
-RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA ← {𝕊 ⟨this, p_cellTypeIdToGeographicMapCellTypeArray⟩:
+RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA ← {𝕊 ⟨this, p_cellTypeIdToGeographicMapCellTypeArray⟩:
   l_cellTypeIdToGeographicMapCellTypeArray ← 0
   l_cellTypeIdToGeographicMapCellTypeArray ↩ p_cellTypeIdToGeographicMapCellTypeArray
   (RaceTrackData__uset_cellTypeIdToGeographicMapCellTypeArray ⟨this, l_cellTypeIdToGeographicMapCellTypeArray⟩)
@@ -132,7 +132,7 @@ RaceTrackData__m_getCellHeight_0 ← {𝕊 ⟨this⟩:
 RaceTrackData__m_getOverPassGeographicMapCellPositionArray_0 ← {𝕊 ⟨this⟩:
   (RaceTrackData__uget_overPassGeographicMapCellPositionArray ⟨this⟩)
 }
-RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA ← {𝕊 ⟨this, p_overPassGeographicMapCellPositionArray⟩:
+RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA ← {𝕊 ⟨this, p_overPassGeographicMapCellPositionArray⟩:
   l_overPassGeographicMapCellPositionArray ← 0
   l_overPassGeographicMapCellPositionArray ↩ p_overPassGeographicMapCellPositionArray
   (RaceTrackData__uset_overPassGeographicMapCellPositionArray ⟨this, l_overPassGeographicMapCellPositionArray⟩)
@@ -141,7 +141,7 @@ RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA ← {𝕊 ⟨th
 RaceTrackData__m_getTileSetImage_0 ← {𝕊 ⟨this⟩:
   (RaceTrackData__uget_tileSetImage ⟨this⟩)
 }
-RaceTrackData__m_setTileSetImage_1__pO ← {𝕊 ⟨this, p_tileSetImage⟩:
+RaceTrackData__m_setTileSetImage_1__pO__xImage ← {𝕊 ⟨this, p_tileSetImage⟩:
   l_tileSetImage ← 0
   l_tileSetImage ↩ p_tileSetImage
   (RaceTrackData__uset_tileSetImage ⟨this, l_tileSetImage⟩)
@@ -150,7 +150,7 @@ RaceTrackData__m_setTileSetImage_1__pO ← {𝕊 ⟨this, p_tileSetImage⟩:
 RaceTrackData__m_getMiniTileSetImage_0 ← {𝕊 ⟨this⟩:
   (RaceTrackData__uget_miniTileSetImage ⟨this⟩)
 }
-RaceTrackData__m_setMiniTileSetImage_1__pO ← {𝕊 ⟨this, p_miniTileSetImage⟩:
+RaceTrackData__m_setMiniTileSetImage_1__pO__xImage ← {𝕊 ⟨this, p_miniTileSetImage⟩:
   l_miniTileSetImage ← 0
   l_miniTileSetImage ↩ p_miniTileSetImage
   (RaceTrackData__uset_miniTileSetImage ⟨this, l_miniTileSetImage⟩)
@@ -174,7 +174,7 @@ RaceTrackData__m_setMiniCellHeight_1__pI ← {𝕊 ⟨this, p_miniCellHeight⟩:
   (RaceTrackData__uset_miniCellHeight ⟨this, l_miniCellHeight⟩)
   0
 }
-RaceTrackData__m_setId_1__pO ← {𝕊 ⟨this, p_id⟩:
+RaceTrackData__m_setId_1__pO__xInteger ← {𝕊 ⟨this, p_id⟩:
   l_id ← 0
   l_id ↩ p_id
   (RaceTrackData__uset_id ⟨this, l_id⟩)

@@ -52,7 +52,7 @@ TransformInfoHttp__init_3 ← {𝕊 ⟨this, p_propertiesHashMap, p_pageContext,
       (Jm_putF_3__hSOS ⟨(TransformInfoHttp__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_5bf511272ab0f252"⟩)⟩), (Jm_toString_0 ⟨l_propertiesHashMap⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_edfb5bada97e32fd"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (Jm_override_1__hO ⟨this, l_propertiesHashMap⟩)
+    (Jm_override_1__hO__xHashMap ⟨this, l_propertiesHashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -88,7 +88,7 @@ TransformInfoHttp__init_b_3 ← {𝕊 ⟨this, p_request, p_propertiesHashMap, p
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
     (Jm_set_1__hU ⟨this, (Jm_toHashMap_0 ⟨(RequestParams__new_1 ⟨l_request⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_override_1__hO ⟨this, l_propertiesHashMap⟩)
+    (Jm_override_1__hO__xHashMap ⟨this, l_propertiesHashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -122,7 +122,7 @@ TransformInfoHttp__init_c_3 ← {𝕊 ⟨this, p_databaseHashMap, p_propertiesHa
       (Jm_putF_3__hSOS ⟨(TransformInfoHttp__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_5bf511272ab0f252"⟩)⟩), (Jm_toString_0 ⟨l_propertiesHashMap⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_c55f726bb2bdcc79"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (Jm_set_1__hO ⟨this, l_databaseHashMap⟩)
+    (Jm_set_1__hO__xHashMap ⟨this, l_databaseHashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -154,7 +154,7 @@ TransformInfoHttp__init_2 ← {𝕊 ⟨this, p_propertiesHashMap, p_pageContext�
       (Jm_putF_3__hSOS ⟨(TransformInfoHttp__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_5bf511272ab0f252"⟩)⟩), (Jm_toString_0 ⟨l_propertiesHashMap⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_30f23d99940e478d"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (Jm_set_1__hO ⟨this, l_propertiesHashMap⟩)
+    (Jm_set_1__hO__xHashMap ⟨this, l_propertiesHashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -194,7 +194,7 @@ TransformInfoHttp__new_1 ← {𝕊 ⟨p_parentViewOfThisTransformInfoInterface�
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfoHttp__m_set_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+TransformInfoHttp__m_set_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_transformInfoData ← 0
   l_stringValidationUtil ← 0
@@ -208,13 +208,13 @@ TransformInfoHttp__m_set_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
     l_transformInfoData ↩ (TransformInfoData__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_setName_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_NAME ⟨l_transformInfoData⟩)⟩)⟩)
+    (Jm_setName_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_NAME ⟨l_transformInfoData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setStoreName_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+    (Jm_setStoreName_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setObjectFile_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_OBJECTFILENAME ⟨l_transformInfoData⟩)⟩)⟩)
+    (Jm_setObjectFile_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_OBJECTFILENAME ⟨l_transformInfoData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setObject_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_OBJECT ⟨l_transformInfoData⟩)⟩)⟩)
+    (Jm_setObject_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_OBJECT ⟨l_transformInfoData⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_stringValidationUtil ↩ (StringValidationUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -228,16 +228,16 @@ TransformInfoHttp__m_set_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
       "jR" ! 0 = jexc
     }⟩ @
     {𝕤
-      (Jm_setObjectConfigFile_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_OBJECTCONFIGFILENAME ⟨l_transformInfoData⟩)⟩)⟩)
+      (Jm_setObjectConfigFile_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_OBJECTCONFIGFILENAME ⟨l_transformInfoData⟩)⟩)⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_isEmpty_1__hO ⟨l_stringValidationUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_OBJECTCONFIGFILENAME ⟨l_transformInfoData⟩)⟩)⟩)⟩)) @
-    (Jm_setTemplateFile_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_TEMPLATEFILENAME ⟨l_transformInfoData⟩)⟩)⟩)
+    }⍟(0 ≠ (Jnot ⟨(Jm_isEmpty_1__hO__xString ⟨l_stringValidationUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_OBJECTCONFIGFILENAME ⟨l_transformInfoData⟩)⟩)⟩)⟩)) @
+    (Jm_setTemplateFile_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_TEMPLATEFILENAME ⟨l_transformInfoData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setTemplate_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_TEMPLATE ⟨l_transformInfoData⟩)⟩)⟩)
+    (Jm_setTemplate_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_TEMPLATE ⟨l_transformInfoData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setDataFile_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_DATAFILENAME ⟨l_transformInfoData⟩)⟩)⟩)
+    (Jm_setDataFile_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_DATAFILENAME ⟨l_transformInfoData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setData_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_DATA ⟨l_transformInfoData⟩)⟩)⟩)
+    (Jm_setData_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_DATA ⟨l_transformInfoData⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_putF_3__hUOS ⟨(TransformInfoHttp__uget_logUtil ⟨this⟩), (Jm_log_0 ⟨this⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_dd973e016f0a8067"⟩)⟩)⟩)

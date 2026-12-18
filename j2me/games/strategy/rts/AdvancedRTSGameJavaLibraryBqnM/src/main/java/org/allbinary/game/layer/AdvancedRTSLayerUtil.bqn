@@ -61,13 +61,13 @@ AdvancedRTSLayerUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AdvancedRTSLayerUtil__clinit ⟨⟩)
   (AdvancedRTSLayerUtil__sget_instance ⟨⟩)
 }
-AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO ← {𝕊 ⟨this, p_baseRaceTrackGeographicMap⟩:
+AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap ← {𝕊 ⟨this, p_baseRaceTrackGeographicMap⟩:
   l_baseRaceTrackGeographicMap ← 0
   l_hashtable ← 0
   jrval ← 0
   {𝕤
     l_baseRaceTrackGeographicMap ↩ p_baseRaceTrackGeographicMap
-    l_hashtable ↩ (Jm_createFakeRTSLayerHashtable_1__hO ⟨(RTSLayerUtil__s_getInstance_0 ⟨⟩), l_baseRaceTrackGeographicMap⟩)
+    l_hashtable ↩ (Jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap ⟨(RTSLayerUtil__s_getInstance_0 ⟨⟩), l_baseRaceTrackGeographicMap⟩)
     "jR" ! 0 = jexc
     (Jm_put_2__hUU ⟨l_hashtable, (WorkWaypoint__sget_ID ⟨⟩), (Jm_getAt_1__hI ⟨(SmallIntegerSingletonFactory__s_getInstance_0 ⟨⟩), 50⟩)⟩)
     "jR" ! 0 = jexc

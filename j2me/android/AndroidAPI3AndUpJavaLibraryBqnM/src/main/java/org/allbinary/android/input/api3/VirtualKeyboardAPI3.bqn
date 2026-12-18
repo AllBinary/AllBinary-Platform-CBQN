@@ -85,7 +85,7 @@ VirtualKeyboardAPI3__new_1 ← {𝕊 ⟨p_activity⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VirtualKeyboardAPI3__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+VirtualKeyboardAPI3__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -95,7 +95,7 @@ VirtualKeyboardAPI3__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO ← {𝕊 ⟨this, p_virtualKeyboardEvent⟩:
+VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent ← {𝕊 ⟨this, p_virtualKeyboardEvent⟩:
   l_virtualKeyboardEvent ← 0
   l_isShow ← 0
   jrval ← 0

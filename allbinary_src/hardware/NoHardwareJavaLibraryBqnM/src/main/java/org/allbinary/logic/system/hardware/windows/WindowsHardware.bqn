@@ -171,12 +171,12 @@ WindowsHardware__m_getComponent_1__pI ← {𝕊 ⟨this, p_index⟩:
 WindowsHardware__m_toString_0 ← {𝕊 ⟨this⟩:
   (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)
 }
-WindowsHardware__m_compareTo_1__pO ← {𝕊 ⟨this, p_hardwareInterface⟩:
+WindowsHardware__m_compareTo_1__pO__xHardwareInterface ← {𝕊 ⟨this, p_hardwareInterface⟩:
   l_hardwareInterface ← 0
   l_hardwareInterface ↩ p_hardwareInterface
   1
 }
-WindowsHardware__m_difference_1__pO ← {𝕊 ⟨this, p_hardwareInterface⟩:
+WindowsHardware__m_difference_1__pO__xHardwareInterface ← {𝕊 ⟨this, p_hardwareInterface⟩:
   l_hardwareInterface ← 0
   l_hardwareInterface ↩ p_hardwareInterface
   (Jgetf_NULL_TABLE ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)

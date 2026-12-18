@@ -70,19 +70,19 @@ OrderStoreAdminUser__new_1 ← {𝕊 ⟨p_userHashMap⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OrderStoreAdminUser__m_validateSession_1__pO ← {𝕊 ⟨this, p_weblisketSession⟩:
+OrderStoreAdminUser__m_validateSession_1__pO__xWeblisketSessionInterface ← {𝕊 ⟨this, p_weblisketSession⟩:
   l_weblisketSession ← 0
   jrval ← 0
   {𝕤
     l_weblisketSession ↩ p_weblisketSession
-    (User__m_validateSession_1__hO ⟨this, l_weblisketSession⟩)
+    (User__m_validateSession_1__hO__xWeblisketSessionInterface ⟨this, l_weblisketSession⟩)
     "jR" ! 0 = jexc
-    (Jm_updateSession_1__hO ⟨this, l_weblisketSession⟩)
+    (Jm_updateSession_1__hO__xWeblisketSessionInterface ⟨this, l_weblisketSession⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OrderStoreAdminUser__m_updateSession_1__pO ← {𝕊 ⟨this, p_weblisketSession⟩:
+OrderStoreAdminUser__m_updateSession_1__pO__xWeblisketSessionInterface ← {𝕊 ⟨this, p_weblisketSession⟩:
   l_weblisketSession ← 0
   jrval ← 0
   {𝕤

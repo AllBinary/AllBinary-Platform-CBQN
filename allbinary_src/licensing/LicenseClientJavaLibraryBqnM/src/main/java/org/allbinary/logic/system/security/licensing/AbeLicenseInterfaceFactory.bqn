@@ -79,16 +79,16 @@ AbeLicenseInterfaceFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   l_abeClientInformation ↩ p_abeClientInformation
   (0 ≠ (AbeLicenseInterfaceFactory__u_isTimeToGetKey_0 ⟨this⟩)) ◶ ⟨{𝕤
     (AbeLicenseInterfaceFactory__uget_abeLicenseInterface ⟨this⟩)
   }, {𝕤
-    (Jm_get_1__hO ⟨this, l_abeClientInformation⟩)
+    (Jm_get_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩)
   }⟩ @
 }
-AbeLicenseInterfaceFactory__m_get_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+AbeLicenseInterfaceFactory__m_get_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   l_licenseClient ← 0
   l_e ← 0
@@ -107,7 +107,7 @@ AbeLicenseInterfaceFactory__m_get_1__pO ← {𝕊 ⟨this, p_abeClientInformatio
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (AbeLicenseInterfaceFactory__uset_abeLicenseInterface ⟨this, (Jm_get_1__hO ⟨l_licenseClient, l_abeClientInformation⟩)⟩)
+          (AbeLicenseInterfaceFactory__uset_abeLicenseInterface ⟨this, (Jm_get_1__hO__xAbeClientInformationInterface ⟨l_licenseClient, l_abeClientInformation⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

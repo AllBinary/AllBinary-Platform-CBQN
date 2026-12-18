@@ -64,14 +64,14 @@ CaptionAnimationHelperBase__m_isShowing_0 ← {𝕊 ⟨this⟩:
 CaptionAnimationHelperBase__m_tick_0 ← {𝕊 ⟨this⟩:
   0
 }
-CaptionAnimationHelperBase__m_update_2__pSO ← {𝕊 ⟨this, p_message, p_basicColor⟩:
+CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor ← {𝕊 ⟨this, p_message, p_basicColor⟩:
   l_message ← 0
   l_basicColor ← 0
   l_message ↩ p_message
   l_basicColor ↩ p_basicColor
   0
 }
-CaptionAnimationHelperBase__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0

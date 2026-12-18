@@ -64,7 +64,7 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI ← {
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI ← {𝕊 ⟨this, p_imageCache, p_level⟩:
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int ← {𝕊 ⟨this, p_imageCache, p_level⟩:
   l_imageCache ← 0
   l_level ← 0
   l_portion ← 0
@@ -153,76 +153,76 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2
       "jR" ! 0 = jexc
       (Jm_addPortion_3__hISI ⟨l_progressCanvas, l_portion, l_loadingString, (⊣´ ⟨l_index, l_index ↩ (Ji ⟨l_index + 1⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_waitForImage_2__hOS ⟨l_imageCompleteUtil, l_touchButtonBlankResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonBlankResource⟩)⟩)
+      (Jm_waitForImage_2__hOS__xImage_String ⟨l_imageCompleteUtil, l_touchButtonBlankResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonBlankResource⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_add_2__hSU ⟨this, (Jgetf_RESOURCE ⟨l_touchButtonBlankResource⟩), (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU ⟨l_touchButtonBlankResourceImage, (AnimationBehaviorFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_add_2__hSO ⟨this, (Jgetf_HINT ⟨l_touchButtonBlankResource⟩), l_nullAnimationFactory⟩)
+      (Jm_add_2__hSO__xString_NullAnimationFactory ⟨this, (Jgetf_HINT ⟨l_touchButtonBlankResource⟩), l_nullAnimationFactory⟩)
       "jR" ! 0 = jexc
       (Jm_addPortion_3__hISI ⟨l_progressCanvas, l_portion, l_loadingString, (⊣´ ⟨l_index, l_index ↩ (Ji ⟨l_index + 1⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_waitForImage_2__hOS ⟨l_imageCompleteUtil, l_touchButtonGenericActionResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonGenericActionResource⟩)⟩)
+      (Jm_waitForImage_2__hOS__xImage_String ⟨l_imageCompleteUtil, l_touchButtonGenericActionResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonGenericActionResource⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_add_2__hSU ⟨this, (Jgetf_RESOURCE ⟨l_touchButtonGenericActionResource⟩), (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU ⟨l_touchButtonGenericActionResourceImage, (AnimationBehaviorFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_add_2__hSO ⟨this, (Jgetf_HINT ⟨l_touchButtonGenericActionResource⟩), l_nullAnimationFactory⟩)
+      (Jm_add_2__hSO__xString_NullAnimationFactory ⟨this, (Jgetf_HINT ⟨l_touchButtonGenericActionResource⟩), l_nullAnimationFactory⟩)
       "jR" ! 0 = jexc
       (Jm_addPortion_3__hISI ⟨l_progressCanvas, l_portion, l_loadingString, (⊣´ ⟨l_index, l_index ↩ (Ji ⟨l_index + 1⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_waitForImage_2__hOS ⟨l_imageCompleteUtil, l_touchButtonStartResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonStartResource⟩)⟩)
+      (Jm_waitForImage_2__hOS__xImage_String ⟨l_imageCompleteUtil, l_touchButtonStartResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonStartResource⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_add_2__hSU ⟨this, (Jgetf_RESOURCE ⟨l_touchButtonStartResource⟩), (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU ⟨l_touchButtonStartResourceImage, (AnimationBehaviorFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_addPortion_3__hISI ⟨l_progressCanvas, l_portion, l_loadingString, (⊣´ ⟨l_index, l_index ↩ (Ji ⟨l_index + 1⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_waitForImage_2__hOS ⟨l_imageCompleteUtil, l_touchButtonUpResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonUpResource⟩)⟩)
+      (Jm_waitForImage_2__hOS__xImage_String ⟨l_imageCompleteUtil, l_touchButtonUpResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonUpResource⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_add_2__hSU ⟨this, (Jgetf_RESOURCE ⟨l_touchButtonUpResource⟩), (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU ⟨l_touchButtonUpResourceImage, (AnimationBehaviorFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_add_2__hSO ⟨this, (Jgetf_HINT ⟨l_touchButtonUpResource⟩), l_nullAnimationFactory⟩)
+      (Jm_add_2__hSO__xString_NullAnimationFactory ⟨this, (Jgetf_HINT ⟨l_touchButtonUpResource⟩), l_nullAnimationFactory⟩)
       "jR" ! 0 = jexc
       (Jm_addPortion_3__hISI ⟨l_progressCanvas, l_portion, l_loadingString, (⊣´ ⟨l_index, l_index ↩ (Ji ⟨l_index + 1⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_waitForImage_2__hOS ⟨l_imageCompleteUtil, l_touchButtonDownResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonDownResource⟩)⟩)
+      (Jm_waitForImage_2__hOS__xImage_String ⟨l_imageCompleteUtil, l_touchButtonDownResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonDownResource⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_add_2__hSU ⟨this, (Jgetf_RESOURCE ⟨l_touchButtonDownResource⟩), (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU ⟨l_touchButtonDownResourceImage, (AnimationBehaviorFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_add_2__hSO ⟨this, (Jgetf_HINT ⟨l_touchButtonDownResource⟩), l_nullAnimationFactory⟩)
+      (Jm_add_2__hSO__xString_NullAnimationFactory ⟨this, (Jgetf_HINT ⟨l_touchButtonDownResource⟩), l_nullAnimationFactory⟩)
       "jR" ! 0 = jexc
       (Jm_addPortion_3__hISI ⟨l_progressCanvas, l_portion, l_loadingString, (⊣´ ⟨l_index, l_index ↩ (Ji ⟨l_index + 1⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_waitForImage_2__hOS ⟨l_imageCompleteUtil, l_touchButtonTurnLeftResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonTurnLeftResource⟩)⟩)
+      (Jm_waitForImage_2__hOS__xImage_String ⟨l_imageCompleteUtil, l_touchButtonTurnLeftResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonTurnLeftResource⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_add_2__hSU ⟨this, (Jgetf_RESOURCE ⟨l_touchButtonTurnLeftResource⟩), (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU ⟨l_touchButtonTurnLeftResourceImage, (AnimationBehaviorFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_add_2__hSO ⟨this, (Jgetf_HINT ⟨l_touchButtonTurnLeftResource⟩), l_nullAnimationFactory⟩)
+      (Jm_add_2__hSO__xString_NullAnimationFactory ⟨this, (Jgetf_HINT ⟨l_touchButtonTurnLeftResource⟩), l_nullAnimationFactory⟩)
       "jR" ! 0 = jexc
       (Jm_addPortion_3__hISI ⟨l_progressCanvas, l_portion, l_loadingString, (⊣´ ⟨l_index, l_index ↩ (Ji ⟨l_index + 1⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_waitForImage_2__hOS ⟨l_imageCompleteUtil, l_touchButtonTurnRightResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonTurnRightResource⟩)⟩)
+      (Jm_waitForImage_2__hOS__xImage_String ⟨l_imageCompleteUtil, l_touchButtonTurnRightResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonTurnRightResource⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_add_2__hSU ⟨this, (Jgetf_RESOURCE ⟨l_touchButtonTurnRightResource⟩), (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU ⟨l_touchButtonTurnRightResourceImage, (AnimationBehaviorFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_add_2__hSO ⟨this, (Jgetf_HINT ⟨l_touchButtonTurnRightResource⟩), l_nullAnimationFactory⟩)
+      (Jm_add_2__hSO__xString_NullAnimationFactory ⟨this, (Jgetf_HINT ⟨l_touchButtonTurnRightResource⟩), l_nullAnimationFactory⟩)
       "jR" ! 0 = jexc
       (Jm_addPortion_3__hISI ⟨l_progressCanvas, l_portion, l_loadingString, (⊣´ ⟨l_index, l_index ↩ (Ji ⟨l_index + 1⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_waitForImage_2__hOS ⟨l_imageCompleteUtil, l_touchButtonStrafeLeftResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonStrafeLeftResource⟩)⟩)
+      (Jm_waitForImage_2__hOS__xImage_String ⟨l_imageCompleteUtil, l_touchButtonStrafeLeftResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonStrafeLeftResource⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_add_2__hSU ⟨this, (Jgetf_RESOURCE ⟨l_touchButtonStrafeLeftResource⟩), (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU ⟨l_touchButtonStrafeLeftResourceImage, (AnimationBehaviorFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_add_2__hSO ⟨this, (Jgetf_HINT ⟨l_touchButtonStrafeLeftResource⟩), l_nullAnimationFactory⟩)
+      (Jm_add_2__hSO__xString_NullAnimationFactory ⟨this, (Jgetf_HINT ⟨l_touchButtonStrafeLeftResource⟩), l_nullAnimationFactory⟩)
       "jR" ! 0 = jexc
       (Jm_addPortion_3__hISI ⟨l_progressCanvas, l_portion, l_loadingString, (⊣´ ⟨l_index, l_index ↩ (Ji ⟨l_index + 1⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_waitForImage_2__hOS ⟨l_imageCompleteUtil, l_touchButtonStrafeRightResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonStrafeRightResource⟩)⟩)
+      (Jm_waitForImage_2__hOS__xImage_String ⟨l_imageCompleteUtil, l_touchButtonStrafeRightResourceImage, (Jgetf_RESOURCE ⟨l_touchButtonStrafeRightResource⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_add_2__hSU ⟨this, (Jgetf_RESOURCE ⟨l_touchButtonStrafeRightResource⟩), (OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU ⟨l_touchButtonStrafeRightResourceImage, (AnimationBehaviorFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_add_2__hSO ⟨this, (Jgetf_HINT ⟨l_touchButtonStrafeRightResource⟩), l_nullAnimationFactory⟩)
+      (Jm_add_2__hSO__xString_NullAnimationFactory ⟨this, (Jgetf_HINT ⟨l_touchButtonStrafeRightResource⟩), l_nullAnimationFactory⟩)
       "jR" ! 0 = jexc
       (0 ≠ (Jm_isOverScan_0 ⟨(Jm_getOperatingSystemInstance_0 ⟨(OperatingSystemFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) ◶ ⟨{𝕤
-        (Jm_add_2__hSO ⟨this, (Jgetf_HINT ⟨l_touchButtonStartResource⟩), l_nullAnimationFactory⟩)
+        (Jm_add_2__hSO__xString_NullAnimationFactory ⟨this, (Jgetf_HINT ⟨l_touchButtonStartResource⟩), l_nullAnimationFactory⟩)
         "jR" ! 0 = jexc
       }, {𝕤
         l_touchButtonStartHintResource ↩ (Jm_getWithKey_1__hS ⟨l_imageCache, (Jgetf_HINT ⟨(TouchButtonStartResource__s_getInstance_0 ⟨⟩)⟩)⟩)

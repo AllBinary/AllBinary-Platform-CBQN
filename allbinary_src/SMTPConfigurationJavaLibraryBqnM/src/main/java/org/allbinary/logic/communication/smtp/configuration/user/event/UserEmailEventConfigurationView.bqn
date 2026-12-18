@@ -45,15 +45,15 @@ UserEmailEventConfigurationView__init_1 ← {𝕊 ⟨this, p_node⟩:
     "jR" ! 0 = jexc
     l_hashMap ↩ (Jm_createHashMap_0 ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    l_name ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO ⟨(UserEmailEventConfigurationData__sget_NAME ⟨⟩), l_childNodeList⟩)
+    l_name ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ⟨(UserEmailEventConfigurationData__sget_NAME ⟨⟩), l_childNodeList⟩)
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_hashMap, (UserEmailEventConfigurationData__sget_NAME ⟨⟩), l_name⟩)
     "jR" ! 0 = jexc
-    l_eventListenerClassPath ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO ⟨(UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH ⟨⟩), l_childNodeList⟩)
+    l_eventListenerClassPath ↩ (DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ⟨(UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH ⟨⟩), l_childNodeList⟩)
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_hashMap, (UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH ⟨⟩), l_eventListenerClassPath⟩)
     "jR" ! 0 = jexc
-    (Jm_setUserEmailEventConfigurationInterface_1__hO ⟨this, (UserEmailEventConfiguration__new_1 ⟨l_hashMap⟩)⟩)
+    (Jm_setUserEmailEventConfigurationInterface_1__hO__xUserEmailEventConfigurationInterface ⟨this, (UserEmailEventConfiguration__new_1 ⟨l_hashMap⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -77,7 +77,7 @@ UserEmailEventConfigurationView__init_b_1 ← {𝕊 ⟨this, p_userEmailEventCon
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (UserEmailEventConfigurationView__initFields ⟨this⟩)
-    (Jm_setUserEmailEventConfigurationInterface_1__hO ⟨this, l_userEmailEventConfigurationInterface⟩)
+    (Jm_setUserEmailEventConfigurationInterface_1__hO__xUserEmailEventConfigurationInterface ⟨this, l_userEmailEventConfigurationInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -93,7 +93,7 @@ UserEmailEventConfigurationView__new_b_1 ← {𝕊 ⟨p_userEmailEventConfigurat
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserEmailEventConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+UserEmailEventConfigurationView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_userEmailEventConfigurationMapping ← 0
   l_hashMap ← 0
@@ -105,7 +105,7 @@ UserEmailEventConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document
     "jR" ! 0 = jexc
     l_hashMap ↩ (Jm_toHashMap_0 ⟨l_userEmailEventConfigurationMapping⟩)
     "jR" ! 0 = jexc
-    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO ⟨l_document, (UserEmailEventConfigurationData__sget_NAME ⟨⟩), l_hashMap⟩)
+    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (UserEmailEventConfigurationData__sget_NAME ⟨⟩), l_hashMap⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -113,7 +113,7 @@ UserEmailEventConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document
 UserEmailEventConfigurationView__m_getUserEmailEventConfigurationInterface_0 ← {𝕊 ⟨this⟩:
   (UserEmailEventConfigurationView__uget_userEmailEventConfigurationInterface ⟨this⟩)
 }
-UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO ← {𝕊 ⟨this, p_userEmailEventConfigurationInterface⟩:
+UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO__xUserEmailEventConfigurationInterface ← {𝕊 ⟨this, p_userEmailEventConfigurationInterface⟩:
   l_userEmailEventConfigurationInterface ← 0
   l_userEmailEventConfigurationInterface ↩ p_userEmailEventConfigurationInterface
   (UserEmailEventConfigurationView__uset_userEmailEventConfigurationInterface ⟨this, l_userEmailEventConfigurationInterface⟩)

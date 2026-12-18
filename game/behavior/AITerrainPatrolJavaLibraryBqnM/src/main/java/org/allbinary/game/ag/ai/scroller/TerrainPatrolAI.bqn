@@ -50,7 +50,7 @@ TerrainPatrolAI__init_3 ← {𝕊 ⟨this, p_hashtable, p_ownerLayerInterface, p
     (PacePatrolAI__init_3 ⟨this, l_hashtable, l_ownerLayerInterface, l_gameInput⟩)
     "jR" ! 0 = jexc
     (TerrainPatrolAI__initFields ⟨this⟩)
-    (Jm_addListener_1__hO ⟨(TerrainEventHandler__s_getInstance_1__hO ⟨l_ownerLayerInterface⟩), (TerrainPatrolAI__uget_terrainEventListener ⟨this⟩)⟩)
+    (Jm_addListener_1__hO ⟨(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer ⟨l_ownerLayerInterface⟩), (TerrainPatrolAI__uget_terrainEventListener ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_onTerrainEvent_1__hU ⟨(TerrainPatrolAI__uget_terrainEventListener ⟨this⟩), (Jm_getNext_1__hO ⟨(TerrainEventCircularStaticPool__s_getInstance_0 ⟨⟩), (TerrainPatrolAI__uget_CLIFF ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -82,7 +82,7 @@ TerrainPatrolAI__m_changeDirectionIfCliffReached_0 ← {𝕊 ⟨this⟩:
   l_list ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71593 ← 0
+  jfirst_N71651 ← 0
   l_terrainEvent ← 0
   l_basicTerrainInfo ← 0
   l_angle ← 0
@@ -93,11 +93,11 @@ TerrainPatrolAI__m_changeDirectionIfCliffReached_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨l_list⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71593 ↩ 1
+    jfirst_N71651 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71593)) @
-    jfirst_N71593 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71651)) @
+    jfirst_N71651 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -128,8 +128,8 @@ TerrainPatrolAI__m_changeDirectionIfCliffReached_0 ← {𝕊 ⟨this⟩:
           }⍟(=´ ⟨l_angle, (TerrainPatrolAI__uget_DOWN ⟨this⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71593)) @
-            jfirst_N71593 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71651)) @
+            jfirst_N71651 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

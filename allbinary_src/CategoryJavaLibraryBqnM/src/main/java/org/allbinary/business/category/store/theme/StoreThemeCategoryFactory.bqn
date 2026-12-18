@@ -94,7 +94,7 @@ StoreThemeCategoryFactory__m_getRootInstance_0 ← {𝕊 ⟨this⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreThemeCategoryFactory__m_getRootInstance_1__pO ← {𝕊 ⟨this, p_categoryAbPath⟩:
+StoreThemeCategoryFactory__m_getRootInstance_1__pO__xAbPath ← {𝕊 ⟨this, p_categoryAbPath⟩:
   l_categoryAbPath ← 0
   l_level ← 0
   l_categoryPropertiesFactoryInterface ← 0
@@ -102,7 +102,7 @@ StoreThemeCategoryFactory__m_getRootInstance_1__pO ← {𝕊 ⟨this, p_category
   jrval ← 0
   {𝕤
     l_categoryAbPath ↩ p_categoryAbPath
-    l_level ↩ (CategoryUtil__s_getPathLevel_1__hO ⟨l_categoryAbPath⟩)
+    l_level ↩ (CategoryUtil__s_getPathLevel_1__hO__xAbPath ⟨l_categoryAbPath⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -113,7 +113,7 @@ StoreThemeCategoryFactory__m_getRootInstance_1__pO ← {𝕊 ⟨this, p_category
           jrval ↩ (StoreThemeCategory__new_3 ⟨(StoreThemeCategoryFactory__uget_transformInfoInterface ⟨this⟩), l_categoryPropertiesFactoryInterface, l_level⟩)
           "jR" ! 0
           "jB" ! 0
-            l_level ↩ (CategoryUtil__s_getPathLevel_1__hO ⟨l_categoryAbPath⟩)
+            l_level ↩ (CategoryUtil__s_getPathLevel_1__hO__xAbPath ⟨l_categoryAbPath⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -132,7 +132,7 @@ StoreThemeCategoryFactory__m_getRootInstance_1__pO ← {𝕊 ⟨this, p_category
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO ← {𝕊 ⟨this, p_node⟩:
+StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode ← {𝕊 ⟨this, p_node⟩:
   l_node ← 0
   l_categoryPropertiesFactoryInterface ← 0
   l_categoryPath ← 0
@@ -145,11 +145,11 @@ StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO ← {𝕊 ⟨this, p_
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_categoryPath ↩ (AbPath__new_2 ⟨(CategoryUtil__s_getNameFromNode_1__hO ⟨l_node⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
+          l_categoryPath ↩ (AbPath__new_2 ⟨(CategoryUtil__s_getNameFromNode_1__hO__xNode ⟨l_node⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_level ↩ (CategoryUtil__s_getPathLevel_1__hO ⟨l_categoryPath⟩)
+          l_level ↩ (CategoryUtil__s_getPathLevel_1__hO__xAbPath ⟨l_categoryPath⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -210,7 +210,7 @@ StoreThemeCategoryFactory__m_getInstance_2__pSI ← {𝕊 ⟨this, p_categoryPat
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreThemeCategoryFactory__m_getInstance_3__pOOS ← {𝕊 ⟨this, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryPath⟩:
+StoreThemeCategoryFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String ← {𝕊 ⟨this, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryPath⟩:
   l_rootCategoryInterface ← 0
   l_parentCategoryInterface ← 0
   l_categoryPath ← 0
@@ -247,7 +247,7 @@ StoreThemeCategoryFactory__m_getInstance_3__pOOS ← {𝕊 ⟨this, p_rootCatego
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreThemeCategoryFactory__m_getInstance_2__pOI ← {𝕊 ⟨this, p_node, p_level⟩:
+StoreThemeCategoryFactory__m_getInstance_2__pOI__xNode_int ← {𝕊 ⟨this, p_node, p_level⟩:
   l_node ← 0
   l_level ← 0
   l_categoryPropertiesFactoryInterface ← 0
@@ -282,7 +282,7 @@ StoreThemeCategoryFactory__m_getInstance_2__pOI ← {𝕊 ⟨this, p_node, p_lev
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreThemeCategoryFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_rootCategoryInterface, p_parentCategoryInterface, p_node⟩:
+StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node ← {𝕊 ⟨this, p_rootCategoryInterface, p_parentCategoryInterface, p_node⟩:
   l_rootCategoryInterface ← 0
   l_parentCategoryInterface ← 0
   l_node ← 0
@@ -319,7 +319,7 @@ StoreThemeCategoryFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_rootCatego
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreThemeCategoryFactory__m_getInstance_2__pOI ← {𝕊 ⟨this, p_categoryPropertiesHashMap, p_level⟩:
+StoreThemeCategoryFactory__m_getInstance_2__pOI__xHashMap_int ← {𝕊 ⟨this, p_categoryPropertiesHashMap, p_level⟩:
   l_categoryPropertiesHashMap ← 0
   l_level ← 0
   l_categoryPropertiesFactoryInterface ← 0
@@ -354,7 +354,7 @@ StoreThemeCategoryFactory__m_getInstance_2__pOI ← {𝕊 ⟨this, p_categoryPro
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreThemeCategoryFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryPropertiesHashMap⟩:
+StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap ← {𝕊 ⟨this, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryPropertiesHashMap⟩:
   l_rootCategoryInterface ← 0
   l_parentCategoryInterface ← 0
   l_categoryPropertiesHashMap ← 0

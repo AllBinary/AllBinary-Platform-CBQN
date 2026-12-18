@@ -71,7 +71,7 @@ PaymentTransactionInterfaceRequestFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_transformInfoInterface⟩:
+PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO__xTransformInfoInterface ← {𝕊 ⟨this, p_transformInfoInterface⟩:
   l_transformInfoInterface ← 0
   l_httpTransformInfoInterface ← 0
   l_pageContext ← 0
@@ -144,7 +144,7 @@ PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO ← {𝕊 ⟨this
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_setPaymentInfo_1__hO ⟨l_orderReview, l_orderPaymentInfo⟩)
+            (Jm_setPaymentInfo_1__hO__xPayment ⟨l_orderReview, l_orderPaymentInfo⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -154,14 +154,14 @@ PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO ← {𝕊 ⟨this
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_PAYMENT ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-            l_paymentTransactionInterface ↩ (Jm_getInstance_1__hO ⟨(PaymentTransactionInterfaceFactory__s_getInstance_0 ⟨⟩), l_orderReview⟩)
+            l_paymentTransactionInterface ↩ (Jm_getInstance_1__hO__xOrderHistory ⟨(PaymentTransactionInterfaceFactory__s_getInstance_0 ⟨⟩), l_orderReview⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             jrval ↩ l_paymentTransactionInterface
             "jR" ! 0
           }, {𝕤
-            jrval ↩ (Jm_generateFromTestData_1__hO ⟨this, l_transformInfoInterface⟩)
+            jrval ↩ (Jm_generateFromTestData_1__hO__xTransformInfoInterface ⟨this, l_transformInfoInterface⟩)
             "jR" ! 0
           }⟩ @
           "jB" ! 0
@@ -185,7 +185,7 @@ PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO ← {𝕊 ⟨this
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO ← {𝕊 ⟨this, p_transformInfoInterface⟩:
+PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO__xTransformInfoInterface ← {𝕊 ⟨this, p_transformInfoInterface⟩:
   l_transformInfoInterface ← 0
   l_httpTransformInfoInterface ← 0
   l_propertiesHashMap ← 0
@@ -416,20 +416,20 @@ PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO ← {�
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_setTotal_1__hO ⟨l_orderReview, (Money__new_1 ⟨l_amount⟩)⟩)
+            (Jm_setTotal_1__hO__xMoney ⟨l_orderReview, (Money__new_1 ⟨l_amount⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_setBillingAddress_1__hO ⟨l_orderReview, l_streetAddress⟩)
+            (Jm_setBillingAddress_1__hO__xStreetAddress ⟨l_orderReview, l_streetAddress⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⟩ @
-          (Jm_setPaymentInfo_1__hO ⟨l_orderReview, l_payment⟩)
+          (Jm_setPaymentInfo_1__hO__xPayment ⟨l_orderReview, l_payment⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_paymentTransactionInterface ↩ (Jm_getInstance_1__hO ⟨(PaymentTransactionInterfaceFactory__s_getInstance_0 ⟨⟩), l_orderReview⟩)
+          l_paymentTransactionInterface ↩ (Jm_getInstance_1__hO__xOrderHistory ⟨(PaymentTransactionInterfaceFactory__s_getInstance_0 ⟨⟩), l_orderReview⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

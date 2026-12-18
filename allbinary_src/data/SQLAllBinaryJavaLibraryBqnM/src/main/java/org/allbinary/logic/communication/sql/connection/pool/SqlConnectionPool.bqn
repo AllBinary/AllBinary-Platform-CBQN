@@ -127,11 +127,11 @@ SqlConnectionPool__m_get_1__pS ← {𝕊 ⟨this, p_url⟩:
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 {𝕤
-                  (Jm_remove_1__hO ⟨l_connectionVector, l_sqlConnection⟩)
+                  (Jm_remove_1__hO__xConnection ⟨l_connectionVector, l_sqlConnection⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_put_2__hSO ⟨(SqlConnectionPool__uget_connectionHashMap ⟨this⟩), l_url, l_connectionVector⟩)
+                  (Jm_put_2__hSO__xString_BasicArrayList ⟨(SqlConnectionPool__uget_connectionHashMap ⟨this⟩), l_url, l_connectionVector⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -227,7 +227,7 @@ SqlConnectionPool__m_get_1__pS ← {𝕊 ⟨this, p_url⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SqlConnectionPool__m_add_2__pSO ← {𝕊 ⟨this, p_url, p_sqlConnection⟩:
+SqlConnectionPool__m_add_2__pSO__xString_Connection ← {𝕊 ⟨this, p_url, p_sqlConnection⟩:
   l_url ← 0
   l_sqlConnection ← 0
   l_connectionVector ← 0
@@ -245,16 +245,16 @@ SqlConnectionPool__m_add_2__pSO ← {𝕊 ⟨this, p_url, p_sqlConnection⟩:
           l_connectionVector ↩ (BasicArrayListD__new_0 ⟨⟩)
           "jR" ! 0 = jexc
         }⍟(l_connectionVector = 0) @
-        (Jm_add_1__hO ⟨l_connectionVector, l_sqlConnection⟩)
+        (Jm_add_1__hO__xConnection ⟨l_connectionVector, l_sqlConnection⟩)
         "jR" ! 0 = jexc
-        (Jm_put_2__hSO ⟨(SqlConnectionPool__uget_connectionHashMap ⟨this⟩), l_url, l_connectionVector⟩)
+        (Jm_put_2__hSO__xString_BasicArrayList ⟨(SqlConnectionPool__uget_connectionHashMap ⟨this⟩), l_url, l_connectionVector⟩)
         "jR" ! 0 = jexc
       }, {𝕤
         (SqlConnectionPool__uset_connectionHashMap ⟨this, (Jm_createHashMap_0 ⟨(SqlConnectionPool__uget_stdUtil ⟨this⟩)⟩)⟩)
         "jR" ! 0 = jexc
         l_connectionVector ↩ (BasicArrayListD__new_0 ⟨⟩)
         "jR" ! 0 = jexc
-        (Jm_add_1__hO ⟨l_connectionVector, l_sqlConnection⟩)
+        (Jm_add_1__hO__xConnection ⟨l_connectionVector, l_sqlConnection⟩)
         "jR" ! 0 = jexc
       }⟩ @
       {𝕤

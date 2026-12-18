@@ -120,13 +120,13 @@ AllBinaryJ2SEImageRotationAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨thi
     "jR" ! 0 = jexc
     l_canvasImage ↩ (Jm_getCanvasImage_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    l_scaledImage ↩ (Jm_createImage_5__hOIIII ⟨(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil ⟨this⟩), l_canvasImage, (Jgetf_width ⟨(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩), (Jgetf_height ⟨(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩), (Jgetf_scaleWidth ⟨(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties ⟨this⟩)⟩), (Jgetf_scaleHeight ⟨(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties ⟨this⟩)⟩)⟩)
+    l_scaledImage ↩ (Jm_createImage_5__hOIIII__xImage_int_int_int_int ⟨(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil ⟨this⟩), l_canvasImage, (Jgetf_width ⟨(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩), (Jgetf_height ⟨(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩), (Jgetf_scaleWidth ⟨(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties ⟨this⟩)⟩), (Jgetf_scaleHeight ⟨(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_openGLUtil ↩ (OpenGLUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_scaledImage ↩ (Jm_addImage_1__hO ⟨l_openGLUtil, l_scaledImage⟩)
+    l_scaledImage ↩ (Jm_addImage_1__hO__xImage ⟨l_openGLUtil, l_scaledImage⟩)
     "jR" ! 0 = jexc
-    l_copyOfScaledImage ↩ (Jm_createImageForRotation_1__hO ⟨l_imageCopyUtil, l_scaledImage⟩)
+    l_copyOfScaledImage ↩ (Jm_createImageForRotation_1__hO__xImage ⟨l_imageCopyUtil, l_scaledImage⟩)
     "jR" ! 0 = jexc
     (((Jgetf_dx ⟨(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩) ≠ 0) ◶ ⟨{𝕤 ⋄ ((Jgetf_dy ⟨(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩) ≠ 0)}, 1⟩ @) ◶ ⟨{𝕤
       (AllBinaryJ2SEImageRotationAnimation__new_5 ⟨l_scaledImage, l_copyOfScaledImage, (AngleInfo__s_getInstance_1__hI ⟨(AllBinaryJ2SEImageRotationAnimationFactory__uget_angleIncrementP ⟨this⟩)⟩), (Jgetf_TOTAL_ANGLE ⟨(AngleFactory__s_getInstance_0 ⟨⟩)⟩), (Jm_getOrCreateInstance_0 ⟨(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationBehaviorFactory ⟨this⟩)⟩)⟩)

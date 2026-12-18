@@ -62,38 +62,38 @@ ImagePersistanceUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ImagePersistanceUtil__clinit ⟨⟩)
   (ImagePersistanceUtil__sget_instance ⟨⟩)
 }
-ImagePersistanceUtil__m_saveWithBatik_2__pOO ← {𝕊 ⟨this, p_file, p_bufferedImage⟩:
+ImagePersistanceUtil__m_saveWithBatik_2__pOO__xAbFile_BufferedImage ← {𝕊 ⟨this, p_file, p_bufferedImage⟩:
   l_file ← 0
   l_bufferedImage ← 0
   l_batikPNGImageWriter ← 0
   l_fileOutputStream ← 0
-  jsave_N69321 ← 0
+  jsave_N69347 ← 0
   jrval ← 0
   {𝕤
     l_file ↩ p_file
     l_bufferedImage ↩ p_bufferedImage
     l_batikPNGImageWriter ↩ (PNGImageWriter__new_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_fileOutputStream ↩ (AbFileOutputStream__s_createFromAbFile_1__hO ⟨l_file⟩)
+    l_fileOutputStream ↩ (AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_file⟩)
     "jR" ! 0 = jexc
-    (Jm_writeImage_2__hOO ⟨l_batikPNGImageWriter, l_bufferedImage, l_fileOutputStream⟩)
+    (Jm_writeImage_2__hOO__xBufferedImage_AbFileOutputStream ⟨l_batikPNGImageWriter, l_bufferedImage, l_fileOutputStream⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           "jB" ! 0
-            (Jm_writeImage_2__hOO ⟨l_batikPNGImageWriter, l_bufferedImage, l_fileOutputStream⟩)
+            (Jm_writeImage_2__hOO__xBufferedImage_AbFileOutputStream ⟨l_batikPNGImageWriter, l_bufferedImage, l_fileOutputStream⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
-    jsave_N69321 ↩ jexc
+    jsave_N69347 ↩ jexc
     jexc ↩ 0
     (Jm_flush_0 ⟨l_fileOutputStream⟩)
     "jR" ! 0 = jexc
-    (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_fileOutputStream⟩)
+    (Jm_close_1__hO__xAbFileOutputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_fileOutputStream⟩)
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N69321
+      jexc ↩ jsave_N69347
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(ImagePersistanceUtil__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_22a7280741b2877f"⟩)⟩), (Jm_getAbsolutePath_0 ⟨l_file⟩)⟩), this, (Jgetf_SAVE ⟨(ImagePersistanceUtil__uget_commonStrings ⟨this⟩)⟩)⟩)
@@ -101,19 +101,19 @@ ImagePersistanceUtil__m_saveWithBatik_2__pOO ← {𝕊 ⟨this, p_file, p_buffer
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImagePersistanceUtil__m_saveWithImageIO_2__pSO ← {𝕊 ⟨this, p_filePath, p_bufferedImage⟩:
+ImagePersistanceUtil__m_saveWithImageIO_2__pSO__xString_BufferedImage ← {𝕊 ⟨this, p_filePath, p_bufferedImage⟩:
   l_filePath ← 0
   l_bufferedImage ← 0
   jrval ← 0
   {𝕤
     l_filePath ↩ p_filePath
     l_bufferedImage ↩ p_bufferedImage
-    (Jm_saveWithImageIO_2__hOO ⟨this, (File__new_1 ⟨l_filePath⟩), l_bufferedImage⟩)
+    (Jm_saveWithImageIO_2__hOO__xFile_BufferedImage ⟨this, (File__new_1 ⟨l_filePath⟩), l_bufferedImage⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImagePersistanceUtil__m_saveWithImageIO_2__pOO ← {𝕊 ⟨this, p_file, p_bufferedImage⟩:
+ImagePersistanceUtil__m_saveWithImageIO_2__pOO__xFile_BufferedImage ← {𝕊 ⟨this, p_file, p_bufferedImage⟩:
   l_file ← 0
   l_bufferedImage ← 0
   l_writer ← 0
@@ -121,7 +121,7 @@ ImagePersistanceUtil__m_saveWithImageIO_2__pOO ← {𝕊 ⟨this, p_file, p_buff
   l_iter ← 0
   l_iwp ← 0
   l_e ← 0
-  jsave_N69786 ← 0
+  jsave_N69812 ← 0
   l_e2 ← 0
   jrval ← 0
   {𝕤
@@ -145,11 +145,11 @@ ImagePersistanceUtil__m_saveWithImageIO_2__pOO ← {𝕊 ⟨this, p_file, p_buff
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_ios ↩ (ImageIO__s_createImageOutputStream_1__hO ⟨l_file⟩)
+          l_ios ↩ (ImageIO__s_createImageOutputStream_1__hO__xFile ⟨l_file⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setOutput_1__hO ⟨l_writer, l_ios⟩)
+          (Jm_setOutput_1__hO__xImageOutputStream ⟨l_writer, l_ios⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -185,7 +185,7 @@ ImagePersistanceUtil__m_saveWithImageIO_2__pOO ← {𝕊 ⟨this, p_file, p_buff
       (Jm_put_4__hSOSU ⟨(ImagePersistanceUtil__uget_logUtil ⟨this⟩), (Jgetf_EXCEPTION ⟨(ImagePersistanceUtil__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_SAVE ⟨(ImagePersistanceUtil__uget_commonStrings ⟨this⟩)⟩), l_e⟩)
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
-    jsave_N69786 ↩ jexc
+    jsave_N69812 ↩ jexc
     jexc ↩ 0
     {𝕤
       {𝕤
@@ -199,7 +199,7 @@ ImagePersistanceUtil__m_saveWithImageIO_2__pOO ← {𝕊 ⟨this, p_file, p_buff
               {𝕤
                 1 ◶ ⟨0, {𝕤
                   {𝕤
-                    (Jm_putF_3__hSOS ⟨(ImagePersistanceUtil__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_ios⟩), l_ios, (Jgetf_CLOSE ⟨(ImagePersistanceUtil__uget_commonStrings ⟨this⟩)⟩)⟩)
+                    (Jm_putF_3__hSOS__xString_ImageOutputStream_String ⟨(ImagePersistanceUtil__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_ios⟩), l_ios, (Jgetf_CLOSE ⟨(ImagePersistanceUtil__uget_commonStrings ⟨this⟩)⟩)⟩)
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
@@ -244,7 +244,7 @@ ImagePersistanceUtil__m_saveWithImageIO_2__pOO ← {𝕊 ⟨this, p_file, p_buff
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_IOException⟩))}⟩ @) @
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N69786
+      jexc ↩ jsave_N69812
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0

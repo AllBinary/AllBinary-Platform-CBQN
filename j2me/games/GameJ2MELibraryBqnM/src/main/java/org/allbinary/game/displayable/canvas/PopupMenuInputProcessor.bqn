@@ -67,7 +67,7 @@ PopupMenuInputProcessor__new_4 ← {𝕊 ⟨p_gameKeyEventList, p_playerInputId,
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PopupMenuInputProcessor__m_init_1__pO ← {𝕊 ⟨this, p_rectangle⟩:
+PopupMenuInputProcessor__m_init_1__pO__xRectangle ← {𝕊 ⟨this, p_rectangle⟩:
   l_rectangle ← 0
   l_rectangle ↩ p_rectangle
   (PopupMenuInputProcessor__uset_rectangle ⟨this, l_rectangle⟩)
@@ -97,7 +97,7 @@ PopupMenuInputProcessor__m_processInputList_0 ← {𝕊 ⟨this⟩:
   l_key ← 0
   l_gameKeyEvent ← 0
   l_index ← 0
-  jfirst_N82819 ← 0
+  jfirst_N82909 ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
@@ -116,11 +116,11 @@ PopupMenuInputProcessor__m_processInputList_0 ← {𝕊 ⟨this⟩:
           l_key ↩ 0
           l_gameKeyEvent ↩ 0
           l_index ↩ 0
-          jfirst_N82819 ↩ 1
+          jfirst_N82909 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N82819)) @
-          jfirst_N82819 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N82909)) @
+          jfirst_N82909 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -139,8 +139,8 @@ PopupMenuInputProcessor__m_processInputList_0 ← {𝕊 ⟨this⟩:
                 }⍟(l_gameKeyEvent ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N82819)) @
-                  jfirst_N82819 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N82909)) @
+                  jfirst_N82909 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -187,7 +187,7 @@ PopupMenuInputProcessor__m_processMotionInputs_0 ← {𝕊 ⟨this⟩:
     {𝕤
       l_motionGestureEvent ↩ (Jr_aget ⟨(Jgetf_objectArray ⟨(PopupMenuInputProcessor__uget_motionGestureEventList ⟨this⟩)⟩), l_lastIndex⟩)
       "jR" ! 0 = jexc
-      (Jm_processMotionInput_1__hO ⟨this, l_motionGestureEvent⟩)
+      (Jm_processMotionInput_1__hO__xMotionGestureEvent ⟨this, l_motionGestureEvent⟩)
       "jR" ! 0 = jexc
     }⍟(l_lastIndex ≥ 0) @
     (Jm_clear_0 ⟨(PopupMenuInputProcessor__uget_motionGestureEventList ⟨this⟩)⟩)
@@ -195,7 +195,7 @@ PopupMenuInputProcessor__m_processMotionInputs_0 ← {𝕊 ⟨this⟩:
     l_lastIndex
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PopupMenuInputProcessor__m_processMotionInput_1__pO ← {𝕊 ⟨this, p_motionGestureEvent⟩:
+PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent ← {𝕊 ⟨this, p_motionGestureEvent⟩:
   l_motionGestureEvent ← 0
   l_touchMotionGestureFactory ← 0
   l_motionGestureInput ← 0

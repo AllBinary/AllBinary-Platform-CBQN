@@ -67,7 +67,7 @@ PostGameCommandFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PostGameCommandFactory__m_addCommands_1__pO ← {𝕊 ⟨this, p_canvas⟩:
+PostGameCommandFactory__m_addCommands_1__pO__xCanvas ← {𝕊 ⟨this, p_canvas⟩:
   l_canvas ← 0
   l_canvas ↩ p_canvas
   0

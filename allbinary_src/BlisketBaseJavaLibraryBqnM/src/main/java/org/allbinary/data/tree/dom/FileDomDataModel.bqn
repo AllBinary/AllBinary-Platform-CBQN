@@ -52,7 +52,7 @@ FileDomDataModel__new_1 ← {𝕊 ⟨p_file⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileDomDataModel__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+FileDomDataModel__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_tableMappingInterface ← 0
   l_hashMap ← 0
@@ -63,7 +63,7 @@ FileDomDataModel__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     l_hashMap ↩ (Jm_toHashMap_0 ⟨l_tableMappingInterface⟩)
     "jR" ! 0 = jexc
-    (ModDomHelper__s_createNodeWithValueNodes_3__hOSO ⟨l_document, (Jr_str ⟨(Jr_lit ⟨"jls_aca5337dca3de218"⟩)⟩), l_hashMap⟩)
+    (ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (Jr_str ⟨(Jr_lit ⟨"jls_aca5337dca3de218"⟩)⟩), l_hashMap⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 # The String literals (UTF-16 code units) of this file

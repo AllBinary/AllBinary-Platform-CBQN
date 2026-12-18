@@ -98,7 +98,7 @@ TransformInfoObjectConfig__init_2 ← {𝕊 ⟨this, p_transformInfoInterface, p
     l_node ↩ (DomSearchHelper__s_getNodeNoThrow_2__hSU ⟨(Jgetf_NAME ⟨(OutputTypeData__s_getInstance_0 ⟨⟩)⟩), (Jm_getChildNodes_0 ⟨(Jm_getRootNode_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_setOutputTypeName_1__hS ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_node⟩)⟩)
+      (Jm_setOutputTypeName_1__hS ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_node⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(l_node ≠ 0) @
     {𝕤
@@ -158,7 +158,7 @@ TransformInfoObjectConfig__init_3 ← {𝕊 ⟨this, p_transformInfoInterface, p
     "jR" ! 0 = jexc
     l_objectConfigNode ↩ (Jm_item_1__hI ⟨(Jm_getElementsByTagName_1__hS ⟨(TransformInfoObjectConfig__uget_document ⟨this⟩), (Jgetf_NAME ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩)⟩), 0⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_objectConfigNode, l_configNameAttr⟩)
+    (Jm_appendChild_1__hO__xAttr ⟨l_objectConfigNode, l_configNameAttr⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_stringBuffer ↩ (StringMaker__new_0 ⟨⟩)
@@ -201,7 +201,7 @@ TransformInfoObjectConfig__m_createDocument_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_objectConfigNode ↩ (Jm_createElement_1__hS ⟨(TransformInfoObjectConfig__uget_document ⟨this⟩), (Jgetf_NAME ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨(TransformInfoObjectConfig__uget_document ⟨this⟩), l_objectConfigNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨(TransformInfoObjectConfig__uget_document ⟨this⟩), l_objectConfigNode⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -212,19 +212,19 @@ TransformInfoObjectConfig__m_getTransformInfoInterface_0 ← {𝕊 ⟨this⟩:
 TransformInfoObjectConfig__m_toXmlDoc_0 ← {𝕊 ⟨this⟩:
   (TransformInfoObjectConfig__uget_document ⟨this⟩)
 }
-TransformInfoObjectConfig__m_setDocument_1__pO ← {𝕊 ⟨this, p_document⟩:
+TransformInfoObjectConfig__m_setDocument_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   (TransformInfoObjectConfig__uset_document ⟨this, l_document⟩)
   0
 }
-TransformInfoObjectConfig__m_containsView_1__pO ← {𝕊 ⟨this, p_transformInfoInterface⟩:
+TransformInfoObjectConfig__m_containsView_1__pO__xTransformInfoInterface ← {𝕊 ⟨this, p_transformInfoInterface⟩:
   l_transformInfoInterface ← 0
   l_objectConfigNode ← 0
   l_viewNodeList ← 0
   l_numberOfViews ← 0
   l_index ← 0
-  jfirst_N73165 ← 0
+  jfirst_N74293 ← 0
   l_viewNode ← 0
   l_viewAttributes ← 0
   l_attrNode ← 0
@@ -238,11 +238,11 @@ TransformInfoObjectConfig__m_containsView_1__pO ← {𝕊 ⟨this, p_transformIn
     l_numberOfViews ↩ (Jm_getLength_0 ⟨l_viewNodeList⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N73165 ↩ 1
+    jfirst_N74293 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73165)) @
-    jfirst_N73165 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N74293)) @
+    jfirst_N74293 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_numberOfViews))) ◶ ⟨0, {𝕤
@@ -264,8 +264,8 @@ TransformInfoObjectConfig__m_containsView_1__pO ← {𝕊 ⟨this, p_transformIn
           }⍟((Jm_compareTo_1__hU ⟨(Jm_getName_0 ⟨l_transformInfoInterface⟩), (Jm_getValue_0 ⟨l_attrNode⟩)⟩) = 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73165)) @
-            jfirst_N73165 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N74293)) @
+            jfirst_N74293 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -347,7 +347,7 @@ TransformInfoObjectConfig__m_getTransformDomNodes_1__pS ← {𝕊 ⟨this, p_nod
   l_viewNodeVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N74757 ← 0
+  jfirst_N75885 ← 0
   l_viewNode ← 0
   jrval ← 0
   {𝕤
@@ -359,11 +359,11 @@ TransformInfoObjectConfig__m_getTransformDomNodes_1__pS ← {𝕊 ⟨this, p_nod
     l_size ↩ (Jm_size_0 ⟨l_viewNodeVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N74757 ↩ 1
+    jfirst_N75885 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N74757)) @
-    jfirst_N74757 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75885)) @
+    jfirst_N75885 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -371,14 +371,14 @@ TransformInfoObjectConfig__m_getTransformDomNodes_1__pS ← {𝕊 ⟨this, p_nod
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨l_viewVector, (TransformInfoDomNode__new_1 ⟨l_viewNode⟩)⟩)
+          (Jm_add_1__hO__xTransformInfoDomNode ⟨l_viewVector, (TransformInfoDomNode__new_1 ⟨l_viewNode⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74757)) @
-            jfirst_N74757 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75885)) @
+            jfirst_N75885 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -393,7 +393,7 @@ TransformInfoObjectConfig__m_getTransforms_1__pS ← {𝕊 ⟨this, p_nodeName�
   l_viewNodeVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N75154 ← 0
+  jfirst_N76282 ← 0
   l_viewNode ← 0
   jrval ← 0
   {𝕤
@@ -405,11 +405,11 @@ TransformInfoObjectConfig__m_getTransforms_1__pS ← {𝕊 ⟨this, p_nodeName�
     l_size ↩ (Jm_size_0 ⟨l_viewNodeVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N75154 ↩ 1
+    jfirst_N76282 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75154)) @
-    jfirst_N75154 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N76282)) @
+    jfirst_N76282 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -423,8 +423,8 @@ TransformInfoObjectConfig__m_getTransforms_1__pS ← {𝕊 ⟨this, p_nodeName�
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75154)) @
-            jfirst_N75154 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76282)) @
+            jfirst_N76282 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -441,7 +441,7 @@ TransformInfoObjectConfig__m_getTransformsGroup_1__pS ← {𝕊 ⟨this, p_group
   l_componentsNode ← 0
   l_length ← 0
   l_index ← 0
-  jfirst_N76007 ← 0
+  jfirst_N77135 ← 0
   l_node ← 0
   l_attributes ← 0
   l_attrNode ← 0
@@ -449,7 +449,7 @@ TransformInfoObjectConfig__m_getTransformsGroup_1__pS ← {𝕊 ⟨this, p_group
   l_viewNodeVector ← 0
   l_numberOfViews ← 0
   l_size ← 0
-  jfirst_N76645 ← 0
+  jfirst_N77773 ← 0
   l_viewNode ← 0
   jrval ← 0
   {𝕤
@@ -480,11 +480,11 @@ TransformInfoObjectConfig__m_getTransformsGroup_1__pS ← {𝕊 ⟨this, p_group
       l_length ↩ (Jm_getLength_0 ⟨l_componentsNodeList⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N76007 ↩ 1
+      jfirst_N77135 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N76007)) @
-      jfirst_N76007 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N77135)) @
+      jfirst_N77135 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_length))) ◶ ⟨0, {𝕤
@@ -510,8 +510,8 @@ TransformInfoObjectConfig__m_getTransformsGroup_1__pS ← {𝕊 ⟨this, p_group
             }⍟((Jm_compareTo_1__hS ⟨l_value, l_group⟩) = 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N76007)) @
-              jfirst_N76007 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N77135)) @
+              jfirst_N77135 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -528,11 +528,11 @@ TransformInfoObjectConfig__m_getTransformsGroup_1__pS ← {𝕊 ⟨this, p_group
       l_size ↩ (Jm_size_0 ⟨l_viewNodeVector⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N76645 ↩ 1
+      jfirst_N77773 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N76645)) @
-      jfirst_N76645 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N77773)) @
+      jfirst_N77773 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -540,14 +540,14 @@ TransformInfoObjectConfig__m_getTransformsGroup_1__pS ← {𝕊 ⟨this, p_group
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_add_1__hO ⟨l_viewVector, (TransformInfoDomNode__new_1 ⟨l_viewNode⟩)⟩)
+            (Jm_add_1__hO__xTransformInfoDomNode ⟨l_viewVector, (TransformInfoDomNode__new_1 ⟨l_viewNode⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N76645)) @
-              jfirst_N76645 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N77773)) @
+              jfirst_N77773 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -587,16 +587,16 @@ TransformInfoObjectConfig__m_getInputOutputTypeName_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_node ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(Jgetf_NAME ⟨(InputOutputTypeData__s_getInstance_0 ⟨⟩)⟩), (Jm_getChildNodes_0 ⟨(Jm_getRootNode_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_node⟩)
+    (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_node⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 TransformInfoObjectConfig__m_getInputOutputTypeFile_0 ← {𝕊 ⟨this⟩:
   l_node ← 0
   jrval ← 0
   {𝕤
-    l_node ↩ (DomSearchHelper__s_getNode_2__hUU ⟨(Jgetf_FILE ⟨(InputOutputTypeData__s_getInstance_0 ⟨⟩)⟩), (Jm_getChildNodes_0 ⟨(Jm_getRootNode_0 ⟨this⟩)⟩)⟩)
+    l_node ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(Jgetf_FILE ⟨(InputOutputTypeData__s_getInstance_0 ⟨⟩)⟩), (Jm_getChildNodes_0 ⟨(Jm_getRootNode_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_node⟩)
+    (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_node⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 TransformInfoObjectConfig__m_getImportUriPath_0 ← {𝕊 ⟨this⟩:
@@ -605,7 +605,7 @@ TransformInfoObjectConfig__m_getImportUriPath_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_node ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(Jgetf_ROOT_IMPORT_URI ⟨(XslData__s_getInstance_0 ⟨⟩)⟩), (Jm_getChildNodes_0 ⟨(Jm_getRootNode_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_node⟩)
+    (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_node⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 TransformInfoObjectConfig__m_toString_0 ← {𝕊 ⟨this⟩:

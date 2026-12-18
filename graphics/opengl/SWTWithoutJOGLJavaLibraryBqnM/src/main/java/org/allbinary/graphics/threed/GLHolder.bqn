@@ -54,12 +54,12 @@ GLHolder__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GLHolder__m_runOnSurfaceCreated_1__pO ← {𝕊 ⟨this, p_renderer⟩:
+GLHolder__m_runOnSurfaceCreated_1__pO__xAny ← {𝕊 ⟨this, p_renderer⟩:
   l_renderer ← 0
   l_renderer ↩ p_renderer
   0
 }
-GLHolder__m_runOnSurfaceChanged_3__pOII ← {𝕊 ⟨this, p_renderer, p_width, p_height⟩:
+GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int ← {𝕊 ⟨this, p_renderer, p_width, p_height⟩:
   l_renderer ← 0
   l_width ← 0
   l_height ← 0
@@ -68,7 +68,7 @@ GLHolder__m_runOnSurfaceChanged_3__pOII ← {𝕊 ⟨this, p_renderer, p_width, 
   l_height ↩ p_height
   0
 }
-GLHolder__m_run_1__pO ← {𝕊 ⟨this, p_renderer⟩:
+GLHolder__m_run_1__pO__xAny ← {𝕊 ⟨this, p_renderer⟩:
   l_renderer ← 0
   l_renderer ↩ p_renderer
   0

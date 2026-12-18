@@ -79,7 +79,7 @@ GameNotificationEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨this⟩:
     (BasicEventHandler__m_removeAllListeners_0 ⟨this⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_addListenerInterface_1__hO ⟨this, l_eventListenerInterface⟩)
+      (Jm_addListenerInterface_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
       "jR" ! 0 = jexc
     }⍟(≠´ ⟨l_eventListenerInterface, (NullEventListener__sget_NULL_EVENT_LISTENER ⟨⟩)⟩) @
     0
@@ -89,7 +89,7 @@ GameNotificationEventHandler__s_getInstance_0 ← {𝕊 ⟨⟩:
   (GameNotificationEventHandler__clinit ⟨⟩)
   (GameNotificationEventHandler__sget_instance ⟨⟩)
 }
-GameNotificationEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_gameNotificationListenerInterface ← 0
@@ -99,7 +99,7 @@ GameNotificationEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject,
     l_eventListenerInterface ↩ p_eventListenerInterface
     (0 ≠ (Jnot ⟨(GameNotificationEventHandler__uget_enabled ⟨this⟩)⟩)) ◶ ⟨{𝕤
       l_gameNotificationListenerInterface ↩ l_eventListenerInterface
-      (Jm_onGameNotificationEvent_1__hO ⟨l_gameNotificationListenerInterface, l_eventObject⟩)
+      (Jm_onGameNotificationEvent_1__hO__xGameNotificationEvent ⟨l_gameNotificationListenerInterface, l_eventObject⟩)
       "jR" ! 0 = jexc
       0
     }, {𝕤

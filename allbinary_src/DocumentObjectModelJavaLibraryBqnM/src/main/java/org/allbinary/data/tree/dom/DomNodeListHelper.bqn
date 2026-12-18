@@ -52,7 +52,7 @@ DomNodeListHelper__s_getVector_1__pO ← {𝕊 ⟨p_nodeList⟩:
   l_vector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N67539 ← 0
+  jfirst_N67641 ← 0
   jrval ← 0
   {𝕤
     (DomNodeListHelper__clinit ⟨⟩)
@@ -62,11 +62,11 @@ DomNodeListHelper__s_getVector_1__pO ← {𝕊 ⟨p_nodeList⟩:
     l_size ↩ (Jm_getLength_0 ⟨l_nodeList⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N67539 ↩ 1
+    jfirst_N67641 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N67539)) @
-    jfirst_N67539 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N67641)) @
+    jfirst_N67641 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -76,8 +76,8 @@ DomNodeListHelper__s_getVector_1__pO ← {𝕊 ⟨p_nodeList⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N67539)) @
-            jfirst_N67539 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N67641)) @
+            jfirst_N67641 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

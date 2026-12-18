@@ -47,7 +47,7 @@ TouchButtonVisitor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TouchButtonVisitor__m_process_2__pOS ← {𝕊 ⟨this, p_touchButtonInput, p_string⟩:
+TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String ← {𝕊 ⟨this, p_touchButtonInput, p_string⟩:
   l_touchButtonInput ← 0
   l_string ← 0
   l_touchButtonInput ↩ p_touchButtonInput

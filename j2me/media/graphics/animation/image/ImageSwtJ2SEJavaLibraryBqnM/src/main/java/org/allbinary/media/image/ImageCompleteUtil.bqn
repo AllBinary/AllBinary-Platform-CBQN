@@ -62,7 +62,7 @@ ImageCompleteUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ImageCompleteUtil__clinit ⟨⟩)
   (ImageCompleteUtil__sget_instance ⟨⟩)
 }
-ImageCompleteUtil__m_waitForImage_2__pOS ← {𝕊 ⟨this, p_image, p_name⟩:
+ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String ← {𝕊 ⟨this, p_image, p_name⟩:
   l_image ← 0
   l_name ← 0
   l_image ↩ p_image

@@ -118,7 +118,7 @@ WeblisketFinder__m_findAll_1__pS ← {𝕊 ⟨this, p_path⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WeblisketFinder__m_getInstallationPath_1__pO ← {𝕊 ⟨this, p_file⟩:
+WeblisketFinder__m_getInstallationPath_1__pO__xAbFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   l_filePath ← 0
   l_end ← 0

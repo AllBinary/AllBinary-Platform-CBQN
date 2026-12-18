@@ -52,7 +52,7 @@ LoadGameForm__init_4 ← {𝕊 ⟨this, p_commandListener, p_title, p_backgrounB
     "jR" ! 0 = jexc
     (Jm_update_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_initCommands_1__hO ⟨this, l_commandListener⟩)
+    (Jm_initCommands_1__hO__xCommandListener ⟨this, l_commandListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -68,7 +68,7 @@ LoadGameForm__new_4 ← {𝕊 ⟨p_commandListener, p_title, p_backgrounBasicCol
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LoadGameForm__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+LoadGameForm__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   l_gameCommandsFactory ← 0
   jrval ← 0
@@ -84,7 +84,7 @@ LoadGameForm__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
     "jR" ! 0 = jexc
     (Jm_addCommand_1__hU ⟨this, (Jgetf_CLOSE_AND_SHOW_GAME_CANVAS ⟨l_gameCommandsFactory⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCommandListener_1__hO ⟨this, l_cmdListener⟩)
+    (Jm_setCommandListener_1__hO__xCommandListener ⟨this, l_cmdListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -102,7 +102,7 @@ LoadGameForm__m_update_0 ← {𝕊 ⟨this⟩:
       "jR" ! 0 = jexc
       (LoadGameForm__uset_areChoices ⟨this, 0⟩)
     }, {𝕤
-      (Jm_add_3__hOSI ⟨this, l_list, (Jr_str ⟨(Jr_lit ⟨"jls_42f6c435eac3d83b"⟩)⟩), (Choice__sget_EXCLUSIVE ⟨⟩)⟩)
+      (Jm_add_3__hOSI__xBasicArrayList_String_int ⟨this, l_list, (Jr_str ⟨(Jr_lit ⟨"jls_42f6c435eac3d83b"⟩)⟩), (Choice__sget_EXCLUSIVE ⟨⟩)⟩)
       "jR" ! 0 = jexc
       (LoadGameForm__uset_areChoices ⟨this, 1⟩)
     }⟩ @
@@ -111,7 +111,7 @@ LoadGameForm__m_update_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LoadGameForm__m_add_3__pOSI ← {𝕊 ⟨this, p_list, p_name, p_option⟩:
+LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int ← {𝕊 ⟨this, p_list, p_name, p_option⟩:
   l_list ← 0
   l_name ← 0
   l_option ← 0
@@ -121,7 +121,7 @@ LoadGameForm__m_add_3__pOSI ← {𝕊 ⟨this, p_list, p_name, p_option⟩:
     l_list ↩ p_list
     l_name ↩ p_name
     l_option ↩ p_option
-    l_choiceGroup ↩ (Jm_getChoiceGroup_3__hOSI ⟨this, l_list, l_name, l_option⟩)
+    l_choiceGroup ↩ (Jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int ⟨this, l_list, l_name, l_option⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_setSelectedIndex_2__hIZ ⟨l_choiceGroup, 0, 1⟩)
@@ -132,7 +132,7 @@ LoadGameForm__m_add_3__pOSI ← {𝕊 ⟨this, p_list, p_name, p_option⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LoadGameForm__m_getChoiceGroup_3__pOSI ← {𝕊 ⟨this, p_list, p_name, p_option⟩:
+LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int ← {𝕊 ⟨this, p_list, p_name, p_option⟩:
   l_list ← 0
   l_name ← 0
   l_option ← 0
@@ -141,7 +141,7 @@ LoadGameForm__m_getChoiceGroup_3__pOSI ← {𝕊 ⟨this, p_list, p_name, p_opti
   l_choiceGroup ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N80747 ← 0
+  jfirst_N81226 ← 0
   l_anyType ← 0
   jrval ← 0
   {𝕤
@@ -155,11 +155,11 @@ LoadGameForm__m_getChoiceGroup_3__pOSI ← {𝕊 ⟨this, p_list, p_name, p_opti
     l_size ↩ (Jm_size_0 ⟨l_list⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N80747 ↩ 1
+    jfirst_N81226 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N80747)) @
-    jfirst_N80747 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N81226)) @
+    jfirst_N81226 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -177,8 +177,8 @@ LoadGameForm__m_getChoiceGroup_3__pOSI ← {𝕊 ⟨this, p_list, p_name, p_opti
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N80747)) @
-            jfirst_N80747 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N81226)) @
+            jfirst_N81226 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

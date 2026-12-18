@@ -54,9 +54,9 @@ WaypointLayer__init_10 ← {𝕊 ⟨this, p_remoteInfo, p_parentLayer, p_groupIn
     (AdvancedRTSGameLayer__init_18 ⟨this, l_remoteInfo, l_parentLayer, (AdvancedRTSProperties__s_createProperties_0 ⟨⟩), l_groupInterface, l_rootName, l_name, (Health__new_1 ⟨1000⟩), (NullRTSFormInputFactory__s_getInstance_0 ⟨⟩), l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_animationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_x, l_y, (TileLayerPositionIntoViewPosition__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (WaypointLayer__initFields ⟨this⟩)
-    (Jm_setCollidableInferface_1__hO ⟨this, (CollidableWaypointBehavior__new_1 ⟨1⟩)⟩)
+    (Jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior ⟨this, (CollidableWaypointBehavior__new_1 ⟨1⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setWaypoint_1__hO ⟨(Jm_getWaypointBehavior_0 ⟨this⟩), (Waypoint__new_2 ⟨this, (AttackSound__s_getInstance_0 ⟨⟩)⟩)⟩)
+    (Jm_setWaypoint_1__hO__xWaypoint ⟨(Jm_getWaypointBehavior_0 ⟨this⟩), (Waypoint__new_2 ⟨this, (AttackSound__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setAnimationInterface_1__hU ⟨this, (WaypointLayer__uget_indexedButShouldBeRotationAnimationInterface ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -74,30 +74,30 @@ WaypointLayer__new_10 ← {𝕊 ⟨p_remoteInfo, p_parentLayer, p_groupInterface
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointLayer__m_construct_1__pO ← {𝕊 ⟨this, p_rtsPlayerLayerInterface⟩:
+WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface ← {𝕊 ⟨this, p_rtsPlayerLayerInterface⟩:
   l_rtsPlayerLayerInterface ← 0
   jrval ← 0
   {𝕤
     l_rtsPlayerLayerInterface ↩ p_rtsPlayerLayerInterface
     (WaypointLayer__uset_percentCompleteP ⟨this, 100⟩)
-    (Jm_initVisibility_1__hO ⟨this, l_rtsPlayerLayerInterface⟩)
+    (Jm_initVisibility_1__hO__xRTSPlayerLayerInterface ⟨this, l_rtsPlayerLayerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+WaypointLayer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
     {𝕤
-      (AdvancedRTSGameLayer__m_paint_1__hO ⟨this, l_graphics⟩)
+      (AdvancedRTSGameLayer__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_isVisible_0 ⟨this⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointLayer__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_e ← 0
   jrval ← 0

@@ -62,7 +62,7 @@ LinePathRelativeAnimation__s_getInstance_0 ← {𝕊 ⟨⟩:
   (LinePathRelativeAnimation__clinit ⟨⟩)
   (LinePathRelativeAnimation__sget_instanceC ⟨⟩)
 }
-LinePathRelativeAnimation__m_paint_4__pOOOO ← {𝕊 ⟨this, p_graphics, p_point, p_nextPoint, p_tiledLayer⟩:
+LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer ← {𝕊 ⟨this, p_graphics, p_point, p_nextPoint, p_tiledLayer⟩:
   l_graphics ← 0
   l_point ← 0
   l_nextPoint ← 0

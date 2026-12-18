@@ -55,12 +55,12 @@ GameCanvasPaintHelper__new_1 ← {𝕊 ⟨p_gameCanvas⟩:
 GameCanvasPaintHelper__m_process_0 ← {𝕊 ⟨this⟩:
   0
 }
-GameCanvasPaintHelper__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+GameCanvasPaintHelper__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_draw_1__hO ⟨(GameCanvasPaintHelper__uget_gameCanvas ⟨this⟩), l_graphics⟩)
+    (Jm_draw_1__hO__xGraphics ⟨(GameCanvasPaintHelper__uget_gameCanvas ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

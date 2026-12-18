@@ -37,7 +37,7 @@ TimeLastModifiedView__init_1 ← {𝕊 ⟨this, p_timeLastModified⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (TimeLastModifiedView__initFields ⟨this⟩)
-    (Jm_setTimeLastModified_1__hO ⟨this, l_timeLastModified⟩)
+    (Jm_setTimeLastModified_1__hO__xTimeLastModified ⟨this, l_timeLastModified⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -61,7 +61,7 @@ TimeLastModifiedView__init_b_1 ← {𝕊 ⟨this, p_node⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (TimeLastModifiedView__initFields ⟨this⟩)
-    (Jm_setTimeLastModified_1__hO ⟨this, (TimeLastModified__new_1 ⟨(DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_node⟩)⟩)⟩)
+    (Jm_setTimeLastModified_1__hO__xTimeLastModified ⟨this, (TimeLastModified__new_1 ⟨(DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_node⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -77,15 +77,15 @@ TimeLastModifiedView__new_b_1 ← {𝕊 ⟨p_node⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TimeLastModifiedView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+TimeLastModifiedView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
-  (ModDomHelper__s_createTextNode_3__hOSS ⟨l_document, (Jgetf_TIMECREATED ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩), (Jm_toString_0 ⟨(Jm_getTimeLastModified_0 ⟨this⟩)⟩)⟩)
+  (ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ⟨l_document, (Jgetf_TIMECREATED ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩), (Jm_toString_0 ⟨(Jm_getTimeLastModified_0 ⟨this⟩)⟩)⟩)
 }
 TimeLastModifiedView__m_getTimeLastModified_0 ← {𝕊 ⟨this⟩:
   (TimeLastModifiedView__uget_timeLastModified ⟨this⟩)
 }
-TimeLastModifiedView__m_setTimeLastModified_1__pO ← {𝕊 ⟨this, p_timeLastModified⟩:
+TimeLastModifiedView__m_setTimeLastModified_1__pO__xTimeLastModified ← {𝕊 ⟨this, p_timeLastModified⟩:
   l_timeLastModified ← 0
   l_timeLastModified ↩ p_timeLastModified
   (TimeLastModifiedView__uset_timeLastModified ⟨this, l_timeLastModified⟩)

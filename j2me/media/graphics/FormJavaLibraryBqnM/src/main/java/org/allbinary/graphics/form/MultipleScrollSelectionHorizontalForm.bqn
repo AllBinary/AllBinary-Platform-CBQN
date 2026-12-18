@@ -51,7 +51,7 @@ MultipleScrollSelectionHorizontalForm__s_createForm_7__pSAOOIOO ← {𝕊 ⟨p_t
     l_foregroundBasicColor ↩ p_foregroundBasicColor
     l_scrollSelectionForm ↩ (MultipleScrollSelectionHorizontalForm__new_6 ⟨l_title, l_items, (ItemPaintableFactory__s_getInstance_0 ⟨⟩), l_border, l_backgroundBasicColor, l_foregroundBasicColor⟩)
     "jR" ! 0 = jexc
-    (Jm_init_2__hOO ⟨l_scrollSelectionForm, l_rectangle, l_formType⟩)
+    (Jm_init_2__hOO__xRectangle_FormType ⟨l_scrollSelectionForm, l_rectangle, l_formType⟩)
     "jR" ! 0 = jexc
     l_scrollSelectionForm
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -93,7 +93,7 @@ MultipleScrollSelectionHorizontalForm__new_6 ← {𝕊 ⟨p_title, p_items, p_fo
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
@@ -105,7 +105,7 @@ MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO ← {𝕊 ⟨this, p_gra
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultipleScrollSelectionHorizontalForm__m_init_2__pOO ← {𝕊 ⟨this, p_rectangle, p_formType⟩:
+MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType ← {𝕊 ⟨this, p_rectangle, p_formType⟩:
   l_rectangle ← 0
   l_formType ← 0
   l_formTypeFactory ← 0
@@ -113,7 +113,7 @@ MultipleScrollSelectionHorizontalForm__m_init_2__pOO ← {𝕊 ⟨this, p_rectan
   {𝕤
     l_rectangle ↩ p_rectangle
     l_formType ↩ p_formType
-    (ScrollSelectionForm__m_init_2__hOO ⟨this, l_rectangle, l_formType⟩)
+    (ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType ⟨this, l_rectangle, l_formType⟩)
     "jR" ! 0 = jexc
     l_formTypeFactory ↩ (FormTypeFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -135,7 +135,7 @@ MultipleScrollSelectionHorizontalForm__m_init_2__pOO ← {𝕊 ⟨this, p_rectan
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -150,7 +150,7 @@ MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO ← {𝕊 ⟨th
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_dx, p_dy⟩:
+MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_dx, p_dy⟩:
   l_graphics ← 0
   l_index ← 0
   l_item ← 0
@@ -164,15 +164,15 @@ MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII ← {𝕊 ⟨
     l_item ↩ p_item
     l_dx ↩ p_dx
     l_dy ↩ p_dy
-    l_dx2 ↩ (Ji ⟨(+´ ⟨(Jm_paintItem_5__hOIOII ⟨this, l_graphics, l_index, l_item, l_dx, l_dy⟩), (MultipleScrollSelectionHorizontalForm__uget_border ⟨this⟩)⟩)⟩)
+    l_dx2 ↩ (Ji ⟨(+´ ⟨(Jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int ⟨this, l_graphics, l_index, l_item, l_dx, l_dy⟩), (MultipleScrollSelectionHorizontalForm__uget_border ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_4__hOIII ⟨(MultipleScrollSelectionHorizontalForm__uget_paintable ⟨this⟩), l_graphics, l_index, l_dx, l_dy⟩)
+    (Jm_paint_4__hOIII__xGraphics_int_int_int ⟨(MultipleScrollSelectionHorizontalForm__uget_paintable ⟨this⟩), l_graphics, l_index, l_dx, l_dy⟩)
     "jR" ! 0 = jexc
     l_dx ↩ l_dx2
     l_dx
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_dx, p_dy⟩:
+MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_dx, p_dy⟩:
   l_graphics ← 0
   l_index ← 0
   l_item ← 0
@@ -185,9 +185,9 @@ MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII ← {𝕊 ⟨th
     l_item ↩ p_item
     l_dx ↩ p_dx
     l_dy ↩ p_dy
-    (Jm_paintItem_5__hOIOII ⟨this, l_graphics, l_index, l_item, l_dx, l_dy⟩)
+    (Jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int ⟨this, l_graphics, l_index, l_item, l_dx, l_dy⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_4__hOIII ⟨(MultipleScrollSelectionHorizontalForm__uget_paintable ⟨this⟩), l_graphics, l_index, l_dx, l_dy⟩)
+    (Jm_paint_4__hOIII__xGraphics_int_int_int ⟨(MultipleScrollSelectionHorizontalForm__uget_paintable ⟨this⟩), l_graphics, l_index, l_dx, l_dy⟩)
     "jR" ! 0 = jexc
     l_dx
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -195,7 +195,7 @@ MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII ← {𝕊 ⟨th
 MultipleScrollSelectionHorizontalForm__m_getStartIndex_0 ← {𝕊 ⟨this⟩:
   (Jm_getSelectedIndex_0 ⟨this⟩)
 }
-MultipleScrollSelectionHorizontalForm__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_start ← 0
   l_size ← 0
@@ -203,12 +203,12 @@ MultipleScrollSelectionHorizontalForm__m_paint_1__pO ← {𝕊 ⟨this, p_graphi
   l_dy ← 0
   l_item ← 0
   l_index ← 0
-  jfirst_N77537 ← 0
+  jfirst_N77557 ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -222,7 +222,7 @@ MultipleScrollSelectionHorizontalForm__m_paint_1__pO ← {𝕊 ⟨this, p_graphi
           }⍟(jexc ≠ 0) @
           l_dx ↩ (MultipleScrollSelectionHorizontalForm__uget_x ⟨this⟩)
           l_dy ↩ (MultipleScrollSelectionHorizontalForm__uget_y ⟨this⟩)
-          (Jm_paint_1__hO ⟨(MultipleScrollSelectionHorizontalForm__uget_rectPaintable ⟨this⟩), l_graphics⟩)
+          (Jm_paint_1__hO__xGraphics ⟨(MultipleScrollSelectionHorizontalForm__uget_rectPaintable ⟨this⟩), l_graphics⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -232,11 +232,11 @@ MultipleScrollSelectionHorizontalForm__m_paint_1__pO ← {𝕊 ⟨this, p_graphi
           }⍟(jexc ≠ 0) @
           l_item ↩ 0
           l_index ↩ l_start
-          jfirst_N77537 ↩ 1
+          jfirst_N77557 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N77537)) @
-          jfirst_N77537 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N77557)) @
+          jfirst_N77557 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -254,14 +254,14 @@ MultipleScrollSelectionHorizontalForm__m_paint_1__pO ← {𝕊 ⟨this, p_graphi
                   }, {𝕤
                   }⟩ @
                 }⍟(≥´ ⟨l_dx, (Jm_getMaxX_0 ⟨(MultipleScrollSelectionHorizontalForm__uget_rectangle ⟨this⟩)⟩)⟩) @
-                l_dx ↩ (Jm_paint_5__hOIOII ⟨(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable ⟨this⟩), l_graphics, l_index, l_item, l_dx, l_dy⟩)
+                l_dx ↩ (Jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int ⟨(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable ⟨this⟩), l_graphics, l_index, l_item, l_dx, l_dy⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N77537)) @
-                  jfirst_N77537 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N77557)) @
+                  jfirst_N77557 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -270,7 +270,7 @@ MultipleScrollSelectionHorizontalForm__m_paint_1__pO ← {𝕊 ⟨this, p_graphi
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            (Jm_process_1__hO ⟨(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+            (Jm_process_1__hO__xGraphics ⟨(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -64,7 +64,7 @@ CategoryModifierTree__new_1 ← {𝕊 ⟨p_categoryFactoryInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryModifierTree__m_insert_2__pOO ← {𝕊 ⟨this, p_parentCategoryInterface, p_newChildCategoryInterface⟩:
+CategoryModifierTree__m_insert_2__pOO__xCategoryInterface_CategoryInterface ← {𝕊 ⟨this, p_parentCategoryInterface, p_newChildCategoryInterface⟩:
   l_parentCategoryInterface ← 0
   l_newChildCategoryInterface ← 0
   l_directoryToBeCreatedAbPath ← 0
@@ -88,7 +88,7 @@ CategoryModifierTree__m_insert_2__pOO ← {𝕊 ⟨this, p_parentCategoryInterfa
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }, {𝕤
-            (Jm_addChild_1__hO ⟨l_parentCategoryInterface, l_newChildCategoryInterface⟩)
+            (Jm_addChild_1__hO__xCategoryInterface ⟨l_parentCategoryInterface, l_newChildCategoryInterface⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -96,7 +96,7 @@ CategoryModifierTree__m_insert_2__pOO ← {𝕊 ⟨this, p_parentCategoryInterfa
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_create_1__hO ⟨(CategoryModifierTree__uget_directory ⟨this⟩), l_directoryToBeCreatedAbPath⟩)
+            (Jm_create_1__hO__xAbPath ⟨(CategoryModifierTree__uget_directory ⟨this⟩), l_directoryToBeCreatedAbPath⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -106,11 +106,11 @@ CategoryModifierTree__m_insert_2__pOO ← {𝕊 ⟨this, p_parentCategoryInterfa
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_CATEGORY ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-            (Jm_save_1__hO ⟨this, l_parentCategoryInterface⟩)
+            (Jm_save_1__hO__xCategoryInterface ⟨this, l_parentCategoryInterface⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_save_1__hO ⟨this, l_newChildCategoryInterface⟩)
+            (Jm_save_1__hO__xCategoryInterface ⟨this, l_newChildCategoryInterface⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -132,7 +132,7 @@ CategoryModifierTree__m_insert_2__pOO ← {𝕊 ⟨this, p_parentCategoryInterfa
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryModifierTree__m_delete_2__pOO ← {𝕊 ⟨this, p_parentCategoryInterface, p_existingChildCategoryInterface⟩:
+CategoryModifierTree__m_delete_2__pOO__xCategoryInterface_CategoryInterface ← {𝕊 ⟨this, p_parentCategoryInterface, p_existingChildCategoryInterface⟩:
   l_parentCategoryInterface ← 0
   l_existingChildCategoryInterface ← 0
   l_directoryToBeDeletedAbPath ← 0
@@ -150,7 +150,7 @@ CategoryModifierTree__m_delete_2__pOO ← {𝕊 ⟨this, p_parentCategoryInterfa
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }, {𝕤
-            (Jm_addChild_1__hO ⟨l_parentCategoryInterface, l_existingChildCategoryInterface⟩)
+            (Jm_addChild_1__hO__xCategoryInterface ⟨l_parentCategoryInterface, l_existingChildCategoryInterface⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -158,19 +158,19 @@ CategoryModifierTree__m_delete_2__pOO ← {𝕊 ⟨this, p_parentCategoryInterfa
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_delete_1__hO ⟨this, l_existingChildCategoryInterface⟩)
+            (Jm_delete_1__hO__xCategoryInterface ⟨this, l_existingChildCategoryInterface⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_removeChild_1__hO ⟨l_parentCategoryInterface, l_existingChildCategoryInterface⟩)
+            (Jm_removeChild_1__hO__xCategoryInterface ⟨l_parentCategoryInterface, l_existingChildCategoryInterface⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_save_1__hO ⟨this, l_parentCategoryInterface⟩)
+            (Jm_save_1__hO__xCategoryInterface ⟨this, l_parentCategoryInterface⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_remove_1__hO ⟨(CategoryModifierTree__uget_directory ⟨this⟩), l_directoryToBeDeletedAbPath⟩)
+            (Jm_remove_1__hO__xAbPath ⟨(CategoryModifierTree__uget_directory ⟨this⟩), l_directoryToBeDeletedAbPath⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

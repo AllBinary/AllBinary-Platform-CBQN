@@ -69,28 +69,28 @@ BasicColorCacheFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicColorCacheFactory__m_add_1__pO ← {𝕊 ⟨this, p_basicDefaultColor⟩:
+BasicColorCacheFactory__m_add_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicDefaultColor⟩:
   l_basicDefaultColor ← 0
   jrval ← 0
   {𝕤
     l_basicDefaultColor ↩ p_basicDefaultColor
-    (Jm_put_2__hOO ⟨(BasicColorCacheFactory__uget_hashtable ⟨this⟩), (Integer__new_1 ⟨(Jm_intValue_0 ⟨l_basicDefaultColor⟩)⟩), l_basicDefaultColor⟩)
+    (Jm_put_2__hOO__xInteger_BasicColor ⟨(BasicColorCacheFactory__uget_hashtable ⟨this⟩), (Integer__new_1 ⟨(Jm_intValue_0 ⟨l_basicDefaultColor⟩)⟩), l_basicDefaultColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicColorCacheFactory__m_getAndOrCreate_1__pO ← {𝕊 ⟨this, p_integer⟩:
+BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger ← {𝕊 ⟨this, p_integer⟩:
   l_integer ← 0
   l_basicColor ← 0
   jrval ← 0
   {𝕤
     l_integer ↩ p_integer
-    l_basicColor ↩ (Jm_get_1__hO ⟨(BasicColorCacheFactory__uget_hashtable ⟨this⟩), l_integer⟩)
+    l_basicColor ↩ (Jm_get_1__hO__xInteger ⟨(BasicColorCacheFactory__uget_hashtable ⟨this⟩), l_integer⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_basicColor ↩ (Jm_createInstance_1__hI ⟨(BasicColorFactory__s_getInstance_0 ⟨⟩), (Jm_intValue_0 ⟨l_integer⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_put_2__hOO ⟨(BasicColorCacheFactory__uget_hashtable ⟨this⟩), l_integer, l_basicColor⟩)
+      (Jm_put_2__hOO__xInteger_BasicColor ⟨(BasicColorCacheFactory__uget_hashtable ⟨this⟩), l_integer, l_basicColor⟩)
       "jR" ! 0 = jexc
     }⍟(l_basicColor = 0) @
     l_basicColor

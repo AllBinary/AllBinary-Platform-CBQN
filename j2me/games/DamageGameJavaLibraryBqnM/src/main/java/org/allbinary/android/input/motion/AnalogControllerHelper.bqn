@@ -65,7 +65,7 @@ AnalogControllerHelper__new_1 ← {𝕊 ⟨p_reduceTimeFactor⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnalogControllerHelper__m_right_2__pOI ← {𝕊 ⟨this, p_collidableDestroyableDamageableLayer, p_xAnalogValue⟩:
+AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int ← {𝕊 ⟨this, p_collidableDestroyableDamageableLayer, p_xAnalogValue⟩:
   l_collidableDestroyableDamageableLayer ← 0
   l_xAnalogValue ← 0
   jrval ← 0
@@ -80,7 +80,7 @@ AnalogControllerHelper__m_right_2__pOI ← {𝕊 ⟨this, p_collidableDestroyabl
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnalogControllerHelper__m_left_2__pOI ← {𝕊 ⟨this, p_collidableDestroyableDamageableLayer, p_xAnalogValue⟩:
+AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int ← {𝕊 ⟨this, p_collidableDestroyableDamageableLayer, p_xAnalogValue⟩:
   l_collidableDestroyableDamageableLayer ← 0
   l_xAnalogValue ← 0
   jrval ← 0
@@ -95,7 +95,7 @@ AnalogControllerHelper__m_left_2__pOI ← {𝕊 ⟨this, p_collidableDestroyable
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnalogControllerHelper__m_up_2__pOI ← {𝕊 ⟨this, p_collidableDestroyableDamageableLayer, p_xAnalogValue⟩:
+AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int ← {𝕊 ⟨this, p_collidableDestroyableDamageableLayer, p_xAnalogValue⟩:
   l_collidableDestroyableDamageableLayer ← 0
   l_xAnalogValue ← 0
   jrval ← 0
@@ -110,7 +110,7 @@ AnalogControllerHelper__m_up_2__pOI ← {𝕊 ⟨this, p_collidableDestroyableDa
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnalogControllerHelper__m_down_2__pOI ← {𝕊 ⟨this, p_collidableDestroyableDamageableLayer, p_xAnalogValue⟩:
+AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int ← {𝕊 ⟨this, p_collidableDestroyableDamageableLayer, p_xAnalogValue⟩:
   l_collidableDestroyableDamageableLayer ← 0
   l_xAnalogValue ← 0
   jrval ← 0

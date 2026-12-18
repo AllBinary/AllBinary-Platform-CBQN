@@ -47,7 +47,7 @@ HighScoresCanvasChangeLevelInputProcessorFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_highScoresCanvas⟩:
+HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas ← {𝕊 ⟨this, p_highScoresCanvas⟩:
   l_highScoresCanvas ← 0
   l_highScoresCanvas ↩ p_highScoresCanvas
   (HighScoresCanvasLevelChangeInputProcessor__new_1 ⟨l_highScoresCanvas⟩)

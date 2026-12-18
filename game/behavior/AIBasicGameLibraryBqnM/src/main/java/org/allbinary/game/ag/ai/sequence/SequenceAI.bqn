@@ -66,12 +66,12 @@ SequenceAI__new_3 ← {𝕊 ⟨p_artificialIntelligenceInterfaceArray, p_ownerLa
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SequenceAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   jrval ← 0
   {𝕤
     l_allBinaryLayerManager ↩ p_allBinaryLayerManager
-    (Jm_processAI_1__hO ⟨(Jr_aget ⟨(Jm_getArtificialIntelligenceInterface_0 ⟨this⟩), (SequenceAI__uget_index ⟨this⟩)⟩), l_allBinaryLayerManager⟩)
+    (Jm_processAI_1__hO__xAllBinaryLayerManager ⟨(Jr_aget ⟨(Jm_getArtificialIntelligenceInterface_0 ⟨this⟩), (SequenceAI__uget_index ⟨this⟩)⟩), l_allBinaryLayerManager⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

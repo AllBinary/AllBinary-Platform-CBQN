@@ -58,7 +58,7 @@ RemoteHighScoresProcessor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RemoteHighScoresProcessor__m_process_3__pOOO ← {𝕊 ⟨this, p_remoteHighScores, p_abeClientInformation, p_gameInfo⟩:
+RemoteHighScoresProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInformationInterface_GameInfo ← {𝕊 ⟨this, p_remoteHighScores, p_abeClientInformation, p_gameInfo⟩:
   l_remoteHighScores ← 0
   l_abeClientInformation ← 0
   l_gameInfo ← 0
@@ -92,7 +92,7 @@ RemoteHighScoresProcessor__m_process_3__pOOO ← {𝕊 ⟨this, p_remoteHighScor
     {𝕤
       l_resultHashtable ↩ (Jm_get_2__hOO ⟨(XmlRpcRemoteHighScoresClient__new_3 ⟨l_abeClientInformation, (Jr_str ⟨(Jr_lit ⟨"jls_f8b0040c0594cb95"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_4e829c1ddf92c565"⟩)⟩)⟩), l_hashtable, (RemoteHighScoresProcessor__uget_noCrypt ⟨this⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_update_1__hO ⟨l_remoteHighScores, l_resultHashtable⟩)
+      (Jm_update_1__hO__xABHashtable ⟨l_remoteHighScores, l_resultHashtable⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (XmlRpcAbeClient__sget_isOnline ⟨⟩)) @
     0

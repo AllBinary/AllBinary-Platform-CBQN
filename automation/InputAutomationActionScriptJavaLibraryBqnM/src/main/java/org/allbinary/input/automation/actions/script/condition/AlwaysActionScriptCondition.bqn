@@ -50,7 +50,7 @@ AlwaysActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
   l_actionNode ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N70228 ← 0
+  jfirst_N71526 ← 0
   l_childNode ← 0
   l_booleanString ← 0
   jrval ← 0
@@ -68,11 +68,11 @@ AlwaysActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
       l_nodeList ↩ (Jm_getChildNodes_0 ⟨l_actionNode⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N70228 ↩ 1
+      jfirst_N71526 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N70228)) @
-      jfirst_N70228 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N71526)) @
+      jfirst_N71526 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -86,7 +86,7 @@ AlwaysActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }, {𝕤
-              l_booleanString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+              l_booleanString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -97,8 +97,8 @@ AlwaysActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
             }⟩ @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N70228)) @
-              jfirst_N70228 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N71526)) @
+              jfirst_N71526 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -181,26 +181,26 @@ AlwaysActionScriptCondition__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AlwaysActionScriptCondition__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+AlwaysActionScriptCondition__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   jrval ← 0
   {𝕤
     l_document ↩ p_document
-    l_node ↩ (BasicProfileActionScriptCondition__m_toXmlNode_1__hO ⟨this, l_document⟩)
+    l_node ↩ (BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument ⟨this, l_document⟩)
     "jR" ! 0 = jexc
     (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNodeWithValueNodes_3__hOSO ⟨l_document, (AlwaysActionScriptConditionData__sget_NAME ⟨⟩), (Jm_toHashMap_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AlwaysActionScriptCondition__m_shouldProcess_1__pO ← {𝕊 ⟨this, p_frame⟩:
+AlwaysActionScriptCondition__m_shouldProcess_1__pO__xLong ← {𝕊 ⟨this, p_frame⟩:
   l_frame ← 0
   l_frame ↩ p_frame
   (0 ≠ (Jm_isIsOn_0 ⟨this⟩)) ◶ ⟨{𝕤
     0
   }, {𝕤
-    (BasicProfileActionScriptCondition__m_shouldProcess_1__hO ⟨this, l_frame⟩)
+    (BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong ⟨this, l_frame⟩)
   }⟩ @
 }
 AlwaysActionScriptCondition__m_log_0 ← {𝕊 ⟨this⟩:

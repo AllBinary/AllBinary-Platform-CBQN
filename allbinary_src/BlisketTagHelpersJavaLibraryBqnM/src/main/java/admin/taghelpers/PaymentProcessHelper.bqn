@@ -40,7 +40,7 @@ PaymentProcessHelper__init_2 ← {𝕊 ⟨this, p_propertiesHashMap, p_pageConte
     (TagHelper__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (PaymentProcessHelper__initFields ⟨this⟩)
-    l_transformInfoInterface ↩ (TransformInfoHttpFactory__s_getInstance_2__hOO ⟨l_propertiesHashMap, l_pageContext⟩)
+    l_transformInfoInterface ↩ (TransformInfoHttpFactory__s_getInstance_2__hOO__xHashMap_PageContext ⟨l_propertiesHashMap, l_pageContext⟩)
     "jR" ! 0 = jexc
     (PaymentProcessHelper__uset_paymentProcessorComponent ⟨this, (PaymentProcessorComponent__new_1 ⟨l_transformInfoInterface⟩)⟩)
     "jR" ! 0 = jexc

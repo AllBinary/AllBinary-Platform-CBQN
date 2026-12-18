@@ -62,17 +62,17 @@ EnumerationUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (EnumerationUtil__clinit ⟨⟩)
   (EnumerationUtil__sget_instance ⟨⟩)
 }
-EnumerationUtil__m_hasMoreElements_1__pO ← {𝕊 ⟨this, p_enumeration⟩:
+EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration ← {𝕊 ⟨this, p_enumeration⟩:
   l_enumeration ← 0
   l_enumeration ↩ p_enumeration
   (Jm_hasMoreElements_0 ⟨l_enumeration⟩)
 }
-EnumerationUtil__m_nextElement_1__pO ← {𝕊 ⟨this, p_enumeration⟩:
+EnumerationUtil__m_nextElement_1__pO__xEnumeration ← {𝕊 ⟨this, p_enumeration⟩:
   l_enumeration ← 0
   l_enumeration ↩ p_enumeration
   (Jm_nextElement_0 ⟨l_enumeration⟩)
 }
-EnumerationUtil__m_getAsArray_1__pO ← {𝕊 ⟨this, p_enumeration⟩:
+EnumerationUtil__m_getAsArray_1__pO__xEnumeration ← {𝕊 ⟨this, p_enumeration⟩:
   l_enumeration ← 0
   l_basicArrayList ← 0
   jrval ← 0
@@ -82,8 +82,8 @@ EnumerationUtil__m_getAsArray_1__pO ← {𝕊 ⟨this, p_enumeration⟩:
     "jR" ! 0 = jexc
     {𝕤
       {𝕤
-        (0 ≠ (Jm_hasMoreElements_1__hO ⟨this, l_enumeration⟩)) ◶ ⟨0, {𝕤
-          (Jm_add_1__hO ⟨l_basicArrayList, (Jm_nextElement_1__hO ⟨this, l_enumeration⟩)⟩)
+        (0 ≠ (Jm_hasMoreElements_1__hO__xEnumeration ⟨this, l_enumeration⟩)) ◶ ⟨0, {𝕤
+          (Jm_add_1__hO ⟨l_basicArrayList, (Jm_nextElement_1__hO__xEnumeration ⟨this, l_enumeration⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

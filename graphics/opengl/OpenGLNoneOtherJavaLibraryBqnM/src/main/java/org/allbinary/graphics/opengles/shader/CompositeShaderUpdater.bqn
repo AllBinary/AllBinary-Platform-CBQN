@@ -77,7 +77,7 @@ CompositeShaderUpdater__new_4 ← {𝕊 ⟨p_uniformBlockArray, p_uniformArray, 
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI ← {𝕊 ⟨this, p_gl, p_eglConfig, p_programHandle⟩:
+CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int ← {𝕊 ⟨this, p_gl, p_eglConfig, p_programHandle⟩:
   l_gl ← 0
   l_eglConfig ← 0
   l_programHandle ← 0
@@ -86,7 +86,7 @@ CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI ← {𝕊 ⟨this, p_gl, p_eg
   l_programHandle ↩ p_programHandle
   0
 }
-CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO ← {𝕊 ⟨this, p_gl⟩:
+CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10 ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_gl ↩ p_gl
   0

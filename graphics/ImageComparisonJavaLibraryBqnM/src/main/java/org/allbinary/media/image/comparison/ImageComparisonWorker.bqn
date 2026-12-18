@@ -72,12 +72,12 @@ ImageComparisonWorker__m_setRunning_1__pZ ← {𝕊 ⟨this, p_running⟩:
   (ImageComparisonWorker__uset_running ⟨this, l_running⟩)
   0
 }
-ImageComparisonWorker__m_onCaptureEvent_1__pO ← {𝕊 ⟨this, p_capturedImageWorkerResultsEvent⟩:
+ImageComparisonWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent ← {𝕊 ⟨this, p_capturedImageWorkerResultsEvent⟩:
   l_capturedImageWorkerResultsEvent ← 0
   jrval ← 0
   {𝕤
     l_capturedImageWorkerResultsEvent ↩ p_capturedImageWorkerResultsEvent
-    (Jm_add_1__hO ⟨(ImageComparisonWorker__uget_bufferedImageVector ⟨this⟩), l_capturedImageWorkerResultsEvent⟩)
+    (Jm_add_1__hO__xCapturedImageWorkerResultsEvent ⟨(ImageComparisonWorker__uget_bufferedImageVector ⟨this⟩), l_capturedImageWorkerResultsEvent⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_run_0 ⟨this⟩)
@@ -86,12 +86,12 @@ ImageComparisonWorker__m_onCaptureEvent_1__pO ← {𝕊 ⟨this, p_capturedImage
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageComparisonWorker__m_onEvent_1__pO ← {𝕊 ⟨this, p_allBinaryEventObject⟩:
+ImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_allBinaryEventObject⟩:
   l_allBinaryEventObject ← 0
   jrval ← 0
   {𝕤
     l_allBinaryEventObject ↩ p_allBinaryEventObject
-    (Jm_onCaptureEvent_1__hO ⟨this, l_allBinaryEventObject⟩)
+    (Jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent ⟨this, l_allBinaryEventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -153,15 +153,15 @@ ImageComparisonWorker__m_run_0 ← {𝕊 ⟨this⟩:
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_add_1__hO ⟨(ImageComparisonResultCacheSingleton__s_getInstance_0 ⟨⟩), l_imageComparisonResultFrameCacheable⟩)
+              (Jm_add_1__hO__xImageComparisonResultFrameCacheable ⟨(ImageComparisonResultCacheSingleton__s_getInstance_0 ⟨⟩), l_imageComparisonResultFrameCacheable⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_fireEvent_1__hO ⟨this, (ImageComparisonResultsEvent__new_2 ⟨this, l_imageComparisonResult⟩)⟩)
+              (Jm_fireEvent_1__hO__xImageComparisonResultsEvent ⟨this, (ImageComparisonResultsEvent__new_2 ⟨this, l_imageComparisonResult⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_putF_3__hSOS ⟨(ImageComparisonWorker__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendlong_1__hO ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_9fdb51f4df17b9de"⟩)⟩)⟩), (Jm_toString_0 ⟨l_imageComparisonResult⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_4596e50e0599599a"⟩)⟩)⟩), l_frame⟩)⟩), this, (Jgetf_RUN ⟨(ImageComparisonWorker__uget_commonStrings ⟨this⟩)⟩)⟩)
+              (Jm_putF_3__hSOS ⟨(ImageComparisonWorker__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendlong_1__hO__xLong ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_9fdb51f4df17b9de"⟩)⟩)⟩), (Jm_toString_0 ⟨l_imageComparisonResult⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_4596e50e0599599a"⟩)⟩)⟩), l_frame⟩)⟩), this, (Jgetf_RUN ⟨(ImageComparisonWorker__uget_commonStrings ⟨this⟩)⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @

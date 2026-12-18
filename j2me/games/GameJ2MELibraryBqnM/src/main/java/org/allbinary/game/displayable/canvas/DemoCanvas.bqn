@@ -163,7 +163,7 @@ DemoCanvas__init_7 ← {𝕊 ⟨this, p_abeClientInformation, p_commandListener,
     "jR" ! 0 = jexc
     (DemoCanvas__uset_overlayPaintable ⟨this, l_overlayPaintable⟩)
     (DemoCanvas__uset_highScoresFactoryInterface ⟨this, l_highScoresFactoryInterface⟩)
-    (Jm_setDefaultPaintableInterface_1__hO ⟨this, l_paintable⟩)
+    (Jm_setDefaultPaintableInterface_1__hO__xPaintable ⟨this, l_paintable⟩)
     "jR" ! 0 = jexc
     (Jm_setPaintableInterface_1__hO ⟨this, (Jm_getDefaultPaintableInterface_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -193,7 +193,7 @@ DemoCanvas__new_7 ← {𝕊 ⟨p_abeClientInformation, p_commandListener, p_high
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DemoCanvas__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+DemoCanvas__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -203,7 +203,7 @@ DemoCanvas__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DemoCanvas__m_onDisplayChangeEvent_1__pO ← {𝕊 ⟨this, p_displayChangeEvent⟩:
+DemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ← {𝕊 ⟨this, p_displayChangeEvent⟩:
   l_displayChangeEvent ← 0
   l_scrollSelectionForm ← 0
   l_formType ← 0
@@ -229,7 +229,7 @@ DemoCanvas__m_onDisplayChangeEvent_1__pO ← {𝕊 ⟨this, p_displayChangeEvent
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_init_2__hOO ⟨l_scrollSelectionForm, l_rectangle, l_formType⟩)
+            (Jm_init_2__hOO__xRectangle_FormType ⟨l_scrollSelectionForm, l_rectangle, l_formType⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -279,7 +279,7 @@ DemoCanvas__m_getCustomCommands_0 ← {𝕊 ⟨this⟩:
         {𝕤
           (Jm_add_1__hU ⟨l_commandList, (Jgetf_BUY_COMMAND ⟨l_gameCommandsFactory⟩)⟩)
           "jR" ! 0 = jexc
-        }⍟(((Jm_size_0 ⟨l_list⟩) > 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_isPurchased_1__hO ⟨l_inApplicationPurchaseFactory, (Jm_get_1__hI ⟨l_list, 0⟩)⟩)⟩))}⟩ @) @
+        }⍟(((Jm_size_0 ⟨l_list⟩) > 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_isPurchased_1__hO__xLockableFeature ⟨l_inApplicationPurchaseFactory, (Jm_get_1__hI ⟨l_list, 0⟩)⟩)⟩))}⟩ @) @
       }⍟(0 ≠ (Jm_isEnabled_0 ⟨l_inApplicationPurchaseFactory⟩)) @
       (Jm_add_1__hU ⟨l_commandList, (Jgetf_DISPLAY ⟨(HighScoreCommands__s_getInstance_0 ⟨⟩)⟩)⟩)
       "jR" ! 0 = jexc
@@ -331,12 +331,12 @@ DemoCanvas__m_getCustomCommands_0 ← {𝕊 ⟨this⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DemoCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+DemoCanvas__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   l_commandArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N106225 ← 0
+  jfirst_N106765 ← 0
   jrval ← 0
   {𝕤
     l_cmdListener ↩ p_cmdListener
@@ -346,22 +346,22 @@ DemoCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_commandArray⟩)
     l_index ↩ 0
-    jfirst_N106225 ↩ 1
+    jfirst_N106765 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N106225)) @
-    jfirst_N106225 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N106765)) @
+    jfirst_N106765 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          (Jm_addCommand_1__hO ⟨this, (Jr_aget ⟨l_commandArray, l_index⟩)⟩)
+          (Jm_addCommand_1__hO__xCommand ⟨this, (Jr_aget ⟨l_commandArray, l_index⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N106225)) @
-            jfirst_N106225 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N106765)) @
+            jfirst_N106765 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -369,7 +369,7 @@ DemoCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
     "jR" ! 0 = jexc
     (CustomGameMenuUtil__s_add_1__hO ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setCommandListener_1__hO ⟨this, l_cmdListener⟩)
+    (Jm_setCommandListener_1__hO__xCommandListener ⟨this, l_cmdListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -385,7 +385,7 @@ DemoCanvas__m_mediaInit_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DemoCanvas__m_itemStateChanged_1__pO ← {𝕊 ⟨this, p_item⟩:
+DemoCanvas__m_itemStateChanged_1__pO__xLcduiItem ← {𝕊 ⟨this, p_item⟩:
   l_item ← 0
   jrval ← 0
   {𝕤
@@ -419,16 +419,16 @@ DemoCanvas__m_initMenu_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_scrollSelectionForm ↩ (CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU ⟨(Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩), l_items, l_rectangle, l_formType, 15, 1, (Jgetf_BLACK ⟨(DemoCanvas__uget_basicColorFactory ⟨this⟩)⟩), (Jgetf_WHITE ⟨(DemoCanvas__uget_basicColorFactory ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMenuForm_1__hO ⟨this, l_scrollSelectionForm⟩)
+    (Jm_setMenuForm_1__hO__xScrollSelectionForm ⟨this, l_scrollSelectionForm⟩)
     "jR" ! 0 = jexc
     l_formType2 ↩ (Jm_getFormType_0 ⟨(FormTypeFactory__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_rectangle2 ↩ (Jm_createFormRectangle_0 ⟨(DemoCanvas__uget_formUtil ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_init_2__hOO ⟨l_scrollSelectionForm, l_rectangle2, l_formType2⟩)
+    (Jm_init_2__hOO__xRectangle_FormType ⟨l_scrollSelectionForm, l_rectangle2, l_formType2⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_setMenuInputProcessor_1__hO ⟨this, (CommandFormInputProcessor__new_4 ⟨(BasicArrayListD__new_0 ⟨⟩), (- 1), this, (Jm_getMenuForm_0 ⟨this⟩)⟩)⟩)
+      (Jm_setMenuInputProcessor_1__hO__xCommandFormInputProcessor ⟨this, (CommandFormInputProcessor__new_4 ⟨(BasicArrayListD__new_0 ⟨⟩), (- 1), this, (Jm_getMenuForm_0 ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(≠´ ⟨(Jm_getMenuForm_0 ⟨this⟩), (ScrollSelectionFormNoneFactory__s_getInstance_0 ⟨⟩)⟩) @
     (Jm_open_0 ⟨this⟩)
@@ -554,7 +554,7 @@ DemoCanvas__m_addGameKeyEvent_2__pIZ ← {𝕊 ⟨this, p_keyCode, p_repeated⟩
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_fireEvent_1__hO ⟨(DownGameKeyEventHandler__s_getInstance_0 ⟨⟩), l_gameKeyEvent⟩)
+            (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(DownGameKeyEventHandler__s_getInstance_0 ⟨⟩), l_gameKeyEvent⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -599,7 +599,7 @@ DemoCanvas__m_removeGameKeyEvent_2__pIZ ← {𝕊 ⟨this, p_keyCode, p_repeated
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_fireEvent_1__hO ⟨(UpGameKeyEventHandler__s_getInstance_0 ⟨⟩), l_gameKeyEvent⟩)
+            (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(UpGameKeyEventHandler__s_getInstance_0 ⟨⟩), l_gameKeyEvent⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -662,7 +662,7 @@ DemoCanvas__m_isGameOver_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DemoCanvas__m_setLoadStateHashtable_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
+DemoCanvas__m_setLoadStateHashtable_1__pO__xABHashtable ← {𝕊 ⟨this, p_hashtable⟩:
   l_hashtable ← 0
   jrval ← 0
   {𝕤
@@ -693,36 +693,36 @@ DemoCanvas__m_setHighScoreSubmitted_1__pZ ← {𝕊 ⟨this, p_isNotUsed⟩:
   l_isNotUsed ↩ p_isNotUsed
   0
 }
-DemoCanvas__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+DemoCanvas__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(DemoCanvas__uget_paintableInterface ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(DemoCanvas__uget_paintableInterface ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paintXY_3__hOII ⟨(DemoCanvas__uget_paintedSpecialAnimationInterface ⟨this⟩), l_graphics, 0, 0⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(DemoCanvas__uget_paintedSpecialAnimationInterface ⟨this⟩), l_graphics, 0, 0⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(DemoCanvas__uget_highScoresPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(DemoCanvas__uget_highScoresPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(Jm_getBasicGameDemoPaintable_0 ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(Jm_getBasicGameDemoPaintable_0 ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(DemoCanvas__uget_overlayPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(DemoCanvas__uget_overlayPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(DemoCanvas__uget_fullscreenPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(DemoCanvas__uget_fullscreenPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(DemoCanvas__uget_progressPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(DemoCanvas__uget_progressPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DemoCanvas__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+DemoCanvas__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paintThreed_1__hO ⟨(DemoCanvas__uget_paintableInterface ⟨this⟩), l_graphics⟩)
+    (Jm_paintThreed_1__hO__xGraphics ⟨(DemoCanvas__uget_paintableInterface ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paintThreedXYZ_4__hOIII ⟨(DemoCanvas__uget_paintedSpecialAnimationInterface ⟨this⟩), l_graphics, 0, 0, 0⟩)
+    (Jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ⟨(DemoCanvas__uget_paintedSpecialAnimationInterface ⟨this⟩), l_graphics, 0, 0, 0⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -747,7 +747,7 @@ DemoCanvas__m_demoStateChange_0 ← {𝕊 ⟨this⟩:
           l_highScores ↩ (Jm_getNextHighScores_0 ⟨(DemoCanvas__uget_highScoresHelper ⟨this⟩)⟩)
           "jR" ! 0 = jexc
           (=´ ⟨l_highScores, (NullHighScoresSingletonFactory__s_getInstance_0 ⟨⟩)⟩) ◶ ⟨{𝕤
-            (Jm_setHighScores_1__hO ⟨(Jm_getRealHighScoresPaintable_0 ⟨this⟩), l_highScores⟩)
+            (Jm_setHighScores_1__hO__xHighScores ⟨(Jm_getRealHighScoresPaintable_0 ⟨this⟩), l_highScores⟩)
             "jR" ! 0 = jexc
           }, {𝕤
             l_newState ↩ 0
@@ -860,9 +860,9 @@ DemoCanvas__m_start_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
     l_gameCanvas ↩ (DemoCanvas__uget_gameCanvas ⟨this⟩)
-    (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_08db6608c310a9f8"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(DemoCanvas__uget_stringUtil ⟨this⟩), l_gameCanvas⟩)⟩)⟩), this, (Jgetf_START ⟨(DemoCanvas__uget_commonStrings ⟨this⟩)⟩)⟩)
+    (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_08db6608c310a9f8"⟩)⟩)⟩), (Jm_toString_1__hO__xAllBinaryGameCanvas ⟨(DemoCanvas__uget_stringUtil ⟨this⟩), l_gameCanvas⟩)⟩)⟩), this, (Jgetf_START ⟨(DemoCanvas__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (DemoCanvas__uset_canvasThread ⟨this, (Jm_getInstanceGameCanvasRunnable_1__hO ⟨(DemoCanvas__uget_threadFactoryUtil ⟨this⟩), l_gameCanvas⟩)⟩)
+    (DemoCanvas__uset_canvasThread ⟨this, (Jm_getInstanceGameCanvasRunnable_1__hO__xAllBinaryGameCanvas ⟨(DemoCanvas__uget_threadFactoryUtil ⟨this⟩), l_gameCanvas⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setThread_1__hO ⟨(DemoCanvas__uget_gameCanvas ⟨this⟩), (DemoCanvas__uget_canvasThread ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -923,9 +923,9 @@ DemoCanvas__m_process_0 ← {𝕊 ⟨this⟩:
             "jR" ! 0 = jexc
             l_thread ↩ (Jm_getInstanceForRunnable_1__hO ⟨(DemoCanvas__uget_threadFactoryUtil ⟨this⟩), (DemoCanvas__uget_demoGameRunnable ⟨this⟩)⟩)
             "jR" ! 0 = jexc
-            (Jm_setThread_1__hO ⟨(DemoCanvas__uget_demoGameRunnable ⟨this⟩), l_thread⟩)
+            (Jm_setThread_1__hO__xThread ⟨(DemoCanvas__uget_demoGameRunnable ⟨this⟩), l_thread⟩)
             "jR" ! 0 = jexc
-            (Jm_start_1__hO ⟨(DemoCanvas__uget_threadFactoryUtil ⟨this⟩), l_thread⟩)
+            (Jm_start_1__hO__xThread ⟨(DemoCanvas__uget_threadFactoryUtil ⟨this⟩), l_thread⟩)
             "jR" ! 0 = jexc
           }⍟(0 ≠ (Jnot ⟨(Jm_isRunning_0 ⟨(DemoCanvas__uget_demoGameRunnable ⟨this⟩)⟩)⟩)) @
         }⍟((=´ ⟨(DemoCanvas__uget_gameCanvas ⟨this⟩), (NullGameCanvas__s_getInstance_0 ⟨⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isReady_0 ⟨l_demoGameMidlet⟩))}⟩ @) @
@@ -1111,7 +1111,7 @@ DemoCanvas__m_run_0 ← {𝕊 ⟨this⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_setRunnable_1__hO ⟨l_currentDisplayableFactory, l_demoGameRunnable⟩)
+            (Jm_setRunnable_1__hO__xDemoGameRunnable ⟨l_currentDisplayableFactory, l_demoGameRunnable⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -1125,21 +1125,7 @@ DemoCanvas__m_run_0 ← {𝕊 ⟨this⟩:
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_isDefault_1__hU ⟨l_features, (Jgetf_OPENGL_AS_GAME_THREAD ⟨l_openGLFeatureFactory⟩)⟩)) @
           ((0 ≠ (Jm_isDefault_1__hU ⟨l_features, (Jgetf_OPENGL_AS_GAME_THREAD ⟨l_openGLFeatureFactory⟩)⟩)) ◶ ⟨{𝕤 ⋄ (0 ≠ (J2MEUtil__s_isHTML_0 ⟨⟩))}, 1⟩ @) ◶ ⟨{𝕤
-            {𝕤
-              {𝕤
-                (0 ≠ (Jm_isRunning_0 ⟨this⟩)) ◶ ⟨0, {𝕤
-                  (Jm_run3_0 ⟨this⟩)
-                  {𝕤
-                    "jB" ! 0
-                  }⍟(jexc ≠ 0) @
-                  1
-                }⟩ @
-              } •_while_ ⊢ 1
-            } _jtryb @
-            {𝕤
-              "jB" ! 0
-            }⍟(jexc ≠ 0) @
-            (Jm_end_0 ⟨this⟩)
+            (Jm_runCanvasLoop_0 ⟨this⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -1152,7 +1138,7 @@ DemoCanvas__m_run_0 ← {𝕊 ⟨this⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_setRunnable_1__hO ⟨l_currentDisplayableFactory, l_demoGameRunnable⟩)
+            (Jm_setRunnable_1__hO__xDemoGameRunnable ⟨l_currentDisplayableFactory, l_demoGameRunnable⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -1175,6 +1161,26 @@ DemoCanvas__m_run_0 ← {𝕊 ⟨this⟩:
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(DemoCanvas__uget_logUtil ⟨this⟩), (Jgetf_END_RUNNABLE ⟨(DemoCanvas__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_RUN ⟨(DemoCanvas__uget_commonStrings ⟨this⟩)⟩)⟩)
+    "jR" ! 0 = jexc
+    0
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+DemoCanvas__m_runCanvasLoop_0 ← {𝕊 ⟨this⟩:
+  jrval ← 0
+  {𝕤
+    {𝕤
+      {𝕤
+        (0 ≠ (Jm_isRunning_0 ⟨this⟩)) ◶ ⟨0, {𝕤
+          (Jm_run3_0 ⟨this⟩)
+          {𝕤
+            "jB" ! 0
+          }⍟(jexc ≠ 0) @
+          1
+        }⟩ @
+      } •_while_ ⊢ 1
+    } _jtryb @
+    "jR" ! 0 = jexc
+    (Jm_end_0 ⟨this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1271,7 +1277,7 @@ DemoCanvas__m_end_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DemoCanvas__m_setGameState_1__pO ← {𝕊 ⟨this, p_gameState⟩:
+DemoCanvas__m_setGameState_1__pO__xGameState ← {𝕊 ⟨this, p_gameState⟩:
   l_gameState ← 0
   l_gameState ↩ p_gameState
   0
@@ -1315,7 +1321,7 @@ DemoCanvas__m_isHighScoreSubmitted_0 ← {𝕊 ⟨this⟩:
 DemoCanvas__m_getRealHighScoresPaintable_0 ← {𝕊 ⟨this⟩:
   (DemoCanvas__uget_realHighScoresPaintable ⟨this⟩)
 }
-DemoCanvas__m_setSpecialAnimationInterface_1__pO ← {𝕊 ⟨this, p_specialAnimationInterface⟩:
+DemoCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation ← {𝕊 ⟨this, p_specialAnimationInterface⟩:
   l_specialAnimationInterface ← 0
   jrval ← 0
   {𝕤
@@ -1329,7 +1335,7 @@ DemoCanvas__m_setSpecialAnimationInterface_1__pO ← {𝕊 ⟨this, p_specialAni
 DemoCanvas__m_getSpecialAnimationInterface_0 ← {𝕊 ⟨this⟩:
   (DemoCanvas__uget_specialAnimationInterface ⟨this⟩)
 }
-DemoCanvas__m_setPaintableInterface_1__pO ← {𝕊 ⟨this, p_paintableInterface⟩:
+DemoCanvas__m_setPaintableInterface_1__pO__xPaintableInterface ← {𝕊 ⟨this, p_paintableInterface⟩:
   l_paintableInterface ← 0
   l_paintableInterface ↩ p_paintableInterface
   (DemoCanvas__uset_paintableInterface ⟨this, l_paintableInterface⟩)
@@ -1338,7 +1344,7 @@ DemoCanvas__m_setPaintableInterface_1__pO ← {𝕊 ⟨this, p_paintableInterfac
 DemoCanvas__m_getPaintableInterface_0 ← {𝕊 ⟨this⟩:
   (DemoCanvas__uget_paintableInterface ⟨this⟩)
 }
-DemoCanvas__m_setDefaultPaintableInterface_1__pO ← {𝕊 ⟨this, p_defaultPaintableInterface⟩:
+DemoCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable ← {𝕊 ⟨this, p_defaultPaintableInterface⟩:
   l_defaultPaintableInterface ← 0
   l_defaultPaintableInterface ↩ p_defaultPaintableInterface
   (DemoCanvas__uset_defaultPaintableInterface ⟨this, l_defaultPaintableInterface⟩)
@@ -1350,7 +1356,7 @@ DemoCanvas__m_getDefaultPaintableInterface_0 ← {𝕊 ⟨this⟩:
 DemoCanvas__m_getHighScoresFactoryInterface_0 ← {𝕊 ⟨this⟩:
   (DemoCanvas__uget_highScoresFactoryInterface ⟨this⟩)
 }
-DemoCanvas__m_setMenuInputProcessor_1__pO ← {𝕊 ⟨this, p_menuInputProcessor⟩:
+DemoCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor ← {𝕊 ⟨this, p_menuInputProcessor⟩:
   l_menuInputProcessor ← 0
   l_menuInputProcessor ↩ p_menuInputProcessor
   (DemoCanvas__uset_menuInputProcessor ⟨this, l_menuInputProcessor⟩)
@@ -1362,7 +1368,7 @@ DemoCanvas__m_getMenuInputProcessor_0 ← {𝕊 ⟨this⟩:
 DemoCanvas__m_getMenuForm_0 ← {𝕊 ⟨this⟩:
   (DemoCanvas__uget_menuForm ⟨this⟩)
 }
-DemoCanvas__m_setMenuForm_1__pO ← {𝕊 ⟨this, p_menuForm⟩:
+DemoCanvas__m_setMenuForm_1__pO__xScrollSelectionForm ← {𝕊 ⟨this, p_menuForm⟩:
   l_menuForm ← 0
   l_menuForm ↩ p_menuForm
   (DemoCanvas__uset_menuForm ⟨this, l_menuForm⟩)
@@ -1374,7 +1380,7 @@ DemoCanvas__m_isInitialized_0 ← {𝕊 ⟨this⟩:
 DemoCanvas__m_getOverlayPaintable_0 ← {𝕊 ⟨this⟩:
   (DemoCanvas__uget_overlayPaintable ⟨this⟩)
 }
-DemoCanvas__m_setBasicGameDemoPaintable_1__pO ← {𝕊 ⟨this, p_basicGameDemoPaintable⟩:
+DemoCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable ← {𝕊 ⟨this, p_basicGameDemoPaintable⟩:
   l_basicGameDemoPaintable ← 0
   l_basicGameDemoPaintable ↩ p_basicGameDemoPaintable
   (DemoCanvas__uset_basicGameDemoPaintable ⟨this, l_basicGameDemoPaintable⟩)

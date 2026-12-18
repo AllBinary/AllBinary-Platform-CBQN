@@ -93,7 +93,7 @@ AbSqlRow__m_getValue_1__pS ← {𝕊 ⟨this, p_value⟩:
     (Jgetf_EMPTY_STRING ⟨(AbSqlRow__uget_stringUtil ⟨this⟩)⟩)
   }⟩ @
 }
-AbSqlRow__m_updateWhere_3__pSSO ← {𝕊 ⟨this, p_key, p_value, p_updatedKeyValuePairs⟩:
+AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap ← {𝕊 ⟨this, p_key, p_value, p_updatedKeyValuePairs⟩:
   l_key ← 0
   l_value ← 0
   l_updatedKeyValuePairs ← 0
@@ -238,7 +238,7 @@ AbSqlRow__m_updateWhere_3__pSSO ← {𝕊 ⟨this, p_key, p_value, p_updatedKeyV
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbSqlRow__m_updateWhere_2__pOO ← {𝕊 ⟨this, p_whereKeyValuePairs, p_updatedKeyValuePairs⟩:
+AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap ← {𝕊 ⟨this, p_whereKeyValuePairs, p_updatedKeyValuePairs⟩:
   l_whereKeyValuePairs ← 0
   l_updatedKeyValuePairs ← 0
   l_stringBuffer ← 0
@@ -498,7 +498,7 @@ AbSqlRow__m_deleteWhere_2__pSS ← {𝕊 ⟨this, p_key, p_value⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbSqlRow__m_deleteWhere_1__pO ← {𝕊 ⟨this, p_keysAndValues⟩:
+AbSqlRow__m_deleteWhere_1__pO__xHashMap ← {𝕊 ⟨this, p_keysAndValues⟩:
   l_keysAndValues ← 0
   l_stringBuffer ← 0
   l_set ← 0
@@ -614,7 +614,7 @@ AbSqlRow__m_deleteWhere_1__pO ← {𝕊 ⟨this, p_keysAndValues⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbSqlRow__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
+AbSqlRow__m_insert_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   l_stringBuffer ← 0
   l_i ← 0
@@ -645,7 +645,7 @@ AbSqlRow__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_i, (Ji ⟨((Jm_size_0 ⟨l_values⟩) - 1)⟩)⟩))) ◶ ⟨0, {𝕤
-                l_value ↩ (Jm_getValue_1__hO ⟨this, (Jm_get_1__hI ⟨l_values, l_i⟩)⟩)
+                l_value ↩ (Jm_getValue_1__hO__xString ⟨this, (Jm_get_1__hI ⟨l_values, l_i⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -672,7 +672,7 @@ AbSqlRow__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_value ↩ (Jm_getValue_1__hO ⟨this, (Jm_get_1__hI ⟨l_values, (Ji ⟨((Jm_size_0 ⟨l_values⟩) - 1)⟩)⟩)⟩)
+          l_value ↩ (Jm_getValue_1__hO__xString ⟨this, (Jm_get_1__hI ⟨l_values, (Ji ⟨((Jm_size_0 ⟨l_values⟩) - 1)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -719,7 +719,7 @@ AbSqlRow__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbSqlRow__m_getRow_1__pO ← {𝕊 ⟨this, p_keysAndValues⟩:
+AbSqlRow__m_getRow_1__pO__xHashMap ← {𝕊 ⟨this, p_keysAndValues⟩:
   l_keysAndValues ← 0
   l_stringBuffer ← 0
   l_result ← 0
@@ -914,12 +914,12 @@ AbSqlRow__m_getRow_1__pO ← {𝕊 ⟨this, p_keysAndValues⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbSqlRow__m_getRows_1__pO ← {𝕊 ⟨this, p_keysAndValues⟩:
+AbSqlRow__m_getRows_1__pO__xHashMap ← {𝕊 ⟨this, p_keysAndValues⟩:
   l_keysAndValues ← 0
   l_keysAndValues ↩ p_keysAndValues
-  (Jm_getRows_2__hOS ⟨this, l_keysAndValues, (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
+  (Jm_getRows_2__hOS__xHashMap_String ⟨this, l_keysAndValues, (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
 }
-AbSqlRow__m_getRows_2__pOS ← {𝕊 ⟨this, p_keysAndValues, p_more⟩:
+AbSqlRow__m_getRows_2__pOS__xHashMap_String ← {𝕊 ⟨this, p_keysAndValues, p_more⟩:
   l_keysAndValues ← 0
   l_more ← 0
   l_stringBuffer ← 0
@@ -1091,7 +1091,7 @@ AbSqlRow__m_getRows_2__pOS ← {𝕊 ⟨this, p_keysAndValues, p_more⟩:
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-                (Jm_add_1__hO ⟨l_rows, l_result⟩)
+                (Jm_add_1__hO__xHashMap ⟨l_rows, l_result⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -1219,7 +1219,7 @@ AbSqlRow__m_getAllRows_0 ← {𝕊 ⟨this⟩:
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-                (Jm_add_1__hO ⟨l_rows, l_result⟩)
+                (Jm_add_1__hO__xHashMap ⟨l_rows, l_result⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -1251,7 +1251,7 @@ AbSqlRow__m_getAllRows_0 ← {𝕊 ⟨this⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbSqlRow__m_getRowsWhereBetween_4__pOSSS ← {𝕊 ⟨this, p_whereKeyValuePairs, p_betweenColumn, p_smallest, p_largest⟩:
+AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String ← {𝕊 ⟨this, p_whereKeyValuePairs, p_betweenColumn, p_smallest, p_largest⟩:
   l_whereKeyValuePairs ← 0
   l_betweenColumn ← 0
   l_smallest ← 0
@@ -1466,7 +1466,7 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS ← {𝕊 ⟨this, p_whereKeyValuePairs
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-                (Jm_add_1__hO ⟨l_rows, l_result⟩)
+                (Jm_add_1__hO__xHashMap ⟨l_rows, l_result⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -1647,7 +1647,7 @@ AbSqlRow__m_getRowsWhereBetween_3__pSSS ← {𝕊 ⟨this, p_betweenColumn, p_sm
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-                (Jm_add_1__hO ⟨l_rows, l_result⟩)
+                (Jm_add_1__hO__xHashMap ⟨l_rows, l_result⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @

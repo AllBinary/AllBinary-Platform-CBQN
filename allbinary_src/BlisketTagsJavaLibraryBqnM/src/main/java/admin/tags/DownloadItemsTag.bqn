@@ -34,9 +34,9 @@ DownloadItemsTag__init_0 ← {𝕊 ⟨this⟩:
     (TableTag__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (DownloadItemsTag__initFields ⟨this⟩)
-    (Jm_setTagHelperFactory_1__hO ⟨this, (DownloadItemsHelperFactory__new_0 ⟨⟩)⟩)
+    (Jm_setTagHelperFactory_1__hO__xDownloadItemsHelperFactory ⟨this, (DownloadItemsHelperFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setTagRequestHelperFactory_1__hO ⟨this, (DownloadItemsRequestHelperFactory__new_0 ⟨⟩)⟩)
+    (Jm_setTagRequestHelperFactory_1__hO__xDownloadItemsRequestHelperFactory ⟨this, (DownloadItemsRequestHelperFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -71,7 +71,7 @@ DownloadItemsTag__m_doStartTag_0 ← {𝕊 ⟨this⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_put_2__hSO ⟨(Jm_getPropertiesHashMap_0 ⟨this⟩), (AbTagData__sget_PARENT ⟨⟩), l_parentTag⟩)
+                (Jm_put_2__hSO__xString_Tag ⟨(Jm_getPropertiesHashMap_0 ⟨this⟩), (AbTagData__sget_PARENT ⟨⟩), l_parentTag⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @

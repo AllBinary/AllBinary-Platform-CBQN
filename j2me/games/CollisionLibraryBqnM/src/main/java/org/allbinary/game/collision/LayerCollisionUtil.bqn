@@ -77,11 +77,11 @@ LayerCollisionUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerCollisionUtil__m_isCollision_2__pOO ← {𝕊 ⟨this, p_myLayer, p_myLayer2⟩:
+LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer ← {𝕊 ⟨this, p_myLayer, p_myLayer2⟩:
   l_myLayer ← 0
   l_myLayer2 ← 0
   l_myLayer ↩ p_myLayer
   l_myLayer2 ↩ p_myLayer2
-  (Jm_isCollision_2__hOO ⟨(LayerCollisionUtil__uget_collisionProcessor ⟨this⟩), l_myLayer, l_myLayer2⟩)
+  (Jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer ⟨(LayerCollisionUtil__uget_collisionProcessor ⟨this⟩), l_myLayer, l_myLayer2⟩)
 }
 

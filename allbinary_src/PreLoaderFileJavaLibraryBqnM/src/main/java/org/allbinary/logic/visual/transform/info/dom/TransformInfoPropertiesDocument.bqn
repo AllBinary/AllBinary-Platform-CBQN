@@ -45,7 +45,7 @@ TransformInfoPropertiesDocument__init_1 ← {𝕊 ⟨this, p_filePath⟩:
     (TransformInfoPropertiesDocument__initFields ⟨this⟩)
     l_xmlFile ↩ (AbFile__s_createAbFile_1__hS ⟨l_filePath⟩)
     "jR" ! 0 = jexc
-    (TransformInfoPropertiesDocument__uset_document ⟨this, (DomDocumentFileHelper__s_createDocument_1__hO ⟨l_xmlFile⟩)⟩)
+    (TransformInfoPropertiesDocument__uset_document ⟨this, (DomDocumentFileHelper__s_createDocument_1__hO__xAbFile ⟨l_xmlFile⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -70,7 +70,7 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0 ← {𝕊 
   l_node ← 0
   l_transformInfoProperties ← 0
   l_index ← 0
-  jfirst_N71845 ← 0
+  jfirst_N73143 ← 0
   l_e ← 0
   l_commonStrings ← 0
   jrval ← 0
@@ -87,7 +87,7 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0 ← {𝕊 
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_transformInfoNodeVector ↩ (DomSearchHelper__s_getAllNodes_2__hSO ⟨(Jgetf_NAME ⟨(TransformInfoData__s_getInstance_0 ⟨⟩)⟩), l_transformInfosChildNodeList⟩)
+          l_transformInfoNodeVector ↩ (DomSearchHelper__s_getAllNodes_2__hSO__xString_NodeList ⟨(Jgetf_NAME ⟨(TransformInfoData__s_getInstance_0 ⟨⟩)⟩), l_transformInfosChildNodeList⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -104,11 +104,11 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0 ← {𝕊 
           l_node ↩ 0
           l_transformInfoProperties ↩ 0
           l_index ↩ 0
-          jfirst_N71845 ↩ 1
+          jfirst_N73143 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N71845)) @
-          jfirst_N71845 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N73143)) @
+          jfirst_N73143 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -116,18 +116,18 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0 ← {𝕊 
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_transformInfoProperties ↩ (Jm_getInstance_1__hO ⟨(TransformInfoPropertiesFactory__s_getInstance_0 ⟨⟩), l_node⟩)
+                l_transformInfoProperties ↩ (Jm_getInstance_1__hO__xNode ⟨(TransformInfoPropertiesFactory__s_getInstance_0 ⟨⟩), l_node⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_put_2__hSO ⟨l_transformInfoPropertiesHashMap, (Jm_getName_0 ⟨l_transformInfoProperties⟩), l_transformInfoProperties⟩)
+                (Jm_put_2__hSO__xString_TransformInfoProperties ⟨l_transformInfoPropertiesHashMap, (Jm_getName_0 ⟨l_transformInfoProperties⟩), l_transformInfoProperties⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N71845)) @
-                  jfirst_N71845 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N73143)) @
+                  jfirst_N73143 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1

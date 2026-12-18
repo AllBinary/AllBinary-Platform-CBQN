@@ -89,22 +89,22 @@ HealthIncludingLifeBar__m_onHealthChange_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HealthIncludingLifeBar__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+HealthIncludingLifeBar__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paintXY_3__hOII ⟨(HealthIncludingLifeBar__uget_animationInterface ⟨this⟩), l_graphics, 0, 0⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(HealthIncludingLifeBar__uget_animationInterface ⟨this⟩), l_graphics, 0, 0⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HealthIncludingLifeBar__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+HealthIncludingLifeBar__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paintThreedXYZ_4__hOIII ⟨(HealthIncludingLifeBar__uget_animationInterface ⟨this⟩), l_graphics, 0, 0, 0⟩)
+    (Jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ⟨(HealthIncludingLifeBar__uget_animationInterface ⟨this⟩), l_graphics, 0, 0, 0⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -69,7 +69,7 @@ StreamUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StreamUtil__m_get_3__pOOA ← {𝕊 ⟨this, p_inputStream, p_outputStream, p_buffer⟩:
+StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA ← {𝕊 ⟨this, p_inputStream, p_outputStream, p_buffer⟩:
   l_inputStream ← 0
   l_outputStream ← 0
   l_buffer ← 0
@@ -83,7 +83,7 @@ StreamUtil__m_get_3__pOOA ← {𝕊 ⟨this, p_inputStream, p_outputStream, p_bu
     {𝕤
       {𝕤
         (0 ≠ 1) ◶ ⟨0, {𝕤
-          l_len ↩ (Jm_read_3__hAII ⟨l_inputStream, l_buffer, 0, (Jr_alen ⟨l_buffer⟩)⟩)
+          l_len ↩ (Jm_read_3__hAII__xbyteA_int_int ⟨l_inputStream, l_buffer, 0, (Jr_alen ⟨l_buffer⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -91,7 +91,7 @@ StreamUtil__m_get_3__pOOA ← {𝕊 ⟨this, p_inputStream, p_outputStream, p_bu
             "jB" ! 0
           }, {𝕤
           }⟩ @
-          (Jm_write_3__hAII ⟨l_outputStream, l_buffer, 0, l_len⟩)
+          (Jm_write_3__hAII__xbyteA_int_int ⟨l_outputStream, l_buffer, 0, l_len⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -103,7 +103,7 @@ StreamUtil__m_get_3__pOOA ← {𝕊 ⟨this, p_inputStream, p_outputStream, p_bu
     l_outputStream
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StreamUtil__m_getByteArray_3__pOOA ← {𝕊 ⟨this, p_inputStream, p_outputStream2, p_byteArray⟩:
+StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA ← {𝕊 ⟨this, p_inputStream, p_outputStream2, p_byteArray⟩:
   l_inputStream ← 0
   l_outputStream2 ← 0
   l_byteArray ← 0
@@ -116,14 +116,14 @@ StreamUtil__m_getByteArray_3__pOOA ← {𝕊 ⟨this, p_inputStream, p_outputStr
     l_outputStream2 ↩ p_outputStream2
     l_byteArray ↩ p_byteArray
     l_outputStream ↩ l_outputStream2
-    (Jm_get_3__hOOA ⟨this, l_inputStream, l_outputStream, l_byteArray⟩)
+    (Jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA ⟨this, l_inputStream, l_outputStream, l_byteArray⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           jrval ↩ (Jm_toByteArray_0 ⟨l_outputStream⟩)
           "jR" ! 0
           "jB" ! 0
-            (Jm_get_3__hOOA ⟨this, l_inputStream, l_outputStream, l_byteArray⟩)
+            (Jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA ⟨this, l_inputStream, l_outputStream, l_byteArray⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -136,7 +136,7 @@ StreamUtil__m_getByteArray_3__pOOA ← {𝕊 ⟨this, p_inputStream, p_outputStr
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
     jsave_N69233 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨this, l_outputStream⟩)
+    (Jm_close_1__hO__xByteArrayOutputStream ⟨this, l_outputStream⟩)
     "jR" ! 0 = jexc
     {𝕤
       jexc ↩ jsave_N69233
@@ -145,7 +145,7 @@ StreamUtil__m_getByteArray_3__pOOA ← {𝕊 ⟨this, p_inputStream, p_outputStr
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StreamUtil__m_close_1__pO ← {𝕊 ⟨this, p_closeable⟩:
+StreamUtil__m_close_1__pO__xCloseable ← {𝕊 ⟨this, p_closeable⟩:
   l_closeable ← 0
   l_e ← 0
   l_commonStrings ← 0

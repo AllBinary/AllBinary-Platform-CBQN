@@ -104,7 +104,7 @@ ShaderComposite__new_8 ← {𝕊 ⟨p_requiresOpenGLVersion, p_shaderArray, p_co
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ShaderComposite__m_init_1__pO ← {𝕊 ⟨this, p_gl⟩:
+ShaderComposite__m_init_1__pO__xGL10 ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   jrval ← 0
   {𝕤

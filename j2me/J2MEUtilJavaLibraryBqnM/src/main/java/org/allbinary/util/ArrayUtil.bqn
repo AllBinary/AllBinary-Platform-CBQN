@@ -54,14 +54,14 @@ ArrayUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ArrayUtil__clinit ⟨⟩)
   (ArrayUtil__sget_instance ⟨⟩)
 }
-ArrayUtil__m_copyOf_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
+ArrayUtil__m_copyOf_2__pAI__xAnyA_int ← {𝕊 ⟨this, p_original, p_newLength⟩:
   l_original ← 0
   l_newLength ← 0
   l_original ↩ p_original
   l_newLength ↩ p_newLength
   (Jm_copyOfType_3__hAIU ⟨this, l_original, l_newLength, (Jr_classNameOf ⟨l_original⟩)⟩)
 }
-ArrayUtil__m_copyOfType_3__pAIO ← {𝕊 ⟨this, p_original, p_newLength, p_newType⟩:
+ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class ← {𝕊 ⟨this, p_original, p_newLength, p_newType⟩:
   l_original ← 0
   l_newLength ← 0
   l_newType ← 0
@@ -78,7 +78,7 @@ ArrayUtil__m_copyOfType_3__pAIO ← {𝕊 ⟨this, p_original, p_newLength, p_ne
     l_copy
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArrayUtil__m_copyOfbyte_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
+ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int ← {𝕊 ⟨this, p_original, p_newLength⟩:
   l_original ← 0
   l_newLength ← 0
   l_copy ← 0
@@ -93,7 +93,7 @@ ArrayUtil__m_copyOfbyte_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
     l_copy
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArrayUtil__m_copyOfshort_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
+ArrayUtil__m_copyOfshort_2__pAI__xshortA_int ← {𝕊 ⟨this, p_original, p_newLength⟩:
   l_original ← 0
   l_newLength ← 0
   l_copy ← 0
@@ -108,7 +108,7 @@ ArrayUtil__m_copyOfshort_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
     l_copy
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArrayUtil__m_copyOfint_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
+ArrayUtil__m_copyOfint_2__pAI__xintA_int ← {𝕊 ⟨this, p_original, p_newLength⟩:
   l_original ← 0
   l_newLength ← 0
   l_copy ← 0
@@ -123,7 +123,7 @@ ArrayUtil__m_copyOfint_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
     l_copy
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArrayUtil__m_copyOflong_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
+ArrayUtil__m_copyOflong_2__pAI__xlongA_int ← {𝕊 ⟨this, p_original, p_newLength⟩:
   l_original ← 0
   l_newLength ← 0
   l_copy ← 0
@@ -138,7 +138,7 @@ ArrayUtil__m_copyOflong_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
     l_copy
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArrayUtil__m_copyOfchar_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
+ArrayUtil__m_copyOfchar_2__pAI__xcharA_int ← {𝕊 ⟨this, p_original, p_newLength⟩:
   l_original ← 0
   l_newLength ← 0
   l_copy ← 0
@@ -153,7 +153,7 @@ ArrayUtil__m_copyOfchar_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
     l_copy
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArrayUtil__m_copyOffloat_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
+ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int ← {𝕊 ⟨this, p_original, p_newLength⟩:
   l_original ← 0
   l_newLength ← 0
   l_copy ← 0
@@ -168,7 +168,7 @@ ArrayUtil__m_copyOffloat_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
     l_copy
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArrayUtil__m_copyOfdouble_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
+ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int ← {𝕊 ⟨this, p_original, p_newLength⟩:
   l_original ← 0
   l_newLength ← 0
   l_copy ← 0
@@ -183,7 +183,7 @@ ArrayUtil__m_copyOfdouble_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
     l_copy
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArrayUtil__m_copyOfboolean_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
+ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int ← {𝕊 ⟨this, p_original, p_newLength⟩:
   l_original ← 0
   l_newLength ← 0
   l_copy ← 0
@@ -198,7 +198,7 @@ ArrayUtil__m_copyOfboolean_2__pAI ← {𝕊 ⟨this, p_original, p_newLength⟩:
     l_copy
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArrayUtil__m_reverse_1__pA ← {𝕊 ⟨this, p_intArray⟩:
+ArrayUtil__m_reverse_1__pA__xintA ← {𝕊 ⟨this, p_intArray⟩:
   l_intArray ← 0
   l_length ← 0
   l_temp ← 0
@@ -244,7 +244,7 @@ ArrayUtil__m_reverse_1__pA ← {𝕊 ⟨this, p_intArray⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArrayUtil__m_flip_3__pAII ← {𝕊 ⟨this, p_intArray, p_width, p_height⟩:
+ArrayUtil__m_flip_3__pAII__xintA_int_int ← {𝕊 ⟨this, p_intArray, p_width, p_height⟩:
   l_intArray ← 0
   l_width ← 0
   l_height ← 0
@@ -320,7 +320,7 @@ ArrayUtil__m_flip_3__pAII ← {𝕊 ⟨this, p_intArray, p_width, p_height⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA ← {𝕊 ⟨this, p_twoDimensionalIntArray⟩:
+ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA ← {𝕊 ⟨this, p_twoDimensionalIntArray⟩:
   l_twoDimensionalIntArray ← 0
   l_stringBuffer ← 0
   l_commonSeps ← 0
@@ -401,7 +401,7 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA ← {𝕊 ⟨this, p_twoDimens
     (Jm_toString_0 ⟨l_stringBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArrayUtil__m_toStringFromObjectArray_1__pA ← {𝕊 ⟨this, p_objectArray⟩:
+ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA ← {𝕊 ⟨this, p_objectArray⟩:
   l_objectArray ← 0
   l_stringBuffer ← 0
   l_commonSeps ← 0
@@ -443,7 +443,7 @@ ArrayUtil__m_toStringFromObjectArray_1__pA ← {𝕊 ⟨this, p_objectArray⟩:
     (Jm_toString_0 ⟨l_stringBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ArrayUtil__m_toStringFromByteArray_1__pA ← {𝕊 ⟨this, p_byteArray⟩:
+ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA ← {𝕊 ⟨this, p_byteArray⟩:
   l_byteArray ← 0
   l_stringBuffer ← 0
   l_commonSeps ← 0

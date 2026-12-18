@@ -14,12 +14,12 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
-# jclass NullJ2SEControl extends Control
+# jclass NullJ2SEControl extends SoundControl
 nullJ2SEControl__sinit ← 0
 NullJ2SEControl__clinit ← {𝕊 ⟨⟩:
   (nullJ2SEControl__sinit ≠ 0) ◶ ⟨{𝕤
     nullJ2SEControl__sinit ↩ 1
-    (Control__clinit ⟨⟩)
+    (SoundControl__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -33,7 +33,7 @@ NullJ2SEControl__init_1 ← {𝕊 ⟨this, p_type⟩:
   jrval ← 0
   {𝕤
     l_type ↩ p_type
-    (Control__init_1 ⟨this, l_type⟩)
+    (SoundControl__init_1 ⟨this, l_type⟩)
     "jR" ! 0 = jexc
     (NullJ2SEControl__initFields ⟨this⟩)
     0

@@ -44,7 +44,7 @@ NullCommandListener__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullCommandListener__m_commandAction_2__pOO ← {𝕊 ⟨this, p_c, p_d⟩:
+NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable ← {𝕊 ⟨this, p_c, p_d⟩:
   l_c ← 0
   l_d ← 0
   l_c ↩ p_c

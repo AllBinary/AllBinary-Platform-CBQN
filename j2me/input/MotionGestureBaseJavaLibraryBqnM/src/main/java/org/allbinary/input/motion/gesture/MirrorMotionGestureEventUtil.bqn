@@ -62,7 +62,7 @@ MirrorMotionGestureEventUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI ← {𝕊 ⟨this, p_motionGestureEvent, p_halfWidth⟩:
+MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int ← {𝕊 ⟨this, p_motionGestureEvent, p_halfWidth⟩:
   l_motionGestureEvent ← 0
   l_halfWidth ← 0
   l_event ← 0
@@ -87,9 +87,9 @@ MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI ← {𝕊 ⟨this, p_motio
     "jR" ! 0 = jexc
     l_mirroredCurrentPoint ↩ (Jm_createXY_2__hII ⟨l_pointFactory, l_currentNewX, (Jm_getY_0 ⟨(Jm_getCurrentPoint_0 ⟨l_motionGestureEvent⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setPreviousPoint_1__hO ⟨l_event, l_mirroredPreviousPoint⟩)
+    (Jm_setPreviousPoint_1__hO__xGPoint ⟨l_event, l_mirroredPreviousPoint⟩)
     "jR" ! 0 = jexc
-    (Jm_setCurrentPoint_1__hO ⟨l_event, l_mirroredCurrentPoint⟩)
+    (Jm_setCurrentPoint_1__hO__xGPoint ⟨l_event, l_mirroredCurrentPoint⟩)
     "jR" ! 0 = jexc
     l_event
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

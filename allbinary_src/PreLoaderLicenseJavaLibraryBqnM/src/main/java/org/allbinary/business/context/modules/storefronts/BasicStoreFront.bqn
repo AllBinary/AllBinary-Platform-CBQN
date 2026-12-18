@@ -245,7 +245,7 @@ BasicStoreFront__m_getSubStores_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_subStoreVector ↩ (Jm_getTokensFromString_2__hSO ⟨l_tokenizer, (BasicStoreFront__uget_subStores ⟨this⟩), (BasicArrayListD__new_0 ⟨⟩)⟩)
+          l_subStoreVector ↩ (Jm_getTokensFromString_2__hSO__xString_BasicArrayListD ⟨l_tokenizer, (BasicStoreFront__uget_subStores ⟨this⟩), (BasicArrayListD__new_0 ⟨⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

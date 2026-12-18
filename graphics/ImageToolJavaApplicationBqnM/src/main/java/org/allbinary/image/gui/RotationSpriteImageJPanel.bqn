@@ -100,23 +100,23 @@ RotationSpriteImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_jPanel1Layout ↩ (GroupLayout__new_1 ⟨(RotationSpriteImageJPanel__uget_jPanel1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(RotationSpriteImageJPanel__uget_jPanel1 ⟨this⟩), l_jPanel1Layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(RotationSpriteImageJPanel__uget_jPanel1 ⟨this⟩), l_jPanel1Layout⟩)
     "jR" ! 0 = jexc
     (Jm_setHorizontalGroup_1__hU ⟨l_jPanel1Layout, (Jm_add_3__hIII ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel1Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), 0, 436, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setVerticalGroup_1__hU ⟨l_jPanel1Layout, (Jm_add_3__hIII ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel1Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), 0, 227, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setModel_1__hO ⟨(RotationSpriteImageJPanel__uget_totalFramesJComboBox ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨(Jr_arrayOfL ⟨⟨(Jgetf_FOUR ⟨(CommonPhoneStrings__s_getInstance_0 ⟨⟩)⟩), (Jgetf_NINE ⟨(CommonPhoneStrings__s_getInstance_0 ⟨⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_8ae51c5b725206f5"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_2f3adcc5b54a1c4e"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_3c3afbac54e30e56"⟩)⟩)⟩⟩)⟩)⟩)
+    (Jm_setModel_1__hO__xDefaultComboBoxModel ⟨(RotationSpriteImageJPanel__uget_totalFramesJComboBox ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨(Jr_arrayOfL ⟨⟨(Jgetf_FOUR ⟨(CommonPhoneStrings__s_getInstance_0 ⟨⟩)⟩), (Jgetf_NINE ⟨(CommonPhoneStrings__s_getInstance_0 ⟨⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_8ae51c5b725206f5"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_2f3adcc5b54a1c4e"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_3c3afbac54e30e56"⟩)⟩)⟩⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(RotationSpriteImageJPanel__uget_jLabel1 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_56176acc36da6b54"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(RotationSpriteImageJPanel__uget_generateJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_1bd515f525c215f7"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(RotationSpriteImageJPanel__uget_generateJButton ⟨this⟩), (RotationSpriteImageJPanel_3__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(RotationSpriteImageJPanel__uget_generateJButton ⟨this⟩), (RotationSpriteImageJPanel_3__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setModel_1__hO ⟨(RotationSpriteImageJPanel__uget_totalAngleJComboBox ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨(Jr_arrayOfL ⟨⟨(Jr_str ⟨(Jr_lit ⟨"jls_439837ba871e5cf1"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_48420d8254a7fa0d"⟩)⟩)⟩⟩)⟩)⟩)
+    (Jm_setModel_1__hO__xDefaultComboBoxModel ⟨(RotationSpriteImageJPanel__uget_totalAngleJComboBox ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨(Jr_arrayOfL ⟨⟨(Jr_str ⟨(Jr_lit ⟨"jls_439837ba871e5cf1"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_48420d8254a7fa0d"⟩)⟩)⟩⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(RotationSpriteImageJPanel__uget_totalAngleJComboBox ⟨this⟩), (RotationSpriteImageJPanel_4__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(RotationSpriteImageJPanel__uget_totalAngleJComboBox ⟨this⟩), (RotationSpriteImageJPanel_4__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(RotationSpriteImageJPanel__uget_jLabel3 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_79eee2c5511c3cd0"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -124,25 +124,25 @@ RotationSpriteImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_jPanel2Layout ↩ (GroupLayout__new_1 ⟨(RotationSpriteImageJPanel__uget_jPanel2 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(RotationSpriteImageJPanel__uget_jPanel2 ⟨this⟩), l_jPanel2Layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(RotationSpriteImageJPanel__uget_jPanel2 ⟨this⟩), l_jPanel2Layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel2Layout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_addContainerGap_2__hUI ⟨(Jm_add_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_4__hOUUU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_4__hOUUU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO ⟨(Jm_add_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel2Layout⟩), 8, 8, 8⟩), (RotationSpriteImageJPanel__uget_jLabel1 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_totalFramesJComboBox ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_jLabel3 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_totalAngleJComboBox ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_generateJButton ⟨this⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel2Layout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_addContainerGap_2__hUI ⟨(Jm_add_1__hO__xJButton ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO__xJCheckBox ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_4__hOUUU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_4__hOUUU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_add_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel2Layout⟩), 8, 8, 8⟩), (RotationSpriteImageJPanel__uget_jLabel1 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_totalFramesJComboBox ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_jLabel3 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_totalAngleJComboBox ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_generateJButton ⟨this⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_jPanel2Layout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_1__hO ⟨(Jm_add_1__hO ⟨(Jm_add_4__hOUUU ⟨(Jm_add_1__hO ⟨(Jm_add_4__hOUUU ⟨(Jm_add_1__hO ⟨(Jm_createParallelGroup_1__hI ⟨l_jPanel2Layout, (Jgetf_BASELINE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_jLabel1 ⟨this⟩)⟩), (RotationSpriteImageJPanel__uget_totalFramesJComboBox ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_generateJButton ⟨this⟩)⟩), (RotationSpriteImageJPanel__uget_totalAngleJComboBox ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_jLabel3 ⟨this⟩)⟩), (RotationSpriteImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_jPanel2Layout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_1__hO__xJCheckBox ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_add_4__hOUUU ⟨(Jm_add_1__hO__xJButton ⟨(Jm_add_4__hOUUU ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hI ⟨l_jPanel2Layout, (Jgetf_BASELINE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_jLabel1 ⟨this⟩)⟩), (RotationSpriteImageJPanel__uget_totalFramesJComboBox ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_generateJButton ⟨this⟩)⟩), (RotationSpriteImageJPanel__uget_totalAngleJComboBox ⟨this⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_PREFERRED_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_jLabel3 ⟨this⟩)⟩), (RotationSpriteImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(RotationSpriteImageJPanel__uget_jLabel2 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_02759d9da9feb5a0"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_jPanel3Layout ↩ (GroupLayout__new_1 ⟨(RotationSpriteImageJPanel__uget_jPanel3 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(RotationSpriteImageJPanel__uget_jPanel3 ⟨this⟩), l_jPanel3Layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(RotationSpriteImageJPanel__uget_jPanel3 ⟨this⟩), l_jPanel3Layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel3Layout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel3Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_addContainerGap_2__hII ⟨(Jm_add_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel3Layout⟩), (RotationSpriteImageJPanel__uget_jLabel2 ⟨this⟩)⟩), 377, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel3Layout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel3Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_addContainerGap_2__hII ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel3Layout⟩), (RotationSpriteImageJPanel__uget_jLabel2 ⟨this⟩)⟩), 377, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_jPanel3Layout, (Jm_add_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel3Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_jLabel2 ⟨this⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_jPanel3Layout, (Jm_add_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel3Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_jLabel2 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_layout ↩ (GroupLayout__new_1 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨this, l_layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨this, l_layout⟩)
     "jR" ! 0 = jexc
     (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_add_4__hOUUI ⟨(Jm_add_1__hU ⟨(Jm_add_5__hUOUUI ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_jPanel2 ⟨this⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_add_4__hOUUI ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (RotationSpriteImageJPanel__uget_jPanel3 ⟨this⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩), (RotationSpriteImageJPanel__uget_jPanel1 ⟨this⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -151,7 +151,7 @@ RotationSpriteImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RotationSpriteImageJPanel__m_generateJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+RotationSpriteImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -161,7 +161,7 @@ RotationSpriteImageJPanel__m_generateJButtonActionPerformed_1__pO ← {𝕊 ⟨t
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RotationSpriteImageJPanel__m_totalAngleJComboBoxActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+RotationSpriteImageJPanel__m_totalAngleJComboBoxActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
@@ -169,7 +169,7 @@ RotationSpriteImageJPanel__m_totalAngleJComboBoxActionPerformed_1__pO ← {𝕊 
 RotationSpriteImageJPanel__m_getImageProcessorInput_0 ← {𝕊 ⟨this⟩:
   (RotationSpriteImageJPanel__uget_imageProcessorInput ⟨this⟩)
 }
-RotationSpriteImageJPanel__m_setImageProcessorInput_1__pO ← {𝕊 ⟨this, p_imageProcessorInput⟩:
+RotationSpriteImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput ← {𝕊 ⟨this, p_imageProcessorInput⟩:
   l_imageProcessorInput ← 0
   l_imageProcessorInput ↩ p_imageProcessorInput
   (RotationSpriteImageJPanel__uset_imageProcessorInput ⟨this, l_imageProcessorInput⟩)
@@ -233,11 +233,11 @@ RotationSpriteImageJPanel_1__m_run_0 ← {𝕊 ⟨this⟩:
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_bufferedImageArray⟩)⟩))) ◶ ⟨0, {𝕤
-                l_totalFrames ↩ (Integer__s_valueOf_1__hO ⟨(Jm_getSelectedItem_0 ⟨(RotationSpriteImageJPanel_1__uget_totalFramesJComboBox ⟨this⟩)⟩)⟩)
+                l_totalFrames ↩ (Integer__s_valueOf_1__hO__xString ⟨(Jm_getSelectedItem_0 ⟨(RotationSpriteImageJPanel_1__uget_totalFramesJComboBox ⟨this⟩)⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_totalAngle ↩ (Integer__s_valueOf_1__hO ⟨(Jm_getSelectedItem_0 ⟨(RotationSpriteImageJPanel_1__uget_totalAngleJComboBox ⟨this⟩)⟩)⟩)
+                l_totalAngle ↩ (Integer__s_valueOf_1__hO__xString ⟨(Jm_getSelectedItem_0 ⟨(RotationSpriteImageJPanel_1__uget_totalAngleJComboBox ⟨this⟩)⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -245,7 +245,7 @@ RotationSpriteImageJPanel_1__m_run_0 ← {𝕊 ⟨this⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (RotationSpriteImageJPanel_1__uset_result ⟨this, (Jm_createSpriteImage_1__hA ⟨(ImageJ2SERotationUtil__s_getInstance_0 ⟨⟩), l_generatedBufferedImageArray⟩)⟩)
+                (RotationSpriteImageJPanel_1__uset_result ⟨this, (Jm_createSpriteImage_1__hA__xBufferedImageA ⟨(ImageJ2SERotationUtil__s_getInstance_0 ⟨⟩), l_generatedBufferedImageArray⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -279,7 +279,7 @@ RotationSpriteImageJPanel_1__m_run_0 ← {𝕊 ⟨this⟩:
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⍟(0 ≠ (Jnot ⟨(Jm_isSelected_0 ⟨(RotationSpriteImageJPanel_1__uget_writeOverOriginalJCheckBox ⟨this⟩)⟩)⟩)) @
-                l_isWritten ↩ (ImageIO__s_write_3__hOSO ⟨(RotationSpriteImageJPanel_1__uget_result ⟨this⟩), (Jgetf_PNG ⟨(RotationSpriteImageJPanel_1__uget_imageStrings ⟨this⟩)⟩), l_file⟩)
+                l_isWritten ↩ (ImageIO__s_write_3__hOSO__xRenderedImage_String_File ⟨(RotationSpriteImageJPanel_1__uget_result ⟨this⟩), (Jgetf_PNG ⟨(RotationSpriteImageJPanel_1__uget_imageStrings ⟨this⟩)⟩), l_file⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -337,7 +337,7 @@ RotationSpriteImageJPanel_2__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RotationSpriteImageJPanel_2__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+RotationSpriteImageJPanel_2__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
@@ -371,12 +371,12 @@ RotationSpriteImageJPanel_3__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RotationSpriteImageJPanel_3__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+RotationSpriteImageJPanel_3__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (RotationSpriteImageJPanel_3__u_generateJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (RotationSpriteImageJPanel_3__u_generateJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -403,12 +403,12 @@ RotationSpriteImageJPanel_4__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RotationSpriteImageJPanel_4__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+RotationSpriteImageJPanel_4__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (RotationSpriteImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hU ⟨this, l_evt⟩)
+    (RotationSpriteImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

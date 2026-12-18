@@ -75,7 +75,7 @@ IndependentVectorExplosionRotationAnimationFactory__m_init_0 ← {𝕊 ⟨this�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO ← {𝕊 ⟨this, p_animationInterface⟩:
+IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation ← {𝕊 ⟨this, p_animationInterface⟩:
   l_animationInterface ← 0
   l_frame ← 0
   l_rotationAnimationInterface ← 0

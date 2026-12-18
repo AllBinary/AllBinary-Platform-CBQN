@@ -230,7 +230,7 @@ OpenGLConfiguration__m_write_0 ← {𝕊 ⟨this⟩:
   l_fileOutputStream ← 0
   l_dataOutputStream ← 0
   l_e ← 0
-  jsave_N75077 ← 0
+  jsave_N75197 ← 0
   jrval ← 0
   {𝕤
     l_closeable ↩ (NullCloseable__sget_NULL_CLOSEABLE ⟨⟩)
@@ -294,12 +294,12 @@ OpenGLConfiguration__m_write_0 ← {𝕊 ⟨this⟩:
       (Jthrow ⟨l_e⟩)
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
-    jsave_N75077 ↩ jexc
+    jsave_N75197 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_closeable⟩)
+    (Jm_close_1__hO__xCloseable ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_closeable⟩)
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N75077
+      jexc ↩ jsave_N75197
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0
@@ -358,7 +358,7 @@ OpenGLConfiguration__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLConfiguration__m_update_2__pOZ ← {𝕊 ⟨this, p_gameFeature, p_colorLocked⟩:
+OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean ← {𝕊 ⟨this, p_gameFeature, p_colorLocked⟩:
   l_gameFeature ← 0
   l_colorLocked ← 0
   l_features ← 0
@@ -374,7 +374,7 @@ OpenGLConfiguration__m_update_2__pOZ ← {𝕊 ⟨this, p_gameFeature, p_colorLo
     "jR" ! 0 = jexc
     l_modified ↩ 0
     {𝕤
-      (0 ≠ (Jm_isFeature_1__hO ⟨l_features, l_gameFeature⟩)) ◶ ⟨{𝕤
+      (0 ≠ (Jm_isFeature_1__hO__xFeature ⟨l_features, l_gameFeature⟩)) ◶ ⟨{𝕤
         {𝕤
           (Jm_setOpenGL_1__hZ ⟨this, 0⟩)
           "jR" ! 0 = jexc
@@ -391,16 +391,16 @@ OpenGLConfiguration__m_update_2__pOZ ← {𝕊 ⟨this, p_gameFeature, p_colorLo
     {𝕤
       {𝕤
         {𝕤
-          (Jm_setType_1__hO ⟨this, l_gameFeature⟩)
+          (Jm_setType_1__hO__xOpenGLFeature ⟨this, l_gameFeature⟩)
           "jR" ! 0 = jexc
           l_modified ↩ 1
         }⍟(≠´ ⟨l_gameFeature, (Jm_getType_0 ⟨this⟩)⟩) @
-      }⍟(0 ≠ (Jm_isFeature_1__hO ⟨l_features, l_gameFeature⟩)) @
+      }⍟(0 ≠ (Jm_isFeature_1__hO__xFeature ⟨l_features, l_gameFeature⟩)) @
     }⍟((=´ ⟨l_gameFeature, (Jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS ⟨l_openGLFeatureFactory⟩)⟩) ◶ ⟨{𝕤 ⋄ (=´ ⟨l_gameFeature, (Jgetf_OPENGL_AS_GAME_THREAD ⟨l_openGLFeatureFactory⟩)⟩)}, 1⟩ @) @
     {𝕤
       {𝕤
         {𝕤
-          (Jm_setImageColor_1__hO ⟨this, l_gameFeature⟩)
+          (Jm_setImageColor_1__hO__xOpenGLFeature ⟨this, l_gameFeature⟩)
           "jR" ! 0 = jexc
           {𝕤
             (=´ ⟨l_gameFeature, (Jgetf_IMAGE_COLOR_DEPTH_4444 ⟨l_openGLFeatureFactory⟩)⟩) ◶ ⟨{𝕤
@@ -420,22 +420,22 @@ OpenGLConfiguration__m_update_2__pOZ ← {𝕊 ⟨this, p_gameFeature, p_colorLo
           }⍟(0 ≠ l_colorLocked) @
           l_modified ↩ 1
         }⍟(≠´ ⟨(Jm_getImageColor_0 ⟨this⟩), l_gameFeature⟩) @
-      }⍟(0 ≠ (Jm_isFeature_1__hO ⟨l_features, l_gameFeature⟩)) @
+      }⍟(0 ≠ (Jm_isFeature_1__hO__xFeature ⟨l_features, l_gameFeature⟩)) @
     }⍟(((=´ ⟨l_gameFeature, (Jgetf_IMAGE_COLOR_DEPTH_4444 ⟨l_openGLFeatureFactory⟩)⟩) ◶ ⟨{𝕤 ⋄ (=´ ⟨l_gameFeature, (Jgetf_IMAGE_COLOR_DEPTH_565 ⟨l_openGLFeatureFactory⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤 ⋄ (=´ ⟨l_gameFeature, (Jgetf_IMAGE_COLOR_DEPTH_8888 ⟨l_openGLFeatureFactory⟩)⟩)}, 1⟩ @) @
     {𝕤
       {𝕤
         {𝕤
-          (Jm_setColor_1__hO ⟨this, l_gameFeature⟩)
+          (Jm_setColor_1__hO__xOpenGLFeature ⟨this, l_gameFeature⟩)
           "jR" ! 0 = jexc
           l_modified ↩ 1
         }⍟(≠´ ⟨(Jm_getColor_0 ⟨this⟩), l_gameFeature⟩) @
-      }⍟(0 ≠ (Jm_isFeature_1__hO ⟨l_features, l_gameFeature⟩)) @
+      }⍟(0 ≠ (Jm_isFeature_1__hO__xFeature ⟨l_features, l_gameFeature⟩)) @
     }⍟(((=´ ⟨l_gameFeature, (Jgetf_OPENGL_COLOR_DEPTH_4444 ⟨l_openGLFeatureFactory⟩)⟩) ◶ ⟨{𝕤 ⋄ (=´ ⟨l_gameFeature, (Jgetf_OPENGL_COLOR_DEPTH_565 ⟨l_openGLFeatureFactory⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤 ⋄ (=´ ⟨l_gameFeature, (Jgetf_OPENGL_COLOR_DEPTH_8888 ⟨l_openGLFeatureFactory⟩)⟩)}, 1⟩ @) @
     {𝕤
       {𝕤
-        (Jm_setVersionSelector_1__hO ⟨this, l_gameFeature⟩)
+        (Jm_setVersionSelector_1__hO__xOpenGLFeature ⟨this, l_gameFeature⟩)
         "jR" ! 0 = jexc
-      }⍟(0 ≠ (Jm_isFeature_1__hO ⟨l_features, l_gameFeature⟩)) @
+      }⍟(0 ≠ (Jm_isFeature_1__hO__xFeature ⟨l_features, l_gameFeature⟩)) @
       l_modified ↩ 1
     }⍟((=´ ⟨l_gameFeature, (Jgetf_OPENGL_AUTO_SELECT ⟨l_openGLFeatureFactory⟩)⟩) ◶ ⟨{𝕤 ⋄ (=´ ⟨l_gameFeature, (Jgetf_OPENGL_MINIMUM ⟨l_openGLFeatureFactory⟩)⟩)}, 1⟩ @) @
     {𝕤
@@ -454,7 +454,7 @@ OpenGLConfiguration__m_setOpenGL_1__pZ ← {𝕊 ⟨this, p_opengl⟩:
 OpenGLConfiguration__m_isOpenGL_0 ← {𝕊 ⟨this⟩:
   (OpenGLConfiguration__uget_opengl ⟨this⟩)
 }
-OpenGLConfiguration__m_setImageColor_1__pO ← {𝕊 ⟨this, p_imageColor⟩:
+OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature ← {𝕊 ⟨this, p_imageColor⟩:
   l_imageColor ← 0
   l_imageColor ↩ p_imageColor
   (OpenGLConfiguration__uset_imageColor ⟨this, l_imageColor⟩)
@@ -463,7 +463,7 @@ OpenGLConfiguration__m_setImageColor_1__pO ← {𝕊 ⟨this, p_imageColor⟩:
 OpenGLConfiguration__m_getImageColor_0 ← {𝕊 ⟨this⟩:
   (OpenGLConfiguration__uget_imageColor ⟨this⟩)
 }
-OpenGLConfiguration__m_setColor_1__pO ← {𝕊 ⟨this, p_color⟩:
+OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature ← {𝕊 ⟨this, p_color⟩:
   l_color ← 0
   l_color ↩ p_color
   (OpenGLConfiguration__uset_color ⟨this, l_color⟩)
@@ -472,7 +472,7 @@ OpenGLConfiguration__m_setColor_1__pO ← {𝕊 ⟨this, p_color⟩:
 OpenGLConfiguration__m_getColor_0 ← {𝕊 ⟨this⟩:
   (OpenGLConfiguration__uget_color ⟨this⟩)
 }
-OpenGLConfiguration__m_setVersionSelector_1__pO ← {𝕊 ⟨this, p_versionSelector⟩:
+OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature ← {𝕊 ⟨this, p_versionSelector⟩:
   l_versionSelector ← 0
   l_versionSelector ↩ p_versionSelector
   (OpenGLConfiguration__uset_versionSelector ⟨this, l_versionSelector⟩)
@@ -481,7 +481,7 @@ OpenGLConfiguration__m_setVersionSelector_1__pO ← {𝕊 ⟨this, p_versionSele
 OpenGLConfiguration__m_getVersionSelector_0 ← {𝕊 ⟨this⟩:
   (OpenGLConfiguration__uget_versionSelector ⟨this⟩)
 }
-OpenGLConfiguration__m_setType_1__pO ← {𝕊 ⟨this, p_type⟩:
+OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature ← {𝕊 ⟨this, p_type⟩:
   l_type ← 0
   l_type ↩ p_type
   (OpenGLConfiguration__uset_type ⟨this, l_type⟩)

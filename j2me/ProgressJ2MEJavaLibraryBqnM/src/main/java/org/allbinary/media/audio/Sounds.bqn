@@ -70,7 +70,7 @@ Sounds__m_init_0 ← {𝕊 ⟨this⟩:
   l_indexString ← 0
   l_stringBuffer ← 0
   l_i ← 0
-  jfirst_N82500 ← 0
+  jfirst_N82586 ← 0
   l_soundInterface ← 0
   jrval ← 0
   {𝕤
@@ -91,11 +91,11 @@ Sounds__m_init_0 ← {𝕊 ⟨this⟩:
     l_stringBuffer ↩ (StringMaker__new_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
-    jfirst_N82500 ↩ 1
+    jfirst_N82586 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N82500)) @
-    jfirst_N82500 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N82586)) @
+    jfirst_N82586 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_i, (Jr_alen ⟨l_soundInterfaceArray⟩)⟩))) ◶ ⟨0, {𝕤
@@ -147,8 +147,8 @@ Sounds__m_init_0 ← {𝕊 ⟨this⟩:
           }⍟(l_soundInterface ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N82500)) @
-            jfirst_N82500 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N82586)) @
+            jfirst_N82586 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -166,7 +166,7 @@ Sounds__m_stopAll_0 ← {𝕊 ⟨this⟩:
   l_progressCanvas ← 0
   l_player ← 0
   l_index ← 0
-  jfirst_N83457 ← 0
+  jfirst_N83543 ← 0
   jrval ← 0
   {𝕤
     (Jm_putF_3__hSOS ⟨(Sounds__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(Sounds__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_STOP_ALL ⟨(Sounds__uget_soundStrings ⟨this⟩)⟩)⟩)
@@ -177,11 +177,11 @@ Sounds__m_stopAll_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_player ↩ 0
     l_index ↩ 0
-    jfirst_N83457 ↩ 1
+    jfirst_N83543 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N83457)) @
-    jfirst_N83457 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N83543)) @
+    jfirst_N83543 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_soundInterfaceArray⟩)⟩))) ◶ ⟨0, {𝕤
@@ -203,8 +203,8 @@ Sounds__m_stopAll_0 ← {𝕊 ⟨this⟩:
           }⍟((Jr_aget ⟨l_soundInterfaceArray, l_index⟩) ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N83457)) @
-            jfirst_N83457 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N83543)) @
+            jfirst_N83543 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -218,7 +218,7 @@ Sounds__m_closeAll_0 ← {𝕊 ⟨this⟩:
   l_progressCanvas ← 0
   l_player ← 0
   l_index ← 0
-  jfirst_N83962 ← 0
+  jfirst_N84048 ← 0
   jrval ← 0
   {𝕤
     (Jm_putF_3__hSOS ⟨(Sounds__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(Sounds__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_CLOSE_ALL ⟨(Sounds__uget_soundStrings ⟨this⟩)⟩)⟩)
@@ -229,11 +229,11 @@ Sounds__m_closeAll_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_player ↩ 0
     l_index ↩ 0
-    jfirst_N83962 ↩ 1
+    jfirst_N84048 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N83962)) @
-    jfirst_N83962 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N84048)) @
+    jfirst_N84048 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_soundInterfaceArray⟩)⟩))) ◶ ⟨0, {𝕤
@@ -255,8 +255,8 @@ Sounds__m_closeAll_0 ← {𝕊 ⟨this⟩:
           }⍟((Jr_aget ⟨l_soundInterfaceArray, l_index⟩) ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N83962)) @
-            jfirst_N83962 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N84048)) @
+            jfirst_N84048 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

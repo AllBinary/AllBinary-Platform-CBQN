@@ -102,17 +102,17 @@ MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI ← {𝕊 ⟨this, p_range�
     0
   }⟩ @
 }
-MyRandomFactory__m_shuffle_1__pA ← {𝕊 ⟨this, p_intArray⟩:
+MyRandomFactory__m_shuffle_1__pA__xintA ← {𝕊 ⟨this, p_intArray⟩:
   l_intArray ← 0
   jrval ← 0
   {𝕤
     l_intArray ↩ p_intArray
-    (Jm_shuffleTotal_2__hAI ⟨this, l_intArray, (Ji ⟨(Jr_imul ⟨(Jr_alen ⟨l_intArray⟩), 7⟩)⟩)⟩)
+    (Jm_shuffleTotal_2__hAI__xintA_int ⟨this, l_intArray, (Ji ⟨(Jr_imul ⟨(Jr_alen ⟨l_intArray⟩), 7⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyRandomFactory__m_shuffleTotal_2__pAI ← {𝕊 ⟨this, p_intArray, p_shuffleTotal⟩:
+MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int ← {𝕊 ⟨this, p_intArray, p_shuffleTotal⟩:
   l_intArray ← 0
   l_shuffleTotal ← 0
   l_size ← 0
@@ -170,19 +170,19 @@ MyRandomFactory__m_shuffleTotal_2__pAI ← {𝕊 ⟨this, p_intArray, p_shuffleT
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyRandomFactory__m_shuffle2_2__pAA ← {𝕊 ⟨this, p_intArray, p_intArray2⟩:
+MyRandomFactory__m_shuffle2_2__pAA__xintA_intA ← {𝕊 ⟨this, p_intArray, p_intArray2⟩:
   l_intArray ← 0
   l_intArray2 ← 0
   jrval ← 0
   {𝕤
     l_intArray ↩ p_intArray
     l_intArray2 ↩ p_intArray2
-    (Jm_shuffle2Total_3__hAAI ⟨this, l_intArray, l_intArray2, (Ji ⟨(Jr_imul ⟨(Jr_alen ⟨l_intArray⟩), 7⟩)⟩)⟩)
+    (Jm_shuffle2Total_3__hAAI__xintA_intA_int ⟨this, l_intArray, l_intArray2, (Ji ⟨(Jr_imul ⟨(Jr_alen ⟨l_intArray⟩), 7⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MyRandomFactory__m_shuffle2Total_3__pAAI ← {𝕊 ⟨this, p_intArray, p_intArray2, p_shuffleTotal⟩:
+MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int ← {𝕊 ⟨this, p_intArray, p_intArray2, p_shuffleTotal⟩:
   l_intArray ← 0
   l_intArray2 ← 0
   l_shuffleTotal ← 0
@@ -342,7 +342,7 @@ MyRandomFactory__s_main_1__pA ← {𝕊 ⟨p_args⟩:
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_shuffle2_2__hAA ⟨l_randomFactory, l_intArray, l_intArray2⟩)
+    (Jm_shuffle2_2__hAA__xintA_intA ⟨l_randomFactory, l_intArray, l_intArray2⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
     jfirst_N69948 ↩ 1

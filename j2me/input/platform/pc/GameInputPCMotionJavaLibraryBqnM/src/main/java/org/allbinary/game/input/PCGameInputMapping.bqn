@@ -48,7 +48,7 @@ PCGameInputMapping__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PCGameInputMapping__m_init_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   jrval ← 0
   {𝕤
@@ -63,18 +63,18 @@ PCGameInputMapping__m_init_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
     "jR" ! 0 = jexc
     (BasicTouchInputFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (PersistentInputMapping__m_init_1__hO ⟨this, l_abeClientInformation⟩)
+    (PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_addMapping_1__hU ⟨(Jm_getInputMapping_0 ⟨this⟩), (Jm_getDefault_0 ⟨this⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_save_1__hO ⟨this, l_abeClientInformation⟩)
+      (Jm_save_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩)
       "jR" ! 0 = jexc
     }⍟(((Jm_getTotalMapped_0 ⟨this⟩) = 0) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jm_isDefaultNew_0 ⟨this⟩))}, 1⟩ @) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PCGameInputMapping__m_isDelete_1__pO ← {𝕊 ⟨this, p_input⟩:
+PCGameInputMapping__m_isDelete_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (Jgetf_DEL ⟨(PCKeyFactory__s_getInstance_0 ⟨⟩)⟩)⟩) ◶ ⟨{𝕤
@@ -83,7 +83,7 @@ PCGameInputMapping__m_isDelete_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-PCGameInputMapping__m_isSystemInput_1__pO ← {𝕊 ⟨this, p_input⟩:
+PCGameInputMapping__m_isSystemInput_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   0

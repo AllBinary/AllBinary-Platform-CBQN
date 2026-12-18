@@ -57,19 +57,19 @@ HighScoreCommandsBaseFactory__new_1 ← {𝕊 ⟨p_HIGH_SCORE_COMMANDS⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
+HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand ← {𝕊 ⟨this, p_command⟩:
   l_command ← 0
   l_index ← 0
-  jfirst_N69092 ← 0
+  jfirst_N69178 ← 0
   jrval ← 0
   {𝕤
     l_command ↩ p_command
     l_index ↩ (Ji ⟨((Jr_alen ⟨(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N69092 ↩ 1
+    jfirst_N69178 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69092)) @
-    jfirst_N69092 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69178)) @
+    jfirst_N69178 ↩ 0
     {𝕤
       (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
         {𝕤
@@ -78,8 +78,8 @@ HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO ← {𝕊 ⟨this, p_co
         }⍟(=´ ⟨l_command, (Jr_aget ⟨(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS ⟨this⟩), l_index⟩)⟩) @
           {𝕤
             l_index ↩ (Ji ⟨(l_index - 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N69092)) @
-          jfirst_N69092 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N69178)) @
+          jfirst_N69178 ↩ 0
         1
       }⟩ @
     } •_while_ ⊢ 1
@@ -87,19 +87,19 @@ HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO ← {𝕊 ⟨this, p_co
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoreCommandsBaseFactory__m_getIndex_1__pO ← {𝕊 ⟨this, p_command⟩:
+HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand ← {𝕊 ⟨this, p_command⟩:
   l_command ← 0
   l_index ← 0
-  jfirst_N69295 ← 0
+  jfirst_N69381 ← 0
   jrval ← 0
   {𝕤
     l_command ↩ p_command
     l_index ↩ (Ji ⟨((Jr_alen ⟨(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N69295 ↩ 1
+    jfirst_N69381 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69295)) @
-    jfirst_N69295 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69381)) @
+    jfirst_N69381 ↩ 0
     {𝕤
       (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
         {𝕤
@@ -108,8 +108,8 @@ HighScoreCommandsBaseFactory__m_getIndex_1__pO ← {𝕊 ⟨this, p_command⟩:
         }⍟(=´ ⟨l_command, (Jr_aget ⟨(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS ⟨this⟩), l_index⟩)⟩) @
           {𝕤
             l_index ↩ (Ji ⟨(l_index - 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N69295)) @
-          jfirst_N69295 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N69381)) @
+          jfirst_N69381 ↩ 0
         1
       }⟩ @
     } •_while_ ⊢ 1

@@ -59,7 +59,7 @@ PtsDamageFloaters__init_1 ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_CHAR_ARRAY ← 0
   l_index ← 0
-  jfirst_N70656 ← 0
+  jfirst_N70671 ← 0
   jrval ← 0
   {𝕤
     l_layerInterface ↩ p_layerInterface
@@ -72,11 +72,11 @@ PtsDamageFloaters__init_1 ← {𝕊 ⟨this, p_layerInterface⟩:
     l_CHAR_ARRAY ↩ (Jm_getZeroCharArray_0 ⟨(CharArrayFactory__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jr_alen ⟨(PtsDamageFloaters__uget_lastDamageString ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N70656 ↩ 1
+    jfirst_N70671 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70656)) @
-    jfirst_N70656 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70671)) @
+    jfirst_N70671 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -86,8 +86,8 @@ PtsDamageFloaters__init_1 ← {𝕊 ⟨this, p_layerInterface⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70656)) @
-            jfirst_N70656 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70671)) @
+            jfirst_N70671 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -126,13 +126,13 @@ PtsDamageFloaters__m_add_1__pI ← {𝕊 ⟨this, p_damage⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PtsDamageFloaters__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+PtsDamageFloaters__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_viewPosition ← 0
   l_x ← 0
   l_y ← 0
   l_index ← 0
-  jfirst_N71316 ← 0
+  jfirst_N71331 ← 0
   l_delta ← 0
   jrval ← 0
   {𝕤
@@ -144,11 +144,11 @@ PtsDamageFloaters__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     l_y ↩ (Jm_getY_0 ⟨l_viewPosition⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jr_alen ⟨(PtsDamageFloaters__uget_lastDamage ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N71316 ↩ 1
+    jfirst_N71331 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71316)) @
-    jfirst_N71316 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71331)) @
+    jfirst_N71331 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -173,8 +173,8 @@ PtsDamageFloaters__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71316)) @
-            jfirst_N71316 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71331)) @
+            jfirst_N71331 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

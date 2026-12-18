@@ -144,7 +144,7 @@ UnitWaypointBehavior2__m_isRunning_0 ← {𝕊 ⟨this⟩:
     1
   }⟩ @
 }
-UnitWaypointBehavior2__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+UnitWaypointBehavior2__m_processTick_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   jrval ← 0
   {𝕤
@@ -161,7 +161,7 @@ UnitWaypointBehavior2__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerMa
             (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_305980d755b56fb0"⟩)⟩)⟩)⟩)
             "jR" ! 0 = jexc
           }, {𝕤
-            (Jm_setWaypointPath_1__hO ⟨this, (Jm_getTargetLayer_0 ⟨(UnitWaypointBehavior2__uget_waypointPathRunnable ⟨this⟩)⟩)⟩)
+            (Jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer ⟨this, (Jm_getTargetLayer_0 ⟨(UnitWaypointBehavior2__uget_waypointPathRunnable ⟨this⟩)⟩)⟩)
             "jR" ! 0 = jexc
           }⟩ @
         }, {𝕤
@@ -193,7 +193,7 @@ UnitWaypointBehavior2__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerMa
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitWaypointBehavior2__m_onEnemyMovement_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+UnitWaypointBehavior2__m_onEnemyMovement_1__pO__xAdvancedRTSGameLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_anotherTargetDistance ← 0
   jrval ← 0
@@ -202,7 +202,7 @@ UnitWaypointBehavior2__m_onEnemyMovement_1__pO ← {𝕊 ⟨this, p_layerInterfa
     l_anotherTargetDistance ↩ (Jm_getDistance_2__hUO ⟨(UnitWaypointBehavior2__uget_layerDistanceUtil ⟨this⟩), (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩), l_layerInterface⟩)
     "jR" ! 0 = jexc
     (=´ ⟨l_layerInterface, (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP ⟨this⟩)⟩) ◶ ⟨{𝕤
-      (Jm_processPossibleTarget_2__hOI ⟨this, l_layerInterface, l_anotherTargetDistance⟩)
+      (Jm_processPossibleTarget_2__hOI__xAdvancedRTSGameLayer_int ⟨this, l_layerInterface, l_anotherTargetDistance⟩)
       "jR" ! 0 = jexc
     }, {𝕤
       (Jm_setCurrentTargetDistance_1__hI ⟨this, l_anotherTargetDistance⟩)
@@ -211,7 +211,7 @@ UnitWaypointBehavior2__m_onEnemyMovement_1__pO ← {𝕊 ⟨this, p_layerInterfa
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitWaypointBehavior2__m_processPossibleTarget_2__pOI ← {𝕊 ⟨this, p_layerInterface, p_anotherTargetDistance⟩:
+UnitWaypointBehavior2__m_processPossibleTarget_2__pOI__xAdvancedRTSGameLayer_int ← {𝕊 ⟨this, p_layerInterface, p_anotherTargetDistance⟩:
   l_layerInterface ← 0
   l_anotherTargetDistance ← 0
   l_isShorterThanCurrentTargetDistance ← 0
@@ -226,17 +226,17 @@ UnitWaypointBehavior2__m_processPossibleTarget_2__pOI ← {𝕊 ⟨this, p_layer
     "jR" ! 0 = jexc
     (Jm_processPossibleTarget_6__hUOOIZZ ⟨(Jgetf_waypoint2LogHelperP ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩)⟩), (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩), this, l_layerInterface, l_anotherTargetDistance, l_isShorterThanCurrentTargetDistance, l_isCurrentTargetDestroyed⟩)
     "jR" ! 0 = jexc
-    (((0 ≠ (Jm_isWaypointListEmptyOrOnlyTargets_0 ⟨this⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isInSensorRange_2__hOI ⟨this, l_layerInterface, l_anotherTargetDistance⟩))}⟩ @) ∧ ((0 ≠ l_isShorterThanCurrentTargetDistance) ∨ (0 ≠ l_isCurrentTargetDestroyed))) ◶ ⟨{𝕤
+    (((0 ≠ (Jm_isWaypointListEmptyOrOnlyTargets_0 ⟨this⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isInSensorRange_2__hOI__xAdvancedRTSGameLayer_int ⟨this, l_layerInterface, l_anotherTargetDistance⟩))}⟩ @) ∧ ((0 ≠ l_isShorterThanCurrentTargetDistance) ∨ (0 ≠ l_isCurrentTargetDestroyed))) ◶ ⟨{𝕤
       {𝕤
         (Jm_processPossibleTargetCloser_4__hUOOI ⟨(Jgetf_waypoint2LogHelperP ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩)⟩), (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩), this, l_layerInterface, l_anotherTargetDistance⟩)
         "jR" ! 0 = jexc
-        (Jm_setTarget_2__hOI ⟨this, l_layerInterface, l_anotherTargetDistance⟩)
+        (Jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int ⟨this, l_layerInterface, l_anotherTargetDistance⟩)
         "jR" ! 0 = jexc
-      }⍟((0 ≠ (Jm_isCloseRange_2__hOI ⟨this, l_layerInterface, l_anotherTargetDistance⟩)) ∧ ((0 ≠ l_isShorterThanCurrentTargetDistance) ∨ (0 ≠ l_isCurrentTargetDestroyed))) @
+      }⍟((0 ≠ (Jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int ⟨this, l_layerInterface, l_anotherTargetDistance⟩)) ∧ ((0 ≠ l_isShorterThanCurrentTargetDistance) ∨ (0 ≠ l_isCurrentTargetDestroyed))) @
     }, {𝕤
       (Jm_processSetTarget_4__hUOOI ⟨(Jgetf_waypoint2LogHelperP ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩)⟩), (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩), this, l_layerInterface, l_anotherTargetDistance⟩)
       "jR" ! 0 = jexc
-      (Jm_setTarget_2__hOI ⟨this, l_layerInterface, l_anotherTargetDistance⟩)
+      (Jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int ⟨this, l_layerInterface, l_anotherTargetDistance⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
@@ -254,14 +254,14 @@ UnitWaypointBehavior2__m_teleportIfNoProgress_0 ← {𝕊 ⟨this⟩:
       {𝕤
         l_geographicMapCellPosition ↩ (Jm_get_1__hI ⟨(Jm_getTracked_0 ⟨(UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP ⟨this⟩)⟩), (Ji ⟨((Jm_getSize_0 ⟨(UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP ⟨this⟩)⟩) - 1)⟩)⟩)
         "jR" ! 0 = jexc
-        (Jm_teleportTo_1__hO ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩), l_geographicMapCellPosition⟩)
+        (Jm_teleportTo_1__hO__xGeographicMapCellPosition ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩), l_geographicMapCellPosition⟩)
         "jR" ! 0 = jexc
       }⍟(0 ≠ (Jm_isTimeTNT_0 ⟨(Jm_getCompleteTimeDelayHelper_0 ⟨this⟩)⟩)) @
     }⍟((0 ≠ (Jm_isTrackingWaypoint_0 ⟨this⟩)) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jm_isDestroyed_0 ⟨(Jm_getParentLayer_0 ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩)⟩)⟩))}, 1⟩ @) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitWaypointBehavior2__m_setTarget_2__pOI ← {𝕊 ⟨this, p_layerInterface, p_anotherTargetDistance⟩:
+UnitWaypointBehavior2__m_setTarget_2__pOI__xAdvancedRTSGameLayer_int ← {𝕊 ⟨this, p_layerInterface, p_anotherTargetDistance⟩:
   l_layerInterface ← 0
   l_anotherTargetDistance ← 0
   l_geographicMapCellPosition ← 0
@@ -280,7 +280,7 @@ UnitWaypointBehavior2__m_setTarget_2__pOI ← {𝕊 ⟨this, p_layerInterface, p
     "jR" ! 0 = jexc
     (Jm_setCurrentTargetDistance_1__hI ⟨this, l_anotherTargetDistance⟩)
     "jR" ! 0 = jexc
-    (Jm_setCurrentTargetLayerInterface_1__hO ⟨this, l_layerInterface⟩)
+    (Jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer ⟨this, l_layerInterface⟩)
     "jR" ! 0 = jexc
     (Jm_setTrackingWaypoint_1__hZ ⟨this, 0⟩)
     "jR" ! 0 = jexc
@@ -292,9 +292,9 @@ UnitWaypointBehavior2__m_setTarget_2__pOI ← {𝕊 ⟨this, p_layerInterface, p
       l_pathFindingLayerInterface ↩ (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP ⟨this⟩)
       l_waypoint ↩ (Jm_getWaypoint_0 ⟨(Jm_getWaypointBehavior_0 ⟨l_pathFindingLayerInterface⟩)⟩)
       "jR" ! 0 = jexc
-      l_list ↩ (Jm_getPathsListFromCacheOnly_1__hO ⟨l_waypoint, l_geographicMapCellPosition⟩)
+      l_list ↩ (Jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition ⟨l_waypoint, l_geographicMapCellPosition⟩)
       "jR" ! 0 = jexc
-      (Jm_setWaypointPathsList_1__hO ⟨this, l_list⟩)
+      (Jm_setWaypointPathsList_1__hO__xBasicArrayList ⟨this, l_list⟩)
       "jR" ! 0 = jexc
       ((UnitWaypointBehavior2__uget_waypointPathsListP ⟨this⟩) = 0) ◶ ⟨{𝕤
         {𝕤
@@ -304,7 +304,7 @@ UnitWaypointBehavior2__m_setTarget_2__pOI ← {𝕊 ⟨this, p_layerInterface, p
       }, {𝕤
         (UnitWaypointBehavior2__uset_targetWithoutCachedPathLayerInterface ⟨this, (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP ⟨this⟩)⟩)
       }⟩ @
-    }⍟((0 ≠ (Jnot ⟨(Jm_isCloseRange_2__hOI ⟨this, l_layerInterface, l_anotherTargetDistance⟩)⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_canInsertWaypoint_2__hIU ⟨this, 0, (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP ⟨this⟩)⟩))}⟩ @) @
+    }⍟((0 ≠ (Jnot ⟨(Jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int ⟨this, l_layerInterface, l_anotherTargetDistance⟩)⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_canInsertWaypoint_2__hIU ⟨this, 0, (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP ⟨this⟩)⟩))}⟩ @) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -334,7 +334,7 @@ UnitWaypointBehavior2__m_setTargetPath_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO ← {𝕊 ⟨this, p_geographicMapCellPositionBasicArrayList⟩:
+UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_geographicMapCellPositionBasicArrayList⟩:
   l_geographicMapCellPositionBasicArrayList ← 0
   jrval ← 0
   {𝕤
@@ -342,7 +342,7 @@ UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO ← {𝕊 ⟨this
     (Jm_setCurrentPathGeographicMapCellPosition_1__hU ⟨this, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (UnitWaypointBehavior2__uset_nextUnvisitedPathGeographicMapCellPosition ⟨this, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩)
-    (UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO ⟨this, l_geographicMapCellPositionBasicArrayList⟩)
+    (UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList ⟨this, l_geographicMapCellPositionBasicArrayList⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -367,20 +367,20 @@ UnitWaypointBehavior2__m_processWaypoint_0 ← {𝕊 ⟨this⟩:
         "jR" ! 0 = jexc
         (0 ≠ (Jm_isTrackingWaypoint_0 ⟨this⟩)) ◶ ⟨{𝕤
           {𝕤
-            l_list ↩ (Jm_getPathsListFromCacheOnly_1__hO ⟨(Jm_getWaypoint_0 ⟨(Jm_getWaypointBehavior_0 ⟨l_targetLayer⟩)⟩), l_geographicMapCellPosition⟩)
+            l_list ↩ (Jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition ⟨(Jm_getWaypoint_0 ⟨(Jm_getWaypointBehavior_0 ⟨l_targetLayer⟩)⟩), l_geographicMapCellPosition⟩)
             "jR" ! 0 = jexc
-            (Jm_setWaypointPathsList_1__hO ⟨this, l_list⟩)
+            (Jm_setWaypointPathsList_1__hO__xBasicArrayList ⟨this, l_list⟩)
             "jR" ! 0 = jexc
             {𝕤
               (UnitWaypointBehavior2__uset_waitingOnWaypointPath ⟨this, 1⟩)
               (Jm_update_2__hSU ⟨(Jm_getCaptionAnimationHelper_0 ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩)⟩), (Jgetf_THINKING ⟨(UnitWaypointBehavior2__uget_unitWaypointStrings ⟨this⟩)⟩), (Jgetf_GREEN ⟨(UnitWaypointBehavior2__uget_basicColorFactory ⟨this⟩)⟩)⟩)
               "jR" ! 0 = jexc
-              (Jm_runWaypointPathTask_1__hO ⟨this, l_targetLayer⟩)
+              (Jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer ⟨this, l_targetLayer⟩)
               "jR" ! 0 = jexc
               jrval ↩ 0
               "jR" ! 0
             }⍟((UnitWaypointBehavior2__uget_waypointPathsListP ⟨this⟩) = 0) @
-            (Jm_setWaypointPath_1__hO ⟨this, l_targetLayer⟩)
+            (Jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer ⟨this, l_targetLayer⟩)
             "jR" ! 0 = jexc
           }⍟(((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP ⟨this⟩) = 0) ◶ ⟨{𝕤 ⋄ (0 ≠ (UnitWaypointBehavior2__uget_waypointOverridesAttacking ⟨this⟩))}, 1⟩ @) @
         }, {𝕤
@@ -389,21 +389,21 @@ UnitWaypointBehavior2__m_processWaypoint_0 ← {𝕊 ⟨this⟩:
           {𝕤
             (Jm_processWaypointTrackedVisit_2__hUO ⟨(Jgetf_waypoint2LogHelperP ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩)⟩), (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩), l_geographicMapCellPosition⟩)
             "jR" ! 0 = jexc
-          }⍟(0 ≠ (Jm_visitIfAtMidPoint_1__hO ⟨this, l_geographicMapCellPosition⟩)) @
+          }⍟(0 ≠ (Jm_visitIfAtMidPoint_1__hO__xGeographicMapCellPosition ⟨this, l_geographicMapCellPosition⟩)) @
           {𝕤
             l_oldWaypointLayer ↩ (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP ⟨this⟩)
             (Jm_visit_1__hU ⟨(Jm_getWaypoint_0 ⟨(Jm_getWaypointBehavior_0 ⟨l_oldWaypointLayer⟩)⟩), (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩)⟩)
             "jR" ! 0 = jexc
             (Jm_update_2__hSU ⟨(Jm_getCaptionAnimationHelper_0 ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩)⟩), (Jgetf_ALL_VISITED_SHORT ⟨(UnitWaypointBehavior2__uget_unitWaypointStrings ⟨this⟩)⟩), (Jgetf_GREEN ⟨(UnitWaypointBehavior2__uget_basicColorFactory ⟨this⟩)⟩)⟩)
             "jR" ! 0 = jexc
-            (Jm_removeWaypoint_2__hOS ⟨this, (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP ⟨this⟩), (Jgetf_ALL_VISITED ⟨(UnitWaypointBehavior2__uget_unitWaypointStrings ⟨this⟩)⟩)⟩)
+            (Jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String ⟨this, (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP ⟨this⟩), (Jgetf_ALL_VISITED ⟨(UnitWaypointBehavior2__uget_unitWaypointStrings ⟨this⟩)⟩)⟩)
             "jR" ! 0 = jexc
           }⍟((0 ≠ (Jm_isAllVisited2_0 ⟨(UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP ⟨this⟩)⟩)) ◶ ⟨0, {𝕤 ⋄ (≠´ ⟨(UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP ⟨this⟩), (CollidableDestroyableDamageableLayer__s_getNullInstance_0 ⟨⟩)⟩)}⟩ @) @
         }⟩ @
       }, {𝕤
         (Jm_update_2__hSU ⟨(Jm_getCaptionAnimationHelper_0 ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩)⟩), (Jgetf_WAYPOINT_DESTROYED_SHORT ⟨(UnitWaypointBehavior2__uget_unitWaypointStrings ⟨this⟩)⟩), (Jgetf_YELLOW ⟨(UnitWaypointBehavior2__uget_basicColorFactory ⟨this⟩)⟩)⟩)
         "jR" ! 0 = jexc
-        (Jm_removeWaypoint_2__hOS ⟨this, l_targetLayer, (Jgetf_WAYPOINT_DESTROYED ⟨(UnitWaypointBehavior2__uget_unitWaypointStrings ⟨this⟩)⟩)⟩)
+        (Jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String ⟨this, l_targetLayer, (Jgetf_WAYPOINT_DESTROYED ⟨(UnitWaypointBehavior2__uget_unitWaypointStrings ⟨this⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }⍟(l_size > 0) @
@@ -434,7 +434,7 @@ UnitWaypointBehavior2__m_wander_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   l_unitLayer ← 0
   l_point ← 0
@@ -475,7 +475,7 @@ UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO ← {𝕊 ⟨this, p_geographic
       }, {𝕤
       }⟩ @
       {𝕤
-        jrval ↩ (Jm_visit_1__hO ⟨(UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP ⟨this⟩), l_geographicMapCellPosition⟩)
+        jrval ↩ (Jm_visit_1__hO__xGeographicMapCellPosition ⟨(UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP ⟨this⟩), l_geographicMapCellPosition⟩)
         "jR" ! 0
       }⍟(0 ≠ l_beyondMidPoint) @
     }⍟((≠´ ⟨l_geographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (=´ ⟨(UnitWaypointBehavior2__uget_nextUnvisitedPathGeographicMapCellPosition ⟨this⟩), l_geographicMapCellPosition⟩)}⟩ @) @
@@ -484,18 +484,18 @@ UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO ← {𝕊 ⟨this, p_geographic
 }
 UnitWaypointBehavior2__m_processTargetList_0 ← {𝕊 ⟨this⟩:
   l_index ← 0
-  jfirst_N88514 ← 0
+  jfirst_N88529 ← 0
   l_layerInterface ← 0
   jrval ← 0
   {𝕤
     (UnitWaypointBehavior2__uset_targetWithoutCachedPathLayerInterface ⟨this, (CollidableDestroyableDamageableLayer__s_getNullInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨(Jm_getPossibleTargetList_0 ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N88514 ↩ 1
+    jfirst_N88529 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N88514)) @
-    jfirst_N88514 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N88529)) @
+    jfirst_N88529 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -504,20 +504,20 @@ UnitWaypointBehavior2__m_processTargetList_0 ← {𝕊 ⟨this⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           (0 ≠ (Jm_isDestroyed_0 ⟨l_layerInterface⟩)) ◶ ⟨{𝕤
-            (Jm_onEnemyMovement_1__hO ⟨this, l_layerInterface⟩)
+            (Jm_onEnemyMovement_1__hO__xAdvancedRTSGameLayer ⟨this, l_layerInterface⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }, {𝕤
-            (Jm_remove_1__hO ⟨(Jm_getPossibleTargetList_0 ⟨this⟩), l_layerInterface⟩)
+            (Jm_remove_1__hO__xAdvancedRTSGameLayer ⟨(Jm_getPossibleTargetList_0 ⟨this⟩), l_layerInterface⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N88514)) @
-            jfirst_N88514 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N88529)) @
+            jfirst_N88529 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -527,7 +527,7 @@ UnitWaypointBehavior2__m_processTargetList_0 ← {𝕊 ⟨this⟩:
       (UnitWaypointBehavior2__uset_waitingOnTargetPath ⟨this, 1⟩)
       (Jm_update_2__hSU ⟨(Jm_getCaptionAnimationHelper_0 ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩)⟩), (Jgetf_THINKING_ABOUT_TARGET ⟨(UnitWaypointBehavior2__uget_unitWaypointStrings ⟨this⟩)⟩), (Jgetf_GREEN ⟨(UnitWaypointBehavior2__uget_basicColorFactory ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_runWaypointPathTask_1__hO ⟨this, (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP ⟨this⟩)⟩)
+      (Jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer ⟨this, (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(≠´ ⟨(UnitWaypointBehavior2__uget_targetWithoutCachedPathLayerInterface ⟨this⟩), (CollidableDestroyableDamageableLayer__s_getNullInstance_0 ⟨⟩)⟩) @
     (Jm_clear_0 ⟨(Jm_getPossibleTargetList_0 ⟨this⟩)⟩)
@@ -609,7 +609,7 @@ UnitWaypointBehavior2__m_updateCurrentPathGeographicMapCellPosition_0 ← {𝕊 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitWaypointBehavior2__m_setWaypointPath_1__pO ← {𝕊 ⟨this, p_waypointLayer⟩:
+UnitWaypointBehavior2__m_setWaypointPath_1__pO__xAdvancedRTSGameLayer ← {𝕊 ⟨this, p_waypointLayer⟩:
   l_waypointLayer ← 0
   l_MAX ← 0
   jrval ← 0
@@ -620,10 +620,10 @@ UnitWaypointBehavior2__m_setWaypointPath_1__pO ← {𝕊 ⟨this, p_waypointLaye
       "jR" ! 0 = jexc
       (Jm_update_2__hSU ⟨(Jm_getCaptionAnimationHelper_0 ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩)⟩), (Jgetf_ALREADY_THERE_SHORT ⟨(UnitWaypointBehavior2__uget_unitWaypointStrings ⟨this⟩)⟩), (Jgetf_YELLOW ⟨(UnitWaypointBehavior2__uget_basicColorFactory ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_removeWaypoint_2__hOS ⟨this, l_waypointLayer, (Jgetf_ALREADY_THERE ⟨(UnitWaypointBehavior2__uget_unitWaypointStrings ⟨this⟩)⟩)⟩)
+      (Jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String ⟨this, l_waypointLayer, (Jgetf_ALREADY_THERE ⟨(UnitWaypointBehavior2__uget_unitWaypointStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }, {𝕤
-      (Jm_setCurrentTargetLayerInterface_1__hO ⟨this, l_waypointLayer⟩)
+      (Jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer ⟨this, l_waypointLayer⟩)
       "jR" ! 0 = jexc
       l_MAX ↩ (Integer__sget_MAX_VALUE ⟨⟩)
       (Jm_setCurrentTargetDistance_1__hI ⟨this, l_MAX⟩)
@@ -634,7 +634,7 @@ UnitWaypointBehavior2__m_setWaypointPath_1__pO ← {𝕊 ⟨this, p_waypointLaye
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitWaypointBehavior2__m_runWaypointPathTask_1__pO ← {𝕊 ⟨this, p_waypointLayer⟩:
+UnitWaypointBehavior2__m_runWaypointPathTask_1__pO__xAdvancedRTSGameLayer ← {𝕊 ⟨this, p_waypointLayer⟩:
   l_waypointLayer ← 0
   jrval ← 0
   {𝕤
@@ -649,14 +649,14 @@ UnitWaypointBehavior2__m_runWaypointPathTask_1__pO ← {𝕊 ⟨this, p_waypoint
     "jR" ! 0 = jexc
     (Jm_setUnitLayer_1__hU ⟨(UnitWaypointBehavior2__uget_waypointPathRunnable ⟨this⟩), (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setTargetLayer_1__hO ⟨(UnitWaypointBehavior2__uget_waypointPathRunnable ⟨this⟩), l_waypointLayer⟩)
+    (Jm_setTargetLayer_1__hO__xAdvancedRTSGameLayer ⟨(UnitWaypointBehavior2__uget_waypointPathRunnable ⟨this⟩), l_waypointLayer⟩)
     "jR" ! 0 = jexc
     (Jm_runTask_1__hO ⟨(UnitWaypointBehavior2__uget_pathFindingThreadPool ⟨this⟩), (UnitWaypointBehavior2__uget_waypointPathRunnable ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitWaypointBehavior2__m_removeWaypoint_2__pOS ← {𝕊 ⟨this, p_waypointLayer, p_reason⟩:
+UnitWaypointBehavior2__m_removeWaypoint_2__pOS__xRTSLayer_String ← {𝕊 ⟨this, p_waypointLayer, p_reason⟩:
   l_waypointLayer ← 0
   l_reason ← 0
   jrval ← 0
@@ -665,7 +665,7 @@ UnitWaypointBehavior2__m_removeWaypoint_2__pOS ← {𝕊 ⟨this, p_waypointLaye
     l_reason ↩ p_reason
     (Jm_removeWaypoint_4__hUOOS ⟨(Jgetf_waypoint2LogHelperP ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩)⟩), (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩), this, l_waypointLayer, l_reason⟩)
     "jR" ! 0 = jexc
-    (Jm_remove_1__hO ⟨(UnitWaypointBehavior2__uget_targetList ⟨this⟩), l_waypointLayer⟩)
+    (Jm_remove_1__hO__xRTSLayer ⟨(UnitWaypointBehavior2__uget_targetList ⟨this⟩), l_waypointLayer⟩)
     "jR" ! 0 = jexc
     (Jm_removeWaypointList_3__hUOU ⟨(Jgetf_waypoint2LogHelperP ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩)⟩), (UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩), this, (UnitWaypointBehavior2__uget_targetList ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -699,18 +699,18 @@ UnitWaypointBehavior2__m_clearTarget_0 ← {𝕊 ⟨this⟩:
 UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0 ← {𝕊 ⟨this⟩:
   l_list ← 0
   l_index ← 0
-  jfirst_N91934 ← 0
+  jfirst_N91949 ← 0
   l_layerInterface ← 0
   jrval ← 0
   {𝕤
     l_list ↩ (UnitWaypointBehavior2__uget_targetList ⟨this⟩)
     ((Jm_size_0 ⟨l_list⟩) = 0) ◶ ⟨{𝕤
       l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_list⟩) - 1)⟩)
-      jfirst_N91934 ↩ 1
+      jfirst_N91949 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index - 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N91934)) @
-      jfirst_N91934 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N91949)) @
+      jfirst_N91949 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -724,8 +724,8 @@ UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0 ← {𝕊 ⟨this⟩
             }⍟(0 ≠ (Jm_isWaypointListEmptyOrOnlyTargets_0 ⟨l_layerInterface⟩)) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index - 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N91934)) @
-              jfirst_N91934 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N91949)) @
+              jfirst_N91949 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -737,14 +737,14 @@ UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0 ← {𝕊 ⟨this⟩
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitWaypointBehavior2__m_isCloseRange_2__pOI ← {𝕊 ⟨this, p_layerInterface, p_targetDistance⟩:
+UnitWaypointBehavior2__m_isCloseRange_2__pOI__xAdvancedRTSGameLayer_int ← {𝕊 ⟨this, p_layerInterface, p_targetDistance⟩:
   l_layerInterface ← 0
   l_targetDistance ← 0
   l_layerInterface ↩ p_layerInterface
   l_targetDistance ↩ p_targetDistance
   (<´ ⟨l_targetDistance, (Ji ⟨(+´ ⟨(UnitWaypointBehavior2__uget_closeRange ⟨this⟩), (Jm_getHalfHeight_0 ⟨l_layerInterface⟩)⟩)⟩)⟩)
 }
-UnitWaypointBehavior2__m_isInSensorRange_2__pOI ← {𝕊 ⟨this, p_layerInterface, p_targetDistance⟩:
+UnitWaypointBehavior2__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int ← {𝕊 ⟨this, p_layerInterface, p_targetDistance⟩:
   l_layerInterface ← 0
   l_targetDistance ← 0
   l_layerInterface ↩ p_layerInterface
@@ -776,7 +776,7 @@ UnitWaypointBehavior2__m_getCurrentTargetingStateString_0 ← {𝕊 ⟨this⟩:
     (Jm_toString_0 ⟨l_stringBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitWaypointBehavior2__m_addWaypointFromUser_1__pO ← {𝕊 ⟨this, p_advancedRTSGameLayer⟩:
+UnitWaypointBehavior2__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer ← {𝕊 ⟨this, p_advancedRTSGameLayer⟩:
   l_advancedRTSGameLayer ← 0
   jrval ← 0
   {𝕤
@@ -789,14 +789,14 @@ UnitWaypointBehavior2__m_addWaypointFromUser_1__pO ← {𝕊 ⟨this, p_advanced
     "jR" ! 0 = jexc
     (Jm_clear_0 ⟨(UnitWaypointBehavior2__uget_targetList ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(UnitWaypointBehavior2__uget_targetList ⟨this⟩), l_advancedRTSGameLayer⟩)
+    (Jm_add_1__hO__xAdvancedRTSGameLayer ⟨(UnitWaypointBehavior2__uget_targetList ⟨this⟩), l_advancedRTSGameLayer⟩)
     "jR" ! 0 = jexc
     (Jm_clearTarget_0 ⟨this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitWaypointBehavior2__m_addBuildingChase_2__pOO ← {𝕊 ⟨this, p_allbinaryLayer, p_cellPosition⟩:
+UnitWaypointBehavior2__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition ← {𝕊 ⟨this, p_allbinaryLayer, p_cellPosition⟩:
   l_allbinaryLayer ← 0
   l_cellPosition ← 0
   jrval ← 0
@@ -804,11 +804,11 @@ UnitWaypointBehavior2__m_addBuildingChase_2__pOO ← {𝕊 ⟨this, p_allbinaryL
     l_allbinaryLayer ↩ p_allbinaryLayer
     l_cellPosition ↩ p_cellPosition
     {𝕤
-      (Jm_add_1__hO ⟨(Jm_getList_0 ⟨(UnitWaypointBehavior2__uget_buildingSteeringVisitor ⟨this⟩)⟩), l_allbinaryLayer⟩)
+      (Jm_add_1__hO__xAllBinaryLayer ⟨(Jm_getList_0 ⟨(UnitWaypointBehavior2__uget_buildingSteeringVisitor ⟨this⟩)⟩), l_allbinaryLayer⟩)
       "jR" ! 0 = jexc
-      (Jm_add_1__hO ⟨(Jm_getPositionList_0 ⟨(UnitWaypointBehavior2__uget_buildingSteeringVisitor ⟨this⟩)⟩), l_cellPosition⟩)
+      (Jm_add_1__hO__xGeographicMapCellPosition ⟨(Jm_getPositionList_0 ⟨(UnitWaypointBehavior2__uget_buildingSteeringVisitor ⟨this⟩)⟩), l_cellPosition⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(Jm_getList_0 ⟨(UnitWaypointBehavior2__uget_buildingSteeringVisitor ⟨this⟩)⟩), l_allbinaryLayer⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xAllBinaryLayer ⟨(Jm_getList_0 ⟨(UnitWaypointBehavior2__uget_buildingSteeringVisitor ⟨this⟩)⟩), l_allbinaryLayer⟩)⟩)) @
     {𝕤
       (Jm_add_1__hO ⟨(Jm_getSteeringVisitorList_0 ⟨this⟩), (UnitWaypointBehavior2__uget_buildingSteeringVisitor ⟨this⟩)⟩)
       "jR" ! 0 = jexc
@@ -816,21 +816,21 @@ UnitWaypointBehavior2__m_addBuildingChase_2__pOO ← {𝕊 ⟨this, p_allbinaryL
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitWaypointBehavior2__m_buildingChase_2__pOO ← {𝕊 ⟨this, p_allbinaryLayer, p_cellPosition⟩:
+UnitWaypointBehavior2__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition ← {𝕊 ⟨this, p_allbinaryLayer, p_cellPosition⟩:
   l_allbinaryLayer ← 0
   l_cellPosition ← 0
   l_allbinaryLayer ↩ p_allbinaryLayer
   l_cellPosition ↩ p_cellPosition
-  (Jm_buildingChase_2__hOO ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩), l_allbinaryLayer, l_cellPosition⟩)
+  (Jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition ⟨(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer ⟨this⟩), l_allbinaryLayer, l_cellPosition⟩)
 }
-# jclass BuildingSteeringVisitor extends UnitWaypointBehavior
+# jclass BuildingSteeringVisitor extends SteeringVisitor
 # jfield BuildingSteeringVisitor jouter positionList
 # jouter BuildingSteeringVisitor UnitWaypointBehavior2
 buildingSteeringVisitor__sinit ← 0
 BuildingSteeringVisitor__clinit ← {𝕊 ⟨⟩:
   (buildingSteeringVisitor__sinit ≠ 0) ◶ ⟨{𝕤
     buildingSteeringVisitor__sinit ↩ 1
-    (UnitWaypointBehavior__clinit ⟨⟩)
+    (SteeringVisitor__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -848,7 +848,7 @@ BuildingSteeringVisitor__init_1 ← {𝕊 ⟨this, p_jouter⟩:
   jrval ← 0
   {𝕤
     (BuildingSteeringVisitor__uset_jouter ⟨this, p_jouter⟩)
-    (UnitWaypointBehavior__init_0 ⟨this⟩)
+    (SteeringVisitor__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (BuildingSteeringVisitor__initFields ⟨this⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -864,7 +864,7 @@ BuildingSteeringVisitor__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitWaypointBehavior2__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+BuildingSteeringVisitor__m_visit_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_logUtil ← 0
   l_allbinaryLayer ← 0
@@ -889,7 +889,7 @@ UnitWaypointBehavior2__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            l_clear ↩ (Jm_buildingChase_2__hOO ⟨this, l_allbinaryLayer, l_cellPosition⟩)
+            l_clear ↩ (Jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition ⟨(BuildingSteeringVisitor__uget_jouter ⟨this⟩), l_allbinaryLayer, l_cellPosition⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -898,7 +898,7 @@ UnitWaypointBehavior2__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_clear_0 ⟨(UnitWaypointBehavior2__uget_positionList ⟨this⟩)⟩)
+              (Jm_clear_0 ⟨(BuildingSteeringVisitor__uget_positionList ⟨this⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -929,8 +929,8 @@ UnitWaypointBehavior2__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitWaypointBehavior2__m_getPositionList_0 ← {𝕊 ⟨this⟩:
-  (UnitWaypointBehavior2__uget_positionList ⟨this⟩)
+BuildingSteeringVisitor__m_getPositionList_0 ← {𝕊 ⟨this⟩:
+  (BuildingSteeringVisitor__uget_positionList ⟨this⟩)
 }
 # The String literals (UTF-16 code units) of this file
 Jr_deflit ⟨"jls_899973e2b4d941ed", ⟨84, 97, 114, 103, 101, 116, 32, 68, 105, 115, 116, 97, 110, 99, 101⟩⟩

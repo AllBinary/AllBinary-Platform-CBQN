@@ -68,7 +68,7 @@ SWTProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (SWTProcessor__clinit ⟨⟩)
   (SWTProcessor__sget_instance ⟨⟩)
 }
-SWTProcessor__m_process_1__pO ← {𝕊 ⟨this, p_display⟩:
+SWTProcessor__m_process_1__pO__xEclipseDisplay ← {𝕊 ⟨this, p_display⟩:
   l_display ← 0
   jrval ← 0
   {𝕤

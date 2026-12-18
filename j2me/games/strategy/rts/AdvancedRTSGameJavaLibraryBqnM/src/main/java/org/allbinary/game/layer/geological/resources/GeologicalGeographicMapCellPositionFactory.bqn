@@ -52,7 +52,7 @@ GeologicalGeographicMapCellPositionFactory__new_1 ← {𝕊 ⟨p_resourcePerMapC
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII ← {𝕊 ⟨this, p_geographicMapInterface, p_i_column, p_i_row, p_columns, p_rows, p_width, p_height⟩:
+GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int ← {𝕊 ⟨this, p_geographicMapInterface, p_i_column, p_i_row, p_columns, p_rows, p_width, p_height⟩:
   l_geographicMapInterface ← 0
   l_i_column ← 0
   l_i_row ← 0

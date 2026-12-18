@@ -76,7 +76,7 @@ OpenGLUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (OpenGLUtil__clinit ⟨⟩)
   (OpenGLUtil__sget_instance ⟨⟩)
 }
-OpenGLUtil__m_onSurfaceCreated_1__pO ← {𝕊 ⟨this, p_gl⟩:
+OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10 ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_e ← 0
   jrval ← 0
@@ -107,7 +107,7 @@ OpenGLUtil__m_onSurfaceCreated_1__pO ← {𝕊 ⟨this, p_gl⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLUtil__m_onSurfaceCreated_2__pOO ← {𝕊 ⟨this, p_gl, p_loadTextures⟩:
+OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures ← {𝕊 ⟨this, p_gl, p_loadTextures⟩:
   l_gl ← 0
   l_loadTextures ← 0
   l_e ← 0
@@ -115,16 +115,16 @@ OpenGLUtil__m_onSurfaceCreated_2__pOO ← {𝕊 ⟨this, p_gl, p_loadTextures⟩
   {𝕤
     l_gl ↩ p_gl
     l_loadTextures ↩ p_loadTextures
-    (Jm_load_1__hO ⟨l_loadTextures, l_gl⟩)
+    (Jm_load_1__hO__xGL10 ⟨l_loadTextures, l_gl⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_logError_1__hO ⟨(OpenGLLogUtil__s_getInstance_0 ⟨⟩), l_gl⟩)
+          (Jm_logError_1__hO__xGL10 ⟨(OpenGLLogUtil__s_getInstance_0 ⟨⟩), l_gl⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            (Jm_load_1__hO ⟨l_loadTextures, l_gl⟩)
+            (Jm_load_1__hO__xGL10 ⟨l_loadTextures, l_gl⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -139,7 +139,7 @@ OpenGLUtil__m_onSurfaceCreated_2__pOO ← {𝕊 ⟨this, p_gl, p_loadTextures⟩
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLUtil__m_onSurfaceChanged_2__pOO ← {𝕊 ⟨this, p_gl, p_graphics⟩:
+OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics ← {𝕊 ⟨this, p_gl, p_graphics⟩:
   l_gl ← 0
   l_graphics ← 0
   l_progressCanvas ← 0
@@ -156,29 +156,29 @@ OpenGLUtil__m_onSurfaceChanged_2__pOO ← {𝕊 ⟨this, p_gl, p_graphics⟩:
     "jR" ! 0 = jexc
     l_progressCanvas ↩ (ProgressCanvasFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_update_1__hO ⟨l_progressCanvas, l_graphics⟩)
+    (Jm_update_1__hO__xOpenGLESGraphics ⟨l_progressCanvas, l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_update_1__hO ⟨(OpenGLImageCacheFactory__s_getInstance_0 ⟨⟩), l_gl⟩)
+    (Jm_update_1__hO__xGL10 ⟨(OpenGLImageCacheFactory__s_getInstance_0 ⟨⟩), l_gl⟩)
     "jR" ! 0 = jexc
     (Jm_processRunnables_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_set_1__hO ⟨this, l_gl⟩)
+    (Jm_set_1__hO__xGL10 ⟨this, l_gl⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLUtil__m_addImage_1__pO ← {𝕊 ⟨this, p_image⟩:
+OpenGLUtil__m_addImage_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_encapsulateImage ← 0
   jrval ← 0
   {𝕤
     l_image ↩ p_image
-    l_encapsulateImage ↩ (Jm_encapsulate_1__hO ⟨(OpenGLUtil__uget_preResourceImageUtil ⟨this⟩), l_image⟩)
+    l_encapsulateImage ↩ (Jm_encapsulate_1__hO__xImage ⟨(OpenGLUtil__uget_preResourceImageUtil ⟨this⟩), l_image⟩)
     "jR" ! 0 = jexc
     (l_encapsulateImage ≠ l_image) ◶ ⟨{𝕤
       l_image
     }, {𝕤
-      (Jm_add_1__hO ⟨(OpenGLUtil__uget_list ⟨this⟩), l_encapsulateImage⟩)
+      (Jm_add_1__hO__xImage ⟨(OpenGLUtil__uget_list ⟨this⟩), l_encapsulateImage⟩)
       "jR" ! 0 = jexc
       l_encapsulateImage
     }⟩ @
@@ -192,17 +192,17 @@ OpenGLUtil__m_clear_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLUtil__m_addRunnable_1__pO ← {𝕊 ⟨this, p_runnable⟩:
+OpenGLUtil__m_addRunnable_1__pO__xRunnable ← {𝕊 ⟨this, p_runnable⟩:
   l_runnable ← 0
   jrval ← 0
   {𝕤
     l_runnable ↩ p_runnable
     {𝕤
-      (Jm_add_1__hO ⟨(OpenGLUtil__uget_runnableList ⟨this⟩), l_runnable⟩)
+      (Jm_add_1__hO__xRunnable ⟨(OpenGLUtil__uget_runnableList ⟨this⟩), l_runnable⟩)
       "jR" ! 0 = jexc
       (Jm_add_1__hS ⟨(OpenGLUtil__uget_displayInfoSingleton ⟨this⟩), (Jgetf_SCALED_IMAGES ⟨(OpenGLUtil__uget_canvasStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(OpenGLUtil__uget_runnableList ⟨this⟩), l_runnable⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xRunnable ⟨(OpenGLUtil__uget_runnableList ⟨this⟩), l_runnable⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -210,18 +210,18 @@ OpenGLUtil__m_processRunnables_0 ← {𝕊 ⟨this⟩:
   l_runnable ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N88818 ← 0
+  jfirst_N88931 ← 0
   jrval ← 0
   {𝕤
     l_runnable ↩ 0
     l_size ↩ (Jm_size_0 ⟨(OpenGLUtil__uget_runnableList ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N88818 ↩ 1
+    jfirst_N88931 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N88818)) @
-    jfirst_N88818 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N88931)) @
+    jfirst_N88931 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -235,8 +235,8 @@ OpenGLUtil__m_processRunnables_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N88818)) @
-            jfirst_N88818 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N88931)) @
+            jfirst_N88931 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -247,12 +247,12 @@ OpenGLUtil__m_processRunnables_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLUtil__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
+OpenGLUtil__m_set_1__pO__xGL10 ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_size ← 0
   l_image ← 0
   l_index2 ← 0
-  jfirst_N89117 ← 0
+  jfirst_N89230 ← 0
   jrval ← 0
   {𝕤
     l_gl ↩ p_gl
@@ -260,11 +260,11 @@ OpenGLUtil__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
     "jR" ! 0 = jexc
     l_image ↩ 0
     l_index2 ↩ 0
-    jfirst_N89117 ↩ 1
+    jfirst_N89230 ↩ 1
     {𝕤
       l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N89117)) @
-    jfirst_N89117 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N89230)) @
+    jfirst_N89230 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index2 < l_size))) ◶ ⟨0, {𝕤
@@ -272,14 +272,14 @@ OpenGLUtil__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_set_1__hO ⟨l_image, l_gl⟩)
+          (Jm_set_1__hO__xGL10 ⟨l_image, l_gl⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N89117)) @
-            jfirst_N89117 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N89230)) @
+            jfirst_N89230 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

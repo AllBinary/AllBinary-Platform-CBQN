@@ -54,7 +54,7 @@ PaymentGatewayInterfaceFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentGatewayInterfaceFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_httpServletRequest⟩:
+PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHttpServletRequest ← {𝕊 ⟨this, p_httpServletRequest⟩:
   l_httpServletRequest ← 0
   l_commonStrings ← 0
   l_e ← 0
@@ -93,7 +93,7 @@ PaymentGatewayInterfaceFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_httpSer
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentGatewayInterfaceFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_paymentType⟩:
+PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xBasicPaymentType ← {𝕊 ⟨this, p_paymentType⟩:
   l_paymentType ← 0
   l_hashMap ← 0
   jrval ← 0
@@ -103,10 +103,10 @@ PaymentGatewayInterfaceFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_payment
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_hashMap, (Jm_toString_0 ⟨(PaymentGatewayData__sget_NAME ⟨⟩)⟩), (Jm_getName_0 ⟨l_paymentType⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_getInstance_1__hO ⟨this, l_hashMap⟩)
+    (Jm_getInstance_1__hO__xHashMap ⟨this, l_hashMap⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentGatewayInterfaceFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_commonStrings ← 0
   l_gatewayName ← 0
@@ -136,7 +136,7 @@ PaymentGatewayInterfaceFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_hashMap
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          jrval ↩ (Jm_getInstance_1__hO ⟨l_paymentGatewayInterfaceFactoryInterface, l_hashMap⟩)
+          jrval ↩ (Jm_getInstance_1__hO__xHashMap ⟨l_paymentGatewayInterfaceFactoryInterface, l_hashMap⟩)
           "jR" ! 0
           "jB" ! 0
             l_gatewayName ↩ (Jm_get_1__hS ⟨l_hashMap, (Jm_toString_0 ⟨(PaymentGatewayData__sget_NAME ⟨⟩)⟩)⟩)

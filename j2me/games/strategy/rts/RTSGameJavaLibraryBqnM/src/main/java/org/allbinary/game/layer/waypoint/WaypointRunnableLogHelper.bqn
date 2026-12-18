@@ -62,12 +62,12 @@ WaypointRunnableLogHelper__s_getInstance_0 ← {𝕊 ⟨⟩:
   (WaypointRunnableLogHelper__clinit ⟨⟩)
   (WaypointRunnableLogHelper__sget_instance ⟨⟩)
 }
-WaypointRunnableLogHelper__m_start_1__pO ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
+WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
   l_pathFindingLayerInterface ← 0
   l_pathFindingLayerInterface ↩ p_pathFindingLayerInterface
   0
 }
-WaypointRunnableLogHelper__m_end_1__pO ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
+WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
   l_pathFindingLayerInterface ← 0
   l_pathFindingLayerInterface ↩ p_pathFindingLayerInterface
   0

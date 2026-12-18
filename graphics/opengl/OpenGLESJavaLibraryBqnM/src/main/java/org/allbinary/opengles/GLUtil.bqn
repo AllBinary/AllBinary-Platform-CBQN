@@ -93,7 +93,7 @@ GLUtil__m_makeFloatBuffer3_3__pDDD ← {𝕊 ⟨this, p_p_a, p_p_b, p_p_c⟩:
     "jR" ! 0 = jexc
     (Jm_put_1__hD ⟨l_buffer, l_p_c⟩)
     "jR" ! 0 = jexc
-    (Jm_position_2__hOI ⟨this, l_buffer, 0⟩)
+    (Jm_position_2__hOI__xFloatBuffer_int ⟨this, l_buffer, 0⟩)
     "jR" ! 0 = jexc
     l_buffer
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -125,12 +125,12 @@ GLUtil__m_makeFloatBuffer4_4__pDDDD ← {𝕊 ⟨this, p_p_a, p_p_b, p_p_c, p_p_
     "jR" ! 0 = jexc
     (Jm_put_1__hD ⟨l_buffer, l_p_d⟩)
     "jR" ! 0 = jexc
-    (Jm_position_2__hOI ⟨this, l_buffer, 0⟩)
+    (Jm_position_2__hOI__xFloatBuffer_int ⟨this, l_buffer, 0⟩)
     "jR" ! 0 = jexc
     l_buffer
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GLUtil__m_makeFloatBuffer_1__pO ← {𝕊 ⟨this, p_byteBuffer⟩:
+GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer ← {𝕊 ⟨this, p_byteBuffer⟩:
   l_byteBuffer ← 0
   l_b ← 0
   l_buffer ← 0
@@ -164,19 +164,19 @@ GLUtil__m_makeFloatBuffer_1__pO ← {𝕊 ⟨this, p_byteBuffer⟩:
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_position_2__hOI ⟨this, l_buffer, 0⟩)
+    (Jm_position_2__hOI__xFloatBuffer_int ⟨this, l_buffer, 0⟩)
     "jR" ! 0 = jexc
     l_buffer
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GLUtil__m_position_2__pOI ← {𝕊 ⟨this, p_buffer, p_newPosition⟩:
+GLUtil__m_position_2__pOI__xBuffer_int ← {𝕊 ⟨this, p_buffer, p_newPosition⟩:
   l_buffer ← 0
   l_newPosition ← 0
   l_buffer ↩ p_buffer
   l_newPosition ↩ p_newPosition
   (Jm_position_1__hI ⟨l_buffer, l_newPosition⟩)
 }
-GLUtil__m_rotateUVs_4__pADDD ← {𝕊 ⟨this, p_uvs, p_angleDegrees, p_pivotU, p_pivotV⟩:
+GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float ← {𝕊 ⟨this, p_uvs, p_angleDegrees, p_pivotU, p_pivotV⟩:
   l_uvs ← 0
   l_angleDegrees ← 0
   l_pivotU ← 0

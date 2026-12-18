@@ -65,7 +65,7 @@ StringMaker__m_appendchar_1__pC ← {𝕊 ⟨this, p_c⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StringMaker__m_appendCharArray_3__pAII ← {𝕊 ⟨this, p_charArray, p_start, p_end⟩:
+StringMaker__m_appendCharArray_3__pAII__xcharA_int_int ← {𝕊 ⟨this, p_charArray, p_start, p_end⟩:
   l_charArray ← 0
   l_start ← 0
   l_end ← 0

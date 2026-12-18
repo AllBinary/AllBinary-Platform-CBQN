@@ -132,7 +132,7 @@ ColorAtActionScriptConditionJPanel__m_update_0 ← {𝕊 ⟨this⟩:
 ColorAtActionScriptConditionJPanel__m_getColorAtXJTextField_0 ← {𝕊 ⟨this⟩:
   (ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField ⟨this⟩)
 }
-ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO ← {𝕊 ⟨this, p_colorAtXJTextField⟩:
+ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO__xJTextField ← {𝕊 ⟨this, p_colorAtXJTextField⟩:
   l_colorAtXJTextField ← 0
   l_colorAtXJTextField ↩ p_colorAtXJTextField
   (ColorAtActionScriptConditionJPanel__uset_colorAtXJTextField ⟨this, l_colorAtXJTextField⟩)
@@ -141,7 +141,7 @@ ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO ← {𝕊 ⟨t
 ColorAtActionScriptConditionJPanel__m_getColorAtYJTextField_0 ← {𝕊 ⟨this⟩:
   (ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField ⟨this⟩)
 }
-ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO ← {𝕊 ⟨this, p_colorAtYJTextField⟩:
+ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO__xJTextField ← {𝕊 ⟨this, p_colorAtYJTextField⟩:
   l_colorAtYJTextField ← 0
   l_colorAtYJTextField ↩ p_colorAtYJTextField
   (ColorAtActionScriptConditionJPanel__uset_colorAtYJTextField ⟨this, l_colorAtYJTextField⟩)
@@ -150,7 +150,7 @@ ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO ← {𝕊 ⟨t
 ColorAtActionScriptConditionJPanel__m_getMaxBlueJTextField_0 ← {𝕊 ⟨this⟩:
   (ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField ⟨this⟩)
 }
-ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO ← {𝕊 ⟨this, p_maxBlueJTextField⟩:
+ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO__xJTextField ← {𝕊 ⟨this, p_maxBlueJTextField⟩:
   l_maxBlueJTextField ← 0
   l_maxBlueJTextField ↩ p_maxBlueJTextField
   (ColorAtActionScriptConditionJPanel__uset_maxBlueJTextField ⟨this, l_maxBlueJTextField⟩)
@@ -159,7 +159,7 @@ ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO ← {𝕊 ⟨th
 ColorAtActionScriptConditionJPanel__m_getMaxGreenJTextField_0 ← {𝕊 ⟨this⟩:
   (ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField ⟨this⟩)
 }
-ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO ← {𝕊 ⟨this, p_maxGreenJTextField⟩:
+ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO__xJTextField ← {𝕊 ⟨this, p_maxGreenJTextField⟩:
   l_maxGreenJTextField ← 0
   l_maxGreenJTextField ↩ p_maxGreenJTextField
   (ColorAtActionScriptConditionJPanel__uset_maxGreenJTextField ⟨this, l_maxGreenJTextField⟩)
@@ -168,7 +168,7 @@ ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO ← {𝕊 ⟨t
 ColorAtActionScriptConditionJPanel__m_getMaxRedJTextField_0 ← {𝕊 ⟨this⟩:
   (ColorAtActionScriptConditionJPanel__uget_maxRedJTextField ⟨this⟩)
 }
-ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO ← {𝕊 ⟨this, p_maxRedJTextField⟩:
+ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO__xJTextField ← {𝕊 ⟨this, p_maxRedJTextField⟩:
   l_maxRedJTextField ← 0
   l_maxRedJTextField ↩ p_maxRedJTextField
   (ColorAtActionScriptConditionJPanel__uset_maxRedJTextField ⟨this, l_maxRedJTextField⟩)
@@ -177,7 +177,7 @@ ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO ← {𝕊 ⟨thi
 ColorAtActionScriptConditionJPanel__m_getMinBlueJTextField_0 ← {𝕊 ⟨this⟩:
   (ColorAtActionScriptConditionJPanel__uget_minBlueJTextField ⟨this⟩)
 }
-ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO ← {𝕊 ⟨this, p_minBlueJTextField⟩:
+ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO__xJTextField ← {𝕊 ⟨this, p_minBlueJTextField⟩:
   l_minBlueJTextField ← 0
   l_minBlueJTextField ↩ p_minBlueJTextField
   (ColorAtActionScriptConditionJPanel__uset_minBlueJTextField ⟨this, l_minBlueJTextField⟩)
@@ -186,7 +186,7 @@ ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO ← {𝕊 ⟨th
 ColorAtActionScriptConditionJPanel__m_getMinGreenJTextField_0 ← {𝕊 ⟨this⟩:
   (ColorAtActionScriptConditionJPanel__uget_minGreenJTextField ⟨this⟩)
 }
-ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO ← {𝕊 ⟨this, p_minGreenJTextField⟩:
+ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO__xJTextField ← {𝕊 ⟨this, p_minGreenJTextField⟩:
   l_minGreenJTextField ← 0
   l_minGreenJTextField ↩ p_minGreenJTextField
   (ColorAtActionScriptConditionJPanel__uset_minGreenJTextField ⟨this, l_minGreenJTextField⟩)
@@ -195,7 +195,7 @@ ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO ← {𝕊 ⟨t
 ColorAtActionScriptConditionJPanel__m_getMinRedJTextField_0 ← {𝕊 ⟨this⟩:
   (ColorAtActionScriptConditionJPanel__uget_minRedJTextField ⟨this⟩)
 }
-ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO ← {𝕊 ⟨this, p_minRedJTextField⟩:
+ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO__xJTextField ← {𝕊 ⟨this, p_minRedJTextField⟩:
   l_minRedJTextField ← 0
   l_minRedJTextField ↩ p_minRedJTextField
   (ColorAtActionScriptConditionJPanel__uset_minRedJTextField ⟨this, l_minRedJTextField⟩)
@@ -204,7 +204,7 @@ ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO ← {𝕊 ⟨thi
 ColorAtActionScriptConditionJPanel__m_getYJLabel_0 ← {𝕊 ⟨this⟩:
   (ColorAtActionScriptConditionJPanel__uget_yJLabel ⟨this⟩)
 }
-ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO ← {𝕊 ⟨this, p_yJLabel⟩:
+ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO__xJLabel ← {𝕊 ⟨this, p_yJLabel⟩:
   l_yJLabel ← 0
   l_yJLabel ↩ p_yJLabel
   (ColorAtActionScriptConditionJPanel__uset_yJLabel ⟨this, l_yJLabel⟩)
@@ -213,7 +213,7 @@ ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO ← {𝕊 ⟨this, p_yJLa
 ColorAtActionScriptConditionJPanel__m_getColorAtActionJDialog_0 ← {𝕊 ⟨this⟩:
   (ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog ⟨this⟩)
 }
-ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO ← {𝕊 ⟨this, p_colorAtActionJDialog⟩:
+ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO__xJDialog ← {𝕊 ⟨this, p_colorAtActionJDialog⟩:
   l_colorAtActionJDialog ← 0
   l_colorAtActionJDialog ↩ p_colorAtActionJDialog
   (ColorAtActionScriptConditionJPanel__uset_colorAtActionJDialog ⟨this, l_colorAtActionJDialog⟩)
@@ -268,7 +268,7 @@ ColorAtActionScriptConditionJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (ColorAtActionScriptConditionJPanel__uset_jLabel1 ⟨this, (JLabel__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMinimumSize_1__hO ⟨(ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog ⟨this⟩), (Dimension__new_2 ⟨350, 250⟩)⟩)
+    (Jm_setMinimumSize_1__hO__xDimension ⟨(ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog ⟨this⟩), (Dimension__new_2 ⟨350, 250⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ColorAtActionScriptConditionJPanel__uget_titleJLabel ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_533e66e54fb467da"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -292,36 +292,36 @@ ColorAtActionScriptConditionJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ColorAtActionScriptConditionJPanel__uget_okJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_96a8ad6328eb7070"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ColorAtActionScriptConditionJPanel__uget_okJButton ⟨this⟩), (ColorAtActionScriptConditionJPanel_1__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ColorAtActionScriptConditionJPanel__uget_okJButton ⟨this⟩), (ColorAtActionScriptConditionJPanel_1__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_colorAtActionJDialogLayout ↩ (GroupLayout__new_1 ⟨(Jm_getContentPane_0 ⟨(ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(Jm_getContentPane_0 ⟨(ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog ⟨this⟩)⟩), l_colorAtActionJDialogLayout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(Jm_getContentPane_0 ⟨(ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog ⟨this⟩)⟩), l_colorAtActionJDialogLayout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩)⟩), (Jm_addGroup_2__hUU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addGroup_1__hU ⟨(Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO ⟨(Jm_addGap_3__hIII ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), (Jm_addGroup_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_okJButton ⟨this⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), (Jm_addGroup_2__hUU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_2__hUZ ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), 0⟩), (Jm_addGap_3__hIII ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_blueJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_greenJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_redJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel ⟨this⟩)⟩)⟩), 29, 29, 29⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_3__hUUI ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), (ColorAtActionScriptConditionJPanel__uget_locationJLabel ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_xJLabel ⟨this⟩)⟩), 18, 18, 18⟩)⟩)⟩), (Jm_addComponent_4__hOUII ⟨(Jm_addComponent_4__hOUII ⟨(Jm_addComponent_5__hOUUUI ⟨(Jm_addComponent_4__hOUII ⟨(Jm_addComponent_4__hOUII ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minBlueJTextField ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 40, (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minGreenJTextField ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 40, (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minJLabel ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minRedJTextField ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 40, (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 40, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), 16, 16, 16⟩)⟩)⟩), 6, 6, 6⟩), (ColorAtActionScriptConditionJPanel__uget_yJLabel ⟨this⟩)⟩), 24, 24, 24⟩), (Jm_addComponent_5__hOUUII ⟨(Jm_addGroup_2__hUU ⟨(Jm_addComponent_5__hOUUUI ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_maxJLabel ⟨this⟩), (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGap_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), 1, 1, 1⟩), (Jm_addComponent_5__hOUUIU ⟨(Jm_addComponent_5__hOUUII ⟨(Jm_addComponent_2__hOU ⟨(Jm_createParallelGroup_2__hUZ ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), 0⟩), (ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_maxRedJTextField ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 43, (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 43, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField ⟨this⟩), (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 44, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), 22, 22, 22⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), (ColorAtActionScriptConditionJPanel__uget_titleJLabel ⟨this⟩)⟩), 33, 33, 33⟩)⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩)⟩), (Jm_addGroup_2__hUU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addGroup_1__hU ⟨(Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addGap_3__hIII ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), (Jm_addGroup_1__hU ⟨(Jm_addComponent_1__hO__xJButton ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_okJButton ⟨this⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), (Jm_addGroup_2__hUU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_2__hUZ ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), 0⟩), (Jm_addGap_3__hIII ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), (Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_blueJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_greenJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_redJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel ⟨this⟩)⟩)⟩), 29, 29, 29⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addPreferredGap_3__hUUI ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), (ColorAtActionScriptConditionJPanel__uget_locationJLabel ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_xJLabel ⟨this⟩)⟩), 18, 18, 18⟩)⟩)⟩), (Jm_addComponent_4__hOUII ⟨(Jm_addComponent_4__hOUII ⟨(Jm_addComponent_5__hOUUUI ⟨(Jm_addComponent_4__hOUII ⟨(Jm_addComponent_4__hOUII ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minBlueJTextField ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 40, (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minGreenJTextField ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 40, (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minJLabel ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minRedJTextField ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 40, (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 40, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), 16, 16, 16⟩)⟩)⟩), 6, 6, 6⟩), (ColorAtActionScriptConditionJPanel__uget_yJLabel ⟨this⟩)⟩), 24, 24, 24⟩), (Jm_addComponent_5__hOUUII ⟨(Jm_addGroup_2__hUU ⟨(Jm_addComponent_5__hOUUUI ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_maxJLabel ⟨this⟩), (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGap_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), 1, 1, 1⟩), (Jm_addComponent_5__hOUUIU ⟨(Jm_addComponent_5__hOUUII ⟨(Jm_addComponent_2__hOU ⟨(Jm_createParallelGroup_2__hUZ ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), 0⟩), (ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_maxRedJTextField ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 43, (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 43, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField ⟨this⟩), (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 44, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), 22, 22, 22⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), (ColorAtActionScriptConditionJPanel__uget_titleJLabel ⟨this⟩)⟩), 33, 33, 33⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_titleJLabel ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_3__hUII ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addGap_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), 15, 15, 15⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_xJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_locationJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_yJLabel ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minRedJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_redJLabel ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_greenJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minGreenJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_blueJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minBlueJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 17, (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_okJButton ⟨this⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addGap_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), 14, 14, 14⟩), (ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_maxJLabel ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_maxRedJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_titleJLabel ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addPreferredGap_3__hUII ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addGap_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), 15, 15, 15⟩), (Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_xJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_locationJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_yJLabel ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minRedJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_redJLabel ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_greenJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minGreenJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_colorAtActionJDialogLayout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_blueJLabel ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_minBlueJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 17, (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_okJButton ⟨this⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addGap_3__hIII ⟨(Jm_createSequentialGroup_0 ⟨l_colorAtActionJDialogLayout⟩), 14, 14, 14⟩), (ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_maxJLabel ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_maxRedJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (ColorAtActionScriptConditionJPanel__u_setPreferredSize_1__hO ⟨this, (Dimension__new_2 ⟨100, 0⟩)⟩)
+    (ColorAtActionScriptConditionJPanel__u_setPreferredSize_1__hO__xDimension ⟨this, (Dimension__new_2 ⟨100, 0⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f525d889371896f4"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton ⟨this⟩), (ColorAtActionScriptConditionJPanel_2__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton ⟨this⟩), (ColorAtActionScriptConditionJPanel_2__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ColorAtActionScriptConditionJPanel__uget_jLabel1 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_158182bdd78ec460"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_layout ↩ (GroupLayout__new_1 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨this, l_layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨this, l_layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_3__hUII ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (ColorAtActionScriptConditionJPanel__uget_jLabel1 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 15, (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton ⟨this⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addPreferredGap_3__hUII ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (ColorAtActionScriptConditionJPanel__uget_jLabel1 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩), 15, (Short__sget_MAX_VALUE ⟨⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_jLabel1 ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton ⟨this⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_jLabel1 ⟨this⟩)⟩), (ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -333,7 +333,7 @@ ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO ← {𝕊 �
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -365,12 +365,12 @@ ColorAtActionScriptConditionJPanel_1__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ColorAtActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ColorAtActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -397,12 +397,12 @@ ColorAtActionScriptConditionJPanel_2__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ColorAtActionScriptConditionJPanel_2__u_colorAtActionJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ColorAtActionScriptConditionJPanel_2__u_colorAtActionJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

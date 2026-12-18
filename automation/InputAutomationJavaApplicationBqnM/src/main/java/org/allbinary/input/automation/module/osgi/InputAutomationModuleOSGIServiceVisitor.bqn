@@ -56,12 +56,12 @@ InputAutomationModuleOSGIServiceVisitor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
-  (Jm_visit_1__hO ⟨this, l_anyType⟩)
+  (Jm_visit_1__hO__xOSGIServiceInterface ⟨this, l_anyType⟩)
 }
-InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_osgiServiceInterface⟩:
+InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface ← {𝕊 ⟨this, p_osgiServiceInterface⟩:
   l_osgiServiceInterface ← 0
   l_inputAutomationModuleService ← 0
   l_inputAutomationModuleInterfaceArray ← 0

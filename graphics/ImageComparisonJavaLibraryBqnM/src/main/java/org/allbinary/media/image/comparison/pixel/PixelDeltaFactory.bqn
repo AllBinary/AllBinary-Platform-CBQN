@@ -123,7 +123,7 @@ PixelDeltaFactory__s_getInstance_4__pIIII ← {𝕊 ⟨p_x, p_y, p_rgb1, p_rgb2�
     "jR" ! 0 = jexc
     l_colorDelta ↩ (ColorDeltaFactory__s_getInstance_2__hII ⟨l_rgb1, l_rgb2⟩)
     "jR" ! 0 = jexc
-    l_pixelDelta ↩ (Jm_get_1__hU ⟨(PixelDeltaFactory__sget_cacheInterface ⟨⟩), (PixelDelta__s_getKey_2__hOO ⟨l_point, l_colorDelta⟩)⟩)
+    l_pixelDelta ↩ (Jm_get_1__hU ⟨(PixelDeltaFactory__sget_cacheInterface ⟨⟩), (PixelDelta__s_getKey_2__hOO__xGPoint_ColorDelta ⟨l_point, l_colorDelta⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_pixelDelta ↩ (PixelDelta__new_2 ⟨l_point, l_colorDelta⟩)

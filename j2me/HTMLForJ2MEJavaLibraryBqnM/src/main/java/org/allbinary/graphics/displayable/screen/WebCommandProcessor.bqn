@@ -72,7 +72,7 @@ WebCommandProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (WebCommandProcessor__clinit ⟨⟩)
   (WebCommandProcessor__sget_instance ⟨⟩)
 }
-WebCommandProcessor__m_process_3__pOOO ← {𝕊 ⟨this, p_midletCommandListener, p_command, p_canvas⟩:
+WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas ← {𝕊 ⟨this, p_midletCommandListener, p_command, p_canvas⟩:
   l_midletCommandListener ← 0
   l_command ← 0
   l_canvas ← 0
@@ -83,12 +83,12 @@ WebCommandProcessor__m_process_3__pOOO ← {𝕊 ⟨this, p_midletCommandListene
     l_midletCommandListener ↩ p_midletCommandListener
     l_command ↩ p_command
     l_canvas ↩ p_canvas
-    (PlayN__s_openURL_1__hO ⟨(Jm_removeAt_1__hI ⟨(WebCommandProcessor__uget_list ⟨this⟩), 0⟩)⟩)
+    (PlayN__s_openURL_1__hO__xString ⟨(Jm_removeAt_1__hI ⟨(WebCommandProcessor__uget_list ⟨this⟩), 0⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           "jB" ! 0
-            (PlayN__s_openURL_1__hO ⟨(Jm_removeAt_1__hI ⟨(WebCommandProcessor__uget_list ⟨this⟩), 0⟩)⟩)
+            (PlayN__s_openURL_1__hO__xString ⟨(Jm_removeAt_1__hI ⟨(WebCommandProcessor__uget_list ⟨this⟩), 0⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -46,7 +46,7 @@ GenericInputAutomationWorker__init_4 ← {𝕊 ⟨this, p_inputAutomationActionI
   l_vector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N70828 ← 0
+  jfirst_N70930 ← 0
   l_genericProfileDataWorkerType ← 0
   jrval ← 0
   {𝕤
@@ -59,26 +59,26 @@ GenericInputAutomationWorker__init_4 ← {𝕊 ⟨this, p_inputAutomationActionI
     (GenericInputAutomationWorker__initFields ⟨this⟩)
     (Jm_putF_3__hSOS ⟨(GenericInputAutomationWorker__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(GenericInputAutomationWorker__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(GenericInputAutomationWorker__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCaptureWorker_1__hU ⟨this, (GenericProfileCaptureWorkerFactory__s_getInstance_1__hO ⟨l_genericProfile⟩)⟩)
+    (Jm_setCaptureWorker_1__hU ⟨this, (GenericProfileCaptureWorkerFactory__s_getInstance_1__hO__xGenericProfile ⟨l_genericProfile⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setInputAutomationActionInterface_1__hO ⟨this, l_inputAutomationActionInterface⟩)
+    (Jm_setInputAutomationActionInterface_1__hO__xInputAutomationActionInterface ⟨this, l_inputAutomationActionInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_setImageComparisonWorker_1__hO ⟨this, (ImageComparisonWorker__new_1 ⟨l_imageComparatorConstraintsInterface⟩)⟩)
+    (Jm_setImageComparisonWorker_1__hO__xImageComparisonWorker ⟨this, (ImageComparisonWorker__new_1 ⟨l_imageComparatorConstraintsInterface⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMotionRectanglesWorker_1__hO ⟨this, (MotionRectanglesWorker__new_1 ⟨l_motionRectangleConstraintsInterface⟩)⟩)
+    (Jm_setMotionRectanglesWorker_1__hO__xMotionRectanglesWorker ⟨this, (MotionRectanglesWorker__new_1 ⟨l_motionRectangleConstraintsInterface⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setGenericProfile_1__hO ⟨this, l_genericProfile⟩)
+    (Jm_setGenericProfile_1__hO__xGenericProfile ⟨this, l_genericProfile⟩)
     "jR" ! 0 = jexc
     l_vector ↩ (Jm_getGenericProfileDataWorkerTypeVector_0 ⟨(Jm_getGenericProfile_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨l_vector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N70828 ↩ 1
+    jfirst_N70930 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70828)) @
-    jfirst_N70828 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70930)) @
+    jfirst_N70930 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -105,8 +105,8 @@ GenericInputAutomationWorker__init_4 ← {𝕊 ⟨this, p_inputAutomationActionI
           }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70828)) @
-            jfirst_N70828 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70930)) @
+            jfirst_N70930 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -134,7 +134,7 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0 ← {𝕊 ⟨this⟩:
   l_actionNameArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N72095 ← 0
+  jfirst_N72197 ← 0
   l_actionNameString ← 0
   l_genericProfileAction ← 0
   l_genericProfileActionScript ← 0
@@ -155,7 +155,7 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0 ← {𝕊 ⟨this⟩:
     }, {𝕤
       (Jm_putF_3__hSOS ⟨(GenericInputAutomationWorker__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_9e39b094f7fbb2ad"⟩)⟩), this, (GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS ⟨this⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_setFrame_1__hO ⟨this, (Jr_aget ⟨l_keyArray, (Ji ⟨((Jr_alen ⟨l_keyArray⟩) - 1)⟩)⟩)⟩)
+      (Jm_setFrame_1__hO__xLong ⟨this, (Jr_aget ⟨l_keyArray, (Ji ⟨((Jr_alen ⟨l_keyArray⟩) - 1)⟩)⟩)⟩)
       "jR" ! 0 = jexc
       {𝕤
         (Jm_putF_3__hSOS ⟨(GenericInputAutomationWorker__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_ee7d164602e1c49e"⟩)⟩), (Jr_strOf ⟨(GenericInputAutomationWorker__u_getFrame_0 ⟨this⟩)⟩)⟩), this, (GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS ⟨this⟩)⟩)
@@ -170,11 +170,11 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0 ← {𝕊 ⟨this⟩:
         "jR" ! 0 = jexc
         l_size ↩ (Jr_alen ⟨l_actionNameArray⟩)
         l_index ↩ 0
-        jfirst_N72095 ↩ 1
+        jfirst_N72197 ↩ 1
         {𝕤
           l_index ↩ (Ji ⟨(l_index + 1)⟩)
-        }⍟(¬ (0 ≠ jfirst_N72095)) @
-        jfirst_N72095 ↩ 0
+        }⍟(¬ (0 ≠ jfirst_N72197)) @
+        jfirst_N72197 ↩ 0
         {𝕤
           {𝕤
             (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -204,8 +204,8 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0 ← {𝕊 ⟨this⟩:
               }⍟(jexc ≠ 0) @
                 {𝕤
                   l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                }⍟(¬ (0 ≠ jfirst_N72095)) @
-                jfirst_N72095 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N72197)) @
+                jfirst_N72197 ↩ 0
               1
             }⟩ @
           } •_while_ ⊢ 1
@@ -233,7 +233,7 @@ GenericInputAutomationWorker__m_process_0 ← {𝕊 ⟨this⟩:
 GenericInputAutomationWorker__m_getGenericProfile_0 ← {𝕊 ⟨this⟩:
   (GenericInputAutomationWorker__uget_genericProfile ⟨this⟩)
 }
-GenericInputAutomationWorker__m_setGenericProfile_1__pO ← {𝕊 ⟨this, p_genericProfile⟩:
+GenericInputAutomationWorker__m_setGenericProfile_1__pO__xGenericProfile ← {𝕊 ⟨this, p_genericProfile⟩:
   l_genericProfile ← 0
   l_genericProfile ↩ p_genericProfile
   (GenericInputAutomationWorker__uset_genericProfile ⟨this, l_genericProfile⟩)
@@ -242,7 +242,7 @@ GenericInputAutomationWorker__m_setGenericProfile_1__pO ← {𝕊 ⟨this, p_gen
 GenericInputAutomationWorker__m_getFrame_0 ← {𝕊 ⟨this⟩:
   (GenericInputAutomationWorker__uget_frame ⟨this⟩)
 }
-GenericInputAutomationWorker__m_setFrame_1__pO ← {𝕊 ⟨this, p_frame⟩:
+GenericInputAutomationWorker__m_setFrame_1__pO__xLong ← {𝕊 ⟨this, p_frame⟩:
   l_frame ← 0
   l_frame ↩ p_frame
   (GenericInputAutomationWorker__uset_frame ⟨this, l_frame⟩)

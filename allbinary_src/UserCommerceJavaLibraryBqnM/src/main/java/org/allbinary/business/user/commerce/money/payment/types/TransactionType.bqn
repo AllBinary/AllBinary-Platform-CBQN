@@ -52,7 +52,7 @@ TransactionType__new_1 ← {𝕊 ⟨p_name⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransactionType__m_isEqual_1__pO ← {𝕊 ⟨this, p_transactionType⟩:
+TransactionType__m_isEqual_1__pO__xTransactionType ← {𝕊 ⟨this, p_transactionType⟩:
   l_transactionType ← 0
   l_transactionType ↩ p_transactionType
   ((Jm_compareTo_1__hS ⟨(Jm_toString_0 ⟨this⟩), (Jm_toString_0 ⟨l_transactionType⟩)⟩) = 0) ◶ ⟨{𝕤

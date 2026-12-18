@@ -56,25 +56,25 @@ VectorRotationAnimation__new_3 ← {𝕊 ⟨p_currentPoints, p_basicColor, p_ani
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorRotationAnimation__m_setFrameByDirection_1__pO ← {𝕊 ⟨this, p_direction⟩:
+VectorRotationAnimation__m_setFrameByDirection_1__pO__xDirection ← {𝕊 ⟨this, p_direction⟩:
   l_direction ← 0
   l_angle ← 0
   jrval ← 0
   {𝕤
     l_direction ↩ p_direction
-    l_angle ↩ (Jm_getFrameAngle_1__hO ⟨(VectorRotationAnimation__uget_directionUtil ⟨this⟩), l_direction⟩)
+    l_angle ↩ (Jm_getFrameAngle_1__hO__xDirection ⟨(VectorRotationAnimation__uget_directionUtil ⟨this⟩), l_direction⟩)
     "jR" ! 0 = jexc
-    (Jm_adjustFrameToAngle_1__hO ⟨this, l_angle⟩)
+    (Jm_adjustFrameToAngle_1__hO__xAngle ⟨this, l_angle⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorRotationAnimation__m_setFrameToAngle_1__pO ← {𝕊 ⟨this, p_angle⟩:
+VectorRotationAnimation__m_setFrameToAngle_1__pO__xAngle ← {𝕊 ⟨this, p_angle⟩:
   l_angle ← 0
   jrval ← 0
   {𝕤
     l_angle ↩ p_angle
-    (Jm_adjustFrameToAngle_1__hO ⟨this, l_angle⟩)
+    (Jm_adjustFrameToAngle_1__hO__xAngle ⟨this, l_angle⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -101,7 +101,7 @@ VectorRotationAnimation__m_adjustFrame_1__pI ← {𝕊 ⟨this, p_newAngle⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorRotationAnimation__m_adjustFrameToAngle_1__pO ← {𝕊 ⟨this, p_newAngle⟩:
+VectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle ← {𝕊 ⟨this, p_newAngle⟩:
   l_newAngle ← 0
   jrval ← 0
   {𝕤

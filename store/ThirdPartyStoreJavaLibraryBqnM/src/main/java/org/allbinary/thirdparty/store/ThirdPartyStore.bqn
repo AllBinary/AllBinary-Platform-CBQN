@@ -52,7 +52,7 @@ ThirdPartyStore__new_1 ← {𝕊 ⟨p_name⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ThirdPartyStore__m_authorize_1__pO ← {𝕊 ⟨this, p_clientInformationInterface⟩:
+ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_clientInformationInterface⟩:
   l_clientInformationInterface ← 0
   l_clientInformationInterface ↩ p_clientInformationInterface
   0

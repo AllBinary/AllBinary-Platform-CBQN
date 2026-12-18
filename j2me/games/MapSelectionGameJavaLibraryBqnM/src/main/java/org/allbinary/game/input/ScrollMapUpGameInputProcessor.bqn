@@ -50,7 +50,7 @@ ScrollMapUpGameInputProcessor__new_1 ← {𝕊 ⟨p_scrollMapPlayerGameInput⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ScrollMapUpGameInputProcessor__m_processEvent_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
+ScrollMapUpGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
   l_allbinaryLayerManager ← 0
   l_gameKeyEvent ← 0
   jrval ← 0

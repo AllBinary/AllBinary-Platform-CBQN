@@ -47,7 +47,7 @@ AllBinaryTiledLayerFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryTiledLayerFactory__m_getInstance_2__pOO ← {𝕊 ⟨this, p_raceTrackInfo, p_raceTrackData⟩:
+AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData ← {𝕊 ⟨this, p_raceTrackInfo, p_raceTrackData⟩:
   l_raceTrackInfo ← 0
   l_raceTrackData ← 0
   l_allbinaryTiledLayer ← 0
@@ -57,7 +57,7 @@ AllBinaryTiledLayerFactory__m_getInstance_2__pOO ← {𝕊 ⟨this, p_raceTrackI
     l_raceTrackInfo ↩ p_raceTrackInfo
     l_raceTrackData ↩ p_raceTrackData
     l_allbinaryTiledLayer ↩ 0
-    l_tiledLayer ↩ (Jm_getInstance_1__hO ⟨(TiledLayerFactory__new_0 ⟨⟩), l_raceTrackData⟩)
+    l_tiledLayer ↩ (Jm_getInstance_1__hO__xRaceTrackData ⟨(TiledLayerFactory__new_0 ⟨⟩), l_raceTrackData⟩)
     "jR" ! 0 = jexc
     l_allbinaryTiledLayer ↩ (AllBinaryJ2METiledLayer__new_4 ⟨(Jm_getId_0 ⟨l_raceTrackData⟩), l_tiledLayer, (Jm_getMapArray_0 ⟨l_raceTrackData⟩), (Jm_intValue_0 ⟨(Jgetf_RED ⟨(BasicColorFactory__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -66,7 +66,7 @@ AllBinaryTiledLayerFactory__m_getInstance_2__pOO ← {𝕊 ⟨this, p_raceTrackI
     l_allbinaryTiledLayer
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO ← {𝕊 ⟨this, p_raceTrackData⟩:
+AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData ← {𝕊 ⟨this, p_raceTrackData⟩:
   l_raceTrackData ← 0
   l_smallIntegerSingletonFactory ← 0
   l_tiledLayer ← 0
@@ -76,7 +76,7 @@ AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO ← {𝕊 ⟨this, p_raceTra
     l_raceTrackData ↩ p_raceTrackData
     l_smallIntegerSingletonFactory ↩ (SmallIntegerSingletonFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_tiledLayer ↩ (Jm_getMiniInstance_1__hO ⟨(TiledLayerFactory__new_0 ⟨⟩), l_raceTrackData⟩)
+    l_tiledLayer ↩ (Jm_getMiniInstance_1__hO__xRaceTrackData ⟨(TiledLayerFactory__new_0 ⟨⟩), l_raceTrackData⟩)
     "jR" ! 0 = jexc
     l_allbinaryTiledLayer ↩ (AllBinaryJ2METiledLayer__new_4 ⟨(Jm_getAt_1__hI ⟨l_smallIntegerSingletonFactory, (Ji ⟨((Ji ⟨((Jm_intValue_0 ⟨(Jm_getId_0 ⟨l_raceTrackData⟩)⟩) + 100)⟩) + 1)⟩)⟩), l_tiledLayer, (Jm_getMapArray_0 ⟨l_raceTrackData⟩), (Jm_intValue_0 ⟨(Jgetf_RED ⟨(BasicColorFactory__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc

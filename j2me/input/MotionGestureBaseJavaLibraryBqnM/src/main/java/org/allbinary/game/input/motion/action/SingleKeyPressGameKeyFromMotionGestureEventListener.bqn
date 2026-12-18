@@ -53,7 +53,7 @@ SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -63,7 +63,7 @@ SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO ← {𝕊 �
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO ← {𝕊 ⟨this, p_completeMotionGestureInputEvent⟩:
+SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent ← {𝕊 ⟨this, p_completeMotionGestureInputEvent⟩:
   l_completeMotionGestureInputEvent ← 0
   l_gameKeyCompleteMotionGestureInputEvent ← 0
   l_gameKeyEvent ← 0
@@ -77,7 +77,7 @@ SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureIn
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_fireEvent_1__hO ⟨(PressGameKeyEventHandler__s_getInstance_0 ⟨⟩), l_gameKeyEvent⟩)
+          (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(PressGameKeyEventHandler__s_getInstance_0 ⟨⟩), l_gameKeyEvent⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

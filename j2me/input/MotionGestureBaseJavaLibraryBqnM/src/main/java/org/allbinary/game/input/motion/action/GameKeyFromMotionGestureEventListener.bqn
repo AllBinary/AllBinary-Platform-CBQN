@@ -55,7 +55,7 @@ GameKeyFromMotionGestureEventListener__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameKeyFromMotionGestureEventListener__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+GameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -65,7 +65,7 @@ GameKeyFromMotionGestureEventListener__m_onEvent_1__pO ← {𝕊 ⟨this, p_even
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO ← {𝕊 ⟨this, p_completeMotionGestureInputEvent⟩:
+GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent ← {𝕊 ⟨this, p_completeMotionGestureInputEvent⟩:
   l_completeMotionGestureInputEvent ← 0
   l_gameKeyCompleteMotionGestureInputEvent ← 0
   l_gameKeyEvent ← 0
@@ -88,7 +88,7 @@ GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO
             }⍟(≠´ ⟨(GameKeyFromMotionGestureEventListener__uget_previousGameKeyEvent ⟨this⟩), (GameKeyEvent__sget_NONE ⟨⟩)⟩) @
             (GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent ⟨this, l_gameKeyEvent⟩)
             {𝕤
-              (Jm_fireEvent_1__hO ⟨(DownGameKeyEventHandler__s_getInstance_0 ⟨⟩), l_gameKeyEvent⟩)
+              (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(DownGameKeyEventHandler__s_getInstance_0 ⟨⟩), l_gameKeyEvent⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @

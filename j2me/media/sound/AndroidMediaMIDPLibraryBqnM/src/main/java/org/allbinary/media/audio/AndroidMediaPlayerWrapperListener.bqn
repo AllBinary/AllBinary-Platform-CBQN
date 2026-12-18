@@ -130,7 +130,7 @@ MediaPlayerOnBufferingUpdateListener__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI ← {𝕊 ⟨this, p_mediaPlayer, p_i⟩:
+MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int ← {𝕊 ⟨this, p_mediaPlayer, p_i⟩:
   l_mediaPlayer ← 0
   l_i ← 0
   l_mediaPlayer ↩ p_mediaPlayer
@@ -173,7 +173,7 @@ MediaPlayerOnPreparedListener__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO ← {𝕊 ⟨this, p_mp⟩:
+MediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer ← {𝕊 ⟨this, p_mp⟩:
   l_mp ← 0
   l_mp ↩ p_mp
   0
@@ -214,7 +214,7 @@ MediaPlayerOnErrorListener__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__m_onError_3__pOII ← {𝕊 ⟨this, p_mp, p_what, p_extra⟩:
+MediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int ← {𝕊 ⟨this, p_mp, p_what, p_extra⟩:
   l_mp ← 0
   l_what ← 0
   l_extra ← 0
@@ -259,19 +259,19 @@ MediaPlayerOnCompletionListener__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO ← {𝕊 ⟨this, p_mp⟩:
+MediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer ← {𝕊 ⟨this, p_mp⟩:
   l_mp ← 0
   l_mp ↩ p_mp
   0
 }
-# jclass AndroidMediaPlayerOnBufferingUpdateListener extends Object
+# jclass AndroidMediaPlayerOnBufferingUpdateListener extends MediaPlayerOnBufferingUpdateListener
 # jfield AndroidMediaPlayerOnBufferingUpdateListener jouter ON_BUFFERING_UPDATE androidMediaPlayerWrapperListener
 # jouter AndroidMediaPlayerOnBufferingUpdateListener AndroidMediaPlayerWrapperListener
 androidMediaPlayerOnBufferingUpdateListener__sinit ← 0
 AndroidMediaPlayerOnBufferingUpdateListener__clinit ← {𝕊 ⟨⟩:
   (androidMediaPlayerOnBufferingUpdateListener__sinit ≠ 0) ◶ ⟨{𝕤
     androidMediaPlayerOnBufferingUpdateListener__sinit ↩ 1
-    (Object__clinit ⟨⟩)
+    (MediaPlayerOnBufferingUpdateListener__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -285,30 +285,31 @@ AndroidMediaPlayerOnBufferingUpdateListener__initFields ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__init_1 ← {𝕊 ⟨this, p_androidMediaPlayerWrapperListener⟩:
+AndroidMediaPlayerOnBufferingUpdateListener__init_2 ← {𝕊 ⟨this, p_jouter, p_androidMediaPlayerWrapperListener⟩:
   l_androidMediaPlayerWrapperListener ← 0
   jrval ← 0
   {𝕤
+    (AndroidMediaPlayerOnBufferingUpdateListener__uset_jouter ⟨this, p_jouter⟩)
     l_androidMediaPlayerWrapperListener ↩ p_androidMediaPlayerWrapperListener
-    (Object__init_0 ⟨this⟩)
+    (MediaPlayerOnBufferingUpdateListener__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (AndroidMediaPlayerWrapperListener__initFields ⟨this⟩)
-    (AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener ⟨this, l_androidMediaPlayerWrapperListener⟩)
+    (AndroidMediaPlayerOnBufferingUpdateListener__initFields ⟨this⟩)
+    (AndroidMediaPlayerOnBufferingUpdateListener__uset_androidMediaPlayerWrapperListener ⟨this, l_androidMediaPlayerWrapperListener⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__new_1 ← {𝕊 ⟨p_androidMediaPlayerWrapperListener⟩:
+AndroidMediaPlayerOnBufferingUpdateListener__new_2 ← {𝕊 ⟨p_jouter, p_androidMediaPlayerWrapperListener⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (AndroidMediaPlayerWrapperListener__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener⟩)
-    (AndroidMediaPlayerWrapperListener__init_1 ⟨this, p_androidMediaPlayerWrapperListener⟩)
+    (AndroidMediaPlayerOnBufferingUpdateListener__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_AndroidMediaPlayerOnBufferingUpdateListener, jsize_AndroidMediaPlayerOnBufferingUpdateListener⟩)
+    (AndroidMediaPlayerOnBufferingUpdateListener__init_2 ⟨this, p_jouter, p_androidMediaPlayerWrapperListener⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI ← {𝕊 ⟨this, p_mediaPlayer, p_i⟩:
+AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int ← {𝕊 ⟨this, p_mediaPlayer, p_i⟩:
   l_mediaPlayer ← 0
   l_i ← 0
   l_logUtil ← 0
@@ -318,21 +319,21 @@ AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI ← {𝕊 ⟨this,
     l_i ↩ p_i
     l_logUtil ↩ (LogUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_putF_3__hSOS ⟨l_logUtil, (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_b1ae58b947c46afe"⟩)⟩)⟩), l_i⟩), (Jr_str ⟨(Jr_lit ⟨"jls_79849975473505fd"⟩)⟩)⟩)⟩), this, (AndroidMediaPlayerWrapperListener__uget_ON_BUFFERING_UPDATE ⟨this⟩)⟩)
+    (Jm_putF_3__hSOS ⟨l_logUtil, (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_b1ae58b947c46afe"⟩)⟩)⟩), l_i⟩), (Jr_str ⟨(Jr_lit ⟨"jls_79849975473505fd"⟩)⟩)⟩)⟩), this, (AndroidMediaPlayerOnBufferingUpdateListener__uget_ON_BUFFERING_UPDATE ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_update_1__hS ⟨(Jgetf_androidMediaPlayerWrapper ⟨(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener ⟨this⟩)⟩), (PlayerListener__sget_DEVICE_UNAVAILABLE ⟨⟩)⟩)
+    (Jm_update_1__hS ⟨(Jgetf_androidMediaPlayerWrapper ⟨(AndroidMediaPlayerOnBufferingUpdateListener__uget_androidMediaPlayerWrapperListener ⟨this⟩)⟩), (PlayerListener__sget_DEVICE_UNAVAILABLE ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass AndroidMediaPlayerOnPreparedListener extends Object
+# jclass AndroidMediaPlayerOnPreparedListener extends MediaPlayerOnPreparedListener
 # jfield AndroidMediaPlayerOnPreparedListener jouter ON_PREPARE androidMediaPlayerWrapperListener
 # jouter AndroidMediaPlayerOnPreparedListener AndroidMediaPlayerWrapperListener
 androidMediaPlayerOnPreparedListener__sinit ← 0
 AndroidMediaPlayerOnPreparedListener__clinit ← {𝕊 ⟨⟩:
   (androidMediaPlayerOnPreparedListener__sinit ≠ 0) ◶ ⟨{𝕤
     androidMediaPlayerOnPreparedListener__sinit ↩ 1
-    (Object__clinit ⟨⟩)
+    (MediaPlayerOnPreparedListener__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -346,30 +347,31 @@ AndroidMediaPlayerOnPreparedListener__initFields ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__init_1 ← {𝕊 ⟨this, p_androidMediaPlayerWrapperListener⟩:
+AndroidMediaPlayerOnPreparedListener__init_2 ← {𝕊 ⟨this, p_jouter, p_androidMediaPlayerWrapperListener⟩:
   l_androidMediaPlayerWrapperListener ← 0
   jrval ← 0
   {𝕤
+    (AndroidMediaPlayerOnPreparedListener__uset_jouter ⟨this, p_jouter⟩)
     l_androidMediaPlayerWrapperListener ↩ p_androidMediaPlayerWrapperListener
-    (Object__init_0 ⟨this⟩)
+    (MediaPlayerOnPreparedListener__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (AndroidMediaPlayerWrapperListener__initFields ⟨this⟩)
-    (AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener ⟨this, l_androidMediaPlayerWrapperListener⟩)
+    (AndroidMediaPlayerOnPreparedListener__initFields ⟨this⟩)
+    (AndroidMediaPlayerOnPreparedListener__uset_androidMediaPlayerWrapperListener ⟨this, l_androidMediaPlayerWrapperListener⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__new_1 ← {𝕊 ⟨p_androidMediaPlayerWrapperListener⟩:
+AndroidMediaPlayerOnPreparedListener__new_2 ← {𝕊 ⟨p_jouter, p_androidMediaPlayerWrapperListener⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (AndroidMediaPlayerWrapperListener__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener⟩)
-    (AndroidMediaPlayerWrapperListener__init_1 ⟨this, p_androidMediaPlayerWrapperListener⟩)
+    (AndroidMediaPlayerOnPreparedListener__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_AndroidMediaPlayerOnPreparedListener, jsize_AndroidMediaPlayerOnPreparedListener⟩)
+    (AndroidMediaPlayerOnPreparedListener__init_2 ⟨this, p_jouter, p_androidMediaPlayerWrapperListener⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO ← {𝕊 ⟨this, p_mp⟩:
+AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer ← {𝕊 ⟨this, p_mp⟩:
   l_mp ← 0
   l_logUtil ← 0
   l_commonStrings ← 0
@@ -380,21 +382,21 @@ AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO ← {𝕊 ⟨this, p_mp⟩
     "jR" ! 0 = jexc
     l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_putF_3__hSOS ⟨l_logUtil, (Jgetf_START ⟨l_commonStrings⟩), this, (AndroidMediaPlayerWrapperListener__uget_ON_PREPARE ⟨this⟩)⟩)
+    (Jm_putF_3__hSOS ⟨l_logUtil, (Jgetf_START ⟨l_commonStrings⟩), this, (AndroidMediaPlayerOnPreparedListener__uget_ON_PREPARE ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_update_1__hS ⟨(Jgetf_androidMediaPlayerWrapper ⟨(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener ⟨this⟩)⟩), (PlayerListener__sget_DEVICE_AVAILABLE ⟨⟩)⟩)
+    (Jm_update_1__hS ⟨(Jgetf_androidMediaPlayerWrapper ⟨(AndroidMediaPlayerOnPreparedListener__uget_androidMediaPlayerWrapperListener ⟨this⟩)⟩), (PlayerListener__sget_DEVICE_AVAILABLE ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass AndroidMediaPlayerOnErrorListener extends Object
+# jclass AndroidMediaPlayerOnErrorListener extends MediaPlayerOnErrorListener
 # jfield AndroidMediaPlayerOnErrorListener jouter ON_ERROR androidMediaPlayerWrapperListener
 # jouter AndroidMediaPlayerOnErrorListener AndroidMediaPlayerWrapperListener
 androidMediaPlayerOnErrorListener__sinit ← 0
 AndroidMediaPlayerOnErrorListener__clinit ← {𝕊 ⟨⟩:
   (androidMediaPlayerOnErrorListener__sinit ≠ 0) ◶ ⟨{𝕤
     androidMediaPlayerOnErrorListener__sinit ↩ 1
-    (Object__clinit ⟨⟩)
+    (MediaPlayerOnErrorListener__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -408,30 +410,31 @@ AndroidMediaPlayerOnErrorListener__initFields ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__init_1 ← {𝕊 ⟨this, p_androidMediaPlayerWrapperListener⟩:
+AndroidMediaPlayerOnErrorListener__init_2 ← {𝕊 ⟨this, p_jouter, p_androidMediaPlayerWrapperListener⟩:
   l_androidMediaPlayerWrapperListener ← 0
   jrval ← 0
   {𝕤
+    (AndroidMediaPlayerOnErrorListener__uset_jouter ⟨this, p_jouter⟩)
     l_androidMediaPlayerWrapperListener ↩ p_androidMediaPlayerWrapperListener
-    (Object__init_0 ⟨this⟩)
+    (MediaPlayerOnErrorListener__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (AndroidMediaPlayerWrapperListener__initFields ⟨this⟩)
-    (AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener ⟨this, l_androidMediaPlayerWrapperListener⟩)
+    (AndroidMediaPlayerOnErrorListener__initFields ⟨this⟩)
+    (AndroidMediaPlayerOnErrorListener__uset_androidMediaPlayerWrapperListener ⟨this, l_androidMediaPlayerWrapperListener⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__new_1 ← {𝕊 ⟨p_androidMediaPlayerWrapperListener⟩:
+AndroidMediaPlayerOnErrorListener__new_2 ← {𝕊 ⟨p_jouter, p_androidMediaPlayerWrapperListener⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (AndroidMediaPlayerWrapperListener__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener⟩)
-    (AndroidMediaPlayerWrapperListener__init_1 ⟨this, p_androidMediaPlayerWrapperListener⟩)
+    (AndroidMediaPlayerOnErrorListener__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_AndroidMediaPlayerOnErrorListener, jsize_AndroidMediaPlayerOnErrorListener⟩)
+    (AndroidMediaPlayerOnErrorListener__init_2 ⟨this, p_jouter, p_androidMediaPlayerWrapperListener⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__m_onError_3__pOII ← {𝕊 ⟨this, p_mp, p_what, p_extra⟩:
+AndroidMediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int ← {𝕊 ⟨this, p_mp, p_what, p_extra⟩:
   l_mp ← 0
   l_what ← 0
   l_extra ← 0
@@ -443,21 +446,21 @@ AndroidMediaPlayerWrapperListener__m_onError_3__pOII ← {𝕊 ⟨this, p_mp, p_
     l_extra ↩ p_extra
     l_logUtil ↩ (LogUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_putF_3__hSOS ⟨l_logUtil, (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START_LABEL ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_d251fe087912af96"⟩)⟩)⟩), l_what⟩), (Jr_str ⟨(Jr_lit ⟨"jls_525c17754cc2611a"⟩)⟩)⟩), l_extra⟩)⟩), this, (AndroidMediaPlayerWrapperListener__uget_ON_ERROR ⟨this⟩)⟩)
+    (Jm_putF_3__hSOS ⟨l_logUtil, (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START_LABEL ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_d251fe087912af96"⟩)⟩)⟩), l_what⟩), (Jr_str ⟨(Jr_lit ⟨"jls_525c17754cc2611a"⟩)⟩)⟩), l_extra⟩)⟩), this, (AndroidMediaPlayerOnErrorListener__uget_ON_ERROR ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_update_1__hS ⟨(Jgetf_androidMediaPlayerWrapper ⟨(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener ⟨this⟩)⟩), (PlayerListener__sget_ERROR ⟨⟩)⟩)
+    (Jm_update_1__hS ⟨(Jgetf_androidMediaPlayerWrapper ⟨(AndroidMediaPlayerOnErrorListener__uget_androidMediaPlayerWrapperListener ⟨this⟩)⟩), (PlayerListener__sget_ERROR ⟨⟩)⟩)
     "jR" ! 0 = jexc
     1
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass AndroidMediaPlayerOnCompletionListener extends Object
+# jclass AndroidMediaPlayerOnCompletionListener extends MediaPlayerOnCompletionListener
 # jfield AndroidMediaPlayerOnCompletionListener jouter ON_COMPLETE androidMediaPlayerWrapperListener
 # jouter AndroidMediaPlayerOnCompletionListener AndroidMediaPlayerWrapperListener
 androidMediaPlayerOnCompletionListener__sinit ← 0
 AndroidMediaPlayerOnCompletionListener__clinit ← {𝕊 ⟨⟩:
   (androidMediaPlayerOnCompletionListener__sinit ≠ 0) ◶ ⟨{𝕤
     androidMediaPlayerOnCompletionListener__sinit ↩ 1
-    (Object__clinit ⟨⟩)
+    (MediaPlayerOnCompletionListener__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -471,30 +474,31 @@ AndroidMediaPlayerOnCompletionListener__initFields ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__init_1 ← {𝕊 ⟨this, p_androidMediaPlayerWrapperListener⟩:
+AndroidMediaPlayerOnCompletionListener__init_2 ← {𝕊 ⟨this, p_jouter, p_androidMediaPlayerWrapperListener⟩:
   l_androidMediaPlayerWrapperListener ← 0
   jrval ← 0
   {𝕤
+    (AndroidMediaPlayerOnCompletionListener__uset_jouter ⟨this, p_jouter⟩)
     l_androidMediaPlayerWrapperListener ↩ p_androidMediaPlayerWrapperListener
-    (Object__init_0 ⟨this⟩)
+    (MediaPlayerOnCompletionListener__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (AndroidMediaPlayerWrapperListener__initFields ⟨this⟩)
-    (AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener ⟨this, l_androidMediaPlayerWrapperListener⟩)
+    (AndroidMediaPlayerOnCompletionListener__initFields ⟨this⟩)
+    (AndroidMediaPlayerOnCompletionListener__uset_androidMediaPlayerWrapperListener ⟨this, l_androidMediaPlayerWrapperListener⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__new_1 ← {𝕊 ⟨p_androidMediaPlayerWrapperListener⟩:
+AndroidMediaPlayerOnCompletionListener__new_2 ← {𝕊 ⟨p_jouter, p_androidMediaPlayerWrapperListener⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (AndroidMediaPlayerWrapperListener__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener⟩)
-    (AndroidMediaPlayerWrapperListener__init_1 ⟨this, p_androidMediaPlayerWrapperListener⟩)
+    (AndroidMediaPlayerOnCompletionListener__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_AndroidMediaPlayerOnCompletionListener, jsize_AndroidMediaPlayerOnCompletionListener⟩)
+    (AndroidMediaPlayerOnCompletionListener__init_2 ⟨this, p_jouter, p_androidMediaPlayerWrapperListener⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO ← {𝕊 ⟨this, p_mp⟩:
+AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer ← {𝕊 ⟨this, p_mp⟩:
   l_mp ← 0
   l_logUtil ← 0
   l_commonStrings ← 0
@@ -505,9 +509,9 @@ AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO ← {𝕊 ⟨this, p_mp�
     "jR" ! 0 = jexc
     l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_putF_3__hSOS ⟨l_logUtil, (Jgetf_START ⟨l_commonStrings⟩), this, (AndroidMediaPlayerWrapperListener__uget_ON_COMPLETE ⟨this⟩)⟩)
+    (Jm_putF_3__hSOS ⟨l_logUtil, (Jgetf_START ⟨l_commonStrings⟩), this, (AndroidMediaPlayerOnCompletionListener__uget_ON_COMPLETE ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_update_1__hS ⟨(Jgetf_androidMediaPlayerWrapper ⟨(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener ⟨this⟩)⟩), (PlayerListener__sget_END_OF_MEDIA ⟨⟩)⟩)
+    (Jm_update_1__hS ⟨(Jgetf_androidMediaPlayerWrapper ⟨(AndroidMediaPlayerOnCompletionListener__uget_androidMediaPlayerWrapperListener ⟨this⟩)⟩), (PlayerListener__sget_END_OF_MEDIA ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

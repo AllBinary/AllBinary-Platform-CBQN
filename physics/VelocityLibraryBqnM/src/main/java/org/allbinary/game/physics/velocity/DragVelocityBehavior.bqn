@@ -58,7 +58,7 @@ DragVelocityBehavior__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DragVelocityBehavior__m_reduce_3__pOII ← {𝕊 ⟨this, p_velocityProperties, p_nominator, p_denominator⟩:
+DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int ← {𝕊 ⟨this, p_velocityProperties, p_nominator, p_denominator⟩:
   l_velocityProperties ← 0
   l_nominator ← 0
   l_denominator ← 0
@@ -87,7 +87,7 @@ DragVelocityBehavior__m_reduce_3__pOII ← {𝕊 ⟨this, p_velocityProperties, 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DragVelocityBehavior__m_reduceX_3__pOII ← {𝕊 ⟨this, p_velocityProperties, p_nominator, p_denominator⟩:
+DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int ← {𝕊 ⟨this, p_velocityProperties, p_nominator, p_denominator⟩:
   l_velocityProperties ← 0
   l_nominator ← 0
   l_denominator ← 0
@@ -108,7 +108,7 @@ DragVelocityBehavior__m_reduceX_3__pOII ← {𝕊 ⟨this, p_velocityProperties,
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DragVelocityBehavior__m_reduceY_3__pOII ← {𝕊 ⟨this, p_velocityProperties, p_nominator, p_denominator⟩:
+DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int ← {𝕊 ⟨this, p_velocityProperties, p_nominator, p_denominator⟩:
   l_velocityProperties ← 0
   l_nominator ← 0
   l_denominator ← 0

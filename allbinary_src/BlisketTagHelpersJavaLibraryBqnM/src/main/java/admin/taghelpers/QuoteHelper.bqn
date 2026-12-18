@@ -74,7 +74,7 @@ QuoteHelper__new_2 ← {𝕊 ⟨p_hashMap, p_pageContext⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-QuoteHelper__m_emailUser_1__pO ← {𝕊 ⟨this, p_quoteRequest⟩:
+QuoteHelper__m_emailUser_1__pO__xQuoteRequest ← {𝕊 ⟨this, p_quoteRequest⟩:
   l_quoteRequest ← 0
   l_user ← 0
   l_userEmailSubject ← 0
@@ -110,7 +110,7 @@ QuoteHelper__m_emailUser_1__pO ← {𝕊 ⟨this, p_quoteRequest⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-QuoteHelper__m_emailAdmins_1__pO ← {𝕊 ⟨this, p_quoteRequest⟩:
+QuoteHelper__m_emailAdmins_1__pO__xQuoteRequest ← {𝕊 ⟨this, p_quoteRequest⟩:
   l_quoteRequest ← 0
   l_adminEmailSubject ← 0
   l_stringBuffer ← 0
@@ -173,7 +173,7 @@ QuoteHelper__m_email_0 ← {𝕊 ⟨this⟩:
   l_id ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N79497 ← 0
+  jfirst_N79599 ← 0
   l_nextId ← 0
   l_quoteRequest ← 0
   l_e ← 0
@@ -197,11 +197,11 @@ QuoteHelper__m_email_0 ← {𝕊 ⟨this⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N79497 ↩ 1
+          jfirst_N79599 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N79497)) @
-          jfirst_N79497 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N79599)) @
+          jfirst_N79599 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -214,8 +214,8 @@ QuoteHelper__m_email_0 ← {𝕊 ⟨this⟩:
                 }⍟(l_id < l_nextId) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N79497)) @
-                  jfirst_N79497 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N79599)) @
+                  jfirst_N79599 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -233,11 +233,11 @@ QuoteHelper__m_email_0 ← {𝕊 ⟨this⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }, {𝕤
-            (Jm_emailUser_1__hO ⟨this, l_quoteRequest⟩)
+            (Jm_emailUser_1__hO__xQuoteRequest ⟨this, l_quoteRequest⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_emailAdmins_1__hO ⟨this, l_quoteRequest⟩)
+            (Jm_emailAdmins_1__hO__xQuoteRequest ⟨this, l_quoteRequest⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

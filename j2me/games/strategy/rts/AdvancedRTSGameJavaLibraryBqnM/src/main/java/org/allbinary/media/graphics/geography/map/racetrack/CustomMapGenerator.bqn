@@ -75,9 +75,9 @@ CustomMapGenerator__m_copyMapIntoCustomMap_0 ← {𝕊 ⟨this⟩:
   l_mapArray ← 0
   l_startIndex2 ← 0
   l_index ← 0
-  jfirst_N77438 ← 0
+  jfirst_N77453 ← 0
   l_index2 ← 0
-  jfirst_N77446 ← 0
+  jfirst_N77461 ← 0
   jrval ← 0
   {𝕤
     l_mapArray ↩ (Jm_getMapArray_0 ⟨(Jm_getRaceTrackData_0 ⟨(CustomMapGenerator__uget_raceTrackGeographicMap ⟨this⟩)⟩)⟩)
@@ -85,20 +85,20 @@ CustomMapGenerator__m_copyMapIntoCustomMap_0 ← {𝕊 ⟨this⟩:
     l_startIndex2 ↩ (Ji ⟨((Jr_alen ⟨(Jr_aget ⟨l_mapArray, 0⟩)⟩) - 1)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jr_alen ⟨l_mapArray⟩) - 1)⟩)
-    jfirst_N77438 ↩ 1
+    jfirst_N77453 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77438)) @
-    jfirst_N77438 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N77453)) @
+    jfirst_N77453 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
           l_index2 ↩ l_startIndex2
-          jfirst_N77446 ↩ 1
+          jfirst_N77461 ↩ 1
           {𝕤
             l_index2 ↩ (Ji ⟨(l_index2 - 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N77446)) @
-          jfirst_N77446 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N77461)) @
+          jfirst_N77461 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index2 ≥ 0))) ◶ ⟨0, {𝕤
@@ -108,8 +108,8 @@ CustomMapGenerator__m_copyMapIntoCustomMap_0 ← {𝕊 ⟨this⟩:
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index2 ↩ (Ji ⟨(l_index2 - 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N77446)) @
-                  jfirst_N77446 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N77461)) @
+                  jfirst_N77461 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -119,8 +119,8 @@ CustomMapGenerator__m_copyMapIntoCustomMap_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77438)) @
-            jfirst_N77438 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N77453)) @
+            jfirst_N77453 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -150,7 +150,7 @@ CustomMapGenerator__m_getCustomType_3__pIII ← {𝕊 ⟨this, p_column, p_row, 
     l_cellPosition ↩ (Jm_getAt_2__hII ⟨l_geographicMapCellPositionFactory, l_column, l_row⟩)
     "jR" ! 0 = jexc
     {𝕤
-      l_layer ↩ (Jm_getLayerInterface_1__hO ⟨(CustomMapGenerator__uget_dropCellPositionHistory ⟨this⟩), l_cellPosition⟩)
+      l_layer ↩ (Jm_getLayerInterface_1__hO__xCellPosition ⟨(CustomMapGenerator__uget_dropCellPositionHistory ⟨this⟩), l_cellPosition⟩)
       "jR" ! 0 = jexc
       {𝕤
         jrval ↩ l_emptyType
@@ -161,7 +161,7 @@ CustomMapGenerator__m_getCustomType_3__pIII ← {𝕊 ⟨this, p_column, p_row, 
         jrval ↩ l_emptyType
         "jR" ! 0
       }⍟(0 ≠ (Jnot ⟨(=´ ⟨(Jm_getType_0 ⟨l_rtsLayer⟩), (WaypointLayer__s_getStaticType_0 ⟨⟩)⟩)⟩)) @
-    }⍟(0 ≠ (Jm_isCellPositionWithDrop_1__hO ⟨(CustomMapGenerator__uget_dropCellPositionHistory ⟨this⟩), l_cellPosition⟩)) @
+    }⍟(0 ≠ (Jm_isCellPositionWithDrop_1__hO__xCellPosition ⟨(CustomMapGenerator__uget_dropCellPositionHistory ⟨this⟩), l_cellPosition⟩)) @
     l_currentType
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }

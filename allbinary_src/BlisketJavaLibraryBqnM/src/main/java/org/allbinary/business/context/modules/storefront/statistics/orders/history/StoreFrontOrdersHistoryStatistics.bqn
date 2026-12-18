@@ -54,7 +54,7 @@ StoreFrontOrdersHistoryStatistics__init_1 ← {𝕊 ⟨this, p_storeFrontInterfa
     "jR" ! 0 = jexc
     l_orderHistoryEntityInterface ↩ (OrderHistoryEntityFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_orderHistoryInterfaceVector ↩ (Jm_getStoreOrders_1__hO ⟨l_orderHistoryEntityInterface, l_storeFrontInterface⟩)
+    l_orderHistoryInterfaceVector ↩ (Jm_getStoreOrders_1__hO__xStoreFrontInterface ⟨l_orderHistoryEntityInterface, l_storeFrontInterface⟩)
     "jR" ! 0 = jexc
     l_numberOfOrders ↩ 0
     l_orderHistoryInterface ↩ 0

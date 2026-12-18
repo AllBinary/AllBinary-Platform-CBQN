@@ -92,7 +92,7 @@ AbBasicCrypt__m_init_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Security__s_addProvider_1__hO ⟨l_sunJce⟩)
+          (Security__s_addProvider_1__hO__xProvider ⟨l_sunJce⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -104,7 +104,7 @@ AbBasicCrypt__m_init_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (AbBasicCrypt__uset_secretKey ⟨this, (Jm_generateSecret_1__hO ⟨l_keyFactory, l_keySpec⟩)⟩)
+          (AbBasicCrypt__uset_secretKey ⟨this, (Jm_generateSecret_1__hO__xKeySpec ⟨l_keyFactory, l_keySpec⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -130,7 +130,7 @@ AbBasicCrypt__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbBasicCrypt__m_encrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
+AbBasicCrypt__m_encrypt_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_ivArray ← 0
   l_encrypted ← 0
@@ -150,7 +150,7 @@ AbBasicCrypt__m_encrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_encrypted ↩ (Jm_doFinal_1__hA ⟨(AbBasicCrypt__uget_cipher ⟨this⟩), l_array⟩)
+          l_encrypted ↩ (Jm_doFinal_1__hA__xbyteA ⟨(AbBasicCrypt__uget_cipher ⟨this⟩), l_array⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -230,7 +230,7 @@ AbBasicCrypt__m_encrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbBasicCrypt__m_decrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
+AbBasicCrypt__m_decrypt_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_ivArray ← 0
   l_index ← 0
@@ -306,7 +306,7 @@ AbBasicCrypt__m_decrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_decrypted ↩ (Jm_doFinal_1__hA ⟨(AbBasicCrypt__uget_cipher ⟨this⟩), l_result⟩)
+          l_decrypted ↩ (Jm_doFinal_1__hA__xbyteA ⟨(AbBasicCrypt__uget_cipher ⟨this⟩), l_result⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

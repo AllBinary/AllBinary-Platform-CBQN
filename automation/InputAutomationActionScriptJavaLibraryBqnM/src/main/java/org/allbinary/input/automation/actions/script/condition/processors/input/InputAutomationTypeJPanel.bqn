@@ -54,7 +54,7 @@ InputAutomationTypeJPanel__new_0 ← {𝕊 ⟨⟩:
 InputAutomationTypeJPanel__m_getInputAutomationTypeJComboBox_0 ← {𝕊 ⟨this⟩:
   (InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩)
 }
-InputAutomationTypeJPanel__m_setInputAutomationTypeJComboBox_1__pO ← {𝕊 ⟨this, p_inputAutomationTypeJComboBox⟩:
+InputAutomationTypeJPanel__m_setInputAutomationTypeJComboBox_1__pO__xJComboBox ← {𝕊 ⟨this, p_inputAutomationTypeJComboBox⟩:
   l_inputAutomationTypeJComboBox ← 0
   l_inputAutomationTypeJComboBox ↩ p_inputAutomationTypeJComboBox
   (InputAutomationTypeJPanel__uset_inputAutomationTypeJComboBox ⟨this, l_inputAutomationTypeJComboBox⟩)
@@ -68,17 +68,17 @@ InputAutomationTypeJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (InputAutomationTypeJPanel__uset_jLabel1 ⟨this, (JLabel__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setModel_1__hO ⟨(InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨(Jr_arrayOfL ⟨⟨(Jr_str ⟨(Jr_lit ⟨"jls_5dacd3db68402318"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_a404d7356eec8c9b"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_3d0979f1b942dfa0"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ebe210bac08c9ceb"⟩)⟩)⟩⟩)⟩)⟩)
+    (Jm_setModel_1__hO__xDefaultComboBoxModel ⟨(InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨(Jr_arrayOfL ⟨⟨(Jr_str ⟨(Jr_lit ⟨"jls_5dacd3db68402318"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_a404d7356eec8c9b"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_3d0979f1b942dfa0"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ebe210bac08c9ceb"⟩)⟩)⟩⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(InputAutomationTypeJPanel__uget_jLabel1 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_745f6b15027ff82f"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_layout ↩ (GroupLayout__new_1 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨this, l_layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨this, l_layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOIII ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (InputAutomationTypeJPanel__uget_jLabel1 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), 0, 98, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOIII__xJComboBox_int_int_short ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (InputAutomationTypeJPanel__uget_jLabel1 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), 0, 98, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (InputAutomationTypeJPanel__uget_jLabel1 ⟨this⟩)⟩), (InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (InputAutomationTypeJPanel__uget_jLabel1 ⟨this⟩)⟩), (InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

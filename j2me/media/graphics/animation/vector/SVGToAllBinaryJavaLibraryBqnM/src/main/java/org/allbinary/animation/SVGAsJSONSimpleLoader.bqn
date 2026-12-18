@@ -113,7 +113,7 @@ SVGAsJSONSimpleLoader__m_load_1__pS ← {𝕊 ⟨this, p_svgAsJson⟩:
   l_objectArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N70519 ← 0
+  jfirst_N71140 ← 0
   l_key ← 0
   l_value ← 0
   l_e ← 0
@@ -129,7 +129,7 @@ SVGAsJSONSimpleLoader__m_load_1__pS ← {𝕊 ⟨this, p_svgAsJson⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            l_svg ↩ ((l_svgValue = 0) ◶ ⟨{𝕤 ⋄ (Jm_asObject_2__hOS ⟨this, l_svgValue, (SVGAsJSONSimpleLoader__uget_KEY_SVG ⟨this⟩)⟩)}, {𝕤 ⋄ l_root}⟩ @)
+            l_svg ↩ ((l_svgValue = 0) ◶ ⟨{𝕤 ⋄ (Jm_asObject_2__hOS__xAny_String ⟨this, l_svgValue, (SVGAsJSONSimpleLoader__uget_KEY_SVG ⟨this⟩)⟩)}, {𝕤 ⋄ l_root}⟩ @)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -143,11 +143,11 @@ SVGAsJSONSimpleLoader__m_load_1__pS ← {𝕊 ⟨this, p_svgAsJson⟩:
             }⍟(jexc ≠ 0) @
             l_size ↩ (Jr_alen ⟨l_objectArray⟩)
             l_index ↩ 0
-            jfirst_N70519 ↩ 1
+            jfirst_N71140 ↩ 1
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70519)) @
-            jfirst_N70519 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71140)) @
+            jfirst_N71140 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -181,8 +181,8 @@ SVGAsJSONSimpleLoader__m_load_1__pS ← {𝕊 ⟨this, p_svgAsJson⟩:
                   }⟩ @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N70519)) @
-                    jfirst_N70519 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N71140)) @
+                    jfirst_N71140 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -190,7 +190,7 @@ SVGAsJSONSimpleLoader__m_load_1__pS ← {𝕊 ⟨this, p_svgAsJson⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            jrval ↩ (Jm_toPoints_1__hO ⟨this, l_pointVector⟩)
+            jrval ↩ (Jm_toPoints_1__hO__xBasicArrayList ⟨this, l_pointVector⟩)
             "jR" ! 0
             "jB" ! 0
               l_root ↩ (JSONObject__new_1 ⟨l_svgAsJson⟩)
@@ -211,32 +211,32 @@ SVGAsJSONSimpleLoader__m_load_1__pS ← {𝕊 ⟨this, p_svgAsJson⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SVGAsJSONSimpleLoader__m_addShapes_3__pOOO ← {𝕊 ⟨this, p_pointVector, p_value, p_shapeType⟩:
+SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType ← {𝕊 ⟨this, p_pointVector, p_value, p_shapeType⟩:
   l_pointVector ← 0
   l_value ← 0
   l_shapeType ← 0
   l_array ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71414 ← 0
+  jfirst_N72035 ← 0
   jrval ← 0
   {𝕤
     l_pointVector ↩ p_pointVector
     l_value ↩ p_value
     l_shapeType ↩ p_shapeType
     (0 ≠ (Jisa ⟨(Jclass ⟨l_value⟩), jcid_JSONArray⟩)) ◶ ⟨{𝕤
-      (Jm_addShape_3__hOOO ⟨this, l_pointVector, l_value, l_shapeType⟩)
+      (Jm_addShape_3__hOOO__xBasicArrayList_Any_ShapeType ⟨this, l_pointVector, l_value, l_shapeType⟩)
       "jR" ! 0 = jexc
     }, {𝕤
       l_array ↩ l_value
       l_size ↩ (Jm_length_0 ⟨l_array⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N71414 ↩ 1
+      jfirst_N72035 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N71414)) @
-      jfirst_N71414 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N72035)) @
+      jfirst_N72035 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -246,8 +246,8 @@ SVGAsJSONSimpleLoader__m_addShapes_3__pOOO ← {𝕊 ⟨this, p_pointVector, p_v
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N71414)) @
-              jfirst_N71414 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N72035)) @
+              jfirst_N72035 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -257,7 +257,7 @@ SVGAsJSONSimpleLoader__m_addShapes_3__pOOO ← {𝕊 ⟨this, p_pointVector, p_v
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SVGAsJSONSimpleLoader__m_addShape_3__pOOO ← {𝕊 ⟨this, p_pointVector, p_value, p_shapeType⟩:
+SVGAsJSONSimpleLoader__m_addShape_3__pOOO__xBasicArrayList_Any_ShapeType ← {𝕊 ⟨this, p_pointVector, p_value, p_shapeType⟩:
   l_pointVector ← 0
   l_value ← 0
   l_shapeType ← 0
@@ -267,47 +267,47 @@ SVGAsJSONSimpleLoader__m_addShape_3__pOOO ← {𝕊 ⟨this, p_pointVector, p_va
     l_pointVector ↩ p_pointVector
     l_value ↩ p_value
     l_shapeType ↩ p_shapeType
-    l_shape ↩ (Jm_asObject_2__hOS ⟨this, l_value, (Jm_getName_0 ⟨l_shapeType⟩)⟩)
+    l_shape ↩ (Jm_asObject_2__hOS__xAny_String ⟨this, l_value, (Jm_getName_0 ⟨l_shapeType⟩)⟩)
     "jR" ! 0 = jexc
     (=´ ⟨l_shapeType, (Jgetf_LINE ⟨(SVGAsJSONSimpleLoader__uget_shapeTypeFactory ⟨this⟩)⟩)⟩) ◶ ⟨{𝕤
       (=´ ⟨l_shapeType, (Jgetf_CIRCLE ⟨(SVGAsJSONSimpleLoader__uget_shapeTypeFactory ⟨this⟩)⟩)⟩) ◶ ⟨{𝕤
-        (Jm_addRectangle_2__hOO ⟨this, l_pointVector, l_shape⟩)
+        (Jm_addRectangle_2__hOO__xBasicArrayList_JSONObject ⟨this, l_pointVector, l_shape⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        (Jm_addCircle_2__hOO ⟨this, l_pointVector, l_shape⟩)
+        (Jm_addCircle_2__hOO__xBasicArrayList_JSONObject ⟨this, l_pointVector, l_shape⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }, {𝕤
-      (Jm_addLine_2__hOO ⟨this, l_pointVector, l_shape⟩)
+      (Jm_addLine_2__hOO__xBasicArrayList_JSONObject ⟨this, l_pointVector, l_shape⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SVGAsJSONSimpleLoader__m_addLine_2__pOO ← {𝕊 ⟨this, p_pointVector, p_line⟩:
+SVGAsJSONSimpleLoader__m_addLine_2__pOO__xBasicArrayList_JSONObject ← {𝕊 ⟨this, p_pointVector, p_line⟩:
   l_pointVector ← 0
   l_line ← 0
   jrval ← 0
   {𝕤
     l_pointVector ↩ p_pointVector
     l_line ↩ p_line
-    (Jm_addPoint_3__hOII ⟨this, l_pointVector, (Jm_readInt_2__hOS ⟨this, l_line, (SVGAsJSONSimpleLoader__uget_KEY_X1 ⟨this⟩)⟩), (Jm_readInt_2__hOS ⟨this, l_line, (SVGAsJSONSimpleLoader__uget_KEY_Y1 ⟨this⟩)⟩)⟩)
+    (Jm_addPoint_3__hOII__xBasicArrayList_int_int ⟨this, l_pointVector, (Jm_readInt_2__hOS__xJSONObject_String ⟨this, l_line, (SVGAsJSONSimpleLoader__uget_KEY_X1 ⟨this⟩)⟩), (Jm_readInt_2__hOS__xJSONObject_String ⟨this, l_line, (SVGAsJSONSimpleLoader__uget_KEY_Y1 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addPoint_3__hOII ⟨this, l_pointVector, (Jm_readInt_2__hOS ⟨this, l_line, (SVGAsJSONSimpleLoader__uget_KEY_X2 ⟨this⟩)⟩), (Jm_readInt_2__hOS ⟨this, l_line, (SVGAsJSONSimpleLoader__uget_KEY_Y2 ⟨this⟩)⟩)⟩)
+    (Jm_addPoint_3__hOII__xBasicArrayList_int_int ⟨this, l_pointVector, (Jm_readInt_2__hOS__xJSONObject_String ⟨this, l_line, (SVGAsJSONSimpleLoader__uget_KEY_X2 ⟨this⟩)⟩), (Jm_readInt_2__hOS__xJSONObject_String ⟨this, l_line, (SVGAsJSONSimpleLoader__uget_KEY_Y2 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addSeparator_1__hO ⟨this, l_pointVector⟩)
+    (Jm_addSeparator_1__hO__xBasicArrayList ⟨this, l_pointVector⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SVGAsJSONSimpleLoader__m_addCircle_2__pOO ← {𝕊 ⟨this, p_pointVector, p_circle⟩:
+SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject ← {𝕊 ⟨this, p_pointVector, p_circle⟩:
   l_pointVector ← 0
   l_circle ← 0
   l_cx ← 0
   l_cy ← 0
   l_radius ← 0
   l_index ← 0
-  jfirst_N72506 ← 0
+  jfirst_N73127 ← 0
   l_angle ← 0
   l_x ← 0
   l_y ← 0
@@ -315,18 +315,18 @@ SVGAsJSONSimpleLoader__m_addCircle_2__pOO ← {𝕊 ⟨this, p_pointVector, p_ci
   {𝕤
     l_pointVector ↩ p_pointVector
     l_circle ↩ p_circle
-    l_cx ↩ (Jm_readInt_2__hOS ⟨this, l_circle, (SVGAsJSONSimpleLoader__uget_KEY_CX ⟨this⟩)⟩)
+    l_cx ↩ (Jm_readInt_2__hOS__xJSONObject_String ⟨this, l_circle, (SVGAsJSONSimpleLoader__uget_KEY_CX ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    l_cy ↩ (Jm_readInt_2__hOS ⟨this, l_circle, (SVGAsJSONSimpleLoader__uget_KEY_CY ⟨this⟩)⟩)
+    l_cy ↩ (Jm_readInt_2__hOS__xJSONObject_String ⟨this, l_circle, (SVGAsJSONSimpleLoader__uget_KEY_CY ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    l_radius ↩ (Jm_readInt_2__hOS ⟨this, l_circle, (SVGAsJSONSimpleLoader__uget_KEY_R ⟨this⟩)⟩)
+    l_radius ↩ (Jm_readInt_2__hOS__xJSONObject_String ⟨this, l_circle, (SVGAsJSONSimpleLoader__uget_KEY_R ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N72506 ↩ 1
+    jfirst_N73127 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72506)) @
-    jfirst_N72506 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73127)) @
+    jfirst_N73127 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (≤´ ⟨l_index, (SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
@@ -339,25 +339,25 @@ SVGAsJSONSimpleLoader__m_addCircle_2__pOO ← {𝕊 ⟨this, p_pointVector, p_ci
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addPoint_3__hOII ⟨this, l_pointVector, l_x, l_y⟩)
+          (Jm_addPoint_3__hOII__xBasicArrayList_int_int ⟨this, l_pointVector, l_x, l_y⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72506)) @
-            jfirst_N72506 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73127)) @
+            jfirst_N73127 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_addSeparator_1__hO ⟨this, l_pointVector⟩)
+    (Jm_addSeparator_1__hO__xBasicArrayList ⟨this, l_pointVector⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SVGAsJSONSimpleLoader__m_addRectangle_2__pOO ← {𝕊 ⟨this, p_pointVector, p_rectangle⟩:
+SVGAsJSONSimpleLoader__m_addRectangle_2__pOO__xBasicArrayList_JSONObject ← {𝕊 ⟨this, p_pointVector, p_rectangle⟩:
   l_pointVector ← 0
   l_rectangle ← 0
   l_x ← 0
@@ -368,30 +368,30 @@ SVGAsJSONSimpleLoader__m_addRectangle_2__pOO ← {𝕊 ⟨this, p_pointVector, p
   {𝕤
     l_pointVector ↩ p_pointVector
     l_rectangle ↩ p_rectangle
-    l_x ↩ (Jm_readInt_3__hOSI ⟨this, l_rectangle, (SVGAsJSONSimpleLoader__uget_KEY_X ⟨this⟩), 0⟩)
+    l_x ↩ (Jm_readInt_3__hOSI__xJSONObject_String_int ⟨this, l_rectangle, (SVGAsJSONSimpleLoader__uget_KEY_X ⟨this⟩), 0⟩)
     "jR" ! 0 = jexc
-    l_y ↩ (Jm_readInt_3__hOSI ⟨this, l_rectangle, (SVGAsJSONSimpleLoader__uget_KEY_Y ⟨this⟩), 0⟩)
+    l_y ↩ (Jm_readInt_3__hOSI__xJSONObject_String_int ⟨this, l_rectangle, (SVGAsJSONSimpleLoader__uget_KEY_Y ⟨this⟩), 0⟩)
     "jR" ! 0 = jexc
-    l_width ↩ (Jm_readInt_2__hOS ⟨this, l_rectangle, (Jgetf_WIDTH ⟨(SVGAsJSONSimpleLoader__uget_graphicsStrings ⟨this⟩)⟩)⟩)
+    l_width ↩ (Jm_readInt_2__hOS__xJSONObject_String ⟨this, l_rectangle, (Jgetf_WIDTH ⟨(SVGAsJSONSimpleLoader__uget_graphicsStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_height ↩ (Jm_readInt_2__hOS ⟨this, l_rectangle, (Jgetf_HEIGHT ⟨(SVGAsJSONSimpleLoader__uget_graphicsStrings ⟨this⟩)⟩)⟩)
+    l_height ↩ (Jm_readInt_2__hOS__xJSONObject_String ⟨this, l_rectangle, (Jgetf_HEIGHT ⟨(SVGAsJSONSimpleLoader__uget_graphicsStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addPoint_3__hOII ⟨this, l_pointVector, l_x, l_y⟩)
+    (Jm_addPoint_3__hOII__xBasicArrayList_int_int ⟨this, l_pointVector, l_x, l_y⟩)
     "jR" ! 0 = jexc
-    (Jm_addPoint_3__hOII ⟨this, l_pointVector, (Ji ⟨(l_x + l_width)⟩), l_y⟩)
+    (Jm_addPoint_3__hOII__xBasicArrayList_int_int ⟨this, l_pointVector, (Ji ⟨(l_x + l_width)⟩), l_y⟩)
     "jR" ! 0 = jexc
-    (Jm_addPoint_3__hOII ⟨this, l_pointVector, (Ji ⟨(l_x + l_width)⟩), (Ji ⟨(l_y + l_height)⟩)⟩)
+    (Jm_addPoint_3__hOII__xBasicArrayList_int_int ⟨this, l_pointVector, (Ji ⟨(l_x + l_width)⟩), (Ji ⟨(l_y + l_height)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addPoint_3__hOII ⟨this, l_pointVector, l_x, (Ji ⟨(l_y + l_height)⟩)⟩)
+    (Jm_addPoint_3__hOII__xBasicArrayList_int_int ⟨this, l_pointVector, l_x, (Ji ⟨(l_y + l_height)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addPoint_3__hOII ⟨this, l_pointVector, l_x, l_y⟩)
+    (Jm_addPoint_3__hOII__xBasicArrayList_int_int ⟨this, l_pointVector, l_x, l_y⟩)
     "jR" ! 0 = jexc
-    (Jm_addSeparator_1__hO ⟨this, l_pointVector⟩)
+    (Jm_addSeparator_1__hO__xBasicArrayList ⟨this, l_pointVector⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SVGAsJSONSimpleLoader__m_addPoint_3__pOII ← {𝕊 ⟨this, p_pointVector, p_x, p_y⟩:
+SVGAsJSONSimpleLoader__m_addPoint_3__pOII__xBasicArrayList_int_int ← {𝕊 ⟨this, p_pointVector, p_x, p_y⟩:
   l_pointVector ← 0
   l_x ← 0
   l_y ← 0
@@ -400,22 +400,22 @@ SVGAsJSONSimpleLoader__m_addPoint_3__pOII ← {𝕊 ⟨this, p_pointVector, p_x,
     l_pointVector ↩ p_pointVector
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_add_1__hA ⟨l_pointVector, (Jr_arrayOfL ⟨⟨l_x, l_y⟩⟩)⟩)
+    (Jm_add_1__hA__xintA ⟨l_pointVector, (Jr_arrayOfL ⟨⟨l_x, l_y⟩⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SVGAsJSONSimpleLoader__m_addSeparator_1__pO ← {𝕊 ⟨this, p_pointVector⟩:
+SVGAsJSONSimpleLoader__m_addSeparator_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_pointVector⟩:
   l_pointVector ← 0
   jrval ← 0
   {𝕤
     l_pointVector ↩ p_pointVector
-    (Jm_add_1__hA ⟨l_pointVector, (Jr_arrayOfL ⟨⟨(Jr_aget ⟨(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR ⟨this⟩), 0⟩), (Jr_aget ⟨(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR ⟨this⟩), 1⟩)⟩⟩)⟩)
+    (Jm_add_1__hA__xintA ⟨l_pointVector, (Jr_arrayOfL ⟨⟨(Jr_aget ⟨(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR ⟨this⟩), 0⟩), (Jr_aget ⟨(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR ⟨this⟩), 1⟩)⟩⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SVGAsJSONSimpleLoader__m_readInt_2__pOS ← {𝕊 ⟨this, p_anyType, p_key⟩:
+SVGAsJSONSimpleLoader__m_readInt_2__pOS__xJSONObject_String ← {𝕊 ⟨this, p_anyType, p_key⟩:
   l_anyType ← 0
   l_key ← 0
   l_value ← 0
@@ -429,10 +429,10 @@ SVGAsJSONSimpleLoader__m_readInt_2__pOS ← {𝕊 ⟨this, p_anyType, p_key⟩:
       (Jthrow ⟨(IllegalArgumentException__new_1 ⟨(Jr_concat ⟨(SVGAsJSONSimpleLoader__uget_ERROR_MISSING_KEY_PREFIX ⟨this⟩), l_key⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(l_value = 0) @
-    (Jm_toInt_2__hOS ⟨this, l_value, l_key⟩)
+    (Jm_toInt_2__hOS__xAny_String ⟨this, l_value, l_key⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SVGAsJSONSimpleLoader__m_readInt_3__pOSI ← {𝕊 ⟨this, p_anyType, p_key, p_defaultValue⟩:
+SVGAsJSONSimpleLoader__m_readInt_3__pOSI__xJSONObject_String_int ← {𝕊 ⟨this, p_anyType, p_key, p_defaultValue⟩:
   l_anyType ← 0
   l_key ← 0
   l_defaultValue ← 0
@@ -451,7 +451,7 @@ SVGAsJSONSimpleLoader__m_readInt_3__pOSI ← {𝕊 ⟨this, p_anyType, p_key, p_
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            jrval ↩ (Jm_toInt_2__hOS ⟨this, l_value, l_key⟩)
+            jrval ↩ (Jm_toInt_2__hOS__xAny_String ⟨this, l_value, l_key⟩)
             "jR" ! 0
           }⍟(0 ≠ (Jm_has_1__hS ⟨l_anyType, l_key⟩)) @
           "jB" ! 0
@@ -469,7 +469,7 @@ SVGAsJSONSimpleLoader__m_readInt_3__pOSI ← {𝕊 ⟨this, p_anyType, p_key, p_
     l_defaultValue
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SVGAsJSONSimpleLoader__m_toInt_2__pOS ← {𝕊 ⟨this, p_value, p_key⟩:
+SVGAsJSONSimpleLoader__m_toInt_2__pOS__xAny_String ← {𝕊 ⟨this, p_value, p_key⟩:
   l_value ← 0
   l_key ← 0
   jrval ← 0
@@ -482,14 +482,14 @@ SVGAsJSONSimpleLoader__m_toInt_2__pOS ← {𝕊 ⟨this, p_value, p_key⟩:
         "jR" ! 0 = jexc
         0
       }, {𝕤
-        (Ji ⟨(Math__s_round_1 ⟨(Double__s_parseDouble_1__hO ⟨l_value⟩)⟩)⟩)
+        (Ji ⟨(Math__s_round_1 ⟨(Double__s_parseDouble_1__hO__xString ⟨l_value⟩)⟩)⟩)
       }⟩ @
     }, {𝕤
       (Ji ⟨(Math__s_round_1 ⟨(Jm_doubleValue_0 ⟨l_value⟩)⟩)⟩)
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SVGAsJSONSimpleLoader__m_asObject_2__pOS ← {𝕊 ⟨this, p_value, p_name⟩:
+SVGAsJSONSimpleLoader__m_asObject_2__pOS__xAny_String ← {𝕊 ⟨this, p_value, p_name⟩:
   l_value ← 0
   l_name ← 0
   jrval ← 0
@@ -505,11 +505,11 @@ SVGAsJSONSimpleLoader__m_asObject_2__pOS ← {𝕊 ⟨this, p_value, p_name⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SVGAsJSONSimpleLoader__m_toPoints_1__pO ← {𝕊 ⟨this, p_pointVector⟩:
+SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_pointVector⟩:
   l_pointVector ← 0
   l_points ← 0
   l_index ← 0
-  jfirst_N75136 ← 0
+  jfirst_N75757 ← 0
   l_point ← 0
   jrval ← 0
   {𝕤
@@ -518,11 +518,11 @@ SVGAsJSONSimpleLoader__m_toPoints_1__pO ← {𝕊 ⟨this, p_pointVector⟩:
       l_points ↩ (Jr_newArray2 ⟨(Jm_size_0 ⟨l_pointVector⟩), 2⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N75136 ↩ 1
+      jfirst_N75757 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N75136)) @
-      jfirst_N75136 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N75757)) @
+      jfirst_N75757 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (Jm_size_0 ⟨l_pointVector⟩)⟩))) ◶ ⟨0, {𝕤
@@ -536,8 +536,8 @@ SVGAsJSONSimpleLoader__m_toPoints_1__pO ← {𝕊 ⟨this, p_pointVector⟩:
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N75136)) @
-              jfirst_N75136 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N75757)) @
+              jfirst_N75757 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -556,10 +556,10 @@ SVGAsJSONSimpleLoader__s_main_1__pA ← {𝕊 ⟨p_args⟩:
   l_stringBuilder ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N75695 ← 0
+  jfirst_N76316 ← 0
   l_size2 ← 0
   l_index2 ← 0
-  jfirst_N75761 ← 0
+  jfirst_N76382 ← 0
   jrval ← 0
   {𝕤
     (SVGAsJSONSimpleLoader__clinit ⟨⟩)
@@ -571,11 +571,11 @@ SVGAsJSONSimpleLoader__s_main_1__pA ← {𝕊 ⟨p_args⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_points⟩)
     l_index ↩ 0
-    jfirst_N75695 ↩ 1
+    jfirst_N76316 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75695)) @
-    jfirst_N75695 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N76316)) @
+    jfirst_N76316 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -584,11 +584,11 @@ SVGAsJSONSimpleLoader__s_main_1__pA ← {𝕊 ⟨p_args⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index2 ↩ 0
-          jfirst_N75761 ↩ 1
+          jfirst_N76382 ↩ 1
           {𝕤
             l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N75761)) @
-          jfirst_N75761 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N76382)) @
+          jfirst_N76382 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index2 < l_size2))) ◶ ⟨0, {𝕤
@@ -602,8 +602,8 @@ SVGAsJSONSimpleLoader__s_main_1__pA ← {𝕊 ⟨p_args⟩:
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N75761)) @
-                  jfirst_N75761 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N76382)) @
+                  jfirst_N76382 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -613,8 +613,8 @@ SVGAsJSONSimpleLoader__s_main_1__pA ← {𝕊 ⟨p_args⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75695)) @
-            jfirst_N75695 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76316)) @
+            jfirst_N76316 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

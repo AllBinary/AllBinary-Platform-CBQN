@@ -97,9 +97,9 @@ InputAutomationConfiguration__m_save_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_file ↩ (File__new_1 ⟨(InputAutomationConfiguration__uget_FILENAME ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_copy_2__hOO ⟨(FileUtil__s_getInstance_0 ⟨⟩), (AbPath__new_2 ⟨(Jm_getAbsolutePath_0 ⟨l_file⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩), (AbPath__new_2 ⟨(Jr_concat ⟨(Jm_getAbsolutePath_0 ⟨l_file⟩), (Jr_str ⟨(Jr_lit ⟨"jls_8c68e144684df0b3"⟩)⟩)⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+    (Jm_copy_2__hOO__xAbPath_AbPath ⟨(FileUtil__s_getInstance_0 ⟨⟩), (AbPath__new_2 ⟨(Jm_getAbsolutePath_0 ⟨l_file⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩), (AbPath__new_2 ⟨(Jr_concat ⟨(Jm_getAbsolutePath_0 ⟨l_file⟩), (Jr_str ⟨(Jr_lit ⟨"jls_8c68e144684df0b3"⟩)⟩)⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_jaxbContext ↩ (JAXBContext__s_newInstance_1__hU ⟨(Jr_str ⟨(Jr_lit ⟨"jls_3974a5d0c2d02b73"⟩)⟩)⟩)
+    l_jaxbContext ↩ (JAXBContext__s_newInstance_1__hU__xClass ⟨(Jr_str ⟨(Jr_lit ⟨"jls_3974a5d0c2d02b73"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_marshaller ↩ (Jm_createMarshaller_0 ⟨l_jaxbContext⟩)
     "jR" ! 0 = jexc
@@ -107,7 +107,7 @@ InputAutomationConfiguration__m_save_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_marshal_2__hOO ⟨l_marshaller, this, l_document⟩)
     "jR" ! 0 = jexc
-    (DomDocumentFileHelper__s_save_2__hUO ⟨(FileWrapperUtil__s_wrapFile_1__hO ⟨l_file⟩), l_document⟩)
+    (DomDocumentFileHelper__s_save_2__hUO ⟨(FileWrapperUtil__s_wrapFile_1__hO__xFile ⟨l_file⟩), l_document⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

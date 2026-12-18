@@ -47,7 +47,7 @@ DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_diveBombAI⟩:
+DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI ← {𝕊 ⟨this, p_diveBombAI⟩:
   l_diveBombAI ← 0
   l_diveBombAI ↩ p_diveBombAI
   (Visitor__s_getInstance_0 ⟨⟩)

@@ -53,12 +53,12 @@ RequestHandler__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RequestHandler__m_init_1__pO ← {𝕊 ⟨this, p_config⟩:
+RequestHandler__m_init_1__pO__xServletConfig ← {𝕊 ⟨this, p_config⟩:
   l_config ← 0
   jrval ← 0
   {𝕤
     l_config ↩ p_config
-    (HttpServlet__m_init_1__hO ⟨this, l_config⟩)
+    (HttpServlet__m_init_1__hO__xServletConfig ⟨this, l_config⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -66,7 +66,7 @@ RequestHandler__m_init_1__pO ← {𝕊 ⟨this, p_config⟩:
 RequestHandler__m_destroy_0 ← {𝕊 ⟨this⟩:
   0
 }
-RequestHandler__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_response⟩:
+RequestHandler__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse ← {𝕊 ⟨this, p_request, p_response⟩:
   l_request ← 0
   l_response ← 0
   l_out ← 0
@@ -133,26 +133,26 @@ RequestHandler__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_response
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RequestHandler__m_doGet_2__pOO ← {𝕊 ⟨this, p_request, p_response⟩:
+RequestHandler__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse ← {𝕊 ⟨this, p_request, p_response⟩:
   l_request ← 0
   l_response ← 0
   jrval ← 0
   {𝕤
     l_request ↩ p_request
     l_response ↩ p_response
-    (Jm_processRequest_2__hOO ⟨this, l_request, l_response⟩)
+    (Jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ⟨this, l_request, l_response⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RequestHandler__m_doPost_2__pOO ← {𝕊 ⟨this, p_request, p_response⟩:
+RequestHandler__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse ← {𝕊 ⟨this, p_request, p_response⟩:
   l_request ← 0
   l_response ← 0
   jrval ← 0
   {𝕤
     l_request ↩ p_request
     l_response ↩ p_response
-    (Jm_processRequest_2__hOO ⟨this, l_request, l_response⟩)
+    (Jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ⟨this, l_request, l_response⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

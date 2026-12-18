@@ -95,7 +95,7 @@ PreLogUtil__s_putOE_4__pSOSO ← {𝕊 ⟨p_specialMessage, p_anyType, p_functio
     {𝕤
       l_className ↩ l_actualClassName
     }⍟(l_actualClassName ≠ 0) @
-    l_message ↩ (Jm_get_4__hSSSO ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
+    l_message ↩ (Jm_get_4__hSSSO__xString_String_String_Any ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
     "jR" ! 0 = jexc
     (Jm_i_2__hSS ⟨(Jgetf_Log ⟨(Android__sget_util ⟨⟩)⟩), (PreLogUtil__sget_LABEL ⟨⟩), l_message⟩)
     "jR" ! 0 = jexc
@@ -130,7 +130,7 @@ PreLogUtil__s_putSE_4__pSSSO ← {𝕊 ⟨p_specialMessage, p_className, p_funct
     l_className ↩ p_className
     l_functionName ↩ p_functionName
     l_exception ↩ p_exception
-    l_message ↩ (Jm_get_4__hSSSO ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
+    l_message ↩ (Jm_get_4__hSSSO__xString_String_String_Any ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
     "jR" ! 0 = jexc
     (Jm_i_2__hSS ⟨(Jgetf_Log ⟨(Android__sget_util ⟨⟩)⟩), l_className, l_message⟩)
     "jR" ! 0 = jexc

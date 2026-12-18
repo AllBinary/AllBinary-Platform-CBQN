@@ -126,7 +126,7 @@ DomDocumentHelper__s_create_1__pO ← {𝕊 ⟨p_inputStream⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_document ↩ (Jm_parse_1__hO ⟨l_builder, l_inputStream⟩)
+          l_document ↩ (Jm_parse_1__hO__xInputStream ⟨l_builder, l_inputStream⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -166,7 +166,7 @@ DomDocumentHelper__s_create_1__pS ← {𝕊 ⟨p_xmlString⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_document ↩ (Jm_parse_1__hO ⟨l_builder, (StringBufferInputStream__new_1 ⟨l_xmlString⟩)⟩)
+          l_document ↩ (Jm_parse_1__hO__xStringBufferInputStream ⟨l_builder, (StringBufferInputStream__new_1 ⟨l_xmlString⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

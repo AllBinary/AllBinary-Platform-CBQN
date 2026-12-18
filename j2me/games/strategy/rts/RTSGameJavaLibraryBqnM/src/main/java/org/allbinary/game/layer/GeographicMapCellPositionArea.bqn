@@ -71,7 +71,7 @@ GeographicMapCellPositionArea__new_1 ← {𝕊 ⟨p_layerInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellPositionArea__m_update_1__pO ← {𝕊 ⟨this, p_geographicMapInterface⟩:
+GeographicMapCellPositionArea__m_update_1__pO__xBasicGeographicMap ← {𝕊 ⟨this, p_geographicMapInterface⟩:
   l_geographicMapInterface ← 0
   jrval ← 0
   {𝕤

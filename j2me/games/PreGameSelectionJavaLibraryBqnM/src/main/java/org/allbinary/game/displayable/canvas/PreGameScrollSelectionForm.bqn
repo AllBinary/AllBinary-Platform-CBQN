@@ -58,7 +58,7 @@ PreGameScrollSelectionForm__new_5 ← {𝕊 ⟨p_title, p_items, p_formPaintable
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PreGameScrollSelectionForm__m_init_1__pO ← {𝕊 ⟨this, p_rectangle⟩:
+PreGameScrollSelectionForm__m_init_1__pO__xRectangle ← {𝕊 ⟨this, p_rectangle⟩:
   l_rectangle ← 0
   jrval ← 0
   {𝕤

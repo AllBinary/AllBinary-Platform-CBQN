@@ -94,13 +94,13 @@ GameFeatureItemStateListener__s_add_1__pO ← {𝕊 ⟨p_gameFeature⟩:
     (GameFeatureItemStateListener__clinit ⟨⟩)
     l_gameFeature ↩ p_gameFeature
     {𝕤
-      (Jm_add_1__hO ⟨(GameFeatureItemStateListener__sget_toggleList ⟨⟩), l_gameFeature⟩)
+      (Jm_add_1__hO__xGameFeature ⟨(GameFeatureItemStateListener__sget_toggleList ⟨⟩), l_gameFeature⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(GameFeatureItemStateListener__sget_toggleList ⟨⟩), l_gameFeature⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xGameFeature ⟨(GameFeatureItemStateListener__sget_toggleList ⟨⟩), l_gameFeature⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameFeatureItemStateListener__m_itemStateChanged_1__pO ← {𝕊 ⟨this, p_item⟩:
+GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem ← {𝕊 ⟨this, p_item⟩:
   l_item ← 0
   l_itemLabel ← 0
   l_gameFeatureUtil ← 0
@@ -124,12 +124,12 @@ GameFeatureItemStateListener__m_itemStateChanged_1__pO ← {𝕊 ⟨this, p_item
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
               (0 ≠ (Jm_isExclusive_1__hS ⟨l_gameFeatureUtil, l_itemLabel⟩)) ◶ ⟨{𝕤
-                (Jm_updateMultiple_1__hO ⟨l_gameFeatureUtil, l_item⟩)
+                (Jm_updateMultiple_1__hO__xChoiceGroup ⟨l_gameFeatureUtil, l_item⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
               }, {𝕤
-                (Jm_updateExclusiveForChoiceGroup_1__hO ⟨l_gameFeatureUtil, l_item⟩)
+                (Jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup ⟨l_gameFeatureUtil, l_item⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @

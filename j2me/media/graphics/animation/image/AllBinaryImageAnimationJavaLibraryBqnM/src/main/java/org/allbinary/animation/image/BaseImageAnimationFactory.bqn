@@ -104,7 +104,7 @@ BaseImageAnimationFactory__m_getImage_0 ← {𝕊 ⟨this⟩:
 BaseImageAnimationFactory__m_getSequenceArray_0 ← {𝕊 ⟨this⟩:
   (BaseImageAnimationFactory__uget_sequenceArray ⟨this⟩)
 }
-BaseImageAnimationFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   (BaseImageAnimationFactory__uset_scaleProperties ⟨this, l_scaleProperties⟩)

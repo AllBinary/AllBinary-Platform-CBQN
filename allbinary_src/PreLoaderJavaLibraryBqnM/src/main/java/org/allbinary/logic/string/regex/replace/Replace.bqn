@@ -54,7 +54,7 @@ Replace__init_2 ← {𝕊 ⟨this, p_key, p_value⟩:
     (Replace__initFields ⟨this⟩)
     (Replace__uset_hashMap ⟨this, (Jm_createHashMap_0 ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_put_2__hAA ⟨(Replace__uget_hashMap ⟨this⟩), (Jr_arrayOfL ⟨⟨l_key⟩⟩), (Jr_arrayOfL ⟨⟨l_value⟩⟩)⟩)
+    (Jm_put_2__hAA__xStringA_StringA ⟨(Replace__uget_hashMap ⟨this⟩), (Jr_arrayOfL ⟨⟨l_key⟩⟩), (Jr_arrayOfL ⟨⟨l_value⟩⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -82,7 +82,7 @@ Replace__init_b_2 ← {𝕊 ⟨this, p_keys, p_values⟩:
     (Replace__initFields ⟨this⟩)
     (Replace__uset_hashMap ⟨this, (Jm_createHashMap_0 ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_put_2__hAA ⟨(Replace__uget_hashMap ⟨this⟩), l_keys, l_values⟩)
+    (Jm_put_2__hAA__xStringA_StringA ⟨(Replace__uget_hashMap ⟨this⟩), l_keys, l_values⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -170,7 +170,7 @@ Replace__m_upTo_2__pSI ← {𝕊 ⟨this, p_replace, p_total⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_values ↩ (Jm_get_1__hA ⟨(Replace__uget_hashMap ⟨this⟩), l_keys⟩)
+          l_values ↩ (Jm_get_1__hA__xStringA ⟨(Replace__uget_hashMap ⟨this⟩), l_keys⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -430,7 +430,7 @@ Replace__s_main_1__pA ← {𝕊 ⟨p_args⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (URLGLOBALS__s_init_1__hO ⟨l_appUrlGlobals⟩)
+          (URLGLOBALS__s_init_1__hO__xAppUrlGlobals ⟨l_appUrlGlobals⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

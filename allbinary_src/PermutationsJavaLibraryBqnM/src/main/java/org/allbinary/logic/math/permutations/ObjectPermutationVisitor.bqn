@@ -43,7 +43,7 @@ ObjectPermutationVisitor__new_1 ← {𝕊 ⟨p_data⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ObjectPermutationVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+ObjectPermutationVisitor__m_visit_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   jrval ← 0
   {𝕤
@@ -55,7 +55,7 @@ ObjectPermutationVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
     (Jgetf_NULL_OBJECT ⟨(NullUtil__s_getInstance_0 ⟨⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ObjectPermutationVisitor__m_print_1__pA ← {𝕊 ⟨this, p_data⟩:
+ObjectPermutationVisitor__m_print_1__pA__xAnyA ← {𝕊 ⟨this, p_data⟩:
   l_data ← 0
   l_stringBuilder ← 0
   jrval ← 0
@@ -63,12 +63,12 @@ ObjectPermutationVisitor__m_print_1__pA ← {𝕊 ⟨this, p_data⟩:
     l_data ↩ p_data
     l_stringBuilder ↩ (StringMaker__new_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_print_2__hAO ⟨this, l_data, l_stringBuilder⟩)
+    (Jm_print_2__hAO__xAnyA_StringMaker ⟨this, l_data, l_stringBuilder⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ObjectPermutationVisitor__m_print_2__pAO ← {𝕊 ⟨this, p_data, p_stringBuilder⟩:
+ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker ← {𝕊 ⟨this, p_data, p_stringBuilder⟩:
   l_data ← 0
   l_stringBuilder ← 0
   l_tsUtil ← 0

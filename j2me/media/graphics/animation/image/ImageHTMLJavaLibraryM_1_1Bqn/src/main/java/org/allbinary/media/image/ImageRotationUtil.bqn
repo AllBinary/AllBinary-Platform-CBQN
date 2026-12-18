@@ -63,7 +63,7 @@ ImageRotationUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageRotationUtil__m_rotateImage_3__pOOI ← {𝕊 ⟨this, p_originalImage, p_image, p_totalAngle⟩:
+ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int ← {𝕊 ⟨this, p_originalImage, p_image, p_totalAngle⟩:
   l_originalImage ← 0
   l_image ← 0
   l_totalAngle ← 0
@@ -82,19 +82,19 @@ ImageRotationUtil__m_rotateImage_3__pOOI ← {𝕊 ⟨this, p_originalImage, p_i
       l_htmlImage ↩ l_image
       l_canvasImage ↩ (Jm_getImage_0 ⟨l_htmlImage⟩)
       "jR" ! 0 = jexc
-      l_canvasSurface ↩ (Jm_getCanvasSurface_1__hO ⟨l_htmlImage, l_canvasImage⟩)
+      l_canvasSurface ↩ (Jm_getCanvasSurface_1__hO__xCanvasImage ⟨l_htmlImage, l_canvasImage⟩)
       "jR" ! 0 = jexc
       (Jm_translate_2__hII ⟨l_canvasSurface, (Jidiv ⟨(Jm_getWidth_0 ⟨l_originalImage⟩), 2⟩), (Jidiv ⟨(Jm_getHeight_0 ⟨l_originalImage⟩), 2⟩)⟩)
       "jR" ! 0 = jexc
-      l_image2 ↩ (Jm_rotateImageCanvasSurface_4__hOOOI ⟨this, l_originalImage, l_image, l_canvasSurface, l_totalAngle⟩)
+      l_image2 ↩ (Jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CanvasSurface_int ⟨this, l_originalImage, l_image, l_canvasSurface, l_totalAngle⟩)
       "jR" ! 0 = jexc
-      (Jm_drawImage_3__hOOO ⟨this, l_originalImage, l_image, l_canvasSurface⟩)
+      (Jm_drawImage_3__hOOO__xImage_Image_CanvasSurface ⟨this, l_originalImage, l_image, l_canvasSurface⟩)
       "jR" ! 0 = jexc
       l_image2
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI ← {𝕊 ⟨this, p_originalImage, p_image, p_canvasSurface, p_totalAngle⟩:
+ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_CanvasSurface_int ← {𝕊 ⟨this, p_originalImage, p_image, p_canvasSurface, p_totalAngle⟩:
   l_originalImage ← 0
   l_image ← 0
   l_canvasSurface ← 0
@@ -114,11 +114,11 @@ ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI ← {𝕊 ⟨this, p
       "jR" ! 0 = jexc
       (Jm_translate_2__hII ⟨l_canvasSurface, (Jidiv ⟨(Jm_getWidth_0 ⟨l_originalImage⟩), 2⟩), (Jidiv ⟨(Jm_getHeight_0 ⟨l_originalImage⟩), 2⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_rotateImageCanvasSurface_4__hOOOI ⟨this, l_originalImage, l_image, l_canvasSurface, l_totalAngle⟩)
+      (Jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CanvasSurface_int ⟨this, l_originalImage, l_image, l_canvasSurface, l_totalAngle⟩)
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI ← {𝕊 ⟨this, p_originalImage, p_image, p_canvasSurface, p_totalAngle⟩:
+ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_CanvasSurface_int ← {𝕊 ⟨this, p_originalImage, p_image, p_canvasSurface, p_totalAngle⟩:
   l_originalImage ← 0
   l_image ← 0
   l_canvasSurface ← 0
@@ -138,7 +138,7 @@ ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI ← {𝕊 ⟨this, p_orig
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageRotationUtil__m_drawImage_3__pOOO ← {𝕊 ⟨this, p_originalImage, p_image, p_canvasSurface⟩:
+ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_CanvasSurface ← {𝕊 ⟨this, p_originalImage, p_image, p_canvasSurface⟩:
   l_originalImage ← 0
   l_image ← 0
   l_canvasSurface ← 0
@@ -159,12 +159,12 @@ ImageRotationUtil__m_drawImage_3__pOOO ← {𝕊 ⟨this, p_originalImage, p_ima
       l_originalPlayNImage ↩ (Jm_getImage_0 ⟨l_originalHTMLImage⟩)
       "jR" ! 0 = jexc
     }⟩ @
-    (Jm_drawImage_3__hOII ⟨l_canvasSurface, l_originalPlayNImage, (Jidiv ⟨(Ji ⟨(0 - (Jm_getWidth_0 ⟨l_originalImage⟩))⟩), 2⟩), (Jidiv ⟨(Ji ⟨(0 - (Jm_getHeight_0 ⟨l_originalImage⟩))⟩), 2⟩)⟩)
+    (Jm_drawImage_3__hOII__xImage_int_int ⟨l_canvasSurface, l_originalPlayNImage, (Jidiv ⟨(Ji ⟨(0 - (Jm_getWidth_0 ⟨l_originalImage⟩))⟩), 2⟩), (Jidiv ⟨(Ji ⟨(0 - (Jm_getHeight_0 ⟨l_originalImage⟩))⟩), 2⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageRotationUtil__m_createRotatedImage_2__pOI ← {𝕊 ⟨this, p_originalImage, p_rotationInDegrees⟩:
+ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int ← {𝕊 ⟨this, p_originalImage, p_rotationInDegrees⟩:
   l_originalImage ← 0
   l_rotationInDegrees ← 0
   l_image ← 0
@@ -175,7 +175,7 @@ ImageRotationUtil__m_createRotatedImage_2__pOI ← {𝕊 ⟨this, p_originalImag
     l_rotationInDegrees ↩ p_rotationInDegrees
     l_image ↩ (Jm_createImageWH_2__hII ⟨(ImageCreationUtil__s_getInstance_0 ⟨⟩), (Jm_getWidth_0 ⟨l_originalImage⟩), (Jm_getHeight_0 ⟨l_originalImage⟩)⟩)
     "jR" ! 0 = jexc
-    l_rotatedImage ↩ (Jm_rotateImage_3__hOOI ⟨this, l_originalImage, l_image, l_rotationInDegrees⟩)
+    l_rotatedImage ↩ (Jm_rotateImage_3__hOOI__xImage_Image_int ⟨this, l_originalImage, l_image, l_rotationInDegrees⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_dea9fd9f3fc99b3a"⟩)⟩)⟩)⟩)

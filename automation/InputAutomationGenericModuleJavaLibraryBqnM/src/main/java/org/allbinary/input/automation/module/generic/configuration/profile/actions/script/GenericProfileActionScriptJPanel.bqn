@@ -68,7 +68,7 @@ GenericProfileActionScriptJPanel__m_updateJTree_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_defaultTreeModel ↩ (DefaultTreeModel__new_1 ⟨(Jm_getGenericProfileActionScript_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setModel_1__hO ⟨(Jm_getActionScriptJTree_0 ⟨this⟩), l_defaultTreeModel⟩)
+    (Jm_setModel_1__hO__xDefaultTreeModel ⟨(Jm_getActionScriptJTree_0 ⟨this⟩), l_defaultTreeModel⟩)
     "jR" ! 0 = jexc
     (Jm_repaint_0 ⟨this⟩)
     "jR" ! 0 = jexc
@@ -80,7 +80,7 @@ GenericProfileActionScriptJPanel__m_updateJTree_0 ← {𝕊 ⟨this⟩:
 GenericProfileActionScriptJPanel__m_getGenericProfileActionScript_0 ← {𝕊 ⟨this⟩:
   (GenericProfileActionScriptJPanel__uget_genericProfileActionScript ⟨this⟩)
 }
-GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO ← {𝕊 ⟨this, p_genericProfileActionScript⟩:
+GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript ← {𝕊 ⟨this, p_genericProfileActionScript⟩:
   l_genericProfileActionScript ← 0
   l_genericProfileActionScript ↩ p_genericProfileActionScript
   (GenericProfileActionScriptJPanel__uset_genericProfileActionScript ⟨this, l_genericProfileActionScript⟩)
@@ -89,7 +89,7 @@ GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO ← {�
 GenericProfileActionScriptJPanel__m_getActionScriptJTree_0 ← {𝕊 ⟨this⟩:
   (GenericProfileActionScriptJPanel__uget_actionScriptJTree ⟨this⟩)
 }
-GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO ← {𝕊 ⟨this, p_actionScriptJTree⟩:
+GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO__xJTree ← {𝕊 ⟨this, p_actionScriptJTree⟩:
   l_actionScriptJTree ← 0
   l_actionScriptJTree ↩ p_actionScriptJTree
   (GenericProfileActionScriptJPanel__uset_actionScriptJTree ⟨this, l_actionScriptJTree⟩)
@@ -102,11 +102,11 @@ GenericProfileActionScriptJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (GenericProfileActionScriptJPanel__uset_actionScriptJTree ⟨this, (JTree__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (GenericProfileActionScriptJPanel__u_setLayout_1__hO ⟨this, (GridLayout__new_2 ⟨1, 0⟩)⟩)
+    (GenericProfileActionScriptJPanel__u_setLayout_1__hO__xGridLayout ⟨this, (GridLayout__new_2 ⟨1, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setPreferredSize_1__hO ⟨(GenericProfileActionScriptJPanel__uget_actionScriptJTree ⟨this⟩), (Dimension__new_2 ⟨500, 500⟩)⟩)
+    (Jm_setPreferredSize_1__hO__xDimension ⟨(GenericProfileActionScriptJPanel__uget_actionScriptJTree ⟨this⟩), (Dimension__new_2 ⟨500, 500⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addMouseListener_1__hO ⟨(GenericProfileActionScriptJPanel__uget_actionScriptJTree ⟨this⟩), (GenericProfileActionScriptJPanel_1__new_1 ⟨this⟩)⟩)
+    (Jm_addMouseListener_1__hO__xMouseAdapter ⟨(GenericProfileActionScriptJPanel__uget_actionScriptJTree ⟨this⟩), (GenericProfileActionScriptJPanel_1__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setViewportView_1__hO ⟨(GenericProfileActionScriptJPanel__uget_jScrollPane1 ⟨this⟩), (GenericProfileActionScriptJPanel__uget_actionScriptJTree ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -115,7 +115,7 @@ GenericProfileActionScriptJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO ← {𝕊 ⟨this, p_evt⟩:
+GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_button ← 0
   l_treePath ← 0
@@ -145,7 +145,7 @@ GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO ← {�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO ← {𝕊 ⟨this, p_evt⟩:
+GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
@@ -172,22 +172,22 @@ GenericProfileActionScriptJPanel_1__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO ← {𝕊 ⟨this, p_evt⟩:
+GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU ⟨this, l_evt⟩)
+    (GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU__xMouseEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO ← {𝕊 ⟨this, p_evt⟩:
+GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU ⟨this, l_evt⟩)
+    (GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU__xMouseEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

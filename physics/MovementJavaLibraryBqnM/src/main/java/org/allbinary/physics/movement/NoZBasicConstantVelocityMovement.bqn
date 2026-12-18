@@ -46,7 +46,7 @@ NoZBasicConstantVelocityMovement__init_2 ← {𝕊 ⟨this, p_basicDecimal, p_ve
     (Movement__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (NoZBasicConstantVelocityMovement__initFields ⟨this⟩)
-    (Jm_setSpeedBasicDecimal_1__hO ⟨this, l_basicDecimal⟩)
+    (Jm_setSpeedBasicDecimal_1__hO__xBasicDecimal ⟨this, l_basicDecimal⟩)
     "jR" ! 0 = jexc
     (NoZBasicConstantVelocityMovement__uset_velocityProperties ⟨this, l_velocityProperties⟩)
     0
@@ -63,7 +63,7 @@ NoZBasicConstantVelocityMovement__new_2 ← {𝕊 ⟨p_basicDecimal, p_velocityP
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoZBasicConstantVelocityMovement__m_init_3__pOII ← {𝕊 ⟨this, p_speedBasicDecimal, p_angle, p_otherAngle⟩:
+NoZBasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int ← {𝕊 ⟨this, p_speedBasicDecimal, p_angle, p_otherAngle⟩:
   l_speedBasicDecimal ← 0
   l_angle ← 0
   l_otherAngle ← 0
@@ -81,7 +81,7 @@ NoZBasicConstantVelocityMovement__m_init_3__pOII ← {𝕊 ⟨this, p_speedBasic
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII ← {𝕊 ⟨this, p_layer, p_radius, p_angle, p_otherAngle⟩:
+NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int ← {𝕊 ⟨this, p_layer, p_radius, p_angle, p_otherAngle⟩:
   l_layer ← 0
   l_radius ← 0
   l_angle ← 0
@@ -106,7 +106,7 @@ NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII ← {𝕊 ⟨this
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoZBasicConstantVelocityMovement__m_process_1__pO ← {𝕊 ⟨this, p_layer⟩:
+NoZBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer ← {𝕊 ⟨this, p_layer⟩:
   l_layer ← 0
   jrval ← 0
   {𝕤
@@ -130,13 +130,13 @@ NoZBasicConstantVelocityMovement__m_stop_0 ← {𝕊 ⟨this⟩:
 NoZBasicConstantVelocityMovement__m_getVelocityProperties_0 ← {𝕊 ⟨this⟩:
   (NoZBasicConstantVelocityMovement__uget_velocityProperties ⟨this⟩)
 }
-NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO ← {𝕊 ⟨this, p_velocityProperties⟩:
+NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties ← {𝕊 ⟨this, p_velocityProperties⟩:
   l_velocityProperties ← 0
   l_velocityProperties ↩ p_velocityProperties
   (NoZBasicConstantVelocityMovement__uset_velocityProperties ⟨this, l_velocityProperties⟩)
   0
 }
-NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO ← {𝕊 ⟨this, p_speedBasicDecimal⟩:
+NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal ← {𝕊 ⟨this, p_speedBasicDecimal⟩:
   l_speedBasicDecimal ← 0
   l_speedBasicDecimal ↩ p_speedBasicDecimal
   (NoZBasicConstantVelocityMovement__uset_speedBasicDecimal ⟨this, l_speedBasicDecimal⟩)

@@ -60,7 +60,7 @@ CategoryLoader__new_1 ← {𝕊 ⟨p_categoryFactoryInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryLoader__m_getDoc_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
+CategoryLoader__m_getDoc_1__pO__xCategoryInterface ← {𝕊 ⟨this, p_categoryInterface⟩:
   l_categoryInterface ← 0
   l_rootAbFile ← 0
   l_fileAbPath ← 0
@@ -96,7 +96,7 @@ CategoryLoader__m_getDoc_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⍟(0 ≠ (Jnot ⟨(Jm_isDirectory_0 ⟨l_rootAbFile⟩)⟩)) @
-                (Jm_save_1__hO ⟨this, l_categoryInterface⟩)
+                (Jm_save_1__hO__xCategoryInterface ⟨this, l_categoryInterface⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -110,7 +110,7 @@ CategoryLoader__m_getDoc_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            l_document ↩ (DomDocumentHelper__s_create_1__hU ⟨(Jm_get_1__hO ⟨l_cryptFileReader, l_fileAbPath⟩)⟩)
+            l_document ↩ (DomDocumentHelper__s_create_1__hU ⟨(Jm_get_1__hO__xAbPath ⟨l_cryptFileReader, l_fileAbPath⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -153,7 +153,7 @@ CategoryLoader__m_getDoc_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryLoader__m_get_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
+CategoryLoader__m_get_1__pO__xCategoryInterface ← {𝕊 ⟨this, p_categoryInterface⟩:
   l_categoryInterface ← 0
   l_document ← 0
   l_categoryNode ← 0
@@ -161,7 +161,7 @@ CategoryLoader__m_get_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
   jrval ← 0
   {𝕤
     l_categoryInterface ↩ p_categoryInterface
-    l_document ↩ (Jm_getDoc_1__hO ⟨this, l_categoryInterface⟩)
+    l_document ↩ (Jm_getDoc_1__hO__xCategoryInterface ⟨this, l_categoryInterface⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -172,7 +172,7 @@ CategoryLoader__m_get_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
           jrval ↩ (Jm_addProperties_2__hOU ⟨this, l_categoryInterface, (Jm_getChildNodes_0 ⟨l_categoryNode⟩)⟩)
           "jR" ! 0
           "jB" ! 0
-            l_document ↩ (Jm_getDoc_1__hO ⟨this, l_categoryInterface⟩)
+            l_document ↩ (Jm_getDoc_1__hO__xCategoryInterface ⟨this, l_categoryInterface⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -191,7 +191,7 @@ CategoryLoader__m_get_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryLoader__m_get_1__pO ← {𝕊 ⟨this, p_document⟩:
+CategoryLoader__m_get_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_categoryNode ← 0
   l_loadedCategoryInterface ← 0
@@ -203,7 +203,7 @@ CategoryLoader__m_get_1__pO ← {𝕊 ⟨this, p_document⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_loadedCategoryInterface ↩ (Jm_getRootInstanceFromNode_1__hO ⟨(CategoryLoader__uget_categoryFactoryInterface ⟨this⟩), l_categoryNode⟩)
+          l_loadedCategoryInterface ↩ (Jm_getRootInstanceFromNode_1__hO__xNode ⟨(CategoryLoader__uget_categoryFactoryInterface ⟨this⟩), l_categoryNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -229,21 +229,21 @@ CategoryLoader__m_get_1__pO ← {𝕊 ⟨this, p_document⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryLoader__m_getAll_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
+CategoryLoader__m_getAll_1__pO__xCategoryInterface ← {𝕊 ⟨this, p_categoryInterface⟩:
   l_categoryInterface ← 0
   l_document ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_categoryInterface ↩ p_categoryInterface
-    l_document ↩ (Jm_getDoc_1__hO ⟨this, l_categoryInterface⟩)
+    l_document ↩ (Jm_getDoc_1__hO__xCategoryInterface ⟨this, l_categoryInterface⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          jrval ↩ (Jm_getAll_1__hO ⟨this, l_document⟩)
+          jrval ↩ (Jm_getAll_1__hO__xDocument ⟨this, l_document⟩)
           "jR" ! 0
           "jB" ! 0
-            l_document ↩ (Jm_getDoc_1__hO ⟨this, l_categoryInterface⟩)
+            l_document ↩ (Jm_getDoc_1__hO__xCategoryInterface ⟨this, l_categoryInterface⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -262,7 +262,7 @@ CategoryLoader__m_getAll_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryLoader__m_getAll_1__pO ← {𝕊 ⟨this, p_document⟩:
+CategoryLoader__m_getAll_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_categoryNode ← 0
   l_loadedCategoryInterface ← 0
@@ -274,7 +274,7 @@ CategoryLoader__m_getAll_1__pO ← {𝕊 ⟨this, p_document⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_loadedCategoryInterface ↩ (Jm_getRootInstanceFromNode_1__hO ⟨(CategoryLoader__uget_categoryFactoryInterface ⟨this⟩), l_categoryNode⟩)
+          l_loadedCategoryInterface ↩ (Jm_getRootInstanceFromNode_1__hO__xNode ⟨(CategoryLoader__uget_categoryFactoryInterface ⟨this⟩), l_categoryNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -300,11 +300,11 @@ CategoryLoader__m_getAll_1__pO ← {𝕊 ⟨this, p_document⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryLoader__m_getAll_2__pOO ← {𝕊 ⟨this, p_parentCategoryInterface, p_categoryNodeList⟩:
+CategoryLoader__m_getAll_2__pOO__xCategoryInterface_NodeList ← {𝕊 ⟨this, p_parentCategoryInterface, p_categoryNodeList⟩:
   l_parentCategoryInterface ← 0
   l_categoryNodeList ← 0
   l_index ← 0
-  jfirst_N74337 ← 0
+  jfirst_N75635 ← 0
   l_categoryNode ← 0
   l_categoryInterface ← 0
   l_e ← 0
@@ -317,11 +317,11 @@ CategoryLoader__m_getAll_2__pOO ← {𝕊 ⟨this, p_parentCategoryInterface, p_
         1 ◶ ⟨0, {𝕤
           {𝕤
             l_index ↩ 0
-            jfirst_N74337 ↩ 1
+            jfirst_N75635 ↩ 1
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74337)) @
-            jfirst_N74337 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75635)) @
+            jfirst_N75635 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_categoryNodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -334,15 +334,15 @@ CategoryLoader__m_getAll_2__pOO ← {𝕊 ⟨this, p_parentCategoryInterface, p_
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
-                    (Jm_addChild_1__hO ⟨l_parentCategoryInterface, l_categoryInterface⟩)
+                    (Jm_addChild_1__hO__xCategoryInterface ⟨l_parentCategoryInterface, l_categoryInterface⟩)
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
                   }⍟((l_categoryNode ≠ 0) ◶ ⟨0, {𝕤 ⋄ ((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_categoryNode⟩), (Jgetf_NAME ⟨(CategoryData__s_getInstance_0 ⟨⟩)⟩)⟩) = 0)}⟩ @) @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N74337)) @
-                    jfirst_N74337 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N75635)) @
+                    jfirst_N75635 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -372,11 +372,11 @@ CategoryLoader__m_getAll_2__pOO ← {𝕊 ⟨this, p_parentCategoryInterface, p_
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryLoader__m_addProperties_2__pOO ← {𝕊 ⟨this, p_loadedCategoryInterface, p_categoryNodeList⟩:
+CategoryLoader__m_addProperties_2__pOO__xCategoryInterface_NodeList ← {𝕊 ⟨this, p_loadedCategoryInterface, p_categoryNodeList⟩:
   l_loadedCategoryInterface ← 0
   l_categoryNodeList ← 0
   l_index ← 0
-  jfirst_N74993 ← 0
+  jfirst_N76291 ← 0
   l_categoryNode ← 0
   l_categoryPropertiesInterface ← 0
   l_e ← 0
@@ -389,11 +389,11 @@ CategoryLoader__m_addProperties_2__pOO ← {𝕊 ⟨this, p_loadedCategoryInterf
         1 ◶ ⟨0, {𝕤
           {𝕤
             l_index ↩ 0
-            jfirst_N74993 ↩ 1
+            jfirst_N76291 ↩ 1
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74993)) @
-            jfirst_N74993 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76291)) @
+            jfirst_N76291 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_categoryNodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -406,15 +406,15 @@ CategoryLoader__m_addProperties_2__pOO ← {𝕊 ⟨this, p_loadedCategoryInterf
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
-                    (Jm_addChildProperty_1__hO ⟨l_loadedCategoryInterface, l_categoryPropertiesInterface⟩)
+                    (Jm_addChildProperty_1__hO__xCategoryPropertiesInterface ⟨l_loadedCategoryInterface, l_categoryPropertiesInterface⟩)
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
                   }⍟((l_categoryNode ≠ 0) ◶ ⟨0, {𝕤 ⋄ ((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_categoryNode⟩), (Jgetf_NAME ⟨(CategoryData__s_getInstance_0 ⟨⟩)⟩)⟩) = 0)}⟩ @) @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N74993)) @
-                    jfirst_N74993 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N76291)) @
+                    jfirst_N76291 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1

@@ -52,7 +52,7 @@ OpenGLBitmap__m_getDepth_0 ← {𝕊 ⟨this⟩:
     (Jm_getDepth_0 ⟨l_mutableImage⟩)
   }⟩ @
 }
-OpenGLBitmap__m_getPixels_7__pAIIIIII ← {𝕊 ⟨this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height⟩:
+OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int ← {𝕊 ⟨this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height⟩:
   l_pixels ← 0
   l_offset ← 0
   l_stride ← 0
@@ -73,17 +73,17 @@ OpenGLBitmap__m_getPixels_7__pAIIIIII ← {𝕊 ⟨this, p_pixels, p_offset, p_s
     l_height ↩ p_height
     (0 ≠ (Jm_isMutable_0 ⟨(OpenGLBitmap__uget_image ⟨this⟩)⟩)) ◶ ⟨{𝕤
       l_immutableImage ↩ (OpenGLBitmap__uget_image ⟨this⟩)
-      (Jm_getRGB_7__hAIIIIII ⟨l_immutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height⟩)
+      (Jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int ⟨l_immutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height⟩)
       "jR" ! 0 = jexc
     }, {𝕤
       l_mutableImage ↩ (OpenGLBitmap__uget_image ⟨this⟩)
-      (Jm_getRGB_7__hAIIIIII ⟨l_mutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height⟩)
+      (Jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int ⟨l_mutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLBitmap__m_setPixels_7__pAIIIIII ← {𝕊 ⟨this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height⟩:
+OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int ← {𝕊 ⟨this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height⟩:
   l_pixels ← 0
   l_offset ← 0
   l_stride ← 0
@@ -100,7 +100,7 @@ OpenGLBitmap__m_setPixels_7__pAIIIIII ← {𝕊 ⟨this, p_pixels, p_offset, p_s
     l_y ↩ p_y
     l_width ↩ p_width
     l_height ↩ p_height
-    (Jm_setRGB2_7__hAIIIIII ⟨(OpenGLBitmap__uget_image ⟨this⟩), l_pixels, l_offset, l_height, l_x, l_y, l_width, l_height⟩)
+    (Jm_setRGB2_7__hAIIIIII__xintA_int_int_int_int_int_int ⟨(OpenGLBitmap__uget_image ⟨this⟩), l_pixels, l_offset, l_height, l_x, l_y, l_width, l_height⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

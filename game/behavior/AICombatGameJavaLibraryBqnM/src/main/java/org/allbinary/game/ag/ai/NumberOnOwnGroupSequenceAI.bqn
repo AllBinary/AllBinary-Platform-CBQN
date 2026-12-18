@@ -58,7 +58,7 @@ NumberOnOwnGroupSequenceAI__new_4 ← {𝕊 ⟨p_numberOnSameTeam, p_artificialI
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NumberOnOwnGroupSequenceAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_layerInterface ← 0
   l_index ← 0
@@ -71,14 +71,14 @@ NumberOnOwnGroupSequenceAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLaye
     l_index ↩ (Jm_getIndex_0 ⟨this⟩)
     "jR" ! 0 = jexc
     {𝕤
-      l_size ↩ (Jm_getGroupSizeFromInterface_1__hO ⟨(GroupLayerManagerListener__s_getInstance_0 ⟨⟩), l_layerInterface⟩)
+      l_size ↩ (Jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer ⟨(GroupLayerManagerListener__s_getInstance_0 ⟨⟩), l_layerInterface⟩)
       "jR" ! 0 = jexc
       {𝕤
         (Jm_next_0 ⟨this⟩)
         "jR" ! 0 = jexc
       }⍟(>´ ⟨(Jm_intValue_0 ⟨(Jr_aget ⟨(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam ⟨this⟩), l_index⟩)⟩), l_size⟩) @
     }⍟(>´ ⟨(Jr_alen ⟨(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam ⟨this⟩)⟩), l_index⟩) @
-    (SequenceAI__m_processAI_1__hO ⟨this, l_allBinaryLayerManager⟩)
+    (SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager ⟨this, l_allBinaryLayerManager⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

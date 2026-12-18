@@ -97,7 +97,7 @@ HighScoresCanvas__init_6 ← {𝕊 ⟨this, p_commandListener, p_allBinaryGameLa
       (Jm_setPaintable_1__hO ⟨this, (HighScoresCanvas__uget_waitPaintable ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
-    (Jm_runTask_1__hO ⟨(SecondaryThreadPool__s_getInstance_0 ⟨⟩), (HighScoreRunnable__new_1 ⟨this⟩)⟩)
+    (Jm_runTask_1__hO__xHighScoreRunnable ⟨(SecondaryThreadPool__s_getInstance_0 ⟨⟩), (HighScoreRunnable__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -113,7 +113,7 @@ HighScoresCanvas__new_6 ← {𝕊 ⟨p_commandListener, p_allBinaryGameLayerMana
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+HighScoresCanvas__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   jrval ← 0
   {𝕤
@@ -122,7 +122,7 @@ HighScoresCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
     "jR" ! 0 = jexc
     (Jm_addCommand_1__hU ⟨this, (Jgetf_CLOSE_AND_SHOW_GAME_CANVAS ⟨(GameCommandsFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCommandListener_1__hO ⟨this, l_cmdListener⟩)
+    (Jm_setCommandListener_1__hO__xCommandListener ⟨this, l_cmdListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -147,20 +147,20 @@ HighScoresCanvas__m_close_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresCanvas__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+HighScoresCanvas__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(HighScoresCanvas__uget_colorFillPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(HighScoresCanvas__uget_colorFillPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(HighScoresCanvas__uget_paintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(HighScoresCanvas__uget_paintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_paint_1__hO ⟨(HighScoresCanvas__uget_highScoresCanvasInputProcessor ⟨this⟩), l_graphics⟩)
+      (Jm_paint_1__hO__xGraphics ⟨(HighScoresCanvas__uget_highScoresCanvasInputProcessor ⟨this⟩), l_graphics⟩)
       "jR" ! 0 = jexc
     }⍟(≠´ ⟨(HighScoresCanvas__uget_waitPaintable ⟨this⟩), (HighScoresCanvas__uget_paintable ⟨this⟩)⟩) @
-    (GameCommandCanvas__m_paint_1__hO ⟨this, l_graphics⟩)
+    (GameCommandCanvas__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     (HighScoresCanvas__uset_hasPainted ⟨this, 1⟩)
     0
@@ -193,7 +193,7 @@ HighScoresCanvas__m_executeUpdate_0 ← {𝕊 ⟨this⟩:
 HighScoresCanvas__m_getHighScoresPaintable_0 ← {𝕊 ⟨this⟩:
   (HighScoresCanvas__uget_highScoresPaintable ⟨this⟩)
 }
-HighScoresCanvas__m_setHighScoresArray_1__pA ← {𝕊 ⟨this, p_highScoresArray⟩:
+HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA ← {𝕊 ⟨this, p_highScoresArray⟩:
   l_highScoresArray ← 0
   l_e ← 0
   jrval ← 0
@@ -213,7 +213,7 @@ HighScoresCanvas__m_setHighScoresArray_1__pA ← {𝕊 ⟨this, p_highScoresArra
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⟩ @
-          (Jm_setHighScoresArray_1__hA ⟨(HighScoresCanvas__uget_highScoresHelper ⟨this⟩), l_highScoresArray⟩)
+          (Jm_setHighScoresArray_1__hA__xHighScoresA ⟨(HighScoresCanvas__uget_highScoresHelper ⟨this⟩), l_highScoresArray⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -240,7 +240,7 @@ HighScoresCanvas__m_setHighScoresArray_1__pA ← {𝕊 ⟨this, p_highScoresArra
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresCanvas__m_updateCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
+HighScoresCanvas__m_updateCommand_1__pO__xCommand ← {𝕊 ⟨this, p_command⟩:
   l_command ← 0
   l_gameCommandsFactory ← 0
   l_index ← 0
@@ -249,12 +249,12 @@ HighScoresCanvas__m_updateCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
   jrval ← 0
   {𝕤
     l_command ↩ p_command
-    (Jm_putF_3__hSOS ⟨(HighScoresCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START ⟨(HighScoresCanvas__uget_commonStrings ⟨this⟩)⟩)⟩), (Jm_toString_1__hO ⟨(HighScoresCanvas__uget_stringUtil ⟨this⟩), l_command⟩)⟩)⟩), this, (Jgetf_UPDATE ⟨(HighScoresCanvas__uget_commonStrings ⟨this⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(HighScoresCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START ⟨(HighScoresCanvas__uget_commonStrings ⟨this⟩)⟩)⟩), (Jm_toString_1__hO__xCommand ⟨(HighScoresCanvas__uget_stringUtil ⟨this⟩), l_command⟩)⟩)⟩), this, (Jgetf_UPDATE ⟨(HighScoresCanvas__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_gameCommandsFactory ↩ (GameCommandsFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
     {𝕤
-      l_index ↩ (Jm_getIndex_1__hO ⟨(HighScoresCanvas__uget_highScoreCommandsFactory ⟨this⟩), l_command⟩)
+      l_index ↩ (Jm_getIndex_1__hO__xCommand ⟨(HighScoresCanvas__uget_highScoreCommandsFactory ⟨this⟩), l_command⟩)
       "jR" ! 0 = jexc
       l_nextIndex ↩ (Ji ⟨(l_index + 1)⟩)
       l_highScoresArray ↩ (Jm_getHighScoresArray_0 ⟨(HighScoresCanvas__uget_highScoresHelper ⟨this⟩)⟩)
@@ -277,7 +277,7 @@ HighScoresCanvas__m_updateCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
         (Jm_addCommand_1__hU ⟨this, (Jr_aget ⟨(Jgetf_HIGH_SCORE_COMMANDS ⟨(HighScoresCanvas__uget_highScoreCommandsFactory ⟨this⟩)⟩), l_nextIndex⟩)⟩)
         "jR" ! 0 = jexc
       }⍟(l_index ≠ l_nextIndex) @
-    }⍟(0 ≠ (Jm_isHighScoreCommand_1__hO ⟨(HighScoresCanvas__uget_highScoreCommandsFactory ⟨this⟩), l_command⟩)) @
+    }⍟(0 ≠ (Jm_isHighScoreCommand_1__hO__xCommand ⟨(HighScoresCanvas__uget_highScoreCommandsFactory ⟨this⟩), l_command⟩)) @
     (HighScoresCanvas__uset_currentCommand ⟨this, l_command⟩)
     (Jm_close_0 ⟨this⟩)
     "jR" ! 0 = jexc
@@ -293,7 +293,7 @@ HighScoresCanvas__m_updateCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
 HighScoresCanvas__m_getGameInfo_0 ← {𝕊 ⟨this⟩:
   (HighScoresCanvas__uget_gameInfo ⟨this⟩)
 }
-HighScoresCanvas__m_setPaintable_1__pO ← {𝕊 ⟨this, p_paintable⟩:
+HighScoresCanvas__m_setPaintable_1__pO__xPaintable ← {𝕊 ⟨this, p_paintable⟩:
   l_paintable ← 0
   jrval ← 0
   {𝕤

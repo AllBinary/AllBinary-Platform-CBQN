@@ -56,7 +56,7 @@ ColorChangeEvent__new_1 ← {𝕊 ⟨p_anyType⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ColorChangeEvent__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_basicColor ↩ p_basicColor
   (ColorChangeEvent__uset_basicColor ⟨this, l_basicColor⟩)

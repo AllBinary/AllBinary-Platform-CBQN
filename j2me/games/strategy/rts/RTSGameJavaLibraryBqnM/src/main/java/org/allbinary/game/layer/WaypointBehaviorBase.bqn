@@ -66,7 +66,7 @@ WaypointBehaviorBase__m_getName_0 ← {𝕊 ⟨this⟩:
 WaypointBehaviorBase__m_isRunning_0 ← {𝕊 ⟨this⟩:
   0
 }
-WaypointBehaviorBase__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_allBinaryLayerManager ↩ p_allBinaryLayerManager
   0
@@ -77,7 +77,7 @@ WaypointBehaviorBase__m_getOwnedWaypointList_0 ← {𝕊 ⟨this⟩:
 WaypointBehaviorBase__m_getWaypoint_0 ← {𝕊 ⟨this⟩:
   (WaypointBehaviorBase__uget_waypoint ⟨this⟩)
 }
-WaypointBehaviorBase__m_setWaypoint_1__pO ← {𝕊 ⟨this, p_waypoint⟩:
+WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase ← {𝕊 ⟨this, p_waypoint⟩:
   l_waypoint ← 0
   l_waypoint ↩ p_waypoint
   (WaypointBehaviorBase__uset_waypoint ⟨this, l_waypoint⟩)
@@ -102,7 +102,7 @@ WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointBehaviorBase__m_isInSensorRange_2__pOI ← {𝕊 ⟨this, p_layerInterface, p_targetDistance⟩:
+WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int ← {𝕊 ⟨this, p_layerInterface, p_targetDistance⟩:
   l_layerInterface ← 0
   l_targetDistance ← 0
   jrval ← 0
@@ -173,7 +173,7 @@ WaypointBehaviorBase__m_needToMove_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointBehaviorBase__m_setWaypointPathsList_1__pO ← {𝕊 ⟨this, p_waypointPathsList⟩:
+WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_waypointPathsList⟩:
   l_waypointPathsList ← 0
   jrval ← 0
   {𝕤
@@ -191,7 +191,7 @@ WaypointBehaviorBase__m_getWaypointPathsList_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointBehaviorBase__m_setTarget_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   jrval ← 0
   {𝕤
@@ -201,7 +201,7 @@ WaypointBehaviorBase__m_setTarget_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointBehaviorBase__m_setTargetWithDistance_2__pOI ← {𝕊 ⟨this, p_layerInterface, p_anotherTargetDistance⟩:
+WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int ← {𝕊 ⟨this, p_layerInterface, p_anotherTargetDistance⟩:
   l_layerInterface ← 0
   l_anotherTargetDistance ← 0
   jrval ← 0

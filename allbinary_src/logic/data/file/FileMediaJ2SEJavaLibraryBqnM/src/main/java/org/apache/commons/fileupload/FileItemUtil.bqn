@@ -56,17 +56,17 @@ FileItemUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (FileItemUtil__clinit ⟨⟩)
   (FileItemUtil__sget_instance ⟨⟩)
 }
-FileItemUtil__m_getString_1__pA ← {𝕊 ⟨this, p_byteArray⟩:
+FileItemUtil__m_getString_1__pA__xbyteA ← {𝕊 ⟨this, p_byteArray⟩:
   l_byteArray ← 0
   l_byteArray ↩ p_byteArray
   (Jr_newString1 ⟨l_byteArray⟩)
 }
-FileItemUtil__m_getString_1__pO ← {𝕊 ⟨this, p_fileItem⟩:
+FileItemUtil__m_getString_1__pO__xFileItemStream ← {𝕊 ⟨this, p_fileItem⟩:
   l_fileItem ← 0
   l_fileItem ↩ p_fileItem
-  (Jr_newString1 ⟨(Jm_getBytes_1__hO ⟨this, l_fileItem⟩)⟩)
+  (Jr_newString1 ⟨(Jm_getBytes_1__hO__xFileItemStream ⟨this, l_fileItem⟩)⟩)
 }
-FileItemUtil__m_getBytes_1__pO ← {𝕊 ⟨this, p_fileItem⟩:
+FileItemUtil__m_getBytes_1__pO__xFileItemStream ← {𝕊 ⟨this, p_fileItem⟩:
   l_fileItem ← 0
   l_streamUtil ← 0
   l_inputStream ← 0
@@ -119,7 +119,7 @@ FileItemUtil__m_getBytes_1__pO ← {𝕊 ⟨this, p_fileItem⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⟩ @
-          l_outputStream ↩ (Jm_get_3__hOOA ⟨l_streamUtil, l_inputStream, l_outputStream, (Jr_newArray ⟨16384⟩)⟩)
+          l_outputStream ↩ (Jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA ⟨l_streamUtil, l_inputStream, l_outputStream, (Jr_newArray ⟨16384⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -133,9 +133,9 @@ FileItemUtil__m_getBytes_1__pO ← {𝕊 ⟨this, p_fileItem⟩:
     } _jtryb @
     jsave_N70239 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨l_streamUtil, l_outputStream⟩)
+    (Jm_close_1__hO__xByteArrayOutputStream ⟨l_streamUtil, l_outputStream⟩)
     "jR" ! 0 = jexc
-    (Jm_close_1__hO ⟨l_streamUtil, l_inputStream⟩)
+    (Jm_close_1__hO__xInputStream ⟨l_streamUtil, l_inputStream⟩)
     "jR" ! 0 = jexc
     {𝕤
       jexc ↩ jsave_N70239
@@ -144,14 +144,14 @@ FileItemUtil__m_getBytes_1__pO ← {𝕊 ⟨this, p_fileItem⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileItemUtil__m_write_2__pOO ← {𝕊 ⟨this, p_fileItem, p_file⟩:
+FileItemUtil__m_write_2__pOO__xFileItem_AbFile ← {𝕊 ⟨this, p_fileItem, p_file⟩:
   l_fileItem ← 0
   l_file ← 0
   jrval ← 0
   {𝕤
     l_fileItem ↩ p_fileItem
     l_file ↩ p_file
-    (Jm_write_1__hU ⟨l_fileItem, (AbFileNativeUtil__s_get_1__hO ⟨l_file⟩)⟩)
+    (Jm_write_1__hU ⟨l_fileItem, (AbFileNativeUtil__s_get_1__hO__xAbFile ⟨l_file⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

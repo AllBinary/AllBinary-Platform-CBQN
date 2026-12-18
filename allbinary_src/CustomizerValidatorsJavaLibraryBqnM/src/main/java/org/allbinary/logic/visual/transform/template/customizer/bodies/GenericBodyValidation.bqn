@@ -60,7 +60,7 @@ GenericBodyValidation__init_1 ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N70124 ← 0
+  jfirst_N71252 ← 0
   l_aBodyNode ← 0
   l_aBodyValueNode ← 0
   jrval ← 0
@@ -72,11 +72,11 @@ GenericBodyValidation__init_1 ← {𝕊 ⟨this, p_document⟩:
     l_nodeList ↩ (Jm_getElementsByTagName_1__hS ⟨l_document, (Jgetf_NAME ⟨(BodyData__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N70124 ↩ 1
+    jfirst_N71252 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70124)) @
-    jfirst_N70124 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71252)) @
+    jfirst_N71252 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -88,14 +88,14 @@ GenericBodyValidation__init_1 ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (GenericBodyValidation__uset_body ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_aBodyValueNode⟩)⟩)
+          (GenericBodyValidation__uset_body ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_aBodyValueNode⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70124)) @
-            jfirst_N70124 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71252)) @
+            jfirst_N71252 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -123,7 +123,7 @@ GenericBodyValidation__init_b_1 ← {𝕊 ⟨this, p_hashMap⟩:
     (Validation__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (GenericBodyValidation__initFields ⟨this⟩)
-    (Jm_getFormData_1__hO ⟨this, l_hashMap⟩)
+    (Jm_getFormData_1__hO__xHashMap ⟨this, l_hashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -139,7 +139,7 @@ GenericBodyValidation__new_b_1 ← {𝕊 ⟨p_hashMap⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericBodyValidation__m_getFormData_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+GenericBodyValidation__m_getFormData_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   jrval ← 0
   {𝕤
@@ -244,18 +244,18 @@ GenericBodyValidation__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 GenericBodyValidation__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-GenericBodyValidation__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+GenericBodyValidation__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0
 }
-GenericBodyValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+GenericBodyValidation__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   jrval ← 0
   {𝕤
     l_document ↩ p_document
-    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (Jgetf_NAME ⟨(BodyData__s_getInstance_0 ⟨⟩)⟩), (GenericBodyValidation__uget_body ⟨this⟩)⟩)
+    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (Jgetf_NAME ⟨(BodyData__s_getInstance_0 ⟨⟩)⟩), (GenericBodyValidation__uget_body ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

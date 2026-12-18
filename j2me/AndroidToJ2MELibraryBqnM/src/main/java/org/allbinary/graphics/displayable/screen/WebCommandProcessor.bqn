@@ -74,7 +74,7 @@ WebCommandProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (WebCommandProcessor__clinit ⟨⟩)
   (WebCommandProcessor__sget_instance ⟨⟩)
 }
-WebCommandProcessor__m_process_3__pOOO ← {𝕊 ⟨this, p_midletCommandListener, p_command, p_canvas⟩:
+WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas ← {𝕊 ⟨this, p_midletCommandListener, p_command, p_canvas⟩:
   l_midletCommandListener ← 0
   l_command ← 0
   l_canvas ← 0
@@ -95,7 +95,7 @@ WebCommandProcessor__m_process_3__pOOO ← {𝕊 ⟨this, p_midletCommandListene
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_putExtra_2__hSO ⟨l_intent, (Jgetf_URL ⟨(WebCommandProcessor__uget_aboutCommandProcessor ⟨this⟩)⟩), (Jm_removeAt_1__hI ⟨(WebCommandProcessor__uget_list ⟨this⟩), 0⟩)⟩)
+          (Jm_putExtra_2__hSO__xString_String ⟨l_intent, (Jgetf_URL ⟨(WebCommandProcessor__uget_aboutCommandProcessor ⟨this⟩)⟩), (Jm_removeAt_1__hI ⟨(WebCommandProcessor__uget_list ⟨this⟩), 0⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -103,7 +103,7 @@ WebCommandProcessor__m_process_3__pOOO ← {𝕊 ⟨this, p_midletCommandListene
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_startActivity_1__hO ⟨l_context, l_intent⟩)
+          (Jm_startActivity_1__hO__xIntent ⟨l_context, l_intent⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

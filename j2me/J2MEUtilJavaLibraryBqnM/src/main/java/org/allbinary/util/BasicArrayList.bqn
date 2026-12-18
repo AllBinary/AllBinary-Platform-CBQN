@@ -56,7 +56,7 @@ BasicArrayList__new_1 ← {𝕊 ⟨p_objectArray⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicArrayList__m_addAt_2__pIO ← {𝕊 ⟨this, p_index, p_element⟩:
+BasicArrayList__m_addAt_2__pIO__xint_Any ← {𝕊 ⟨this, p_index, p_element⟩:
   l_index ← 0
   l_element ← 0
   l_stringBuffer ← 0
@@ -88,7 +88,7 @@ BasicArrayList__m_addAt_2__pIO ← {𝕊 ⟨this, p_index, p_element⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicArrayList__m_add_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+BasicArrayList__m_add_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   jrval ← 0
   {𝕤
@@ -134,7 +134,7 @@ BasicArrayList__m_removeAt_1__pI ← {𝕊 ⟨this, p_index⟩:
     l_oldValue
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicArrayList__m_remove_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+BasicArrayList__m_remove_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_index ← 0
   jfirst_N69308 ← 0
@@ -215,7 +215,7 @@ BasicArrayList__m_remove_1__pO ← {𝕊 ⟨this, p_anyType⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicArrayList__m_removeAll2_1__pO ← {𝕊 ⟨this, p_list⟩:
+BasicArrayList__m_removeAll2_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_result ← 0
   l_size ← 0
@@ -250,7 +250,7 @@ BasicArrayList__m_removeAll2_1__pO ← {𝕊 ⟨this, p_list⟩:
     l_result
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicArrayList__m_addAll2_1__pO ← {𝕊 ⟨this, p_list⟩:
+BasicArrayList__m_addAll2_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_listSize ← 0
   l_index ← 0
@@ -286,7 +286,7 @@ BasicArrayList__m_addAll2_1__pO ← {𝕊 ⟨this, p_list⟩:
     1
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicArrayList__m_addAllList_1__pO ← {𝕊 ⟨this, p_list⟩:
+BasicArrayList__m_addAllList_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_newObjectArray ← 0
   jrval ← 0
@@ -294,10 +294,10 @@ BasicArrayList__m_addAllList_1__pO ← {𝕊 ⟨this, p_list⟩:
     l_list ↩ p_list
     l_newObjectArray ↩ (Jm_toArray_0 ⟨l_list⟩)
     "jR" ! 0 = jexc
-    (Jm_addAll_1__hA ⟨this, l_newObjectArray⟩)
+    (Jm_addAll_1__hA__xAnyA ⟨this, l_newObjectArray⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicArrayList__m_addAll_1__pA ← {𝕊 ⟨this, p_newObjectArray⟩:
+BasicArrayList__m_addAll_1__pA__xAnyA ← {𝕊 ⟨this, p_newObjectArray⟩:
   l_newObjectArray ← 0
   l_numSize ← 0
   jrval ← 0
@@ -343,7 +343,7 @@ BasicArrayList__m_trimToSize_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicArrayList__m_indexOf_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+BasicArrayList__m_indexOf_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_i ← 0
   jfirst_N71421 ← 0
@@ -397,7 +397,7 @@ BasicArrayList__m_indexOf_1__pO ← {𝕊 ⟨this, p_anyType⟩:
     (- 1)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicArrayList__m_lastIndexOf_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+BasicArrayList__m_lastIndexOf_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_i ← 0
   jfirst_N71814 ← 0
@@ -474,7 +474,7 @@ BasicArrayList__m_get_1__pI ← {𝕊 ⟨this, p_index⟩:
     (Jr_aget ⟨(BasicArrayList__uget_objectArray ⟨this⟩), l_index⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicArrayList__m_set_2__pIO ← {𝕊 ⟨this, p_index, p_element⟩:
+BasicArrayList__m_set_2__pIO__xint_Any ← {𝕊 ⟨this, p_index, p_element⟩:
   l_index ← 0
   l_element ← 0
   l_stringBuffer ← 0
@@ -541,15 +541,15 @@ BasicArrayList__m_size_0 ← {𝕊 ⟨this⟩:
 BasicArrayList__m_isEmpty_0 ← {𝕊 ⟨this⟩:
   ((BasicArrayList__uget_currentIndex ⟨this⟩) = 0)
 }
-BasicArrayList__m_contains_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+BasicArrayList__m_contains_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
-  ((Jm_indexOf_1__hO ⟨this, l_anyType⟩) ≥ 0)
+  ((Jm_indexOf_1__hO__xAny ⟨this, l_anyType⟩) ≥ 0)
 }
 BasicArrayList__m_toArray_0 ← {𝕊 ⟨this⟩:
   (Jm_copyOf_2__hAI ⟨(BasicArrayList__uget_arrayUtil ⟨this⟩), (BasicArrayList__uget_objectArray ⟨this⟩), (BasicArrayList__uget_currentIndex ⟨this⟩)⟩)
 }
-BasicArrayList__m_toArrayType_1__pA ← {𝕊 ⟨this, p_objectArray⟩:
+BasicArrayList__m_toArrayType_1__pA__xAnyA ← {𝕊 ⟨this, p_objectArray⟩:
   l_objectArray ← 0
   jrval ← 0
   {𝕤
@@ -593,7 +593,7 @@ BasicArrayList__m_clone_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨l_list, l_anyType⟩)
+          (Jm_add_1__hO__xAny ⟨l_list, l_anyType⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

@@ -52,12 +52,12 @@ FormPaintable__new_1 ← {𝕊 ⟨p_form⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FormPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+FormPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(FormPaintable__uget_form ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(FormPaintable__uget_form ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

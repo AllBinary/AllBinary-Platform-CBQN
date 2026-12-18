@@ -46,7 +46,7 @@ RaceTrackGeographicMap__init_7 ← {𝕊 ⟨this, p_raceTrackInfo, p_raceTrackDa
     l_geographicMapCellPositionBaseFactory ↩ p_geographicMapCellPositionBaseFactory
     l_geographicMapCellTypeFactory ↩ p_geographicMapCellTypeFactory
     l_customMapGeneratorBaseFactory ↩ p_customMapGeneratorBaseFactory
-    (BaseRaceTrackGeographicMap__init_7 ⟨this, l_raceTrackInfo, l_raceTrackData, (Jm_getInstance_2__hOO ⟨l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData⟩), (Jm_getInstance_5__hOOOOO ⟨(BasicGeographicMapFactory__new_0 ⟨⟩), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory⟩), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory⟩)
+    (BaseRaceTrackGeographicMap__init_7 ⟨this, l_raceTrackInfo, l_raceTrackData, (Jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData ⟨l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData⟩), (Jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory ⟨(BasicGeographicMapFactory__new_0 ⟨⟩), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory⟩), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory⟩)
     "jR" ! 0 = jexc
     (RaceTrackGeographicMap__initFields ⟨this⟩)
     (RaceTrackGeographicMap__uset_customMapGenerator ⟨this, (Jm_create_1__hO ⟨l_customMapGeneratorBaseFactory, this⟩)⟩)
@@ -68,7 +68,7 @@ RaceTrackGeographicMap__new_7 ← {𝕊 ⟨p_raceTrackInfo, p_raceTrackData, p_t
 RaceTrackGeographicMap__m_getCustomMapGenerator_0 ← {𝕊 ⟨this⟩:
   (RaceTrackGeographicMap__uget_customMapGenerator ⟨this⟩)
 }
-RaceTrackGeographicMap__m_isValid_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   l_customMapArray ← 0
   l_stringBuffer ← 0

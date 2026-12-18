@@ -63,7 +63,7 @@ NullWriter__m_write_1__pI ← {𝕊 ⟨this, p_c⟩:
   l_c ↩ p_c
   0
 }
-NullWriter__m_write_3__pAII ← {𝕊 ⟨this, p_cbuf, p_off, p_len⟩:
+NullWriter__m_write_3__pAII__xcharA_int_int ← {𝕊 ⟨this, p_cbuf, p_off, p_len⟩:
   l_cbuf ← 0
   l_off ← 0
   l_len ← 0

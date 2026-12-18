@@ -47,7 +47,7 @@ DemoSetup__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DemoSetup__m_init_1__pO ← {𝕊 ⟨this, p_gameMidlet⟩:
+DemoSetup__m_init_1__pO__xGameMidlet ← {𝕊 ⟨this, p_gameMidlet⟩:
   l_gameMidlet ← 0
   l_gameMidlet ↩ p_gameMidlet
   0

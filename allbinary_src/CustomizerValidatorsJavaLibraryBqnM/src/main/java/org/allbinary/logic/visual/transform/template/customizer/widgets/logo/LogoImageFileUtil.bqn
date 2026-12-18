@@ -60,7 +60,7 @@ LogoImageFileUtil__new_2 ← {𝕊 ⟨p_imageAbPath, p_imageFile⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogoImageFileUtil__m_saveFiles_1__pO ← {𝕊 ⟨this, p_fileItem⟩:
+LogoImageFileUtil__m_saveFiles_1__pO__xFileItem ← {𝕊 ⟨this, p_fileItem⟩:
   l_fileItem ← 0
   l_originalImageFile ← 0
   jrval ← 0
@@ -78,7 +78,7 @@ LogoImageFileUtil__m_saveFiles_1__pO ← {𝕊 ⟨this, p_fileItem⟩:
     "jR" ! 0 = jexc
     (Jm_createNewFile_0 ⟨l_originalImageFile⟩)
     "jR" ! 0 = jexc
-    (Jm_write_2__hOO ⟨(FileUtil__s_getInstance_0 ⟨⟩), (ByteArrayInputStream__new_1 ⟨(Jm_get_0 ⟨l_fileItem⟩)⟩), l_originalImageFile⟩)
+    (Jm_write_2__hOO__xByteArrayInputStream_AbFile ⟨(FileUtil__s_getInstance_0 ⟨⟩), (ByteArrayInputStream__new_1 ⟨(Jm_get_0 ⟨l_fileItem⟩)⟩), l_originalImageFile⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

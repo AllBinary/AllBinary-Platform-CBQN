@@ -62,7 +62,7 @@ AlphaProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AlphaProcessor__clinit ⟨⟩)
   (AlphaProcessor__sget_instanceC ⟨⟩)
 }
-AlphaProcessor__m_setAlpha_4__pOOOI ← {𝕊 ⟨this, p_imageModifierUtil, p_originalImage, p_imageToShow, p_alpha⟩:
+AlphaProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int ← {𝕊 ⟨this, p_imageModifierUtil, p_originalImage, p_imageToShow, p_alpha⟩:
   l_imageModifierUtil ← 0
   l_originalImage ← 0
   l_imageToShow ← 0
@@ -73,7 +73,7 @@ AlphaProcessor__m_setAlpha_4__pOOOI ← {𝕊 ⟨this, p_imageModifierUtil, p_or
     l_originalImage ↩ p_originalImage
     l_imageToShow ↩ p_imageToShow
     l_alpha ↩ p_alpha
-    (Jm_setAlpha3_2__hOI ⟨l_imageModifierUtil, l_imageToShow, l_alpha⟩)
+    (Jm_setAlpha3_2__hOI__xImage_int ⟨l_imageModifierUtil, l_imageToShow, l_alpha⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

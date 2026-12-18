@@ -61,7 +61,7 @@ FallingPickupLayer__new_1 ← {𝕊 ⟨p_remoteInfo⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FallingPickupLayer__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   jrval ← 0
   {𝕤

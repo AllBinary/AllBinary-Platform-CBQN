@@ -62,7 +62,7 @@ ParentInventoryTagHelper__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ParentInventoryTagHelper__clinit ⟨⟩)
   (ParentInventoryTagHelper__sget_instance ⟨⟩)
 }
-ParentInventoryTagHelper__m_isValid_2__pOO ← {𝕊 ⟨this, p_tagClass, p_parentTag⟩:
+ParentInventoryTagHelper__m_isValid_2__pOO__xAny_Tag ← {𝕊 ⟨this, p_tagClass, p_parentTag⟩:
   l_tagClass ← 0
   l_parentTag ← 0
   l_stringBuffer ← 0

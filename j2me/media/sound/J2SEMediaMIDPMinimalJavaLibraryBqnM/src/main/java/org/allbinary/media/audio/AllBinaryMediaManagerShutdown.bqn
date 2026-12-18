@@ -70,9 +70,9 @@ AllBinaryMediaManagerShutdown__s_shutdown_1__pO ← {𝕊 ⟨p_soundsFactoryInte
     "jR" ! 0 = jexc
     l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_putF_3__hSOS ⟨l_logUtil, (Jgetf_START ⟨l_commonStrings⟩), (AllBinaryMediaManagerShutdown__uget_instance ⟨0⟩), (Jr_str ⟨(Jr_lit ⟨"jls_aa08f4c243a0cad2"⟩)⟩)⟩)
+    (Jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String ⟨l_logUtil, (Jgetf_START ⟨l_commonStrings⟩), (AllBinaryMediaManagerShutdown__uget_instance ⟨0⟩), (Jr_str ⟨(Jr_lit ⟨"jls_aa08f4c243a0cad2"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (AllBinaryMediaManager__s_shutdown_1__hO ⟨l_soundsFactoryInterface⟩)
+    (AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface ⟨l_soundsFactoryInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

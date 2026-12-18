@@ -47,7 +47,7 @@ MultiGeographicMapBehavior__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition⟩:
+MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_geographicMapCellPosition ← 0
@@ -68,7 +68,7 @@ MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO ← {𝕊 ⟨this, p_geograp
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
-          l_cellType ↩ (Jm_getCellTypeAt_1__hO ⟨(Jr_aget ⟨l_geographicMapInterfaceArray, l_index⟩), l_geographicMapCellPosition⟩)
+          l_cellType ↩ (Jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ⟨(Jr_aget ⟨l_geographicMapInterfaceArray, l_index⟩), l_geographicMapCellPosition⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

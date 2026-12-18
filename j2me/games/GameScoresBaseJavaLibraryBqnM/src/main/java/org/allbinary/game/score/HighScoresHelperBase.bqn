@@ -55,7 +55,7 @@ HighScoresHelperBase__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresHelperBase__m_setHighScoresArray_1__pA ← {𝕊 ⟨this, p_highScoresArrayP⟩:
+HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA ← {𝕊 ⟨this, p_highScoresArrayP⟩:
   l_highScoresArrayP ← 0
   l_commonStrings ← 0
   jrval ← 0
@@ -87,7 +87,7 @@ HighScoresHelperBase__m_isAnyHighScores_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresHelperBase__m_setSelectedHighScores_1__pO ← {𝕊 ⟨this, p_selectedHighScores⟩:
+HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores ← {𝕊 ⟨this, p_selectedHighScores⟩:
   l_selectedHighScores ← 0
   l_selectedHighScores ↩ p_selectedHighScores
   0

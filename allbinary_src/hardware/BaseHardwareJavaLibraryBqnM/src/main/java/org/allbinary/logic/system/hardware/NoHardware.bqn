@@ -70,12 +70,12 @@ NoHardware__m_getComponent_1__pI ← {𝕊 ⟨this, p_index⟩:
 NoHardware__m_toString_0 ← {𝕊 ⟨this⟩:
   (Jr_str ⟨(Jr_lit ⟨"jls_fec765d995532428"⟩)⟩)
 }
-NoHardware__m_compareTo_1__pO ← {𝕊 ⟨this, p_hardwareInterface⟩:
+NoHardware__m_compareTo_1__pO__xHardwareInterface ← {𝕊 ⟨this, p_hardwareInterface⟩:
   l_hardwareInterface ← 0
   l_hardwareInterface ↩ p_hardwareInterface
   1
 }
-NoHardware__m_difference_1__pO ← {𝕊 ⟨this, p_hardwareInterface⟩:
+NoHardware__m_difference_1__pO__xHardwareInterface ← {𝕊 ⟨this, p_hardwareInterface⟩:
   l_hardwareInterface ← 0
   l_hardwareInterface ↩ p_hardwareInterface
   (Jgetf_NULL_TABLE ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)

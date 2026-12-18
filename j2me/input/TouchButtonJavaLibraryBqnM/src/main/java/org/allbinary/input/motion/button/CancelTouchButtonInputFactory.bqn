@@ -111,7 +111,7 @@ CancelTouchButtonInputFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CancelTouchButtonInputFactory__m_getCancel_1__pO ← {𝕊 ⟨this, p_touchButtonInput⟩:
+CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput ← {𝕊 ⟨this, p_touchButtonInput⟩:
   l_touchButtonInput ← 0
   l_touchButtonInput ↩ p_touchButtonInput
   (Jr_aget ⟨(CancelTouchButtonInputFactory__uget_cancelInputArray ⟨this⟩), (Jm_getSourceId_0 ⟨l_touchButtonInput⟩)⟩)

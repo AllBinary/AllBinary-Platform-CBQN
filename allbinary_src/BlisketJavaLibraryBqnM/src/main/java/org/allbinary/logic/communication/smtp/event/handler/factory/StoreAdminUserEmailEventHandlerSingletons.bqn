@@ -77,7 +77,7 @@ StoreAdminUserEmailEventHandlerSingletons__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_userEmailEventNameData, p_abeClientInformation, p_storeFrontInterface⟩:
+StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xUserEmailEventNameData_AbeClientInformationInterface_StoreFrontInterface ← {𝕊 ⟨this, p_userEmailEventNameData, p_abeClientInformation, p_storeFrontInterface⟩:
   l_userEmailEventNameData ← 0
   l_abeClientInformation ← 0
   l_storeFrontInterface ← 0
@@ -93,7 +93,7 @@ StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO ← {𝕊 ⟨th
       (Jm_putF_3__hSOS ⟨(StoreAdminUserEmailEventHandlerSingletons__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(StoreAdminUserEmailEventHandlerSingletons__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_GET_INSTANCE ⟨(StoreAdminUserEmailEventHandlerSingletons__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_EMAILLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    l_userEmailEventHandler ↩ (Jm_get_1__hO ⟨(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap ⟨this⟩), l_userEmailEventNameData⟩)
+    l_userEmailEventHandler ↩ (Jm_get_1__hO__xUserEmailEventNameData ⟨(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap ⟨this⟩), l_userEmailEventNameData⟩)
     "jR" ! 0 = jexc
     (l_userEmailEventHandler = 0) ◶ ⟨{𝕤
       {𝕤
@@ -106,11 +106,11 @@ StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO ← {𝕊 ⟨th
         (Jm_putF_3__hSOS ⟨(StoreAdminUserEmailEventHandlerSingletons__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_2c03f6839445555b"⟩)⟩), this, (Jgetf_GET_INSTANCE ⟨(StoreAdminUserEmailEventHandlerSingletons__uget_commonStrings ⟨this⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_EMAILLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-      l_userVector ↩ (Jm_getStoreManagers_1__hO ⟨(UserEntityFactory__s_getInstance_0 ⟨⟩), l_storeFrontInterface⟩)
+      l_userVector ↩ (Jm_getStoreManagers_1__hO__xStoreFrontInterface ⟨(UserEntityFactory__s_getInstance_0 ⟨⟩), l_storeFrontInterface⟩)
       "jR" ! 0 = jexc
-      l_newUserEmailEventHandler ↩ (Jm_getEventHandler_3__hOOO ⟨(EmailEventHandlerUtil__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_userEmailEventNameData, l_userVector⟩)
+      l_newUserEmailEventHandler ↩ (Jm_getEventHandler_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList ⟨(EmailEventHandlerUtil__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_userEmailEventNameData, l_userVector⟩)
       "jR" ! 0 = jexc
-      (Jm_put_2__hOO ⟨(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap ⟨this⟩), l_userEmailEventNameData, l_newUserEmailEventHandler⟩)
+      (Jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler ⟨(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap ⟨this⟩), l_userEmailEventNameData, l_newUserEmailEventHandler⟩)
       "jR" ! 0 = jexc
       l_newUserEmailEventHandler
     }⟩ @

@@ -76,7 +76,7 @@ ColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨th
     (SpriteIndexedAnimation__new_4 ⟨l_sprite, (Jm_getImage_0 ⟨this⟩), (ColorCompositeSpriteIndexedAnimationFactory__uget_basicColorArray ⟨this⟩), (Jm_getOrCreateInstance_0 ⟨(ColorCompositeSpriteIndexedAnimationFactory__uget_animationBehaviorFactory ⟨this⟩)⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO ← {𝕊 ⟨this, p_animationInterface⟩:
+ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation ← {𝕊 ⟨this, p_animationInterface⟩:
   l_animationInterface ← 0
   l_animationInterface ↩ p_animationInterface
   (Jm_getInstance_1__hI ⟨this, 0⟩)

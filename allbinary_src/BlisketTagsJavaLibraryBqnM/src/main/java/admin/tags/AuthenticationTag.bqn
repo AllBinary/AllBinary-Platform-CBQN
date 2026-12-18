@@ -83,7 +83,7 @@ AuthenticationTag__m_setNewPassword_1__pS ← {𝕊 ⟨this, p_value⟩:
   (AuthenticationTag__uset_newPassword ⟨this, l_value⟩)
   0
 }
-AuthenticationTag__m_setRoles_1__pO ← {𝕊 ⟨this, p_values⟩:
+AuthenticationTag__m_setRoles_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   l_values ↩ p_values
   (AuthenticationTag__uset_roles ⟨this, l_values⟩)
@@ -323,12 +323,12 @@ AuthenticationTag__m_isRoleValid_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_method ↩ (Jm_getMethod_2__hSA ⟨l_addressHelperClass, (Jr_str ⟨(Jr_lit ⟨"jls_8db1ade83e9318db"⟩)⟩), l_methodParams⟩)
+          l_method ↩ (Jm_getMethod_2__hSA__xString_ClassA ⟨l_addressHelperClass, (Jr_str ⟨(Jr_lit ⟨"jls_8db1ade83e9318db"⟩)⟩), l_methodParams⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_methodArgs ↩ (Jr_arrayOfL ⟨⟨(AuthenticationTag__uget_userName ⟨this⟩), (AuthenticationTag__uget_password ⟨this⟩), (AuthenticationTag__uget_roles ⟨this⟩)⟩⟩)
-          l_resultBoolean ↩ (Jm_invoke_2__hOA ⟨l_method, l_anyType, l_methodArgs⟩)
+          l_resultBoolean ↩ (Jm_invoke_2__hOA__xAny_AnyA ⟨l_method, l_anyType, l_methodArgs⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -493,12 +493,12 @@ AuthenticationTag__m_isAuthenticationSessionValid_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_method ↩ (Jm_getMethod_2__hSA ⟨l_addressHelperClass, (Jr_str ⟨(Jr_lit ⟨"jls_cd2e22743d8615c5"⟩)⟩), l_methodParams⟩)
+          l_method ↩ (Jm_getMethod_2__hSA__xString_ClassA ⟨l_addressHelperClass, (Jr_str ⟨(Jr_lit ⟨"jls_cd2e22743d8615c5"⟩)⟩), l_methodParams⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_methodArgs ↩ (Jr_arrayOfL ⟨⟨(AuthenticationTag__uget_roles ⟨this⟩)⟩⟩)
-          l_resultBoolean ↩ (Jm_invoke_2__hOA ⟨l_method, l_anyType, l_methodArgs⟩)
+          l_resultBoolean ↩ (Jm_invoke_2__hOA__xAny_AnyA ⟨l_method, l_anyType, l_methodArgs⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -553,12 +553,12 @@ AuthenticationTag__m_processIfNewLogin_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_method ↩ (Jm_getMethod_2__hSA ⟨l_helperClass, (Jr_str ⟨(Jr_lit ⟨"jls_18aa7f789ae4c8b9"⟩)⟩), l_methodParams⟩)
+          l_method ↩ (Jm_getMethod_2__hSA__xString_ClassA ⟨l_helperClass, (Jr_str ⟨(Jr_lit ⟨"jls_18aa7f789ae4c8b9"⟩)⟩), l_methodParams⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_methodArgs ↩ (Jr_arrayOfL ⟨⟨(AuthenticationTag__uget_userName ⟨this⟩), (AuthenticationTag__uget_password ⟨this⟩)⟩⟩)
-          l_resultBoolean ↩ (Jm_invoke_2__hOA ⟨l_method, l_anyType, l_methodArgs⟩)
+          l_resultBoolean ↩ (Jm_invoke_2__hOA__xAny_AnyA ⟨l_method, l_anyType, l_methodArgs⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

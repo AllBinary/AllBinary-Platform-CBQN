@@ -65,7 +65,7 @@ PathFinder__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinder__m_init_1__pO ← {𝕊 ⟨this, p_geographicMapInterface⟩:
+PathFinder__m_init_1__pO__xBasicGeographicMap ← {𝕊 ⟨this, p_geographicMapInterface⟩:
   l_geographicMapInterface ← 0
   l_tiledLayer ← 0
   l_basicGeographicMapCellPositionFactory ← 0
@@ -146,7 +146,7 @@ PathFinder__m_init_1__pO ← {𝕊 ⟨this, p_geographicMapInterface⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinder__m_searchTotalPath_3__pOOI ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths⟩:
+PathFinder__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths⟩:
   l_startPathFindingNodeList ← 0
   l_endPathFindingNodeList ← 0
   l_totalPaths ← 0
@@ -160,7 +160,7 @@ PathFinder__m_searchTotalPath_3__pOOI ← {𝕊 ⟨this, p_startPathFindingNodeL
     {𝕤
       {𝕤
         1 ◶ ⟨0, {𝕤
-          jrval ↩ (Jm_search_2__hOO ⟨this, (Jm_get_1__hI ⟨l_startPathFindingNodeList, 0⟩), (Jm_get_1__hI ⟨l_endPathFindingNodeList, 0⟩)⟩)
+          jrval ↩ (Jm_search_2__hOO__xPathFindingNode_PathFindingNode ⟨this, (Jm_get_1__hI ⟨l_startPathFindingNodeList, 0⟩), (Jm_get_1__hI ⟨l_endPathFindingNodeList, 0⟩)⟩)
           "jR" ! 0
           "jB" ! 0
           1
@@ -181,7 +181,7 @@ PathFinder__m_searchTotalPath_3__pOOI ← {𝕊 ⟨this, p_startPathFindingNodeL
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinder__m_searchTotalPathN_4__pOOIO ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths, p_multipassState⟩:
+PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths, p_multipassState⟩:
   l_startPathFindingNodeList ← 0
   l_endPathFindingNodeList ← 0
   l_totalPaths ← 0
@@ -195,11 +195,11 @@ PathFinder__m_searchTotalPathN_4__pOOIO ← {𝕊 ⟨this, p_startPathFindingNod
     ((Jgetf_step ⟨l_multipassState⟩) = 0) ◶ ⟨{𝕤
       ((Jgetf_step ⟨l_multipassState⟩) = 1) ◶ ⟨{𝕤
         {𝕤
-          jrval ↩ (Jm_searchN_3__hOOO ⟨this, (Jm_get_1__hI ⟨l_startPathFindingNodeList, 0⟩), (Jm_get_1__hI ⟨l_endPathFindingNodeList, 0⟩), l_multipassState⟩)
+          jrval ↩ (Jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState ⟨this, (Jm_get_1__hI ⟨l_startPathFindingNodeList, 0⟩), (Jm_get_1__hI ⟨l_endPathFindingNodeList, 0⟩), l_multipassState⟩)
           "jR" ! 0
         }⍟((Jgetf_step ⟨l_multipassState⟩) = 2) @
       }, {𝕤
-        (Jm_searchStart_3__hOOO ⟨this, (Jm_get_1__hI ⟨l_startPathFindingNodeList, 0⟩), (Jm_get_1__hI ⟨l_endPathFindingNodeList, 0⟩), l_multipassState⟩)
+        (Jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState ⟨this, (Jm_get_1__hI ⟨l_startPathFindingNodeList, 0⟩), (Jm_get_1__hI ⟨l_endPathFindingNodeList, 0⟩), l_multipassState⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }, {𝕤
@@ -208,7 +208,7 @@ PathFinder__m_searchTotalPathN_4__pOOIO ← {𝕊 ⟨this, p_startPathFindingNod
     (Jm_getImmutableInstance_0 ⟨(PathFinder__uget_basicArrayListUtil ⟨this⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinder__m_search_2__pOO ← {𝕊 ⟨this, p_startPathFindingNode, p_endPathFindingNode⟩:
+PathFinder__m_search_2__pOO__xPathFindingNode_PathFindingNode ← {𝕊 ⟨this, p_startPathFindingNode, p_endPathFindingNode⟩:
   l_startPathFindingNode ← 0
   l_endPathFindingNode ← 0
   l_list ← 0
@@ -221,12 +221,12 @@ PathFinder__m_search_2__pOO ← {𝕊 ⟨this, p_startPathFindingNode, p_endPath
     "jR" ! 0 = jexc
     l_pathList ↩ (BasicArrayListD__new_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨l_pathList, l_list⟩)
+    (Jm_add_1__hO__xBasicArrayList ⟨l_pathList, l_list⟩)
     "jR" ! 0 = jexc
     l_pathList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinder__m_searchStart_3__pOOO ← {𝕊 ⟨this, p_startPathFindingNode, p_endPathFindingNode, p_multipassState⟩:
+PathFinder__m_searchStart_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState ← {𝕊 ⟨this, p_startPathFindingNode, p_endPathFindingNode, p_multipassState⟩:
   l_startPathFindingNode ← 0
   l_endPathFindingNode ← 0
   l_multipassState ← 0
@@ -240,7 +240,7 @@ PathFinder__m_searchStart_3__pOOO ← {𝕊 ⟨this, p_startPathFindingNode, p_e
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinder__m_searchN_3__pOOO ← {𝕊 ⟨this, p_startPathFindingNode, p_endPathFindingNode, p_multipassState⟩:
+PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState ← {𝕊 ⟨this, p_startPathFindingNode, p_endPathFindingNode, p_multipassState⟩:
   l_startPathFindingNode ← 0
   l_endPathFindingNode ← 0
   l_multipassState ← 0
@@ -256,7 +256,7 @@ PathFinder__m_searchN_3__pOOO ← {𝕊 ⟨this, p_startPathFindingNode, p_endPa
     (l_list = 0) ◶ ⟨{𝕤
       l_pathList ↩ (BasicArrayListD__new_0 ⟨⟩)
       "jR" ! 0 = jexc
-      (Jm_add_1__hO ⟨l_pathList, l_list⟩)
+      (Jm_add_1__hO__xBasicArrayList ⟨l_pathList, l_list⟩)
       "jR" ! 0 = jexc
       (Jsetf_iteration ⟨l_multipassState, 0⟩)
       (Jsetf_step ⟨l_multipassState, 0⟩)
@@ -266,7 +266,7 @@ PathFinder__m_searchN_3__pOOO ← {𝕊 ⟨this, p_startPathFindingNode, p_endPa
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinder__m_findPath_2__pOO ← {𝕊 ⟨this, p_start, p_target⟩:
+PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ← {𝕊 ⟨this, p_start, p_target⟩:
   l_start ← 0
   l_target ← 0
   l_discoveryCalculation ← 0
@@ -358,7 +358,7 @@ PathFinder__m_findPath_2__pOO ← {𝕊 ⟨this, p_start, p_target⟩:
     "jR" ! 0 = jexc
     l_startNode ↩ (Jr_aget ⟨(Jr_aget ⟨(PathFinder__uget_costArray ⟨this⟩), (Jm_getColumn_0 ⟨l_start⟩)⟩), (Jm_getRow_0 ⟨l_start⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_startNode⟩)
+    (Jm_add_1__hO__xPathFindingNodeCost ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_startNode⟩)
     "jR" ! 0 = jexc
     l_geographicMapInterface ↩ (PathFinder__uget_geographicMapInterface ⟨this⟩)
     l_basicGeographicMapCellPositionFactory ↩ (Jm_getGeographicMapCellPositionFactory_0 ⟨l_geographicMapInterface⟩)
@@ -377,14 +377,14 @@ PathFinder__m_findPath_2__pOO ← {𝕊 ⟨this, p_start, p_target⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(PathFinder__uget_closedSet ⟨this⟩), l_current⟩)
+          (Jm_add_1__hO__xPathFindingNodeCost ⟨(PathFinder__uget_closedSet ⟨this⟩), l_current⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            jrval ↩ (Jm_extractPath_2__hOO ⟨this, l_start, l_current⟩)
+            jrval ↩ (Jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost ⟨this, l_start, l_current⟩)
             "jR" ! 0
-          }⍟(0 ≠ (Jm_equals_1__hO ⟨l_current, l_targetNode⟩)) @
+          }⍟(0 ≠ (Jm_equals_1__hO__xPathFindingNodeCost ⟨l_current, l_targetNode⟩)) @
           l_neighbor ↩ 0
           l_neighborInfo ↩ 0
           l_calculatedCost ↩ 0
@@ -414,7 +414,7 @@ PathFinder__m_findPath_2__pOO ← {𝕊 ⟨this, p_start, p_target⟩:
                           }⍟(jexc ≠ 0) @
                           {𝕤
                             "jC" ! 0
-                          }⍟(0 ≠ (Jm_contains_1__hO ⟨(PathFinder__uget_closedSet ⟨this⟩), l_neighbor⟩)) @
+                          }⍟(0 ≠ (Jm_contains_1__hO__xPathFindingNodeCost ⟨(PathFinder__uget_closedSet ⟨this⟩), l_neighbor⟩)) @
                           l_neighborInfo ↩ (Jgetf_pathFindingNodeCostInfoP ⟨l_neighbor⟩)
                           l_calculatedCost ↩ (Jladd ⟨(Jladd ⟨(Jgetf_costToEndP ⟨l_neighborInfo⟩), (Jgetf_costFromStartP ⟨l_neighborInfo⟩)⟩), (Jgetf_totalCostP ⟨(Jgetf_pathFindingNodeCostInfoP ⟨l_current⟩)⟩)⟩)
                           {𝕤
@@ -422,13 +422,13 @@ PathFinder__m_findPath_2__pOO ← {𝕊 ⟨this, p_start, p_target⟩:
                             (Jsetf_parent ⟨l_neighbor, l_current⟩)
                             {𝕤
                               {𝕤
-                                (Jm_add_1__hO ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_neighbor⟩)
+                                (Jm_add_1__hO__xPathFindingNodeCost ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_neighbor⟩)
                                 {𝕤
                                   "jB" ! 0
                                 }⍟(jexc ≠ 0) @
                               }⍟(0 ≠ (Jm_isOfFourDirections_2__hUU ⟨l_geographicMapInterface, (Jgetf_geographicMapCellPosition ⟨l_current⟩), (Jgetf_geographicMapCellPosition ⟨l_neighbor⟩)⟩)) @
-                            }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_neighbor⟩)⟩)) @
-                          }⍟((<´ ⟨l_calculatedCost, (Jgetf_totalCostP ⟨l_neighborInfo⟩)⟩) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_neighbor⟩)⟩))}, 1⟩ @) @
+                            }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xPathFindingNodeCost ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_neighbor⟩)⟩)) @
+                          }⍟((<´ ⟨l_calculatedCost, (Jgetf_totalCostP ⟨l_neighborInfo⟩)⟩) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_contains_1__hO__xPathFindingNodeCost ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_neighbor⟩)⟩))}, 1⟩ @) @
                         }⍟(((((l_column > 0) ∧ (l_row > 0)) ◶ ⟨0, {𝕤 ⋄ (<´ ⟨l_column, (Jm_getColumns_0 ⟨l_allBinaryTiledLayer⟩)⟩)}⟩ @) ◶ ⟨0, {𝕤 ⋄ (<´ ⟨l_row, (Jm_getRows_0 ⟨l_allBinaryTiledLayer⟩)⟩)}⟩ @) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isOnMap_1__hU ⟨l_geographicMapInterface, (Jm_getAt_2__hII ⟨l_basicGeographicMapCellPositionFactory, l_column, l_row⟩)⟩))}⟩ @) @
                       } _jtryc @
                         {𝕤
@@ -463,7 +463,7 @@ PathFinder__m_findPath_2__pOO ← {𝕊 ⟨this, p_start, p_target⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinder__m_findPathStart_3__pOOO ← {𝕊 ⟨this, p_start, p_target, p_multipassState⟩:
+PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState ← {𝕊 ⟨this, p_start, p_target, p_multipassState⟩:
   l_start ← 0
   l_target ← 0
   l_multipassState ← 0
@@ -546,13 +546,13 @@ PathFinder__m_findPathStart_3__pOOO ← {𝕊 ⟨this, p_start, p_target, p_mult
     "jR" ! 0 = jexc
     l_startNode ↩ (Jr_aget ⟨(Jr_aget ⟨(PathFinder__uget_costArray ⟨this⟩), (Jm_getColumn_0 ⟨l_start⟩)⟩), (Jm_getRow_0 ⟨l_start⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_startNode⟩)
+    (Jm_add_1__hO__xPathFindingNodeCost ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_startNode⟩)
     "jR" ! 0 = jexc
     (Jsetf_step ⟨l_multipassState, (Ji ⟨((Jgetf_step ⟨l_multipassState⟩) + 1)⟩)⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinder__m_findPathEnd_3__pOOO ← {𝕊 ⟨this, p_start, p_target, p_multipassState⟩:
+PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState ← {𝕊 ⟨this, p_start, p_target, p_multipassState⟩:
   l_start ← 0
   l_target ← 0
   l_multipassState ← 0
@@ -593,14 +593,14 @@ PathFinder__m_findPathEnd_3__pOOO ← {𝕊 ⟨this, p_start, p_target, p_multip
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(PathFinder__uget_closedSet ⟨this⟩), l_current⟩)
+          (Jm_add_1__hO__xPathFindingNodeCost ⟨(PathFinder__uget_closedSet ⟨this⟩), l_current⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            jrval ↩ (Jm_extractPath_2__hOO ⟨this, l_start, l_current⟩)
+            jrval ↩ (Jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost ⟨this, l_start, l_current⟩)
             "jR" ! 0
-          }⍟(0 ≠ (Jm_equals_1__hO ⟨l_current, l_targetNode⟩)) @
+          }⍟(0 ≠ (Jm_equals_1__hO__xPathFindingNodeCost ⟨l_current, l_targetNode⟩)) @
           l_neighbor ↩ 0
           l_neighborInfo ↩ 0
           l_calculatedCost ↩ 0
@@ -630,7 +630,7 @@ PathFinder__m_findPathEnd_3__pOOO ← {𝕊 ⟨this, p_start, p_target, p_multip
                           }⍟(jexc ≠ 0) @
                           {𝕤
                             "jC" ! 0
-                          }⍟(0 ≠ (Jm_contains_1__hO ⟨(PathFinder__uget_closedSet ⟨this⟩), l_neighbor⟩)) @
+                          }⍟(0 ≠ (Jm_contains_1__hO__xPathFindingNodeCost ⟨(PathFinder__uget_closedSet ⟨this⟩), l_neighbor⟩)) @
                           l_neighborInfo ↩ (Jgetf_pathFindingNodeCostInfoP ⟨l_neighbor⟩)
                           l_calculatedCost ↩ (Jladd ⟨(Jladd ⟨(Jgetf_costToEndP ⟨l_neighborInfo⟩), (Jgetf_costFromStartP ⟨l_neighborInfo⟩)⟩), (Jgetf_totalCostP ⟨(Jgetf_pathFindingNodeCostInfoP ⟨l_current⟩)⟩)⟩)
                           {𝕤
@@ -638,13 +638,13 @@ PathFinder__m_findPathEnd_3__pOOO ← {𝕊 ⟨this, p_start, p_target, p_multip
                             (Jsetf_parent ⟨l_neighbor, l_current⟩)
                             {𝕤
                               {𝕤
-                                (Jm_add_1__hO ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_neighbor⟩)
+                                (Jm_add_1__hO__xPathFindingNodeCost ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_neighbor⟩)
                                 {𝕤
                                   "jB" ! 0
                                 }⍟(jexc ≠ 0) @
                               }⍟(0 ≠ (Jm_isOfFourDirections_2__hUU ⟨l_geographicMapInterface, (Jgetf_geographicMapCellPosition ⟨l_current⟩), (Jgetf_geographicMapCellPosition ⟨l_neighbor⟩)⟩)) @
-                            }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_neighbor⟩)⟩)) @
-                          }⍟((<´ ⟨l_calculatedCost, (Jgetf_totalCostP ⟨l_neighborInfo⟩)⟩) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_neighbor⟩)⟩))}, 1⟩ @) @
+                            }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xPathFindingNodeCost ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_neighbor⟩)⟩)) @
+                          }⍟((<´ ⟨l_calculatedCost, (Jgetf_totalCostP ⟨l_neighborInfo⟩)⟩) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_contains_1__hO__xPathFindingNodeCost ⟨(PathFinder__uget_openPriorityQueue ⟨this⟩), l_neighbor⟩)⟩))}, 1⟩ @) @
                         }⍟(((((l_column > 0) ∧ (l_row > 0)) ◶ ⟨0, {𝕤 ⋄ (<´ ⟨l_column, (Jm_getColumns_0 ⟨l_allBinaryTiledLayer⟩)⟩)}⟩ @) ◶ ⟨0, {𝕤 ⋄ (<´ ⟨l_row, (Jm_getRows_0 ⟨l_allBinaryTiledLayer⟩)⟩)}⟩ @) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isOnMap_1__hU ⟨l_geographicMapInterface, (Jm_getAt_2__hII ⟨l_basicGeographicMapCellPositionFactory, l_column, l_row⟩)⟩))}⟩ @) @
                       } _jtryc @
                         {𝕤
@@ -684,7 +684,7 @@ PathFinder__m_findPathEnd_3__pOOO ← {𝕊 ⟨this, p_start, p_target, p_multip
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinder__m_extractPath_2__pOO ← {𝕊 ⟨this, p_start, p_current⟩:
+PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost ← {𝕊 ⟨this, p_start, p_current⟩:
   l_start ← 0
   l_current ← 0
   l_path ← 0
@@ -707,9 +707,9 @@ PathFinder__m_extractPath_2__pOO ← {𝕊 ⟨this, p_start, p_current⟩:
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨l_path, l_start⟩)
+    (Jm_add_1__hO__xGeographicMapCellPosition ⟨l_path, l_start⟩)
     "jR" ! 0 = jexc
-    (Jm_reverse_1__hO ⟨(PathFinder__uget_basicArrayListUtil ⟨this⟩), l_path⟩)
+    (Jm_reverse_1__hO__xBasicArrayList ⟨(PathFinder__uget_basicArrayListUtil ⟨this⟩), l_path⟩)
     "jR" ! 0 = jexc
     l_path
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

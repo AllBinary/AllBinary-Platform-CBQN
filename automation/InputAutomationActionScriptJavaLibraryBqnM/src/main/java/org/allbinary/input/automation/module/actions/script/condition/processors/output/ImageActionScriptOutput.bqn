@@ -54,7 +54,7 @@ ImageActionScriptOutput__init_1 ← {𝕊 ⟨this, p_node⟩:
   l_actionNode ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N70459 ← 0
+  jfirst_N71757 ← 0
   l_childNode ← 0
   l_booleanString ← 0
   jrval ← 0
@@ -74,11 +74,11 @@ ImageActionScriptOutput__init_1 ← {𝕊 ⟨this, p_node⟩:
       l_nodeList ↩ (Jm_getChildNodes_0 ⟨l_actionNode⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N70459 ↩ 1
+      jfirst_N71757 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N70459)) @
-      jfirst_N70459 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N71757)) @
+      jfirst_N71757 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -94,13 +94,13 @@ ImageActionScriptOutput__init_1 ← {𝕊 ⟨this, p_node⟩:
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }, {𝕤
-                  (Jm_setImageTypes_1__hO ⟨this, (ImageTypes__new_1 ⟨l_childNode⟩)⟩)
+                  (Jm_setImageTypes_1__hO__xImageTypes ⟨this, (ImageTypes__new_1 ⟨l_childNode⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⟩ @
               }, {𝕤
-                l_booleanString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+                l_booleanString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -110,7 +110,7 @@ ImageActionScriptOutput__init_1 ← {𝕊 ⟨this, p_node⟩:
                 }⍟(jexc ≠ 0) @
               }⟩ @
             }, {𝕤
-              l_booleanString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+              l_booleanString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -121,8 +121,8 @@ ImageActionScriptOutput__init_1 ← {𝕊 ⟨this, p_node⟩:
             }⟩ @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N70459)) @
-              jfirst_N70459 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N71757)) @
+              jfirst_N71757 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -153,7 +153,7 @@ ImageActionScriptOutput__init_0 ← {𝕊 ⟨this⟩:
     (BasicProfileActionScriptOutput__init_1 ⟨this, (ImageActionScriptOutput__uget_NAME ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (ImageActionScriptOutput__initFields ⟨this⟩)
-    (Jm_setImageTypes_1__hO ⟨this, (ImageTypes__new_0 ⟨⟩)⟩)
+    (Jm_setImageTypes_1__hO__xImageTypes ⟨this, (ImageTypes__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setAllowsChildren_1__hZ ⟨this, 0⟩)
     "jR" ! 0 = jexc
@@ -191,25 +191,25 @@ ImageActionScriptOutput__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageActionScriptOutput__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+ImageActionScriptOutput__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_newNode ← 0
   jrval ← 0
   {𝕤
     l_document ↩ p_document
-    l_node ↩ (BasicProfileActionScriptOutput__m_toXmlNode_1__hO ⟨this, l_document⟩)
+    l_node ↩ (BasicProfileActionScriptOutput__m_toXmlNode_1__hO__xDocument ⟨this, l_document⟩)
     "jR" ! 0 = jexc
     l_newNode ↩ (ModDomHelper__s_createNodeWithValueNodes_3__hOSO ⟨l_document, (ImageActionScriptOutputData__sget_NAME ⟨⟩), (Jm_toHashMap_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_newNode, (Jm_toXmlNode_1__hO ⟨(Jm_getImageTypes_0 ⟨this⟩), l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_newNode, (Jm_toXmlNode_1__hO__xDocument ⟨(Jm_getImageTypes_0 ⟨this⟩), l_document⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_node, l_newNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_node, l_newNode⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageActionScriptOutput__m_process_1__pO ← {𝕊 ⟨this, p_frame⟩:
+ImageActionScriptOutput__m_process_1__pO__xLong ← {𝕊 ⟨this, p_frame⟩:
   l_frame ← 0
   jrval ← 0
   {𝕤
@@ -277,7 +277,7 @@ ImageActionScriptOutput__m_log_0 ← {𝕊 ⟨this⟩:
 ImageActionScriptOutput__m_getImageTypes_0 ← {𝕊 ⟨this⟩:
   (ImageActionScriptOutput__uget_imageTypes ⟨this⟩)
 }
-ImageActionScriptOutput__m_setImageTypes_1__pO ← {𝕊 ⟨this, p_imageTypes⟩:
+ImageActionScriptOutput__m_setImageTypes_1__pO__xImageTypes ← {𝕊 ⟨this, p_imageTypes⟩:
   l_imageTypes ← 0
   l_imageTypes ↩ p_imageTypes
   (ImageActionScriptOutput__uset_imageTypes ⟨this, l_imageTypes⟩)

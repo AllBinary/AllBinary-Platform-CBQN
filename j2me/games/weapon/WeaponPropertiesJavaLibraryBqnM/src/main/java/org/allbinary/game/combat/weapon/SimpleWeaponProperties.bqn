@@ -48,7 +48,7 @@ SimpleWeaponProperties__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimpleWeaponProperties__m_set_1__pO ← {𝕊 ⟨this, p_simpleWeaponProperties⟩:
+SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties ← {𝕊 ⟨this, p_simpleWeaponProperties⟩:
   l_simpleWeaponProperties ← 0
   jrval ← 0
   {𝕤

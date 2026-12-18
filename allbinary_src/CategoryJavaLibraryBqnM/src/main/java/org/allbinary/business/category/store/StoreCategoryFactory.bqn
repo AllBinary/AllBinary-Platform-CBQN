@@ -92,7 +92,7 @@ StoreCategoryFactory__m_getRootInstance_0 ← {𝕊 ⟨this⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreCategoryFactory__m_getRootInstance_1__pO ← {𝕊 ⟨this, p_categoryPath⟩:
+StoreCategoryFactory__m_getRootInstance_1__pO__xAbPath ← {𝕊 ⟨this, p_categoryPath⟩:
   l_categoryPath ← 0
   l_level ← 0
   l_categoryPropertiesFactoryInterface ← 0
@@ -100,7 +100,7 @@ StoreCategoryFactory__m_getRootInstance_1__pO ← {𝕊 ⟨this, p_categoryPath�
   jrval ← 0
   {𝕤
     l_categoryPath ↩ p_categoryPath
-    l_level ↩ (CategoryUtil__s_getPathLevel_1__hO ⟨l_categoryPath⟩)
+    l_level ↩ (CategoryUtil__s_getPathLevel_1__hO__xAbPath ⟨l_categoryPath⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -111,7 +111,7 @@ StoreCategoryFactory__m_getRootInstance_1__pO ← {𝕊 ⟨this, p_categoryPath�
           jrval ↩ (Category__new_2 ⟨l_categoryPropertiesFactoryInterface, l_level⟩)
           "jR" ! 0
           "jB" ! 0
-            l_level ↩ (CategoryUtil__s_getPathLevel_1__hO ⟨l_categoryPath⟩)
+            l_level ↩ (CategoryUtil__s_getPathLevel_1__hO__xAbPath ⟨l_categoryPath⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -130,7 +130,7 @@ StoreCategoryFactory__m_getRootInstance_1__pO ← {𝕊 ⟨this, p_categoryPath�
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreCategoryFactory__m_getRootInstanceFromNode_1__pO ← {𝕊 ⟨this, p_node⟩:
+StoreCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode ← {𝕊 ⟨this, p_node⟩:
   l_node ← 0
   l_categoryPropertiesFactoryInterface ← 0
   l_categoryPath ← 0
@@ -143,11 +143,11 @@ StoreCategoryFactory__m_getRootInstanceFromNode_1__pO ← {𝕊 ⟨this, p_node�
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_categoryPath ↩ (AbPath__new_2 ⟨(CategoryUtil__s_getNameFromNode_1__hO ⟨l_node⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
+          l_categoryPath ↩ (AbPath__new_2 ⟨(CategoryUtil__s_getNameFromNode_1__hO__xNode ⟨l_node⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_level ↩ (CategoryUtil__s_getPathLevel_1__hO ⟨l_categoryPath⟩)
+          l_level ↩ (CategoryUtil__s_getPathLevel_1__hO__xAbPath ⟨l_categoryPath⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

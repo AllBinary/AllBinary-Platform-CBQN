@@ -215,7 +215,7 @@ BillingAddressHelper__m_backup_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
     l_success ↩ (Jr_str ⟨(Jr_lit ⟨"jls_343cbc7789356141"⟩)⟩)
-    l_result ↩ (Jm_backupTable_1__hO ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (BillingAddressesEntity__new_1 ⟨(Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+    l_result ↩ (Jm_backupTable_1__hO__xBillingAddressesEntity ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (BillingAddressesEntity__new_1 ⟨(Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -229,7 +229,7 @@ BillingAddressHelper__m_backup_0 ← {𝕊 ⟨this⟩:
           "jR" ! 0
           "jB" ! 0
             l_success ↩ (Jr_str ⟨(Jr_lit ⟨"jls_343cbc7789356141"⟩)⟩)
-            l_result ↩ (Jm_backupTable_1__hO ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (BillingAddressesEntity__new_1 ⟨(Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+            l_result ↩ (Jm_backupTable_1__hO__xBillingAddressesEntity ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (BillingAddressesEntity__new_1 ⟨(Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -350,7 +350,7 @@ BillingAddressHelper__m_setToShippingAddress_0 ← {𝕊 ⟨this⟩:
             jrval ↩ (Jr_str ⟨(Jr_lit ⟨"jls_e007ffc7b98ad804"⟩)⟩)
             "jR" ! 0
           }, {𝕤
-            (Jm_add_1__hO ⟨(Jm_getInstance_1__hS ⟨l_shippingAddressesEntityFactory, (Jm_getUserName_0 ⟨(BillingAddressHelper__uget_weblisketSession ⟨this⟩)⟩)⟩), l_streetAddress⟩)
+            (Jm_add_1__hO__xStreetAddress ⟨(Jm_getInstance_1__hS ⟨l_shippingAddressesEntityFactory, (Jm_getUserName_0 ⟨(BillingAddressHelper__uget_weblisketSession ⟨this⟩)⟩)⟩), l_streetAddress⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -385,7 +385,7 @@ BillingAddressHelper__m_delete_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
     l_success ↩ (Jr_str ⟨(Jr_lit ⟨"jls_34cecacfbd22b563"⟩)⟩)
-    (Jm_remove_1__hO ⟨(Jm_getInstance_1__hS ⟨(BillingAddressesEntityFactory__s_getInstance_0 ⟨⟩), (Jm_getUserName_0 ⟨(BillingAddressHelper__uget_weblisketSession ⟨this⟩)⟩)⟩), (Integer__new_1 ⟨(Jm_getId_0 ⟨(BillingAddressHelper__uget_streetAddress ⟨this⟩)⟩)⟩)⟩)
+    (Jm_remove_1__hO__xInteger ⟨(Jm_getInstance_1__hS ⟨(BillingAddressesEntityFactory__s_getInstance_0 ⟨⟩), (Jm_getUserName_0 ⟨(BillingAddressHelper__uget_weblisketSession ⟨this⟩)⟩)⟩), (Integer__new_1 ⟨(Jm_getId_0 ⟨(BillingAddressHelper__uget_streetAddress ⟨this⟩)⟩)⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -399,7 +399,7 @@ BillingAddressHelper__m_delete_0 ← {𝕊 ⟨this⟩:
           "jR" ! 0
           "jB" ! 0
             l_success ↩ (Jr_str ⟨(Jr_lit ⟨"jls_34cecacfbd22b563"⟩)⟩)
-            (Jm_remove_1__hO ⟨(Jm_getInstance_1__hS ⟨(BillingAddressesEntityFactory__s_getInstance_0 ⟨⟩), (Jm_getUserName_0 ⟨(BillingAddressHelper__uget_weblisketSession ⟨this⟩)⟩)⟩), (Integer__new_1 ⟨(Jm_getId_0 ⟨(BillingAddressHelper__uget_streetAddress ⟨this⟩)⟩)⟩)⟩)
+            (Jm_remove_1__hO__xInteger ⟨(Jm_getInstance_1__hS ⟨(BillingAddressesEntityFactory__s_getInstance_0 ⟨⟩), (Jm_getUserName_0 ⟨(BillingAddressHelper__uget_weblisketSession ⟨this⟩)⟩)⟩), (Integer__new_1 ⟨(Jm_getId_0 ⟨(BillingAddressHelper__uget_streetAddress ⟨this⟩)⟩)⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

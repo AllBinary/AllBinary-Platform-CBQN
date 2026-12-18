@@ -156,7 +156,7 @@ DeleteValidationView__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 DeleteValidationView__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-DeleteValidationView__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+DeleteValidationView__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

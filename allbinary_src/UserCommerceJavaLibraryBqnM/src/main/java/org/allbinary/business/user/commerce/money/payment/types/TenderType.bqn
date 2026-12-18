@@ -52,7 +52,7 @@ TenderType__new_1 ← {𝕊 ⟨p_name⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TenderType__m_isEqual_1__pO ← {𝕊 ⟨this, p_tenderType⟩:
+TenderType__m_isEqual_1__pO__xTenderType ← {𝕊 ⟨this, p_tenderType⟩:
   l_tenderType ← 0
   l_tenderType ↩ p_tenderType
   ((Jm_compareTo_1__hS ⟨(Jm_toString_0 ⟨this⟩), (Jm_toString_0 ⟨l_tenderType⟩)⟩) = 0) ◶ ⟨{𝕤

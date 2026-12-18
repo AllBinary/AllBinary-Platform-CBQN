@@ -60,7 +60,7 @@ ScoreComparator__new_1 ← {𝕊 ⟨p_isHighestBest⟩:
 ScoreComparator__m_getBestScore_0 ← {𝕊 ⟨this⟩:
   ((0 ≠ (ScoreComparator__uget_isHighestBest ⟨this⟩)) ◶ ⟨{𝕤 ⋄ 0}, {𝕤 ⋄ (Long__sget_MAX_VALUE ⟨⟩)}⟩ @)
 }
-ScoreComparator__m_compare_2__pAA ← {𝕊 ⟨this, p_recordOne, p_recordTwo⟩:
+ScoreComparator__m_compare_2__pAA__xbyteA_byteA ← {𝕊 ⟨this, p_recordOne, p_recordTwo⟩:
   l_recordOne ← 0
   l_recordTwo ← 0
   l_byteArrayInputStreamOne ← 0

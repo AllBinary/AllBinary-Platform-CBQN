@@ -70,12 +70,12 @@ XmlOptionItemsHelperFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-XmlOptionItemsHelperFactory__m_getInstance_2__pOO ← {𝕊 ⟨this, p_hashMap, p_pageContext⟩:
+XmlOptionItemsHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext ← {𝕊 ⟨this, p_hashMap, p_pageContext⟩:
   l_hashMap ← 0
   l_pageContext ← 0
   l_hashMap ↩ p_hashMap
   l_pageContext ↩ p_pageContext
-  (HelperFactory__s_getInstance_4__hSSOO ⟨(XmlOptionItemsHelperFactory__uget_FACTORYNAME ⟨this⟩), (XmlOptionItemsHelperFactory__uget_CLASSNAME ⟨this⟩), l_hashMap, l_pageContext⟩)
+  (HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext ⟨(XmlOptionItemsHelperFactory__uget_FACTORYNAME ⟨this⟩), (XmlOptionItemsHelperFactory__uget_CLASSNAME ⟨this⟩), l_hashMap, l_pageContext⟩)
 }
 # The String literals (UTF-16 code units) of this file
 Jr_deflit ⟨"jls_24a81d7dd3de0cd8", ⟨97, 100, 109, 105, 110, 46, 116, 97, 103, 104, 101, 108, 112, 101, 114, 115, 46, 88, 109, 108, 79, 112, 116, 105, 111, 110, 73, 116, 101, 109, 115, 72, 101, 108, 112, 101, 114⟩⟩

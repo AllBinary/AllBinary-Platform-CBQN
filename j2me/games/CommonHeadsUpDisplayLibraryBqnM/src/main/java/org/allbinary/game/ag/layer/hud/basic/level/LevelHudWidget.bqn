@@ -81,7 +81,7 @@ LevelHudWidget__new_3 ← {𝕊 ⟨p_maxlevel, p_location, p_direction⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LevelHudWidget__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+LevelHudWidget__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -93,7 +93,7 @@ LevelHudWidget__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     "jR" ! 0 = jexc
     (LevelHudWidget__uset_offset ⟨this, (Ji ⟨(+´ ⟨(Jm_charsWidth_3__hAII ⟨l_font, (LevelHudWidget__uget_levelString ⟨this⟩), 0, (Jr_alen ⟨(LevelHudWidget__uget_levelString ⟨this⟩)⟩)⟩), (Jm_getSize_0 ⟨l_font⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (BasicHud__m_updateMeasurement_1__hO ⟨this, l_graphics⟩)
+    (BasicHud__m_updateMeasurement_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -147,7 +147,7 @@ LevelHudWidget__m_isComplete_0 ← {𝕊 ⟨this⟩:
     0
   }⟩ @
 }
-LevelHudWidget__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+LevelHudWidget__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
@@ -157,7 +157,7 @@ LevelHudWidget__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LevelHudWidget__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+LevelHudWidget__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

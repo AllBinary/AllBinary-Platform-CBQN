@@ -36,10 +36,10 @@ ImageHealthGraphic__init_4 ← {𝕊 ⟨this, p_animationInterface, p_healthInte
   l_direction ← 0
   l_imageCacheFactory ← 0
   l_numOfHealth ← 0
-  jfirst_N71179 ← 0
-  jfirst_N71337 ← 0
+  jfirst_N71206 ← 0
+  jfirst_N71364 ← 0
   l_index ← 0
-  jfirst_N71345 ← 0
+  jfirst_N71372 ← 0
   jrval ← 0
   {𝕤
     l_animationInterface ↩ p_animationInterface
@@ -54,11 +54,11 @@ ImageHealthGraphic__init_4 ← {𝕊 ⟨this, p_animationInterface, p_healthInte
     l_imageCacheFactory ↩ (ImageCacheFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_numOfHealth ↩ 0
-    jfirst_N71179 ↩ 1
+    jfirst_N71206 ↩ 1
     {𝕤
       l_numOfHealth ↩ (Ji ⟨(l_numOfHealth + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71179)) @
-    jfirst_N71179 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71206)) @
+    jfirst_N71206 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (≤´ ⟨l_numOfHealth, (ImageHealthGraphic__uget_max ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
@@ -68,28 +68,28 @@ ImageHealthGraphic__init_4 ← {𝕊 ⟨this, p_animationInterface, p_healthInte
           }⍟(jexc ≠ 0) @
             {𝕤
               l_numOfHealth ↩ (Ji ⟨(l_numOfHealth + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71179)) @
-            jfirst_N71179 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71206)) @
+            jfirst_N71206 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
     l_numOfHealth ↩ 0
-    jfirst_N71337 ↩ 1
+    jfirst_N71364 ↩ 1
     {𝕤
       l_numOfHealth ↩ (Ji ⟨(l_numOfHealth + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71337)) @
-    jfirst_N71337 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71364)) @
+    jfirst_N71364 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (≤´ ⟨l_numOfHealth, (ImageHealthGraphic__uget_max ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
           l_index ↩ 0
-          jfirst_N71345 ↩ 1
+          jfirst_N71372 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N71345)) @
-          jfirst_N71345 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N71372)) @
+          jfirst_N71372 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_numOfHealth))) ◶ ⟨0, {𝕤
@@ -99,8 +99,8 @@ ImageHealthGraphic__init_4 ← {𝕊 ⟨this, p_animationInterface, p_healthInte
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N71345)) @
-                  jfirst_N71345 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N71372)) @
+                  jfirst_N71372 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -110,8 +110,8 @@ ImageHealthGraphic__init_4 ← {𝕊 ⟨this, p_animationInterface, p_healthInte
           }⍟(jexc ≠ 0) @
             {𝕤
               l_numOfHealth ↩ (Ji ⟨(l_numOfHealth + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71337)) @
-            jfirst_N71337 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71364)) @
+            jfirst_N71364 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -131,7 +131,7 @@ ImageHealthGraphic__new_4 ← {𝕊 ⟨p_animationInterface, p_healthInterface, 
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageHealthGraphic__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+ImageHealthGraphic__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤

@@ -60,12 +60,12 @@ LayerBounds__new_1 ← {𝕊 ⟨p_rectangle⟩:
 LayerBounds__m_getRectangleP_0 ← {𝕊 ⟨this⟩:
   (LayerBounds__uget_rectangle ⟨this⟩)
 }
-LayerBounds__m_visit_1__pO ← {𝕊 ⟨this, p_boundsVisitorInterface⟩:
+LayerBounds__m_visit_1__pO__xBoundsVisitorInterface ← {𝕊 ⟨this, p_boundsVisitorInterface⟩:
   l_boundsVisitorInterface ← 0
   l_boundsVisitorInterface ↩ p_boundsVisitorInterface
   0
 }
-LayerBounds__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -75,7 +75,7 @@ LayerBounds__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerBounds__m_onBoundsChangeEvent_1__pO ← {𝕊 ⟨this, p_boundsChangeEvent⟩:
+LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent ← {𝕊 ⟨this, p_boundsChangeEvent⟩:
   l_boundsChangeEvent ← 0
   jrval ← 0
   {𝕤

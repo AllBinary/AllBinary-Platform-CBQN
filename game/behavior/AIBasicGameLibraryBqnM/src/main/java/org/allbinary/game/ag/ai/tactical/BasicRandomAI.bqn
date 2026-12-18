@@ -68,7 +68,7 @@ BasicRandomAI__new_4 ← {𝕊 ⟨p_ownerLayerInterface, p_gameInput, p_inputPro
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicRandomAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_repeat ← 0
   l_repeatLikelyhoodIntegerArray ← 0
@@ -76,7 +76,7 @@ BasicRandomAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_size ← 0
   l_likelyhoodIntegerKeyArray ← 0
   l_index ← 0
-  jfirst_N78216 ← 0
+  jfirst_N78309 ← 0
   l_key ← 0
   jrval ← 0
   {𝕤
@@ -98,11 +98,11 @@ BasicRandomAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
         l_size ↩ (Jr_alen ⟨(BasicRandomAI__uget_keyArray ⟨this⟩)⟩)
         l_likelyhoodIntegerKeyArray ↩ 0
         l_index ↩ 0
-        jfirst_N78216 ↩ 1
+        jfirst_N78309 ↩ 1
         {𝕤
           l_index ↩ (Ji ⟨(l_index + 1)⟩)
-        }⍟(¬ (0 ≠ jfirst_N78216)) @
-        jfirst_N78216 ↩ 0
+        }⍟(¬ (0 ≠ jfirst_N78309)) @
+        jfirst_N78309 ↩ 0
         {𝕤
           {𝕤
             (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -125,8 +125,8 @@ BasicRandomAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
               }⍟((≥´ ⟨(Jr_alen ⟨l_likelyhoodIntegerArray⟩), l_key⟩) ◶ ⟨0, {𝕤 ⋄ ((Jr_aget ⟨l_likelyhoodIntegerKeyArray, 0⟩) ≠ 0)}⟩ @) @
                 {𝕤
                   l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                }⍟(¬ (0 ≠ jfirst_N78216)) @
-                jfirst_N78216 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N78309)) @
+                jfirst_N78309 ↩ 0
               1
             }⟩ @
           } •_while_ ⊢ 1

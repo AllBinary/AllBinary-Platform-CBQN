@@ -56,12 +56,12 @@ LogBuffer__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogBuffer__m_add_1__pO ← {𝕊 ⟨this, p_log⟩:
+LogBuffer__m_add_1__pO__xLog ← {𝕊 ⟨this, p_log⟩:
   l_log ← 0
   jrval ← 0
   {𝕤
     l_log ↩ p_log
-    (Jm_add_1__hO ⟨(LogBuffer__uget_logEntryVector ⟨this⟩), l_log⟩)
+    (Jm_add_1__hO__xLog ⟨(LogBuffer__uget_logEntryVector ⟨this⟩), l_log⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -88,7 +88,7 @@ LogBuffer__m_logAll_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_putL_1__hO ⟨(LogBuffer__uget_logUtil ⟨this⟩), l_log⟩)
+          (Jm_putL_1__hO__xLog ⟨(LogBuffer__uget_logUtil ⟨this⟩), l_log⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

@@ -112,12 +112,12 @@ BufferedWriterUtil__m_overwrite_2__pSS ← {𝕊 ⟨this, p_path, p_data⟩:
       (Jm_delete_0 ⟨l_abFile⟩)
       "jR" ! 0 = jexc
     }⟩ @
-    (Jm_write_2__hOS ⟨this, l_abFile, l_data⟩)
+    (Jm_write_2__hOS__xAbFile_String ⟨this, l_abFile, l_data⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BufferedWriterUtil__m_overwrite_2__pOS ← {𝕊 ⟨this, p_abFile, p_data⟩:
+BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String ← {𝕊 ⟨this, p_abFile, p_data⟩:
   l_abFile ← 0
   l_data ← 0
   l_name ← 0
@@ -152,12 +152,12 @@ BufferedWriterUtil__m_overwrite_2__pOS ← {𝕊 ⟨this, p_abFile, p_data⟩:
       (Jm_delete_0 ⟨l_abFile⟩)
       "jR" ! 0 = jexc
     }⟩ @
-    (Jm_write_2__hOS ⟨this, l_abFile, l_data⟩)
+    (Jm_write_2__hOS__xAbFile_String ⟨this, l_abFile, l_data⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BufferedWriterUtil__m_write_2__pOS ← {𝕊 ⟨this, p_abFile, p_data⟩:
+BufferedWriterUtil__m_write_2__pOS__xAbFile_String ← {𝕊 ⟨this, p_abFile, p_data⟩:
   l_abFile ← 0
   l_data ← 0
   l_fileOut ← 0
@@ -165,7 +165,7 @@ BufferedWriterUtil__m_write_2__pOS ← {𝕊 ⟨this, p_abFile, p_data⟩:
   {𝕤
     l_abFile ↩ p_abFile
     l_data ↩ p_data
-    l_fileOut ↩ (BufferedWriter__new_1 ⟨(FileWriter__new_1 ⟨(AbFileNativeUtil__s_get_1__hO ⟨l_abFile⟩)⟩)⟩)
+    l_fileOut ↩ (BufferedWriter__new_1 ⟨(FileWriter__new_1 ⟨(AbFileNativeUtil__s_get_1__hO__xAbFile ⟨l_abFile⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_write_3__hSII ⟨l_fileOut, l_data, 0, (Jm_length_0 ⟨l_data⟩)⟩)
     "jR" ! 0 = jexc

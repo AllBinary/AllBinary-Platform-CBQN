@@ -66,7 +66,7 @@ NullRTSLayer__m_getName_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullRTSLayer__m_processInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
+NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_layerManager⟩:
   l_layerManager ← 0
   jrval ← 0
   {𝕤
@@ -100,7 +100,7 @@ NullRTSLayer__m_getCurrentScrollSelectionForm_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO ← {𝕊 ⟨this, p_currentScrollSelectionForm⟩:
+NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm ← {𝕊 ⟨this, p_currentScrollSelectionForm⟩:
   l_currentScrollSelectionForm ← 0
   jrval ← 0
   {𝕤
@@ -126,7 +126,7 @@ NullRTSLayer__m_getPlayerGameInput_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullRTSLayer__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -136,7 +136,7 @@ NullRTSLayer__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullRTSLayer__m_onDestroyed_1__pO ← {𝕊 ⟨this, p_destroyedEvent⟩:
+NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent ← {𝕊 ⟨this, p_destroyedEvent⟩:
   l_destroyedEvent ← 0
   jrval ← 0
   {𝕤
@@ -146,7 +146,7 @@ NullRTSLayer__m_onDestroyed_1__pO ← {𝕊 ⟨this, p_destroyedEvent⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullRTSLayer__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   jrval ← 0
   {𝕤
@@ -167,7 +167,7 @@ NullRTSLayer__m_getCapital_0 ← {𝕊 ⟨this⟩:
 NullRTSLayer__m_getRTSFormInput_0 ← {𝕊 ⟨this⟩:
   (NullRTSFormInputFactory__s_getInstance_0 ⟨⟩)
 }
-NullRTSLayer__m_add_1__pO ← {𝕊 ⟨this, p_sound⟩:
+NullRTSLayer__m_add_1__pO__xSound ← {𝕊 ⟨this, p_sound⟩:
   l_sound ← 0
   jrval ← 0
   {𝕤

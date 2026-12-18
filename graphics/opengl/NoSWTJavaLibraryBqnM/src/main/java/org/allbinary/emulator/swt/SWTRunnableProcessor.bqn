@@ -62,7 +62,7 @@ SWTRunnableProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (SWTRunnableProcessor__clinit ⟨⟩)
   (SWTRunnableProcessor__sget_instanceR ⟨⟩)
 }
-SWTRunnableProcessor__m_process_1__pO ← {𝕊 ⟨this, p_display⟩:
+SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay ← {𝕊 ⟨this, p_display⟩:
   l_display ← 0
   l_display ↩ p_display
   0

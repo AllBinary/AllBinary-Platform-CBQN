@@ -70,12 +70,12 @@ RepaintBehavior__s_getInstance_0 ← {𝕊 ⟨⟩:
   (RepaintBehavior__clinit ⟨⟩)
   (RepaintBehavior__sget_instance ⟨⟩)
 }
-RepaintBehavior__m_repaint_1__pO ← {𝕊 ⟨this, p_canvas⟩:
+RepaintBehavior__m_repaint_1__pO__xCanvas ← {𝕊 ⟨this, p_canvas⟩:
   l_canvas ← 0
   l_canvas ↩ p_canvas
   0
 }
-RepaintBehavior__m_onChangeRepaint_1__pO ← {𝕊 ⟨this, p_canvas⟩:
+RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas ← {𝕊 ⟨this, p_canvas⟩:
   l_canvas ← 0
   l_features ← 0
   l_openGLFeatureFactory ← 0

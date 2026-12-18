@@ -50,7 +50,7 @@ SourceCollisionHelper__new_1 ← {𝕊 ⟨p_layerInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SourceCollisionHelper__m_isCollidable_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_layerInterface ↩ p_layerInterface
   (≠´ ⟨(SourceCollisionHelper__uget_sourceLayerInterface ⟨this⟩), l_layerInterface⟩) ◶ ⟨{𝕤

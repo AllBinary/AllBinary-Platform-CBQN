@@ -68,7 +68,7 @@ PathAnimation__new_2 ← {𝕊 ⟨p_pathFindingLayer, p_linePathAnimation⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathAnimation__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
+PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
   l_allBinaryGameLayerManager ← 0
   l_allBinaryGameLayerManager ↩ p_allBinaryGameLayerManager
   (PathAnimation__uset_allBinaryGameLayerManagerP ⟨this, l_allBinaryGameLayerManager⟩)
@@ -77,7 +77,7 @@ PathAnimation__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBina
 PathAnimation__m_nextFrame_0 ← {𝕊 ⟨this⟩:
   0
 }
-PathAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+PathAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -93,7 +93,7 @@ PathAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_point ← 0
   l_start ← 0
   l_index ← 0
-  jfirst_N76923 ← 0
+  jfirst_N76938 ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
@@ -132,16 +132,16 @@ PathAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
               l_point ↩ 0
               l_start ↩ (Ji ⟨(l_size - 2)⟩)
               l_index ↩ 0
-              jfirst_N76923 ↩ 1
+              jfirst_N76938 ↩ 1
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N76923)) @
-              jfirst_N76923 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N76938)) @
+              jfirst_N76938 ↩ 0
               {𝕤
                 {𝕤
                   (¬ (¬ (<´ ⟨l_index, (Ji ⟨(l_size - 1)⟩)⟩))) ◶ ⟨0, {𝕤
                     (l_index = l_start) ◶ ⟨{𝕤
-                      (0 ≠ (Jm_isVisited_1__hO ⟨l_geographicMapCellHistory, l_geographicMapCellPosition⟩)) ◶ ⟨{𝕤
+                      (0 ≠ (Jm_isVisited_1__hO__xGeographicMapCellPosition ⟨l_geographicMapCellHistory, l_geographicMapCellPosition⟩)) ◶ ⟨{𝕤
                         (Jm_setBasicColorP_1__hO ⟨this, (PathAnimation__uget_middleColor ⟨this⟩)⟩)
                         {𝕤
                           "jB" ! 0
@@ -186,14 +186,14 @@ PathAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
-                    (Jm_paint_4__hOOOO ⟨(PathAnimation__uget_linePathAnimation ⟨this⟩), l_graphics, l_point, l_nextPoint, l_tiledLayer⟩)
+                    (Jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer ⟨(PathAnimation__uget_linePathAnimation ⟨this⟩), l_graphics, l_point, l_nextPoint, l_tiledLayer⟩)
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
                       {𝕤
                         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                      }⍟(¬ (0 ≠ jfirst_N76923)) @
-                      jfirst_N76923 ↩ 0
+                      }⍟(¬ (0 ≠ jfirst_N76938)) @
+                      jfirst_N76938 ↩ 0
                     1
                   }⟩ @
                 } •_while_ ⊢ 1

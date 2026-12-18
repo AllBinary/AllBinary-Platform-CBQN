@@ -183,7 +183,7 @@ LoggingInitInfo__s_getTypeList_0 ← {𝕊 ⟨⟩:
   l_allLogTypeVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N67701 ← 0
+  jfirst_N67803 ← 0
   l_logConfigInfo ← 0
   l_logTypeVector ← 0
   jrval ← 0
@@ -196,11 +196,11 @@ LoggingInitInfo__s_getTypeList_0 ← {𝕊 ⟨⟩:
     l_size ↩ (Jm_size_0 ⟨(LoggingInitInfo__sget_logConfigInfoList ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N67701 ↩ 1
+    jfirst_N67803 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N67701)) @
-    jfirst_N67701 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N67803)) @
+    jfirst_N67803 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -213,15 +213,15 @@ LoggingInitInfo__s_getTypeList_0 ← {𝕊 ⟨⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_addAllList_1__hO ⟨l_allLogTypeVector, l_logTypeVector⟩)
+            (Jm_addAllList_1__hO__xBasicArrayList ⟨l_allLogTypeVector, l_logTypeVector⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_isEnabled_0 ⟨l_logConfigInfo⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N67701)) @
-            jfirst_N67701 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N67803)) @
+            jfirst_N67803 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

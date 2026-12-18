@@ -74,14 +74,14 @@ ImageMiniMapLayer__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageMiniMapLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+ImageMiniMapLayer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
     (Jm_drawImage_4__hOUUI ⟨l_graphics, (ImageMiniMapLayer__uget_image ⟨this⟩), (ImageMiniMapLayer__uget_x ⟨this⟩), (ImageMiniMapLayer__uget_y ⟨this⟩), (ImageMiniMapLayer__uget_anchor ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_paintDots_1__hO ⟨this, l_graphics⟩)
+    (Jm_paintDots_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

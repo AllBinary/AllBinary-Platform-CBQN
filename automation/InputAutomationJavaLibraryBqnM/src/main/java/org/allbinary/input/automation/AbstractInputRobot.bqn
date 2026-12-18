@@ -42,7 +42,7 @@ AbstractInputRobot__init_1 ← {𝕊 ⟨this, p_helpSet⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (AbstractInputRobot__initFields ⟨this⟩)
-    (Jm_setHelpSet_1__hO ⟨this, l_helpSet⟩)
+    (Jm_setHelpSet_1__hO__xHelpSet ⟨this, l_helpSet⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -61,7 +61,7 @@ AbstractInputRobot__new_1 ← {𝕊 ⟨p_helpSet⟩:
 AbstractInputRobot__m_getHelpSet_0 ← {𝕊 ⟨this⟩:
   (AbstractInputRobot__uget_helpSet ⟨this⟩)
 }
-AbstractInputRobot__m_mouseMove_1__pO ← {𝕊 ⟨this, p_point⟩:
+AbstractInputRobot__m_mouseMove_1__pO__xPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   jrval ← 0
   {𝕤
@@ -73,7 +73,7 @@ AbstractInputRobot__m_mouseMove_1__pO ← {𝕊 ⟨this, p_point⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbstractInputRobot__m_mouseMoveToTarget_3__pOOO ← {𝕊 ⟨this, p_rectangle, p_x, p_y⟩:
+AbstractInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer ← {𝕊 ⟨this, p_rectangle, p_x, p_y⟩:
   l_rectangle ← 0
   l_x ← 0
   l_y ← 0
@@ -83,7 +83,7 @@ AbstractInputRobot__m_mouseMoveToTarget_3__pOOO ← {𝕊 ⟨this, p_rectangle, 
     l_rectangle ↩ p_rectangle
     l_x ↩ p_x
     l_y ↩ p_y
-    l_point ↩ (PointHelper__s_getCenterPoint_1__hO ⟨l_rectangle⟩)
+    l_point ↩ (PointHelper__s_getCenterPoint_1__hO__xRectangle ⟨l_rectangle⟩)
     "jR" ! 0 = jexc
     (Jm_mouseMove_2__hUU ⟨this, (Jladd ⟨(Jgetf_x ⟨l_point⟩), l_x⟩), (Jladd ⟨(Jgetf_y ⟨l_point⟩), l_y⟩)⟩)
     "jR" ! 0 = jexc
@@ -92,17 +92,17 @@ AbstractInputRobot__m_mouseMoveToTarget_3__pOOO ← {𝕊 ⟨this, p_rectangle, 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbstractInputRobot__m_mouseMoveToTarget_1__pO ← {𝕊 ⟨this, p_rectangle⟩:
+AbstractInputRobot__m_mouseMoveToTarget_1__pO__xRectangle ← {𝕊 ⟨this, p_rectangle⟩:
   l_rectangle ← 0
   jrval ← 0
   {𝕤
     l_rectangle ↩ p_rectangle
-    (Jm_mouseMoveToTarget_3__hOII ⟨this, l_rectangle, 0, 0⟩)
+    (Jm_mouseMoveToTarget_3__hOII__xRectangle_int_int ⟨this, l_rectangle, 0, 0⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbstractInputRobot__m_mouseMove_2__pOO ← {𝕊 ⟨this, p_x, p_y⟩:
+AbstractInputRobot__m_mouseMove_2__pOO__xInteger_Integer ← {𝕊 ⟨this, p_x, p_y⟩:
   l_x ← 0
   l_y ← 0
   jrval ← 0
@@ -114,7 +114,7 @@ AbstractInputRobot__m_mouseMove_2__pOO ← {𝕊 ⟨this, p_x, p_y⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbstractInputRobot__m_setHelpSet_1__pO ← {𝕊 ⟨this, p_helpSet⟩:
+AbstractInputRobot__m_setHelpSet_1__pO__xHelpSet ← {𝕊 ⟨this, p_helpSet⟩:
   l_helpSet ← 0
   l_helpSet ↩ p_helpSet
   (AbstractInputRobot__uset_helpSet ⟨this, l_helpSet⟩)

@@ -75,7 +75,7 @@ HealthBarThreedAnimation__m_updateColor_0 ← {𝕊 ⟨this⟩:
   l_colorBufferList ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N73483 ← 0
+  jfirst_N73510 ← 0
   jrval ← 0
   {𝕤
     l_colorBufferList ↩ (Jm_getColor4BufferList_0 ⟨(Jm_getVertices_0 ⟨(HealthBarThreedAnimation__uget_rectangle ⟨this⟩)⟩)⟩)
@@ -83,8 +83,8 @@ HealthBarThreedAnimation__m_updateColor_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨l_colorBufferList⟩)
     "jR" ! 0 = jexc
     l_index ↩ l_size
-    jfirst_N73483 ↩ 1
-    jfirst_N73483 ↩ 0
+    jfirst_N73510 ↩ 1
+    jfirst_N73510 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -92,7 +92,7 @@ HealthBarThreedAnimation__m_updateColor_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N73483 ↩ 0
+            jfirst_N73510 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -114,8 +114,8 @@ HealthBarThreedAnimation__m_updateSize_0 ← {𝕊 ⟨this⟩:
   l_width5 ← 0
   l_height5 ← 0
   l_index ← 0
-  jfirst_N74046 ← 0
-  jfirst_N74054 ← 0
+  jfirst_N74073 ← 0
+  jfirst_N74081 ← 0
   jrval ← 0
   {𝕤
     l_number3dBufferList ↩ (Jm_getPointsOnFacesNumber3dBufferList_0 ⟨(Jm_getVertices_0 ⟨(HealthBarThreedAnimation__uget_rectangle ⟨this⟩)⟩)⟩)
@@ -132,20 +132,20 @@ HealthBarThreedAnimation__m_updateSize_0 ← {𝕊 ⟨this⟩:
     l_height5 ↩ (Jr_f32 ⟨((Jr_f32 ⟨l_height⟩) ÷ 2.0)⟩)
     l_index ↩ 0
     l_row ↩ 0
-    jfirst_N74046 ↩ 1
+    jfirst_N74073 ↩ 1
     {𝕤
       l_row ↩ (Ji ⟨(l_row + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N74046)) @
-    jfirst_N74046 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N74073)) @
+    jfirst_N74073 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_row ≤ l_segsH))) ◶ ⟨0, {𝕤
           l_col ↩ 0
-          jfirst_N74054 ↩ 1
+          jfirst_N74081 ↩ 1
           {𝕤
             l_col ↩ (Ji ⟨(l_col + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N74054)) @
-          jfirst_N74054 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N74081)) @
+          jfirst_N74081 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_col ≤ l_segsW))) ◶ ⟨0, {𝕤
@@ -155,8 +155,8 @@ HealthBarThreedAnimation__m_updateSize_0 ← {𝕊 ⟨this⟩:
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_col ↩ (Ji ⟨(l_col + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N74054)) @
-                  jfirst_N74054 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N74081)) @
+                  jfirst_N74081 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -166,8 +166,8 @@ HealthBarThreedAnimation__m_updateSize_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_row ↩ (Ji ⟨(l_row + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74046)) @
-            jfirst_N74046 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N74073)) @
+            jfirst_N74073 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -190,7 +190,7 @@ HealthBarThreedAnimation__m_onHealthChange_1__pI ← {𝕊 ⟨this, p_newX2⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII ← {𝕊 ⟨this, p_graphics, p_x, p_y, p_z⟩:
+HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y, p_z⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0

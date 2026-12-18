@@ -76,7 +76,7 @@ CategoryProperties__init_b_1 ← {𝕊 ⟨this, p_node⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (CategoryProperties__initFields ⟨this⟩)
-    (CategoryProperties__uset_category ⟨this, (CategoryUtil__s_getNameFromNode_1__hO ⟨l_node⟩)⟩)
+    (CategoryProperties__uset_category ⟨this, (CategoryUtil__s_getNameFromNode_1__hO__xNode ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -128,7 +128,7 @@ CategoryProperties__m_getKey_0 ← {𝕊 ⟨this⟩:
 CategoryProperties__m_getValue_0 ← {𝕊 ⟨this⟩:
   (CategoryProperties__uget_category ⟨this⟩)
 }
-CategoryProperties__m_getPath_1__pO ← {𝕊 ⟨this, p_categoryHierarchyInterface⟩:
+CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface ← {𝕊 ⟨this, p_categoryHierarchyInterface⟩:
   l_categoryHierarchyInterface ← 0
   l_abPathData ← 0
   l_pathStringBuffer ← 0
@@ -137,7 +137,7 @@ CategoryProperties__m_getPath_1__pO ← {𝕊 ⟨this, p_categoryHierarchyInterf
   l_depthIndex ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N72457 ← 0
+  jfirst_N73755 ← 0
   jrval ← 0
   {𝕤
     l_categoryHierarchyInterface ↩ p_categoryHierarchyInterface
@@ -199,11 +199,11 @@ CategoryProperties__m_getPath_1__pO ← {𝕊 ⟨this, p_categoryHierarchyInterf
     l_size ↩ (Jm_size_0 ⟨l_list⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N72457 ↩ 1
+    jfirst_N73755 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72457)) @
-    jfirst_N72457 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73755)) @
+    jfirst_N73755 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -213,8 +213,8 @@ CategoryProperties__m_getPath_1__pO ← {𝕊 ⟨this, p_categoryHierarchyInterf
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72457)) @
-            jfirst_N72457 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73755)) @
+            jfirst_N73755 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -279,7 +279,7 @@ CategoryProperties__m_toVector_0 ← {𝕊 ⟨this⟩:
 CategoryProperties__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-CategoryProperties__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+CategoryProperties__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

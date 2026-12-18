@@ -100,7 +100,7 @@ BasicDecimal__m_setlong_1__pL ← {𝕊 ⟨this, p_value⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicDecimal__m_set_1__pO ← {𝕊 ⟨this, p_bigDecimal⟩:
+BasicDecimal__m_set_1__pO__xBasicDecimal ← {𝕊 ⟨this, p_bigDecimal⟩:
   l_bigDecimal ← 0
   jrval ← 0
   {𝕤
@@ -134,7 +134,7 @@ BasicDecimal__m_addlong_1__pL ← {𝕊 ⟨this, p_value⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicDecimal__m_add_1__pO ← {𝕊 ⟨this, p_bigDecimal⟩:
+BasicDecimal__m_add_1__pO__xBasicDecimal ← {𝕊 ⟨this, p_bigDecimal⟩:
   l_bigDecimal ← 0
   jrval ← 0
   {𝕤
@@ -168,7 +168,7 @@ BasicDecimal__m_subtractlong_1__pL ← {𝕊 ⟨this, p_value⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicDecimal__m_subtract_1__pO ← {𝕊 ⟨this, p_bigDecimal⟩:
+BasicDecimal__m_subtract_1__pO__xBasicDecimal ← {𝕊 ⟨this, p_bigDecimal⟩:
   l_bigDecimal ← 0
   jrval ← 0
   {𝕤
@@ -202,7 +202,7 @@ BasicDecimal__m_multiplylong_1__pL ← {𝕊 ⟨this, p_value⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicDecimal__m_multiply_1__pO ← {𝕊 ⟨this, p_bigDecimal⟩:
+BasicDecimal__m_multiply_1__pO__xBasicDecimal ← {𝕊 ⟨this, p_bigDecimal⟩:
   l_bigDecimal ← 0
   jrval ← 0
   {𝕤
@@ -236,7 +236,7 @@ BasicDecimal__m_dividelong_1__pL ← {𝕊 ⟨this, p_value⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicDecimal__m_divide_1__pO ← {𝕊 ⟨this, p_bigDecimal⟩:
+BasicDecimal__m_divide_1__pO__xBasicDecimal ← {𝕊 ⟨this, p_bigDecimal⟩:
   l_bigDecimal ← 0
   jrval ← 0
   {𝕤

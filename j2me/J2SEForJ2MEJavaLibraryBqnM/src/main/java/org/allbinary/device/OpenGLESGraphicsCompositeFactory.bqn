@@ -68,7 +68,7 @@ OpenGLESGraphicsCompositeFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (OpenGLESGraphicsCompositeFactory__clinit ⟨⟩)
   (OpenGLESGraphicsCompositeFactory__sget_instance ⟨⟩)
 }
-OpenGLESGraphicsCompositeFactory__m_set_1__pO ← {𝕊 ⟨this, p_openGLESGraphicsFactory⟩:
+OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory ← {𝕊 ⟨this, p_openGLESGraphicsFactory⟩:
   l_openGLESGraphicsFactory ← 0
   l_openGLESGraphicsFactory ↩ p_openGLESGraphicsFactory
   (OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory ⟨this, l_openGLESGraphicsFactory⟩)

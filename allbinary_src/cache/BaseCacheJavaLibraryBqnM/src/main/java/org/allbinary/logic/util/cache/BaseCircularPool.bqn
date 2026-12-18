@@ -66,7 +66,7 @@ BaseCircularPool__m_getNextInstance_0 ← {𝕊 ⟨this⟩:
     l_anyType
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseCircularPool__m_init_1__pO ← {𝕊 ⟨this, p_allBinaryObjectFactoryInterface⟩:
+BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface ← {𝕊 ⟨this, p_allBinaryObjectFactoryInterface⟩:
   l_allBinaryObjectFactoryInterface ← 0
   l_size ← 0
   l_index ← 0

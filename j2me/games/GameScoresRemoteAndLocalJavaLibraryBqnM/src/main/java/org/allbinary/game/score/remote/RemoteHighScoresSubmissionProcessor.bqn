@@ -58,7 +58,7 @@ RemoteHighScoresSubmissionProcessor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RemoteHighScoresSubmissionProcessor__m_process_3__pOOO ← {𝕊 ⟨this, p_remoteHighScores, p_abeClientInformation, p_highScore⟩:
+RemoteHighScoresSubmissionProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInformationInterface_HighScore ← {𝕊 ⟨this, p_remoteHighScores, p_abeClientInformation, p_highScore⟩:
   l_remoteHighScores ← 0
   l_abeClientInformation ← 0
   l_highScore ← 0
@@ -125,7 +125,7 @@ RemoteHighScoresSubmissionProcessor__m_process_3__pOOO ← {𝕊 ⟨this, p_remo
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_update_1__hO ⟨l_remoteHighScores, l_resultHashtable⟩)
+            (Jm_update_1__hO__xABHashtable ⟨l_remoteHighScores, l_resultHashtable⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

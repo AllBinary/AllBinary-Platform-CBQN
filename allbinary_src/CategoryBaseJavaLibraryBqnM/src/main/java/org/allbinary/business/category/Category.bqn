@@ -186,23 +186,23 @@ Category__m_getWebAppPath_0 ← {𝕊 ⟨this⟩:
 Category__m_getPath_0 ← {𝕊 ⟨this⟩:
   (Jm_getPath_1__hO ⟨(Category__uget_categoryPropertiesInterface ⟨this⟩), (Category__uget_categoryHierarchyInterface ⟨this⟩)⟩)
 }
-Category__m_addChildProperty_1__pO ← {𝕊 ⟨this, p_categoryPropertiesInterface⟩:
+Category__m_addChildProperty_1__pO__xCategoryPropertiesInterface ← {𝕊 ⟨this, p_categoryPropertiesInterface⟩:
   l_categoryPropertiesInterface ← 0
   jrval ← 0
   {𝕤
     l_categoryPropertiesInterface ↩ p_categoryPropertiesInterface
     (Jm_add_1__hO ⟨(Category__uget_typeVector ⟨this⟩), (Category__uget_PROPERTIES ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(Category__uget_childCategoryVector ⟨this⟩), l_categoryPropertiesInterface⟩)
+    (Jm_add_1__hO__xCategoryPropertiesInterface ⟨(Category__uget_childCategoryVector ⟨this⟩), l_categoryPropertiesInterface⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Category__m_addChild_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
+Category__m_addChild_1__pO__xCategoryInterface ← {𝕊 ⟨this, p_categoryInterface⟩:
   l_categoryInterface ← 0
   l_childCategoryHierarchyInterface ← 0
   jrval ← 0
   {𝕤
     l_categoryInterface ↩ p_categoryInterface
-    (Jm_removeDuplicateChild_1__hO ⟨this, l_categoryInterface⟩)
+    (Jm_removeDuplicateChild_1__hO__xCategoryInterface ⟨this, l_categoryInterface⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_putF_3__hSOS ⟨(Category__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_0c7af7078d2e2782"⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_30c18f874cdf21f4"⟩)⟩)⟩)
@@ -214,23 +214,23 @@ Category__m_addChild_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
     "jR" ! 0 = jexc
     (Jm_setRoot_1__hU ⟨l_childCategoryHierarchyInterface, (Jm_getRoot_0 ⟨(Jm_getHierarchy_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setHierarchy_1__hO ⟨l_categoryInterface, l_childCategoryHierarchyInterface⟩)
+    (Jm_setHierarchy_1__hO__xCategoryHierarchyInterface ⟨l_categoryInterface, l_childCategoryHierarchyInterface⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(Category__uget_typeVector ⟨this⟩), (Category__uget_CATEGORY ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(Category__uget_childCategoryVector ⟨this⟩), l_categoryInterface⟩)
+    (Jm_add_1__hO__xCategoryInterface ⟨(Category__uget_childCategoryVector ⟨this⟩), l_categoryInterface⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 Category__m_getChildNodes_0 ← {𝕊 ⟨this⟩:
   (Category__uget_childCategoryVector ⟨this⟩)
 }
-Category__m_removeChild_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
+Category__m_removeChild_1__pO__xCategoryInterface ← {𝕊 ⟨this, p_categoryInterface⟩:
   l_categoryInterface ← 0
   l_removalVector ← 0
   l_bool_return ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N73825 ← 0
+  jfirst_N75123 ← 0
   l_anyType ← 0
   l_currentCategoryInterface ← 0
   jrval ← 0
@@ -242,11 +242,11 @@ Category__m_removeChild_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
     l_size ↩ (Jm_size_0 ⟨(Category__uget_childCategoryVector ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N73825 ↩ 1
+    jfirst_N75123 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73825)) @
-    jfirst_N73825 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75123)) @
+    jfirst_N75123 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -257,7 +257,7 @@ Category__m_removeChild_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
             }⍟(jexc ≠ 0) @
             l_currentCategoryInterface ↩ l_anyType
             {𝕤
-              (Jm_add_1__hO ⟨l_removalVector, l_currentCategoryInterface⟩)
+              (Jm_add_1__hO__xCategoryInterface ⟨l_removalVector, l_currentCategoryInterface⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -266,23 +266,23 @@ Category__m_removeChild_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
           }⍟(=´ ⟨(Category__uget_CATEGORY ⟨this⟩), (Jm_get_1__hI ⟨(Category__uget_typeVector ⟨this⟩), l_index⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73825)) @
-            jfirst_N73825 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75123)) @
+            jfirst_N75123 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_removal_1__hO ⟨this, l_removalVector⟩)
+    (Jm_removal_1__hO__xBasicArrayList ⟨this, l_removalVector⟩)
     "jR" ! 0 = jexc
     l_bool_return
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Category__m_removal_1__pO ← {𝕊 ⟨this, p_removalVector⟩:
+Category__m_removal_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_removalVector⟩:
   l_removalVector ← 0
   l_removalSize ← 0
   l_index ← 0
-  jfirst_N74329 ← 0
+  jfirst_N75627 ← 0
   l_anyType ← 0
   l_objectIndex ← 0
   jrval ← 0
@@ -291,11 +291,11 @@ Category__m_removal_1__pO ← {𝕊 ⟨this, p_removalVector⟩:
     l_removalSize ↩ (Jm_size_0 ⟨l_removalVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N74329 ↩ 1
+    jfirst_N75627 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N74329)) @
-    jfirst_N74329 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75627)) @
+    jfirst_N75627 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_removalSize))) ◶ ⟨0, {𝕤
@@ -303,7 +303,7 @@ Category__m_removal_1__pO ← {𝕊 ⟨this, p_removalVector⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_objectIndex ↩ (Jm_indexOf_1__hO ⟨(Category__uget_childCategoryVector ⟨this⟩), l_anyType⟩)
+          l_objectIndex ↩ (Jm_indexOf_1__hO__xAny ⟨(Category__uget_childCategoryVector ⟨this⟩), l_anyType⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -317,8 +317,8 @@ Category__m_removal_1__pO ← {𝕊 ⟨this, p_removalVector⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74329)) @
-            jfirst_N74329 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75627)) @
+            jfirst_N75627 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -327,13 +327,13 @@ Category__m_removal_1__pO ← {𝕊 ⟨this, p_removalVector⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Category__m_removeDuplicateChild_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩:
+Category__m_removeDuplicateChild_1__pO__xCategoryInterface ← {𝕊 ⟨this, p_categoryInterface⟩:
   l_categoryInterface ← 0
   l_removalVector ← 0
   l_bool_return ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N74749 ← 0
+  jfirst_N76047 ← 0
   l_anyType ← 0
   l_categoryPropertiesInterface ← 0
   l_existingCategoryInterface ← 0
@@ -346,11 +346,11 @@ Category__m_removeDuplicateChild_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩
     l_size ↩ (Jm_size_0 ⟨(Category__uget_childCategoryVector ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N74749 ↩ 1
+    jfirst_N76047 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N74749)) @
-    jfirst_N74749 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N76047)) @
+    jfirst_N76047 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -366,7 +366,7 @@ Category__m_removeDuplicateChild_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
               {𝕤
-                (Jm_add_1__hO ⟨l_removalVector, l_existingCategoryInterface⟩)
+                (Jm_add_1__hO__xCategoryInterface ⟨l_removalVector, l_existingCategoryInterface⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -377,7 +377,7 @@ Category__m_removeDuplicateChild_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩
           }, {𝕤
             l_categoryPropertiesInterface ↩ l_anyType
             {𝕤
-              (Jm_add_1__hO ⟨l_removalVector, l_categoryPropertiesInterface⟩)
+              (Jm_add_1__hO__xCategoryPropertiesInterface ⟨l_removalVector, l_categoryPropertiesInterface⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -387,14 +387,14 @@ Category__m_removeDuplicateChild_1__pO ← {𝕊 ⟨this, p_categoryInterface⟩
           }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74749)) @
-            jfirst_N74749 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76047)) @
+            jfirst_N76047 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_removal_1__hO ⟨this, l_removalVector⟩)
+    (Jm_removal_1__hO__xBasicArrayList ⟨this, l_removalVector⟩)
     "jR" ! 0 = jexc
     l_bool_return
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -416,7 +416,7 @@ Category__m_isLeaf_0 ← {𝕊 ⟨this⟩:
 Category__m_getProperties_0 ← {𝕊 ⟨this⟩:
   (Category__uget_categoryPropertiesInterface ⟨this⟩)
 }
-Category__m_setProperties_1__pO ← {𝕊 ⟨this, p_categoryPropertiesInterface⟩:
+Category__m_setProperties_1__pO__xCategoryPropertiesInterface ← {𝕊 ⟨this, p_categoryPropertiesInterface⟩:
   l_categoryPropertiesInterface ← 0
   l_categoryPropertiesInterface ↩ p_categoryPropertiesInterface
   (Category__uset_categoryPropertiesInterface ⟨this, l_categoryPropertiesInterface⟩)
@@ -425,7 +425,7 @@ Category__m_setProperties_1__pO ← {𝕊 ⟨this, p_categoryPropertiesInterface
 Category__m_getHierarchy_0 ← {𝕊 ⟨this⟩:
   (Category__uget_categoryHierarchyInterface ⟨this⟩)
 }
-Category__m_setHierarchy_1__pO ← {𝕊 ⟨this, p_categoryHierarchyInterface⟩:
+Category__m_setHierarchy_1__pO__xCategoryHierarchyInterface ← {𝕊 ⟨this, p_categoryHierarchyInterface⟩:
   l_categoryHierarchyInterface ← 0
   l_categoryHierarchyInterface ↩ p_categoryHierarchyInterface
   (Category__uset_categoryHierarchyInterface ⟨this, l_categoryHierarchyInterface⟩)
@@ -434,7 +434,7 @@ Category__m_setHierarchy_1__pO ← {𝕊 ⟨this, p_categoryHierarchyInterface�
 Category__m_isValid_0 ← {𝕊 ⟨this⟩:
   l_size ← 0
   l_index ← 0
-  jfirst_N75971 ← 0
+  jfirst_N77269 ← 0
   l_anyType ← 0
   l_categoryPropertiesInterface ← 0
   l_categoryInterface ← 0
@@ -444,11 +444,11 @@ Category__m_isValid_0 ← {𝕊 ⟨this⟩:
       l_size ↩ (Jm_size_0 ⟨(Category__uget_childCategoryVector ⟨this⟩)⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N75971 ↩ 1
+      jfirst_N77269 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N75971)) @
-      jfirst_N75971 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N77269)) @
+      jfirst_N77269 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -473,8 +473,8 @@ Category__m_isValid_0 ← {𝕊 ⟨this⟩:
             }⟩ @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N75971)) @
-              jfirst_N75971 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N77269)) @
+              jfirst_N77269 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -489,7 +489,7 @@ Category__m_isValid_0 ← {𝕊 ⟨this⟩:
 Category__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-Category__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+Category__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

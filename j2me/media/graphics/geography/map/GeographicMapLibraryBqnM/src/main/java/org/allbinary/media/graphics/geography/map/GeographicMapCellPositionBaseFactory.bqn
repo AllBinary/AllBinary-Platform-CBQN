@@ -47,7 +47,7 @@ GeographicMapCellPositionBaseFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellPositionBaseFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_geographicMapInterface⟩:
+GeographicMapCellPositionBaseFactory__m_getInstance_1__pO__xBasicGeographicMap ← {𝕊 ⟨this, p_geographicMapInterface⟩:
   l_geographicMapInterface ← 0
   l_geographicMapInterface ↩ p_geographicMapInterface
   (BasicGeographicMapCellPositionFactory__new_1 ⟨l_geographicMapInterface⟩)

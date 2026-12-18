@@ -48,7 +48,7 @@ Movement__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Movement__m_init_3__pOII ← {𝕊 ⟨this, p_speedBasicDecimal, p_angle, p_otherAngle⟩:
+Movement__m_init_3__pOII__xBasicDecimal_int_int ← {𝕊 ⟨this, p_speedBasicDecimal, p_angle, p_otherAngle⟩:
   l_speedBasicDecimal ← 0
   l_angle ← 0
   l_otherAngle ← 0
@@ -57,7 +57,7 @@ Movement__m_init_3__pOII ← {𝕊 ⟨this, p_speedBasicDecimal, p_angle, p_othe
   l_otherAngle ↩ p_otherAngle
   0
 }
-Movement__m_process_1__pO ← {𝕊 ⟨this, p_layer⟩:
+Movement__m_process_1__pO__xAllBinaryGameLayer ← {𝕊 ⟨this, p_layer⟩:
   l_layer ← 0
   l_layer ↩ p_layer
   0

@@ -282,7 +282,7 @@ AndroidKeyFactory__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidKeyFactory__m_isSubmission_1__pO ← {𝕊 ⟨this, p_input⟩:
+AndroidKeyFactory__m_isSubmission_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (AndroidKeyFactory__uget_ENTER ⟨this⟩)⟩) ◶ ⟨{𝕤
@@ -295,12 +295,12 @@ AndroidKeyFactory__m_isSubmission_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-AndroidKeyFactory__m_isDelete_1__pO ← {𝕊 ⟨this, p_input⟩:
+AndroidKeyFactory__m_isDelete_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   0
 }
-AndroidKeyFactory__m_isBackSpace_1__pO ← {𝕊 ⟨this, p_input⟩:
+AndroidKeyFactory__m_isBackSpace_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (AndroidKeyFactory__uget_DEL ⟨this⟩)⟩) ◶ ⟨{𝕤
@@ -309,7 +309,7 @@ AndroidKeyFactory__m_isBackSpace_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-AndroidKeyFactory__m_isLeft_1__pO ← {𝕊 ⟨this, p_input⟩:
+AndroidKeyFactory__m_isLeft_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (AndroidKeyFactory__uget_DPAD_LEFT ⟨this⟩)⟩) ◶ ⟨{𝕤
@@ -318,7 +318,7 @@ AndroidKeyFactory__m_isLeft_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-AndroidKeyFactory__m_isRight_1__pO ← {𝕊 ⟨this, p_input⟩:
+AndroidKeyFactory__m_isRight_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (AndroidKeyFactory__uget_DPAD_RIGHT ⟨this⟩)⟩) ◶ ⟨{𝕤
@@ -327,7 +327,7 @@ AndroidKeyFactory__m_isRight_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-AndroidKeyFactory__m_isUp_1__pO ← {𝕊 ⟨this, p_input⟩:
+AndroidKeyFactory__m_isUp_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (AndroidKeyFactory__uget_DPAD_UP ⟨this⟩)⟩) ◶ ⟨{𝕤
@@ -336,7 +336,7 @@ AndroidKeyFactory__m_isUp_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-AndroidKeyFactory__m_isDown_1__pO ← {𝕊 ⟨this, p_input⟩:
+AndroidKeyFactory__m_isDown_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (AndroidKeyFactory__uget_DPAD_DOWN ⟨this⟩)⟩) ◶ ⟨{𝕤
@@ -345,7 +345,7 @@ AndroidKeyFactory__m_isDown_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-AndroidKeyFactory__m_isEnter_1__pO ← {𝕊 ⟨this, p_input⟩:
+AndroidKeyFactory__m_isEnter_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (AndroidKeyFactory__uget_DPAD_CENTER ⟨this⟩)⟩) ◶ ⟨{𝕤

@@ -72,7 +72,7 @@ WaypointSelectedLogHelper__s_getInstance_0 ← {𝕊 ⟨⟩:
   (WaypointSelectedLogHelper__clinit ⟨⟩)
   (WaypointSelectedLogHelper__sget_instanceC ⟨⟩)
 }
-WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer⟩:
+WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_advancedRTSGameLayer ← 0
   l_stringBuffer ← 0
@@ -99,7 +99,7 @@ WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO ← {𝕊 ⟨this, p_associa
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer⟩:
+WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_advancedRTSGameLayer ← 0
   l_stringBuffer ← 0
@@ -126,7 +126,7 @@ WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO ← {𝕊 ⟨this, p
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer, p_list⟩:
+WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer, p_list⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_advancedRTSGameLayer ← 0
   l_list ← 0
@@ -142,14 +142,14 @@ WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO ← {𝕊 ⟨th
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_c224e63ad3726758"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO ⟨(WaypointSelectedLogHelper__uget_stringUtil ⟨this⟩), l_list⟩)⟩)
+    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO__xBasicArrayList ⟨(WaypointSelectedLogHelper__uget_stringUtil ⟨this⟩), l_list⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(WaypointSelectedLogHelper__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_4e75f45b62d2ed25"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName⟩:
+WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_index ← 0
   l_rtsLayer ← 0
@@ -180,7 +180,7 @@ WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS ← {𝕊 ⟨this, p_associ
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName, p_list⟩:
+WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName, p_list⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_index ← 0
   l_rtsLayer ← 0
@@ -208,14 +208,14 @@ WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO ← {𝕊 ⟨this, p_a
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_c224e63ad3726758"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO ⟨(WaypointSelectedLogHelper__uget_stringUtil ⟨this⟩), l_list⟩)⟩)
+    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO__xBasicArrayList ⟨(WaypointSelectedLogHelper__uget_stringUtil ⟨this⟩), l_list⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(WaypointSelectedLogHelper__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_383bc1686e9952e1"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_pathsList⟩:
+WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_pathsList⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_pathsList ← 0
   l_size ← 0
@@ -238,14 +238,14 @@ WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO ← {�
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_18039b2621ea34e1"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO ⟨(WaypointSelectedLogHelper__uget_stringUtil ⟨this⟩), l_pathsList⟩)⟩)
+    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO__xBasicArrayList ⟨(WaypointSelectedLogHelper__uget_stringUtil ⟨this⟩), l_pathsList⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(WaypointSelectedLogHelper__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_8ecd8681bb330e28"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   jrval ← 0
   {𝕤
@@ -255,7 +255,7 @@ WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO ← {𝕊 ⟨this, p_ass
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointSelectedLogHelper__m_needToMove_2__pOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior⟩:
+WaypointSelectedLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_unitWaypointBehavior ← 0
   jrval ← 0
@@ -267,7 +267,7 @@ WaypointSelectedLogHelper__m_needToMove_2__pOO ← {𝕊 ⟨this, p_associatedAd
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   jrval ← 0
   {𝕤
@@ -277,7 +277,7 @@ WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO ← {𝕊 �
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_existingCurrentPathGeographicMapCellPosition, p_currentPathGeographicMapCellPosition⟩:
+WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_existingCurrentPathGeographicMapCellPosition, p_currentPathGeographicMapCellPosition⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_existingCurrentPathGeographicMapCellPosition ← 0
   l_currentPathGeographicMapCellPosition ← 0
@@ -287,13 +287,13 @@ WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO ←
     l_existingCurrentPathGeographicMapCellPosition ↩ p_existingCurrentPathGeographicMapCellPosition
     l_currentPathGeographicMapCellPosition ↩ p_currentPathGeographicMapCellPosition
     {𝕤
-      (Jm_putF_3__hSOS ⟨(WaypointSelectedLogHelper__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jm_getName_0 ⟨l_associatedAdvancedRTSGameLayer⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_a61697f7b41498b8"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(WaypointSelectedLogHelper__uget_stringUtil ⟨this⟩), l_currentPathGeographicMapCellPosition⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_0f86d03219a12bd5"⟩)⟩)⟩)
+      (Jm_putF_3__hSOS ⟨(WaypointSelectedLogHelper__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jm_getName_0 ⟨l_associatedAdvancedRTSGameLayer⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_a61697f7b41498b8"⟩)⟩)⟩), (Jm_toString_1__hO__xGeographicMapCellPosition ⟨(WaypointSelectedLogHelper__uget_stringUtil ⟨this⟩), l_currentPathGeographicMapCellPosition⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_0f86d03219a12bd5"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(l_existingCurrentPathGeographicMapCellPosition = 0) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_existingNextUnvisitedPathGeographicMapCellPosition, p_nextUnvisitedPathGeographicMapCellPosition⟩:
+WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_existingNextUnvisitedPathGeographicMapCellPosition, p_nextUnvisitedPathGeographicMapCellPosition⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_existingNextUnvisitedPathGeographicMapCellPosition ← 0
   l_nextUnvisitedPathGeographicMapCellPosition ← 0
@@ -303,7 +303,7 @@ WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pO
     l_existingNextUnvisitedPathGeographicMapCellPosition ↩ p_existingNextUnvisitedPathGeographicMapCellPosition
     l_nextUnvisitedPathGeographicMapCellPosition ↩ p_nextUnvisitedPathGeographicMapCellPosition
     {𝕤
-      (Jm_putF_3__hSOS ⟨(WaypointSelectedLogHelper__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jm_getName_0 ⟨l_associatedAdvancedRTSGameLayer⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ca8e8b4d2f6f9a44"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(WaypointSelectedLogHelper__uget_stringUtil ⟨this⟩), l_nextUnvisitedPathGeographicMapCellPosition⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_a666d1a104af84a9"⟩)⟩)⟩)
+      (Jm_putF_3__hSOS ⟨(WaypointSelectedLogHelper__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jm_getName_0 ⟨l_associatedAdvancedRTSGameLayer⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ca8e8b4d2f6f9a44"⟩)⟩)⟩), (Jm_toString_1__hO__xGeographicMapCellPosition ⟨(WaypointSelectedLogHelper__uget_stringUtil ⟨this⟩), l_nextUnvisitedPathGeographicMapCellPosition⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_a666d1a104af84a9"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(l_existingNextUnvisitedPathGeographicMapCellPosition ≠ l_nextUnvisitedPathGeographicMapCellPosition) @
     0

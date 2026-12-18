@@ -60,7 +60,7 @@ FlockingAI__new_3 ← {𝕊 ⟨p_hashtable, p_ownerLayerInterface, p_gameInput�
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FlockingAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_maxDistance ← 0
   l_farAllbinaryLayer ← 0
@@ -70,7 +70,7 @@ FlockingAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayer ← 0
   l_ownerLayerInterface ← 0
   l_index ← 0
-  jfirst_N80771 ← 0
+  jfirst_N80907 ← 0
   l_distance ← 0
   jrval ← 0
   {𝕤
@@ -86,11 +86,11 @@ FlockingAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
     l_allBinaryLayer ↩ 0
     l_ownerLayerInterface ↩ 0
     l_index ↩ 0
-    jfirst_N80771 ↩ 1
+    jfirst_N80907 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N80771)) @
-    jfirst_N80771 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N80907)) @
+    jfirst_N80907 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -99,7 +99,7 @@ FlockingAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            l_distance ↩ (Jm_getXYDistance_1__hO ⟨this, l_allBinaryLayer⟩)
+            l_distance ↩ (Jm_getXYDistance_1__hO__xAllBinaryLayer ⟨this, l_allBinaryLayer⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -113,8 +113,8 @@ FlockingAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
           }⍟(≠´ ⟨(Jm_getType_0 ⟨l_allBinaryLayer⟩), (WeaponLayer__s_getStaticType_0 ⟨⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N80771)) @
-            jfirst_N80771 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N80907)) @
+            jfirst_N80907 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -148,7 +148,7 @@ FlockingAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FlockingAI__m_getXYDistance_1__pO ← {𝕊 ⟨this, p_allBinaryLayer⟩:
+FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_allBinaryLayer⟩:
   l_allBinaryLayer ← 0
   l_ownerLayerInterface ← 0
   l_xTotalDistance ← 0

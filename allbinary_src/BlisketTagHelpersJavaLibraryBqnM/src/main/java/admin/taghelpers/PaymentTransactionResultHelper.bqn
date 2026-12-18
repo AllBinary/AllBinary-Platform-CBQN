@@ -188,7 +188,7 @@ PaymentTransactionResultHelper__m_backup_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
     l_success ↩ (Jr_str ⟨(Jr_lit ⟨"jls_ed952f0208971c4d"⟩)⟩)
-    l_result ↩ (Jm_backupTable_1__hO ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (TransactionResultEntity__new_0 ⟨⟩)⟩)
+    l_result ↩ (Jm_backupTable_1__hO__xTransactionResultEntity ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (TransactionResultEntity__new_0 ⟨⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -202,7 +202,7 @@ PaymentTransactionResultHelper__m_backup_0 ← {𝕊 ⟨this⟩:
           "jR" ! 0
           "jB" ! 0
             l_success ↩ (Jr_str ⟨(Jr_lit ⟨"jls_ed952f0208971c4d"⟩)⟩)
-            l_result ↩ (Jm_backupTable_1__hO ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (TransactionResultEntity__new_0 ⟨⟩)⟩)
+            l_result ↩ (Jm_backupTable_1__hO__xTransactionResultEntity ⟨(AbSqlTableUtil__s_getInstance_0 ⟨⟩), (TransactionResultEntity__new_0 ⟨⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -64,7 +64,7 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI ← {
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI ← {𝕊 ⟨this, p_imageCache, p_level⟩:
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int ← {𝕊 ⟨this, p_imageCache, p_level⟩:
   l_imageCache ← 0
   l_level ← 0
   jrval ← 0

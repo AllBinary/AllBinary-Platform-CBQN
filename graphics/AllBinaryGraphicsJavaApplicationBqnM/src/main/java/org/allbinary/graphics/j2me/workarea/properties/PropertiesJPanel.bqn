@@ -51,12 +51,12 @@ PropertiesJPanel__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PropertiesJPanel__m_set_1__pO ← {𝕊 ⟨this, p_panel⟩:
+PropertiesJPanel__m_set_1__pO__xJPanel ← {𝕊 ⟨this, p_panel⟩:
   l_panel ← 0
   jrval ← 0
   {𝕤
     l_panel ↩ p_panel
-    (Jm_add_1__hO ⟨(PropertiesJPanel__uget_workAreaPropertiesJPanel ⟨this⟩), l_panel⟩)
+    (Jm_add_1__hO__xJPanel ⟨(PropertiesJPanel__uget_workAreaPropertiesJPanel ⟨this⟩), l_panel⟩)
     "jR" ! 0 = jexc
     (Jm_repaint_0 ⟨this⟩)
     "jR" ! 0 = jexc
@@ -92,29 +92,29 @@ PropertiesJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (PropertiesJPanel__uset_rightJButton ⟨this, (JButton__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (PropertiesJPanel__u_setLayout_1__hO ⟨this, (GridLayout__new_2 ⟨2, 1⟩)⟩)
+    (PropertiesJPanel__u_setLayout_1__hO__xGridLayout ⟨this, (GridLayout__new_2 ⟨2, 1⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(PropertiesJPanel__uget_workAreaPropertiesJPanel ⟨this⟩), (GridLayout__new_0 ⟨⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(PropertiesJPanel__uget_workAreaPropertiesJPanel ⟨this⟩), (GridLayout__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (PropertiesJPanel__u_add_1__hO ⟨this, (PropertiesJPanel__uget_workAreaPropertiesJPanel ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(PropertiesJPanel__uget_modifierJPanel ⟨this⟩), (GridLayout__new_2 ⟨6, 0⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(PropertiesJPanel__uget_modifierJPanel ⟨this⟩), (GridLayout__new_2 ⟨6, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setFont_1__hO ⟨(PropertiesJPanel__uget_copyVerticalJButton ⟨this⟩), (Font__new_3 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_2939898c600cfe11"⟩)⟩), 0, 10⟩)⟩)
+    (Jm_setFont_1__hO__xFont ⟨(PropertiesJPanel__uget_copyVerticalJButton ⟨this⟩), (Font__new_3 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_2939898c600cfe11"⟩)⟩), 0, 10⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(PropertiesJPanel__uget_copyVerticalJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_e17e66ba92638d9b"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(PropertiesJPanel__uget_modifierJPanel ⟨this⟩), (PropertiesJPanel__uget_copyVerticalJButton ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setFont_1__hO ⟨(PropertiesJPanel__uget_copyHorizontalJButton ⟨this⟩), (Font__new_3 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_2939898c600cfe11"⟩)⟩), 0, 10⟩)⟩)
+    (Jm_setFont_1__hO__xFont ⟨(PropertiesJPanel__uget_copyHorizontalJButton ⟨this⟩), (Font__new_3 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_2939898c600cfe11"⟩)⟩), 0, 10⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(PropertiesJPanel__uget_copyHorizontalJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_5ffa51dd694f5b02"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(PropertiesJPanel__uget_modifierJPanel ⟨this⟩), (PropertiesJPanel__uget_copyHorizontalJButton ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(PropertiesJPanel__uget_rotateJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 2⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(PropertiesJPanel__uget_rotateJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 2⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setFont_1__hO ⟨(PropertiesJPanel__uget_rotateJButton ⟨this⟩), (Font__new_3 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_2939898c600cfe11"⟩)⟩), 0, 10⟩)⟩)
+    (Jm_setFont_1__hO__xFont ⟨(PropertiesJPanel__uget_rotateJButton ⟨this⟩), (Font__new_3 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_2939898c600cfe11"⟩)⟩), 0, 10⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(PropertiesJPanel__uget_rotateJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_56cbdf4b2554e2a1"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -126,15 +126,15 @@ PropertiesJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(PropertiesJPanel__uget_modifierJPanel ⟨this⟩), (PropertiesJPanel__uget_rotateJPanel ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(PropertiesJPanel__uget_jPanel7 ⟨this⟩), (GridLayout__new_2 ⟨1, 2⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(PropertiesJPanel__uget_jPanel7 ⟨this⟩), (GridLayout__new_2 ⟨1, 2⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setFont_1__hO ⟨(PropertiesJPanel__uget_upJButton ⟨this⟩), (Font__new_3 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_2939898c600cfe11"⟩)⟩), 0, 10⟩)⟩)
+    (Jm_setFont_1__hO__xFont ⟨(PropertiesJPanel__uget_upJButton ⟨this⟩), (Font__new_3 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_2939898c600cfe11"⟩)⟩), 0, 10⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(PropertiesJPanel__uget_upJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_eefc319184bd4fce"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(PropertiesJPanel__uget_jPanel7 ⟨this⟩), (PropertiesJPanel__uget_upJButton ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setFont_1__hO ⟨(PropertiesJPanel__uget_downJButton ⟨this⟩), (Font__new_3 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_2939898c600cfe11"⟩)⟩), 0, 10⟩)⟩)
+    (Jm_setFont_1__hO__xFont ⟨(PropertiesJPanel__uget_downJButton ⟨this⟩), (Font__new_3 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_2939898c600cfe11"⟩)⟩), 0, 10⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(PropertiesJPanel__uget_downJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_c675e6b15e5c5d21"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -142,15 +142,15 @@ PropertiesJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(PropertiesJPanel__uget_modifierJPanel ⟨this⟩), (PropertiesJPanel__uget_jPanel7 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(PropertiesJPanel__uget_jPanel8 ⟨this⟩), (GridLayout__new_2 ⟨1, 2⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(PropertiesJPanel__uget_jPanel8 ⟨this⟩), (GridLayout__new_2 ⟨1, 2⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setFont_1__hO ⟨(PropertiesJPanel__uget_leftJButton ⟨this⟩), (Font__new_3 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_2939898c600cfe11"⟩)⟩), 0, 10⟩)⟩)
+    (Jm_setFont_1__hO__xFont ⟨(PropertiesJPanel__uget_leftJButton ⟨this⟩), (Font__new_3 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_2939898c600cfe11"⟩)⟩), 0, 10⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(PropertiesJPanel__uget_leftJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_6861eefc7e645ef2"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(PropertiesJPanel__uget_jPanel8 ⟨this⟩), (PropertiesJPanel__uget_leftJButton ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setFont_1__hO ⟨(PropertiesJPanel__uget_rightJButton ⟨this⟩), (Font__new_3 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_2939898c600cfe11"⟩)⟩), 0, 10⟩)⟩)
+    (Jm_setFont_1__hO__xFont ⟨(PropertiesJPanel__uget_rightJButton ⟨this⟩), (Font__new_3 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_2939898c600cfe11"⟩)⟩), 0, 10⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(PropertiesJPanel__uget_rightJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f8241dd6e8e5f783"⟩)⟩)⟩)
     "jR" ! 0 = jexc

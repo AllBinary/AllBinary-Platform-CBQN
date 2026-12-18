@@ -58,7 +58,7 @@ InputPersistance__new_1 ← {𝕊 ⟨p_name⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputPersistance__m_loadAll_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   l_recordStore ← 0
   l_recordEnum ← 0
@@ -79,12 +79,12 @@ InputPersistance__m_loadAll_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_value ← 0
   l_gameActionInputIdAsString ← 0
   l_e ← 0
-  jsave_N72849 ← 0
+  jsave_N72892 ← 0
   jrval ← 0
   {𝕤
     l_abeClientInformation ↩ p_abeClientInformation
     l_recordStore ↩ (NullRecordStore__sget_NULL_RECORD_STORE ⟨⟩)
-    l_recordStore ↩ (RecordStore__s_openRecordStore_2__hUZ ⟨(Jm_getRecordId_1__hO ⟨this, l_abeClientInformation⟩), 1⟩)
+    l_recordStore ↩ (RecordStore__s_openRecordStore_2__hUZ ⟨(Jm_getRecordId_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩), 1⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -135,7 +135,7 @@ InputPersistance__m_loadAll_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_recordAsBytes ↩ (Jm_getRecord_2__hOI ⟨(InputPersistance__uget_tsUtil ⟨this⟩), l_recordStore, l_id⟩)
+                l_recordAsBytes ↩ (Jm_getRecord_2__hOI__xRecordStore_int ⟨(InputPersistance__uget_tsUtil ⟨this⟩), l_recordStore, l_id⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -238,7 +238,7 @@ InputPersistance__m_loadAll_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
                             }⍟(jexc ≠ 0) @
                           }⍟(l_gameActionInput = 0) @
                         }⟩ @
-                        (Jm_put_2__hOO ⟨l_hashtable, l_input, l_gameActionInput⟩)
+                        (Jm_put_2__hOO__xInput_Input ⟨l_hashtable, l_input, l_gameActionInput⟩)
                         {𝕤
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
@@ -249,7 +249,7 @@ InputPersistance__m_loadAll_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_add_1__hO ⟨(InputPersistance__uget_valueList ⟨this⟩), l_hashtable⟩)
+                  (Jm_add_1__hO__xABHashtable ⟨(InputPersistance__uget_valueList ⟨this⟩), l_hashtable⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -266,7 +266,7 @@ InputPersistance__m_loadAll_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            l_recordStore ↩ (RecordStore__s_openRecordStore_2__hUZ ⟨(Jm_getRecordId_1__hO ⟨this, l_abeClientInformation⟩), 1⟩)
+            l_recordStore ↩ (RecordStore__s_openRecordStore_2__hUZ ⟨(Jm_getRecordId_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩), 1⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -277,7 +277,7 @@ InputPersistance__m_loadAll_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
       (Jthrow ⟨l_e⟩)
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
-    jsave_N72849 ↩ jexc
+    jsave_N72892 ↩ jexc
     jexc ↩ 0
     {𝕤
       (PreLogUtil__s_put_3__hSOS ⟨(Jgetf_CLOSING_RECORDSTORE ⟨(InputPersistance__uget_persistanceStrings ⟨this⟩)⟩), this, (Jgetf_LOAD_ALL ⟨(InputPersistance__uget_persistanceStrings ⟨this⟩)⟩)⟩)
@@ -286,13 +286,13 @@ InputPersistance__m_loadAll_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
       "jR" ! 0 = jexc
     }⍟(l_recordStore ≠ 0) @
     {𝕤
-      jexc ↩ jsave_N72849
+      jexc ↩ jsave_N72892
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputPersistance__m_save_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_hashtable⟩:
+InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable ← {𝕊 ⟨this, p_abeClientInformation, p_hashtable⟩:
   l_abeClientInformation ← 0
   l_hashtable ← 0
   l_recordStore ← 0
@@ -308,13 +308,13 @@ InputPersistance__m_save_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_has
   l_inputObjectArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N76155 ← 0
+  jfirst_N76198 ← 0
   l_index2 ← 0
-  jfirst_N76292 ← 0
+  jfirst_N76335 ← 0
   l_gameActionInputIdAsString ← 0
   l_inputIdAsString ← 0
   l_e ← 0
-  jsave_N75367 ← 0
+  jsave_N75410 ← 0
   jrval ← 0
   {𝕤
     l_abeClientInformation ↩ p_abeClientInformation
@@ -324,11 +324,11 @@ InputPersistance__m_save_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_has
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨l_stringBuffer, (Jgetf_SAVING ⟨(InputPersistance__uget_persistanceStrings ⟨this⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)⟩)⟩), this, (Jgetf_SAVE ⟨(InputPersistance__uget_commonStrings ⟨this⟩)⟩)⟩)
+          (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨l_stringBuffer, (Jgetf_SAVING ⟨(InputPersistance__uget_persistanceStrings ⟨this⟩)⟩)⟩), (Jm_toString_1__hO__xABHashtable ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)⟩)⟩), this, (Jgetf_SAVE ⟨(InputPersistance__uget_commonStrings ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_recordStore ↩ (RecordStore__s_openRecordStore_2__hUZ ⟨(Jm_getRecordId_1__hO ⟨this, l_abeClientInformation⟩), 1⟩)
+          l_recordStore ↩ (RecordStore__s_openRecordStore_2__hUZ ⟨(Jm_getRecordId_1__hO__xAbeClientInformationInterface ⟨this, l_abeClientInformation⟩), 1⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -352,17 +352,17 @@ InputPersistance__m_save_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_has
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_inputObjectArray ↩ (Jm_getKeysAsArray_1__hO ⟨(InputPersistance__uget_hashtableUtil ⟨this⟩), l_hashtable⟩)
+          l_inputObjectArray ↩ (Jm_getKeysAsArray_1__hO__xABHashtable ⟨(InputPersistance__uget_hashtableUtil ⟨this⟩), l_hashtable⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_size ↩ (Jr_alen ⟨l_inputObjectArray⟩)
           l_index ↩ 0
-          jfirst_N76155 ↩ 1
+          jfirst_N76198 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N76155)) @
-          jfirst_N76155 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N76198)) @
+          jfirst_N76198 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -370,16 +370,16 @@ InputPersistance__m_save_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_has
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_list ↩ (Jm_get_1__hO ⟨l_hashtable, (Jr_aget ⟨l_inputObjectArray, l_index⟩)⟩)
+                l_list ↩ (Jm_get_1__hO__xAny ⟨l_hashtable, (Jr_aget ⟨l_inputObjectArray, l_index⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 l_index2 ↩ 0
-                jfirst_N76292 ↩ 1
+                jfirst_N76335 ↩ 1
                 {𝕤
                   l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-                }⍟(¬ (0 ≠ jfirst_N76292)) @
-                jfirst_N76292 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N76335)) @
+                jfirst_N76335 ↩ 0
                 {𝕤
                   {𝕤
                     (¬ (¬ (<´ ⟨l_index2, (Jm_size_0 ⟨l_list⟩)⟩))) ◶ ⟨0, {𝕤
@@ -409,8 +409,8 @@ InputPersistance__m_save_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_has
                       }⍟(jexc ≠ 0) @
                         {𝕤
                           l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-                        }⍟(¬ (0 ≠ jfirst_N76292)) @
-                        jfirst_N76292 ↩ 0
+                        }⍟(¬ (0 ≠ jfirst_N76335)) @
+                        jfirst_N76335 ↩ 0
                       1
                     }⟩ @
                   } •_while_ ⊢ 1
@@ -420,8 +420,8 @@ InputPersistance__m_save_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_has
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N76155)) @
-                  jfirst_N76155 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N76198)) @
+                  jfirst_N76198 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -433,7 +433,7 @@ InputPersistance__m_save_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_has
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addRecord_3__hAII ⟨l_recordStore, l_savedGameBytes, 0, (Jr_alen ⟨l_savedGameBytes⟩)⟩)
+          (Jm_addRecord_3__hAII__xbyteA_int_int ⟨l_recordStore, l_savedGameBytes, 0, (Jr_alen ⟨l_savedGameBytes⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -449,7 +449,7 @@ InputPersistance__m_save_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_has
       (Jthrow ⟨l_e⟩)
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
-    jsave_N75367 ↩ jexc
+    jsave_N75410 ↩ jexc
     jexc ↩ 0
     {𝕤
       (PreLogUtil__s_put_3__hSOS ⟨(Jgetf_CLOSING_RECORDSTORE ⟨(InputPersistance__uget_persistanceStrings ⟨this⟩)⟩), this, (Jgetf_SAVE ⟨(InputPersistance__uget_commonStrings ⟨this⟩)⟩)⟩)
@@ -458,7 +458,7 @@ InputPersistance__m_save_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_has
       "jR" ! 0 = jexc
     }⍟(l_recordStore ≠ 0) @
     {𝕤
-      jexc ↩ jsave_N75367
+      jexc ↩ jsave_N75410
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0

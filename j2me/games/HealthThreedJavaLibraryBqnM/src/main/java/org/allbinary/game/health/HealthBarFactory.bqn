@@ -47,7 +47,7 @@ HealthBarFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HealthBarFactory__m_getInstance_4__pOOII ← {𝕊 ⟨this, p_layerInterface, p_healthInterface, p_location, p_direction⟩:
+HealthBarFactory__m_getInstance_4__pOOII__xAllBinaryLayer_Health_int_int ← {𝕊 ⟨this, p_layerInterface, p_healthInterface, p_location, p_direction⟩:
   l_layerInterface ← 0
   l_healthInterface ← 0
   l_location ← 0
@@ -67,7 +67,7 @@ HealthBarFactory__m_getInstance_4__pOOII ← {𝕊 ⟨this, p_layerInterface, p_
       "jR" ! 0 = jexc
       l_healthBarAnimationInterfaceFactory ↩ (Jm_get_1__hS ⟨l_featuredAnimationInterfaceFactoryInterfaceFactory, (Health__sget_NAME ⟨⟩)⟩)
       "jR" ! 0 = jexc
-      (HealthBar__new_4 ⟨l_layerInterface, l_healthInterface, (Jm_getInstanceByLocation_2__hOI ⟨l_healthBarAnimationInterfaceFactory, l_layerInterface, l_location⟩), l_direction⟩)
+      (HealthBar__new_4 ⟨l_layerInterface, l_healthInterface, (Jm_getInstanceByLocation_2__hOI__xAllBinaryLayer_int ⟨l_healthBarAnimationInterfaceFactory, l_layerInterface, l_location⟩), l_direction⟩)
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }

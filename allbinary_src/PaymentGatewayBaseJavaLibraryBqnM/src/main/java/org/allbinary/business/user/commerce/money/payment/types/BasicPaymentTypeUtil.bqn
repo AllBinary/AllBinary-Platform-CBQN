@@ -69,12 +69,12 @@ BasicPaymentTypeUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicPaymentTypeUtil__m_add_1__pO ← {𝕊 ⟨this, p_paymentType⟩:
+BasicPaymentTypeUtil__m_add_1__pO__xBasicPaymentType ← {𝕊 ⟨this, p_paymentType⟩:
   l_paymentType ← 0
   jrval ← 0
   {𝕤
     l_paymentType ↩ p_paymentType
-    (Jm_add_1__hO ⟨(BasicPaymentTypeUtil__uget_paymentTypeVector ⟨this⟩), l_paymentType⟩)
+    (Jm_add_1__hO__xBasicPaymentType ⟨(BasicPaymentTypeUtil__uget_paymentTypeVector ⟨this⟩), l_paymentType⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -121,12 +121,12 @@ BasicPaymentTypeUtil__m_get_1__pS ← {𝕊 ⟨this, p_paymentTypeString⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicPaymentTypeUtil__m_isContain_1__pO ← {𝕊 ⟨this, p_paymentType⟩:
+BasicPaymentTypeUtil__m_isContain_1__pO__xBasicPaymentType ← {𝕊 ⟨this, p_paymentType⟩:
   l_paymentType ← 0
   l_paymentType ↩ p_paymentType
-  (Jm_contains_1__hO ⟨(BasicPaymentTypeUtil__uget_paymentTypeVector ⟨this⟩), l_paymentType⟩)
+  (Jm_contains_1__hO__xBasicPaymentType ⟨(BasicPaymentTypeUtil__uget_paymentTypeVector ⟨this⟩), l_paymentType⟩)
 }
-BasicPaymentTypeUtil__m_difference_1__pO ← {𝕊 ⟨this, p_a_PaymentTypeVector⟩:
+BasicPaymentTypeUtil__m_difference_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_a_PaymentTypeVector⟩:
   l_a_PaymentTypeVector ← 0
   l_diff ← 0
   l_size ← 0
@@ -154,11 +154,11 @@ BasicPaymentTypeUtil__m_difference_1__pO ← {𝕊 ⟨this, p_a_PaymentTypeVecto
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_add_1__hO ⟨l_diff, l_paymentType⟩)
+            (Jm_add_1__hO__xBasicPaymentType ⟨l_diff, l_paymentType⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-          }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨l_a_PaymentTypeVector, l_paymentType⟩)⟩)) @
+          }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xBasicPaymentType ⟨l_a_PaymentTypeVector, l_paymentType⟩)⟩)) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
             }⍟(¬ (0 ≠ jfirst_N68228)) @

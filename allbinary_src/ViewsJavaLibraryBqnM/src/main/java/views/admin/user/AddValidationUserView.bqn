@@ -42,7 +42,7 @@ AddValidationUserView__init_1 ← {𝕊 ⟨this, p_transformInfoInterface⟩:
     (HttpContextView__init_1 ⟨this, l_transformInfoInterface⟩)
     "jR" ! 0 = jexc
     (AddValidationUserView__initFields ⟨this⟩)
-    (AddValidationUserView__uset_user ⟨this, (NewUserFactory__s_getInstance_1__hO ⟨l_transformInfoInterface⟩)⟩)
+    (AddValidationUserView__uset_user ⟨this, (NewUserFactory__s_getInstance_1__hO__xTransformInfoInterface ⟨l_transformInfoInterface⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -152,7 +152,7 @@ AddValidationUserView__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 AddValidationUserView__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-AddValidationUserView__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+AddValidationUserView__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

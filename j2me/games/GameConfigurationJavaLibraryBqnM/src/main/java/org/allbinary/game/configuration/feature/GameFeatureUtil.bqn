@@ -76,7 +76,7 @@ GameFeatureUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (GameFeatureUtil__clinit ⟨⟩)
   (GameFeatureUtil__sget_instance ⟨⟩)
 }
-GameFeatureUtil__m_setDefault_1__pO ← {𝕊 ⟨this, p_choiceGroup⟩:
+GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup ← {𝕊 ⟨this, p_choiceGroup⟩:
   l_choiceGroup ← 0
   l_stringBuffer ← 0
   l_METHOD_NAME ← 0
@@ -86,7 +86,7 @@ GameFeatureUtil__m_setDefault_1__pO ← {𝕊 ⟨this, p_choiceGroup⟩:
   l_total ← 0
   l_features ← 0
   l_index ← 0
-  jfirst_N75207 ← 0
+  jfirst_N75258 ← 0
   l_isSelected ← 0
   l_selectedChoiceLabel ← 0
   l_gameFeature ← 0
@@ -100,7 +100,7 @@ GameFeatureUtil__m_setDefault_1__pO ← {𝕊 ⟨this, p_choiceGroup⟩:
     l_SELECTED_SEP ↩ (Jr_str ⟨(Jr_lit ⟨"jls_00dd7e8cbb66dd9a"⟩)⟩)
     l_selectedArray_return ↩ (Jr_newArray ⟨(Jm_size_0 ⟨l_choiceGroup⟩)⟩)
     "jR" ! 0 = jexc
-    l_total ↩ (Jm_getSelectedFlags_1__hA ⟨l_choiceGroup, l_selectedArray_return⟩)
+    l_total ↩ (Jm_getSelectedFlags_1__hA__xbooleanA ⟨l_choiceGroup, l_selectedArray_return⟩)
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_114ee94849a71421"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -111,11 +111,11 @@ GameFeatureUtil__m_setDefault_1__pO ← {𝕊 ⟨this, p_choiceGroup⟩:
     l_features ↩ (Features__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N75207 ↩ 1
+    jfirst_N75258 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75207)) @
-    jfirst_N75207 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75258)) @
+    jfirst_N75258 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_selectedArray_return⟩)⟩))) ◶ ⟨0, {𝕤
@@ -155,8 +155,8 @@ GameFeatureUtil__m_setDefault_1__pO ← {𝕊 ⟨this, p_choiceGroup⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (0 ≠ (Jm_isDefault_1__hO ⟨l_features, l_gameFeature⟩)) ◶ ⟨{𝕤
-            (Jm_remove_1__hO ⟨l_features, l_gameFeature⟩)
+          (0 ≠ (Jm_isDefault_1__hO__xFeature ⟨l_features, l_gameFeature⟩)) ◶ ⟨{𝕤
+            (Jm_remove_1__hO__xFeature ⟨l_features, l_gameFeature⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -165,7 +165,7 @@ GameFeatureUtil__m_setDefault_1__pO ← {𝕊 ⟨this, p_choiceGroup⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }, {𝕤
-            (Jm_add_1__hO ⟨l_features, l_gameFeature⟩)
+            (Jm_add_1__hO__xFeature ⟨l_features, l_gameFeature⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -176,8 +176,8 @@ GameFeatureUtil__m_setDefault_1__pO ← {𝕊 ⟨this, p_choiceGroup⟩:
           }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75207)) @
-            jfirst_N75207 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75258)) @
+            jfirst_N75258 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -186,7 +186,7 @@ GameFeatureUtil__m_setDefault_1__pO ← {𝕊 ⟨this, p_choiceGroup⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameFeatureUtil__m_updateMultiple_1__pO ← {𝕊 ⟨this, p_choiceGroup⟩:
+GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup ← {𝕊 ⟨this, p_choiceGroup⟩:
   l_choiceGroup ← 0
   l_stringBuffer ← 0
   l_METHOD_NAME ← 0
@@ -196,7 +196,7 @@ GameFeatureUtil__m_updateMultiple_1__pO ← {𝕊 ⟨this, p_choiceGroup⟩:
   l_total ← 0
   l_features ← 0
   l_index ← 0
-  jfirst_N76309 ← 0
+  jfirst_N76360 ← 0
   l_isSelected ← 0
   l_selectedChoiceLabel ← 0
   l_gameFeature ← 0
@@ -210,7 +210,7 @@ GameFeatureUtil__m_updateMultiple_1__pO ← {𝕊 ⟨this, p_choiceGroup⟩:
     l_SELECTED_SEP ↩ (Jr_str ⟨(Jr_lit ⟨"jls_00dd7e8cbb66dd9a"⟩)⟩)
     l_selectedArray_return ↩ (Jr_newArray ⟨(Jm_size_0 ⟨l_choiceGroup⟩)⟩)
     "jR" ! 0 = jexc
-    l_total ↩ (Jm_getSelectedFlags_1__hA ⟨l_choiceGroup, l_selectedArray_return⟩)
+    l_total ↩ (Jm_getSelectedFlags_1__hA__xbooleanA ⟨l_choiceGroup, l_selectedArray_return⟩)
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_114ee94849a71421"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -221,11 +221,11 @@ GameFeatureUtil__m_updateMultiple_1__pO ← {𝕊 ⟨this, p_choiceGroup⟩:
     l_features ↩ (Features__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N76309 ↩ 1
+    jfirst_N76360 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N76309)) @
-    jfirst_N76309 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N76360)) @
+    jfirst_N76360 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_selectedArray_return⟩)⟩))) ◶ ⟨0, {𝕤
@@ -265,23 +265,23 @@ GameFeatureUtil__m_updateMultiple_1__pO ← {𝕊 ⟨this, p_choiceGroup⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          ((0 ≠ (Jnot ⟨l_isSelected⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isFeature_1__hO ⟨l_features, l_gameFeature⟩))}⟩ @) ◶ ⟨{𝕤
+          ((0 ≠ (Jnot ⟨l_isSelected⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isFeature_1__hO__xFeature ⟨l_features, l_gameFeature⟩))}⟩ @) ◶ ⟨{𝕤
             {𝕤
-              (Jm_add_1__hO ⟨l_features, l_gameFeature⟩)
+              (Jm_add_1__hO__xFeature ⟨l_features, l_gameFeature⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-            }⍟((0 ≠ l_isSelected) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_isFeature_1__hO ⟨l_features, l_gameFeature⟩)⟩))}⟩ @) @
+            }⍟((0 ≠ l_isSelected) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_isFeature_1__hO__xFeature ⟨l_features, l_gameFeature⟩)⟩))}⟩ @) @
           }, {𝕤
-            (Jm_remove_1__hO ⟨l_features, l_gameFeature⟩)
+            (Jm_remove_1__hO__xFeature ⟨l_features, l_gameFeature⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N76309)) @
-            jfirst_N76309 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76360)) @
+            jfirst_N76360 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -290,7 +290,7 @@ GameFeatureUtil__m_updateMultiple_1__pO ← {𝕊 ⟨this, p_choiceGroup⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO ← {𝕊 ⟨this, p_choiceGroup⟩:
+GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup ← {𝕊 ⟨this, p_choiceGroup⟩:
   l_choiceGroup ← 0
   l_stringBuffer ← 0
   l_METHOD_NAME ← 0
@@ -299,7 +299,7 @@ GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO ← {𝕊 ⟨this, p_choi
   l_selectedArray_return ← 0
   l_total ← 0
   l_index ← 0
-  jfirst_N77365 ← 0
+  jfirst_N77416 ← 0
   l_isSelected ← 0
   l_selectedChoiceLabel ← 0
   jrval ← 0
@@ -312,7 +312,7 @@ GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO ← {𝕊 ⟨this, p_choi
     l_SELECTED_SEP ↩ (Jr_str ⟨(Jr_lit ⟨"jls_00dd7e8cbb66dd9a"⟩)⟩)
     l_selectedArray_return ↩ (Jr_newArray ⟨(Jm_size_0 ⟨l_choiceGroup⟩)⟩)
     "jR" ! 0 = jexc
-    l_total ↩ (Jm_getSelectedFlags_1__hA ⟨l_choiceGroup, l_selectedArray_return⟩)
+    l_total ↩ (Jm_getSelectedFlags_1__hA__xbooleanA ⟨l_choiceGroup, l_selectedArray_return⟩)
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_6ba580a83da235d3"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -321,11 +321,11 @@ GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO ← {𝕊 ⟨this, p_choi
     (Jm_putF_3__hSOS ⟨(GameFeatureUtil__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, l_METHOD_NAME⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N77365 ↩ 1
+    jfirst_N77416 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77365)) @
-    jfirst_N77365 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N77416)) @
+    jfirst_N77416 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_selectedArray_return⟩)⟩))) ◶ ⟨0, {𝕤
@@ -369,8 +369,8 @@ GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO ← {𝕊 ⟨this, p_choi
           }⍟(0 ≠ l_isSelected) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77365)) @
-            jfirst_N77365 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N77416)) @
+            jfirst_N77416 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -391,8 +391,8 @@ GameFeatureUtil__m_isExclusive_1__pS ← {𝕊 ⟨this, p_itemLabel⟩:
     l_name ↩ 0
     {𝕤
       {𝕤
-        (0 ≠ (Jm_hasMoreElements_1__hO ⟨(GameFeatureUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
-          l_name ↩ (Jm_nextElement_1__hO ⟨(GameFeatureUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)
+        (0 ≠ (Jm_hasMoreElements_1__hO__xEnumeration ⟨(GameFeatureUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
+          l_name ↩ (Jm_nextElement_1__hO__xEnumeration ⟨(GameFeatureUtil__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -417,7 +417,7 @@ GameFeatureUtil__m_updateExclusive_1__pS ← {𝕊 ⟨this, p_selectedChoiceLabe
   l_anyType ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N78590 ← 0
+  jfirst_N78641 ← 0
   jrval ← 0
   {𝕤
     l_selectedChoiceLabel ↩ p_selectedChoiceLabel
@@ -427,17 +427,17 @@ GameFeatureUtil__m_updateExclusive_1__pS ← {𝕊 ⟨this, p_selectedChoiceLabe
     "jR" ! 0 = jexc
     l_hashtable ↩ (Jm_get_0 ⟨(GameFeatureChoiceGroups__s_getExclusiveInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    l_objectArray ↩ (Jm_getKeysAsArray_1__hO ⟨(HashtableUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)
+    l_objectArray ↩ (Jm_getKeysAsArray_1__hO__xABHashtable ⟨(HashtableUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)
     "jR" ! 0 = jexc
     l_basicArrayList ↩ 0
     l_anyType ↩ 0
     l_size ↩ (Jr_alen ⟨l_objectArray⟩)
     l_index ↩ 0
-    jfirst_N78590 ↩ 1
+    jfirst_N78641 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N78590)) @
-    jfirst_N78590 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N78641)) @
+    jfirst_N78641 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -445,18 +445,18 @@ GameFeatureUtil__m_updateExclusive_1__pS ← {𝕊 ⟨this, p_selectedChoiceLabe
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_basicArrayList ↩ (Jm_get_1__hO ⟨l_hashtable, l_anyType⟩)
+          l_basicArrayList ↩ (Jm_get_1__hO__xAny ⟨l_hashtable, l_anyType⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_updateExclusiveList_2__hOO ⟨this, l_gameFeature, l_basicArrayList⟩)
+          (Jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList ⟨this, l_gameFeature, l_basicArrayList⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N78590)) @
-            jfirst_N78590 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N78641)) @
+            jfirst_N78641 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -465,14 +465,14 @@ GameFeatureUtil__m_updateExclusive_1__pS ← {𝕊 ⟨this, p_selectedChoiceLabe
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameFeatureUtil__m_updateExclusiveList_2__pOO ← {𝕊 ⟨this, p_gameFeature, p_list⟩:
+GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList ← {𝕊 ⟨this, p_gameFeature, p_list⟩:
   l_gameFeature ← 0
   l_list ← 0
   l_features ← 0
   l_addIndex ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N79033 ← 0
+  jfirst_N79084 ← 0
   jrval ← 0
   {𝕤
     l_gameFeature ↩ p_gameFeature
@@ -480,40 +480,40 @@ GameFeatureUtil__m_updateExclusiveList_2__pOO ← {𝕊 ⟨this, p_gameFeature, 
     {𝕤
       l_features ↩ (Features__s_getInstance_0 ⟨⟩)
       "jR" ! 0 = jexc
-      l_addIndex ↩ (Jm_indexOf_1__hO ⟨l_list, l_gameFeature⟩)
+      l_addIndex ↩ (Jm_indexOf_1__hO__xFeature ⟨l_list, l_gameFeature⟩)
       "jR" ! 0 = jexc
       l_size ↩ (Jm_size_0 ⟨l_list⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N79033 ↩ 1
+      jfirst_N79084 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N79033)) @
-      jfirst_N79033 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N79084)) @
+      jfirst_N79084 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
             (l_addIndex ≠ l_index) ◶ ⟨{𝕤
-              (Jm_add_1__hO ⟨l_features, (Jr_aget ⟨(Jgetf_objectArray ⟨l_list⟩), l_index⟩)⟩)
+              (Jm_add_1__hO__xFeature ⟨l_features, (Jr_aget ⟨(Jgetf_objectArray ⟨l_list⟩), l_index⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }, {𝕤
-              (Jm_remove_1__hO ⟨l_features, (Jr_aget ⟨(Jgetf_objectArray ⟨l_list⟩), l_index⟩)⟩)
+              (Jm_remove_1__hO__xFeature ⟨l_features, (Jr_aget ⟨(Jgetf_objectArray ⟨l_list⟩), l_index⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⟩ @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N79033)) @
-              jfirst_N79033 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N79084)) @
+              jfirst_N79084 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
       } _jtryb @
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jm_contains_1__hO ⟨l_list, l_gameFeature⟩)) @
+    }⍟(0 ≠ (Jm_contains_1__hO__xFeature ⟨l_list, l_gameFeature⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }

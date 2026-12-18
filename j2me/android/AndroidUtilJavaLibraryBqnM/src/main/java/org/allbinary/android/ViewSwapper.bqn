@@ -61,13 +61,13 @@ ViewSwapper__new_2 ← {𝕊 ⟨p_activity, p_rootViewId⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ViewSwapper__m_setMainViews_1__pA ← {𝕊 ⟨this, p_viewArray⟩:
+ViewSwapper__m_setMainViews_1__pA__xViewA ← {𝕊 ⟨this, p_viewArray⟩:
   l_viewArray ← 0
   l_viewArray ↩ p_viewArray
   (ViewSwapper__uset_mainViewArray ⟨this, l_viewArray⟩)
   0
 }
-ViewSwapper__m_setTopViewArray_1__pA ← {𝕊 ⟨this, p_topViewArray⟩:
+ViewSwapper__m_setTopViewArray_1__pA__xViewA ← {𝕊 ⟨this, p_topViewArray⟩:
   l_topViewArray ← 0
   l_topViewArray ↩ p_topViewArray
   (ViewSwapper__uset_topViewArray ⟨this, l_topViewArray⟩)

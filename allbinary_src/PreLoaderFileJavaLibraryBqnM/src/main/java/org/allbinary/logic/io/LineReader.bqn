@@ -57,7 +57,7 @@ LineReader__init_1 ← {𝕊 ⟨this, p_fileName⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_read_1__hA ⟨(LineReader__uget_idFile ⟨this⟩), l_bytes⟩)
+          (Jm_read_1__hA__xbyteA ⟨(LineReader__uget_idFile ⟨this⟩), l_bytes⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

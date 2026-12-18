@@ -52,7 +52,7 @@ ScrollSelectionFormHorizontalDx__new_1 ← {𝕊 ⟨p_scrollSelectionForm⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII ← {𝕊 ⟨this, p_index, p_item, p_dx, p_dy⟩:
+ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int ← {𝕊 ⟨this, p_index, p_item, p_dx, p_dy⟩:
   l_index ← 0
   l_item ← 0
   l_dx ← 0
@@ -61,6 +61,6 @@ ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII ← {𝕊 ⟨this, p_index, p_
   l_item ↩ p_item
   l_dx ↩ p_dx
   l_dy ↩ p_dy
-  (Jm_getSelectedIndexForPointHorizontalDx_4__hIOII ⟨(ScrollSelectionFormHorizontalDx__uget_scrollSelectionForm ⟨this⟩), l_index, l_item, l_dx, l_dy⟩)
+  (Jm_getSelectedIndexForPointHorizontalDx_4__hIOII__xint_ABCustomItem_int_int ⟨(ScrollSelectionFormHorizontalDx__uget_scrollSelectionForm ⟨this⟩), l_index, l_item, l_dx, l_dy⟩)
 }
 

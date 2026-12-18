@@ -97,21 +97,21 @@ RTSPlayerGameInput__new_7 ← {𝕊 ⟨p_gameCanvas, p_inputList, p_playerInputI
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
+RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
   l_allBinaryGameLayerManager ← 0
   jrval ← 0
   {𝕤
     l_allBinaryGameLayerManager ↩ p_allBinaryGameLayerManager
-    (Jm_setAllBinaryGameLayerManager_1__hO ⟨(RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput ⟨this⟩), l_allBinaryGameLayerManager⟩)
+    (Jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ⟨(RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput ⟨this⟩), l_allBinaryGameLayerManager⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_setAllBinaryGameLayerManager_1__hO ⟨(RTSPlayerGameInput__uget_selectedRtsFormInput ⟨this⟩), l_allBinaryGameLayerManager⟩)
+      (Jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ⟨(RTSPlayerGameInput__uget_selectedRtsFormInput ⟨this⟩), l_allBinaryGameLayerManager⟩)
       "jR" ! 0 = jexc
     }⍟(≠´ ⟨(RTSPlayerGameInput__uget_selectedRtsFormInput ⟨this⟩), (NullRTSFormInputFactory__s_getInstance_0 ⟨⟩)⟩) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO ← {𝕊 ⟨this, p_displayChangeEvent⟩:
+RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ← {𝕊 ⟨this, p_displayChangeEvent⟩:
   l_displayChangeEvent ← 0
   l_e ← 0
   jrval ← 0
@@ -189,18 +189,18 @@ RTSPlayerGameInput__m_initInputProcessors_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSPlayerGameInput__m_processInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
+RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_layerManager⟩:
   l_layerManager ← 0
   l_size ← 0
   l_key ← 0
   l_index ← 0
-  jfirst_N97708 ← 0
+  jfirst_N97809 ← 0
   l_gameKeyEvent ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_layerManager ↩ p_layerManager
-    (Jm_processMotionInput_1__hO ⟨this, l_layerManager⟩)
+    (Jm_processMotionInput_1__hO__xAllBinaryLayerManager ⟨this, l_layerManager⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -210,11 +210,11 @@ RTSPlayerGameInput__m_processInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
           }⍟(jexc ≠ 0) @
           l_key ↩ 0
           l_index ↩ 0
-          jfirst_N97708 ↩ 1
+          jfirst_N97809 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N97708)) @
-          jfirst_N97708 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N97809)) @
+          jfirst_N97809 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -234,18 +234,18 @@ RTSPlayerGameInput__m_processInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_processEvent_2__hOO ⟨(Jr_aget ⟨(RTSPlayerGameInput__uget_inputProcessorArray ⟨this⟩), l_key⟩), l_layerManager, l_gameKeyEvent⟩)
+                (Jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent ⟨(Jr_aget ⟨(RTSPlayerGameInput__uget_inputProcessorArray ⟨this⟩), l_key⟩), l_layerManager, l_gameKeyEvent⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_processEvent_2__hOO ⟨(Jr_aget ⟨(RTSPlayerGameInput__uget_removeInputProcessorArray ⟨this⟩), l_key⟩), l_layerManager, l_gameKeyEvent⟩)
+                (Jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent ⟨(Jr_aget ⟨(RTSPlayerGameInput__uget_removeInputProcessorArray ⟨this⟩), l_key⟩), l_layerManager, l_gameKeyEvent⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N97708)) @
-                  jfirst_N97708 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N97809)) @
+                  jfirst_N97809 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -265,7 +265,7 @@ RTSPlayerGameInput__m_processInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
             }⍟(jexc ≠ 0) @
           }⟩ @
           "jB" ! 0
-            (Jm_processMotionInput_1__hO ⟨this, l_layerManager⟩)
+            (Jm_processMotionInput_1__hO__xAllBinaryLayerManager ⟨this, l_layerManager⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -280,12 +280,12 @@ RTSPlayerGameInput__m_processInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSPlayerGameInput__m_processMotionInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
+RTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_layerManager⟩:
   l_layerManager ← 0
   l_layerManager ↩ p_layerManager
   0
 }
-RTSPlayerGameInput__m_select_1__pO ← {𝕊 ⟨this, p_motionGestureEvent⟩:
+RTSPlayerGameInput__m_select_1__pO__xMotionGestureEvent ← {𝕊 ⟨this, p_motionGestureEvent⟩:
   l_motionGestureEvent ← 0
   l_point ← 0
   l_geographicMapCompositeInterface ← 0
@@ -322,7 +322,7 @@ RTSPlayerGameInput__m_select_1__pO ← {𝕊 ⟨this, p_motionGestureEvent⟩:
     }, {𝕤
       (Jm_add_1__hU ⟨(SecondaryPlayerQueueFactory__s_getInstance_0 ⟨⟩), (SelectSound__s_getInstance_0 ⟨⟩)⟩)
       "jR" ! 0 = jexc
-      l_layer ↩ (Jm_getLayerInterface_1__hO ⟨(RTSPlayerGameInput__uget_layerPositionFinderInterface ⟨this⟩), l_geographicMapCellPosition⟩)
+      l_layer ↩ (Jm_getLayerInterface_1__hO__xGeographicMapCellPosition ⟨(RTSPlayerGameInput__uget_layerPositionFinderInterface ⟨this⟩), l_geographicMapCellPosition⟩)
       "jR" ! 0 = jexc
       (=´ ⟨l_layer, (AllBinaryLayer__sget_NULL_ALLBINARY_LAYER ⟨⟩)⟩) ◶ ⟨{𝕤
         l_geographicMapCellPosition ↩ (Jm_getCellPositionAtXY_2__hII ⟨l_geographicMapInterface, (Jm_getXP_0 ⟨l_layer⟩), (Jm_getYP_0 ⟨l_layer⟩)⟩)
@@ -332,25 +332,25 @@ RTSPlayerGameInput__m_select_1__pO ← {𝕊 ⟨this, p_motionGestureEvent⟩:
         "jR" ! 0 = jexc
       }⟩ @
       l_foundRTSLayer ↩ l_layer
-      (Jm_setSelectedRTSLayer_2__hOO ⟨this, l_foundRTSLayer, l_geographicMapCellPosition⟩)
+      (Jm_setSelectedRTSLayer_2__hOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition ⟨this, l_foundRTSLayer, l_geographicMapCellPosition⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO ← {𝕊 ⟨this, p_rtsLayer, p_geographicMapCellPosition⟩:
+RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition ← {𝕊 ⟨this, p_rtsLayer, p_geographicMapCellPosition⟩:
   l_rtsLayer ← 0
   l_geographicMapCellPosition ← 0
   jrval ← 0
   {𝕤
     l_rtsLayer ↩ p_rtsLayer
     l_geographicMapCellPosition ↩ p_geographicMapCellPosition
-    (Jm_setSelectedRTSLayer_1__hO ⟨(Jm_getSelectedBuildingPlayerGameInput_0 ⟨this⟩), l_rtsLayer⟩)
+    (Jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer ⟨(Jm_getSelectedBuildingPlayerGameInput_0 ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSPlayerGameInput__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+RTSPlayerGameInput__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_geographicMapCellPosition ← 0
   l_geographicMapCompositeInterface ← 0
@@ -360,7 +360,7 @@ RTSPlayerGameInput__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
   l_width ← 0
   l_height ← 0
   l_index ← 0
-  jfirst_N100237 ← 0
+  jfirst_N100338 ← 0
   l_rtsLayer ← 0
   l_point ← 0
   jrval ← 0
@@ -393,11 +393,11 @@ RTSPlayerGameInput__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
       }⍟(≠´ ⟨l_geographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) @
     }, {𝕤
       l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_list⟩) - 1)⟩)
-      jfirst_N100237 ↩ 1
+      jfirst_N100338 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index - 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N100237)) @
-      jfirst_N100237 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N100338)) @
+      jfirst_N100338 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -419,8 +419,8 @@ RTSPlayerGameInput__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index - 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N100237)) @
-              jfirst_N100237 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N100338)) @
+              jfirst_N100338 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -439,12 +439,12 @@ RTSPlayerGameInput__m_getSelectedBuildingPlayerGameInput_0 ← {𝕊 ⟨this⟩:
 RTSPlayerGameInput__m_getSelectedRtsFormInput_0 ← {𝕊 ⟨this⟩:
   (RTSPlayerGameInput__uget_selectedRtsFormInput ⟨this⟩)
 }
-RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO ← {𝕊 ⟨this, p_selectedRtsFormInput⟩:
+RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput ← {𝕊 ⟨this, p_selectedRtsFormInput⟩:
   l_selectedRtsFormInput ← 0
   jrval ← 0
   {𝕤
     l_selectedRtsFormInput ↩ p_selectedRtsFormInput
-    (Jm_putF_3__hSOS ⟨(RTSPlayerGameInput__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_01cdbd1fef4b358f"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_selectedRtsFormInput⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_998441f6eff93c42"⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(RTSPlayerGameInput__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_01cdbd1fef4b358f"⟩)⟩)⟩), (Jm_toString_1__hO__xRTSFormInput ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_selectedRtsFormInput⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_998441f6eff93c42"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (RTSPlayerGameInput__uset_selectedRtsFormInput ⟨this, l_selectedRtsFormInput⟩)
     0

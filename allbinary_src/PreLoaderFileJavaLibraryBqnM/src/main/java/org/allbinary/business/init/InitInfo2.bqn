@@ -68,14 +68,14 @@ InitInfo2__s_getInstance_0 ← {𝕊 ⟨⟩:
   (InitInfo2__clinit ⟨⟩)
   (InitInfo2__sget_instance ⟨⟩)
 }
-InitInfo2__m_isTestHtmlPathValid_1__pO ← {𝕊 ⟨this, p_value⟩:
+InitInfo2__m_isTestHtmlPathValid_1__pO__xAbPath ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
-  (Jm_create_1__hO ⟨(InitInfo2__uget_directory ⟨this⟩), l_value⟩)
+  (Jm_create_1__hO__xAbPath ⟨(InitInfo2__uget_directory ⟨this⟩), l_value⟩)
 }
-InitInfo2__m_isMainPathValid_1__pO ← {𝕊 ⟨this, p_value⟩:
+InitInfo2__m_isMainPathValid_1__pO__xAbPath ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
-  (Jm_create_1__hO ⟨(InitInfo2__uget_directory ⟨this⟩), l_value⟩)
+  (Jm_create_1__hO__xAbPath ⟨(InitInfo2__uget_directory ⟨this⟩), l_value⟩)
 }
 

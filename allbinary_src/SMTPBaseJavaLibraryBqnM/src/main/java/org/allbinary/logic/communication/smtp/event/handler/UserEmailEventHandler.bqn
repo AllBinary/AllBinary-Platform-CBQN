@@ -51,7 +51,7 @@ UserEmailEventHandler__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserEmailEventHandler__m_receiveEmailInfo_2__pOO ← {𝕊 ⟨this, p_userEmailEventNameData, p_emailInfo⟩:
+UserEmailEventHandler__m_receiveEmailInfo_2__pOO__xUserEmailEventNameData_EmailInfo ← {𝕊 ⟨this, p_userEmailEventNameData, p_emailInfo⟩:
   l_userEmailEventNameData ← 0
   l_emailInfo ← 0
   jrval ← 0
@@ -65,7 +65,7 @@ UserEmailEventHandler__m_receiveEmailInfo_2__pOO ← {𝕊 ⟨this, p_userEmailE
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserEmailEventHandler__m_addListener_1__pO ← {𝕊 ⟨this, p_vector⟩:
+UserEmailEventHandler__m_addListener_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_vector⟩:
   l_vector ← 0
   l_size ← 0
   l_index ← 0
@@ -89,7 +89,7 @@ UserEmailEventHandler__m_addListener_1__pO ← {𝕊 ⟨this, p_vector⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addListener_1__hO ⟨this, l_userEmailEventListenerInterface⟩)
+          (Jm_addListener_1__hO__xUserEmailEventListenerInterface ⟨this, l_userEmailEventListenerInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -105,22 +105,22 @@ UserEmailEventHandler__m_addListener_1__pO ← {𝕊 ⟨this, p_vector⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserEmailEventHandler__m_addListener_1__pO ← {𝕊 ⟨this, p_emailEventListenerInterface⟩:
+UserEmailEventHandler__m_addListener_1__pO__xUserEmailEventListenerInterface ← {𝕊 ⟨this, p_emailEventListenerInterface⟩:
   l_emailEventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_emailEventListenerInterface ↩ p_emailEventListenerInterface
-    (Jm_add_1__hO ⟨(UserEmailEventHandler__uget_emailVector ⟨this⟩), l_emailEventListenerInterface⟩)
+    (Jm_add_1__hO__xUserEmailEventListenerInterface ⟨(UserEmailEventHandler__uget_emailVector ⟨this⟩), l_emailEventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserEmailEventHandler__m_removeListener_1__pO ← {𝕊 ⟨this, p_emailEventListenerInterface⟩:
+UserEmailEventHandler__m_removeListener_1__pO__xUserEmailEventListenerInterface ← {𝕊 ⟨this, p_emailEventListenerInterface⟩:
   l_emailEventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_emailEventListenerInterface ↩ p_emailEventListenerInterface
-    (Jm_remove_1__hO ⟨(UserEmailEventHandler__uget_emailVector ⟨this⟩), l_emailEventListenerInterface⟩)
+    (Jm_remove_1__hO__xUserEmailEventListenerInterface ⟨(UserEmailEventHandler__uget_emailVector ⟨this⟩), l_emailEventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -150,7 +150,7 @@ UserEmailEventHandler__m_fireEmailEvent_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_onEmailSendRequest_1__hO ⟨l_emailEventListenerInterface, l_emailEvent⟩)
+          (Jm_onEmailSendRequest_1__hO__xEmailEvent ⟨l_emailEventListenerInterface, l_emailEvent⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

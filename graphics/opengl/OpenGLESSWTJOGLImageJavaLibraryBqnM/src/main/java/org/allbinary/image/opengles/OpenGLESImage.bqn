@@ -87,7 +87,7 @@ OpenGLESImage__init_3 ← {𝕊 ⟨this, p_image, p_bitmapFactory, p_textureFact
     (Image__init_2 ⟨this, (Jm_getName_0 ⟨l_image⟩), (PostLoadImageProcessor__sget_NULL_POST_LOAD_IMAGE_PROCESSOR ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (OpenGLESImage__initFields ⟨this⟩)
-    (OpenGLESImage__uset_openGLBitmap ⟨this, (Jm_createBitmap_1__hO ⟨l_bitmapFactory, l_image⟩)⟩)
+    (OpenGLESImage__uset_openGLBitmap ⟨this, (Jm_createBitmap_1__hO__xImage ⟨l_bitmapFactory, l_image⟩)⟩)
     "jR" ! 0 = jexc
     (OpenGLESImage__uset_textureFactory ⟨this, l_textureFactory⟩)
     (Jm_init_1__hO ⟨(OpenGLImageCacheFactory__s_getInstance_0 ⟨⟩), this⟩)
@@ -114,7 +114,7 @@ OpenGLESImage__m_getHeight_0 ← {𝕊 ⟨this⟩:
 OpenGLESImage__m_getWidth_0 ← {𝕊 ⟨this⟩:
   (Ji ⟨(Jr_f32 ⟨(×´ ⟨(Jm_getWidth_0 ⟨(OpenGLESImage__uget_openGLBitmap ⟨this⟩)⟩), (Jgetf_scaleX2 ⟨(OpenGLESImage__uget_openGLESImageProperties ⟨this⟩)⟩)⟩)⟩)⟩)
 }
-OpenGLESImage__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
+OpenGLESImage__m_set_1__pO__xGL ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   jrval ← 0
   {𝕤
@@ -124,7 +124,7 @@ OpenGLESImage__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESImage__m_initTexture_1__pO ← {𝕊 ⟨this, p_gl⟩:
+OpenGLESImage__m_initTexture_1__pO__xGL10 ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_textures ← 0
   jrval ← 0
@@ -142,10 +142,10 @@ OpenGLESImage__m_initTexture_1__pO ← {𝕊 ⟨this, p_gl⟩:
       {𝕤
         (Jr_aset ⟨l_textures, 0, (Jgetf_textureID ⟨(OpenGLESImage__uget_openGLESImageProperties ⟨this⟩)⟩)⟩)
         "jR" ! 0 = jexc
-        (Jm_glDeleteTextures_3__hIAI ⟨l_gl, 1, l_textures, 0⟩)
+        (Jm_glDeleteTextures_3__hIAI__xint_intA_int ⟨l_gl, 1, l_textures, 0⟩)
         "jR" ! 0 = jexc
       }⍟(≠´ ⟨(Jgetf_textureID ⟨(OpenGLESImage__uget_openGLESImageProperties ⟨this⟩)⟩), (- 1)⟩) @
-      (Jm_glGenTextures_3__hIAI ⟨l_gl, 1, l_textures, 0⟩)
+      (Jm_glGenTextures_3__hIAI__xint_intA_int ⟨l_gl, 1, l_textures, 0⟩)
       "jR" ! 0 = jexc
       (Jsetf_textureID ⟨(OpenGLESImage__uget_openGLESImageProperties ⟨this⟩), (Jr_aget ⟨l_textures, 0⟩)⟩)
       "jR" ! 0 = jexc
@@ -161,7 +161,7 @@ OpenGLESImage__m_initTexture_1__pO ← {𝕊 ⟨this, p_gl⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESImage__m_drawRegion_9__pOIDDDDIII ← {𝕊 ⟨this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z⟩:
+OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int ← {𝕊 ⟨this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z⟩:
   l_gl ← 0
   l_viewHeight ← 0
   l_x_src ← 0
@@ -182,7 +182,7 @@ OpenGLESImage__m_drawRegion_9__pOIDDDDIII ← {𝕊 ⟨this, p_gl, p_viewHeight,
   l_z ↩ p_z
   0
 }
-OpenGLESImage__m_draw_4__pOIII ← {𝕊 ⟨this, p_gl, p_x, p_y, p_z⟩:
+OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int ← {𝕊 ⟨this, p_gl, p_x, p_y, p_z⟩:
   l_gl ← 0
   l_x ← 0
   l_y ← 0

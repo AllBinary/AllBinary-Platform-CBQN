@@ -52,12 +52,12 @@ MultipleScrollSelectionFormRectPaintable__new_1 ← {𝕊 ⟨p_multipleScrollSel
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultipleScrollSelectionFormRectPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_fillRect_1__hO ⟨(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm ⟨this⟩), l_graphics⟩)
+    (Jm_fillRect_1__hO__xGraphics ⟨(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

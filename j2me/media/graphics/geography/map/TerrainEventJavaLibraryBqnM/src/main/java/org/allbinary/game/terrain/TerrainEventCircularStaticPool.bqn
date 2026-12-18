@@ -71,12 +71,12 @@ TerrainEventCircularStaticPool__s_getInstance_0 ← {𝕊 ⟨⟩:
 TerrainEventCircularStaticPool__m_init_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_initAllBinaryEventCircularPool_1__hO ⟨(TerrainEventCircularStaticPool__uget_EVENT_POOL ⟨this⟩), (TerrainEventFactory__new_0 ⟨⟩)⟩)
+    (Jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory ⟨(TerrainEventCircularStaticPool__uget_EVENT_POOL ⟨this⟩), (TerrainEventFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TerrainEventCircularStaticPool__m_getNext_1__pO ← {𝕊 ⟨this, p_basicTerrainInfo⟩:
+TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo ← {𝕊 ⟨this, p_basicTerrainInfo⟩:
   l_basicTerrainInfo ← 0
   l_trackingEvent ← 0
   jrval ← 0
@@ -84,7 +84,7 @@ TerrainEventCircularStaticPool__m_getNext_1__pO ← {𝕊 ⟨this, p_basicTerrai
     l_basicTerrainInfo ↩ p_basicTerrainInfo
     l_trackingEvent ↩ (Jm_getNextInstance_0 ⟨(TerrainEventCircularStaticPool__uget_EVENT_POOL ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setBasicTerrainInfoForCircularStaticPool_1__hO ⟨l_trackingEvent, l_basicTerrainInfo⟩)
+    (Jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo ⟨l_trackingEvent, l_basicTerrainInfo⟩)
     "jR" ! 0 = jexc
     l_trackingEvent
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -62,7 +62,7 @@ PickupLayer__init_7 ← {𝕊 ⟨this, p_name, p_remoteInfo, p_total, p_pickedUp
     "jR" ! 0 = jexc
     (Jm_setLayerHeight_1__hI ⟨this, 10⟩)
     "jR" ! 0 = jexc
-    (Jm_init_2__hOO ⟨this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface⟩)
+    (Jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation ⟨this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -78,7 +78,7 @@ PickupLayer__new_7 ← {𝕊 ⟨p_name, p_remoteInfo, p_total, p_pickedUpLayerIn
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PickupLayer__m_init_2__pOO ← {𝕊 ⟨this, p_pickedUpLayerInterfaceFactoryInterface, p_animationInterface⟩:
+PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation ← {𝕊 ⟨this, p_pickedUpLayerInterfaceFactoryInterface, p_animationInterface⟩:
   l_pickedUpLayerInterfaceFactoryInterface ← 0
   l_animationInterface ← 0
   jrval ← 0
@@ -106,7 +106,7 @@ PickupLayer__m_initXYZ_3__pIII ← {𝕊 ⟨this, p_x, p_y, p_z⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PickupLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+PickupLayer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_viewPosition ← 0
   l_viewX ← 0
@@ -120,12 +120,12 @@ PickupLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     "jR" ! 0 = jexc
     l_viewY ↩ (Jm_getY_0 ⟨l_viewPosition⟩)
     "jR" ! 0 = jexc
-    (Jm_paintXY_3__hOII ⟨(PickupLayer__uget_animationInterface ⟨this⟩), l_graphics, l_viewX, l_viewY⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(PickupLayer__uget_animationInterface ⟨this⟩), l_graphics, l_viewX, l_viewY⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PickupLayer__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+PickupLayer__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_viewPosition ← 0
   l_viewX ← 0
@@ -139,7 +139,7 @@ PickupLayer__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     "jR" ! 0 = jexc
     l_viewY ↩ (Jm_getY_0 ⟨l_viewPosition⟩)
     "jR" ! 0 = jexc
-    (Jm_paintThreedXYZ_4__hOIII ⟨(PickupLayer__uget_animationInterface ⟨this⟩), l_graphics, l_viewX, l_viewY, 3⟩)
+    (Jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ⟨(PickupLayer__uget_animationInterface ⟨this⟩), l_graphics, l_viewX, l_viewY, 3⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -183,14 +183,14 @@ PickupLayer__m_getDamage_1__pI ← {𝕊 ⟨this, p_damageType⟩:
   l_damageType ↩ p_damageType
   0
 }
-PickupLayer__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
+PickupLayer__m_set_1__pO__xGL ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_openGLSurfaceChangedInterface ← 0
   jrval ← 0
   {𝕤
     l_gl ↩ p_gl
     l_openGLSurfaceChangedInterface ↩ (PickupLayer__uget_animationInterface ⟨this⟩)
-    (Jm_set_1__hO ⟨l_openGLSurfaceChangedInterface, l_gl⟩)
+    (Jm_set_1__hO__xGL ⟨l_openGLSurfaceChangedInterface, l_gl⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

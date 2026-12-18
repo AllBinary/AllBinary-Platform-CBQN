@@ -63,7 +63,7 @@ ByteUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ByteUtil__m_xor_2__pAI ← {𝕊 ⟨this, p_array, p_mask⟩:
+ByteUtil__m_xor_2__pAI__xbyteA_byte ← {𝕊 ⟨this, p_array, p_mask⟩:
   l_array ← 0
   l_mask ← 0
   l_bytes ← 0
@@ -99,7 +99,7 @@ ByteUtil__m_xor_2__pAI ← {𝕊 ⟨this, p_array, p_mask⟩:
     l_bytes
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ByteUtil__m_not_1__pA ← {𝕊 ⟨this, p_array⟩:
+ByteUtil__m_not_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_bytes ← 0
   l_size ← 0
@@ -127,7 +127,7 @@ ByteUtil__m_not_1__pA ← {𝕊 ⟨this, p_array⟩:
     l_bytes
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ByteUtil__m_xorByte_2__pAI ← {𝕊 ⟨this, p_array, p_index⟩:
+ByteUtil__m_xorByte_2__pAI__xbyteA_int ← {𝕊 ⟨this, p_array, p_index⟩:
   l_array ← 0
   l_index ← 0
   l_mask ← 0
@@ -158,9 +158,9 @@ ByteUtil__m_xorByte_2__pAI ← {𝕊 ⟨this, p_array, p_index⟩:
   {𝕤
     l_mask ↩ (Jr_i8 ⟨(- 127)⟩)
   }⍟(l_index = 7) @
-  (Jm_xor_2__hAI ⟨this, l_array, l_mask⟩)
+  (Jm_xor_2__hAI__xbyteA_byte ⟨this, l_array, l_mask⟩)
 }
-ByteUtil__m_compare_2__pAA ← {𝕊 ⟨this, p_newByteArray, p_oldByteArray⟩:
+ByteUtil__m_compare_2__pAA__xbyteA_byteA ← {𝕊 ⟨this, p_newByteArray, p_oldByteArray⟩:
   l_newByteArray ← 0
   l_oldByteArray ← 0
   l_size ← 0
@@ -198,7 +198,7 @@ ByteUtil__m_compare_2__pAA ← {𝕊 ⟨this, p_newByteArray, p_oldByteArray⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ByteUtil__m_compareWithStats_4__pAIAA ← {𝕊 ⟨this, p_newByteArray, p_newSize, p_oldByteArray, p_stats⟩:
+ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA ← {𝕊 ⟨this, p_newByteArray, p_newSize, p_oldByteArray, p_stats⟩:
   l_newByteArray ← 0
   l_newSize ← 0
   l_oldByteArray ← 0

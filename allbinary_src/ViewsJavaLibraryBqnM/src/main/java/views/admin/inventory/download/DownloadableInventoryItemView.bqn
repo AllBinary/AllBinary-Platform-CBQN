@@ -119,10 +119,10 @@ DownloadableInventoryItemView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
     l_vector ↩ (BasicArrayListD__new_0 ⟨⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_add_1__hO ⟨l_vector, (DownloadableItemView__new_1 ⟨(DownloadableInventoryItemView__uget_downloadableItem ⟨this⟩)⟩)⟩)
+      (Jm_add_1__hO__xDownloadableItemView ⟨l_vector, (DownloadableItemView__new_1 ⟨(DownloadableInventoryItemView__uget_downloadableItem ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟((DownloadableInventoryItemView__uget_downloadableItem ⟨this⟩) ≠ 0) @
-    (Jm_addDomNodeInterface_1__hO ⟨this, (BasicItemView__new_2 ⟨(DownloadableInventoryItemView__uget_itemInterface ⟨this⟩), l_vector⟩)⟩)
+    (Jm_addDomNodeInterface_1__hO__xBasicItemView ⟨this, (BasicItemView__new_2 ⟨(DownloadableInventoryItemView__uget_itemInterface ⟨this⟩), l_vector⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -157,7 +157,7 @@ DownloadableInventoryItemView__m_view_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownloadableInventoryItemView__m_processFile_1__pO ← {𝕊 ⟨this, p_fileItem⟩:
+DownloadableInventoryItemView__m_processFile_1__pO__xFileItem ← {𝕊 ⟨this, p_fileItem⟩:
   l_fileItem ← 0
   l_fileName ← 0
   l_fullPath ← 0
@@ -192,12 +192,12 @@ DownloadableInventoryItemView__m_processFile_1__pO ← {𝕊 ⟨this, p_fileItem
     "jR" ! 0 = jexc
     l_byteArray ↩ (Jm_get_0 ⟨l_fileItem⟩)
     "jR" ! 0 = jexc
-    (Jm_write_2__hOO ⟨(FileUtil__s_getInstance_0 ⟨⟩), (ByteArrayInputStream__new_1 ⟨l_byteArray⟩), l_file⟩)
+    (Jm_write_2__hOO__xByteArrayInputStream_AbFile ⟨(FileUtil__s_getInstance_0 ⟨⟩), (ByteArrayInputStream__new_1 ⟨l_byteArray⟩), l_file⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownloadableInventoryItemView__m_unzip_1__pO ← {𝕊 ⟨this, p_fileItem⟩:
+DownloadableInventoryItemView__m_unzip_1__pO__xFileItem ← {𝕊 ⟨this, p_fileItem⟩:
   l_fileItem ← 0
   l_fileName ← 0
   l_fullPath ← 0
@@ -222,7 +222,7 @@ DownloadableInventoryItemView__m_unzip_1__pO ← {𝕊 ⟨this, p_fileItem⟩:
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(DownloadableInventoryItemView__uget_logUtil ⟨this⟩), (Jm_getPath_0 ⟨l_file⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_bb797ce7125e9ba7"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_unzip_3__hSOS ⟨(ZipFileUtil__s_getInstance_0 ⟨⟩), l_fullPath, l_file, l_fileName⟩)
+    (Jm_unzip_3__hSOS__xString_AbFile_String ⟨(ZipFileUtil__s_getInstance_0 ⟨⟩), l_fullPath, l_file, l_fileName⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -258,7 +258,7 @@ DownloadableInventoryItemView__m_getItemFilePath_0 ← {𝕊 ⟨this⟩:
     (Jm_toString_0 ⟨l_stringBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownloadableInventoryItemView__m_setRequestHashMap_1__pO ← {𝕊 ⟨this, p_requestHashMap⟩:
+DownloadableInventoryItemView__m_setRequestHashMap_1__pO__xHashMap ← {𝕊 ⟨this, p_requestHashMap⟩:
   l_requestHashMap ← 0
   l_requestHashMap ↩ p_requestHashMap
   (DownloadableInventoryItemView__uset_requestHashMap ⟨this, l_requestHashMap⟩)

@@ -35,9 +35,9 @@ InventoryTag__init_0 ← {𝕊 ⟨this⟩:
     (TableTag__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (InventoryTag__initFields ⟨this⟩)
-    (Jm_setTagHelperFactory_1__hO ⟨this, (InventoryHelperFactory__new_0 ⟨⟩)⟩)
+    (Jm_setTagHelperFactory_1__hO__xInventoryHelperFactory ⟨this, (InventoryHelperFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setTagRequestHelperFactory_1__hO ⟨this, (InventoryRequestHelperFactory__new_0 ⟨⟩)⟩)
+    (Jm_setTagRequestHelperFactory_1__hO__xInventoryRequestHelperFactory ⟨this, (InventoryRequestHelperFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -78,7 +78,7 @@ InventoryTag__m_doStartTag_0 ← {𝕊 ⟨this⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_put_2__hSO ⟨(Jm_getPropertiesHashMap_0 ⟨this⟩), (AbTagData__sget_PARENT ⟨⟩), l_parentTag⟩)
+                (Jm_put_2__hSO__xString_Tag ⟨(Jm_getPropertiesHashMap_0 ⟨this⟩), (AbTagData__sget_PARENT ⟨⟩), l_parentTag⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @

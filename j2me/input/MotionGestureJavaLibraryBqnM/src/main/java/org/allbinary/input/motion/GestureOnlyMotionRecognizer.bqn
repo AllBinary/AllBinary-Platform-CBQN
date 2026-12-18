@@ -92,7 +92,7 @@ GestureOnlyMotionRecognizer__m_processStartMotionEvent_4__pIIII ← {𝕊 ⟨thi
     "jR" ! 0 = jexc
     (Jm_setY_1__hI ⟨l_point, l_y⟩)
     "jR" ! 0 = jexc
-    (Jm_processPressedMotionEvent_3__hOII ⟨(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
+    (Jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int ⟨(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -115,7 +115,7 @@ GestureOnlyMotionRecognizer__m_processEndMotionEvent_4__pIIII ← {𝕊 ⟨this,
     "jR" ! 0 = jexc
     (Jm_setY_1__hI ⟨l_point, l_y⟩)
     "jR" ! 0 = jexc
-    (Jm_processReleasedMotionEvent_3__hOII ⟨(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
+    (Jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int ⟨(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -138,7 +138,7 @@ GestureOnlyMotionRecognizer__m_processDraggedMotionEvent_4__pIIII ← {𝕊 ⟨t
     "jR" ! 0 = jexc
     (Jm_setY_1__hI ⟨l_point, l_y⟩)
     "jR" ! 0 = jexc
-    (Jm_processDraggedMotionEvent_3__hOII ⟨(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
+    (Jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int ⟨(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

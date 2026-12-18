@@ -71,7 +71,7 @@ LogUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogUtil__m_putL_1__pO ← {𝕊 ⟨this, p_log⟩:
+LogUtil__m_putL_1__pO__xLog ← {𝕊 ⟨this, p_log⟩:
   l_log ← 0
   l_specialMessage ← 0
   l_anyType ← 0
@@ -89,7 +89,7 @@ LogUtil__m_putL_1__pO ← {𝕊 ⟨this, p_log⟩:
       "jR" ! 0 = jexc
       l_exception ↩ (Jm_getThrowable_0 ⟨l_log⟩)
       "jR" ! 0 = jexc
-      (Jm_put_4__hSOSO ⟨this, l_specialMessage, l_anyType, l_functionName, l_exception⟩)
+      (Jm_put_4__hSOSO__xString_Any_String_Any ⟨this, l_specialMessage, l_anyType, l_functionName, l_exception⟩)
       "jR" ! 0 = jexc
       0
     }, {𝕤
@@ -97,7 +97,7 @@ LogUtil__m_putL_1__pO ← {𝕊 ⟨this, p_log⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogUtil__m_putF_3__pSOS ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName⟩:
+LogUtil__m_putF_3__pSOS__xString_Any_String ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName⟩:
   l_specialMessage ← 0
   l_anyType ← 0
   l_functionName ← 0
@@ -109,7 +109,7 @@ LogUtil__m_putF_3__pSOS ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functi
     l_specialMessage ↩ p_specialMessage
     l_anyType ↩ p_anyType
     l_functionName ↩ p_functionName
-    l_className ↩ (PreLogUtil__s_getClassName_1__hO ⟨l_anyType⟩)
+    l_className ↩ (PreLogUtil__s_getClassName_1__hO__xAny ⟨l_anyType⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_className ↩ (Jgetf_EMPTY ⟨(CommonStrings__s_getInstance_0 ⟨⟩)⟩)
@@ -144,7 +144,7 @@ LogUtil__m_putFS_3__pSSS ← {𝕊 ⟨this, p_specialMessage, p_className, p_fun
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogUtil__m_put_4__pSOSO ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName, p_exception⟩:
+LogUtil__m_put_4__pSOSO__xString_Any_String_Any ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName, p_exception⟩:
   l_specialMessage ← 0
   l_anyType ← 0
   l_functionName ← 0
@@ -158,13 +158,13 @@ LogUtil__m_put_4__pSOSO ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functi
     l_anyType ↩ p_anyType
     l_functionName ↩ p_functionName
     l_exception ↩ p_exception
-    l_className ↩ (PreLogUtil__s_getClassName_1__hO ⟨l_anyType⟩)
+    l_className ↩ (PreLogUtil__s_getClassName_1__hO__xAny ⟨l_anyType⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_className ↩ (Jgetf_EMPTY ⟨(CommonStrings__s_getInstance_0 ⟨⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(l_className = 0) @
-    l_message ↩ (Jm_get_4__hSSSO ⟨(LogUtil__uget_logFormatUtil ⟨this⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
+    l_message ↩ (Jm_get_4__hSSSO__xString_String_String_Any ⟨(LogUtil__uget_logFormatUtil ⟨this⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
     "jR" ! 0 = jexc
     l_playN ↩ (PlayN__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -172,7 +172,7 @@ LogUtil__m_put_4__pSOSO ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functi
       (Jm_debug_1__hS ⟨(Jm_log_0 ⟨l_playN⟩), (Jr_concat ⟨(LogUtil__uget_LOG_SUCCESS ⟨this⟩), l_message⟩)⟩)
       "jR" ! 0 = jexc
     }, {𝕤
-      (Jm_error_2__hSO ⟨(Jm_log_0 ⟨l_playN⟩), (Jr_concat ⟨(LogUtil__uget_LOG_SUCCESS ⟨this⟩), l_message⟩), l_exception⟩)
+      (Jm_error_2__hSO__xString_Throwable ⟨(Jm_log_0 ⟨l_playN⟩), (Jr_concat ⟨(LogUtil__uget_LOG_SUCCESS ⟨this⟩), l_message⟩), l_exception⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0

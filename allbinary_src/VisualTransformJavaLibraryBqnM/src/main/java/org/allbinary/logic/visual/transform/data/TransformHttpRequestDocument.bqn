@@ -73,7 +73,7 @@ TransformHttpRequestDocument__init_2 ← {𝕊 ⟨this, p_pageContext, p_weblisk
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (TransformHttpRequestDocument__initFields ⟨this⟩)
-    l_contentType ↩ (Jm_get_1__hO ⟨(AcceptableResponseGenerator__s_getInstance_0 ⟨⟩), (Jm_getRequest_0 ⟨l_pageContext⟩)⟩)
+    l_contentType ↩ (Jm_get_1__hO__xHttpServletRequest ⟨(AcceptableResponseGenerator__s_getInstance_0 ⟨⟩), (Jm_getRequest_0 ⟨l_pageContext⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -94,15 +94,15 @@ TransformHttpRequestDocument__init_2 ← {𝕊 ⟨this, p_pageContext, p_weblisk
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           (TransformHttpRequestDocument__uset_baseNode ⟨this, l_localTypeNode⟩)
-          (Jm_appendChild_1__hO ⟨l_languageTypeNode, l_localTypeNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_languageTypeNode, l_localTypeNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_contentTypeNode, l_languageTypeNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_contentTypeNode, l_languageTypeNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨(TransformHttpRequestDocument__uget_document ⟨this⟩), l_contentTypeNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨(TransformHttpRequestDocument__uget_document ⟨this⟩), l_contentTypeNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -113,7 +113,7 @@ TransformHttpRequestDocument__init_2 ← {𝕊 ⟨this, p_pageContext, p_weblisk
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLTAGSERROR ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
           "jB" ! 0
-            l_contentType ↩ (Jm_get_1__hO ⟨(AcceptableResponseGenerator__s_getInstance_0 ⟨⟩), (Jm_getRequest_0 ⟨l_pageContext⟩)⟩)
+            l_contentType ↩ (Jm_get_1__hO__xHttpServletRequest ⟨(AcceptableResponseGenerator__s_getInstance_0 ⟨⟩), (Jm_getRequest_0 ⟨l_pageContext⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -177,15 +177,15 @@ TransformHttpRequestDocument__init_1 ← {𝕊 ⟨this, p_searchRequest⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           (TransformHttpRequestDocument__uset_baseNode ⟨this, l_localTypeNode⟩)
-          (Jm_appendChild_1__hO ⟨l_languageTypeNode, l_localTypeNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_languageTypeNode, l_localTypeNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_contentTypeNode, l_languageTypeNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_contentTypeNode, l_languageTypeNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨(TransformHttpRequestDocument__uget_document ⟨this⟩), l_contentTypeNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨(TransformHttpRequestDocument__uget_document ⟨this⟩), l_contentTypeNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

@@ -47,7 +47,7 @@ AnalogControllerVisitor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnalogControllerVisitor__m_process_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_analogLocationInputProcessor⟩:
+AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor ← {𝕊 ⟨this, p_allbinaryLayerManager, p_analogLocationInputProcessor⟩:
   l_allbinaryLayerManager ← 0
   l_analogLocationInputProcessor ← 0
   l_allbinaryLayerManager ↩ p_allbinaryLayerManager

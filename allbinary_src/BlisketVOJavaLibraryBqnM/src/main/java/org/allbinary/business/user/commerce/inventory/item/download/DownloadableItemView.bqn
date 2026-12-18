@@ -59,7 +59,7 @@ DownloadableItemView__new_1 ← {𝕊 ⟨p_downloadableItem⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownloadableItemView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+DownloadableItemView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   l_totalTime ← 0
@@ -82,7 +82,7 @@ DownloadableItemView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
   l_nameArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N72093 ← 0
+  jfirst_N73221 ← 0
   l_name ← 0
   l_value ← 0
   jrval ← 0
@@ -146,11 +146,11 @@ DownloadableItemView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_nameArray⟩)
     l_index ↩ 0
-    jfirst_N72093 ↩ 1
+    jfirst_N73221 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72093)) @
-    jfirst_N72093 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73221)) @
+    jfirst_N73221 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -166,14 +166,14 @@ DownloadableItemView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, l_name, l_value⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, l_name, l_value⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72093)) @
-            jfirst_N72093 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73221)) @
+            jfirst_N73221 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

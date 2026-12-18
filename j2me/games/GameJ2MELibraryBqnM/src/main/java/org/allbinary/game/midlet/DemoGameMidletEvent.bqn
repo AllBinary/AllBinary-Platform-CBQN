@@ -54,17 +54,17 @@ DemoGameMidletEvent__new_2 ← {𝕊 ⟨p_anyType, p_demoGameMidletState⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DemoGameMidletEvent__m_init_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+DemoGameMidletEvent__m_init_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   jrval ← 0
   {𝕤
     l_anyType ↩ p_anyType
-    (Jm_setSource_1__hO ⟨this, l_anyType⟩)
+    (Jm_setSource_1__hO__xAny ⟨this, l_anyType⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DemoGameMidletEvent__m_setDemoGameMidletState_1__pO ← {𝕊 ⟨this, p_demoGameMidletState⟩:
+DemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState ← {𝕊 ⟨this, p_demoGameMidletState⟩:
   l_demoGameMidletState ← 0
   l_demoGameMidletState ↩ p_demoGameMidletState
   (DemoGameMidletEvent__uset_demoGameMidletState ⟨this, l_demoGameMidletState⟩)

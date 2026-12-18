@@ -58,7 +58,7 @@ AdvertisementAreaView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvertisementAreaView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+AdvertisementAreaView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_advertisementAreasEntityInterface ← 0
   l_advertisementAreaInterface ← 0
@@ -99,7 +99,7 @@ AdvertisementAreaView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
 AdvertisementAreaView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, this⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

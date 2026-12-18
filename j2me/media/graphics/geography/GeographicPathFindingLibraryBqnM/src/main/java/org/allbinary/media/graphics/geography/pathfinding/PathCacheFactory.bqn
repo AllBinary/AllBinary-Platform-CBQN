@@ -74,24 +74,24 @@ PathCacheFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
 PathCacheFactory__m_getSize_0 ← {𝕊 ⟨this⟩:
   (Jm_size_0 ⟨(PathCacheFactory__uget_hashtable ⟨this⟩)⟩)
 }
-PathCacheFactory__m_add_2__pOO ← {𝕊 ⟨this, p_pathId, p_list⟩:
+PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList ← {𝕊 ⟨this, p_pathId, p_list⟩:
   l_pathId ← 0
   l_list ← 0
   jrval ← 0
   {𝕤
     l_pathId ↩ p_pathId
     l_list ↩ p_list
-    (Jm_put_2__hOO ⟨(PathCacheFactory__uget_hashtable ⟨this⟩), l_pathId, l_list⟩)
+    (Jm_put_2__hOO__xInteger_BasicArrayList ⟨(PathCacheFactory__uget_hashtable ⟨this⟩), l_pathId, l_list⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathCacheFactory__m_remove_1__pO ← {𝕊 ⟨this, p_pathId⟩:
+PathCacheFactory__m_remove_1__pO__xInteger ← {𝕊 ⟨this, p_pathId⟩:
   l_pathId ← 0
   jrval ← 0
   {𝕤
     l_pathId ↩ p_pathId
-    (Jm_remove_1__hO ⟨(PathCacheFactory__uget_hashtable ⟨this⟩), l_pathId⟩)
+    (Jm_remove_1__hO__xInteger ⟨(PathCacheFactory__uget_hashtable ⟨this⟩), l_pathId⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -108,13 +108,13 @@ PathCacheFactory__m_removeAll_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathCacheFactory__m_getOrCreate_1__pO ← {𝕊 ⟨this, p_pathIdInteger⟩:
+PathCacheFactory__m_getOrCreate_1__pO__xInteger ← {𝕊 ⟨this, p_pathIdInteger⟩:
   l_pathIdInteger ← 0
   l_listCanBeNull ← 0
   jrval ← 0
   {𝕤
     l_pathIdInteger ↩ p_pathIdInteger
-    l_listCanBeNull ↩ (Jm_get_1__hO ⟨(PathCacheFactory__uget_hashtable ⟨this⟩), l_pathIdInteger⟩)
+    l_listCanBeNull ↩ (Jm_get_1__hO__xInteger ⟨(PathCacheFactory__uget_hashtable ⟨this⟩), l_pathIdInteger⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_listCanBeNull ↩ (Jm_getImmutableInstance_0 ⟨(PathCacheFactory__uget_basicArrayListUtil ⟨this⟩)⟩)

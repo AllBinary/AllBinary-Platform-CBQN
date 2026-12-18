@@ -58,12 +58,12 @@ EmailsNotUsed__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-EmailsNotUsed__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+EmailsNotUsed__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N70765 ← 0
+  jfirst_N72063 ← 0
   l_email ← 0
   l_emailNode ← 0
   l_e ← 0
@@ -89,11 +89,11 @@ EmailsNotUsed__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N70765 ↩ 1
+          jfirst_N72063 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N70765)) @
-          jfirst_N70765 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N72063)) @
+          jfirst_N72063 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -101,20 +101,20 @@ EmailsNotUsed__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_emailNode ↩ (Jm_toXmlNode_1__hO ⟨l_email, l_document⟩)
+                l_emailNode ↩ (Jm_toXmlNode_1__hO__xDocument ⟨l_email, l_document⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 {𝕤
-                  (Jm_appendChild_1__hO ⟨l_node, l_emailNode⟩)
+                  (Jm_appendChild_1__hO__xNode ⟨l_node, l_emailNode⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⍟(l_emailNode ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N70765)) @
-                  jfirst_N70765 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N72063)) @
+                  jfirst_N72063 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -146,7 +146,7 @@ EmailsNotUsed__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
         "jR" ! 0 = jexc
       }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_EMAILLOGGINGERROR ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
       l_error ↩ (Jr_str ⟨(Jr_lit ⟨"jls_35e801f25e335d1d"⟩)⟩)
-      (BasicErrorNodeUtil__s_get_2__hOS ⟨l_document, l_error⟩)
+      (BasicErrorNodeUtil__s_get_2__hOS__xDocument_String ⟨l_document, l_error⟩)
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }

@@ -54,7 +54,7 @@ BufferedImageUtil2__s_getInstance_0 ← {𝕊 ⟨⟩:
   (BufferedImageUtil2__clinit ⟨⟩)
   (BufferedImageUtil2__sget_instance ⟨⟩)
 }
-BufferedImageUtil2__m_createSpriteImage_1__pA ← {𝕊 ⟨this, p_bufferedImageArray⟩:
+BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA ← {𝕊 ⟨this, p_bufferedImageArray⟩:
   l_bufferedImageArray ← 0
   l_columns ← 0
   l_max ← 0

@@ -61,7 +61,7 @@ OrientationToGameKeyEvent__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO ← {𝕊 ⟨this, p_allBinaryGyroSensor⟩:
+OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor ← {𝕊 ⟨this, p_allBinaryGyroSensor⟩:
   l_allBinaryGyroSensor ← 0
   l_allBinaryGyroSensor ↩ p_allBinaryGyroSensor
   (OrientationToGameKeyEvent__uset_allBinaryGyroSensor ⟨this, l_allBinaryGyroSensor⟩)
@@ -73,7 +73,7 @@ OrientationToGameKeyEvent__m_getAllBinaryGyroSensor_0 ← {𝕊 ⟨this⟩:
 OrientationToGameKeyEvent__m_process_0 ← {𝕊 ⟨this⟩:
   0
 }
-OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII ← {𝕊 ⟨this, p_orientation, p_yaw, p_pitch, p_roll⟩:
+OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int ← {𝕊 ⟨this, p_orientation, p_yaw, p_pitch, p_roll⟩:
   l_orientation ← 0
   l_yaw ← 0
   l_pitch ← 0

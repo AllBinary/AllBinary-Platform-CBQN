@@ -76,12 +76,12 @@ GameConfigurationSingleton__m_getInstanceByName_1__pS ← {𝕊 ⟨this, p_name�
 GameConfigurationSingleton__m_getOptionsBasicArrayList_0 ← {𝕊 ⟨this⟩:
   (GameConfigurationSingleton__uget_list ⟨this⟩)
 }
-GameConfigurationSingleton__m_add_1__pO ← {𝕊 ⟨this, p_gameConfiguration⟩:
+GameConfigurationSingleton__m_add_1__pO__xGameConfiguration ← {𝕊 ⟨this, p_gameConfiguration⟩:
   l_gameConfiguration ← 0
   jrval ← 0
   {𝕤
     l_gameConfiguration ↩ p_gameConfiguration
-    (Jm_add_1__hO ⟨(GameConfigurationSingleton__uget_list ⟨this⟩), l_gameConfiguration⟩)
+    (Jm_add_1__hO__xGameConfiguration ⟨(GameConfigurationSingleton__uget_list ⟨this⟩), l_gameConfiguration⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

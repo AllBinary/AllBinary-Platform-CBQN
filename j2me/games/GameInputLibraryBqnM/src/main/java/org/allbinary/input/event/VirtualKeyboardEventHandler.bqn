@@ -71,7 +71,7 @@ VirtualKeyboardEventHandler__s_getInstance_0 ← {𝕊 ⟨⟩:
   (VirtualKeyboardEventHandler__clinit ⟨⟩)
   (VirtualKeyboardEventHandler__sget_gameKeyEventHandler ⟨⟩)
 }
-VirtualKeyboardEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+VirtualKeyboardEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_virtualKeyboardEventListenerInterface ← 0
@@ -80,7 +80,7 @@ VirtualKeyboardEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, 
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_virtualKeyboardEventListenerInterface ↩ l_eventListenerInterface
-    (Jm_onVirtualKeyboardEvent_1__hO ⟨l_virtualKeyboardEventListenerInterface, l_eventObject⟩)
+    (Jm_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent ⟨l_virtualKeyboardEventListenerInterface, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

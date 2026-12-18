@@ -33,7 +33,7 @@ AbFileOutputStream__s_createFromAbFile_1__pO ← {𝕊 ⟨p_file⟩:
   l_file ← 0
   (AbFileOutputStream__clinit ⟨⟩)
   l_file ↩ p_file
-  (AbFileOutputStream__new_1 ⟨(FileOutputStream__new_1 ⟨(AbFileNativeUtil__s_get_1__hO ⟨l_file⟩)⟩)⟩)
+  (AbFileOutputStream__new_1 ⟨(FileOutputStream__new_1 ⟨(AbFileNativeUtil__s_get_1__hO__xAbFile ⟨l_file⟩)⟩)⟩)
 }
 AbFileOutputStream__s_createFromAbFileAppend_2__pOZ ← {𝕊 ⟨p_file, p_append⟩:
   l_file ← 0
@@ -91,17 +91,17 @@ AbFileOutputStream__m_close_0 ← {𝕊 ⟨this⟩:
 AbFileOutputStream__m_getChannel_0 ← {𝕊 ⟨this⟩:
   (Jm_getChannel_0 ⟨(AbFileOutputStream__uget_fileOutputStream ⟨this⟩)⟩)
 }
-AbFileOutputStream__m_write_1__pA ← {𝕊 ⟨this, p_buffer⟩:
+AbFileOutputStream__m_write_1__pA__xbyteA ← {𝕊 ⟨this, p_buffer⟩:
   l_buffer ← 0
   jrval ← 0
   {𝕤
     l_buffer ↩ p_buffer
-    (Jm_write_1__hA ⟨(AbFileOutputStream__uget_fileOutputStream ⟨this⟩), l_buffer⟩)
+    (Jm_write_1__hA__xbyteA ⟨(AbFileOutputStream__uget_fileOutputStream ⟨this⟩), l_buffer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbFileOutputStream__m_write_3__pAII ← {𝕊 ⟨this, p_buffer, p_offset, p_count⟩:
+AbFileOutputStream__m_write_3__pAII__xbyteA_int_int ← {𝕊 ⟨this, p_buffer, p_offset, p_count⟩:
   l_buffer ← 0
   l_offset ← 0
   l_count ← 0
@@ -110,7 +110,7 @@ AbFileOutputStream__m_write_3__pAII ← {𝕊 ⟨this, p_buffer, p_offset, p_cou
     l_buffer ↩ p_buffer
     l_offset ↩ p_offset
     l_count ↩ p_count
-    (Jm_write_3__hAII ⟨(AbFileOutputStream__uget_fileOutputStream ⟨this⟩), l_buffer, l_offset, l_count⟩)
+    (Jm_write_3__hAII__xbyteA_int_int ⟨(AbFileOutputStream__uget_fileOutputStream ⟨this⟩), l_buffer, l_offset, l_count⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

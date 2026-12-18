@@ -47,7 +47,7 @@ LicenseCheckRunnableFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LicenseCheckRunnableFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_specialDemoGameMidlet⟩:
+LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet ← {𝕊 ⟨this, p_specialDemoGameMidlet⟩:
   l_specialDemoGameMidlet ← 0
   l_specialDemoGameMidlet ↩ p_specialDemoGameMidlet
   (NullABRunnable__s_getInstance_0 ⟨⟩)

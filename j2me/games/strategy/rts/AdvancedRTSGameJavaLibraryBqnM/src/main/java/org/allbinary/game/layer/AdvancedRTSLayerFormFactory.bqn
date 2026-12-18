@@ -54,7 +54,7 @@ AdvancedRTSLayerFormFactory__init_2 ← {𝕊 ⟨this, p_label, p_itemArrayFacto
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_scrollSelectionForm ↩ (RTSScrollSelectionFormFactory__s_getInstance_2__hSA ⟨l_label, l_items⟩)
+          l_scrollSelectionForm ↩ (RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA ⟨l_label, l_items⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -88,7 +88,7 @@ AdvancedRTSLayerFormFactory__new_2 ← {𝕊 ⟨p_label, p_itemArrayFactoryInter
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvancedRTSLayerFormFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   l_rtsLayer ↩ p_rtsLayer
   (AdvancedRTSLayerFormFactory__uget_scrollSelectionForm ⟨this⟩)

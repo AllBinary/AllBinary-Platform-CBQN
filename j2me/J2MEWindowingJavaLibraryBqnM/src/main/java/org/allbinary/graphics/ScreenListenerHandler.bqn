@@ -68,7 +68,7 @@ ScreenListenerHandler__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ScreenListenerHandler__clinit ⟨⟩)
   (ScreenListenerHandler__sget_instance ⟨⟩)
 }
-ScreenListenerHandler__m_setListener_1__pO ← {𝕊 ⟨this, p_screenListenerInterface⟩:
+ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface ← {𝕊 ⟨this, p_screenListenerInterface⟩:
   l_screenListenerInterface ← 0
   l_screenListenerInterface ↩ p_screenListenerInterface
   (ScreenListenerHandler__uset_screenListenerInterface ⟨this, l_screenListenerInterface⟩)

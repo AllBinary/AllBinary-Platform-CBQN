@@ -69,7 +69,7 @@ ImageRotationUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageRotationUtil__m_rotateImage_3__pOOI ← {𝕊 ⟨this, p_originalImage, p_image, p_totalAngle⟩:
+ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int ← {𝕊 ⟨this, p_originalImage, p_image, p_totalAngle⟩:
   l_originalImage ← 0
   l_image ← 0
   l_totalAngle ← 0
@@ -99,13 +99,13 @@ ImageRotationUtil__m_rotateImage_3__pOOI ← {𝕊 ⟨this, p_originalImage, p_i
         l_originalAwtImage ↩ (Jm_getImage_0 ⟨l_originalJ2SEImage⟩)
         "jR" ! 0 = jexc
       }⟩ @
-      (Jm_rotateImage_3__hOOI ⟨(ImageRotationUtil__uget_imageJ2SERotationUtil ⟨this⟩), l_originalAwtImage, l_newBufferedImage, l_totalAngle⟩)
+      (Jm_rotateImage_3__hOOI__xImage_BufferedImage_int ⟨(ImageRotationUtil__uget_imageJ2SERotationUtil ⟨this⟩), l_originalAwtImage, l_newBufferedImage, l_totalAngle⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageRotationUtil__m_createRotatedImage_2__pOI ← {𝕊 ⟨this, p_originalImage, p_rotationInDegrees⟩:
+ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int ← {𝕊 ⟨this, p_originalImage, p_rotationInDegrees⟩:
   l_originalImage ← 0
   l_rotationInDegrees ← 0
   l_image ← 0
@@ -138,7 +138,7 @@ ImageRotationUtil__m_createRotatedImage_2__pOI ← {𝕊 ⟨this, p_originalImag
       l_j2seImage ↩ l_image
       l_newBufferedImage ↩ (Jm_getImage_0 ⟨l_j2seImage⟩)
       "jR" ! 0 = jexc
-      l_bufferedImage ↩ (Jm_createRotatedImage_3__hOOI ⟨(ImageRotationUtil__uget_imageJ2SERotationUtil ⟨this⟩), l_originalAwtImage, l_newBufferedImage, l_rotationInDegrees⟩)
+      l_bufferedImage ↩ (Jm_createRotatedImage_3__hOOI__xImage_BufferedImage_int ⟨(ImageRotationUtil__uget_imageJ2SERotationUtil ⟨this⟩), l_originalAwtImage, l_newBufferedImage, l_rotationInDegrees⟩)
       "jR" ! 0 = jexc
       l_image
     }⟩ @

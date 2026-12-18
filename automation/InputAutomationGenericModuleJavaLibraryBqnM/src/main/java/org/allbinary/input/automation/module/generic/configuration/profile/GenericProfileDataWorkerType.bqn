@@ -119,13 +119,13 @@ GenericProfileDataWorkerType__m_setName_1__pS ← {𝕊 ⟨this, p_name⟩:
   (GenericProfileDataWorkerType__uset_name ⟨this, l_name⟩)
   0
 }
-GenericProfileDataWorkerType__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+GenericProfileDataWorkerType__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   jrval ← 0
   {𝕤
     l_document ↩ p_document
-    l_node ↩ (ModDomHelper__s_createTextNode_3__hOSS ⟨l_document, (GenericProfileDataWorkerData__sget_NAME ⟨⟩), (GenericProfileDataWorkerType__uget_name ⟨this⟩)⟩)
+    l_node ↩ (ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ⟨l_document, (GenericProfileDataWorkerData__sget_NAME ⟨⟩), (GenericProfileDataWorkerType__uget_name ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -140,7 +140,7 @@ GenericProfileDataWorkerType__s_getInstance_1__pO ← {𝕊 ⟨p_node⟩:
   {𝕤
     (GenericProfileDataWorkerType__clinit ⟨⟩)
     l_node ↩ p_node
-    l_name ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_node⟩)
+    l_name ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_node⟩)
     "jR" ! 0 = jexc
     (Jm_get_1__hS ⟨(GenericProfileDataWorkerType__sget_hashMap ⟨⟩), l_name⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

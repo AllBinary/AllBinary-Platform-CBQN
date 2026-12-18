@@ -48,7 +48,7 @@ UrlGlobalsView__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UrlGlobalsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+UrlGlobalsView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   l_node ← 0
@@ -59,7 +59,7 @@ UrlGlobalsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_hashMap, (UrlGlobalsData__sget_WEBAPPPATH ⟨⟩), (Jm_getWebappPath_0 ⟨(UrlGlobalsView__uget_URLGLOBALS ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO ⟨l_document, (UrlGlobalsData__sget_NAME ⟨⟩), l_hashMap⟩)
+    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (UrlGlobalsData__sget_NAME ⟨⟩), l_hashMap⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

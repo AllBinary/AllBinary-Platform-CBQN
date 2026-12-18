@@ -79,7 +79,7 @@ FormInputProcessor__m_keyPressedByDevice_2__pII ← {𝕊 ⟨this, p_keyCode, p_
   {𝕤
     l_keyCode ↩ p_keyCode
     l_deviceId ↩ p_deviceId
-    (PreLogUtil__s_put_3__hSOU ⟨(Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hU ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_KEY_CODE_LABEL ⟨(FormInputProcessor__uget_inputFactory ⟨this⟩)⟩)⟩), l_keyCode⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jgetf_DEVICE_ID_LABEL ⟨(FormInputProcessor__uget_inputFactory ⟨this⟩)⟩)⟩), l_deviceId⟩)⟩), this, (Jgetf_KEY_PRESSED ⟨(FormInputProcessor__uget_gameInputStrings ⟨this⟩)⟩)⟩)
+    (PreLogUtil__s_put_3__hSOU ⟨(Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_KEY_CODE_LABEL ⟨(FormInputProcessor__uget_inputFactory ⟨this⟩)⟩)⟩), l_keyCode⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jgetf_DEVICE_ID_LABEL ⟨(FormInputProcessor__uget_inputFactory ⟨this⟩)⟩)⟩), l_deviceId⟩)⟩), this, (Jgetf_KEY_PRESSED ⟨(FormInputProcessor__uget_gameInputStrings ⟨this⟩)⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -91,12 +91,12 @@ FormInputProcessor__m_keyPressedByDevice_2__pII ← {𝕊 ⟨this, p_keyCode, p_
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_fireEventForGameKeyEvent_1__hO ⟨(FormInputProcessor__uget_downKeyEventHandler ⟨this⟩), l_gameKeyEvent⟩)
+          (Jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent ⟨(FormInputProcessor__uget_downKeyEventHandler ⟨this⟩), l_gameKeyEvent⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            (PreLogUtil__s_put_3__hSOU ⟨(Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hU ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_KEY_CODE_LABEL ⟨(FormInputProcessor__uget_inputFactory ⟨this⟩)⟩)⟩), l_keyCode⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jgetf_DEVICE_ID_LABEL ⟨(FormInputProcessor__uget_inputFactory ⟨this⟩)⟩)⟩), l_deviceId⟩)⟩), this, (Jgetf_KEY_PRESSED ⟨(FormInputProcessor__uget_gameInputStrings ⟨this⟩)⟩)⟩)
+            (PreLogUtil__s_put_3__hSOU ⟨(Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_KEY_CODE_LABEL ⟨(FormInputProcessor__uget_inputFactory ⟨this⟩)⟩)⟩), l_keyCode⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jgetf_DEVICE_ID_LABEL ⟨(FormInputProcessor__uget_inputFactory ⟨this⟩)⟩)⟩), l_deviceId⟩)⟩), this, (Jgetf_KEY_PRESSED ⟨(FormInputProcessor__uget_gameInputStrings ⟨this⟩)⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -111,7 +111,7 @@ FormInputProcessor__m_keyPressedByDevice_2__pII ← {𝕊 ⟨this, p_keyCode, p_
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FormInputProcessor__m_keyReleasedByDevice_3__pOII ← {𝕊 ⟨this, p_canvas, p_keyCode, p_deviceId⟩:
+FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int ← {𝕊 ⟨this, p_canvas, p_keyCode, p_deviceId⟩:
   l_canvas ← 0
   l_keyCode ← 0
   l_deviceId ← 0
@@ -130,7 +130,7 @@ FormInputProcessor__m_keyReleasedByDevice_3__pOII ← {𝕊 ⟨this, p_canvas, p
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           {𝕤
-            (PreLogUtil__s_put_3__hSOU ⟨(Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hU ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_KEY_CODE_LABEL ⟨(FormInputProcessor__uget_inputFactory ⟨this⟩)⟩)⟩), l_keyCode⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jgetf_DEVICE_ID_LABEL ⟨(FormInputProcessor__uget_inputFactory ⟨this⟩)⟩)⟩), l_deviceId⟩)⟩), this, (Jgetf_KEY_RELEASED ⟨(FormInputProcessor__uget_gameInputStrings ⟨this⟩)⟩)⟩)
+            (PreLogUtil__s_put_3__hSOU ⟨(Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_KEY_CODE_LABEL ⟨(FormInputProcessor__uget_inputFactory ⟨this⟩)⟩)⟩), l_keyCode⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jgetf_DEVICE_ID_LABEL ⟨(FormInputProcessor__uget_inputFactory ⟨this⟩)⟩)⟩), l_deviceId⟩)⟩), this, (Jgetf_KEY_RELEASED ⟨(FormInputProcessor__uget_gameInputStrings ⟨this⟩)⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -139,19 +139,19 @@ FormInputProcessor__m_keyReleasedByDevice_3__pOII ← {𝕊 ⟨this, p_canvas, p
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             l_gameKeyEventSourceInterface ↩ l_canvas
-            l_gameKeyEvent ↩ (Jm_getInstanceForInput_2__hOO ⟨(FormInputProcessor__uget_gameKeyEventFactory ⟨this⟩), l_gameKeyEventSourceInterface, l_gameKey⟩)
+            l_gameKeyEvent ↩ (Jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey ⟨(FormInputProcessor__uget_gameKeyEventFactory ⟨this⟩), l_gameKeyEventSourceInterface, l_gameKey⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_fireEvent_1__hO ⟨(FormInputProcessor__uget_upGameKeyEventHandler ⟨this⟩), l_gameKeyEvent⟩)
+            (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(FormInputProcessor__uget_upGameKeyEventHandler ⟨this⟩), l_gameKeyEvent⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_fireEvent_1__hO ⟨(Jm_getInstanceForDevice_1__hI ⟨(FormInputProcessor__uget_upGameKeyEventHandler ⟨this⟩), l_deviceId⟩), l_gameKeyEvent⟩)
+            (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(Jm_getInstanceForDevice_1__hI ⟨(FormInputProcessor__uget_upGameKeyEventHandler ⟨this⟩), l_deviceId⟩), l_gameKeyEvent⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-          }⍟(0 ≠ (Jm_isEnter_1__hO ⟨(FormInputProcessor__uget_platformKeyFactory ⟨this⟩), l_input⟩)) @
+          }⍟(0 ≠ (Jm_isEnter_1__hO__xInput ⟨(FormInputProcessor__uget_platformKeyFactory ⟨this⟩), l_input⟩)) @
           "jB" ! 0
             l_input ↩ (Jm_getInstanceById_1__hI ⟨(FormInputProcessor__uget_inputFactory ⟨this⟩), l_keyCode⟩)
           1

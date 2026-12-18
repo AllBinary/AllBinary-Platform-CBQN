@@ -60,7 +60,7 @@ ColorsView__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ColorsView__m_getColorNode_4__pOIII ← {𝕊 ⟨this, p_document, p_redIndex, p_greenIndex, p_blueIndex⟩:
+ColorsView__m_getColorNode_4__pOIII__xDocument_int_int_int ← {𝕊 ⟨this, p_document, p_redIndex, p_greenIndex, p_blueIndex⟩:
   l_document ← 0
   l_redIndex ← 0
   l_greenIndex ← 0
@@ -93,50 +93,50 @@ ColorsView__m_getColorNode_4__pOIII ← {𝕊 ⟨this, p_document, p_redIndex, p
     }⍟(<´ ⟨l_blueIndex, (ColorsView__uget_HEXRADIX ⟨this⟩)⟩) @
     (Jm_append_1__hS ⟨l_hexColorStringBuffer, (Integer__s_toString_2__hII ⟨l_blueIndex, (ColorsView__uget_HEXRADIX ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_colorNode ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (Jgetf_NAME ⟨(ColorData__s_getInstance_0 ⟨⟩)⟩), (Jm_toString_0 ⟨l_hexColorStringBuffer⟩)⟩)
+    l_colorNode ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (Jgetf_NAME ⟨(ColorData__s_getInstance_0 ⟨⟩)⟩), (Jm_toString_0 ⟨l_hexColorStringBuffer⟩)⟩)
     "jR" ! 0 = jexc
     l_colorNode
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ColorsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+ColorsView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_blackNode ← 0
   l_index ← 0
-  jfirst_N68323 ← 0
+  jfirst_N69451 ← 0
   l_hexColorStringBuffer ← 0
   l_colorNode ← 0
   l_whiteNode ← 0
   l_blueIndex ← 0
-  jfirst_N69097 ← 0
+  jfirst_N70225 ← 0
   l_greenIndex ← 0
-  jfirst_N69105 ← 0
+  jfirst_N70233 ← 0
   l_redIndex ← 0
-  jfirst_N69113 ← 0
-  jfirst_N69468 ← 0
-  jfirst_N69476 ← 0
-  jfirst_N69484 ← 0
-  jfirst_N69839 ← 0
-  jfirst_N69847 ← 0
-  jfirst_N69855 ← 0
-  jfirst_N70210 ← 0
-  jfirst_N70218 ← 0
-  jfirst_N70226 ← 0
+  jfirst_N70241 ← 0
+  jfirst_N70596 ← 0
+  jfirst_N70604 ← 0
+  jfirst_N70612 ← 0
+  jfirst_N70967 ← 0
+  jfirst_N70975 ← 0
+  jfirst_N70983 ← 0
+  jfirst_N71338 ← 0
+  jfirst_N71346 ← 0
+  jfirst_N71354 ← 0
   jrval ← 0
   {𝕤
     l_document ↩ p_document
-    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (Jgetf_NAME ⟨(ColorsData__s_getInstance_0 ⟨⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ff1ad55a792e2979"⟩)⟩)⟩)
+    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (Jgetf_NAME ⟨(ColorsData__s_getInstance_0 ⟨⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ff1ad55a792e2979"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_blackNode ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (Jgetf_NAME ⟨(ColorData__s_getInstance_0 ⟨⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_150cc623e59bea39"⟩)⟩)⟩)
+    l_blackNode ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (Jgetf_NAME ⟨(ColorData__s_getInstance_0 ⟨⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_150cc623e59bea39"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_node, l_blackNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_node, l_blackNode⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N68323 ↩ 1
+    jfirst_N69451 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(+´ ⟨l_index, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-    }⍟(¬ (0 ≠ jfirst_N68323)) @
-    jfirst_N68323 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69451)) @
+    jfirst_N69451 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (ColorsView__uget_MAX ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
@@ -174,62 +174,62 @@ ColorsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_colorNode ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (Jgetf_NAME ⟨(ColorData__s_getInstance_0 ⟨⟩)⟩), (Jm_toString_0 ⟨l_hexColorStringBuffer⟩)⟩)
+          l_colorNode ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (Jgetf_NAME ⟨(ColorData__s_getInstance_0 ⟨⟩)⟩), (Jm_toString_0 ⟨l_hexColorStringBuffer⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_node, l_colorNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_node, l_colorNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(+´ ⟨l_index, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-            }⍟(¬ (0 ≠ jfirst_N68323)) @
-            jfirst_N68323 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69451)) @
+            jfirst_N69451 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    l_whiteNode ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (Jgetf_NAME ⟨(ColorData__s_getInstance_0 ⟨⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_89d99182a8b6afff"⟩)⟩)⟩)
+    l_whiteNode ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (Jgetf_NAME ⟨(ColorData__s_getInstance_0 ⟨⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_89d99182a8b6afff"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_node, l_whiteNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_node, l_whiteNode⟩)
     "jR" ! 0 = jexc
     l_blueIndex ↩ (Jidiv ⟨(ColorsView__uget_MAX ⟨this⟩), 2⟩)
-    jfirst_N69097 ↩ 1
+    jfirst_N70225 ↩ 1
     {𝕤
       l_blueIndex ↩ (Ji ⟨(+´ ⟨l_blueIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69097)) @
-    jfirst_N69097 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70225)) @
+    jfirst_N70225 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_blueIndex, (ColorsView__uget_MAX ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
           l_greenIndex ↩ 0
-          jfirst_N69105 ↩ 1
+          jfirst_N70233 ↩ 1
           {𝕤
             l_greenIndex ↩ (Ji ⟨(+´ ⟨l_greenIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-          }⍟(¬ (0 ≠ jfirst_N69105)) @
-          jfirst_N69105 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N70233)) @
+          jfirst_N70233 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_greenIndex, (Jidiv ⟨(ColorsView__uget_MAX ⟨this⟩), 2⟩)⟩))) ◶ ⟨0, {𝕤
                 l_redIndex ↩ 0
-                jfirst_N69113 ↩ 1
+                jfirst_N70241 ↩ 1
                 {𝕤
                   l_redIndex ↩ (Ji ⟨(+´ ⟨l_redIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-                }⍟(¬ (0 ≠ jfirst_N69113)) @
-                jfirst_N69113 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N70241)) @
+                jfirst_N70241 ↩ 0
                 {𝕤
                   {𝕤
                     (¬ (¬ (<´ ⟨l_redIndex, (Jidiv ⟨(ColorsView__uget_MAX ⟨this⟩), 2⟩)⟩))) ◶ ⟨0, {𝕤
-                      (Jm_appendChild_1__hO ⟨l_node, (Jm_getColorNode_4__hOIII ⟨this, l_document, l_redIndex, l_greenIndex, l_blueIndex⟩)⟩)
+                      (Jm_appendChild_1__hO ⟨l_node, (Jm_getColorNode_4__hOIII__xDocument_int_int_int ⟨this, l_document, l_redIndex, l_greenIndex, l_blueIndex⟩)⟩)
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
                         {𝕤
                           l_redIndex ↩ (Ji ⟨(+´ ⟨l_redIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-                        }⍟(¬ (0 ≠ jfirst_N69113)) @
-                        jfirst_N69113 ↩ 0
+                        }⍟(¬ (0 ≠ jfirst_N70241)) @
+                        jfirst_N70241 ↩ 0
                       1
                     }⟩ @
                   } •_while_ ⊢ 1
@@ -239,8 +239,8 @@ ColorsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_greenIndex ↩ (Ji ⟨(+´ ⟨l_greenIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N69105)) @
-                  jfirst_N69105 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N70233)) @
+                  jfirst_N70233 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -250,48 +250,48 @@ ColorsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_blueIndex ↩ (Ji ⟨(+´ ⟨l_blueIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69097)) @
-            jfirst_N69097 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70225)) @
+            jfirst_N70225 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
     l_redIndex ↩ (Jidiv ⟨(ColorsView__uget_MAX ⟨this⟩), 2⟩)
-    jfirst_N69468 ↩ 1
+    jfirst_N70596 ↩ 1
     {𝕤
       l_redIndex ↩ (Ji ⟨(+´ ⟨l_redIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69468)) @
-    jfirst_N69468 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70596)) @
+    jfirst_N70596 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_redIndex, (ColorsView__uget_MAX ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
           l_greenIndex ↩ 0
-          jfirst_N69476 ↩ 1
+          jfirst_N70604 ↩ 1
           {𝕤
             l_greenIndex ↩ (Ji ⟨(+´ ⟨l_greenIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-          }⍟(¬ (0 ≠ jfirst_N69476)) @
-          jfirst_N69476 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N70604)) @
+          jfirst_N70604 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_greenIndex, (Jidiv ⟨(ColorsView__uget_MAX ⟨this⟩), 2⟩)⟩))) ◶ ⟨0, {𝕤
                 l_blueIndex ↩ 0
-                jfirst_N69484 ↩ 1
+                jfirst_N70612 ↩ 1
                 {𝕤
                   l_blueIndex ↩ (Ji ⟨(+´ ⟨l_blueIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-                }⍟(¬ (0 ≠ jfirst_N69484)) @
-                jfirst_N69484 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N70612)) @
+                jfirst_N70612 ↩ 0
                 {𝕤
                   {𝕤
                     (¬ (¬ (<´ ⟨l_blueIndex, (Jidiv ⟨(ColorsView__uget_MAX ⟨this⟩), 2⟩)⟩))) ◶ ⟨0, {𝕤
-                      (Jm_appendChild_1__hO ⟨l_node, (Jm_getColorNode_4__hOIII ⟨this, l_document, l_redIndex, l_greenIndex, l_blueIndex⟩)⟩)
+                      (Jm_appendChild_1__hO ⟨l_node, (Jm_getColorNode_4__hOIII__xDocument_int_int_int ⟨this, l_document, l_redIndex, l_greenIndex, l_blueIndex⟩)⟩)
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
                         {𝕤
                           l_blueIndex ↩ (Ji ⟨(+´ ⟨l_blueIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-                        }⍟(¬ (0 ≠ jfirst_N69484)) @
-                        jfirst_N69484 ↩ 0
+                        }⍟(¬ (0 ≠ jfirst_N70612)) @
+                        jfirst_N70612 ↩ 0
                       1
                     }⟩ @
                   } •_while_ ⊢ 1
@@ -301,8 +301,8 @@ ColorsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_greenIndex ↩ (Ji ⟨(+´ ⟨l_greenIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N69476)) @
-                  jfirst_N69476 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N70604)) @
+                  jfirst_N70604 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -312,48 +312,48 @@ ColorsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_redIndex ↩ (Ji ⟨(+´ ⟨l_redIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69468)) @
-            jfirst_N69468 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70596)) @
+            jfirst_N70596 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
     l_greenIndex ↩ (Jidiv ⟨(ColorsView__uget_MAX ⟨this⟩), 2⟩)
-    jfirst_N69839 ↩ 1
+    jfirst_N70967 ↩ 1
     {𝕤
       l_greenIndex ↩ (Ji ⟨(+´ ⟨l_greenIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69839)) @
-    jfirst_N69839 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70967)) @
+    jfirst_N70967 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_greenIndex, (ColorsView__uget_MAX ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
           l_redIndex ↩ 0
-          jfirst_N69847 ↩ 1
+          jfirst_N70975 ↩ 1
           {𝕤
             l_redIndex ↩ (Ji ⟨(+´ ⟨l_redIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-          }⍟(¬ (0 ≠ jfirst_N69847)) @
-          jfirst_N69847 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N70975)) @
+          jfirst_N70975 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_redIndex, (Jidiv ⟨(ColorsView__uget_MAX ⟨this⟩), 2⟩)⟩))) ◶ ⟨0, {𝕤
                 l_blueIndex ↩ 0
-                jfirst_N69855 ↩ 1
+                jfirst_N70983 ↩ 1
                 {𝕤
                   l_blueIndex ↩ (Ji ⟨(+´ ⟨l_blueIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-                }⍟(¬ (0 ≠ jfirst_N69855)) @
-                jfirst_N69855 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N70983)) @
+                jfirst_N70983 ↩ 0
                 {𝕤
                   {𝕤
                     (¬ (¬ (<´ ⟨l_blueIndex, (Jidiv ⟨(ColorsView__uget_MAX ⟨this⟩), 2⟩)⟩))) ◶ ⟨0, {𝕤
-                      (Jm_appendChild_1__hO ⟨l_node, (Jm_getColorNode_4__hOIII ⟨this, l_document, l_redIndex, l_greenIndex, l_blueIndex⟩)⟩)
+                      (Jm_appendChild_1__hO ⟨l_node, (Jm_getColorNode_4__hOIII__xDocument_int_int_int ⟨this, l_document, l_redIndex, l_greenIndex, l_blueIndex⟩)⟩)
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
                         {𝕤
                           l_blueIndex ↩ (Ji ⟨(+´ ⟨l_blueIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-                        }⍟(¬ (0 ≠ jfirst_N69855)) @
-                        jfirst_N69855 ↩ 0
+                        }⍟(¬ (0 ≠ jfirst_N70983)) @
+                        jfirst_N70983 ↩ 0
                       1
                     }⟩ @
                   } •_while_ ⊢ 1
@@ -363,8 +363,8 @@ ColorsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_redIndex ↩ (Ji ⟨(+´ ⟨l_redIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N69847)) @
-                  jfirst_N69847 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N70975)) @
+                  jfirst_N70975 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -374,48 +374,48 @@ ColorsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_greenIndex ↩ (Ji ⟨(+´ ⟨l_greenIndex, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69839)) @
-            jfirst_N69839 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70967)) @
+            jfirst_N70967 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
     l_greenIndex ↩ 0
-    jfirst_N70210 ↩ 1
+    jfirst_N71338 ↩ 1
     {𝕤
       l_greenIndex ↩ (Ji ⟨(+´ ⟨l_greenIndex, (Ji ⟨(Jr_imul ⟨2, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)⟩)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70210)) @
-    jfirst_N70210 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71338)) @
+    jfirst_N71338 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_greenIndex, (ColorsView__uget_MAX ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
           l_redIndex ↩ 0
-          jfirst_N70218 ↩ 1
+          jfirst_N71346 ↩ 1
           {𝕤
             l_redIndex ↩ (Ji ⟨(+´ ⟨l_redIndex, (Ji ⟨(Jr_imul ⟨2, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)⟩)⟩)
-          }⍟(¬ (0 ≠ jfirst_N70218)) @
-          jfirst_N70218 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N71346)) @
+          jfirst_N71346 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_redIndex, (ColorsView__uget_MAX ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
                 l_blueIndex ↩ 0
-                jfirst_N70226 ↩ 1
+                jfirst_N71354 ↩ 1
                 {𝕤
                   l_blueIndex ↩ (Ji ⟨(+´ ⟨l_blueIndex, (Ji ⟨(Jr_imul ⟨2, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)⟩)⟩)
-                }⍟(¬ (0 ≠ jfirst_N70226)) @
-                jfirst_N70226 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N71354)) @
+                jfirst_N71354 ↩ 0
                 {𝕤
                   {𝕤
                     (¬ (¬ (<´ ⟨l_blueIndex, (ColorsView__uget_MAX ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
-                      (Jm_appendChild_1__hO ⟨l_node, (Jm_getColorNode_4__hOIII ⟨this, l_document, l_redIndex, l_greenIndex, l_blueIndex⟩)⟩)
+                      (Jm_appendChild_1__hO ⟨l_node, (Jm_getColorNode_4__hOIII__xDocument_int_int_int ⟨this, l_document, l_redIndex, l_greenIndex, l_blueIndex⟩)⟩)
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
                         {𝕤
                           l_blueIndex ↩ (Ji ⟨(+´ ⟨l_blueIndex, (Ji ⟨(Jr_imul ⟨2, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)⟩)⟩)
-                        }⍟(¬ (0 ≠ jfirst_N70226)) @
-                        jfirst_N70226 ↩ 0
+                        }⍟(¬ (0 ≠ jfirst_N71354)) @
+                        jfirst_N71354 ↩ 0
                       1
                     }⟩ @
                   } •_while_ ⊢ 1
@@ -425,8 +425,8 @@ ColorsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_redIndex ↩ (Ji ⟨(+´ ⟨l_redIndex, (Ji ⟨(Jr_imul ⟨2, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)⟩)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N70218)) @
-                  jfirst_N70218 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N71346)) @
+                  jfirst_N71346 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -436,8 +436,8 @@ ColorsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_greenIndex ↩ (Ji ⟨(+´ ⟨l_greenIndex, (Ji ⟨(Jr_imul ⟨2, (ColorsView__uget_delta ⟨this⟩)⟩)⟩)⟩)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70210)) @
-            jfirst_N70210 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71338)) @
+            jfirst_N71338 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

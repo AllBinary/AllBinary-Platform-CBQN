@@ -54,12 +54,12 @@ NoCacheWaypoint__new_2 ← {𝕊 ⟨p_ownerLayer, p_sound⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
+NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
   l_allBinaryGameLayerManager ← 0
   jrval ← 0
   {𝕤
     l_allBinaryGameLayerManager ↩ p_allBinaryGameLayerManager
-    (WaypointBase__m_setAllBinaryGameLayerManager_1__hO ⟨this, l_allBinaryGameLayerManager⟩)
+    (WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ⟨this, l_allBinaryGameLayerManager⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -67,36 +67,36 @@ NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBi
 NoCacheWaypoint__m_releaseCachedPaths_0 ← {𝕊 ⟨this⟩:
   0
 }
-NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   l_geographicMapCellPosition ↩ p_geographicMapCellPosition
   (Jm_getImmutableInstance_0 ⟨(BasicArrayListUtil__s_getInstance_0 ⟨⟩)⟩)
 }
-NoCacheWaypoint__m_getPathsListRunnable_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   l_geographicMapCellPosition ↩ p_geographicMapCellPosition
-  (Jm_createPaths_1__hO ⟨this, l_geographicMapCellPosition⟩)
+  (Jm_createPaths_1__hO__xGeographicMapCellPosition ⟨this, l_geographicMapCellPosition⟩)
 }
-NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO ← {𝕊 ⟨this, p_startGeographicMapCellPosition⟩:
+NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_startGeographicMapCellPosition⟩:
   l_startGeographicMapCellPosition ← 0
   l_endList ← 0
   l_endGeographicMapCellPosition ← 0
   l_index ← 0
-  jfirst_N79718 ← 0
+  jfirst_N79733 ← 0
   jrval ← 0
   {𝕤
     l_startGeographicMapCellPosition ↩ p_startGeographicMapCellPosition
     l_endList ↩ (Jm_getEndGeographicMapCellPositionList_0 ⟨(NoCacheWaypoint__uget_ownerLayer ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    l_endGeographicMapCellPosition ↩ (Jm_getRandom_1__hO ⟨(BasicArrayListUtil__s_getInstance_0 ⟨⟩), l_endList⟩)
+    l_endGeographicMapCellPosition ↩ (Jm_getRandom_1__hO__xBasicArrayList ⟨(BasicArrayListUtil__s_getInstance_0 ⟨⟩), l_endList⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_endList⟩) - 1)⟩)
-      jfirst_N79718 ↩ 1
+      jfirst_N79733 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index - 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N79718)) @
-      jfirst_N79718 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N79733)) @
+      jfirst_N79733 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -109,8 +109,8 @@ NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO ← {𝕊 ⟨this, p_st
             }⍟(l_startGeographicMapCellPosition ≠ l_endGeographicMapCellPosition) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index - 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N79718)) @
-              jfirst_N79718 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N79733)) @
+              jfirst_N79733 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -120,7 +120,7 @@ NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO ← {𝕊 ⟨this, p_st
     l_endGeographicMapCellPosition
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoCacheWaypoint__m_createPaths_1__pO ← {𝕊 ⟨this, p_startGeographicMapCellPosition⟩:
+NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_startGeographicMapCellPosition⟩:
   l_startGeographicMapCellPosition ← 0
   l_endGeographicMapCellPosition ← 0
   l_geographicMapCompositeInterface ← 0
@@ -134,7 +134,7 @@ NoCacheWaypoint__m_createPaths_1__pO ← {𝕊 ⟨this, p_startGeographicMapCell
   jrval ← 0
   {𝕤
     l_startGeographicMapCellPosition ↩ p_startGeographicMapCellPosition
-    l_endGeographicMapCellPosition ↩ (Jm_getEndGeographicMapCellPosition_1__hO ⟨this, l_startGeographicMapCellPosition⟩)
+    l_endGeographicMapCellPosition ↩ (Jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition ⟨this, l_startGeographicMapCellPosition⟩)
     "jR" ! 0 = jexc
     (l_endGeographicMapCellPosition = 0) ◶ ⟨{𝕤
       {𝕤
@@ -162,9 +162,9 @@ NoCacheWaypoint__m_createPaths_1__pO ← {𝕊 ⟨this, p_startGeographicMapCell
       "jR" ! 0 = jexc
       (Jr_aset ⟨(Jr_aget ⟨l_customMapArray, (Jm_getRow_0 ⟨l_endGeographicMapCellPosition⟩)⟩), (Jm_getColumn_0 ⟨l_endGeographicMapCellPosition⟩), (Jm_getEndType_0 ⟨l_raceTrackGeographicMapCellTypeFactory⟩)⟩)
       "jR" ! 0 = jexc
-      l_pathFindingInfo ↩ (Jm_getInstancePathFindingInfo_2__hOA ⟨(PathFindingInfoFactory__s_getInstance_0 ⟨⟩), l_raceTrackGeographicMap, l_customMapArray⟩)
+      l_pathFindingInfo ↩ (Jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA ⟨(PathFindingInfoFactory__s_getInstance_0 ⟨⟩), l_raceTrackGeographicMap, l_customMapArray⟩)
       "jR" ! 0 = jexc
-      l_list ↩ (Jm_getInstanceNoCache_3__hOOI ⟨(PathGenerator__s_getInstance_0 ⟨⟩), l_geographicMapInterface, l_pathFindingInfo, 2⟩)
+      l_list ↩ (Jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int ⟨(PathGenerator__s_getInstance_0 ⟨⟩), l_geographicMapInterface, l_pathFindingInfo, 2⟩)
       "jR" ! 0 = jexc
       {𝕤
         (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_68f9016931c132b1"⟩)⟩)⟩)⟩)
@@ -176,7 +176,7 @@ NoCacheWaypoint__m_createPaths_1__pO ← {𝕊 ⟨this, p_startGeographicMapCell
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoCacheWaypoint__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+NoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -186,7 +186,7 @@ NoCacheWaypoint__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoCacheWaypoint__m_onBuildingEvent_1__pO ← {𝕊 ⟨this, p_event⟩:
+NoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent ← {𝕊 ⟨this, p_event⟩:
   l_event ← 0
   l_event ↩ p_event
   0
@@ -199,7 +199,7 @@ NoCacheWaypoint__m_reset_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoCacheWaypoint__m_visit_1__pO ← {𝕊 ⟨this, p_unitLayer⟩:
+NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_unitLayer⟩:
   l_unitLayer ← 0
   l_size ← 0
   l_unitWaypointBehavior ← 0
@@ -225,13 +225,13 @@ NoCacheWaypoint__m_visit_1__pO ← {𝕊 ⟨this, p_unitLayer⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_insertWaypoint_2__hIO ⟨l_unitWaypointBehavior, 0, l_rtsLayer⟩)
+                (Jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer ⟨l_unitWaypointBehavior, 0, l_rtsLayer⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 "jB" ! 0
               }, {𝕤
-                (Jm_remove_1__hO ⟨(Jm_getConnectedWaypointList_0 ⟨this⟩), l_rtsLayer⟩)
+                (Jm_remove_1__hO__xCollidableDestroyableDamageableLayer ⟨(Jm_getConnectedWaypointList_0 ⟨this⟩), l_rtsLayer⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @

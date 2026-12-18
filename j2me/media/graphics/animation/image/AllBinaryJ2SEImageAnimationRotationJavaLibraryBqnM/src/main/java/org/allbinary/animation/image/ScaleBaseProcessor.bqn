@@ -62,7 +62,7 @@ ScaleBaseProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ScaleBaseProcessor__clinit ⟨⟩)
   (ScaleBaseProcessor__sget_instance ⟨⟩)
 }
-ScaleBaseProcessor__m_update_8__pOAAIDDDD ← {𝕊 ⟨this, p_originalImage, p_originalImageArray, p_imageToShowArray, p_index, p_scaleX, p_scaleY, p_maxScaleX, p_maxScaleY⟩:
+ScaleBaseProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float ← {𝕊 ⟨this, p_originalImage, p_originalImageArray, p_imageToShowArray, p_index, p_scaleX, p_scaleY, p_maxScaleX, p_maxScaleY⟩:
   l_originalImage ← 0
   l_originalImageArray ← 0
   l_imageToShowArray ← 0

@@ -58,7 +58,7 @@ AbeLicenseClient__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbeLicenseClient__m_get_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+AbeLicenseClient__m_get_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   l_xmlRpcAbeLicenseClient ← 0
   l_abeLicenseInterface ← 0
@@ -103,7 +103,7 @@ AbeLicenseClient__m_get_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
           }⍟((0 ≠ (Jm_isEmpty_1__hS ⟨l_stringValidationUtil, (Jm_getLicenseId_0 ⟨l_abeClientInformation⟩)⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_isSameId_1__hS ⟨l_abeClientInformation, l_licenseId⟩)⟩))}⟩ @) @
           {𝕤
             l_isBetterServerList ↩ 1
-          }⍟((≥´ ⟨(Jm_size_0 ⟨l_servers⟩), (AbeLicenseClient__uget_MINSERVERS ⟨this⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isLargerOrDifferentServerList_1__hO ⟨l_abeClientInformation, l_servers⟩))}⟩ @) @
+          }⍟((≥´ ⟨(Jm_size_0 ⟨l_servers⟩), (AbeLicenseClient__uget_MINSERVERS ⟨this⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isLargerOrDifferentServerList_1__hO__xBasicArrayList ⟨l_abeClientInformation, l_servers⟩))}⟩ @) @
           {𝕤
             l_initInfo ↩ (Jm_read_0 ⟨(LicenseInitInfoUtil__s_getInstance_0 ⟨⟩)⟩)
             {𝕤
@@ -113,11 +113,11 @@ AbeLicenseClient__m_get_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_setServerList_1__hO ⟨l_initInfo, l_servers⟩)
+            (Jm_setServerList_1__hO__xBasicArrayList ⟨l_initInfo, l_servers⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_write_1__hO ⟨(LicenseInitInfoUtil__s_getInstance_0 ⟨⟩), l_initInfo⟩)
+            (Jm_write_1__hO__xLicenseInitInfo ⟨(LicenseInitInfoUtil__s_getInstance_0 ⟨⟩), l_initInfo⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

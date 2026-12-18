@@ -57,12 +57,12 @@ SingletonAnimationInterfaceFactory__m_getInstance_1__pI ← {𝕊 ⟨this, p_ins
   l_instanceId ↩ p_instanceId
   (SingletonAnimationInterfaceFactory__uget_animationInterface ⟨this⟩)
 }
-SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO ← {𝕊 ⟨this, p_animationInterface⟩:
+SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation ← {𝕊 ⟨this, p_animationInterface⟩:
   l_animationInterface ← 0
   l_animationInterface ↩ p_animationInterface
   (SingletonAnimationInterfaceFactory__uget_animationInterface ⟨this⟩)
 }
-SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   0

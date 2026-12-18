@@ -58,7 +58,7 @@ DomDocumentFileHelper__s_createDocument_1__pO ← {𝕊 ⟨p_xmlFile⟩:
     {𝕤
       {𝕤
         1 ◶ ⟨0, {𝕤
-          jrval ↩ (DomDocumentHelper__s_create_1__hU ⟨(AbFileInputStream__s_createFromAbFile_1__hO ⟨l_xmlFile⟩)⟩)
+          jrval ↩ (DomDocumentHelper__s_create_1__hU ⟨(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_xmlFile⟩)⟩)
           "jR" ! 0
           "jB" ! 0
           1
@@ -84,7 +84,7 @@ DomDocumentFileHelper__s_save_2__pOO ← {𝕊 ⟨p_file, p_document⟩:
   l_domSource ← 0
   l_streamResult ← 0
   l_e ← 0
-  jsave_N70172 ← 0
+  jsave_N71470 ← 0
   jrval ← 0
   {𝕤
     (DomDocumentFileHelper__clinit ⟨⟩)
@@ -113,7 +113,7 @@ DomDocumentFileHelper__s_save_2__pOO ← {𝕊 ⟨p_file, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_dataOutputStream ↩ (Jm_getInstanceForAbFile_1__hO ⟨(DataOutputStreamFactory__s_getInstance_0 ⟨⟩), l_file⟩)
+          l_dataOutputStream ↩ (Jm_getInstanceForAbFile_1__hO__xAbFile ⟨(DataOutputStreamFactory__s_getInstance_0 ⟨⟩), l_file⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -121,7 +121,7 @@ DomDocumentFileHelper__s_save_2__pOO ← {𝕊 ⟨p_file, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_transform_2__hOO ⟨l_copyTransformer, l_domSource, l_streamResult⟩)
+          (Jm_transform_2__hOO__xDOMSource_StreamResult ⟨l_copyTransformer, l_domSource, l_streamResult⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -141,12 +141,12 @@ DomDocumentFileHelper__s_save_2__pOO ← {𝕊 ⟨p_file, p_document⟩:
       (Jthrow ⟨l_e⟩)
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
-    jsave_N70172 ↩ jexc
+    jsave_N71470 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataOutputStream⟩)
+    (Jm_close_1__hO__xAbDataOutputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataOutputStream⟩)
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N70172
+      jexc ↩ jsave_N71470
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0

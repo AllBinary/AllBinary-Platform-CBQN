@@ -61,7 +61,7 @@ WorkFlowsView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
 WorkFlowsView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, this⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -96,12 +96,12 @@ WorkFlowsView__m_view_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkFlowsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+WorkFlowsView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71751 ← 0
+  jfirst_N72879 ← 0
   l_workFlowInterface ← 0
   l_e ← 0
   jrval ← 0
@@ -116,11 +116,11 @@ WorkFlowsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N71751 ↩ 1
+          jfirst_N72879 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N71751)) @
-          jfirst_N71751 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N72879)) @
+          jfirst_N72879 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -130,8 +130,8 @@ WorkFlowsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N71751)) @
-                  jfirst_N71751 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N72879)) @
+                  jfirst_N72879 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1

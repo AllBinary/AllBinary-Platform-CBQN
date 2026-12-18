@@ -52,7 +52,7 @@ LockableFormPaintableFactory__new_1 ← {𝕊 ⟨p_lockedIndex⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO ← {𝕊 ⟨this, p_paintableForm⟩:
+LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm ← {𝕊 ⟨this, p_paintableForm⟩:
   l_paintableForm ← 0
   l_paintableForm ↩ p_paintableForm
   (LockablePaintable__new_1 ⟨(LockableFormPaintableFactory__uget_lockedIndex ⟨this⟩)⟩)

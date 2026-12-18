@@ -64,7 +64,7 @@ FullScreenPaintable__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FullScreenPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+FullScreenPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -81,14 +81,14 @@ FullScreenPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FullScreenPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+FullScreenPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_halfWidth ← 0
   l_height ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(FullScreenPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(FullScreenPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     l_halfWidth ↩ (Jm_getLastHalfWidth_0 ⟨(FullScreenPaintable__uget_displayInfo ⟨this⟩)⟩)
     "jR" ! 0 = jexc

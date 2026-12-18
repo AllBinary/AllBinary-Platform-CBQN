@@ -58,7 +58,7 @@ InputRobotFactory__init_0 ← {𝕊 ⟨this⟩:
   l_screens ← 0
   l_inputRobotInterface ← 0
   l_i ← 0
-  jfirst_N70404 ← 0
+  jfirst_N70473 ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
@@ -75,11 +75,11 @@ InputRobotFactory__init_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
           l_inputRobotInterface ↩ 0
           l_i ↩ 0
-          jfirst_N70404 ↩ 1
+          jfirst_N70473 ↩ 1
           {𝕤
             l_i ↩ (Ji ⟨(l_i + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N70404)) @
-          jfirst_N70404 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N70473)) @
+          jfirst_N70473 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_i, (Jr_alen ⟨l_screens⟩)⟩))) ◶ ⟨0, {𝕤
@@ -91,14 +91,14 @@ InputRobotFactory__init_0 ← {𝕊 ⟨this⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_put_2__hSO ⟨(Jm_get_0 ⟨this⟩), (Jm_getName_0 ⟨l_inputRobotInterface⟩), l_inputRobotInterface⟩)
+                (Jm_put_2__hSO__xString_InputRobotInterface ⟨(Jm_get_0 ⟨this⟩), (Jm_getName_0 ⟨l_inputRobotInterface⟩), l_inputRobotInterface⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_i ↩ (Ji ⟨(l_i + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N70404)) @
-                  jfirst_N70404 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N70473)) @
+                  jfirst_N70473 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -137,13 +137,13 @@ InputRobotFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputRobotFactory__m_addListener_1__pO ← {𝕊 ⟨this, p_helpSetListenerInterface⟩:
+InputRobotFactory__m_addListener_1__pO__xHelpSetListener ← {𝕊 ⟨this, p_helpSetListenerInterface⟩:
   l_helpSetListenerInterface ← 0
   l_helpSetListenerInterface ↩ p_helpSetListenerInterface
   (InputRobotFactory__uset_helpSetListenerInterface ⟨this, l_helpSetListenerInterface⟩)
   0
 }
-InputRobotFactory__m_add_1__pO ← {𝕊 ⟨this, p_inputRobotInterface⟩:
+InputRobotFactory__m_add_1__pO__xInputRobotInterface ← {𝕊 ⟨this, p_inputRobotInterface⟩:
   l_inputRobotInterface ← 0
   l_helpSet ← 0
   l_helpSetEvent ← 0
@@ -152,7 +152,7 @@ InputRobotFactory__m_add_1__pO ← {𝕊 ⟨this, p_inputRobotInterface⟩:
     l_inputRobotInterface ↩ p_inputRobotInterface
     (Jm_putF_3__hSOS ⟨(InputRobotFactory__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_57e5c6703650b21a"⟩)⟩), (Jm_getName_0 ⟨l_inputRobotInterface⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_ca677246a9cde1b0"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_put_2__hSO ⟨(Jm_get_0 ⟨this⟩), (Jm_getName_0 ⟨l_inputRobotInterface⟩), l_inputRobotInterface⟩)
+    (Jm_put_2__hSO__xString_InputRobotInterface ⟨(Jm_get_0 ⟨this⟩), (Jm_getName_0 ⟨l_inputRobotInterface⟩), l_inputRobotInterface⟩)
     "jR" ! 0 = jexc
     l_helpSet ↩ (Jm_getHelpSet_0 ⟨l_inputRobotInterface⟩)
     "jR" ! 0 = jexc
@@ -167,9 +167,9 @@ InputRobotFactory__m_add_1__pO ← {𝕊 ⟨this, p_inputRobotInterface⟩:
         {𝕤
           l_helpSetEvent ↩ (HelpSetEvent__new_3 ⟨this, l_helpSet, (HelpSetEvent__sget_HELPSET_ADDED ⟨⟩)⟩)
           "jR" ! 0 = jexc
-          (Jm_helpSetAdded_1__hO ⟨(InputRobotFactory__uget_helpSetListenerInterface ⟨this⟩), l_helpSetEvent⟩)
+          (Jm_helpSetAdded_1__hO__xHelpSetEvent ⟨(InputRobotFactory__uget_helpSetListenerInterface ⟨this⟩), l_helpSetEvent⟩)
           "jR" ! 0 = jexc
-        }⍟(0 ≠ (Jnot ⟨(JavaHelpSetNotifier__s_isNotified_1__hO ⟨l_helpSet⟩)⟩)) @
+        }⍟(0 ≠ (Jnot ⟨(JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet ⟨l_helpSet⟩)⟩)) @
       }⟩ @
     }⟩ @
     0
@@ -180,7 +180,7 @@ InputRobotFactory__m_loadLibraries_0 ← {𝕊 ⟨this⟩:
   l_nameArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71653 ← 0
+  jfirst_N71722 ← 0
   l_inputRobotInterface ← 0
   jrval ← 0
   {𝕤
@@ -192,26 +192,26 @@ InputRobotFactory__m_loadLibraries_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_nameArray⟩)
     l_index ↩ 0
-    jfirst_N71653 ↩ 1
+    jfirst_N71722 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71653)) @
-    jfirst_N71653 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71722)) @
+    jfirst_N71722 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          l_inputRobotInterface ↩ (Jm_get_1__hO ⟨(InputRobotFactory__s_getInstance_0 ⟨⟩), (Jr_aget ⟨l_nameArray, l_index⟩)⟩)
+          l_inputRobotInterface ↩ (Jm_get_1__hO__xString ⟨(InputRobotFactory__s_getInstance_0 ⟨⟩), (Jr_aget ⟨l_nameArray, l_index⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (InputRobotFactory__s_loadLibrary_1__hO ⟨l_inputRobotInterface⟩)
+          (InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface ⟨l_inputRobotInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71653)) @
-            jfirst_N71653 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71722)) @
+            jfirst_N71722 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -237,7 +237,7 @@ InputRobotFactory__s_loadLibraries_1__pO ← {𝕊 ⟨p_collection⟩:
     {𝕤
       {𝕤
         (0 ≠ (Jm_hasNext_0 ⟨l_iterator⟩)) ◶ ⟨0, {𝕤
-          (InputRobotFactory__s_loadLibrary_1__hO ⟨(Jm_next_0 ⟨l_iterator⟩)⟩)
+          (InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface ⟨(Jm_next_0 ⟨l_iterator⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -265,7 +265,7 @@ InputRobotFactory__s_loadLibrary_1__pO ← {𝕊 ⟨p_inputRobotInterface⟩:
       l_securedNativeLibraryInterface ↩ l_inputRobotInterface
       (Jm_load_0 ⟨l_securedNativeLibraryInterface⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (InterfaceUtil__s_isImplemented_2__hUO ⟨(Jr_str ⟨(Jr_lit ⟨"jls_b0af598e180f6a69"⟩)⟩), l_inputRobotInterface⟩)) @
+    }⍟(0 ≠ (InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface ⟨(Jr_str ⟨(Jr_lit ⟨"jls_b0af598e180f6a69"⟩)⟩), l_inputRobotInterface⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -275,7 +275,7 @@ InputRobotFactory__m_unloadLibraries_0 ← {𝕊 ⟨this⟩:
   l_inputRobotArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N72668 ← 0
+  jfirst_N72737 ← 0
   l_securedNativeLibraryInterface ← 0
   jrval ← 0
   {𝕤
@@ -288,15 +288,15 @@ InputRobotFactory__m_unloadLibraries_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_inputRobotArray⟩)
     l_index ↩ 0
-    jfirst_N72668 ↩ 1
+    jfirst_N72737 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72668)) @
-    jfirst_N72668 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72737)) @
+    jfirst_N72737 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          l_inputRobotInterface ↩ (Jm_get_1__hO ⟨this, (Jr_aget ⟨l_inputRobotArray, l_index⟩)⟩)
+          l_inputRobotInterface ↩ (Jm_get_1__hO__xString ⟨this, (Jr_aget ⟨l_inputRobotArray, l_index⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -310,11 +310,11 @@ InputRobotFactory__m_unloadLibraries_0 ← {𝕊 ⟨this⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-          }⍟(0 ≠ (InterfaceUtil__s_isImplemented_2__hUO ⟨(Jr_str ⟨(Jr_lit ⟨"jls_b0af598e180f6a69"⟩)⟩), l_inputRobotInterface⟩)) @
+          }⍟(0 ≠ (InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface ⟨(Jr_str ⟨(Jr_lit ⟨"jls_b0af598e180f6a69"⟩)⟩), l_inputRobotInterface⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72668)) @
-            jfirst_N72668 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72737)) @
+            jfirst_N72737 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

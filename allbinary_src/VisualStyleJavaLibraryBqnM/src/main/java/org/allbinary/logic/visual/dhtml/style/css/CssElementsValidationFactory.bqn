@@ -48,14 +48,14 @@ CssElementsValidationFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CssElementsValidationFactory__s_getInstance_1__pO ← {𝕊 ⟨p_cssElementStyleNodeList⟩:
+CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList ← {𝕊 ⟨p_cssElementStyleNodeList⟩:
   l_cssElementStyleNodeList ← 0
   l_styles ← 0
   l_size ← 0
   l_cssElementStyleNode ← 0
   l_cssValidationInterface ← 0
   l_index ← 0
-  jfirst_N68173 ← 0
+  jfirst_N69471 ← 0
   jrval ← 0
   {𝕤
     (CssElementsValidationFactory__clinit ⟨⟩)
@@ -67,11 +67,11 @@ CssElementsValidationFactory__s_getInstance_1__pO ← {𝕊 ⟨p_cssElementStyle
     l_cssElementStyleNode ↩ 0
     l_cssValidationInterface ↩ 0
     l_index ↩ 0
-    jfirst_N68173 ↩ 1
+    jfirst_N69471 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N68173)) @
-    jfirst_N68173 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69471)) @
+    jfirst_N69471 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -79,18 +79,18 @@ CssElementsValidationFactory__s_getInstance_1__pO ← {𝕊 ⟨p_cssElementStyle
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_cssValidationInterface ↩ (CssElementValidationFactory__s_getInstance_1__hO ⟨l_cssElementStyleNode⟩)
+          l_cssValidationInterface ↩ (CssElementValidationFactory__s_getInstance_1__hO__xNode ⟨l_cssElementStyleNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨l_styles, l_cssValidationInterface⟩)
+          (Jm_add_1__hO__xValidationInterface ⟨l_styles, l_cssValidationInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N68173)) @
-            jfirst_N68173 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69471)) @
+            jfirst_N69471 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -99,7 +99,7 @@ CssElementsValidationFactory__s_getInstance_1__pO ← {𝕊 ⟨p_cssElementStyle
     l_styles
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CssElementsValidationFactory__s_getInstance_1__pO ← {𝕊 ⟨p_hashMap⟩:
+CssElementsValidationFactory__s_getInstance_1__pO__xHashMap ← {𝕊 ⟨p_hashMap⟩:
   l_hashMap ← 0
   l_styles ← 0
   jrval ← 0

@@ -98,7 +98,7 @@ NullPathFindingLayer__m_getHudPaintable_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullPathFindingLayer__m_handleCost_1__pO ← {𝕊 ⟨this, p_ownerLayer⟩:
+NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_ownerLayer⟩:
   l_ownerLayer ← 0
   jrval ← 0
   {𝕤
@@ -124,7 +124,7 @@ NullPathFindingLayer__m_getRTSLayer2LogHelper_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullPathFindingLayer__m_setTarget_1__pO ← {𝕊 ⟨this, p_targetGameLayer⟩:
+NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_targetGameLayer⟩:
   l_targetGameLayer ← 0
   jrval ← 0
   {𝕤
@@ -134,7 +134,7 @@ NullPathFindingLayer__m_setTarget_1__pO ← {𝕊 ⟨this, p_targetGameLayer⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullPathFindingLayer__m_init_2__pOO ← {𝕊 ⟨this, p_geographicMapCellHistory, p_geographicMapCellPositionBasicArrayList⟩:
+NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList ← {𝕊 ⟨this, p_geographicMapCellHistory, p_geographicMapCellPositionBasicArrayList⟩:
   l_geographicMapCellHistory ← 0
   l_geographicMapCellPositionBasicArrayList ← 0
   jrval ← 0
@@ -146,7 +146,7 @@ NullPathFindingLayer__m_init_2__pOO ← {𝕊 ⟨this, p_geographicMapCellHistor
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   jrval ← 0
   {𝕤
@@ -156,7 +156,7 @@ NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO ← {𝕊 ⟨this, p_geo
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO ← {𝕊 ⟨this, p_pathsList⟩:
+NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_pathsList⟩:
   l_pathsList ← 0
   jrval ← 0
   {𝕤
@@ -166,7 +166,7 @@ NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO ← {𝕊 ⟨th
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullPathFindingLayer__m_teleportTo_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   jrval ← 0
   {𝕤
@@ -240,7 +240,7 @@ NullPathFindingLayer__m_trackToDXY_2__pII ← {𝕊 ⟨this, p_dx, p_dy⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullPathFindingLayer__m_buildingChase_2__pOO ← {𝕊 ⟨this, p_allbinaryLayer, p_cellPosition⟩:
+NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition ← {𝕊 ⟨this, p_allbinaryLayer, p_cellPosition⟩:
   l_allbinaryLayer ← 0
   l_cellPosition ← 0
   jrval ← 0

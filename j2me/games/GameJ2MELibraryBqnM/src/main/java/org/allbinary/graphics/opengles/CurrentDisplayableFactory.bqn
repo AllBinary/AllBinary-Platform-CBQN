@@ -105,36 +105,36 @@ CurrentDisplayableFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CurrentDisplayableFactory__m_setMyCanvas_1__pO ← {𝕊 ⟨this, p_displayable⟩:
+CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas ← {𝕊 ⟨this, p_displayable⟩:
   l_displayable ← 0
   jrval ← 0
   {𝕤
     l_displayable ↩ p_displayable
     {𝕤
       {𝕤
-        (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_2e212364d0b7485d"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(CurrentDisplayableFactory__uget_stringUtil ⟨this⟩), l_displayable⟩)⟩)⟩), this, (CurrentDisplayableFactory__uget_SET_DISPLAYABLE ⟨this⟩)⟩)
+        (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_2e212364d0b7485d"⟩)⟩)⟩), (Jm_toString_1__hO__xMyCanvas ⟨(CurrentDisplayableFactory__uget_stringUtil ⟨this⟩), l_displayable⟩)⟩)⟩), this, (CurrentDisplayableFactory__uget_SET_DISPLAYABLE ⟨this⟩)⟩)
         "jR" ! 0 = jexc
         jrval ↩ 0
         "jR" ! 0
-      }⍟(0 ≠ (Jm_hasChild_1__hO ⟨l_displayable, (CurrentDisplayableFactory__uget_displayable ⟨this⟩)⟩)) @
+      }⍟(0 ≠ (Jm_hasChild_1__hO__xMyCanvas ⟨l_displayable, (CurrentDisplayableFactory__uget_displayable ⟨this⟩)⟩)) @
     }⍟(0 ≠ (Jisa ⟨(Jclass ⟨(CurrentDisplayableFactory__uget_displayable ⟨this⟩)⟩), jcid_MyCanvas⟩)) @
-    (Jm_setDisplayable_1__hO ⟨this, l_displayable⟩)
+    (Jm_setDisplayable_1__hO__xMyCanvas ⟨this, l_displayable⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CurrentDisplayableFactory__m_setDisplayable_1__pO ← {𝕊 ⟨this, p_displayable⟩:
+CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable ← {𝕊 ⟨this, p_displayable⟩:
   l_displayable ← 0
   jrval ← 0
   {𝕤
     l_displayable ↩ p_displayable
     (CurrentDisplayableFactory__uset_displayable ⟨this, l_displayable⟩)
-    (Jm_setOpenGlReadydisplayable_1__hO ⟨this, l_displayable⟩)
+    (Jm_setOpenGlReadydisplayable_1__hO__xDisplayable ⟨this, l_displayable⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO ← {𝕊 ⟨this, p_openGlReadydisplayable⟩:
+CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable ← {𝕊 ⟨this, p_openGlReadydisplayable⟩:
   l_openGlReadydisplayable ← 0
   jrval ← 0
   {𝕤
@@ -148,16 +148,16 @@ CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO ← {𝕊 ⟨this, 
 CurrentDisplayableFactory__m_getOpenGlReadydisplayable_0 ← {𝕊 ⟨this⟩:
   (CurrentDisplayableFactory__uget_openGlReadydisplayable ⟨this⟩)
 }
-CurrentDisplayableFactory__m_setRunnable_1__pO ← {𝕊 ⟨this, p_runnable⟩:
+CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable ← {𝕊 ⟨this, p_runnable⟩:
   l_runnable ← 0
   jrval ← 0
   {𝕤
     l_runnable ↩ p_runnable
-    (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (CurrentDisplayableFactory__uget_RUNNABLE ⟨this⟩)⟩), (Jm_toString_1__hO ⟨(CurrentDisplayableFactory__uget_stringUtil ⟨this⟩), l_runnable⟩)⟩)⟩), this, (CurrentDisplayableFactory__uget_SET_RUNNABLE ⟨this⟩)⟩)
+    (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (CurrentDisplayableFactory__uget_RUNNABLE ⟨this⟩)⟩), (Jm_toString_1__hO__xGameRunnable ⟨(CurrentDisplayableFactory__uget_stringUtil ⟨this⟩), l_runnable⟩)⟩)⟩), this, (CurrentDisplayableFactory__uget_SET_RUNNABLE ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (CurrentDisplayableFactory__uset_runnable ⟨this, l_runnable⟩)
     (≠´ ⟨(CurrentDisplayableFactory__uget_usedRunnable ⟨this⟩), (CurrentDisplayableFactory__uget_runnable ⟨this⟩)⟩) ◶ ⟨{𝕤
-      (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE ⟨this⟩)⟩), (Jm_toString_1__hO ⟨(CurrentDisplayableFactory__uget_stringUtil ⟨this⟩), l_runnable⟩)⟩)⟩), this, (CurrentDisplayableFactory__uget_SET_RUNNABLE ⟨this⟩)⟩)
+      (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE ⟨this⟩)⟩), (Jm_toString_1__hO__xGameRunnable ⟨(CurrentDisplayableFactory__uget_stringUtil ⟨this⟩), l_runnable⟩)⟩)⟩), this, (CurrentDisplayableFactory__uget_SET_RUNNABLE ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }, {𝕤
       (Jm_update_0 ⟨this⟩)
@@ -224,12 +224,12 @@ CurrentDisplayableFactory__m_getDisplayable_0 ← {𝕊 ⟨this⟩:
 CurrentDisplayableFactory__m_getUsedRunnable_0 ← {𝕊 ⟨this⟩:
   (CurrentDisplayableFactory__uget_usedRunnable ⟨this⟩)
 }
-CurrentDisplayableFactory__m_setUsedRunnable_1__pO ← {𝕊 ⟨this, p_usedRunnable⟩:
+CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable ← {𝕊 ⟨this, p_usedRunnable⟩:
   l_usedRunnable ← 0
   jrval ← 0
   {𝕤
     l_usedRunnable ↩ p_usedRunnable
-    (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (CurrentDisplayableFactory__uget_RUNNABLE ⟨this⟩)⟩), (Jm_toString_1__hO ⟨(CurrentDisplayableFactory__uget_stringUtil ⟨this⟩), (CurrentDisplayableFactory__uget_runnable ⟨this⟩)⟩)⟩), (Jgetf_COLON_SEP ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO ⟨(CurrentDisplayableFactory__uget_stringUtil ⟨this⟩), l_usedRunnable⟩)⟩)⟩), this, (CurrentDisplayableFactory__uget_SET_USED_RUNNABLE ⟨this⟩)⟩)
+    (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (CurrentDisplayableFactory__uget_RUNNABLE ⟨this⟩)⟩), (Jm_toString_1__hO ⟨(CurrentDisplayableFactory__uget_stringUtil ⟨this⟩), (CurrentDisplayableFactory__uget_runnable ⟨this⟩)⟩)⟩), (Jgetf_COLON_SEP ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO__xGameRunnable ⟨(CurrentDisplayableFactory__uget_stringUtil ⟨this⟩), l_usedRunnable⟩)⟩)⟩), this, (CurrentDisplayableFactory__uget_SET_USED_RUNNABLE ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (CurrentDisplayableFactory__uset_usedRunnable ⟨this, l_usedRunnable⟩)
     0

@@ -104,7 +104,7 @@ MirrorImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_jPanel1Layout ↩ (GroupLayout__new_1 ⟨(MirrorImageJPanel__uget_jPanel1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(MirrorImageJPanel__uget_jPanel1 ⟨this⟩), l_jPanel1Layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(MirrorImageJPanel__uget_jPanel1 ⟨this⟩), l_jPanel1Layout⟩)
     "jR" ! 0 = jexc
     (Jm_setHorizontalGroup_1__hU ⟨l_jPanel1Layout, (Jm_add_3__hIII ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel1Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), 0, 522, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -122,35 +122,35 @@ MirrorImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MirrorImageJPanel__uget_generateJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_1bd515f525c215f7"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MirrorImageJPanel__uget_generateJButton ⟨this⟩), (MirrorImageJPanel_3__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MirrorImageJPanel__uget_generateJButton ⟨this⟩), (MirrorImageJPanel_3__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MirrorImageJPanel__uget_renameJRadioButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_bbeb1e2bec7e5386"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(MirrorImageJPanel__uget_renameJRadioButton ⟨this⟩), (MirrorImageJPanel_4__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(MirrorImageJPanel__uget_renameJRadioButton ⟨this⟩), (MirrorImageJPanel_4__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MirrorImageJPanel__uget_writeOverOriginalJRadioButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ee6dcd8f7de80ff6"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_jPanel2Layout ↩ (GroupLayout__new_1 ⟨(MirrorImageJPanel__uget_jPanel2 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(MirrorImageJPanel__uget_jPanel2 ⟨this⟩), l_jPanel2Layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(MirrorImageJPanel__uget_jPanel2 ⟨this⟩), l_jPanel2Layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel2Layout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_3__hIII ⟨(Jm_add_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO ⟨(Jm_addContainerGap_2__hUI ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel2Layout⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (MirrorImageJPanel__uget_verticleJCheckBox ⟨this⟩)⟩), (Jgetf_UNRELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (MirrorImageJPanel__uget_horizontalJCheckBox ⟨this⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (MirrorImageJPanel__uget_writeOverOriginalJRadioButton ⟨this⟩)⟩), (Jgetf_UNRELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (MirrorImageJPanel__uget_renameJRadioButton ⟨this⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (MirrorImageJPanel__uget_generateJButton ⟨this⟩)⟩), 37, 37, 37⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel2Layout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_add_3__hIII ⟨(Jm_add_1__hO__xJButton ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO__xJRadioButton ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO__xJRadioButton ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO__xJCheckBox ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_add_1__hO__xJCheckBox ⟨(Jm_addContainerGap_2__hUI ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel2Layout⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (MirrorImageJPanel__uget_verticleJCheckBox ⟨this⟩)⟩), (Jgetf_UNRELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (MirrorImageJPanel__uget_horizontalJCheckBox ⟨this⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (MirrorImageJPanel__uget_writeOverOriginalJRadioButton ⟨this⟩)⟩), (Jgetf_UNRELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (MirrorImageJPanel__uget_renameJRadioButton ⟨this⟩)⟩), (Jgetf_RELATED ⟨(Jgetf_LayoutStyle ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (MirrorImageJPanel__uget_generateJButton ⟨this⟩)⟩), 37, 37, 37⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_jPanel2Layout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_add_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel2Layout⟩), (Jm_add_1__hO ⟨(Jm_add_1__hO ⟨(Jm_add_1__hO ⟨(Jm_add_1__hO ⟨(Jm_add_1__hO ⟨(Jm_createParallelGroup_1__hI ⟨l_jPanel2Layout, (Jgetf_BASELINE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (MirrorImageJPanel__uget_horizontalJCheckBox ⟨this⟩)⟩), (MirrorImageJPanel__uget_verticleJCheckBox ⟨this⟩)⟩), (MirrorImageJPanel__uget_writeOverOriginalJRadioButton ⟨this⟩)⟩), (MirrorImageJPanel__uget_renameJRadioButton ⟨this⟩)⟩), (MirrorImageJPanel__uget_generateJButton ⟨this⟩)⟩)⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_jPanel2Layout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_add_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel2Layout⟩), (Jm_add_1__hO__xJButton ⟨(Jm_add_1__hO__xJRadioButton ⟨(Jm_add_1__hO__xJRadioButton ⟨(Jm_add_1__hO__xJCheckBox ⟨(Jm_add_1__hO__xJCheckBox ⟨(Jm_createParallelGroup_1__hI ⟨l_jPanel2Layout, (Jgetf_BASELINE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (MirrorImageJPanel__uget_horizontalJCheckBox ⟨this⟩)⟩), (MirrorImageJPanel__uget_verticleJCheckBox ⟨this⟩)⟩), (MirrorImageJPanel__uget_writeOverOriginalJRadioButton ⟨this⟩)⟩), (MirrorImageJPanel__uget_renameJRadioButton ⟨this⟩)⟩), (MirrorImageJPanel__uget_generateJButton ⟨this⟩)⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(MirrorImageJPanel__uget_jLabel2 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_02759d9da9feb5a0"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_jPanel3Layout ↩ (GroupLayout__new_1 ⟨(MirrorImageJPanel__uget_jPanel3 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(MirrorImageJPanel__uget_jPanel3 ⟨this⟩), l_jPanel3Layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(MirrorImageJPanel__uget_jPanel3 ⟨this⟩), l_jPanel3Layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel3Layout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel3Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_addContainerGap_2__hII ⟨(Jm_add_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel3Layout⟩), (MirrorImageJPanel__uget_jLabel2 ⟨this⟩)⟩), 433, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel3Layout, (Jm_add_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel3Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jm_addContainerGap_2__hII ⟨(Jm_add_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel3Layout⟩), (MirrorImageJPanel__uget_jLabel2 ⟨this⟩)⟩), 433, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_jPanel3Layout, (Jm_add_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel3Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (MirrorImageJPanel__uget_jLabel2 ⟨this⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_jPanel3Layout, (Jm_add_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel3Layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (MirrorImageJPanel__uget_jLabel2 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_layout ↩ (GroupLayout__new_1 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨this, l_layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨this, l_layout⟩)
     "jR" ! 0 = jexc
     (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_add_1__hU ⟨(Jm_add_4__hOUUI ⟨(Jm_add_2__hUU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩)⟩), (Jgetf_TRAILING ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_add_4__hOUUI ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (MirrorImageJPanel__uget_jPanel3 ⟨this⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩), (MirrorImageJPanel__uget_jPanel1 ⟨this⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jm_addContainerGap_2__hUI ⟨(Jm_add_4__hOUUI ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (MirrorImageJPanel__uget_jPanel2 ⟨this⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jgetf_DEFAULT_SIZE ⟨(Jgetf_GroupLayout ⟨(Jgetf_layout ⟨(Org__sget_jdesktop ⟨⟩)⟩)⟩)⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -159,7 +159,7 @@ MirrorImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -169,7 +169,7 @@ MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_e
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
@@ -177,7 +177,7 @@ MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO ← {𝕊 ⟨this, 
 MirrorImageJPanel__m_getImageProcessorInput_0 ← {𝕊 ⟨this⟩:
   (MirrorImageJPanel__uget_imageProcessorInput ⟨this⟩)
 }
-MirrorImageJPanel__m_setImageProcessorInput_1__pO ← {𝕊 ⟨this, p_imageProcessorInput⟩:
+MirrorImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput ← {𝕊 ⟨this, p_imageProcessorInput⟩:
   l_imageProcessorInput ← 0
   l_imageProcessorInput ↩ p_imageProcessorInput
   (MirrorImageJPanel__uset_imageProcessorInput ⟨this, l_imageProcessorInput⟩)
@@ -270,7 +270,7 @@ MirrorImageJPanel_1__m_run_0 ← {𝕊 ⟨this⟩:
                   }⍟(0 ≠ (Jm_isSelected_0 ⟨(MirrorImageJPanel_1__uget_renameJRadioButton ⟨this⟩)⟩)) @
                 }, {𝕤
                 }⟩ @
-                l_isWritten ↩ (ImageIO__s_write_3__hOSO ⟨(MirrorImageJPanel_1__uget_result ⟨this⟩), (Jgetf_PNG ⟨(MirrorImageJPanel_1__uget_imageStrings ⟨this⟩)⟩), l_file⟩)
+                l_isWritten ↩ (ImageIO__s_write_3__hOSO__xRenderedImage_String_File ⟨(MirrorImageJPanel_1__uget_result ⟨this⟩), (Jgetf_PNG ⟨(MirrorImageJPanel_1__uget_imageStrings ⟨this⟩)⟩), l_file⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -331,7 +331,7 @@ MirrorImageJPanel_2__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MirrorImageJPanel_2__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+MirrorImageJPanel_2__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
@@ -365,12 +365,12 @@ MirrorImageJPanel_3__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MirrorImageJPanel_3__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MirrorImageJPanel_3__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MirrorImageJPanel_3__u_generateJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MirrorImageJPanel_3__u_generateJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -397,12 +397,12 @@ MirrorImageJPanel_4__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MirrorImageJPanel_4__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+MirrorImageJPanel_4__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (MirrorImageJPanel_4__u_renameJRadioButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (MirrorImageJPanel_4__u_renameJRadioButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

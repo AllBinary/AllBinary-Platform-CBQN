@@ -89,7 +89,7 @@ CompoundAnimationInterfaceFactory__m_getInstance_1__pI ← {𝕊 ⟨this, p_inst
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_createAnimation_1__hA ⟨this, l_animationInterfaceArray⟩)
+    (Jm_createAnimation_1__hA__xAnimationA ⟨this, l_animationInterfaceArray⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 CompoundAnimationInterfaceFactory__m_createArray_1__pI ← {𝕊 ⟨this, p_size⟩:
@@ -97,7 +97,7 @@ CompoundAnimationInterfaceFactory__m_createArray_1__pI ← {𝕊 ⟨this, p_size
   l_size ↩ p_size
   (Jgetf_EMPTY_ARRAY ⟨(NullAnimationFactory__s_getFactoryInstance_0 ⟨⟩)⟩)
 }
-CompoundAnimationInterfaceFactory__m_createAnimation_1__pA ← {𝕊 ⟨this, p_animationInterfaceArray⟩:
+CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA ← {𝕊 ⟨this, p_animationInterfaceArray⟩:
   l_animationInterfaceArray ← 0
   l_animationInterfaceArray ↩ p_animationInterfaceArray
   (Jm_getInstance_1__hI ⟨(NullAnimationFactory__s_getFactoryInstance_0 ⟨⟩), 0⟩)
@@ -105,7 +105,7 @@ CompoundAnimationInterfaceFactory__m_createAnimation_1__pA ← {𝕊 ⟨this, p_
 CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceArray_0 ← {𝕊 ⟨this⟩:
   (CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP ⟨this⟩)
 }
-CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_size ← 0
   l_index ← 0
@@ -123,7 +123,7 @@ CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          (Jm_setInitialScale_1__hO ⟨(Jr_aget ⟨(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP ⟨this⟩), l_index⟩), l_scaleProperties⟩)
+          (Jm_setInitialScale_1__hO__xScaleProperties ⟨(Jr_aget ⟨(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP ⟨this⟩), l_index⟩), l_scaleProperties⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

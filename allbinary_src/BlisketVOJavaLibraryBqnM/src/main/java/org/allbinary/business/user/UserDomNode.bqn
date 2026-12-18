@@ -52,7 +52,7 @@ UserDomNode__new_1 ← {𝕊 ⟨p_dataMappingInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserDomNode__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+UserDomNode__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_EMPTY_STRING ← 0
   l_hashMap ← 0
@@ -69,7 +69,7 @@ UserDomNode__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_hashMap, (UserData__sget_PASSWORD ⟨⟩), l_EMPTY_STRING⟩)
     "jR" ! 0 = jexc
-    (ModDomHelper__s_createNameValueNodes_3__hOSO ⟨l_document, (UserData__sget_NAME ⟨⟩), l_hashMap⟩)
+    (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (UserData__sget_NAME ⟨⟩), l_hashMap⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 UserDomNode__m_toXmlDoc_0 ← {𝕊 ⟨this⟩:

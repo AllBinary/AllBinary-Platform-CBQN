@@ -68,7 +68,7 @@ AuthenticationHelperUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AuthenticationHelperUtil__clinit ⟨⟩)
   (AuthenticationHelperUtil__sget_instance ⟨⟩)
 }
-AuthenticationHelperUtil__m_isAuthorized_2__pOS ← {𝕊 ⟨this, p_authenticationHelper, p_filePath⟩:
+AuthenticationHelperUtil__m_isAuthorized_2__pOS__xAuthenticationHelper_String ← {𝕊 ⟨this, p_authenticationHelper, p_filePath⟩:
   l_authenticationHelper ← 0
   l_filePath ← 0
   l_endIndex ← 0
@@ -97,7 +97,7 @@ AuthenticationHelperUtil__m_isAuthorized_2__pOS ← {𝕊 ⟨this, p_authenticat
     "jR" ! 0 = jexc
     l_basicUserRole ↩ (Jm_getBasicUserRole_0 ⟨l_userRole⟩)
     "jR" ! 0 = jexc
-    (0 ≠ (Jm_contains_1__hO ⟨l_userRoles, l_basicUserRole⟩)) ◶ ⟨{𝕤
+    (0 ≠ (Jm_contains_1__hO__xBasicUserRole ⟨l_userRoles, l_basicUserRole⟩)) ◶ ⟨{𝕤
       {𝕤
         (Jm_putF_3__hSOS ⟨(AuthenticationHelperUtil__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_4fdccc68a35a32d5"⟩)⟩), (Jm_toString_0 ⟨l_basicUserRole⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_5070f452bda2eb3c"⟩)⟩)⟩)
         "jR" ! 0 = jexc

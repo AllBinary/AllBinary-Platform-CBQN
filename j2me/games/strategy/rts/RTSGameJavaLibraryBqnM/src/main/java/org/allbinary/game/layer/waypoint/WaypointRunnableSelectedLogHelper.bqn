@@ -70,7 +70,7 @@ WaypointRunnableSelectedLogHelper__s_getInstance_0 ← {𝕊 ⟨⟩:
   (WaypointRunnableSelectedLogHelper__clinit ⟨⟩)
   (WaypointRunnableSelectedLogHelper__sget_instanceC ⟨⟩)
 }
-WaypointRunnableSelectedLogHelper__m_start_1__pO ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
+WaypointRunnableSelectedLogHelper__m_start_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
   l_pathFindingLayerInterface ← 0
   jrval ← 0
   {𝕤
@@ -80,7 +80,7 @@ WaypointRunnableSelectedLogHelper__m_start_1__pO ← {𝕊 ⟨this, p_pathFindin
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointRunnableSelectedLogHelper__m_end_1__pO ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
+WaypointRunnableSelectedLogHelper__m_end_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_pathFindingLayerInterface⟩:
   l_pathFindingLayerInterface ← 0
   jrval ← 0
   {𝕤

@@ -93,12 +93,12 @@ AdvancedRTSGameLayer__init_18 ← {𝕊 ⟨this, p_remoteInfo, p_parentLayer, p_
     (AdvancedRTSGameLayer__initFields ⟨this⟩)
     (Jm_setVisible_1__hZ ⟨this, 0⟩)
     "jR" ! 0 = jexc
-    (Jm_setWaypointBehavior_1__hO ⟨this, (WaypointBehaviorBase__new_0 ⟨⟩)⟩)
+    (Jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase ⟨this, (WaypointBehaviorBase__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (AdvancedRTSGameLayer__uset_shakeListener ⟨this, (Jgetf_shakeListener ⟨l_advancedRTSProperties⟩)⟩)
     (AdvancedRTSGameLayer__uset_vibration ⟨this, (Jgetf_vibration ⟨l_advancedRTSProperties⟩)⟩)
     (AdvancedRTSGameLayer__uset_duration ⟨this, (Jgetf_duration ⟨l_advancedRTSProperties⟩)⟩)
-    (Jm_setParentLayer_1__hO ⟨this, l_parentLayer⟩)
+    (Jm_setParentLayer_1__hO__xPathFindingLayerInterface ⟨this, l_parentLayer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -114,19 +114,19 @@ AdvancedRTSGameLayer__new_18 ← {𝕊 ⟨p_remoteInfo, p_parentLayer, p_advance
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO ← {𝕊 ⟨this, p_geographicMapInterface⟩:
+AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap ← {𝕊 ⟨this, p_geographicMapInterface⟩:
   l_geographicMapInterface ← 0
   jrval ← 0
   {𝕤
     l_geographicMapInterface ↩ p_geographicMapInterface
-    (RTSLayer__m_updateWaypointBehavior_1__hO ⟨this, l_geographicMapInterface⟩)
+    (RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap ⟨this, l_geographicMapInterface⟩)
     "jR" ! 0 = jexc
     (Jm_setAllBinaryGameLayerManager_1__hU ⟨(Jm_getWaypoint_0 ⟨(Jm_getWaypointBehavior_0 ⟨this⟩)⟩), (AdvancedRTSGameLayer__uget_allBinaryGameLayerManagerP ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvancedRTSGameLayer__m_initVisibility_1__pO ← {𝕊 ⟨this, p_rtsPlayerLayerInterface⟩:
+AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface ← {𝕊 ⟨this, p_rtsPlayerLayerInterface⟩:
   l_rtsPlayerLayerInterface ← 0
   l_advancedRTSPlayerLayerInterface ← 0
   jrval ← 0
@@ -143,14 +143,14 @@ AdvancedRTSGameLayer__m_initVisibility_1__pO ← {𝕊 ⟨this, p_rtsPlayerLayer
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvancedRTSGameLayer__m_construct_1__pO ← {𝕊 ⟨this, p_rtsPlayerLayerInterface⟩:
+AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface ← {𝕊 ⟨this, p_rtsPlayerLayerInterface⟩:
   l_rtsPlayerLayerInterface ← 0
   jrval ← 0
   {𝕤
     l_rtsPlayerLayerInterface ↩ p_rtsPlayerLayerInterface
-    (RTSLayer__m_construct_1__hO ⟨this, l_rtsPlayerLayerInterface⟩)
+    (RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface ⟨this, l_rtsPlayerLayerInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_initVisibility_1__hO ⟨this, l_rtsPlayerLayerInterface⟩)
+    (Jm_initVisibility_1__hO__xRTSPlayerLayerInterface ⟨this, l_rtsPlayerLayerInterface⟩)
     "jR" ! 0 = jexc
     (Jm_addListenerInterface_1__hU ⟨(BuildingEventHandler__s_getInstance_0 ⟨⟩), (Jm_getWaypoint_0 ⟨(Jm_getWaypointBehavior_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -180,7 +180,7 @@ AdvancedRTSGameLayer__m_setDestroyed_1__pZ ← {𝕊 ⟨this, p_destroyed⟩:
 AdvancedRTSGameLayer__m_getParentLayer_0 ← {𝕊 ⟨this⟩:
   (AdvancedRTSGameLayer__uget_parentLayer ⟨this⟩)
 }
-AdvancedRTSGameLayer__m_setParentLayer_1__pO ← {𝕊 ⟨this, p_parentLayer⟩:
+AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_parentLayer⟩:
   l_parentLayer ← 0
   l_parentLayer ↩ p_parentLayer
   (AdvancedRTSGameLayer__uset_parentLayer ⟨this, l_parentLayer⟩)
@@ -189,7 +189,7 @@ AdvancedRTSGameLayer__m_setParentLayer_1__pO ← {𝕊 ⟨this, p_parentLayer⟩
 AdvancedRTSGameLayer__m_getWaypointBehavior_0 ← {𝕊 ⟨this⟩:
   (AdvancedRTSGameLayer__uget_waypointBehaviorBase ⟨this⟩)
 }
-AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO ← {𝕊 ⟨this, p_unitWaypointHelper⟩:
+AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase ← {𝕊 ⟨this, p_unitWaypointHelper⟩:
   l_unitWaypointHelper ← 0
   l_unitWaypointHelper ↩ p_unitWaypointHelper
   (AdvancedRTSGameLayer__uset_waypointBehaviorBase ⟨this, l_unitWaypointHelper⟩)
@@ -225,7 +225,7 @@ AdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0 ← {𝕊 ⟨this⟩:
     1
   }⟩ @
 }
-AdvancedRTSGameLayer__m_buildingChase_2__pOO ← {𝕊 ⟨this, p_allbinaryLayer, p_cellPosition⟩:
+AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition ← {𝕊 ⟨this, p_allbinaryLayer, p_cellPosition⟩:
   l_allbinaryLayer ← 0
   l_cellPosition ← 0
   l_geographicMapCellPosition ← 0
@@ -239,7 +239,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO ← {𝕊 ⟨this, p_allbinaryLayer
     l_cellPosition ↩ p_cellPosition
     l_geographicMapCellPosition ↩ (Jm_getCurrentGeographicMapCellPosition_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    l_buildingDirection ↩ (Jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO ⟨(GeographicMapDirectionUtil__s_getInstance_0 ⟨⟩), l_geographicMapCellPosition, l_cellPosition⟩)
+    l_buildingDirection ↩ (Jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ⟨(GeographicMapDirectionUtil__s_getInstance_0 ⟨⟩), l_geographicMapCellPosition, l_cellPosition⟩)
     "jR" ! 0 = jexc
     l_angleInfo ↩ (Jm_getAngleInfoP_0 ⟨(Jm_getRotationAnimationInterface_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -356,7 +356,7 @@ AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0 ← {𝕊 
     l_geographicMapCompositeInterface ↩ (AdvancedRTSGameLayer__uget_allBinaryGameLayerManagerP ⟨this⟩)
     l_geographicMapInterface ↩ (Jr_aget ⟨(Jm_getGeographicMapInterface_0 ⟨l_geographicMapCompositeInterface⟩), 0⟩)
     "jR" ! 0 = jexc
-    (Jm_update_1__hO ⟨(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase ⟨this⟩), l_geographicMapInterface⟩)
+    (Jm_update_1__hO__xBasicGeographicMap ⟨(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase ⟨this⟩), l_geographicMapInterface⟩)
     "jR" ! 0 = jexc
     (Jm_getSurroundingGeographicMapCellPositionList_0 ⟨(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase ⟨this⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -388,7 +388,7 @@ AdvancedRTSGameLayer__m_setSelected_1__pZ ← {𝕊 ⟨this, p_selected⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvancedRTSGameLayer__m_onDestroyed_1__pO ← {𝕊 ⟨this, p_destroyedEvent⟩:
+AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent ← {𝕊 ⟨this, p_destroyedEvent⟩:
   l_destroyedEvent ← 0
   l_layerInterface ← 0
   l_waypoint ← 0

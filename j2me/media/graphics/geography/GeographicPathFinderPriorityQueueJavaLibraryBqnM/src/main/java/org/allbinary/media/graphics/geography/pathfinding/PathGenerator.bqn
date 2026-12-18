@@ -63,14 +63,14 @@ PathGenerator__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathGenerator__m_init_2__pOI ← {𝕊 ⟨this, p_geographicMapInterface, p_totalPaths⟩:
+PathGenerator__m_init_2__pOI__xAny_int ← {𝕊 ⟨this, p_geographicMapInterface, p_totalPaths⟩:
   l_geographicMapInterface ← 0
   l_totalPaths ← 0
   l_geographicMapInterface ↩ p_geographicMapInterface
   l_totalPaths ↩ p_totalPaths
   0
 }
-PathGenerator__m_getInstanceNoCache_3__pOOI ← {𝕊 ⟨this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths⟩:
+PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int ← {𝕊 ⟨this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths⟩:
   l_geographicMapInterface ← 0
   l_pathFindingInfo ← 0
   l_totalPaths ← 0
@@ -80,12 +80,12 @@ PathGenerator__m_getInstanceNoCache_3__pOOI ← {𝕊 ⟨this, p_geographicMapIn
     l_geographicMapInterface ↩ p_geographicMapInterface
     l_pathFindingInfo ↩ p_pathFindingInfo
     l_totalPaths ↩ p_totalPaths
-    l_geographicMapCellPositionBasicArrayList ↩ (Jm_create_3__hOOI ⟨this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths⟩)
+    l_geographicMapCellPositionBasicArrayList ↩ (Jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int ⟨this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths⟩)
     "jR" ! 0 = jexc
     l_geographicMapCellPositionBasicArrayList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathGenerator__m_createList_4__pOOOI ← {𝕊 ⟨this, p_geographicMapInterface, p_geographicMapCellHistory, p_pathFindingInfo, p_totalPaths⟩:
+PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int ← {𝕊 ⟨this, p_geographicMapInterface, p_geographicMapCellHistory, p_pathFindingInfo, p_totalPaths⟩:
   l_geographicMapInterface ← 0
   l_geographicMapCellHistory ← 0
   l_pathFindingInfo ← 0
@@ -101,7 +101,7 @@ PathGenerator__m_createList_4__pOOOI ← {𝕊 ⟨this, p_geographicMapInterface
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathGenerator__m_create_3__pOOI ← {𝕊 ⟨this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths⟩:
+PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int ← {𝕊 ⟨this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths⟩:
   l_geographicMapInterface ← 0
   l_pathFindingInfo ← 0
   l_totalPaths ← 0
@@ -120,12 +120,12 @@ PathGenerator__m_create_3__pOOI ← {𝕊 ⟨this, p_geographicMapInterface, p_p
     "jR" ! 0 = jexc
     l_geographicPathFinderInterface ↩ (Jm_getPathFinder_0 ⟨l_pathFindingInfo⟩)
     "jR" ! 0 = jexc
-    l_geographicMapCellPositionBasicArrayList ↩ (Jm_searchTotalPath_3__hOOI ⟨l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths⟩)
+    l_geographicMapCellPositionBasicArrayList ↩ (Jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int ⟨l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths⟩)
     "jR" ! 0 = jexc
     l_geographicMapCellPositionBasicArrayList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathGenerator__m_createN_4__pOOIO ← {𝕊 ⟨this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths, p_multipassState⟩:
+PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState ← {𝕊 ⟨this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths, p_multipassState⟩:
   l_geographicMapInterface ← 0
   l_pathFindingInfo ← 0
   l_totalPaths ← 0
@@ -146,12 +146,12 @@ PathGenerator__m_createN_4__pOOIO ← {𝕊 ⟨this, p_geographicMapInterface, p
     "jR" ! 0 = jexc
     l_geographicPathFinderInterface ↩ (Jm_getPathFinder_0 ⟨l_pathFindingInfo⟩)
     "jR" ! 0 = jexc
-    l_geographicMapCellPositionBasicArrayList ↩ (Jm_searchTotalPathN_4__hOOIO ⟨l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState⟩)
+    l_geographicMapCellPositionBasicArrayList ↩ (Jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState ⟨l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState⟩)
     "jR" ! 0 = jexc
     l_geographicMapCellPositionBasicArrayList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathGenerator__m_isValid_2__pOO ← {𝕊 ⟨this, p_pathList, p_geographicMapCellHistory⟩:
+PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory ← {𝕊 ⟨this, p_pathList, p_geographicMapCellHistory⟩:
   l_pathList ← 0
   l_geographicMapCellHistory ← 0
   jrval ← 0

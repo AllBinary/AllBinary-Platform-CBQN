@@ -55,7 +55,7 @@ NullServiceReference__m_getProperty_1__pS ← {𝕊 ⟨this, p_key⟩:
 NullServiceReference__m_getPropertyKeys_0 ← {𝕊 ⟨this⟩:
   (Jm_getArrayInstance_0 ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)
 }
-NullServiceReference__m_compareTo_1__pO ← {𝕊 ⟨this, p_o⟩:
+NullServiceReference__m_compareTo_1__pO__xAny ← {𝕊 ⟨this, p_o⟩:
   l_o ← 0
   jrval ← 0
   {𝕤

@@ -57,25 +57,25 @@ ABHashtable__m_isEmpty_0 ← {𝕊 ⟨this⟩:
 ABHashtable__m_elements_0 ← {𝕊 ⟨this⟩:
   (Hashtable__m_elements_0 ⟨this⟩)
 }
-ABHashtable__m_contains_1__pO ← {𝕊 ⟨this, p_value⟩:
+ABHashtable__m_contains_1__pO__xAny ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
-  (Hashtable__m_contains_1__hO ⟨this, l_value⟩)
+  (Hashtable__m_contains_1__hO__xAny ⟨this, l_value⟩)
 }
-ABHashtable__m_containsValue_1__pO ← {𝕊 ⟨this, p_value⟩:
+ABHashtable__m_containsValue_1__pO__xAny ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
-  (Hashtable__m_containsValue_1__hO ⟨this, l_value⟩)
+  (Hashtable__m_containsValue_1__hO__xAny ⟨this, l_value⟩)
 }
-ABHashtable__m_containsKey_1__pO ← {𝕊 ⟨this, p_key⟩:
+ABHashtable__m_containsKey_1__pO__xAny ← {𝕊 ⟨this, p_key⟩:
   l_key ← 0
   l_key ↩ p_key
-  (Hashtable__m_containsKey_1__hO ⟨this, l_key⟩)
+  (Hashtable__m_containsKey_1__hO__xAny ⟨this, l_key⟩)
 }
-ABHashtable__m_get_1__pO ← {𝕊 ⟨this, p_key⟩:
+ABHashtable__m_get_1__pO__xAny ← {𝕊 ⟨this, p_key⟩:
   l_key ← 0
   l_key ↩ p_key
-  (Hashtable__m_get_1__hO ⟨this, l_key⟩)
+  (Hashtable__m_get_1__hO__xAny ⟨this, l_key⟩)
 }
 ABHashtable__m_clear_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
@@ -91,10 +91,10 @@ ABHashtable__m_clone_0 ← {𝕊 ⟨this⟩:
 ABHashtable__m_toString_0 ← {𝕊 ⟨this⟩:
   (Hashtable__m_toString_0 ⟨this⟩)
 }
-ABHashtable__m_equals_1__pO ← {𝕊 ⟨this, p_obj⟩:
+ABHashtable__m_equals_1__pO__xAny ← {𝕊 ⟨this, p_obj⟩:
   l_obj ← 0
   l_obj ↩ p_obj
-  (Hashtable__m_equals_1__hO ⟨this, l_obj⟩)
+  (Hashtable__m_equals_1__hO__xAny ⟨this, l_obj⟩)
 }
 ABHashtable__m_hashCode_0 ← {𝕊 ⟨this⟩:
   (Hashtable__m_hashCode_0 ⟨this⟩)

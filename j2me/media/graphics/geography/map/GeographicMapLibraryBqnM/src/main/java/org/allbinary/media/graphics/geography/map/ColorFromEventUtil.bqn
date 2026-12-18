@@ -70,7 +70,7 @@ ColorFromEventUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ColorFromEventUtil__clinit ⟨⟩)
   (ColorFromEventUtil__sget_instance ⟨⟩)
 }
-ColorFromEventUtil__m_getForegroundColor_1__pO ← {𝕊 ⟨this, p_gameCanvasInterface⟩:
+ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_gameCanvasInterface⟩:
   l_gameCanvasInterface ← 0
   l_color ← 0
   l_geographicMapCompositeInterface ← 0

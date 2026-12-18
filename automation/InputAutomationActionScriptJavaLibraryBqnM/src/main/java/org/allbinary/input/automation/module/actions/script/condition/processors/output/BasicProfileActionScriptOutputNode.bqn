@@ -73,7 +73,7 @@ BasicProfileActionScriptOutputNode__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicProfileActionScriptOutputNode__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+BasicProfileActionScriptOutputNode__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   jrval ← 0

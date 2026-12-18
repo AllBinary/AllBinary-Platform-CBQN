@@ -49,21 +49,21 @@ UserConfigurationView__init_1 ← {𝕊 ⟨this, p_node⟩:
     "jR" ! 0 = jexc
     l_childNodeList ↩ (Jm_getChildNodes_0 ⟨l_node⟩)
     "jR" ! 0 = jexc
-    l_emailConfigurationNode ↩ (DomSearchHelper__s_getNode_2__hSO ⟨(UserEmailConfigurationData__sget_NAME ⟨⟩), l_childNodeList⟩)
+    l_emailConfigurationNode ↩ (DomSearchHelper__s_getNode_2__hSO__xString_NodeList ⟨(UserEmailConfigurationData__sget_NAME ⟨⟩), l_childNodeList⟩)
     "jR" ! 0 = jexc
     l_userEmailConfigurationView ↩ (UserEmailConfigurationView__new_1 ⟨l_emailConfigurationNode⟩)
     "jR" ! 0 = jexc
     l_userEmailConfigurationInterface ↩ (Jm_getEmailConfigurationInterface_0 ⟨l_userEmailConfigurationView⟩)
     "jR" ! 0 = jexc
-    (Jm_setUserEmailConfigurationInterface_1__hO ⟨(UserConfigurationView__uget_userConfigurationInterface ⟨this⟩), l_userEmailConfigurationInterface⟩)
+    (Jm_setUserEmailConfigurationInterface_1__hO__xUserEmailConfigurationInterface ⟨(UserConfigurationView__uget_userConfigurationInterface ⟨this⟩), l_userEmailConfigurationInterface⟩)
     "jR" ! 0 = jexc
-    l_timeCreatedNode ↩ (DomSearchHelper__s_getNode_2__hSO ⟨(Jgetf_TIMECREATED ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩), l_childNodeList⟩)
+    l_timeCreatedNode ↩ (DomSearchHelper__s_getNode_2__hSO__xString_NodeList ⟨(Jgetf_TIMECREATED ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩), l_childNodeList⟩)
     "jR" ! 0 = jexc
     l_timeCreatedView ↩ (TimeCreatedView__new_1 ⟨l_timeCreatedNode⟩)
     "jR" ! 0 = jexc
     (Jm_setTimeCreated_1__hU ⟨(UserConfigurationView__uget_userConfigurationInterface ⟨this⟩), (Jm_getTimeCreated_0 ⟨l_timeCreatedView⟩)⟩)
     "jR" ! 0 = jexc
-    l_timeLastModifiedNode ↩ (DomSearchHelper__s_getNode_2__hSO ⟨(Jgetf_LASTMODIFIED ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩), l_childNodeList⟩)
+    l_timeLastModifiedNode ↩ (DomSearchHelper__s_getNode_2__hSO__xString_NodeList ⟨(Jgetf_LASTMODIFIED ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩), l_childNodeList⟩)
     "jR" ! 0 = jexc
     l_timeLastModifiedView ↩ (TimeLastModifiedView__new_1 ⟨l_timeLastModifiedNode⟩)
     "jR" ! 0 = jexc
@@ -109,7 +109,7 @@ UserConfigurationView__new_b_1 ← {𝕊 ⟨p_userConfigurationInterface⟩:
 UserConfigurationView__m_getUserConfigurationInterface_0 ← {𝕊 ⟨this⟩:
   (UserConfigurationView__uget_userConfigurationInterface ⟨this⟩)
 }
-UserConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+UserConfigurationView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_userEmailConfigurationView ← 0
@@ -122,15 +122,15 @@ UserConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     l_userEmailConfigurationView ↩ (UserEmailConfigurationView__new_1 ⟨(Jm_getUserEmailConfigurationInterface_0 ⟨(UserConfigurationView__uget_userConfigurationInterface ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_userEmailConfigurationView, l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_userEmailConfigurationView, l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_timeCreatedView ↩ (TimeCreatedView__new_1 ⟨(Jm_getTimeCreated_0 ⟨(UserConfigurationView__uget_userConfigurationInterface ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_timeCreatedView, l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_timeCreatedView, l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_timeLastModifiedView ↩ (TimeLastModifiedView__new_1 ⟨(Jm_getTimeLastModified_0 ⟨(UserConfigurationView__uget_userConfigurationInterface ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_timeLastModifiedView, l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_timeLastModifiedView, l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

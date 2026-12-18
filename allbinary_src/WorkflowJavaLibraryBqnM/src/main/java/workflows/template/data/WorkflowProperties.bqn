@@ -14,65 +14,65 @@
 # 
 # Generated Code Do Not Modify
 # jpackage workflows.template.data
-# jclass Properties extends Object
-# jfield Properties logUtil commonStrings propertiesHashMap
-properties__sinit ← 0
-Properties__clinit ← {𝕊 ⟨⟩:
-  (properties__sinit ≠ 0) ◶ ⟨{𝕤
-    properties__sinit ↩ 1
+# jclass WorkflowProperties extends Object
+# jfield WorkflowProperties logUtil commonStrings propertiesHashMap
+workflowProperties__sinit ← 0
+WorkflowProperties__clinit ← {𝕊 ⟨⟩:
+  (workflowProperties__sinit ≠ 0) ◶ ⟨{𝕤
+    workflowProperties__sinit ↩ 1
     (Object__clinit ⟨⟩)
     0
   }, {𝕤
     0
   }⟩ @
 }
-Properties__initFields ← {𝕊 ⟨this⟩:
+WorkflowProperties__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Properties__uset_logUtil ⟨this, (LogUtil__s_getInstance_0 ⟨⟩)⟩)
+    (WorkflowProperties__uset_logUtil ⟨this, (LogUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Properties__uset_commonStrings ⟨this, (CommonStrings__s_getInstance_0 ⟨⟩)⟩)
+    (WorkflowProperties__uset_commonStrings ⟨this, (CommonStrings__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Properties__init_0 ← {𝕊 ⟨this⟩:
+WorkflowProperties__init_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Properties__initFields ⟨this⟩)
+    (WorkflowProperties__initFields ⟨this⟩)
     {𝕤
-      (Jm_putF_3__hSOS ⟨(Properties__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_50f73e4a7c64b2c5"⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(Properties__uget_commonStrings ⟨this⟩)⟩)⟩)
+      (Jm_putF_3__hSOS ⟨(WorkflowProperties__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_50f73e4a7c64b2c5"⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(WorkflowProperties__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_JSPTAG ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (Properties__uset_propertiesHashMap ⟨this, (Jm_createHashMap_0 ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
+    (WorkflowProperties__uset_propertiesHashMap ⟨this, (Jm_createHashMap_0 ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Properties__new_0 ← {𝕊 ⟨⟩:
+WorkflowProperties__new_0 ← {𝕊 ⟨⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (Properties__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_Properties, jsize_Properties⟩)
-    (Properties__init_0 ⟨this⟩)
+    (WorkflowProperties__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_WorkflowProperties, jsize_WorkflowProperties⟩)
+    (WorkflowProperties__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Properties__m_getPropertiesHashMap_0 ← {𝕊 ⟨this⟩:
-  (Properties__uget_propertiesHashMap ⟨this⟩)
+WorkflowProperties__m_getPropertiesHashMap_0 ← {𝕊 ⟨this⟩:
+  (WorkflowProperties__uget_propertiesHashMap ⟨this⟩)
 }
-Properties__m_doEndTag_0 ← {𝕊 ⟨this⟩:
+WorkflowProperties__m_doEndTag_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
     {𝕤
-      (Jm_putF_3__hSOS ⟨(Properties__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_61e541a89152665c"⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_e1cd7938c942b134"⟩)⟩)⟩)
+      (Jm_putF_3__hSOS ⟨(WorkflowProperties__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_61e541a89152665c"⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_e1cd7938c942b134"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_JSPTAG ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (Properties__uset_propertiesHashMap ⟨this, (Jm_createHashMap_0 ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
+    (WorkflowProperties__uset_propertiesHashMap ⟨this, (Jm_createHashMap_0 ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (TagSupport__sget_EVAL_PAGE ⟨⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

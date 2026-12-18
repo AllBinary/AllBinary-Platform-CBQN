@@ -70,7 +70,7 @@ ThreadUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ThreadUtil__clinit ⟨⟩)
   (ThreadUtil__sget_instance ⟨⟩)
 }
-ThreadUtil__m_isRunning_1__pO ← {𝕊 ⟨this, p_thread⟩:
+ThreadUtil__m_isRunning_1__pO__xThread ← {𝕊 ⟨this, p_thread⟩:
   l_thread ← 0
   l_thread ↩ p_thread
   ((l_thread ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isAlive_0 ⟨l_thread⟩))}⟩ @) ◶ ⟨{𝕤
@@ -79,7 +79,7 @@ ThreadUtil__m_isRunning_1__pO ← {𝕊 ⟨this, p_thread⟩:
     1
   }⟩ @
 }
-ThreadUtil__m_join_1__pO ← {𝕊 ⟨this, p_thread⟩:
+ThreadUtil__m_join_1__pO__xThread ← {𝕊 ⟨this, p_thread⟩:
   l_thread ← 0
   jrval ← 0
   {𝕤
@@ -89,7 +89,7 @@ ThreadUtil__m_join_1__pO ← {𝕊 ⟨this, p_thread⟩:
       "jR" ! 0 = jexc
       (Jm_join_0 ⟨l_thread⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jm_isRunning_1__hO ⟨(ThreadUtil__s_getInstance_0 ⟨⟩), l_thread⟩)) @
+    }⍟(0 ≠ (Jm_isRunning_1__hO__xThread ⟨(ThreadUtil__s_getInstance_0 ⟨⟩), l_thread⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }

@@ -45,7 +45,7 @@ AllBinaryOrientationSensor__initFields ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryOrientationSensor__m_setListener_1__pO ← {𝕊 ⟨this, p_completeMotionGestureInputEventListenerInterface⟩:
+AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface ← {𝕊 ⟨this, p_completeMotionGestureInputEventListenerInterface⟩:
   l_completeMotionGestureInputEventListenerInterface ← 0
   l_completeMotionGestureInputEventListenerInterface ↩ p_completeMotionGestureInputEventListenerInterface
   (AllBinaryOrientationSensor__uset_listener ⟨this, l_completeMotionGestureInputEventListenerInterface⟩)

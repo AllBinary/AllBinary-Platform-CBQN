@@ -37,7 +37,7 @@ PaymentGateway__init_1 ← {𝕊 ⟨this, p_hashMap⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (PaymentGateway__initFields ⟨this⟩)
-    (Jm_getFormData_1__hO ⟨this, l_hashMap⟩)
+    (Jm_getFormData_1__hO__xHashMap ⟨this, l_hashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -53,7 +53,7 @@ PaymentGateway__new_1 ← {𝕊 ⟨p_hashMap⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentGateway__m_getFormData_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+PaymentGateway__m_getFormData_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_stringUtil ← 0
   l_empty ← 0
@@ -67,17 +67,17 @@ PaymentGateway__m_getFormData_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
     "jR" ! 0 = jexc
     (PaymentGateway__uset_name ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jm_toString_0 ⟨(PaymentGatewayData__sget_NAME ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (PaymentGateway__uset_enable ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jm_toString_0 ⟨(Jgetf_ENABLE ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)⟩)
+    (PaymentGateway__uset_enable ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jm_toString_0 ⟨(Jgetf_ENABLE ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (PaymentGateway__uset_paymentMethod ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jm_toString_0 ⟨(PaymentData__sget_METHOD ⟨⟩)⟩)⟩)⟩)⟩)
+    (PaymentGateway__uset_paymentMethod ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jm_toString_0 ⟨(PaymentData__sget_METHOD ⟨⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (PaymentGateway__uset_mode ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jm_toString_0 ⟨(PaymentGatewayData__sget_MODE ⟨⟩)⟩)⟩)⟩)⟩)
+    (PaymentGateway__uset_mode ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jm_toString_0 ⟨(PaymentGatewayData__sget_MODE ⟨⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (PaymentGateway__uset_testProtocol ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jm_toString_0 ⟨(PaymentGatewayData__sget_TESTPROTOCOL ⟨⟩)⟩)⟩)⟩)⟩)
+    (PaymentGateway__uset_testProtocol ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jm_toString_0 ⟨(PaymentGatewayData__sget_TESTPROTOCOL ⟨⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (PaymentGateway__uset_testServer ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jm_toString_0 ⟨(PaymentGatewayData__sget_TESTSERVER ⟨⟩)⟩)⟩)⟩)⟩)
+    (PaymentGateway__uset_testServer ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jm_toString_0 ⟨(PaymentGatewayData__sget_TESTSERVER ⟨⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (PaymentGateway__uset_testPort ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jm_toString_0 ⟨(PaymentGatewayData__sget_TESTPORT ⟨⟩)⟩)⟩)⟩)⟩)
+    (PaymentGateway__uset_testPort ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jm_toString_0 ⟨(PaymentGatewayData__sget_TESTPORT ⟨⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (PaymentGateway__uset_testPath ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jm_toString_0 ⟨(PaymentGatewayData__sget_TESTPATH ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc

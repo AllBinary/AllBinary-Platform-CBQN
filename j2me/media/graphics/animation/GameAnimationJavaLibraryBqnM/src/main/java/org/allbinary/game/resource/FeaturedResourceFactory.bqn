@@ -181,14 +181,14 @@ FeaturedResourceFactory__m_clear_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FeaturedResourceFactory__m_add_1__pO ← {𝕊 ⟨this, p_featureInterface⟩:
+FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface ← {𝕊 ⟨this, p_featureInterface⟩:
   l_featureInterface ← 0
   jrval ← 0
   {𝕤
     l_featureInterface ↩ p_featureInterface
-    (Jm_putF_3__hSOS ⟨(FeaturedResourceFactory__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START_LABEL ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_featureInterface⟩)⟩)⟩), this, (Jgetf_ADD ⟨(FeaturedResourceFactory__uget_commonStrings ⟨this⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(FeaturedResourceFactory__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START_LABEL ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO__xGameFeatureControlledInterface ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_featureInterface⟩)⟩)⟩), this, (Jgetf_ADD ⟨(FeaturedResourceFactory__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(FeaturedResourceFactory__uget_list ⟨this⟩), l_featureInterface⟩)
+    (Jm_add_1__hO__xGameFeatureControlledInterface ⟨(FeaturedResourceFactory__uget_list ⟨this⟩), l_featureInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

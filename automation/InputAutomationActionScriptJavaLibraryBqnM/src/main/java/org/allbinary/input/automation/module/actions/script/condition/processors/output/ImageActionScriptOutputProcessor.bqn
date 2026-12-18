@@ -63,7 +63,7 @@ ImageActionScriptOutputProcessor__s_process_2__pOO ← {𝕊 ⟨p_imageActionScr
   l_vector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N68658 ← 0
+  jfirst_N68760 ← 0
   l_imageType ← 0
   l_imageIOInterface ← 0
   jrval ← 0
@@ -84,11 +84,11 @@ ImageActionScriptOutputProcessor__s_process_2__pOO ← {𝕊 ⟨p_imageActionScr
     l_size ↩ (Jm_size_0 ⟨l_vector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N68658 ↩ 1
+    jfirst_N68760 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N68658)) @
-    jfirst_N68658 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N68760)) @
+    jfirst_N68760 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -96,18 +96,18 @@ ImageActionScriptOutputProcessor__s_process_2__pOO ← {𝕊 ⟨p_imageActionScr
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_imageIOInterface ↩ (InputImageIOInterfaceFactory__s_getInstance_1__hO ⟨l_imageType⟩)
+          l_imageIOInterface ↩ (InputImageIOInterfaceFactory__s_getInstance_1__hO__xInputImageType ⟨l_imageType⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_save_1__hO ⟨l_imageIOInterface, l_frame⟩)
+          (Jm_save_1__hO__xLong ⟨l_imageIOInterface, l_frame⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N68658)) @
-            jfirst_N68658 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N68760)) @
+            jfirst_N68760 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

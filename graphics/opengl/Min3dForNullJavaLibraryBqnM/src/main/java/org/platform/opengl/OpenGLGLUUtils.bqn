@@ -48,7 +48,7 @@ OpenGLGLUUtils__s_getInstance_0 ← {𝕊 ⟨⟩:
   (OpenGLGLUUtils__clinit ⟨⟩)
   (OpenGLGLUUtils__sget_instance ⟨⟩)
 }
-OpenGLGLUUtils__m_makeByteBuffer_2__pOZ ← {𝕊 ⟨this, p_bmp, p_flip⟩:
+OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean ← {𝕊 ⟨this, p_bmp, p_flip⟩:
   l_bmp ← 0
   l_flip ← 0
   jrval ← 0
@@ -60,7 +60,7 @@ OpenGLGLUUtils__m_makeByteBuffer_2__pOZ ← {𝕊 ⟨this, p_bmp, p_flip⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ ← {𝕊 ⟨this, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_openGLESImage, p_border, p_flip⟩:
+OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean ← {𝕊 ⟨this, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_openGLESImage, p_border, p_flip⟩:
   l_gl ← 0
   l_glVersion ← 0
   l_target ← 0
@@ -84,7 +84,7 @@ OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ ← {𝕊 ⟨this, p_gl, p_glVersion, 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ ← {𝕊 ⟨this, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_bitmap, p_border, p_flip⟩:
+OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean ← {𝕊 ⟨this, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_bitmap, p_border, p_flip⟩:
   l_gl ← 0
   l_glVersion ← 0
   l_target ← 0

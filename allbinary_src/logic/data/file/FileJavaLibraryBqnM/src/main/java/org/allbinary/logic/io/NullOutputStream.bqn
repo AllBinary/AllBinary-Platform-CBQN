@@ -63,7 +63,7 @@ NullOutputStream__m_write_1__pI ← {𝕊 ⟨this, p_b⟩:
   l_b ↩ p_b
   0
 }
-NullOutputStream__m_write_3__pAII ← {𝕊 ⟨this, p_b, p_off, p_len⟩:
+NullOutputStream__m_write_3__pAII__xbyteA_int_int ← {𝕊 ⟨this, p_b, p_off, p_len⟩:
   l_b ← 0
   l_off ← 0
   l_len ← 0

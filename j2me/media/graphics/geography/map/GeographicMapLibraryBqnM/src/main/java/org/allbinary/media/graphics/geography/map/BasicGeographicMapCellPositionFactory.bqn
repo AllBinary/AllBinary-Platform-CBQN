@@ -135,7 +135,7 @@ BasicGeographicMapCellPositionFactory__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGeographicMapCellPositionFactory__m_visit_1__pO ← {𝕊 ⟨this, p_geographicMapCelPositionFactoryInitVisitorInterface⟩:
+BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface ← {𝕊 ⟨this, p_geographicMapCelPositionFactoryInitVisitorInterface⟩:
   l_geographicMapCelPositionFactoryInitVisitorInterface ← 0
   l_tiledLayer ← 0
   l_columns ← 0
@@ -181,7 +181,7 @@ BasicGeographicMapCellPositionFactory__m_visit_1__pO ← {𝕊 ⟨this, p_geogra
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
-                      (Jm_visit_2__hOO ⟨l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition⟩)
+                      (Jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition ⟨l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition⟩)
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
@@ -233,7 +233,7 @@ BasicGeographicMapCellPositionFactory__m_getAt_2__pII ← {𝕊 ⟨this, p_i_col
   l_i_row ↩ p_i_row
   (Jr_aget ⟨(Jr_aget ⟨(BasicGeographicMapCellPositionFactory__uget_geographicMapCellPositionArray ⟨this⟩), l_i_row⟩), l_i_column⟩)
 }
-BasicGeographicMapCellPositionFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_anotherMapGeographicMapCellPosition⟩:
+BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_anotherMapGeographicMapCellPosition⟩:
   l_anotherMapGeographicMapCellPosition ← 0
   l_anotherMapGeographicMapCellPosition ↩ p_anotherMapGeographicMapCellPosition
   (Jm_getAt_2__hII ⟨this, (Jm_getColumn_0 ⟨l_anotherMapGeographicMapCellPosition⟩), (Jm_getRow_0 ⟨l_anotherMapGeographicMapCellPosition⟩)⟩)

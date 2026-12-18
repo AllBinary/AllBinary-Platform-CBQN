@@ -57,7 +57,7 @@ HudGraphicsPosition__init_2 ← {𝕊 ⟨this, p_point, p_anchor⟩:
     (HudGraphicsPosition__initFields ⟨this⟩)
     (Jm_setAnchor_1__hI ⟨this, l_anchor⟩)
     "jR" ! 0 = jexc
-    (Jm_setPoint_1__hO ⟨this, l_point⟩)
+    (Jm_setPoint_1__hO__xGPoint ⟨this, l_point⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -85,7 +85,7 @@ HudGraphicsPosition__m_setAnchor_1__pI ← {𝕊 ⟨this, p_anchor⟩:
 HudGraphicsPosition__m_getPoint_0 ← {𝕊 ⟨this⟩:
   (HudGraphicsPosition__uget_point ⟨this⟩)
 }
-HudGraphicsPosition__m_setPoint_1__pO ← {𝕊 ⟨this, p_point⟩:
+HudGraphicsPosition__m_setPoint_1__pO__xGPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   l_point ↩ p_point
   (HudGraphicsPosition__uset_point ⟨this, l_point⟩)

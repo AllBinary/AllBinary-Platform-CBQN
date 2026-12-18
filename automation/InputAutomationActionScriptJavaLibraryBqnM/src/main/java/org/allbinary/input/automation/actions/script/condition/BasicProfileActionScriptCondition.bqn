@@ -39,7 +39,7 @@ BasicProfileActionScriptCondition__init_2 ← {𝕊 ⟨this, p_label, p_node⟩:
   l_node ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N72305 ← 0
+  jfirst_N73433 ← 0
   l_actionItemNode ← 0
   jrval ← 0
   {𝕤
@@ -53,11 +53,11 @@ BasicProfileActionScriptCondition__init_2 ← {𝕊 ⟨this, p_label, p_node⟩:
     l_nodeList ↩ (Jm_getChildNodes_0 ⟨l_node⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N72305 ↩ 1
+    jfirst_N73433 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72305)) @
-    jfirst_N72305 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73433)) @
+    jfirst_N73433 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -69,19 +69,19 @@ BasicProfileActionScriptCondition__init_2 ← {𝕊 ⟨this, p_label, p_node⟩:
             ((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_actionItemNode⟩), (GenericProfileActionScriptConditionData__sget_NAME ⟨⟩)⟩) = 0) ◶ ⟨{𝕤
               ((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_actionItemNode⟩), (GenericProfileActionScriptInputData__sget_NAME ⟨⟩)⟩) = 0) ◶ ⟨{𝕤
                 {𝕤
-                  (Jm_addProcessor_1__hU ⟨this, (ProfileActionScriptOutputFactory__s_getInstance_1__hO ⟨l_actionItemNode⟩)⟩)
+                  (Jm_addProcessor_1__hU ⟨this, (ProfileActionScriptOutputFactory__s_getInstance_1__hO__xNode ⟨l_actionItemNode⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⍟((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_actionItemNode⟩), (GenericProfileActionScriptOutputData__sget_NAME ⟨⟩)⟩) = 0) @
               }, {𝕤
-                (Jm_addProcessor_1__hU ⟨this, (ProfileActionScriptInputFactory__s_getInstance_1__hO ⟨l_actionItemNode⟩)⟩)
+                (Jm_addProcessor_1__hU ⟨this, (ProfileActionScriptInputFactory__s_getInstance_1__hO__xNode ⟨l_actionItemNode⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
               }⟩ @
             }, {𝕤
-              (Jm_addCondition_1__hU ⟨this, (ProfileActionScriptConditionFactory__s_getInstance_1__hO ⟨l_actionItemNode⟩)⟩)
+              (Jm_addCondition_1__hU ⟨this, (ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode ⟨l_actionItemNode⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -89,8 +89,8 @@ BasicProfileActionScriptCondition__init_2 ← {𝕊 ⟨this, p_label, p_node⟩:
           }⍟(=´ ⟨(Jm_getNodeType_0 ⟨l_actionItemNode⟩), (Node__sget_ELEMENT_NODE ⟨⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72305)) @
-            jfirst_N72305 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73433)) @
+            jfirst_N73433 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -110,11 +110,11 @@ BasicProfileActionScriptCondition__new_2 ← {𝕊 ⟨p_label, p_node⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO ← {𝕊 ⟨this, p_node⟩:
+BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO__xNode ← {𝕊 ⟨this, p_node⟩:
   l_node ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N72930 ← 0
+  jfirst_N74058 ← 0
   l_processorActionItemNode ← 0
   jrval ← 0
   {𝕤
@@ -122,11 +122,11 @@ BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO ← {𝕊 ⟨this, 
     l_nodeList ↩ (Jm_getChildNodes_0 ⟨l_node⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N72930 ↩ 1
+    jfirst_N74058 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72930)) @
-    jfirst_N72930 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N74058)) @
+    jfirst_N74058 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -136,21 +136,21 @@ BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO ← {𝕊 ⟨this, 
           }⍟(jexc ≠ 0) @
           ((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_processorActionItemNode⟩), (GenericProfileActionScriptInputData__sget_NAME ⟨⟩)⟩) = 0) ◶ ⟨{𝕤
             {𝕤
-              (Jm_addProcessor_1__hU ⟨this, (ProfileActionScriptOutputFactory__s_getInstance_1__hO ⟨l_processorActionItemNode⟩)⟩)
+              (Jm_addProcessor_1__hU ⟨this, (ProfileActionScriptOutputFactory__s_getInstance_1__hO__xNode ⟨l_processorActionItemNode⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_processorActionItemNode⟩), (GenericProfileActionScriptOutputData__sget_NAME ⟨⟩)⟩) = 0) @
           }, {𝕤
-            (Jm_addProcessor_1__hU ⟨this, (ProfileActionScriptInputFactory__s_getInstance_1__hO ⟨l_processorActionItemNode⟩)⟩)
+            (Jm_addProcessor_1__hU ⟨this, (ProfileActionScriptInputFactory__s_getInstance_1__hO__xNode ⟨l_processorActionItemNode⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72930)) @
-            jfirst_N72930 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N74058)) @
+            jfirst_N74058 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -186,9 +186,9 @@ BasicProfileActionScriptCondition__new_1 ← {𝕊 ⟨p_label⟩:
 BasicProfileActionScriptCondition__m_init_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_setProfileActionProcessorInterfaceVector_1__hO ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
+    (Jm_setProfileActionProcessorInterfaceVector_1__hO__xBasicArrayListD ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setProfileActionConditionInterfaceVector_1__hO ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
+    (Jm_setProfileActionConditionInterfaceVector_1__hO__xBasicArrayListD ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(Jm_getJPopupMenu_0 ⟨this⟩), (Jm_getConditionJPopupMenu_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -220,11 +220,11 @@ BasicProfileActionScriptCondition__m_getConditionJPopupMenu_0 ← {𝕊 ⟨this�
     "jR" ! 0 = jexc
     (Jm_addActionListener_1__hO ⟨l_jMenuItemTimeInterval, this⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨l_jMenu, l_jMenuItemColorAt⟩)
+    (Jm_add_1__hO__xJMenuItem ⟨l_jMenu, l_jMenuItemColorAt⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨l_jMenu, l_jMenuItemAlways⟩)
+    (Jm_add_1__hO__xJMenuItem ⟨l_jMenu, l_jMenuItemAlways⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨l_jMenu, l_jMenuItemTimeInterval⟩)
+    (Jm_add_1__hO__xJMenuItem ⟨l_jMenu, l_jMenuItemTimeInterval⟩)
     "jR" ! 0 = jexc
     l_jMenu
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -250,11 +250,11 @@ BasicProfileActionScriptCondition__m_getInputJPopupMenu_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_addActionListener_1__hO ⟨l_jMenuItemJoystick, this⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨l_jMenu, l_jMenuItemKey⟩)
+    (Jm_add_1__hO__xJMenuItem ⟨l_jMenu, l_jMenuItemKey⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨l_jMenu, l_jMenuItemMouse⟩)
+    (Jm_add_1__hO__xJMenuItem ⟨l_jMenu, l_jMenuItemMouse⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨l_jMenu, l_jMenuItemJoystick⟩)
+    (Jm_add_1__hO__xJMenuItem ⟨l_jMenu, l_jMenuItemJoystick⟩)
     "jR" ! 0 = jexc
     l_jMenu
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -270,78 +270,78 @@ BasicProfileActionScriptCondition__m_getOutputJPopupMenu_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_addActionListener_1__hO ⟨l_jMenuItemImage, this⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨l_jMenu, l_jMenuItemImage⟩)
+    (Jm_add_1__hO__xJMenuItem ⟨l_jMenu, l_jMenuItemImage⟩)
     "jR" ! 0 = jexc
     l_jMenu
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicProfileActionScriptCondition__m_addProcessor_1__pO ← {𝕊 ⟨this, p_profileActionProcessorInterface⟩:
+BasicProfileActionScriptCondition__m_addProcessor_1__pO__xProfileActionScriptProcessorInterface ← {𝕊 ⟨this, p_profileActionProcessorInterface⟩:
   l_profileActionProcessorInterface ← 0
   jrval ← 0
   {𝕤
     l_profileActionProcessorInterface ↩ p_profileActionProcessorInterface
     (Jm_putF_3__hSOS ⟨(BasicProfileActionScriptCondition__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(BasicProfileActionScriptCondition__uget_commonStrings ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_2ab6a6c94534a495"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(Jm_getProfileActionProcessorInterfaceVector_0 ⟨this⟩), l_profileActionProcessorInterface⟩)
+    (Jm_add_1__hO__xProfileActionScriptProcessorInterface ⟨(Jm_getProfileActionProcessorInterfaceVector_0 ⟨this⟩), l_profileActionProcessorInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨this, l_profileActionProcessorInterface⟩)
+    (Jm_add_1__hO__xProfileActionScriptProcessorInterface ⟨this, l_profileActionProcessorInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicProfileActionScriptCondition__m_removeProcessor_1__pO ← {𝕊 ⟨this, p_profileActionProcessorInterface⟩:
+BasicProfileActionScriptCondition__m_removeProcessor_1__pO__xProfileActionScriptProcessorInterface ← {𝕊 ⟨this, p_profileActionProcessorInterface⟩:
   l_profileActionProcessorInterface ← 0
   jrval ← 0
   {𝕤
     l_profileActionProcessorInterface ↩ p_profileActionProcessorInterface
     (Jm_putF_3__hSOS ⟨(BasicProfileActionScriptCondition__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(BasicProfileActionScriptCondition__uget_commonStrings ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_e51cb09be90f3d74"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_remove_1__hO ⟨(Jm_getProfileActionProcessorInterfaceVector_0 ⟨this⟩), l_profileActionProcessorInterface⟩)
+    (Jm_remove_1__hO__xProfileActionScriptProcessorInterface ⟨(Jm_getProfileActionProcessorInterfaceVector_0 ⟨this⟩), l_profileActionProcessorInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_remove_1__hO ⟨this, l_profileActionProcessorInterface⟩)
+    (Jm_remove_1__hO__xProfileActionScriptProcessorInterface ⟨this, l_profileActionProcessorInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicProfileActionScriptCondition__m_removeCondition_1__pO ← {𝕊 ⟨this, p_profileActionScriptNodeInterface⟩:
+BasicProfileActionScriptCondition__m_removeCondition_1__pO__xProfileActionScriptNodeInterface ← {𝕊 ⟨this, p_profileActionScriptNodeInterface⟩:
   l_profileActionScriptNodeInterface ← 0
   jrval ← 0
   {𝕤
     l_profileActionScriptNodeInterface ↩ p_profileActionScriptNodeInterface
     (Jm_putF_3__hSOS ⟨(BasicProfileActionScriptCondition__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(BasicProfileActionScriptCondition__uget_commonStrings ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_730b7588bd9b1d87"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_remove_1__hO ⟨(Jm_getProfileActionConditionInterfaceVector_0 ⟨this⟩), l_profileActionScriptNodeInterface⟩)
+    (Jm_remove_1__hO__xProfileActionScriptNodeInterface ⟨(Jm_getProfileActionConditionInterfaceVector_0 ⟨this⟩), l_profileActionScriptNodeInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_remove_1__hO ⟨this, l_profileActionScriptNodeInterface⟩)
+    (Jm_remove_1__hO__xProfileActionScriptNodeInterface ⟨this, l_profileActionScriptNodeInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicProfileActionScriptCondition__m_addCondition_1__pO ← {𝕊 ⟨this, p_profileActionScriptNodeInterface⟩:
+BasicProfileActionScriptCondition__m_addCondition_1__pO__xProfileActionScriptNodeInterface ← {𝕊 ⟨this, p_profileActionScriptNodeInterface⟩:
   l_profileActionScriptNodeInterface ← 0
   jrval ← 0
   {𝕤
     l_profileActionScriptNodeInterface ↩ p_profileActionScriptNodeInterface
     (Jm_putF_3__hSOS ⟨(BasicProfileActionScriptCondition__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(BasicProfileActionScriptCondition__uget_commonStrings ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_9c4a19403304522e"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(Jm_getProfileActionConditionInterfaceVector_0 ⟨this⟩), l_profileActionScriptNodeInterface⟩)
+    (Jm_add_1__hO__xProfileActionScriptNodeInterface ⟨(Jm_getProfileActionConditionInterfaceVector_0 ⟨this⟩), l_profileActionScriptNodeInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨this, l_profileActionScriptNodeInterface⟩)
+    (Jm_add_1__hO__xProfileActionScriptNodeInterface ⟨this, l_profileActionScriptNodeInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicProfileActionScriptCondition__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+BasicProfileActionScriptCondition__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_profileActionConditionInterfaceVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N75417 ← 0
+  jfirst_N76545 ← 0
   l_profileActionConditionInterface ← 0
   l_profileActionProcessorInterfaceVector ← 0
   l_size2 ← 0
-  jfirst_N75698 ← 0
+  jfirst_N76826 ← 0
   l_profileActionProcessorInterface ← 0
   jrval ← 0
   {𝕤
@@ -353,11 +353,11 @@ BasicProfileActionScriptCondition__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_docume
     l_size ↩ (Jm_size_0 ⟨l_profileActionConditionInterfaceVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N75417 ↩ 1
+    jfirst_N76545 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75417)) @
-    jfirst_N75417 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N76545)) @
+    jfirst_N76545 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -365,14 +365,14 @@ BasicProfileActionScriptCondition__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_docume
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_profileActionConditionInterface, l_document⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_profileActionConditionInterface, l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75417)) @
-            jfirst_N75417 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76545)) @
+            jfirst_N76545 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -383,11 +383,11 @@ BasicProfileActionScriptCondition__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_docume
     l_size2 ↩ (Jm_size_0 ⟨l_profileActionProcessorInterfaceVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N75698 ↩ 1
+    jfirst_N76826 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75698)) @
-    jfirst_N75698 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N76826)) @
+    jfirst_N76826 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size2))) ◶ ⟨0, {𝕤
@@ -395,14 +395,14 @@ BasicProfileActionScriptCondition__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_docume
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_profileActionProcessorInterface, l_document⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_profileActionProcessorInterface, l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75698)) @
-            jfirst_N75698 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76826)) @
+            jfirst_N76826 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -414,20 +414,20 @@ BasicProfileActionScriptCondition__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_docume
 BasicProfileActionScriptCondition__m_getProfileActionConditionInterfaceVector_0 ← {𝕊 ⟨this⟩:
   (BasicProfileActionScriptCondition__uget_profileActionConditionInterfaceVector ⟨this⟩)
 }
-BasicProfileActionScriptCondition__m_setProfileActionConditionInterfaceVector_1__pO ← {𝕊 ⟨this, p_profileActionConditionInterfaceVector⟩:
+BasicProfileActionScriptCondition__m_setProfileActionConditionInterfaceVector_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_profileActionConditionInterfaceVector⟩:
   l_profileActionConditionInterfaceVector ← 0
   l_profileActionConditionInterfaceVector ↩ p_profileActionConditionInterfaceVector
   (BasicProfileActionScriptCondition__uset_profileActionConditionInterfaceVector ⟨this, l_profileActionConditionInterfaceVector⟩)
   0
 }
-BasicProfileActionScriptCondition__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_actionEvent⟩:
+BasicProfileActionScriptCondition__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_actionEvent⟩:
   l_actionEvent ← 0
   l_profileActionScriptNodeInterface ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_actionEvent ↩ p_actionEvent
-    (ProfileActionScriptItem__m_actionPerformed_1__hO ⟨this, l_actionEvent⟩)
+    (ProfileActionScriptItem__m_actionPerformed_1__hO__xActionEvent ⟨this, l_actionEvent⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -438,7 +438,7 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_
                   ((Jm_compareTo_1__hU ⟨(Jm_getActionCommand_0 ⟨l_actionEvent⟩), (BasicProfileActionScriptCondition__uget_NEW_KEY_INPUT ⟨this⟩)⟩) = 0) ◶ ⟨{𝕤
                     ((Jm_compareTo_1__hU ⟨(Jm_getActionCommand_0 ⟨l_actionEvent⟩), (BasicProfileActionScriptCondition__uget_NEW_MOUSE_INPUT ⟨this⟩)⟩) = 0) ◶ ⟨{𝕤
                       {𝕤
-                        (Jm_addProcessor_1__hO ⟨this, (ImageActionScriptOutput__new_0 ⟨⟩)⟩)
+                        (Jm_addProcessor_1__hO__xImageActionScriptOutput ⟨this, (ImageActionScriptOutput__new_0 ⟨⟩)⟩)
                         {𝕤
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
@@ -448,7 +448,7 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_
                         }⍟(jexc ≠ 0) @
                       }⍟((Jm_compareTo_1__hU ⟨(Jm_getActionCommand_0 ⟨l_actionEvent⟩), (BasicProfileActionScriptCondition__uget_NEW_IMAGE_OUTPUT ⟨this⟩)⟩) = 0) @
                     }, {𝕤
-                      (Jm_addProcessor_1__hO ⟨this, (MouseActionScriptInput__new_0 ⟨⟩)⟩)
+                      (Jm_addProcessor_1__hO__xMouseActionScriptInput ⟨this, (MouseActionScriptInput__new_0 ⟨⟩)⟩)
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
@@ -458,7 +458,7 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_
                       }⍟(jexc ≠ 0) @
                     }⟩ @
                   }, {𝕤
-                    (Jm_addProcessor_1__hO ⟨this, (KeyboardActionScriptInput__new_0 ⟨⟩)⟩)
+                    (Jm_addProcessor_1__hO__xKeyboardActionScriptInput ⟨this, (KeyboardActionScriptInput__new_0 ⟨⟩)⟩)
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
@@ -468,7 +468,7 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_
                     }⍟(jexc ≠ 0) @
                   }⟩ @
                 }, {𝕤
-                  (Jm_addCondition_1__hO ⟨this, (TimeIntervalActionScriptCondition__new_0 ⟨⟩)⟩)
+                  (Jm_addCondition_1__hO__xTimeIntervalActionScriptCondition ⟨this, (TimeIntervalActionScriptCondition__new_0 ⟨⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -478,7 +478,7 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_
                   }⍟(jexc ≠ 0) @
                 }⟩ @
               }, {𝕤
-                (Jm_addCondition_1__hO ⟨this, (AlwaysActionScriptCondition__new_0 ⟨⟩)⟩)
+                (Jm_addCondition_1__hO__xAlwaysActionScriptCondition ⟨this, (AlwaysActionScriptCondition__new_0 ⟨⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -488,7 +488,7 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_
                 }⍟(jexc ≠ 0) @
               }⟩ @
             }, {𝕤
-              (Jm_addCondition_1__hO ⟨this, (ColorAtActionScriptCondition__new_0 ⟨⟩)⟩)
+              (Jm_addCondition_1__hO__xColorAtActionScriptCondition ⟨this, (ColorAtActionScriptCondition__new_0 ⟨⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -514,7 +514,7 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_
             }⍟(0 ≠ (Jisa ⟨(Jclass ⟨(Jm_getParent_0 ⟨this⟩)⟩), jcid_ProfileActionScriptNodeInterface⟩)) @
           }⟩ @
           "jB" ! 0
-            (ProfileActionScriptItem__m_actionPerformed_1__hO ⟨this, l_actionEvent⟩)
+            (ProfileActionScriptItem__m_actionPerformed_1__hO__xActionEvent ⟨this, l_actionEvent⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -532,7 +532,7 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_
 BasicProfileActionScriptCondition__m_getProfileActionProcessorInterfaceVector_0 ← {𝕊 ⟨this⟩:
   (BasicProfileActionScriptCondition__uget_profileActionProcessorInterfaceVector ⟨this⟩)
 }
-BasicProfileActionScriptCondition__m_setProfileActionProcessorInterfaceVector_1__pO ← {𝕊 ⟨this, p_profileActionProcessorInterfaceVector⟩:
+BasicProfileActionScriptCondition__m_setProfileActionProcessorInterfaceVector_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_profileActionProcessorInterfaceVector⟩:
   l_profileActionProcessorInterfaceVector ← 0
   l_profileActionProcessorInterfaceVector ↩ p_profileActionProcessorInterfaceVector
   (BasicProfileActionScriptCondition__uset_profileActionProcessorInterfaceVector ⟨this, l_profileActionProcessorInterfaceVector⟩)
@@ -546,17 +546,17 @@ BasicProfileActionScriptCondition__m_updateTree_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_treePath ↩ (TreePath__new_1 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_expandPath_1__hO ⟨(Jm_getActionScriptJTree_0 ⟨(Jm_getJTreeInterface_0 ⟨(JTreeInterfaceFactory__s_getInstance_0 ⟨⟩)⟩)⟩), l_treePath⟩)
+    (Jm_expandPath_1__hO__xTreePath ⟨(Jm_getActionScriptJTree_0 ⟨(Jm_getJTreeInterface_0 ⟨(JTreeInterfaceFactory__s_getInstance_0 ⟨⟩)⟩)⟩), l_treePath⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicProfileActionScriptCondition__m_shouldProcess_1__pO ← {𝕊 ⟨this, p_frame⟩:
+BasicProfileActionScriptCondition__m_shouldProcess_1__pO__xLong ← {𝕊 ⟨this, p_frame⟩:
   l_frame ← 0
   l_profileActionConditionInterfaceVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N77408 ← 0
+  jfirst_N78536 ← 0
   l_profileActionScriptConditionInterface ← 0
   jrval ← 0
   {𝕤
@@ -566,11 +566,11 @@ BasicProfileActionScriptCondition__m_shouldProcess_1__pO ← {𝕊 ⟨this, p_fr
     l_size ↩ (Jm_size_0 ⟨l_profileActionConditionInterfaceVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N77408 ↩ 1
+    jfirst_N78536 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77408)) @
-    jfirst_N77408 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N78536)) @
+    jfirst_N78536 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -581,11 +581,11 @@ BasicProfileActionScriptCondition__m_shouldProcess_1__pO ← {𝕊 ⟨this, p_fr
           {𝕤
             jrval ↩ 0
             "jR" ! 0
-          }⍟(0 ≠ (Jnot ⟨(Jm_shouldProcess_1__hO ⟨l_profileActionScriptConditionInterface, l_frame⟩)⟩)) @
+          }⍟(0 ≠ (Jnot ⟨(Jm_shouldProcess_1__hO__xLong ⟨l_profileActionScriptConditionInterface, l_frame⟩)⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77408)) @
-            jfirst_N77408 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N78536)) @
+            jfirst_N78536 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -594,12 +594,12 @@ BasicProfileActionScriptCondition__m_shouldProcess_1__pO ← {𝕊 ⟨this, p_fr
     1
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicProfileActionScriptCondition__m_process_1__pO ← {𝕊 ⟨this, p_frame⟩:
+BasicProfileActionScriptCondition__m_process_1__pO__xLong ← {𝕊 ⟨this, p_frame⟩:
   l_frame ← 0
   l_profileActionProcessorInterfaceVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N77883 ← 0
+  jfirst_N79011 ← 0
   l_profileActionScriptProcessorInterface ← 0
   jrval ← 0
   {𝕤
@@ -611,11 +611,11 @@ BasicProfileActionScriptCondition__m_process_1__pO ← {𝕊 ⟨this, p_frame⟩
     l_size ↩ (Jm_size_0 ⟨l_profileActionProcessorInterfaceVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N77883 ↩ 1
+    jfirst_N79011 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77883)) @
-    jfirst_N77883 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N79011)) @
+    jfirst_N79011 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -623,14 +623,14 @@ BasicProfileActionScriptCondition__m_process_1__pO ← {𝕊 ⟨this, p_frame⟩
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_process_1__hO ⟨l_profileActionScriptProcessorInterface, l_frame⟩)
+          (Jm_process_1__hO__xLong ⟨l_profileActionScriptProcessorInterface, l_frame⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77883)) @
-            jfirst_N77883 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79011)) @
+            jfirst_N79011 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

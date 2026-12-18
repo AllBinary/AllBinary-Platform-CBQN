@@ -47,7 +47,7 @@ ImageFileFilter__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageFileFilter__m_accept_1__pO ← {𝕊 ⟨this, p_f⟩:
+ImageFileFilter__m_accept_1__pO__xFile ← {𝕊 ⟨this, p_f⟩:
   l_f ← 0
   l_s ← 0
   l_i ← 0

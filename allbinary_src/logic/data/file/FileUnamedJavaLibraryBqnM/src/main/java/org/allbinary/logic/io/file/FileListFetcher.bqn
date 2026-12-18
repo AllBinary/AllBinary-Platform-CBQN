@@ -99,7 +99,7 @@ FileListFetcher__m_getFiles_1__pS ← {𝕊 ⟨this, p_path⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileListFetcher__m_getFiles_2__pSA ← {𝕊 ⟨this, p_path, p_includeExtensions⟩:
+FileListFetcher__m_getFiles_2__pSA__xString_StringA ← {𝕊 ⟨this, p_path, p_includeExtensions⟩:
   l_path ← 0
   l_includeExtensions ← 0
   l_includeExtensionBasicArrayList ← 0
@@ -266,7 +266,7 @@ FileListFetcher__m_getFiles_3__pSSS ← {𝕊 ⟨this, p_path, p_pathIncludes, p
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileListFetcher__m_getTrackedFiles_2__pSA ← {𝕊 ⟨this, p_path, p_includeExtensions⟩:
+FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA ← {𝕊 ⟨this, p_path, p_includeExtensions⟩:
   l_path ← 0
   l_includeExtensions ← 0
   l_includeExtensionBasicArrayList ← 0

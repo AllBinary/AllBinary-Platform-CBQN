@@ -56,7 +56,7 @@ ColorFillPaintable__new_1 ← {𝕊 ⟨p_basicColor⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ColorFillPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+ColorFillPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤

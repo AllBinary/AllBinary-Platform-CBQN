@@ -35,7 +35,7 @@ ImageColorRangeResults__init_0 ← {𝕊 ⟨this⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (ImageColorRangeResults__initFields ⟨this⟩)
-    (Jm_setColorRangeInterface_1__hO ⟨this, (ColorRange__new_0 ⟨⟩)⟩)
+    (Jm_setColorRangeInterface_1__hO__xColorRangeInterface ⟨this, (ColorRange__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -54,7 +54,7 @@ ImageColorRangeResults__new_0 ← {𝕊 ⟨⟩:
 ImageColorRangeResults__m_getColorRangeInterface_0 ← {𝕊 ⟨this⟩:
   (ImageColorRangeResults__uget_colorRangeInterface ⟨this⟩)
 }
-ImageColorRangeResults__m_setColorRangeInterface_1__pO ← {𝕊 ⟨this, p_colorRangeInterface⟩:
+ImageColorRangeResults__m_setColorRangeInterface_1__pO__xColorRangeInterface ← {𝕊 ⟨this, p_colorRangeInterface⟩:
   l_colorRangeInterface ← 0
   l_colorRangeInterface ↩ p_colorRangeInterface
   (ImageColorRangeResults__uset_colorRangeInterface ⟨this, l_colorRangeInterface⟩)

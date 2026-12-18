@@ -53,7 +53,7 @@ NumberOnOwnGroupSequenceAIFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO ← {𝕊 ⟨this, p_hashtable, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput⟩:
+NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput ← {𝕊 ⟨this, p_hashtable, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput⟩:
   l_hashtable ← 0
   l_artificialIntelligenceInterface ← 0
   l_ownerLayerInterface ← 0
@@ -61,12 +61,12 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO ← {𝕊 ⟨this, p_h
   l_integerArray ← 0
   l_list ← 0
   l_index ← 0
-  jfirst_N71220 ← 0
+  jfirst_N71278 ← 0
   l_integerCanBeNull ← 0
   l_stringBuffer ← 0
   l_commonStrings ← 0
   l_numberOnSameTeam ← 0
-  jfirst_N71984 ← 0
+  jfirst_N72042 ← 0
   jrval ← 0
   {𝕤
     l_hashtable ↩ p_hashtable
@@ -78,29 +78,29 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO ← {𝕊 ⟨this, p_h
     l_list ↩ (BasicArrayListD__new_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71220 ↩ 1
+    jfirst_N71278 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71220)) @
-    jfirst_N71220 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71278)) @
+    jfirst_N71278 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_integerArray⟩)⟩))) ◶ ⟨0, {𝕤
-          l_integerCanBeNull ↩ (Jm_get_1__hO ⟨l_hashtable, (Jr_aget ⟨l_integerArray, l_index⟩)⟩)
+          l_integerCanBeNull ↩ (Jm_get_1__hO__xAny ⟨l_hashtable, (Jr_aget ⟨l_integerArray, l_index⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
             "jB" ! 0
           }⍟(l_integerCanBeNull = 0) @
-          (Jm_add_1__hO ⟨l_list, l_integerCanBeNull⟩)
+          (Jm_add_1__hO__xAny ⟨l_list, l_integerCanBeNull⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71220)) @
-            jfirst_N71220 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71278)) @
+            jfirst_N71278 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -133,11 +133,11 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO ← {𝕊 ⟨this, p_h
     l_numberOnSameTeam ↩ (Jr_newArray ⟨(Jm_size_0 ⟨l_list⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71984 ↩ 1
+    jfirst_N72042 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71984)) @
-    jfirst_N71984 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72042)) @
+    jfirst_N72042 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_numberOnSameTeam⟩)⟩))) ◶ ⟨0, {𝕤
@@ -147,8 +147,8 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO ← {𝕊 ⟨this, p_h
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71984)) @
-            jfirst_N71984 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72042)) @
+            jfirst_N72042 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

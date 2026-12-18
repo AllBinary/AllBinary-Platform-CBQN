@@ -111,7 +111,7 @@ GameConfigurationCentral__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameConfigurationCentral__m_load_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   l_commonStrings ← 0
   l_smallIntegerSingletonFactory ← 0
@@ -138,7 +138,7 @@ GameConfigurationCentral__m_load_1__pO ← {𝕊 ⟨this, p_abeClientInformation
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_loadAll_1__hO ⟨l_keyValuePersistance, l_abeClientInformation⟩)
+          (Jm_loadAll_1__hO__xAbeClientInformationInterface ⟨l_keyValuePersistance, l_abeClientInformation⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -160,7 +160,7 @@ GameConfigurationCentral__m_load_1__pO ← {𝕊 ⟨this, p_abeClientInformation
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            l_value ↩ (Jm_get_1__hO ⟨l_hashtable, l_anyType⟩)
+            l_value ↩ (Jm_get_1__hO__xAny ⟨l_hashtable, l_anyType⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

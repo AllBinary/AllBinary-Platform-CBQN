@@ -50,7 +50,7 @@ GeographicMapTopViewLayerBehavior__new_1 ← {𝕊 ⟨p_maxGravityActionIndex⟩
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y⟩:
+GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_velocityProperties ← 0
@@ -65,7 +65,7 @@ GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlock
   l_y ↩ p_y
   (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)
 }
-GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer⟩:
+GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_geographicMapCellPosition ← 0
@@ -78,7 +78,7 @@ GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlock
   l_layer ↩ p_layer
   (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)
 }
-GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPositionList, p_velocityProperties, p_layer⟩:
+GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_BasicArrayList_VelocityProperties_AllBinaryLayer ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPositionList, p_velocityProperties, p_layer⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_geographicMapCellPositionList ← 0
@@ -91,7 +91,7 @@ GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSo
   l_layer ↩ p_layer
   (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)
 }
-GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO ← {𝕊 ⟨this, p_velocityProperties, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition⟩:
+GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition ← {𝕊 ⟨this, p_velocityProperties, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition⟩:
   l_velocityProperties ← 0
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
@@ -102,7 +102,7 @@ GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO ← {𝕊 ⟨this, p_veloc
   l_geographicMapCellPosition ↩ p_geographicMapCellPosition
   0
 }
-GeographicMapTopViewLayerBehavior__m_left_4__pAAOO ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer⟩:
+GeographicMapTopViewLayerBehavior__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_velocityProperties ← 0
@@ -113,7 +113,7 @@ GeographicMapTopViewLayerBehavior__m_left_4__pAAOO ← {𝕊 ⟨this, p_geograph
   l_layer ↩ p_layer
   0
 }
-GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y⟩:
+GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_velocityProperties ← 0
@@ -128,7 +128,7 @@ GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII ← {𝕊 ⟨this, p_geogra
   l_y ↩ p_y
   0
 }
-GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer, p_x, p_y⟩:
+GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer, p_x, p_y⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_geographicMapCellPosition ← 0
@@ -145,7 +145,7 @@ GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII ← {𝕊 ⟨this, 
   l_y ↩ p_y
   0
 }
-GeographicMapTopViewLayerBehavior__m_right_4__pAAOO ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer⟩:
+GeographicMapTopViewLayerBehavior__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_velocityProperties ← 0
@@ -156,13 +156,13 @@ GeographicMapTopViewLayerBehavior__m_right_4__pAAOO ← {𝕊 ⟨this, p_geograp
   l_layer ↩ p_layer
   0
 }
-GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray⟩:
+GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_size ← 0
   l_basicTopViewGeographicMapCellTypeFactory ← 0
   l_index ← 0
-  jfirst_N72557 ← 0
+  jfirst_N72572 ← 0
   jrval ← 0
   {𝕤
     l_geographicMapInterfaceArray ↩ p_geographicMapInterfaceArray
@@ -170,11 +170,11 @@ GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA ← {𝕊 ⟨this, p_g
     l_size ↩ (Jr_alen ⟨l_geographicMapInterfaceArray⟩)
     l_basicTopViewGeographicMapCellTypeFactory ↩ 0
     l_index ↩ 0
-    jfirst_N72557 ↩ 1
+    jfirst_N72572 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72557)) @
-    jfirst_N72557 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72572)) @
+    jfirst_N72572 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -188,8 +188,8 @@ GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA ← {𝕊 ⟨this, p_g
           }⍟(0 ≠ (Jm_isType_1__hO ⟨(Jgetf_BLOCK_CELL_TYPE ⟨l_basicTopViewGeographicMapCellTypeFactory⟩), (Jr_aget ⟨l_geographicMapCellTypeArray, l_index⟩)⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72557)) @
-            jfirst_N72557 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72572)) @
+            jfirst_N72572 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -198,13 +198,13 @@ GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA ← {𝕊 ⟨this, p_g
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray⟩:
+GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_size ← 0
   l_basicTopViewGeographicMapCellTypeFactory ← 0
   l_index ← 0
-  jfirst_N72922 ← 0
+  jfirst_N72937 ← 0
   jrval ← 0
   {𝕤
     l_geographicMapInterfaceArray ↩ p_geographicMapInterfaceArray
@@ -212,11 +212,11 @@ GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA ← {𝕊 ⟨this, p_geogra
     l_size ↩ (Jr_alen ⟨l_geographicMapInterfaceArray⟩)
     l_basicTopViewGeographicMapCellTypeFactory ↩ 0
     l_index ↩ 0
-    jfirst_N72922 ↩ 1
+    jfirst_N72937 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72922)) @
-    jfirst_N72922 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72937)) @
+    jfirst_N72937 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -230,8 +230,8 @@ GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA ← {𝕊 ⟨this, p_geogra
           }⍟(0 ≠ (Jm_isType_1__hO ⟨(Jgetf_OFF_MAP_CELL_TYPE ⟨l_basicTopViewGeographicMapCellTypeFactory⟩), (Jr_aget ⟨l_geographicMapCellTypeArray, l_index⟩)⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72922)) @
-            jfirst_N72922 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72937)) @
+            jfirst_N72937 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

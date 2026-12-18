@@ -65,7 +65,7 @@ UpDownVectorAI__new_2 ← {𝕊 ⟨p_ownerLayerInterface, p_gameInput⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UpDownVectorAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_y ← 0
   l_basicDecimal ← 0
@@ -77,7 +77,7 @@ UpDownVectorAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
     ((UpDownVectorAI__uget_index ⟨this⟩) < 5) ◶ ⟨{𝕤
       ((UpDownVectorAI__uget_index ⟨this⟩) < 10) ◶ ⟨{𝕤
         (UpDownVectorAI__uset_index ⟨this, 0⟩)
-        (Jm_processAI_1__hO ⟨this, l_allBinaryLayerManager⟩)
+        (Jm_processAI_1__hO__xAllBinaryLayerManager ⟨this, l_allBinaryLayerManager⟩)
         "jR" ! 0 = jexc
       }, {𝕤
         l_basicDecimal ↩ (Jm_getVelocityYBasicDecimalP_0 ⟨(UpDownVectorAI__uget_velocityInterface ⟨this⟩)⟩)

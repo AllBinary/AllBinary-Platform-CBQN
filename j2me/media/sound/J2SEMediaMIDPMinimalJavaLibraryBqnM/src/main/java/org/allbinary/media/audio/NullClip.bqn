@@ -58,7 +58,7 @@ NullClip__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullClip__m_open_4__pOAII ← {𝕊 ⟨this, p_format, p_data, p_offset, p_bufferSize⟩:
+NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int ← {𝕊 ⟨this, p_format, p_data, p_offset, p_bufferSize⟩:
   l_format ← 0
   l_data ← 0
   l_offset ← 0
@@ -69,7 +69,7 @@ NullClip__m_open_4__pOAII ← {𝕊 ⟨this, p_format, p_data, p_offset, p_buffe
   l_bufferSize ↩ p_bufferSize
   0
 }
-NullClip__m_open_1__pO ← {𝕊 ⟨this, p_stream⟩:
+NullClip__m_open_1__pO__xAudioInputStream ← {𝕊 ⟨this, p_stream⟩:
   l_stream ← 0
   l_stream ↩ p_stream
   0
@@ -156,22 +156,22 @@ NullClip__m_isOpen_0 ← {𝕊 ⟨this⟩:
 NullClip__m_getControls_0 ← {𝕊 ⟨this⟩:
   (Jr_newArray ⟨0⟩)
 }
-NullClip__m_isControlSupported_1__pO ← {𝕊 ⟨this, p_control⟩:
+NullClip__m_isControlSupported_1__pO__xType ← {𝕊 ⟨this, p_control⟩:
   l_control ← 0
   l_control ↩ p_control
   0
 }
-NullClip__m_getControl_1__pO ← {𝕊 ⟨this, p_control⟩:
+NullClip__m_getControl_1__pO__xType ← {𝕊 ⟨this, p_control⟩:
   l_control ← 0
   l_control ↩ p_control
   (NullClip__sget_NULL_CONTROL ⟨⟩)
 }
-NullClip__m_addLineListener_1__pO ← {𝕊 ⟨this, p_listener⟩:
+NullClip__m_addLineListener_1__pO__xLineListener ← {𝕊 ⟨this, p_listener⟩:
   l_listener ← 0
   l_listener ↩ p_listener
   0
 }
-NullClip__m_removeLineListener_1__pO ← {𝕊 ⟨this, p_listener⟩:
+NullClip__m_removeLineListener_1__pO__xLineListener ← {𝕊 ⟨this, p_listener⟩:
   l_listener ← 0
   l_listener ↩ p_listener
   0

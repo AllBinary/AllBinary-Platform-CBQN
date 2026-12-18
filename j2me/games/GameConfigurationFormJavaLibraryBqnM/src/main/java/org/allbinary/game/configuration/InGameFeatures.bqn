@@ -62,12 +62,12 @@ InGameFeatures__m_init_0 ← {𝕊 ⟨this⟩:
     l_LABEL ↩ (Jr_str ⟨(Jr_lit ⟨"jls_39c541779bcec4f3"⟩)⟩)
     l_orientationData ↩ (OrientationData__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_exclusiveOrientationSensorVector ↩ (Jm_get_1__hO ⟨(Jm_get_0 ⟨(GameFeatureChoiceGroups__s_getExclusiveInstance_0 ⟨⟩)⟩), (Jgetf_ORIENTATION_SENSOR_INPUT ⟨l_orientationData⟩)⟩)
+    l_exclusiveOrientationSensorVector ↩ (Jm_get_1__hO__xAny ⟨(Jm_get_0 ⟨(GameFeatureChoiceGroups__s_getExclusiveInstance_0 ⟨⟩)⟩), (Jgetf_ORIENTATION_SENSOR_INPUT ⟨l_orientationData⟩)⟩)
     "jR" ! 0 = jexc
     l_inGameFeatureChoiceGroups ↩ (InGameFeatureChoiceGroups__s_getExclusiveInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
     {𝕤
-      l_inGameExclusiveOrientationSensorVectorCanBeNull ↩ (Jm_get_1__hO ⟨(Jm_get_0 ⟨l_inGameFeatureChoiceGroups⟩), (Jgetf_ORIENTATION_SENSOR_INPUT ⟨l_orientationData⟩)⟩)
+      l_inGameExclusiveOrientationSensorVectorCanBeNull ↩ (Jm_get_1__hO__xAny ⟨(Jm_get_0 ⟨l_inGameFeatureChoiceGroups⟩), (Jgetf_ORIENTATION_SENSOR_INPUT ⟨l_orientationData⟩)⟩)
       "jR" ! 0 = jexc
       (l_inGameExclusiveOrientationSensorVectorCanBeNull = 0) ◶ ⟨{𝕤
         l_inGameExclusiveOrientationSensorVector ↩ l_inGameExclusiveOrientationSensorVectorCanBeNull
@@ -93,7 +93,7 @@ InGameFeatures__m_init_0 ← {𝕊 ⟨this⟩:
       "jR" ! 0 = jexc
       (Jm_add_1__hU ⟨l_exclusiveScreenButtonsVector, (Jgetf_HIDE_SCREEN_BUTTONS ⟨l_touchFeatureFactory⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_add_2__hSO ⟨l_inGameFeatureChoiceGroups, l_LABEL, l_exclusiveScreenButtonsVector⟩)
+      (Jm_add_2__hSO__xString_BasicArrayList ⟨l_inGameFeatureChoiceGroups, l_LABEL, l_exclusiveScreenButtonsVector⟩)
       "jR" ! 0 = jexc
     }⍟(((0 ≠ (Jm_isFeature_1__hU ⟨l_features, (Jgetf_SHOW_SCREEN_BUTTONS ⟨(TouchFeatureFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jm_isFeature_1__hU ⟨l_features, (Jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS ⟨(TouchFeatureFactory__s_getInstance_0 ⟨⟩)⟩)⟩))}, 1⟩ @) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jm_isFeature_1__hU ⟨l_features, (Jgetf_HIDE_SCREEN_BUTTONS ⟨(TouchFeatureFactory__s_getInstance_0 ⟨⟩)⟩)⟩))}, 1⟩ @) @
     0
@@ -112,7 +112,7 @@ InGameFeatures__m_addToInGameMenu_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_add_1__hU ⟨l_inGameExclusiveOrientationSensorVector, (Jgetf_NO_ORIENTATION ⟨(SensorFeatureFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_2__hSO ⟨(InGameFeatureChoiceGroups__s_getExclusiveInstance_0 ⟨⟩), (Jgetf_ORIENTATION_SENSOR_INPUT ⟨l_orientationData⟩), l_inGameExclusiveOrientationSensorVector⟩)
+    (Jm_add_2__hSO__xString_BasicArrayList ⟨(InGameFeatureChoiceGroups__s_getExclusiveInstance_0 ⟨⟩), (Jgetf_ORIENTATION_SENSOR_INPUT ⟨l_orientationData⟩), l_inGameExclusiveOrientationSensorVector⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -128,7 +128,7 @@ InGameFeatures__m_isAny_0 ← {𝕊 ⟨this⟩:
     l_touchFeatureFactory ↩ (TouchFeatureFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
     (((0 ≠ (Jm_isFeature_1__hU ⟨l_features, (Jgetf_SHOW_SCREEN_BUTTONS ⟨l_touchFeatureFactory⟩)⟩)) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jm_isFeature_1__hU ⟨l_features, (Jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS ⟨l_touchFeatureFactory⟩)⟩))}, 1⟩ @) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jm_isFeature_1__hU ⟨l_features, (Jgetf_HIDE_SCREEN_BUTTONS ⟨l_touchFeatureFactory⟩)⟩))}, 1⟩ @) ◶ ⟨{𝕤
-      l_exclusiveOrientationSensorVector ↩ (Jm_get_1__hO ⟨(Jm_get_0 ⟨(GameFeatureChoiceGroups__s_getExclusiveInstance_0 ⟨⟩)⟩), (Jgetf_ORIENTATION_SENSOR_INPUT ⟨(OrientationData__s_getInstance_0 ⟨⟩)⟩)⟩)
+      l_exclusiveOrientationSensorVector ↩ (Jm_get_1__hO__xAny ⟨(Jm_get_0 ⟨(GameFeatureChoiceGroups__s_getExclusiveInstance_0 ⟨⟩)⟩), (Jgetf_ORIENTATION_SENSOR_INPUT ⟨(OrientationData__s_getInstance_0 ⟨⟩)⟩)⟩)
       "jR" ! 0 = jexc
       (l_exclusiveOrientationSensorVector ≠ 0) ◶ ⟨{𝕤
         0

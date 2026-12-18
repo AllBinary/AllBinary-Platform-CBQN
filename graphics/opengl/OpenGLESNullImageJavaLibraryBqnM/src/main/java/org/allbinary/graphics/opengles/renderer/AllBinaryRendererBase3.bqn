@@ -53,7 +53,7 @@ AllBinaryRendererBase3__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryRendererBase3__m_update_1__pO ← {𝕊 ⟨this, p_gl⟩:
+AllBinaryRendererBase3__m_update_1__pO__xGL10 ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_openGLESImage ← 0
   jrval ← 0
@@ -67,7 +67,7 @@ AllBinaryRendererBase3__m_update_1__pO ← {𝕊 ⟨this, p_gl⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_set_1__hO ⟨l_openGLESImage, l_gl⟩)
+            (Jm_set_1__hO__xGL10 ⟨l_openGLESImage, l_gl⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -80,12 +80,12 @@ AllBinaryRendererBase3__m_update_1__pO ← {𝕊 ⟨this, p_gl⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryRendererBase3__m_add_1__pO ← {𝕊 ⟨this, p_image⟩:
+AllBinaryRendererBase3__m_add_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   jrval ← 0
   {𝕤
     l_image ↩ p_image
-    (Jm_add_1__hO ⟨(AllBinaryRendererBase3__uget_list ⟨this⟩), l_image⟩)
+    (Jm_add_1__hO__xImage ⟨(AllBinaryRendererBase3__uget_list ⟨this⟩), l_image⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

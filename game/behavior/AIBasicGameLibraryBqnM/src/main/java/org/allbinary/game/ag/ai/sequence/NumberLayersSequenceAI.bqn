@@ -58,7 +58,7 @@ NumberLayersSequenceAI__new_4 ← {𝕊 ⟨p_numberOfEnemiesLeft, p_artificialIn
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NumberLayersSequenceAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   jrval ← 0
   {𝕤
@@ -69,7 +69,7 @@ NumberLayersSequenceAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerMan
         "jR" ! 0 = jexc
       }⍟(<´ ⟨(Jm_getSize_0 ⟨l_allBinaryLayerManager⟩), (NumberLayersSequenceAI__uget_numberOfLayersLeft ⟨this⟩)⟩) @
     }⍟((Jm_getIndex_0 ⟨this⟩) = 0) @
-    (SequenceAI__m_processAI_1__hO ⟨this, l_allBinaryLayerManager⟩)
+    (SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager ⟨this, l_allBinaryLayerManager⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -69,13 +69,13 @@ TransformInfoEntity__new_3 ← {𝕊 ⟨p_transformInfoObjectConfigGeneratorFact
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfoEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
+TransformInfoEntity__m_insert_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_values ↩ p_values
-    (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+    (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -86,7 +86,7 @@ TransformInfoEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
           "jB" ! 0
-            (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+            (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -137,7 +137,7 @@ TransformInfoEntity__m_delete_1__pS ← {𝕊 ⟨this, p_value⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfoEntity__m_get_3__pSOO ← {𝕊 ⟨this, p_name, p_propertiesHashMap, p_pageContext⟩:
+TransformInfoEntity__m_get_3__pSOO__xString_HashMap_PageContext ← {𝕊 ⟨this, p_name, p_propertiesHashMap, p_pageContext⟩:
   l_name ← 0
   l_propertiesHashMap ← 0
   l_pageContext ← 0
@@ -158,7 +158,7 @@ TransformInfoEntity__m_get_3__pSOO ← {𝕊 ⟨this, p_name, p_propertiesHashMa
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_keysAndValues, (Jgetf_NAME ⟨l_transformInfoData⟩), l_name⟩)
     "jR" ! 0 = jexc
-    l_hashMap ↩ (AbSqlBean__m_getRow_1__hO ⟨this, l_keysAndValues⟩)
+    l_hashMap ↩ (AbSqlBean__m_getRow_1__hO__xHashMap ⟨this, l_keysAndValues⟩)
     "jR" ! 0 = jexc
     (l_hashMap ≠ 0) ◶ ⟨{𝕤
       0
@@ -167,17 +167,17 @@ TransformInfoEntity__m_get_3__pSOO ← {𝕊 ⟨this, p_name, p_propertiesHashMa
       "jR" ! 0 = jexc
       {𝕤
         l_string ↩ l_anyType
-        (Jm_put_2__hSO ⟨l_hashMap, (Jgetf_OBJECTCONFIG ⟨l_transformInfoData⟩), (Jr_newString1 ⟨(Encoder__s_decode_1__hS ⟨l_string⟩)⟩)⟩)
+        (Jm_put_2__hSO__xString_String ⟨l_hashMap, (Jgetf_OBJECTCONFIG ⟨l_transformInfoData⟩), (Jr_newString1 ⟨(Encoder__s_decode_1__hS ⟨l_string⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }⍟(l_anyType ≠ 0) @
       l_objectData ↩ (Jm_get_1__hS ⟨l_hashMap, (Jgetf_DATA ⟨l_transformInfoData⟩)⟩)
       "jR" ! 0 = jexc
       {𝕤
         l_string ↩ l_objectData
-        (Jm_put_2__hSO ⟨l_hashMap, (Jgetf_DATA ⟨l_transformInfoData⟩), (Jr_newString1 ⟨(Encoder__s_decode_1__hS ⟨l_string⟩)⟩)⟩)
+        (Jm_put_2__hSO__xString_String ⟨l_hashMap, (Jgetf_DATA ⟨l_transformInfoData⟩), (Jr_newString1 ⟨(Encoder__s_decode_1__hS ⟨l_string⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }⍟(l_objectData ≠ 0) @
-      (Jm_getInstance_3__hOOO ⟨(TransformInfoEntity__uget_transformInfoFactoryInterface ⟨this⟩), l_hashMap, l_propertiesHashMap, l_pageContext⟩)
+      (Jm_getInstance_3__hOOO__xHashMap_HashMap_PageContext ⟨(TransformInfoEntity__uget_transformInfoFactoryInterface ⟨this⟩), l_hashMap, l_propertiesHashMap, l_pageContext⟩)
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -187,7 +187,7 @@ TransformInfoEntity__m_getObjectConfigs_1__pS ← {𝕊 ⟨this, p_storeName⟩:
   l_objectConfigColumnVector ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N76768 ← 0
+  jfirst_N76870 ← 0
   l_objectConfigString ← 0
   jrval ← 0
   {𝕤
@@ -199,11 +199,11 @@ TransformInfoEntity__m_getObjectConfigs_1__pS ← {𝕊 ⟨this, p_storeName⟩:
     l_size ↩ (Jm_size_0 ⟨l_objectConfigColumnVector⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
-    jfirst_N76768 ↩ 1
+    jfirst_N76870 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N76768)) @
-    jfirst_N76768 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N76870)) @
+    jfirst_N76870 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -221,8 +221,8 @@ TransformInfoEntity__m_getObjectConfigs_1__pS ← {𝕊 ⟨this, p_storeName⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N76768)) @
-            jfirst_N76768 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76870)) @
+            jfirst_N76870 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -237,7 +237,7 @@ TransformInfoEntity__m_getNames_1__pS ← {𝕊 ⟨this, p_storeName⟩:
   l_columnVector ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N77317 ← 0
+  jfirst_N77419 ← 0
   l_viewNameString ← 0
   jrval ← 0
   {𝕤
@@ -249,11 +249,11 @@ TransformInfoEntity__m_getNames_1__pS ← {𝕊 ⟨this, p_storeName⟩:
     l_size ↩ (Jm_size_0 ⟨l_columnVector⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
-    jfirst_N77317 ↩ 1
+    jfirst_N77419 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77317)) @
-    jfirst_N77317 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N77419)) @
+    jfirst_N77419 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -267,8 +267,8 @@ TransformInfoEntity__m_getNames_1__pS ← {𝕊 ⟨this, p_storeName⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77317)) @
-            jfirst_N77317 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N77419)) @
+            jfirst_N77419 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -350,12 +350,12 @@ TransformInfoEntity__m_createTableStatement_0 ← {𝕊 ⟨this⟩:
 TransformInfoEntity__m_createTable_0 ← {𝕊 ⟨this⟩:
   (AbSqlBean__m_createTable_1__hO ⟨this, (Jm_createTableStatement_0 ⟨this⟩)⟩)
 }
-TransformInfoEntity__m_update_1__pO ← {𝕊 ⟨this, p_updatedValues⟩:
+TransformInfoEntity__m_update_1__pO__xHashMap ← {𝕊 ⟨this, p_updatedValues⟩:
   l_updatedValues ← 0
   jrval ← 0
   {𝕤
     l_updatedValues ↩ p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSOO ⟨this, (Jgetf_NAME ⟨(TransformInfoData__s_getInstance_0 ⟨⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_NAME ⟨(TransformInfoData__s_getInstance_0 ⟨⟩)⟩)⟩), l_updatedValues⟩)
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap ⟨this, (Jgetf_NAME ⟨(TransformInfoData__s_getInstance_0 ⟨⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_NAME ⟨(TransformInfoData__s_getInstance_0 ⟨⟩)⟩)⟩), l_updatedValues⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

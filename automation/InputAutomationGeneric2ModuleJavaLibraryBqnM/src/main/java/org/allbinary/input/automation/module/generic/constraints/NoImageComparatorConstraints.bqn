@@ -50,7 +50,7 @@ NoImageComparatorConstraints__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoImageComparatorConstraints__m_isColorAllowed_3__pIOO ← {𝕊 ⟨this, p_frame, p_point, p_color⟩:
+NoImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color ← {𝕊 ⟨this, p_frame, p_point, p_color⟩:
   l_frame ← 0
   l_point ← 0
   l_color ← 0
@@ -59,7 +59,7 @@ NoImageComparatorConstraints__m_isColorAllowed_3__pIOO ← {𝕊 ⟨this, p_fram
   l_color ↩ p_color
   1
 }
-NoImageComparatorConstraints__m_isImageValid_1__pO ← {𝕊 ⟨this, p_bufferedImage⟩:
+NoImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage ← {𝕊 ⟨this, p_bufferedImage⟩:
   l_bufferedImage ← 0
   l_bufferedImage ↩ p_bufferedImage
   1

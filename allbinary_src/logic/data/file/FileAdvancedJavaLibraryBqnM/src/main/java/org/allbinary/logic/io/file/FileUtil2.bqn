@@ -73,7 +73,7 @@ FileUtil2__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil2__m_loadFileAsList_3__pOIA ← {𝕊 ⟨this, p_file, p_max, p_byteArray1⟩:
+FileUtil2__m_loadFileAsList_3__pOIA__xAbFile_int_byteA ← {𝕊 ⟨this, p_file, p_max, p_byteArray1⟩:
   l_file ← 0
   l_max ← 0
   l_byteArray1 ← 0
@@ -85,12 +85,12 @@ FileUtil2__m_loadFileAsList_3__pOIA ← {𝕊 ⟨this, p_file, p_max, p_byteArra
     l_max ↩ p_max
     l_byteArray1 ↩ p_byteArray1
     l_inputStream ↩ 0
-    l_inputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO ⟨l_file⟩)
+    l_inputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_file⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           "jB" ! 0
-            l_inputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO ⟨l_file⟩)
+            l_inputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_file⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -102,7 +102,7 @@ FileUtil2__m_loadFileAsList_3__pOIA ← {𝕊 ⟨this, p_file, p_max, p_byteArra
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
     "jR" ! 0 = jexc
-    (Jm_loadFileAsList_3__hOIA ⟨(SimpleFileUtil__s_getInstance_0 ⟨⟩), l_inputStream, l_max, l_byteArray1⟩)
+    (Jm_loadFileAsList_3__hOIA__xAbFileInputStream_int_byteA ⟨(SimpleFileUtil__s_getInstance_0 ⟨⟩), l_inputStream, l_max, l_byteArray1⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 

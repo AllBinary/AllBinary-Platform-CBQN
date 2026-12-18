@@ -87,7 +87,7 @@ GenericCssStyleValidation__init_b_1 ← {𝕊 ⟨this, p_hashMap⟩:
     (Validation__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (GenericCssStyleValidation__initFields ⟨this⟩)
-    (Jm_getFormData_1__hO ⟨this, l_hashMap⟩)
+    (Jm_getFormData_1__hO__xHashMap ⟨this, l_hashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -103,7 +103,7 @@ GenericCssStyleValidation__new_b_1 ← {𝕊 ⟨p_hashMap⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericCssStyleValidation__m_getFormData_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+GenericCssStyleValidation__m_getFormData_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_hashMap ↩ p_hashMap
   0
@@ -184,18 +184,18 @@ GenericCssStyleValidation__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 GenericCssStyleValidation__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-GenericCssStyleValidation__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+GenericCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0
 }
-GenericCssStyleValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+GenericCssStyleValidation__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   jrval ← 0
   {𝕤
     l_document ↩ p_document
-    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (Jgetf_NAME ⟨(BodyData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
+    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (Jgetf_NAME ⟨(BodyData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -101,7 +101,7 @@ RawKeyEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RawKeyEventHandler__m_addListeners_1__pO ← {𝕊 ⟨this, p_vector⟩:
+RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_vector⟩:
   l_vector ← 0
   l_eventListenerInterface ← 0
   l_size ← 0
@@ -126,7 +126,7 @@ RawKeyEventHandler__m_addListeners_1__pO ← {𝕊 ⟨this, p_vector⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addListener_1__hO ⟨this, l_eventListenerInterface⟩)
+          (Jm_addListener_1__hO__xRawKeyEventListener ⟨this, l_eventListenerInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -142,46 +142,46 @@ RawKeyEventHandler__m_addListeners_1__pO ← {𝕊 ⟨this, p_vector⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RawKeyEventHandler__m_addListenerSingleThreaded_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
     {𝕤
-      (Jm_add_1__hO ⟨(RawKeyEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
+      (Jm_add_1__hO__xRawKeyEventListener ⟨(RawKeyEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(RawKeyEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xRawKeyEventListener ⟨(RawKeyEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RawKeyEventHandler__m_addListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
     {𝕤
-      (Jm_add_1__hO ⟨(RawKeyEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
+      (Jm_add_1__hO__xRawKeyEventListener ⟨(RawKeyEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(RawKeyEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xRawKeyEventListener ⟨(RawKeyEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_remove_1__hO ⟨(RawKeyEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_remove_1__hO__xRawKeyEventListener ⟨(RawKeyEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RawKeyEventHandler__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_remove_1__hO ⟨(RawKeyEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_remove_1__hO__xRawKeyEventListener ⟨(RawKeyEventHandler__uget_eventListenerInterfaceList ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -208,7 +208,7 @@ RawKeyEventHandler__m_fireEvent_3__pIIZ ← {𝕊 ⟨this, p_keyCode, p_deviceId
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_process_4__hIIZO ⟨this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface⟩)
+                (Jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener ⟨this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -242,7 +242,7 @@ RawKeyEventHandler__m_fireEvent_3__pIIZ ← {𝕊 ⟨this, p_keyCode, p_deviceId
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RawKeyEventHandler__m_process_4__pIIZO ← {𝕊 ⟨this, p_keyCode, p_deviceId, p_repeated, p_eventListenerInterface⟩:
+RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener ← {𝕊 ⟨this, p_keyCode, p_deviceId, p_repeated, p_eventListenerInterface⟩:
   l_keyCode ← 0
   l_deviceId ← 0
   l_repeated ← 0

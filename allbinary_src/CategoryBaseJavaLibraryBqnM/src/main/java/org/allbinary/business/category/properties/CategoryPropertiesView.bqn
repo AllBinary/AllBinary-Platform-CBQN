@@ -52,7 +52,7 @@ CategoryPropertiesView__new_1 ← {𝕊 ⟨p_categoryPropertiesInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryPropertiesView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+CategoryPropertiesView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_categoryNode ← 0
   l_newCategoryNode ← 0

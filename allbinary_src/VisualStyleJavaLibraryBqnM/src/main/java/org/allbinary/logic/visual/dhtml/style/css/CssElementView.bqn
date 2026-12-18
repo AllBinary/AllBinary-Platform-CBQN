@@ -87,7 +87,7 @@ CssElementView__init_1 ← {𝕊 ⟨this, p_node⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (CssElementView__uset_value ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_valueNode⟩)⟩)
+          (CssElementView__uset_value ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_valueNode⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -102,7 +102,7 @@ CssElementView__init_1 ← {𝕊 ⟨this, p_node⟩:
             }⍟(jexc ≠ 0) @
             (CssElementView__uset_title ⟨this, (Jgetf_EMPTY_STRING ⟨l_stringUtil⟩)⟩)
           }, {𝕤
-            (CssElementView__uset_title ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_titleValueNode⟩)⟩)
+            (CssElementView__uset_title ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_titleValueNode⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -117,7 +117,7 @@ CssElementView__init_1 ← {𝕊 ⟨this, p_node⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }, {𝕤
-            (CssElementView__uset_description ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_descriptionValueNode⟩)⟩)
+            (CssElementView__uset_description ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_descriptionValueNode⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -138,7 +138,7 @@ CssElementView__init_1 ← {𝕊 ⟨this, p_node⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-          (CssElementView__uset_cssElementVector ⟨this, (CssElementsValidationFactory__s_getInstance_1__hO ⟨l_cssElementStyleNodeVector⟩)⟩)
+          (CssElementView__uset_cssElementVector ⟨this, (CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList ⟨l_cssElementStyleNodeVector⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -146,7 +146,7 @@ CssElementView__init_1 ← {𝕊 ⟨this, p_node⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (CssElementView__uset_cssPropertyVector ⟨this, (CssPropertiesValidationFactory__s_getInstance_1__hO ⟨l_nodeList⟩)⟩)
+          (CssElementView__uset_cssPropertyVector ⟨this, (CssPropertiesValidationFactory__s_getInstance_1__hO__xNodeList ⟨l_nodeList⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -199,16 +199,16 @@ CssElementView__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CssElementView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+CssElementView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   l_node ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N73196 ← 0
+  jfirst_N74494 ← 0
   l_cssPropertyDomNodeInterface ← 0
   l_size2 ← 0
-  jfirst_N73438 ← 0
+  jfirst_N74736 ← 0
   l_cssElementDomNodeInterface ← 0
   jrval ← 0
   {𝕤
@@ -219,16 +219,16 @@ CssElementView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
       (Jm_putF_3__hSOS ⟨(CssElementView__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_5a540bc383fb9a48"⟩)⟩), (Jm_toString_0 ⟨l_hashMap⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_54c2c814e0bd60a8"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    l_node ↩ (ModDomHelper__s_createNodeWithValueNodes_3__hOSO ⟨l_document, (Jgetf_NAME ⟨(CssElementData__s_getInstance_0 ⟨⟩)⟩), l_hashMap⟩)
+    l_node ↩ (ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (Jgetf_NAME ⟨(CssElementData__s_getInstance_0 ⟨⟩)⟩), l_hashMap⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨(CssElementView__uget_cssPropertyVector ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N73196 ↩ 1
+    jfirst_N74494 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73196)) @
-    jfirst_N73196 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N74494)) @
+    jfirst_N74494 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -236,14 +236,14 @@ CssElementView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_cssPropertyDomNodeInterface, l_document⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_cssPropertyDomNodeInterface, l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73196)) @
-            jfirst_N73196 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N74494)) @
+            jfirst_N74494 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -252,11 +252,11 @@ CssElementView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     l_size2 ↩ (Jm_size_0 ⟨(CssElementView__uget_cssElementVector ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N73438 ↩ 1
+    jfirst_N74736 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73438)) @
-    jfirst_N73438 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N74736)) @
+    jfirst_N74736 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size2))) ◶ ⟨0, {𝕤
@@ -264,14 +264,14 @@ CssElementView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_cssElementDomNodeInterface, l_document⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_cssElementDomNodeInterface, l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73438)) @
-            jfirst_N73438 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N74736)) @
+            jfirst_N74736 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -90,19 +90,19 @@ AbFileInputStream__m_getChannel_0 ← {𝕊 ⟨this⟩:
 AbFileInputStream__m_read_0 ← {𝕊 ⟨this⟩:
   (Jm_read_0 ⟨(AbFileInputStream__uget_fileInputStream ⟨this⟩)⟩)
 }
-AbFileInputStream__m_read_1__pA ← {𝕊 ⟨this, p_b⟩:
+AbFileInputStream__m_read_1__pA__xbyteA ← {𝕊 ⟨this, p_b⟩:
   l_b ← 0
   l_b ↩ p_b
-  (Jm_read_1__hA ⟨(AbFileInputStream__uget_fileInputStream ⟨this⟩), l_b⟩)
+  (Jm_read_1__hA__xbyteA ⟨(AbFileInputStream__uget_fileInputStream ⟨this⟩), l_b⟩)
 }
-AbFileInputStream__m_read_3__pAII ← {𝕊 ⟨this, p_buffer, p_offset, p_count⟩:
+AbFileInputStream__m_read_3__pAII__xbyteA_int_int ← {𝕊 ⟨this, p_buffer, p_offset, p_count⟩:
   l_buffer ← 0
   l_offset ← 0
   l_count ← 0
   l_buffer ↩ p_buffer
   l_offset ↩ p_offset
   l_count ↩ p_count
-  (Jm_read_3__hAII ⟨(AbFileInputStream__uget_fileInputStream ⟨this⟩), l_buffer, l_offset, l_count⟩)
+  (Jm_read_3__hAII__xbyteA_int_int ⟨(AbFileInputStream__uget_fileInputStream ⟨this⟩), l_buffer, l_offset, l_count⟩)
 }
 AbFileInputStream__m_skip_1__pL ← {𝕊 ⟨this, p_n⟩:
   l_n ← 0

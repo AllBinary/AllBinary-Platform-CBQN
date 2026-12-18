@@ -78,7 +78,7 @@ StraightMultiProjectileWeaponPart__new_7 ← {𝕊 ⟨p_animationInterface, p_so
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface⟩:
+StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface ← {𝕊 ⟨this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface⟩:
   l_allbinaryLayerManager ← 0
   l_angle ← 0
   l_otherAngle ← 0
@@ -97,7 +97,7 @@ StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO ← {𝕊 ⟨this, p
   l_increment ← 0
   l_next ← 0
   l_index ← 0
-  jfirst_N74354 ← 0
+  jfirst_N74369 ← 0
   jrval ← 0
   {𝕤
     l_allbinaryLayerManager ↩ p_allbinaryLayerManager
@@ -122,11 +122,11 @@ StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO ← {𝕊 ⟨this, p
     l_increment ↩ (Jidiv ⟨l_reducedWidth, (Ji ⟨((StraightMultiProjectileWeaponPart__uget_total ⟨this⟩) - 1)⟩)⟩)
     l_next ↩ (Ji ⟨(0 - l_halfWidth)⟩)
     l_index ↩ 0
-    jfirst_N74354 ↩ 1
+    jfirst_N74369 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N74354)) @
-    jfirst_N74354 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N74369)) @
+    jfirst_N74369 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (StraightMultiProjectileWeaponPart__uget_total ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
@@ -140,7 +140,7 @@ StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO ← {𝕊 ⟨this, p
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_beamY ↩ (Ji ⟨(0 - (Ji ⟨(Jldiv ⟨l_cosine, (Jgetf_SCALE ⟨(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable ⟨this⟩)⟩)⟩)⟩))⟩)
-          l_weaponLayer ↩ (Jm_getInstanceWeaponLayer_8__hOIIIIIOO ⟨(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool ⟨this⟩), l_sourceLayerInterface, (Ji ⟨(l_x + l_beamX)⟩), (Ji ⟨(l_y + l_beamY)⟩), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface⟩)
+          l_weaponLayer ↩ (Jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface ⟨(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool ⟨this⟩), l_sourceLayerInterface, (Ji ⟨(l_x + l_beamX)⟩), (Ji ⟨(l_y + l_beamY)⟩), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -151,8 +151,8 @@ StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO ← {𝕊 ⟨this, p
           l_next ↩ (Ji ⟨(l_next + l_increment)⟩)
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74354)) @
-            jfirst_N74354 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N74369)) @
+            jfirst_N74369 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

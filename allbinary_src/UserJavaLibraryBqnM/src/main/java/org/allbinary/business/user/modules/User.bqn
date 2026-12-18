@@ -92,7 +92,7 @@ User__init_b_1 ← {𝕊 ⟨this, p_userHashMap⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (User__initFields ⟨this⟩)
-    (Jm_getFormData_1__hO ⟨this, l_userHashMap⟩)
+    (Jm_getFormData_1__hO__xHashMap ⟨this, l_userHashMap⟩)
     "jR" ! 0 = jexc
     (User__uset_userConfigurationInterface ⟨this, (UserConfigurationInterfaceFactory__s_getInstance_1__hO ⟨(Jm_getRole_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -110,7 +110,7 @@ User__new_b_1 ← {𝕊 ⟨p_userHashMap⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-User__m_getFormData_1__pO ← {𝕊 ⟨this, p_userHashMap⟩:
+User__m_getFormData_1__pO__xHashMap ← {𝕊 ⟨this, p_userHashMap⟩:
   l_userHashMap ← 0
   l_stringUtil ← 0
   l_passwordString ← 0
@@ -124,65 +124,65 @@ User__m_getFormData_1__pO ← {𝕊 ⟨this, p_userHashMap⟩:
     "jR" ! 0 = jexc
     l_stringUtil ↩ (StringUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_passwordString ↩ (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_PASSWORD ⟨⟩)⟩)⟩)
+    l_passwordString ↩ (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_PASSWORD ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_stringValidationUtil ↩ (StringValidationUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (User__uset_userName ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (WeblisketSessionData__sget_REMOVABLEUSERNAME ⟨⟩)⟩)⟩)⟩)
+      (User__uset_userName ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (WeblisketSessionData__sget_REMOVABLEUSERNAME ⟨⟩)⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      l_passwordString ↩ (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (WeblisketSessionData__sget_REMOVABLEPASSWORD ⟨⟩)⟩)⟩)
+      l_passwordString ↩ (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (WeblisketSessionData__sget_REMOVABLEPASSWORD ⟨⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟((0 ≠ (Jm_isEmpty_1__hS ⟨l_stringValidationUtil, (User__uget_userName ⟨this⟩)⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isEmpty_1__hS ⟨l_stringValidationUtil, l_passwordString⟩))}⟩ @) @
-    l_encryption ↩ (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (Jgetf_ENCRYPTION ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+    l_encryption ↩ (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (Jgetf_ENCRYPTION ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_secret ↩ (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_SECRET ⟨⟩)⟩)⟩)
+    l_secret ↩ (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_SECRET ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (User__uset_password ⟨this, (Password__new_1 ⟨l_passwordString⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_prefixName ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_PREFIXNAME ⟨⟩)⟩)⟩)⟩)
+    (User__uset_prefixName ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_PREFIXNAME ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_firstName ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_FIRSTNAME ⟨⟩)⟩)⟩)⟩)
+    (User__uset_firstName ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_FIRSTNAME ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_lastName ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_LASTNAME ⟨⟩)⟩)⟩)⟩)
+    (User__uset_lastName ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_LASTNAME ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_middleName ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_MIDDLENAME ⟨⟩)⟩)⟩)⟩)
+    (User__uset_middleName ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_MIDDLENAME ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_suffixName ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_SUFFIXNAME ⟨⟩)⟩)⟩)⟩)
+    (User__uset_suffixName ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_SUFFIXNAME ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_company ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_COMPANY ⟨⟩)⟩)⟩)⟩)
+    (User__uset_company ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_COMPANY ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_positionAtCompany ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_POSITIONATCOMPANY ⟨⟩)⟩)⟩)⟩)
+    (User__uset_positionAtCompany ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_POSITIONATCOMPANY ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_mainEmail ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_MAINEMAIL ⟨⟩)⟩)⟩)⟩)
+    (User__uset_mainEmail ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_MAINEMAIL ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_secondaryEmail ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_SECONDARYEMAIL ⟨⟩)⟩)⟩)⟩)
+    (User__uset_secondaryEmail ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_SECONDARYEMAIL ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_homePhone ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_HOMEPHONE ⟨⟩)⟩)⟩)⟩)
+    (User__uset_homePhone ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_HOMEPHONE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_cellPhone ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_CELLPHONE ⟨⟩)⟩)⟩)⟩)
+    (User__uset_cellPhone ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_CELLPHONE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_workPhone ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_WORKPHONE ⟨⟩)⟩)⟩)⟩)
+    (User__uset_workPhone ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_WORKPHONE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_otherContact ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_OTHERCONTACT ⟨⟩)⟩)⟩)⟩)
+    (User__uset_otherContact ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_OTHERCONTACT ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_electronicDevice ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_ELECTRONICDEVICE ⟨⟩)⟩)⟩)⟩)
+    (User__uset_electronicDevice ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_ELECTRONICDEVICE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_fax ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_FAX ⟨⟩)⟩)⟩)⟩)
+    (User__uset_fax ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_FAX ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_role ⟨this, (UserRoleB__s_getRole_1__hO ⟨(Jm_get_1__hS ⟨l_userHashMap, (Jm_toString_0 ⟨(UserRoleData__sget_NAME ⟨⟩)⟩)⟩)⟩)⟩)
+    (User__uset_role ⟨this, (UserRoleB__s_getRole_1__hO__xString ⟨(Jm_get_1__hS ⟨l_userHashMap, (Jm_toString_0 ⟨(UserRoleData__sget_NAME ⟨⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (User__uset_permissions ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_PERMISSIONS ⟨⟩)⟩)⟩)⟩)
+    (User__uset_permissions ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (UserData__sget_PERMISSIONS ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     ((0 ≠ (Jnot ⟨(Jm_isEmpty_1__hS ⟨l_stringValidationUtil, (User__uget_permissions ⟨this⟩)⟩)⟩)) ◶ ⟨0, {𝕤 ⋄ ((Jm_compareTo_1__hS ⟨(User__uget_permissions ⟨this⟩), (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩) = 0)}⟩ @) ◶ ⟨{𝕤
       {𝕤
         (User__uset_permissions ⟨this, (Jr_str ⟨(Jr_lit ⟨"jls_a572a4946dbff944"⟩)⟩)⟩)
       }⍟((User__uget_permissions ⟨this⟩) = 0) @
     }, {𝕤
-      (User__uset_permissions ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)
+      (User__uset_permissions ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
-    (User__uset_enable ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (Jgetf_ENABLE ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)
+    (User__uset_enable ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_userHashMap, (Jgetf_ENABLE ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -403,7 +403,7 @@ User__m_setFax_1__pS ← {𝕊 ⟨this, p_value⟩:
   (User__uset_fax ⟨this, l_value⟩)
   0
 }
-User__m_setRole_1__pO ← {𝕊 ⟨this, p_role⟩:
+User__m_setRole_1__pO__xUserRole ← {𝕊 ⟨this, p_role⟩:
   l_role ← 0
   l_role ↩ p_role
   (User__uset_role ⟨this, l_role⟩)
@@ -653,7 +653,7 @@ User__m_toHashMap_0 ← {𝕊 ⟨this⟩:
 User__m_toPasswordHashMap_0 ← {𝕊 ⟨this⟩:
   (Jm_toHashMap_1__hS ⟨(User__uget_password ⟨this⟩), (User__uget_secret ⟨this⟩)⟩)
 }
-User__m_validateSession_1__pO ← {𝕊 ⟨this, p_weblisketSession⟩:
+User__m_validateSession_1__pO__xWeblisketSessionInterface ← {𝕊 ⟨this, p_weblisketSession⟩:
   l_weblisketSession ← 0
   jrval ← 0
   {𝕤
@@ -667,7 +667,7 @@ User__m_validateSession_1__pO ← {𝕊 ⟨this, p_weblisketSession⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-User__m_updateSession_1__pO ← {𝕊 ⟨this, p_weblisketSession⟩:
+User__m_updateSession_1__pO__xWeblisketSessionInterface ← {𝕊 ⟨this, p_weblisketSession⟩:
   l_weblisketSession ← 0
   l_weblisketSession ↩ p_weblisketSession
   0
@@ -681,7 +681,7 @@ User__m_getKey_0 ← {𝕊 ⟨this⟩:
 User__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-User__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+User__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0
@@ -689,7 +689,7 @@ User__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
 User__m_getUserConfigurationInterface_0 ← {𝕊 ⟨this⟩:
   (User__uget_userConfigurationInterface ⟨this⟩)
 }
-User__m_setUserConfigurationInterface_1__pO ← {𝕊 ⟨this, p_userConfigurationInterface⟩:
+User__m_setUserConfigurationInterface_1__pO__xUserConfigurationInterface ← {𝕊 ⟨this, p_userConfigurationInterface⟩:
   l_userConfigurationInterface ← 0
   l_userConfigurationInterface ↩ p_userConfigurationInterface
   (User__uset_userConfigurationInterface ⟨this, l_userConfigurationInterface⟩)

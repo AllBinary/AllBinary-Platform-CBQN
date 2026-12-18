@@ -47,12 +47,12 @@ NoCrypt__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoCrypt__m_encrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
+NoCrypt__m_encrypt_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_array ↩ p_array
   l_array
 }
-NoCrypt__m_decrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
+NoCrypt__m_decrypt_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_array ↩ p_array
   l_array

@@ -47,7 +47,7 @@ BasicGeographicMapFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGeographicMapFactory__m_getInstance_5__pOOOOO ← {𝕊 ⟨this, p_raceTrackInfo, p_raceTrackData, p_tiledLayerFactoryInterface, p_geographicMapCellPositionFactoryInterface, p_geographicMapCellTypeFactory⟩:
+BasicGeographicMapFactory__m_getInstance_5__pOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory ← {𝕊 ⟨this, p_raceTrackInfo, p_raceTrackData, p_tiledLayerFactoryInterface, p_geographicMapCellPositionFactoryInterface, p_geographicMapCellTypeFactory⟩:
   l_raceTrackInfo ← 0
   l_raceTrackData ← 0
   l_tiledLayerFactoryInterface ← 0
@@ -58,6 +58,6 @@ BasicGeographicMapFactory__m_getInstance_5__pOOOOO ← {𝕊 ⟨this, p_raceTrac
   l_tiledLayerFactoryInterface ↩ p_tiledLayerFactoryInterface
   l_geographicMapCellPositionFactoryInterface ↩ p_geographicMapCellPositionFactoryInterface
   l_geographicMapCellTypeFactory ↩ p_geographicMapCellTypeFactory
-  (BasicGeographicMap__new_9 ⟨(Jm_getAt_1__hI ⟨(SmallIntegerSingletonFactory__s_getInstance_0 ⟨⟩), (Ji ⟨((Ji ⟨((Jm_intValue_0 ⟨(Jm_getId_0 ⟨l_raceTrackInfo⟩)⟩) + 100)⟩) + 1)⟩)⟩), (Jm_getName_0 ⟨l_raceTrackInfo⟩), (Jm_getCellTypeIdToGeographicMapCellTypeArray_0 ⟨l_raceTrackData⟩), (Jm_getMiniInstance_1__hO ⟨l_tiledLayerFactoryInterface, l_raceTrackData⟩), (Jgetf_CLEAR_COLOR ⟨(BasicColorFactory__s_getInstance_0 ⟨⟩)⟩), (Jgetf_CLEAR_COLOR ⟨(BasicColorFactory__s_getInstance_0 ⟨⟩)⟩), l_geographicMapCellPositionFactoryInterface, (GeographicMapCellPositionBaseFactory__new_0 ⟨⟩), l_geographicMapCellTypeFactory⟩)
+  (BasicGeographicMap__new_9 ⟨(Jm_getAt_1__hI ⟨(SmallIntegerSingletonFactory__s_getInstance_0 ⟨⟩), (Ji ⟨((Ji ⟨((Jm_intValue_0 ⟨(Jm_getId_0 ⟨l_raceTrackInfo⟩)⟩) + 100)⟩) + 1)⟩)⟩), (Jm_getName_0 ⟨l_raceTrackInfo⟩), (Jm_getCellTypeIdToGeographicMapCellTypeArray_0 ⟨l_raceTrackData⟩), (Jm_getMiniInstance_1__hO__xRaceTrackData ⟨l_tiledLayerFactoryInterface, l_raceTrackData⟩), (Jgetf_CLEAR_COLOR ⟨(BasicColorFactory__s_getInstance_0 ⟨⟩)⟩), (Jgetf_CLEAR_COLOR ⟨(BasicColorFactory__s_getInstance_0 ⟨⟩)⟩), l_geographicMapCellPositionFactoryInterface, (GeographicMapCellPositionBaseFactory__new_0 ⟨⟩), l_geographicMapCellTypeFactory⟩)
 }
 

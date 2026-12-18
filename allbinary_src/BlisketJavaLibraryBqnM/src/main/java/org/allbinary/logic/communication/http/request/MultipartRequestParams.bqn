@@ -44,7 +44,7 @@ MultipartRequestParams__init_1 ← {𝕊 ⟨this, p_request⟩:
     (RequestParams__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (MultipartRequestParams__initFields ⟨this⟩)
-    (Jm_processMultipartRequest_1__hO ⟨this, l_request⟩)
+    (Jm_processMultipartRequest_1__hO__xHttpServletRequest ⟨this, l_request⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -68,7 +68,7 @@ MultipartRequestParams__init_b_1 ← {𝕊 ⟨this, p_pageContext⟩:
     (RequestParams__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (MultipartRequestParams__initFields ⟨this⟩)
-    (Jm_processMultipartRequest_1__hO ⟨this, (Jm_getRequest_0 ⟨l_pageContext⟩)⟩)
+    (Jm_processMultipartRequest_1__hO__xHttpServletRequest ⟨this, (Jm_getRequest_0 ⟨l_pageContext⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -88,14 +88,14 @@ MultipartRequestParams__m_setSpecial_0 ← {𝕊 ⟨this⟩:
   (MultipartRequestParams__uset_special ⟨this, 1⟩)
   0
 }
-MultipartRequestParams__m_processMultipartRequest_1__pO ← {𝕊 ⟨this, p_request⟩:
+MultipartRequestParams__m_processMultipartRequest_1__pO__xHttpServletRequest ← {𝕊 ⟨this, p_request⟩:
   l_request ← 0
   l_specialRequest ← 0
   l_multipartRequestList ← 0
   l_fileItemArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N79135 ← 0
+  jfirst_N79245 ← 0
   l_fileItem ← 0
   l_name ← 0
   l_e ← 0
@@ -106,7 +106,7 @@ MultipartRequestParams__m_processMultipartRequest_1__pO ← {𝕊 ⟨this, p_req
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_multipartRequestList ↩ (Jm_getFileItemStreamList_1__hO ⟨(AbFileUploadFactory__s_getInstance_0 ⟨⟩), l_request⟩)
+          l_multipartRequestList ↩ (Jm_getFileItemStreamList_1__hO__xHttpServletRequest ⟨(AbFileUploadFactory__s_getInstance_0 ⟨⟩), l_request⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -123,11 +123,11 @@ MultipartRequestParams__m_processMultipartRequest_1__pO ← {𝕊 ⟨this, p_req
             }⍟(jexc ≠ 0) @
             l_size ↩ (Jr_alen ⟨l_fileItemArray⟩)
             l_index ↩ 0
-            jfirst_N79135 ↩ 1
+            jfirst_N79245 ↩ 1
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N79135)) @
-            jfirst_N79135 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79245)) @
+            jfirst_N79245 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -152,8 +152,8 @@ MultipartRequestParams__m_processMultipartRequest_1__pO ← {𝕊 ⟨this, p_req
                   }⟩ @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N79135)) @
-                    jfirst_N79135 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N79245)) @
+                    jfirst_N79245 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -171,7 +171,7 @@ MultipartRequestParams__m_processMultipartRequest_1__pO ← {𝕊 ⟨this, p_req
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_setMap_1__hO ⟨this, l_specialRequest⟩)
+            (Jm_setMap_1__hO__xHashMap ⟨this, l_specialRequest⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

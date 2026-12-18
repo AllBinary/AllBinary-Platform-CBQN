@@ -57,12 +57,12 @@ GameAdStateBase__new_1 ← {𝕊 ⟨p_adConfiguration⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameAdStateBase__m_initViewArray_1__pA ← {𝕊 ⟨this, p_viewArray⟩:
+GameAdStateBase__m_initViewArray_1__pA__xAnyA ← {𝕊 ⟨this, p_viewArray⟩:
   l_viewArray ← 0
   l_viewArray ↩ p_viewArray
   0
 }
-GameAdStateBase__m_onStart_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+GameAdStateBase__m_onStart_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   jrval ← 0
   {𝕤
@@ -89,7 +89,7 @@ GameAdStateBase__m_show_0 ← {𝕊 ⟨this⟩:
 GameAdStateBase__m_hide_0 ← {𝕊 ⟨this⟩:
   0
 }
-GameAdStateBase__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -99,7 +99,7 @@ GameAdStateBase__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameAdStateBase__m_processAdState_2__pOO ← {𝕊 ⟨this, p_gameState, p_gameType⟩:
+GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType ← {𝕊 ⟨this, p_gameState, p_gameType⟩:
   l_gameState ← 0
   l_gameType ← 0
   l_gameState ↩ p_gameState

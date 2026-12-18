@@ -56,12 +56,12 @@ HtmlTags__m_get_1__pI ← {𝕊 ⟨this, p_index⟩:
   l_index ↩ p_index
   (Jm_get_1__hI ⟨(HtmlTags__uget_htmlTagVector ⟨this⟩), l_index⟩)
 }
-HtmlTags__m_add_1__pO ← {𝕊 ⟨this, p_htmlTag⟩:
+HtmlTags__m_add_1__pO__xHtmlTag ← {𝕊 ⟨this, p_htmlTag⟩:
   l_htmlTag ← 0
   jrval ← 0
   {𝕤
     l_htmlTag ↩ p_htmlTag
-    (Jm_add_1__hO ⟨(HtmlTags__uget_htmlTagVector ⟨this⟩), l_htmlTag⟩)
+    (Jm_add_1__hO__xHtmlTag ⟨(HtmlTags__uget_htmlTagVector ⟨this⟩), l_htmlTag⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

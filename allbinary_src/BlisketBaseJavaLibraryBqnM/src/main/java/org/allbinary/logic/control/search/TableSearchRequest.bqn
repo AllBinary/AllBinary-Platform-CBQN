@@ -68,7 +68,7 @@ TableSearchRequest__m_setKeywords_1__pS ← {𝕊 ⟨this, p_value⟩:
   (TableSearchRequest__uset_keywords ⟨this, l_value⟩)
   0
 }
-TableSearchRequest__m_setParams_1__pO ← {𝕊 ⟨this, p_searchParams⟩:
+TableSearchRequest__m_setParams_1__pO__xSearchParams ← {𝕊 ⟨this, p_searchParams⟩:
   l_searchParams ← 0
   l_searchParams ↩ p_searchParams
   (TableSearchRequest__uset_searchParams ⟨this, l_searchParams⟩)
@@ -113,7 +113,7 @@ TableSearchRequest__m_getFileBaseName_0 ← {𝕊 ⟨this⟩:
 TableSearchRequest__m_getContentType_0 ← {𝕊 ⟨this⟩:
   (TableSearchRequest__uget_contentType ⟨this⟩)
 }
-TableSearchRequest__m_getFileBaseNameNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+TableSearchRequest__m_getFileBaseNameNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   (ModDomHelper__s_createNameValueNodes_3__hOSO ⟨l_document, (SearchData__sget_FILENAME ⟨⟩), (Jm_getFileBaseName_0 ⟨this⟩)⟩)

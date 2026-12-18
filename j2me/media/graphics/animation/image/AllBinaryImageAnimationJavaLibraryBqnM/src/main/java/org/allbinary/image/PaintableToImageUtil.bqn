@@ -74,7 +74,7 @@ PaintableToImageUtil__s_getImage_3__pOII ← {𝕊 ⟨p_paintableInterface, p_wi
     "jR" ! 0 = jexc
     l_graphics ↩ (Jm_getGraphics_0 ⟨l_image⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨l_paintableInterface, l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨l_paintableInterface, l_graphics⟩)
     "jR" ! 0 = jexc
     l_image
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

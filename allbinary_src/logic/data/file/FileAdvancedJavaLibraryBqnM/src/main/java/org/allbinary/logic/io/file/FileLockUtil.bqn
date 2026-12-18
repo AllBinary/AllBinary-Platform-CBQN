@@ -69,7 +69,7 @@ FileLockUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileLockUtil__m_getAll_2__pOZ ← {𝕊 ⟨this, p_vector, p_isReturnOnFailure⟩:
+FileLockUtil__m_getAll_2__pOZ__xBasicArrayList_boolean ← {𝕊 ⟨this, p_vector, p_isReturnOnFailure⟩:
   l_vector ← 0
   l_isReturnOnFailure ← 0
   l_fileLockVector ← 0
@@ -99,7 +99,7 @@ FileLockUtil__m_getAll_2__pOZ ← {𝕊 ⟨this, p_vector, p_isReturnOnFailure�
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_fileLock ↩ (Jm_getLock_1__hO ⟨this, l_file⟩)
+          l_fileLock ↩ (Jm_getLock_1__hO__xAbFile ⟨this, l_file⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -117,7 +117,7 @@ FileLockUtil__m_getAll_2__pOZ ← {𝕊 ⟨this, p_vector, p_isReturnOnFailure�
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_add_1__hO ⟨l_fileLockVector, l_fileLock⟩)
+            (Jm_add_1__hO__xFileLock ⟨l_fileLockVector, l_fileLock⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -136,18 +136,18 @@ FileLockUtil__m_getAll_2__pOZ ← {𝕊 ⟨this, p_vector, p_isReturnOnFailure�
     l_fileLockVector
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileLockUtil__m_getAllPossible_1__pO ← {𝕊 ⟨this, p_vector⟩:
+FileLockUtil__m_getAllPossible_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_vector⟩:
   l_vector ← 0
   l_vector ↩ p_vector
-  (Jm_getAll_2__hOZ ⟨this, l_vector, 0⟩)
+  (Jm_getAll_2__hOZ__xBasicArrayList_boolean ⟨this, l_vector, 0⟩)
 }
-FileLockUtil__m_getAllOrNone_1__pO ← {𝕊 ⟨this, p_vector⟩:
+FileLockUtil__m_getAllOrNone_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_vector⟩:
   l_vector ← 0
   l_fileLockVector ← 0
   jrval ← 0
   {𝕤
     l_vector ↩ p_vector
-    l_fileLockVector ↩ (Jm_getAll_2__hOZ ⟨this, l_vector, 1⟩)
+    l_fileLockVector ↩ (Jm_getAll_2__hOZ__xBasicArrayList_boolean ⟨this, l_vector, 1⟩)
     "jR" ! 0 = jexc
     (≠´ ⟨(Jm_size_0 ⟨l_vector⟩), (Jm_size_0 ⟨l_fileLockVector⟩)⟩) ◶ ⟨{𝕤
       l_fileLockVector
@@ -156,7 +156,7 @@ FileLockUtil__m_getAllOrNone_1__pO ← {𝕊 ⟨this, p_vector⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileLockUtil__m_getLock_1__pO ← {𝕊 ⟨this, p_file⟩:
+FileLockUtil__m_getLock_1__pO__xAbFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   l_e ← 0
   jsave_N70358 ← 0
@@ -166,7 +166,7 @@ FileLockUtil__m_getLock_1__pO ← {𝕊 ⟨this, p_file⟩:
     {𝕤
       {𝕤
         1 ◶ ⟨0, {𝕤
-          jrval ↩ (Jm_getLock_1__hU ⟨this, (AbFileOutputStream__s_createFromAbFileAppend_2__hOZ ⟨l_file, 1⟩)⟩)
+          jrval ↩ (Jm_getLock_1__hU ⟨this, (AbFileOutputStream__s_createFromAbFileAppend_2__hOZ__xAbFile_boolean ⟨l_file, 1⟩)⟩)
           "jR" ! 0
           "jB" ! 0
           1
@@ -190,7 +190,7 @@ FileLockUtil__m_getLock_1__pO ← {𝕊 ⟨this, p_file⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileLockUtil__m_getLock_1__pO ← {𝕊 ⟨this, p_fileOutputStream⟩:
+FileLockUtil__m_getLock_1__pO__xAbFileOutputStream ← {𝕊 ⟨this, p_fileOutputStream⟩:
   l_fileOutputStream ← 0
   l_fileLock ← 0
   l_e ← 0
@@ -215,7 +215,7 @@ FileLockUtil__m_getLock_1__pO ← {𝕊 ⟨this, p_fileOutputStream⟩:
       jexc ↩ 0
       (Jm_putF_3__hSOS ⟨(FileLockUtil__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_5bd0ea358282ad6f"⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_e2ca4c063116f309"⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_fileOutputStream⟩)
+      (Jm_close_1__hO__xAbFileOutputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_fileOutputStream⟩)
       "jR" ! 0 = jexc
       {𝕤
         jexc ↩ jsave_N70565
@@ -231,7 +231,7 @@ FileLockUtil__m_getLock_1__pO ← {𝕊 ⟨this, p_fileOutputStream⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileLockUtil__m_getLock_1__pO ← {𝕊 ⟨this, p_fileChannel⟩:
+FileLockUtil__m_getLock_1__pO__xFileChannel ← {𝕊 ⟨this, p_fileChannel⟩:
   l_fileChannel ← 0
   l_fileLock ← 0
   l_e ← 0

@@ -52,27 +52,27 @@ VisitorFileFilter__new_1 ← {𝕊 ⟨p_booleanVisitorInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VisitorFileFilter__m_accept_1__pO ← {𝕊 ⟨this, p_file⟩:
+VisitorFileFilter__m_accept_1__pO__xFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   l_abFile ← 0
   l_isFileAcceptable ← 0
   jrval ← 0
   {𝕤
     l_file ↩ p_file
-    l_abFile ↩ (FileWrapperUtil__s_wrapFile_1__hO ⟨l_file⟩)
+    l_abFile ↩ (FileWrapperUtil__s_wrapFile_1__hO__xFile ⟨l_file⟩)
     "jR" ! 0 = jexc
-    l_isFileAcceptable ↩ (Jm_booleanValue_0 ⟨(Jm_visit_1__hO ⟨(VisitorFileFilter__uget_booleanVisitorInterface ⟨this⟩), l_abFile⟩)⟩)
+    l_isFileAcceptable ↩ (Jm_booleanValue_0 ⟨(Jm_visit_1__hO__xAbFile ⟨(VisitorFileFilter__uget_booleanVisitorInterface ⟨this⟩), l_abFile⟩)⟩)
     "jR" ! 0 = jexc
     ((0 ≠ l_isFileAcceptable) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jm_isDirectory_0 ⟨l_file⟩))}, 1⟩ @)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VisitorFileFilter__m_accept_1__pO ← {𝕊 ⟨this, p_file⟩:
+VisitorFileFilter__m_accept_1__pO__xAbFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   l_isFileAcceptable ← 0
   jrval ← 0
   {𝕤
     l_file ↩ p_file
-    l_isFileAcceptable ↩ (Jm_booleanValue_0 ⟨(Jm_visit_1__hO ⟨(VisitorFileFilter__uget_booleanVisitorInterface ⟨this⟩), l_file⟩)⟩)
+    l_isFileAcceptable ↩ (Jm_booleanValue_0 ⟨(Jm_visit_1__hO__xAbFile ⟨(VisitorFileFilter__uget_booleanVisitorInterface ⟨this⟩), l_file⟩)⟩)
     "jR" ! 0 = jexc
     ((0 ≠ l_isFileAcceptable) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jm_isDirectory_0 ⟨l_file⟩))}, 1⟩ @)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

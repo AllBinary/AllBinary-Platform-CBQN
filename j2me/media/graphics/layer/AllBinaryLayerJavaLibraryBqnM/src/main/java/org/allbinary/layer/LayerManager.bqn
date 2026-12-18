@@ -55,33 +55,33 @@ LayerManager__new_1 ← {𝕊 ⟨p_layerManagerLogging⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManager__m_contains_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+LayerManager__m_contains_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_layerInterface ↩ p_layerInterface
-  (Jm_contains_1__hO ⟨(LayerManager__uget_list ⟨this⟩), l_layerInterface⟩)
+  (Jm_contains_1__hO__xAllBinaryLayer ⟨(LayerManager__uget_list ⟨this⟩), l_layerInterface⟩)
 }
-LayerManager__m_update_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+LayerManager__m_update_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_had ← 0
   l_nextLayerInterface ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71513 ← 0
+  jfirst_N71528 ← 0
   jrval ← 0
   {𝕤
     l_layerInterface ↩ p_layerInterface
-    l_had ↩ (Jm_remove_1__hO ⟨(LayerManager__uget_list ⟨this⟩), l_layerInterface⟩)
+    l_had ↩ (Jm_remove_1__hO__xAllBinaryLayer ⟨(LayerManager__uget_list ⟨this⟩), l_layerInterface⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_nextLayerInterface ↩ 0
       l_size ↩ (Jm_size_0 ⟨(LayerManager__uget_list ⟨this⟩)⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N71513 ↩ 1
+      jfirst_N71528 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N71513)) @
-      jfirst_N71513 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N71528)) @
+      jfirst_N71528 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -90,7 +90,7 @@ LayerManager__m_update_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             {𝕤
-              (Jm_addAt_2__hIO ⟨(LayerManager__uget_list ⟨this⟩), l_index, l_layerInterface⟩)
+              (Jm_addAt_2__hIO__xint_AllBinaryLayer ⟨(LayerManager__uget_list ⟨this⟩), l_index, l_layerInterface⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -99,25 +99,25 @@ LayerManager__m_update_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
             }⍟(>´ ⟨(Jm_getZP_0 ⟨l_layerInterface⟩), (Jm_getZP_0 ⟨l_nextLayerInterface⟩)⟩) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N71513)) @
-              jfirst_N71513 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N71528)) @
+              jfirst_N71528 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
       } _jtryb @
       "jR" ! 0 = jexc
-      (Jm_add_1__hO ⟨(LayerManager__uget_list ⟨this⟩), l_layerInterface⟩)
+      (Jm_add_1__hO__xAllBinaryLayer ⟨(LayerManager__uget_list ⟨this⟩), l_layerInterface⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ l_had) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManager__m_insert_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+LayerManager__m_insert_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_nextLayerInterface ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71915 ← 0
+  jfirst_N71930 ← 0
   jrval ← 0
   {𝕤
     l_layerInterface ↩ p_layerInterface
@@ -125,11 +125,11 @@ LayerManager__m_insert_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
     l_size ↩ (Jm_size_0 ⟨(LayerManager__uget_list ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71915 ↩ 1
+    jfirst_N71930 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71915)) @
-    jfirst_N71915 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71930)) @
+    jfirst_N71930 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -138,7 +138,7 @@ LayerManager__m_insert_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_appendAt_2__hOI ⟨this, l_layerInterface, l_index⟩)
+            (Jm_appendAt_2__hOI__xAllBinaryLayer_int ⟨this, l_layerInterface, l_index⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -147,53 +147,53 @@ LayerManager__m_insert_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
           }⍟(>´ ⟨(Jm_getZP_0 ⟨l_layerInterface⟩), (Jm_getZP_0 ⟨l_nextLayerInterface⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71915)) @
-            jfirst_N71915 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71930)) @
+            jfirst_N71930 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_append_1__hO ⟨this, l_layerInterface⟩)
+    (Jm_append_1__hO__xAllBinaryLayer ⟨this, l_layerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManager__m_append_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+LayerManager__m_append_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   jrval ← 0
   {𝕤
     l_layerInterface ↩ p_layerInterface
-    (Jm_append_1__hO ⟨(LayerManager__uget_layerManagerLogging ⟨this⟩), l_layerInterface⟩)
+    (Jm_append_1__hO__xAllBinaryLayer ⟨(LayerManager__uget_layerManagerLogging ⟨this⟩), l_layerInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(LayerManager__uget_list ⟨this⟩), l_layerInterface⟩)
+    (Jm_add_1__hO__xAllBinaryLayer ⟨(LayerManager__uget_list ⟨this⟩), l_layerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManager__m_appendAt_2__pOI ← {𝕊 ⟨this, p_layerInterface, p_index⟩:
+LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int ← {𝕊 ⟨this, p_layerInterface, p_index⟩:
   l_layerInterface ← 0
   l_index ← 0
   jrval ← 0
   {𝕤
     l_layerInterface ↩ p_layerInterface
     l_index ↩ p_index
-    (Jm_appendAt_2__hOI ⟨(LayerManager__uget_layerManagerLogging ⟨this⟩), l_layerInterface, l_index⟩)
+    (Jm_appendAt_2__hOI__xAllBinaryLayer_int ⟨(LayerManager__uget_layerManagerLogging ⟨this⟩), l_layerInterface, l_index⟩)
     "jR" ! 0 = jexc
-    (Jm_addAt_2__hIO ⟨(LayerManager__uget_list ⟨this⟩), l_index, l_layerInterface⟩)
+    (Jm_addAt_2__hIO__xint_AllBinaryLayer ⟨(LayerManager__uget_list ⟨this⟩), l_index, l_layerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManager__m_remove_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+LayerManager__m_remove_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_result ← 0
   jrval ← 0
   {𝕤
     l_layerInterface ↩ p_layerInterface
-    (Jm_remove_1__hO ⟨(LayerManager__uget_layerManagerLogging ⟨this⟩), l_layerInterface⟩)
+    (Jm_remove_1__hO__xAllBinaryLayer ⟨(LayerManager__uget_layerManagerLogging ⟨this⟩), l_layerInterface⟩)
     "jR" ! 0 = jexc
-    l_result ↩ (Jm_remove_1__hO ⟨(LayerManager__uget_list ⟨this⟩), l_layerInterface⟩)
+    l_result ↩ (Jm_remove_1__hO__xAllBinaryLayer ⟨(LayerManager__uget_list ⟨this⟩), l_layerInterface⟩)
     "jR" ! 0 = jexc
     (Jm_removeResult_3__hOOZ ⟨(LayerManager__uget_layerManagerLogging ⟨this⟩), this, l_layerInterface, l_result⟩)
     "jR" ! 0 = jexc
@@ -222,13 +222,13 @@ LayerManager__m_cleanup_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManager__m_paint_3__pOII ← {𝕊 ⟨this, p_g, p_x, p_y⟩:
+LayerManager__m_paint_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_g, p_x, p_y⟩:
   l_g ← 0
   l_x ← 0
   l_y ← 0
   l_comp ← 0
   l_index ← 0
-  jfirst_N73086 ← 0
+  jfirst_N73101 ← 0
   jrval ← 0
   {𝕤
     l_g ↩ p_g
@@ -236,8 +236,8 @@ LayerManager__m_paint_3__pOII ← {𝕊 ⟨this, p_g, p_x, p_y⟩:
     l_y ↩ p_y
     l_comp ↩ 0
     l_index ↩ (Jm_size_0 ⟨(LayerManager__uget_list ⟨this⟩)⟩)
-    jfirst_N73086 ↩ 1
-    jfirst_N73086 ↩ 0
+    jfirst_N73101 ↩ 1
+    jfirst_N73101 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -246,12 +246,12 @@ LayerManager__m_paint_3__pOII ← {𝕊 ⟨this, p_g, p_x, p_y⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_paint_1__hO ⟨l_comp, l_g⟩)
+            (Jm_paint_1__hO__xGraphics ⟨l_comp, l_g⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟((l_comp ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isVisible_0 ⟨l_comp⟩))}⟩ @) @
-            jfirst_N73086 ↩ 0
+            jfirst_N73101 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -74,7 +74,7 @@ InventorySearchUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (InventorySearchUtil__clinit ⟨⟩)
   (InventorySearchUtil__sget_instance ⟨⟩)
 }
-InventorySearchUtil__m_getBasicItemIdColumn_1__pO ← {𝕊 ⟨this, p_searchRequest⟩:
+InventorySearchUtil__m_getBasicItemIdColumn_1__pO__xSearchRequest ← {𝕊 ⟨this, p_searchRequest⟩:
   l_searchRequest ← 0
   l_inventoryEntityInterface ← 0
   l_storeFrontInterface ← 0
@@ -83,7 +83,7 @@ InventorySearchUtil__m_getBasicItemIdColumn_1__pO ← {𝕊 ⟨this, p_searchReq
   l_subStoreVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N78050 ← 0
+  jfirst_N79178 ← 0
   l_subStore ← 0
   l_substoreIdColumn ← 0
   jrval ← 0
@@ -95,7 +95,7 @@ InventorySearchUtil__m_getBasicItemIdColumn_1__pO ← {𝕊 ⟨this, p_searchReq
     "jR" ! 0 = jexc
     l_inventorySearchUtil ↩ (InventoryColumnUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_column ↩ (Jm_getColumnWhereLike_3__hOSS ⟨l_inventorySearchUtil, l_inventoryEntityInterface, (Jm_getCategoryPath_0 ⟨l_storeFrontInterface⟩), (Jgetf_ID ⟨(InventorySearchUtil__uget_basicItemData ⟨this⟩)⟩)⟩)
+    l_column ↩ (Jm_getColumnWhereLike_3__hOSS__xInventoryEntity_String_String ⟨l_inventorySearchUtil, l_inventoryEntityInterface, (Jm_getCategoryPath_0 ⟨l_storeFrontInterface⟩), (Jgetf_ID ⟨(InventorySearchUtil__uget_basicItemData ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_putF_3__hSOS ⟨(InventorySearchUtil__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_45935414a2d1feaa"⟩)⟩), (Jr_strOfLong ⟨(Jm_size_0 ⟨l_column⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_f2ca50c98471ebfb"⟩)⟩)⟩)
@@ -106,11 +106,11 @@ InventorySearchUtil__m_getBasicItemIdColumn_1__pO ← {𝕊 ⟨this, p_searchReq
     l_size ↩ (Jm_size_0 ⟨l_subStoreVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N78050 ↩ 1
+    jfirst_N79178 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N78050)) @
-    jfirst_N78050 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N79178)) @
+    jfirst_N79178 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -118,18 +118,18 @@ InventorySearchUtil__m_getBasicItemIdColumn_1__pO ← {𝕊 ⟨this, p_searchReq
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_substoreIdColumn ↩ (Jm_getColumnWhereLike_3__hOSS ⟨l_inventorySearchUtil, l_inventoryEntityInterface, l_subStore, (Jgetf_ID ⟨(InventorySearchUtil__uget_basicItemData ⟨this⟩)⟩)⟩)
+          l_substoreIdColumn ↩ (Jm_getColumnWhereLike_3__hOSS__xInventoryEntity_String_String ⟨l_inventorySearchUtil, l_inventoryEntityInterface, l_subStore, (Jgetf_ID ⟨(InventorySearchUtil__uget_basicItemData ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addAllList_1__hO ⟨l_column, l_substoreIdColumn⟩)
+          (Jm_addAllList_1__hO__xBasicArrayList ⟨l_column, l_substoreIdColumn⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N78050)) @
-            jfirst_N78050 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79178)) @
+            jfirst_N79178 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -142,7 +142,7 @@ InventorySearchUtil__m_getBasicItemIdColumn_1__pO ← {𝕊 ⟨this, p_searchReq
     l_column
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InventorySearchUtil__m_getNoResults_2__pOO ← {𝕊 ⟨this, p_viewDocumentInterface, p_inventoryNode⟩:
+InventorySearchUtil__m_getNoResults_2__pOO__xTransformDocumentInterface_Node ← {𝕊 ⟨this, p_viewDocumentInterface, p_inventoryNode⟩:
   l_viewDocumentInterface ← 0
   l_inventoryNode ← 0
   l_success ← 0
@@ -163,7 +163,7 @@ InventorySearchUtil__m_getNoResults_2__pOO ← {𝕊 ⟨this, p_viewDocumentInte
     l_success
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation, p_searchRequest, p_column⟩:
+InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList ← {𝕊 ⟨this, p_abeClientInformation, p_searchRequest, p_column⟩:
   l_abeClientInformation ← 0
   l_searchRequest ← 0
   l_column ← 0
@@ -188,15 +188,15 @@ InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation,
   l_currentPage ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N80381 ← 0
+  jfirst_N81509 ← 0
   l_product ← 0
   l_itemInterface ← 0
   l_keywords ← 0
   l_itemNode ← 0
-  jfirst_N82343 ← 0
+  jfirst_N83471 ← 0
   l_tempDocument ← 0
   l_pageIndex ← 0
-  jfirst_N82658 ← 0
+  jfirst_N83786 ← 0
   l_success ← 0
   l_result ← 0
   l_e ← 0
@@ -230,7 +230,7 @@ InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation,
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_keyword ↩ (Jm_all_1__hO ⟨(Replace__new_2 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_910f29381ac9dd24"⟩)⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_get_1__hS ⟨l_columnValueHashMap, (Jgetf_KEYWORDS ⟨(InventorySearchUtil__uget_basicItemData ⟨this⟩)⟩)⟩)⟩)
+          l_keyword ↩ (Jm_all_1__hO__xString ⟨(Replace__new_2 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_910f29381ac9dd24"⟩)⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_get_1__hS ⟨l_columnValueHashMap, (Jgetf_KEYWORDS ⟨(InventorySearchUtil__uget_basicItemData ⟨this⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -269,7 +269,7 @@ InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation,
             l_lastPage ↩ (- 1)
             l_numberOfResultsOnCurrentPage ↩ 0
             l_numberOfResults ↩ 0
-            l_viewDocumentInterface ↩ (TransformStoreDocumentFactory__s_getInstance_1__hO ⟨l_searchRequest⟩)
+            l_viewDocumentInterface ↩ (TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest ⟨l_searchRequest⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -277,7 +277,7 @@ InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation,
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_appendChild_1__hO ⟨(Jm_getBaseNode_0 ⟨l_viewDocumentInterface⟩), l_inventoryNode⟩)
+            (Jm_appendChild_1__hO__xNode ⟨(Jm_getBaseNode_0 ⟨l_viewDocumentInterface⟩), l_inventoryNode⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -297,11 +297,11 @@ InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation,
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             l_index ↩ 0
-            jfirst_N80381 ↩ 1
+            jfirst_N81509 ↩ 1
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N80381)) @
-            jfirst_N80381 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N81509)) @
+            jfirst_N81509 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -353,7 +353,7 @@ InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation,
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
                         l_savedPagesInRange ↩ (Ji ⟨(l_savedPagesInRange + 1)⟩)
-                        l_viewDocumentInterface ↩ (TransformStoreDocumentFactory__s_getInstance_1__hO ⟨l_searchRequest⟩)
+                        l_viewDocumentInterface ↩ (TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest ⟨l_searchRequest⟩)
                         {𝕤
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
@@ -361,7 +361,7 @@ InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation,
                         {𝕤
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
-                        (Jm_appendChild_1__hO ⟨(Jm_getBaseNode_0 ⟨l_viewDocumentInterface⟩), l_inventoryNode⟩)
+                        (Jm_appendChild_1__hO__xNode ⟨(Jm_getBaseNode_0 ⟨l_viewDocumentInterface⟩), l_inventoryNode⟩)
                         {𝕤
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
@@ -386,8 +386,8 @@ InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation,
                   }⍟(≠´ ⟨(Jm_indexOf_1__hS ⟨l_keywords, l_keyword⟩), (- 1)⟩) @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N80381)) @
-                    jfirst_N80381 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N81509)) @
+                    jfirst_N81509 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -417,11 +417,11 @@ InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation,
               l_endPage ↩ (Ji ⟨(l_MAXPAGES - 1)⟩)
             }⍟(>´ ⟨l_endPage, (Ji ⟨(l_MAXPAGES - 1)⟩)⟩) @
             l_index ↩ l_startPage
-            jfirst_N82343 ↩ 1
+            jfirst_N83471 ↩ 1
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N82343)) @
-            jfirst_N82343 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N83471)) @
+            jfirst_N83471 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (l_index ≤ l_endPage))) ◶ ⟨0, {𝕤
@@ -430,20 +430,20 @@ InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation,
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
-                    (Jm_appendChild_1__hU ⟨(Jr_aget ⟨l_inventoryNodes, l_index⟩), (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_tempDocument, (SearchData__sget_TOTAL_NUMBER_PAGES ⟨⟩), (Jm_toString_0 ⟨(Integer__new_1 ⟨(Ji ⟨(l_lastPage + 1)⟩)⟩)⟩)⟩)⟩)
+                    (Jm_appendChild_1__hU ⟨(Jr_aget ⟨l_inventoryNodes, l_index⟩), (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_tempDocument, (SearchData__sget_TOTAL_NUMBER_PAGES ⟨⟩), (Jm_toString_0 ⟨(Integer__new_1 ⟨(Ji ⟨(l_lastPage + 1)⟩)⟩)⟩)⟩)⟩)
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
-                    (Jm_appendChild_1__hU ⟨(Jr_aget ⟨l_inventoryNodes, l_index⟩), (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_tempDocument, (SearchData__sget_TOTAL_NUMBER_ITEMS ⟨⟩), (Jm_toString_0 ⟨(Integer__new_1 ⟨l_numberOfResults⟩)⟩)⟩)⟩)
+                    (Jm_appendChild_1__hU ⟨(Jr_aget ⟨l_inventoryNodes, l_index⟩), (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_tempDocument, (SearchData__sget_TOTAL_NUMBER_ITEMS ⟨⟩), (Jm_toString_0 ⟨(Integer__new_1 ⟨l_numberOfResults⟩)⟩)⟩)⟩)
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
                     l_pageIndex ↩ 0
-                    jfirst_N82658 ↩ 1
+                    jfirst_N83786 ↩ 1
                     {𝕤
                       l_pageIndex ↩ (Ji ⟨(l_pageIndex + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N82658)) @
-                    jfirst_N82658 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N83786)) @
+                    jfirst_N83786 ↩ 0
                     {𝕤
                       {𝕤
                         (¬ (¬ (l_pageIndex ≤ l_lastPage))) ◶ ⟨0, {𝕤
@@ -456,7 +456,7 @@ InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation,
                             "jB" ! 0
                           }⍟(jexc ≠ 0) @
                           ((Jm_length_0 ⟨l_stringBuffer⟩) > 0) ◶ ⟨{𝕤
-                            (Jm_appendChild_1__hU ⟨(Jr_aget ⟨l_inventoryNodes, l_index⟩), (ModDomHelper__s_createNameValueNodes_4__hOSSS ⟨l_tempDocument, (SearchData__sget_PAGE_INFO ⟨⟩), (Jr_strOfLong ⟨l_pageIndex⟩), (SearchData__sget_SEARCH ⟨⟩)⟩)⟩)
+                            (Jm_appendChild_1__hU ⟨(Jr_aget ⟨l_inventoryNodes, l_index⟩), (ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String ⟨l_tempDocument, (SearchData__sget_PAGE_INFO ⟨⟩), (Jr_strOfLong ⟨l_pageIndex⟩), (SearchData__sget_SEARCH ⟨⟩)⟩)⟩)
                             {𝕤
                               "jB" ! 0
                             }⍟(jexc ≠ 0) @
@@ -467,15 +467,15 @@ InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation,
                                 "jB" ! 0
                               }⍟(jexc ≠ 0) @
                             }⍟(l_pageIndex ≠ 0) @
-                            (Jm_appendChild_1__hU ⟨(Jr_aget ⟨l_inventoryNodes, l_index⟩), (ModDomHelper__s_createNameValueNodes_4__hOSSS ⟨l_tempDocument, (SearchData__sget_PAGE_INFO ⟨⟩), (Jr_strOfLong ⟨l_pageIndex⟩), (Jm_toString_0 ⟨l_stringBuffer⟩)⟩)⟩)
+                            (Jm_appendChild_1__hU ⟨(Jr_aget ⟨l_inventoryNodes, l_index⟩), (ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String ⟨l_tempDocument, (SearchData__sget_PAGE_INFO ⟨⟩), (Jr_strOfLong ⟨l_pageIndex⟩), (Jm_toString_0 ⟨l_stringBuffer⟩)⟩)⟩)
                             {𝕤
                               "jB" ! 0
                             }⍟(jexc ≠ 0) @
                           }⟩ @
                             {𝕤
                               l_pageIndex ↩ (Ji ⟨(l_pageIndex + 1)⟩)
-                            }⍟(¬ (0 ≠ jfirst_N82658)) @
-                            jfirst_N82658 ↩ 0
+                            }⍟(¬ (0 ≠ jfirst_N83786)) @
+                            jfirst_N83786 ↩ 0
                           1
                         }⟩ @
                       } •_while_ ⊢ 1
@@ -483,7 +483,7 @@ InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation,
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
-                    l_success ↩ (XmlDocumentHelper__s_toString_1__hO ⟨l_tempDocument⟩)
+                    l_success ↩ (XmlDocumentHelper__s_toString_1__hO__xDocument ⟨l_tempDocument⟩)
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
@@ -494,8 +494,8 @@ InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation,
                   }⍟(l_index ≤ l_lastPage) @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N82343)) @
-                    jfirst_N82343 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N83471)) @
+                    jfirst_N83471 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -504,7 +504,7 @@ InventorySearchUtil__m_search_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation,
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             {𝕤
-              l_result ↩ (Jm_getNoResults_2__hOO ⟨this, l_viewDocumentInterface, l_inventoryNode⟩)
+              l_result ↩ (Jm_getNoResults_2__hOO__xTransformDocumentInterface_Node ⟨this, l_viewDocumentInterface, l_inventoryNode⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @

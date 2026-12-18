@@ -58,12 +58,12 @@ NullInputMappingEventListener__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullInputMappingEventListener__m_onInputMappingEvent_1__pO ← {𝕊 ⟨this, p_inputMappingEvent⟩:
+NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent ← {𝕊 ⟨this, p_inputMappingEvent⟩:
   l_inputMappingEvent ← 0
   l_inputMappingEvent ↩ p_inputMappingEvent
   0
 }
-NullInputMappingEventListener__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_eventObject ↩ p_eventObject
   0

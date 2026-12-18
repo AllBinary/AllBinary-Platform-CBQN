@@ -67,7 +67,7 @@ AbstractArrayListPool__m_clear_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbstractArrayListPool__m_remove_1__pO ← {𝕊 ⟨this, p_key⟩:
+AbstractArrayListPool__m_remove_1__pO__xAny ← {𝕊 ⟨this, p_key⟩:
   l_key ← 0
   jrval ← 0
   {𝕤
@@ -77,17 +77,17 @@ AbstractArrayListPool__m_remove_1__pO ← {𝕊 ⟨this, p_key⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbstractArrayListPool__m_add_1__pO ← {𝕊 ⟨this, p_cacheableInterface⟩:
+AbstractArrayListPool__m_add_1__pO__xCacheableInterface ← {𝕊 ⟨this, p_cacheableInterface⟩:
   l_cacheableInterface ← 0
   jrval ← 0
   {𝕤
     l_cacheableInterface ↩ p_cacheableInterface
-    (Jm_add_1__hO ⟨(AbstractArrayListPool__uget_buffers ⟨this⟩), l_cacheableInterface⟩)
+    (Jm_add_1__hO__xCacheableInterface ⟨(AbstractArrayListPool__uget_buffers ⟨this⟩), l_cacheableInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbstractArrayListPool__m_addArray_1__pA ← {𝕊 ⟨this, p_cacheableInterfaces⟩:
+AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA ← {𝕊 ⟨this, p_cacheableInterfaces⟩:
   l_cacheableInterfaces ← 0
   l_index ← 0
   jfirst_N67341 ← 0

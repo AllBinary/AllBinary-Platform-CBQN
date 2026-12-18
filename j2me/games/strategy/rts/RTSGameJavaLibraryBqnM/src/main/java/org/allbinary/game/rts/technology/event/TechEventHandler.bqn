@@ -62,7 +62,7 @@ TechEventHandler__s_getInstance_0 ← {𝕊 ⟨⟩:
   (TechEventHandler__clinit ⟨⟩)
   (TechEventHandler__sget_eventHandler ⟨⟩)
 }
-TechEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+TechEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_techEventListenerInterface ← 0
@@ -71,7 +71,7 @@ TechEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventList
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_techEventListenerInterface ↩ l_eventListenerInterface
-    (Jm_onTechEvent_1__hO ⟨l_techEventListenerInterface, l_eventObject⟩)
+    (Jm_onTechEvent_1__hO__xAllBinaryEventObject ⟨l_techEventListenerInterface, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

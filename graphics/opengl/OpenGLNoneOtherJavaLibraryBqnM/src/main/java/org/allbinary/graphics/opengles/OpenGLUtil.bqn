@@ -48,7 +48,7 @@ OpenGLUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (OpenGLUtil__clinit ⟨⟩)
   (OpenGLUtil__sget_instance ⟨⟩)
 }
-OpenGLUtil__m_addImage_1__pO ← {𝕊 ⟨this, p_image⟩:
+OpenGLUtil__m_addImage_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_image ↩ p_image
   l_image
@@ -56,7 +56,7 @@ OpenGLUtil__m_addImage_1__pO ← {𝕊 ⟨this, p_image⟩:
 OpenGLUtil__m_clear_0 ← {𝕊 ⟨this⟩:
   0
 }
-OpenGLUtil__m_addRunnable_1__pO ← {𝕊 ⟨this, p_runnable⟩:
+OpenGLUtil__m_addRunnable_1__pO__xRunnable ← {𝕊 ⟨this, p_runnable⟩:
   l_runnable ← 0
   l_runnable ↩ p_runnable
   0

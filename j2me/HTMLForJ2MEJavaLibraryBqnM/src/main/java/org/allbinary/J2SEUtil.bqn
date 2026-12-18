@@ -62,7 +62,7 @@ J2SEUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (J2SEUtil__clinit ⟨⟩)
   (J2SEUtil__sget_instance ⟨⟩)
 }
-J2SEUtil__m_getHashMapAsArray_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_objectArray ← 0
   jrval ← 0
@@ -73,7 +73,7 @@ J2SEUtil__m_getHashMapAsArray_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
     l_objectArray
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-J2SEUtil__m_getMapAsArray_1__pO ← {𝕊 ⟨this, p_map⟩:
+J2SEUtil__m_getMapAsArray_1__pO__xMap ← {𝕊 ⟨this, p_map⟩:
   l_map ← 0
   l_objectArray ← 0
   jrval ← 0
@@ -84,7 +84,7 @@ J2SEUtil__m_getMapAsArray_1__pO ← {𝕊 ⟨this, p_map⟩:
     l_objectArray
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-J2SEUtil__m_getSetAsArray_1__pO ← {𝕊 ⟨this, p_set⟩:
+J2SEUtil__m_getSetAsArray_1__pO__xSet ← {𝕊 ⟨this, p_set⟩:
   l_set ← 0
   l_objectArray ← 0
   jrval ← 0

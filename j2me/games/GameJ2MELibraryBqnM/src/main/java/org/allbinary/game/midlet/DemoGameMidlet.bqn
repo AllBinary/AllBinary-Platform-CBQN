@@ -74,7 +74,7 @@ DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0 ← {𝕊 ⟨this⟩:
     (NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE ⟨⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DemoGameMidlet__m_createGameCanvasRunnable_1__pO ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
+DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
   l_allBinaryGameLayerManager ← 0
   jrval ← 0
   {𝕤
@@ -103,7 +103,7 @@ DemoGameMidlet__m_setDemo_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_start_0 ⟨l_progressCanvas⟩)
     "jR" ! 0 = jexc
-    (Jm_runTask_1__hO ⟨(PrimaryThreadPool__s_getInstance_0 ⟨⟩), (DemoRunnable__new_1 ⟨this⟩)⟩)
+    (Jm_runTask_1__hO__xDemoRunnable ⟨(PrimaryThreadPool__s_getInstance_0 ⟨⟩), (DemoRunnable__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -125,7 +125,7 @@ DemoGameMidlet__m_createGame_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setStartStateHashtable_1__hU ⟨this, (Jgetf_NULL_TABLE ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_runTask_1__hO ⟨(PrimaryThreadPool__s_getInstance_0 ⟨⟩), (CreateGameRunnable__new_2 ⟨this, l_hashtable⟩)⟩)
+    (Jm_runTask_1__hO__xCreateGameRunnable ⟨(PrimaryThreadPool__s_getInstance_0 ⟨⟩), (CreateGameRunnable__new_2 ⟨this, l_hashtable⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(DemoGameMidlet__uget_logUtil ⟨this⟩), (Jgetf_END ⟨(DemoGameMidlet__uget_commonStrings ⟨this⟩)⟩), this, l_CREATE_GAME⟩)
     "jR" ! 0 = jexc

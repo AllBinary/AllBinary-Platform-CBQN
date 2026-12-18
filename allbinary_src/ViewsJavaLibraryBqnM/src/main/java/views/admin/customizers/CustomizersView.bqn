@@ -60,16 +60,16 @@ CustomizersView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CustomizersView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+CustomizersView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_unsortedCustomizerViewVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N73153 ← 0
+  jfirst_N74451 ← 0
   l_viewName ← 0
   l_objectArray ← 0
-  jfirst_N73675 ← 0
+  jfirst_N74973 ← 0
   l_viewNameNode ← 0
   l_e ← 0
   jrval ← 0
@@ -88,11 +88,11 @@ CustomizersView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N73153 ↩ 1
+          jfirst_N74451 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N73153)) @
-          jfirst_N73153 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N74451)) @
+          jfirst_N74451 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -108,8 +108,8 @@ CustomizersView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 }⍟(((((Jm_indexOf_1__hS ⟨l_viewName, (CustomizerTransformInfoData__sget_NAME ⟨⟩)⟩) > 0) ◶ ⟨0, {𝕤 ⋄ ((Jm_indexOf_1__hS ⟨l_viewName, (GLOBALS2__sget_EDIT ⟨⟩)⟩) > 0)}⟩ @) ◶ ⟨0, {𝕤 ⋄ ((Jm_indexOf_1__hS ⟨l_viewName, (Jgetf_VIEWNAMEKEY ⟨(BodyData__s_getInstance_0 ⟨⟩)⟩)⟩) > 0)}⟩ @) ◶ ⟨0, {𝕤 ⋄ ((Jm_indexOf_1__hS ⟨l_viewName, (Jgetf_VIEWNAMEKEY ⟨(TitleData__s_getInstance_0 ⟨⟩)⟩)⟩) > 0)}⟩ @) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N73153)) @
-                  jfirst_N73153 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N74451)) @
+                  jfirst_N74451 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -121,16 +121,16 @@ CustomizersView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Arrays__s_sort_2__hAO ⟨l_objectArray, (StringComparator__new_0 ⟨⟩)⟩)
+          (Arrays__s_sort_2__hAO__xAnyA_StringComparator ⟨l_objectArray, (StringComparator__new_0 ⟨⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N73675 ↩ 1
+          jfirst_N74973 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N73675)) @
-          jfirst_N73675 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N74973)) @
+          jfirst_N74973 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_objectArray⟩)⟩))) ◶ ⟨0, {𝕤
@@ -138,18 +138,18 @@ CustomizersView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_viewNameNode ↩ (ModDomHelper__s_createNameValueNodes_4__hOSSS ⟨l_document, (TransformTemplateCustomizerData__sget_NAME ⟨⟩), l_viewName, (Jm_getPageNameHack_2__hSS ⟨(TransformTemplateCustomizerUtil__s_getInstance_0 ⟨⟩), l_viewName, (Jm_getStoreName_0 ⟨(Jm_getWeblisketSession_0 ⟨this⟩)⟩)⟩)⟩)
+                l_viewNameNode ↩ (ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String ⟨l_document, (TransformTemplateCustomizerData__sget_NAME ⟨⟩), l_viewName, (Jm_getPageNameHack_2__hSS ⟨(TransformTemplateCustomizerUtil__s_getInstance_0 ⟨⟩), l_viewName, (Jm_getStoreName_0 ⟨(Jm_getWeblisketSession_0 ⟨this⟩)⟩)⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_appendChild_1__hO ⟨l_node, l_viewNameNode⟩)
+                (Jm_appendChild_1__hO__xNode ⟨l_node, l_viewNameNode⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N73675)) @
-                  jfirst_N73675 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N74973)) @
+                  jfirst_N74973 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -182,7 +182,7 @@ CustomizersView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
 CustomizersView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, this⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

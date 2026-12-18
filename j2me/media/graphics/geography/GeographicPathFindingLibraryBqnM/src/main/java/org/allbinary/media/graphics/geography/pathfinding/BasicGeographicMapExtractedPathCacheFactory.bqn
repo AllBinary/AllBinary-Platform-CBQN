@@ -69,7 +69,7 @@ BasicGeographicMapExtractedPathCacheFactory__m_init_2__pII ← {𝕊 ⟨this, p_
       {𝕤
         {𝕤
           (¬ (¬ (≥´ ⟨l_index, (BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
-            (Jm_add_1__hO ⟨(BasicGeographicMapExtractedPathCacheFactory__uget_list ⟨this⟩), (BasicArrayListS__new_1 ⟨l_maxPaths⟩)⟩)
+            (Jm_add_1__hO__xBasicArrayListS ⟨(BasicGeographicMapExtractedPathCacheFactory__uget_list ⟨this⟩), (BasicArrayListS__new_1 ⟨l_maxPaths⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -95,14 +95,14 @@ BasicGeographicMapExtractedPathCacheFactory__m_getPath_0 ← {𝕊 ⟨this⟩:
     (Jm_removeAt_1__hI ⟨(BasicGeographicMapExtractedPathCacheFactory__uget_list ⟨this⟩), 0⟩)
   }⟩ @
 }
-BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO ← {𝕊 ⟨this, p_list⟩:
+BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   jrval ← 0
   {𝕤
     l_list ↩ p_list
     (Jm_clear_0 ⟨l_list⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(BasicGeographicMapExtractedPathCacheFactory__uget_list ⟨this⟩), l_list⟩)
+    (Jm_add_1__hO__xBasicArrayList ⟨(BasicGeographicMapExtractedPathCacheFactory__uget_list ⟨this⟩), l_list⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

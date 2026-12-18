@@ -72,14 +72,14 @@ RaceTrackDropCellPositionGenerator__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   l_raceTrackGeographicMapCellType ← 0
   l_raceTrackGeographicMapCellTypeFactory ← 0
   jrval ← 0
   {𝕤
     l_geographicMapCellPosition ↩ p_geographicMapCellPosition
-    l_raceTrackGeographicMapCellType ↩ (Jm_getCellTypeAt_1__hO ⟨(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap ⟨this⟩), l_geographicMapCellPosition⟩)
+    l_raceTrackGeographicMapCellType ↩ (Jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ⟨(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap ⟨this⟩), l_geographicMapCellPosition⟩)
     "jR" ! 0 = jexc
     l_raceTrackGeographicMapCellTypeFactory ↩ (RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory ⟨this⟩)
     ((=´ ⟨l_raceTrackGeographicMapCellType, (Jgetf_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE ⟨l_raceTrackGeographicMapCellTypeFactory⟩)⟩) ◶ ⟨{𝕤 ⋄ (=´ ⟨l_raceTrackGeographicMapCellType, (Jgetf_VERTICAL_STRAIGHT_ROAD_CELL_TYPE ⟨l_raceTrackGeographicMapCellTypeFactory⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤
@@ -89,7 +89,7 @@ RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO ← {𝕊 ⟨this, p
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RaceTrackDropCellPositionGenerator__m_update_2__pOO ← {𝕊 ⟨this, p_allBinaryGameLayerManager, p_geographicMapInterface⟩:
+RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap ← {𝕊 ⟨this, p_allBinaryGameLayerManager, p_geographicMapInterface⟩:
   l_allBinaryGameLayerManager ← 0
   l_geographicMapInterface ← 0
   l_baseRaceTrackGeographicMap ← 0
@@ -139,10 +139,10 @@ RaceTrackDropCellPositionGenerator__m_update_2__pOO ← {𝕊 ⟨this, p_allBina
           l_ahead ↩ l_index
           {𝕤
             {𝕤
-              (0 ≠ (Jm_isDropAllowedAt_1__hO ⟨this, (Jm_get_1__hI ⟨l_trackedList, l_ahead⟩)⟩)) ◶ ⟨0, {𝕤
+              (0 ≠ (Jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition ⟨this, (Jm_get_1__hI ⟨l_trackedList, l_ahead⟩)⟩)) ◶ ⟨0, {𝕤
                 l_total ↩ (Ji ⟨(l_total + 1)⟩)
                 {𝕤
-                  (Jm_add_1__hO ⟨(RaceTrackDropCellPositionGenerator__uget_list ⟨this⟩), l_geographicMapCellPosition⟩)
+                  (Jm_add_1__hO__xGeographicMapCellPosition ⟨(RaceTrackDropCellPositionGenerator__uget_list ⟨this⟩), l_geographicMapCellPosition⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -179,7 +179,7 @@ RaceTrackDropCellPositionGenerator__m_update_2__pOO ← {𝕊 ⟨this, p_allBina
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_drop_2__hOI ⟨this, l_allBinaryGameLayerManager, l_index⟩)
+          (Jm_drop_2__hOI__xAllBinaryGameLayerManager_int ⟨this, l_allBinaryGameLayerManager, l_index⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -195,7 +195,7 @@ RaceTrackDropCellPositionGenerator__m_update_2__pOO ← {𝕊 ⟨this, p_allBina
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RaceTrackDropCellPositionGenerator__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_index ← 0
   jrval ← 0
@@ -204,13 +204,13 @@ RaceTrackDropCellPositionGenerator__m_processTick_1__pO ← {𝕊 ⟨this, p_all
     {𝕤
       l_index ↩ (Jm_getRandomIndex_1__hO ⟨(RaceTrackDropCellPositionGenerator__uget_basicArrayListUtil ⟨this⟩), (RaceTrackDropCellPositionGenerator__uget_list ⟨this⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_drop_2__hOI ⟨this, l_allBinaryLayerManager, l_index⟩)
+      (Jm_drop_2__hOI__xAllBinaryLayerManager_int ⟨this, l_allBinaryLayerManager, l_index⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_isTime_1__hL ⟨(RaceTrackDropCellPositionGenerator__uget_timeDelayHelper ⟨this⟩), (Jgetf_startTime ⟨(GameTickTimeDelayHelperFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RaceTrackDropCellPositionGenerator__m_drop_2__pOI ← {𝕊 ⟨this, p_allBinaryLayerManager, p_index⟩:
+RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int ← {𝕊 ⟨this, p_allBinaryLayerManager, p_index⟩:
   l_allBinaryLayerManager ← 0
   l_index ← 0
   jrval ← 0

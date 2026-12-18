@@ -67,7 +67,7 @@ NewWorkAreaJDialog__init_4 ← {𝕊 ⟨this, p_parent, p_modal, p_dimension, p_
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addActionListener_1__hO ⟨l_submitButton, (NewWorkAreaJDialog_1__new_1 ⟨this⟩)⟩)
+          (Jm_addActionListener_1__hO__xActionListener ⟨l_submitButton, (NewWorkAreaJDialog_1__new_1 ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -75,19 +75,19 @@ NewWorkAreaJDialog__init_4 ← {𝕊 ⟨this, p_parent, p_modal, p_dimension, p_
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setLayout_1__hO ⟨(Jm_getContentPane_0 ⟨this⟩), (GridLayout__new_2 ⟨5, 2⟩)⟩)
+          (Jm_setLayout_1__hO__xGridLayout ⟨(Jm_getContentPane_0 ⟨this⟩), (GridLayout__new_2 ⟨5, 2⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(Jm_getContentPane_0 ⟨this⟩), (JLabel__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_8e61fe090df5fb3c"⟩)⟩)⟩)⟩)
+          (Jm_add_1__hO__xJLabel ⟨(Jm_getContentPane_0 ⟨this⟩), (JLabel__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_8e61fe090df5fb3c"⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(Jm_getContentPane_0 ⟨this⟩), (JLabel__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_4fd2605ab4febfae"⟩)⟩)⟩)⟩)
+          (Jm_add_1__hO__xJLabel ⟨(Jm_getContentPane_0 ⟨this⟩), (JLabel__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_4fd2605ab4febfae"⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(Jm_getContentPane_0 ⟨this⟩), (JLabel__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_d9aceb7d02a14b61"⟩)⟩)⟩)⟩)
+          (Jm_add_1__hO__xJLabel ⟨(Jm_getContentPane_0 ⟨this⟩), (JLabel__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_d9aceb7d02a14b61"⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -95,7 +95,7 @@ NewWorkAreaJDialog__init_4 ← {𝕊 ⟨this, p_parent, p_modal, p_dimension, p_
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(Jm_getContentPane_0 ⟨this⟩), (JLabel__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_48e1207d20ba9317"⟩)⟩)⟩)⟩)
+          (Jm_add_1__hO__xJLabel ⟨(Jm_getContentPane_0 ⟨this⟩), (JLabel__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_48e1207d20ba9317"⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -103,7 +103,7 @@ NewWorkAreaJDialog__init_4 ← {𝕊 ⟨this, p_parent, p_modal, p_dimension, p_
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(Jm_getContentPane_0 ⟨this⟩), (JLabel__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_dd5a19c51bdd02fd"⟩)⟩)⟩)⟩)
+          (Jm_add_1__hO__xJLabel ⟨(Jm_getContentPane_0 ⟨this⟩), (JLabel__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_dd5a19c51bdd02fd"⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -111,7 +111,7 @@ NewWorkAreaJDialog__init_4 ← {𝕊 ⟨this, p_parent, p_modal, p_dimension, p_
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(Jm_getContentPane_0 ⟨this⟩), l_submitButton⟩)
+          (Jm_add_1__hO__xJButton ⟨(Jm_getContentPane_0 ⟨this⟩), l_submitButton⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -176,11 +176,11 @@ NewWorkAreaJDialog__m_disposeNewDialog_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setLayout_1__hO ⟨l_workAreaJPanel, (GridLayout__new_2 ⟨1, 1⟩)⟩)
+          (Jm_setLayout_1__hO__xGridLayout ⟨l_workAreaJPanel, (GridLayout__new_2 ⟨1, 1⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(NewWorkAreaJDialog__uget_parent ⟨this⟩), l_workAreaJPanel⟩)
+          (Jm_add_1__hO__xWorkAreaJPanelInterface ⟨(NewWorkAreaJDialog__uget_parent ⟨this⟩), l_workAreaJPanel⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -207,14 +207,14 @@ NewWorkAreaJDialog__m_disposeNewDialog_0 ← {𝕊 ⟨this⟩:
 NewWorkAreaJDialog__m_initComponents_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (NewWorkAreaJDialog__u_addWindowListener_1__hO ⟨this, (NewWorkAreaJDialog_2__new_1 ⟨this⟩)⟩)
+    (NewWorkAreaJDialog__u_addWindowListener_1__hO__xWindowAdapter ⟨this, (NewWorkAreaJDialog_2__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (NewWorkAreaJDialog__u_pack_0 ⟨this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NewWorkAreaJDialog__m_closeDialog_1__pO ← {𝕊 ⟨this, p_evt⟩:
+NewWorkAreaJDialog__m_closeDialog_1__pO__xAwtWindowEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -273,7 +273,7 @@ NewWorkAreaJDialog_1__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NewWorkAreaJDialog_1__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+NewWorkAreaJDialog_1__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_e ← 0
   jrval ← 0
@@ -319,12 +319,12 @@ NewWorkAreaJDialog_2__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NewWorkAreaJDialog_2__m_windowClosing_1__pO ← {𝕊 ⟨this, p_evt⟩:
+NewWorkAreaJDialog_2__m_windowClosing_1__pO__xAwtWindowEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (NewWorkAreaJDialog_2__u_closeDialog_1__hU ⟨this, l_evt⟩)
+    (NewWorkAreaJDialog_2__u_closeDialog_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

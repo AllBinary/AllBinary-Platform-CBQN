@@ -84,7 +84,7 @@ InGameOptionsForm__init_4 ← {𝕊 ⟨this, p_commandListener, p_title, p_backg
     "jR" ! 0 = jexc
     (Jm_addChoiceGroup_3__hOUI ⟨l_gameFeatureFormUtil, this, (Jm_get_0 ⟨(InGameFeatureChoiceGroups__s_getMultipleInstance_0 ⟨⟩)⟩), (Choice__sget_MULTIPLE ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_initCommands_1__hO ⟨this, l_commandListener⟩)
+    (Jm_initCommands_1__hO__xCommandListener ⟨this, l_commandListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -100,7 +100,7 @@ InGameOptionsForm__new_4 ← {𝕊 ⟨p_commandListener, p_title, p_backgrounBas
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InGameOptionsForm__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+InGameOptionsForm__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   jrval ← 0
   {𝕤
@@ -111,7 +111,7 @@ InGameOptionsForm__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
     "jR" ! 0 = jexc
     (Jm_addCommand_1__hO ⟨this, (InGameOptionsForm__sget_DEFAULT ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCommandListener_1__hO ⟨this, l_cmdListener⟩)
+    (Jm_setCommandListener_1__hO__xCommandListener ⟨this, l_cmdListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

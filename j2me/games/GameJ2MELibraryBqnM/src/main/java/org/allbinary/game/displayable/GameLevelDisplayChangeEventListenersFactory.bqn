@@ -68,14 +68,14 @@ GameLevelDisplayChangeEventListenersFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (GameLevelDisplayChangeEventListenersFactory__clinit ⟨⟩)
   (GameLevelDisplayChangeEventListenersFactory__sget_instance ⟨⟩)
 }
-GameLevelDisplayChangeEventListenersFactory__m_add_1__pO ← {𝕊 ⟨this, p_displayChangeEventListener⟩:
+GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener ← {𝕊 ⟨this, p_displayChangeEventListener⟩:
   l_displayChangeEventListener ← 0
   jrval ← 0
   {𝕤
     l_displayChangeEventListener ↩ p_displayChangeEventListener
-    (Jm_add_1__hO ⟨(GameLevelDisplayChangeEventListenersFactory__uget_list ⟨this⟩), l_displayChangeEventListener⟩)
+    (Jm_add_1__hO__xDisplayChangeEventListener ⟨(GameLevelDisplayChangeEventListenersFactory__uget_list ⟨this⟩), l_displayChangeEventListener⟩)
     "jR" ! 0 = jexc
-    (Jm_addListenerInterface_1__hO ⟨(DisplayChangeEventHandler__s_getInstance_0 ⟨⟩), l_displayChangeEventListener⟩)
+    (Jm_addListenerInterface_1__hO__xDisplayChangeEventListener ⟨(DisplayChangeEventHandler__s_getInstance_0 ⟨⟩), l_displayChangeEventListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -100,7 +100,7 @@ GameLevelDisplayChangeEventListenersFactory__m_clear_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_removeListener_1__hO ⟨l_displayChangeEventHandler, l_displayChangeEventListener⟩)
+          (Jm_removeListener_1__hO__xDisplayChangeEventListener ⟨l_displayChangeEventHandler, l_displayChangeEventListener⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

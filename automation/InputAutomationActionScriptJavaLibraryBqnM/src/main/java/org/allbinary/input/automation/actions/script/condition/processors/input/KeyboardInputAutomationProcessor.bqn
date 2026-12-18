@@ -55,9 +55,9 @@ KeyboardInputAutomationProcessor__s_process_1__pO ← {𝕊 ⟨p_keyActionScript
   l_inputRobotInterface ← 0
   l_integer ← 0
   l_index ← 0
-  jfirst_N70549 ← 0
-  jfirst_N70748 ← 0
-  jfirst_N70090 ← 0
+  jfirst_N70651 ← 0
+  jfirst_N70850 ← 0
+  jfirst_N70192 ← 0
   l_timeHelper ← 0
   l_toLong ← 0
   jrval ← 0
@@ -76,11 +76,11 @@ KeyboardInputAutomationProcessor__s_process_1__pO ← {𝕊 ⟨p_keyActionScript
     "jR" ! 0 = jexc
     ((Jm_getDelayBetweenKeys_0 ⟨l_keyActionScriptInputInterface⟩) = 0) ◶ ⟨{𝕤
       l_index ↩ 0
-      jfirst_N70090 ↩ 1
+      jfirst_N70192 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N70090)) @
-      jfirst_N70090 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N70192)) @
+      jfirst_N70192 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨(Jm_getKeyArray_0 ⟨l_keyActionScriptInputInterface⟩)⟩)⟩))) ◶ ⟨0, {𝕤
@@ -122,8 +122,8 @@ KeyboardInputAutomationProcessor__s_process_1__pO ← {𝕊 ⟨p_keyActionScript
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N70090)) @
-              jfirst_N70090 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N70192)) @
+              jfirst_N70192 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -131,11 +131,11 @@ KeyboardInputAutomationProcessor__s_process_1__pO ← {𝕊 ⟨p_keyActionScript
       "jR" ! 0 = jexc
     }, {𝕤
       l_index ↩ 0
-      jfirst_N70549 ↩ 1
+      jfirst_N70651 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N70549)) @
-      jfirst_N70549 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N70651)) @
+      jfirst_N70651 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨(Jm_getKeyArray_0 ⟨l_keyActionScriptInputInterface⟩)⟩)⟩))) ◶ ⟨0, {𝕤
@@ -147,8 +147,8 @@ KeyboardInputAutomationProcessor__s_process_1__pO ← {𝕊 ⟨p_keyActionScript
             }⍟(0 ≠ (Jm_isPress_0 ⟨l_keyActionScriptInputInterface⟩)) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N70549)) @
-              jfirst_N70549 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N70651)) @
+              jfirst_N70651 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -157,11 +157,11 @@ KeyboardInputAutomationProcessor__s_process_1__pO ← {𝕊 ⟨p_keyActionScript
       (Thread__s_sleep_1__hU ⟨(Jm_getTime_0 ⟨l_keyActionScriptInputInterface⟩)⟩)
       "jR" ! 0 = jexc
       l_index ↩ (Ji ⟨((Jr_alen ⟨(Jm_getKeyArray_0 ⟨l_keyActionScriptInputInterface⟩)⟩) - 1)⟩)
-      jfirst_N70748 ↩ 1
+      jfirst_N70850 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index - 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N70748)) @
-      jfirst_N70748 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N70850)) @
+      jfirst_N70850 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -173,8 +173,8 @@ KeyboardInputAutomationProcessor__s_process_1__pO ← {𝕊 ⟨p_keyActionScript
             }⍟(0 ≠ (Jm_isRelease_0 ⟨l_keyActionScriptInputInterface⟩)) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index - 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N70748)) @
-              jfirst_N70748 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N70850)) @
+              jfirst_N70850 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1

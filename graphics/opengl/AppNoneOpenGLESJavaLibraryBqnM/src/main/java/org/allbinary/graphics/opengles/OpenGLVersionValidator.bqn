@@ -76,7 +76,7 @@ OpenGLVersionValidator__m_isAvailable_1__pS ← {𝕊 ⟨this, p_glVersionRequir
   l_glVersionRequired ↩ p_glVersionRequired
   0
 }
-OpenGLVersionValidator__m_setShaderComposite_2__pOO ← {𝕊 ⟨this, p_shaderComposite, p_anyType⟩:
+OpenGLVersionValidator__m_setShaderComposite_2__pOO__xShaderComposite_Any ← {𝕊 ⟨this, p_shaderComposite, p_anyType⟩:
   l_shaderComposite ← 0
   l_anyType ← 0
   l_shaderComposite ↩ p_shaderComposite

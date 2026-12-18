@@ -130,7 +130,7 @@ GameKeyEventFactory__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameKeyEventFactory__m_getInstanceForKey_2__pOI ← {𝕊 ⟨this, p_anyType, p_key⟩:
+GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int ← {𝕊 ⟨this, p_anyType, p_key⟩:
   l_anyType ← 0
   l_key ← 0
   l_gameKeyEvent ← 0
@@ -143,7 +143,7 @@ GameKeyEventFactory__m_getInstanceForKey_2__pOI ← {𝕊 ⟨this, p_anyType, p_
     l_gameKeyEvent
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameKeyEventFactory__m_getInstanceForInput_2__pOO ← {𝕊 ⟨this, p_anyType, p_input⟩:
+GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input ← {𝕊 ⟨this, p_anyType, p_input⟩:
   l_anyType ← 0
   l_input ← 0
   l_gameKeyEvent ← 0

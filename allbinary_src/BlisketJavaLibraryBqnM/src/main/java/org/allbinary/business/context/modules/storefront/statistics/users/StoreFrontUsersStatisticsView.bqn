@@ -52,7 +52,7 @@ StoreFrontUsersStatisticsView__new_1 ← {𝕊 ⟨p_storeFrontUsersStatisticsInt
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreFrontUsersStatisticsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+StoreFrontUsersStatisticsView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   l_node ← 0
@@ -61,7 +61,7 @@ StoreFrontUsersStatisticsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document�
     l_document ↩ p_document
     l_hashMap ↩ (Jm_toHashMap_0 ⟨(StoreFrontUsersStatisticsView__uget_storeFrontUsersStatisticsInterface ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO ⟨l_document, (Jgetf_NAME ⟨(StoreFrontUsersStatisticsData__s_getInstance_0 ⟨⟩)⟩), l_hashMap⟩)
+    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (Jgetf_NAME ⟨(StoreFrontUsersStatisticsData__s_getInstance_0 ⟨⟩)⟩), l_hashMap⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

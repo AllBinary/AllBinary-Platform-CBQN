@@ -73,10 +73,10 @@ BasicEmail__m_log_0 ← {𝕊 ⟨this⟩:
 BasicEmail__m_toHashMap_0 ← {𝕊 ⟨this⟩:
   (Jm_toHashMap_0 ⟨(BasicEmail__uget_email ⟨this⟩)⟩)
 }
-BasicEmail__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+BasicEmail__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
-  (Jm_toXmlNode_1__hO ⟨(BasicEmail__uget_email ⟨this⟩), l_document⟩)
+  (Jm_toXmlNode_1__hO__xDocument ⟨(BasicEmail__uget_email ⟨this⟩), l_document⟩)
 }
 BasicEmail__m_toXmlDoc_0 ← {𝕊 ⟨this⟩:
   (Jm_toXmlDoc_0 ⟨(BasicEmail__uget_email ⟨this⟩)⟩)

@@ -171,7 +171,7 @@ UserHelper__m_insert_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_insert_1__hO ⟨(UserEntityFactory__s_getInstance_0 ⟨⟩), l_values⟩)
+          (Jm_insert_1__hO__xBasicArrayList ⟨(UserEntityFactory__s_getInstance_0 ⟨⟩), l_values⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -221,7 +221,7 @@ UserHelper__m_update_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_update_2__hSO ⟨(UserEntityFactory__s_getInstance_0 ⟨⟩), (Jm_getUserName_0 ⟨l_user⟩), l_values⟩)
+          (Jm_update_2__hSO__xString_HashMap ⟨(UserEntityFactory__s_getInstance_0 ⟨⟩), (Jm_getUserName_0 ⟨l_user⟩), l_values⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

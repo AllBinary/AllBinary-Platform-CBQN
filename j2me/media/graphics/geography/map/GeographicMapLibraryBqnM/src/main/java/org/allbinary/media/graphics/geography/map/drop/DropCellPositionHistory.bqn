@@ -72,46 +72,46 @@ DropCellPositionHistory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (DropCellPositionHistory__clinit ⟨⟩)
   (DropCellPositionHistory__sget_SINGLETON ⟨⟩)
 }
-DropCellPositionHistory__m_add_2__pOO ← {𝕊 ⟨this, p_cellPosition, p_layerInterface⟩:
+DropCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer ← {𝕊 ⟨this, p_cellPosition, p_layerInterface⟩:
   l_cellPosition ← 0
   l_layerInterface ← 0
   jrval ← 0
   {𝕤
     l_cellPosition ↩ p_cellPosition
     l_layerInterface ↩ p_layerInterface
-    (Jm_add_1__hO ⟨(DropCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
+    (Jm_add_1__hO__xCellPosition ⟨(DropCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(DropCellPositionHistory__uget_layerList ⟨this⟩), l_layerInterface⟩)
+    (Jm_add_1__hO__xAllBinaryLayer ⟨(DropCellPositionHistory__uget_layerList ⟨this⟩), l_layerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DropCellPositionHistory__m_addAll_2__pOO ← {𝕊 ⟨this, p_list, p_layerInterface⟩:
+DropCellPositionHistory__m_addAll_2__pOO__xBasicArrayList_AllBinaryLayer ← {𝕊 ⟨this, p_list, p_layerInterface⟩:
   l_list ← 0
   l_layerInterface ← 0
   l_index ← 0
-  jfirst_N69148 ← 0
+  jfirst_N69163 ← 0
   jrval ← 0
   {𝕤
     l_list ↩ p_list
     l_layerInterface ↩ p_layerInterface
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_list⟩) - 1)⟩)
-    jfirst_N69148 ↩ 1
+    jfirst_N69163 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69148)) @
-    jfirst_N69148 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69163)) @
+    jfirst_N69163 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_add_2__hOO ⟨this, (Jm_get_1__hI ⟨l_list, l_index⟩), l_layerInterface⟩)
+          (Jm_add_2__hOO__xCellPosition_AllBinaryLayer ⟨this, (Jm_get_1__hI ⟨l_list, l_index⟩), l_layerInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69148)) @
-            jfirst_N69148 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69163)) @
+            jfirst_N69163 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -120,13 +120,13 @@ DropCellPositionHistory__m_addAll_2__pOO ← {𝕊 ⟨this, p_list, p_layerInter
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DropCellPositionHistory__m_remove_1__pO ← {𝕊 ⟨this, p_cellPosition⟩:
+DropCellPositionHistory__m_remove_1__pO__xCellPosition ← {𝕊 ⟨this, p_cellPosition⟩:
   l_cellPosition ← 0
   l_index ← 0
   jrval ← 0
   {𝕤
     l_cellPosition ↩ p_cellPosition
-    l_index ↩ (Jm_indexOf_1__hO ⟨(DropCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
+    l_index ↩ (Jm_indexOf_1__hO__xCellPosition ⟨(DropCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_removeAt_1__hI ⟨(DropCellPositionHistory__uget_positionList ⟨this⟩), l_index⟩)
@@ -137,7 +137,7 @@ DropCellPositionHistory__m_remove_1__pO ← {𝕊 ⟨this, p_cellPosition⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DropCellPositionHistory__m_removeAll_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+DropCellPositionHistory__m_removeAll_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_index ← 0
   jrval ← 0
@@ -147,7 +147,7 @@ DropCellPositionHistory__m_removeAll_1__pO ← {𝕊 ⟨this, p_layerInterface�
     {𝕤
       {𝕤
         (l_index ≠ (- 1)) ◶ ⟨0, {𝕤
-          l_index ↩ (Jm_indexOf_1__hO ⟨(DropCellPositionHistory__uget_layerList ⟨this⟩), l_layerInterface⟩)
+          l_index ↩ (Jm_indexOf_1__hO__xAllBinaryLayer ⟨(DropCellPositionHistory__uget_layerList ⟨this⟩), l_layerInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -179,34 +179,34 @@ DropCellPositionHistory__m_clear_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DropCellPositionHistory__m_isCellPositionWithDrop_1__pO ← {𝕊 ⟨this, p_cellPosition⟩:
+DropCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition ← {𝕊 ⟨this, p_cellPosition⟩:
   l_cellPosition ← 0
   l_cellPosition ↩ p_cellPosition
-  (Jm_contains_1__hO ⟨(DropCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
+  (Jm_contains_1__hO__xCellPosition ⟨(DropCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
 }
-DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO ← {𝕊 ⟨this, p_list⟩:
+DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_index ← 0
-  jfirst_N69994 ← 0
+  jfirst_N70009 ← 0
   jrval ← 0
   {𝕤
     l_list ↩ p_list
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_list⟩) - 1)⟩)
-    jfirst_N69994 ↩ 1
+    jfirst_N70009 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69994)) @
-    jfirst_N69994 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70009)) @
+    jfirst_N70009 ↩ 0
     {𝕤
       (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
         {𝕤
           jrval ↩ 1
           "jR" ! 0
-        }⍟(0 ≠ (Jm_isCellPositionWithDrop_1__hO ⟨this, (Jm_get_1__hI ⟨l_list, l_index⟩)⟩)) @
+        }⍟(0 ≠ (Jm_isCellPositionWithDrop_1__hO__xCellPosition ⟨this, (Jm_get_1__hI ⟨l_list, l_index⟩)⟩)) @
           {𝕤
             l_index ↩ (Ji ⟨(l_index - 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N69994)) @
-          jfirst_N69994 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N70009)) @
+          jfirst_N70009 ↩ 0
         1
       }⟩ @
     } •_while_ ⊢ 1
@@ -214,21 +214,21 @@ DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO ← {𝕊 ⟨this, p_li
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DropCellPositionHistory__m_getCellPositionWithDrop_1__pO ← {𝕊 ⟨this, p_list⟩:
+DropCellPositionHistory__m_getCellPositionWithDrop_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_cellPosition ← 0
   l_index ← 0
-  jfirst_N70245 ← 0
+  jfirst_N70260 ← 0
   jrval ← 0
   {𝕤
     l_list ↩ p_list
     l_cellPosition ↩ 0
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_list⟩) - 1)⟩)
-    jfirst_N70245 ↩ 1
+    jfirst_N70260 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70245)) @
-    jfirst_N70245 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70260)) @
+    jfirst_N70260 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -239,11 +239,11 @@ DropCellPositionHistory__m_getCellPositionWithDrop_1__pO ← {𝕊 ⟨this, p_li
           {𝕤
             jrval ↩ l_cellPosition
             "jR" ! 0
-          }⍟(0 ≠ (Jm_isCellPositionWithDrop_1__hO ⟨this, l_cellPosition⟩)) @
+          }⍟(0 ≠ (Jm_isCellPositionWithDrop_1__hO__xCellPosition ⟨this, l_cellPosition⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70245)) @
-            jfirst_N70245 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70260)) @
+            jfirst_N70260 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -252,13 +252,13 @@ DropCellPositionHistory__m_getCellPositionWithDrop_1__pO ← {𝕊 ⟨this, p_li
     (Jgetf_NONE ⟨(DropCellPositionHistory__uget_cellPositionFactory ⟨this⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DropCellPositionHistory__m_getLayerInterface_1__pO ← {𝕊 ⟨this, p_cellPosition⟩:
+DropCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition ← {𝕊 ⟨this, p_cellPosition⟩:
   l_cellPosition ← 0
   l_index ← 0
   jrval ← 0
   {𝕤
     l_cellPosition ↩ p_cellPosition
-    l_index ↩ (Jm_indexOf_1__hO ⟨(DropCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
+    l_index ↩ (Jm_indexOf_1__hO__xCellPosition ⟨(DropCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
     "jR" ! 0 = jexc
     (l_index ≥ 0) ◶ ⟨{𝕤
       (AllBinaryLayer__sget_NULL_ALLBINARY_LAYER ⟨⟩)

@@ -70,46 +70,46 @@ WaypointCellPositionHistory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (WaypointCellPositionHistory__clinit ⟨⟩)
   (WaypointCellPositionHistory__sget_SINGLETON ⟨⟩)
 }
-WaypointCellPositionHistory__m_add_2__pOO ← {𝕊 ⟨this, p_cellPosition, p_layerInterface⟩:
+WaypointCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer ← {𝕊 ⟨this, p_cellPosition, p_layerInterface⟩:
   l_cellPosition ← 0
   l_layerInterface ← 0
   jrval ← 0
   {𝕤
     l_cellPosition ↩ p_cellPosition
     l_layerInterface ↩ p_layerInterface
-    (Jm_add_1__hO ⟨(WaypointCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
+    (Jm_add_1__hO__xCellPosition ⟨(WaypointCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(WaypointCellPositionHistory__uget_layerList ⟨this⟩), l_layerInterface⟩)
+    (Jm_add_1__hO__xAllBinaryLayer ⟨(WaypointCellPositionHistory__uget_layerList ⟨this⟩), l_layerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointCellPositionHistory__m_addList_2__pOO ← {𝕊 ⟨this, p_list, p_layerInterface⟩:
+WaypointCellPositionHistory__m_addList_2__pOO__xBasicArrayList_AllBinaryLayer ← {𝕊 ⟨this, p_list, p_layerInterface⟩:
   l_list ← 0
   l_layerInterface ← 0
   l_index ← 0
-  jfirst_N68961 ← 0
+  jfirst_N68976 ← 0
   jrval ← 0
   {𝕤
     l_list ↩ p_list
     l_layerInterface ↩ p_layerInterface
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_list⟩) - 1)⟩)
-    jfirst_N68961 ↩ 1
+    jfirst_N68976 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N68961)) @
-    jfirst_N68961 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N68976)) @
+    jfirst_N68976 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_add_2__hOO ⟨this, (Jm_get_1__hI ⟨l_list, l_index⟩), l_layerInterface⟩)
+          (Jm_add_2__hOO__xCellPosition_AllBinaryLayer ⟨this, (Jm_get_1__hI ⟨l_list, l_index⟩), l_layerInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N68961)) @
-            jfirst_N68961 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N68976)) @
+            jfirst_N68976 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -118,13 +118,13 @@ WaypointCellPositionHistory__m_addList_2__pOO ← {𝕊 ⟨this, p_list, p_layer
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointCellPositionHistory__m_remove_1__pO ← {𝕊 ⟨this, p_cellPosition⟩:
+WaypointCellPositionHistory__m_remove_1__pO__xCellPosition ← {𝕊 ⟨this, p_cellPosition⟩:
   l_cellPosition ← 0
   l_index ← 0
   jrval ← 0
   {𝕤
     l_cellPosition ↩ p_cellPosition
-    l_index ↩ (Jm_indexOf_1__hO ⟨(WaypointCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
+    l_index ↩ (Jm_indexOf_1__hO__xCellPosition ⟨(WaypointCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_removeAt_1__hI ⟨(WaypointCellPositionHistory__uget_positionList ⟨this⟩), l_index⟩)
@@ -135,7 +135,7 @@ WaypointCellPositionHistory__m_remove_1__pO ← {𝕊 ⟨this, p_cellPosition⟩
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointCellPositionHistory__m_removeLayer_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+WaypointCellPositionHistory__m_removeLayer_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_index ← 0
   jrval ← 0
@@ -145,7 +145,7 @@ WaypointCellPositionHistory__m_removeLayer_1__pO ← {𝕊 ⟨this, p_layerInter
     {𝕤
       {𝕤
         (l_index ≠ (- 1)) ◶ ⟨0, {𝕤
-          l_index ↩ (Jm_indexOf_1__hO ⟨(WaypointCellPositionHistory__uget_layerList ⟨this⟩), l_layerInterface⟩)
+          l_index ↩ (Jm_indexOf_1__hO__xAllBinaryLayer ⟨(WaypointCellPositionHistory__uget_layerList ⟨this⟩), l_layerInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -177,34 +177,34 @@ WaypointCellPositionHistory__m_clear_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO ← {𝕊 ⟨this, p_cellPosition⟩:
+WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition ← {𝕊 ⟨this, p_cellPosition⟩:
   l_cellPosition ← 0
   l_cellPosition ↩ p_cellPosition
-  (Jm_contains_1__hO ⟨(WaypointCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
+  (Jm_contains_1__hO__xCellPosition ⟨(WaypointCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
 }
-WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO ← {𝕊 ⟨this, p_list⟩:
+WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_index ← 0
-  jfirst_N69772 ← 0
+  jfirst_N69787 ← 0
   jrval ← 0
   {𝕤
     l_list ↩ p_list
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_list⟩) - 1)⟩)
-    jfirst_N69772 ↩ 1
+    jfirst_N69787 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69772)) @
-    jfirst_N69772 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69787)) @
+    jfirst_N69787 ↩ 0
     {𝕤
       (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
         {𝕤
           jrval ↩ 1
           "jR" ! 0
-        }⍟(0 ≠ (Jm_isCellPositionWithDrop_1__hO ⟨this, (Jm_get_1__hI ⟨l_list, l_index⟩)⟩)) @
+        }⍟(0 ≠ (Jm_isCellPositionWithDrop_1__hO__xCellPosition ⟨this, (Jm_get_1__hI ⟨l_list, l_index⟩)⟩)) @
           {𝕤
             l_index ↩ (Ji ⟨(l_index - 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N69772)) @
-          jfirst_N69772 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N69787)) @
+          jfirst_N69787 ↩ 0
         1
       }⟩ @
     } •_while_ ⊢ 1
@@ -212,13 +212,13 @@ WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO ← {𝕊 ⟨this, 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointCellPositionHistory__m_getLayerInterface_1__pO ← {𝕊 ⟨this, p_cellPosition⟩:
+WaypointCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition ← {𝕊 ⟨this, p_cellPosition⟩:
   l_cellPosition ← 0
   l_index ← 0
   jrval ← 0
   {𝕤
     l_cellPosition ↩ p_cellPosition
-    l_index ↩ (Jm_indexOf_1__hO ⟨(WaypointCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
+    l_index ↩ (Jm_indexOf_1__hO__xCellPosition ⟨(WaypointCellPositionHistory__uget_positionList ⟨this⟩), l_cellPosition⟩)
     "jR" ! 0 = jexc
     (l_index ≥ 0) ◶ ⟨{𝕤
       (AllBinaryLayer__sget_NULL_ALLBINARY_LAYER ⟨⟩)

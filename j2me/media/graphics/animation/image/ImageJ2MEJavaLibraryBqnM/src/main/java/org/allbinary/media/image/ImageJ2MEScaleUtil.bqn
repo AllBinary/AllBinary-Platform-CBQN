@@ -63,13 +63,13 @@ ImageJ2MEScaleUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageJ2MEScaleUtil__m_scaleArray_3__pAII ← {𝕊 ⟨this, p_images, p_width, p_height⟩:
+ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int ← {𝕊 ⟨this, p_images, p_width, p_height⟩:
   l_images ← 0
   l_width ← 0
   l_height ← 0
   l_scaledImages ← 0
   l_index ← 0
-  jfirst_N70315 ← 0
+  jfirst_N70342 ← 0
   jrval ← 0
   {𝕤
     l_images ↩ p_images
@@ -78,8 +78,8 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII ← {𝕊 ⟨this, p_images, p_width, p
     l_scaledImages ↩ (Jr_newArray ⟨(Jr_alen ⟨l_images⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Jr_alen ⟨l_images⟩)
-    jfirst_N70315 ↩ 1
-    jfirst_N70315 ↩ 0
+    jfirst_N70342 ↩ 1
+    jfirst_N70342 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -87,7 +87,7 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII ← {𝕊 ⟨this, p_images, p_width, p
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N70315 ↩ 0
+            jfirst_N70342 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -96,7 +96,7 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII ← {𝕊 ⟨this, p_images, p_width, p
     l_scaledImages
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageJ2MEScaleUtil__m_scale_3__pOII ← {𝕊 ⟨this, p_image, p_width, p_height⟩:
+ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int ← {𝕊 ⟨this, p_image, p_width, p_height⟩:
   l_image ← 0
   l_width ← 0
   l_height ← 0
@@ -110,9 +110,9 @@ ImageJ2MEScaleUtil__m_scale_3__pOII ← {𝕊 ⟨this, p_image, p_width, p_heigh
   l_dx ← 0
   l_dy ← 0
   l_index ← 0
-  jfirst_N71158 ← 0
+  jfirst_N71185 ← 0
   l_index2 ← 0
-  jfirst_N71217 ← 0
+  jfirst_N71244 ← 0
   l_scaledImage ← 0
   jrval ← 0
   {𝕤
@@ -125,7 +125,7 @@ ImageJ2MEScaleUtil__m_scale_3__pOII ← {𝕊 ⟨this, p_image, p_width, p_heigh
     "jR" ! 0 = jexc
     l_originalData ↩ (Jr_newArray ⟨(Ji ⟨(Jr_imul ⟨(Jm_getWidth_0 ⟨l_image⟩), (Jm_getHeight_0 ⟨l_image⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_getRGB_7__hAIIIIII ⟨l_image, l_originalData, 0, (Jm_getWidth_0 ⟨l_image⟩), 0, 0, (Jm_getWidth_0 ⟨l_image⟩), (Jm_getHeight_0 ⟨l_image⟩)⟩)
+    (Jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int ⟨l_image, l_originalData, 0, (Jm_getWidth_0 ⟨l_image⟩), 0, 0, (Jm_getWidth_0 ⟨l_image⟩), (Jm_getHeight_0 ⟨l_image⟩)⟩)
     "jR" ! 0 = jexc
     l_scaledData ↩ (Jr_newArray ⟨(Ji ⟨(Jr_imul ⟨l_width, l_height⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -135,15 +135,15 @@ ImageJ2MEScaleUtil__m_scale_3__pOII ← {𝕊 ⟨this, p_image, p_width, p_heigh
     l_dx ↩ 0
     l_dy ↩ 0
     l_index ↩ l_height
-    jfirst_N71158 ↩ 1
-    jfirst_N71158 ↩ 0
+    jfirst_N71185 ↩ 1
+    jfirst_N71185 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
           l_dy ↩ (Jishr ⟨(Ji ⟨(Jr_imul ⟨l_index, l_heightRatioFactor⟩)⟩), 3⟩)
           l_index2 ↩ l_width
-          jfirst_N71217 ↩ 1
-          jfirst_N71217 ↩ 0
+          jfirst_N71244 ↩ 1
+          jfirst_N71244 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ ((l_index2 ↩ (Ji ⟨l_index2 - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -152,7 +152,7 @@ ImageJ2MEScaleUtil__m_scale_3__pOII ← {𝕊 ⟨this, p_image, p_width, p_heigh
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                  jfirst_N71217 ↩ 0
+                  jfirst_N71244 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -160,13 +160,13 @@ ImageJ2MEScaleUtil__m_scale_3__pOII ← {𝕊 ⟨this, p_image, p_width, p_heigh
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N71158 ↩ 0
+            jfirst_N71185 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    l_scaledImage ↩ (Image__s_createRGBImage_4__hAIIZ ⟨l_scaledData, l_width, l_height, 1⟩)
+    l_scaledImage ↩ (Image__s_createRGBImage_4__hAIIZ__xintA_int_int_boolean ⟨l_scaledData, l_width, l_height, 1⟩)
     "jR" ! 0 = jexc
     l_scaledImage
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

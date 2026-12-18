@@ -150,7 +150,7 @@ ViewHelper__m_getTransformInfoInterface_0 ← {𝕊 ⟨this⟩:
 ViewHelper__m_getTransformDocumentInterface_0 ← {𝕊 ⟨this⟩:
   0
 }
-ViewHelper__m_setTransformDocumentInterface_1__pO ← {𝕊 ⟨this, p_viewDocumentInterface⟩:
+ViewHelper__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface ← {𝕊 ⟨this, p_viewDocumentInterface⟩:
   l_viewDocumentInterface ← 0
   l_viewDocumentInterface ↩ p_viewDocumentInterface
   0

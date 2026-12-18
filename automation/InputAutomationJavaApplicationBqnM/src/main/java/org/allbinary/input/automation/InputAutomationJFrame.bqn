@@ -64,7 +64,7 @@ InputAutomationJFrame__init_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(InputAutomationJFrame__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_7f2fcca1f9c83867"⟩)⟩), (Jr_strOf ⟨l_url⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(InputAutomationJFrame__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (InputAutomationJFrame__uset_helpSet ⟨this, (Jm_getHelpSet_1__hO ⟨(JavaHelpUtil__s_getInstance_0 ⟨⟩), l_url⟩)⟩)
+    (InputAutomationJFrame__uset_helpSet ⟨this, (Jm_getHelpSet_1__hO__xURL ⟨(JavaHelpUtil__s_getInstance_0 ⟨⟩), l_url⟩)⟩)
     "jR" ! 0 = jexc
     l_url ↩ (Jm_getResource_1__hS ⟨(Jr_classNameOf ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_2086a6ed39c9b3af"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -88,7 +88,7 @@ InputAutomationJFrame__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame__m_helpSetAdded_1__pO ← {𝕊 ⟨this, p_helpSetEvent⟩:
+InputAutomationJFrame__m_helpSetAdded_1__pO__xHelpSetEvent ← {𝕊 ⟨this, p_helpSetEvent⟩:
   l_helpSetEvent ← 0
   jrval ← 0
   {𝕤
@@ -98,7 +98,7 @@ InputAutomationJFrame__m_helpSetAdded_1__pO ← {𝕊 ⟨this, p_helpSetEvent⟩
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame__m_helpSetRemoved_1__pO ← {𝕊 ⟨this, p_helpSetEvent⟩:
+InputAutomationJFrame__m_helpSetRemoved_1__pO__xHelpSetEvent ← {𝕊 ⟨this, p_helpSetEvent⟩:
   l_helpSetEvent ← 0
   jrval ← 0
   {𝕤
@@ -180,55 +180,55 @@ InputAutomationJFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (InputAutomationJFrame__uset_aboutJMenuItem ⟨this, (JMenuItem__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMinimumSize_1__hO ⟨(InputAutomationJFrame__uget_noModuleSelectedJDialog ⟨this⟩), (Dimension__new_2 ⟨200, 100⟩)⟩)
+    (Jm_setMinimumSize_1__hO__xDimension ⟨(InputAutomationJFrame__uget_noModuleSelectedJDialog ⟨this⟩), (Dimension__new_2 ⟨200, 100⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(InputAutomationJFrame__uget_noModuleSelectedJLabel ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_a886995aa7ec1798"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_noModuleSelectedJDialogLayout ↩ (GroupLayout__new_1 ⟨(Jm_getContentPane_0 ⟨(InputAutomationJFrame__uget_noModuleSelectedJDialog ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(Jm_getContentPane_0 ⟨(InputAutomationJFrame__uget_noModuleSelectedJDialog ⟨this⟩)⟩), l_noModuleSelectedJDialogLayout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(Jm_getContentPane_0 ⟨(InputAutomationJFrame__uget_noModuleSelectedJDialog ⟨this⟩)⟩), l_noModuleSelectedJDialogLayout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_noModuleSelectedJDialogLayout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_noModuleSelectedJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_2__hUI ⟨(Jm_addComponent_1__hO ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_noModuleSelectedJDialogLayout⟩)⟩), (InputAutomationJFrame__uget_noModuleSelectedJLabel ⟨this⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_noModuleSelectedJDialogLayout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_noModuleSelectedJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_2__hUI ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_noModuleSelectedJDialogLayout⟩)⟩), (InputAutomationJFrame__uget_noModuleSelectedJLabel ⟨this⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setVerticalGroup_1__hU ⟨l_noModuleSelectedJDialogLayout, (Jm_addComponent_5__hOUUII ⟨(Jm_createParallelGroup_1__hU ⟨l_noModuleSelectedJDialogLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (InputAutomationJFrame__uget_noModuleSelectedJLabel ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 48, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (InputAutomationJFrame__u_setDefaultCloseOperation_1__hU ⟨this, (WindowConstants__sget_EXIT_ON_CLOSE ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMinimumSize_1__hO ⟨this, (Dimension__new_2 ⟨325, 215⟩)⟩)
+    (Jm_setMinimumSize_1__hO__xDimension ⟨this, (Dimension__new_2 ⟨325, 215⟩)⟩)
     "jR" ! 0 = jexc
     (InputAutomationJFrame__u_setResizable_1__hZ ⟨this, 0⟩)
     "jR" ! 0 = jexc
-    (InputAutomationJFrame__u_addWindowFocusListener_1__hO ⟨this, (InputAutomationJFrame_1__new_1 ⟨this⟩)⟩)
+    (InputAutomationJFrame__u_addWindowFocusListener_1__hO__xWindowFocusListener ⟨this, (InputAutomationJFrame_1__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (InputAutomationJFrame__u_addFocusListener_1__hO ⟨this, (InputAutomationJFrame_2__new_1 ⟨this⟩)⟩)
+    (InputAutomationJFrame__u_addFocusListener_1__hO__xFocusAdapter ⟨this, (InputAutomationJFrame_2__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMinimumSize_1__hO ⟨(InputAutomationJFrame__uget_gameRobotJTabbedPane ⟨this⟩), (Dimension__new_2 ⟨320, 200⟩)⟩)
+    (Jm_setMinimumSize_1__hO__xDimension ⟨(InputAutomationJFrame__uget_gameRobotJTabbedPane ⟨this⟩), (Dimension__new_2 ⟨320, 200⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMinimumSize_1__hO ⟨(InputAutomationJFrame__uget_inputAutomationModuleJList ⟨this⟩), (Dimension__new_2 ⟨200, 0⟩)⟩)
+    (Jm_setMinimumSize_1__hO__xDimension ⟨(InputAutomationJFrame__uget_inputAutomationModuleJList ⟨this⟩), (Dimension__new_2 ⟨200, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addListSelectionListener_1__hO ⟨(InputAutomationJFrame__uget_inputAutomationModuleJList ⟨this⟩), (InputAutomationJFrame_3__new_1 ⟨this⟩)⟩)
+    (Jm_addListSelectionListener_1__hO__xListSelectionListener ⟨(InputAutomationJFrame__uget_inputAutomationModuleJList ⟨this⟩), (InputAutomationJFrame_3__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setViewportView_1__hO ⟨(InputAutomationJFrame__uget_jScrollPane1 ⟨this⟩), (InputAutomationJFrame__uget_inputAutomationModuleJList ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_inputAutomationModuleJPanelLayout ↩ (GroupLayout__new_1 ⟨(InputAutomationJFrame__uget_inputAutomationModuleJPanel ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(InputAutomationJFrame__uget_inputAutomationModuleJPanel ⟨this⟩), l_inputAutomationModuleJPanelLayout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(InputAutomationJFrame__uget_inputAutomationModuleJPanel ⟨this⟩), l_inputAutomationModuleJPanelLayout⟩)
     "jR" ! 0 = jexc
     (Jm_setHorizontalGroup_1__hU ⟨l_inputAutomationModuleJPanelLayout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_inputAutomationModuleJPanelLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_2__hII ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_createSequentialGroup_0 ⟨l_inputAutomationModuleJPanelLayout⟩), (InputAutomationJFrame__uget_jScrollPane1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 199, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), 367, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setVerticalGroup_1__hU ⟨l_inputAutomationModuleJPanelLayout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_inputAutomationModuleJPanelLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_2__hUI ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_createSequentialGroup_0 ⟨l_inputAutomationModuleJPanelLayout⟩), (InputAutomationJFrame__uget_jScrollPane1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 330, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addTab_2__hSO ⟨(InputAutomationJFrame__uget_gameRobotJTabbedPane ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_5a2c5f634d1becac"⟩)⟩), (InputAutomationJFrame__uget_inputAutomationModuleJPanel ⟨this⟩)⟩)
+    (Jm_addTab_2__hSO__xString_JPanel ⟨(InputAutomationJFrame__uget_gameRobotJTabbedPane ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_5a2c5f634d1becac"⟩)⟩), (InputAutomationJFrame__uget_inputAutomationModuleJPanel ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_automationModuleConfigurationJPanelLayout ↩ (GroupLayout__new_1 ⟨(InputAutomationJFrame__uget_automationModuleConfigurationJPanel ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(InputAutomationJFrame__uget_automationModuleConfigurationJPanel ⟨this⟩), l_automationModuleConfigurationJPanelLayout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(InputAutomationJFrame__uget_automationModuleConfigurationJPanel ⟨this⟩), l_automationModuleConfigurationJPanelLayout⟩)
     "jR" ! 0 = jexc
     (Jm_setHorizontalGroup_1__hU ⟨l_automationModuleConfigurationJPanelLayout, (Jm_addGap_3__hIII ⟨(Jm_createParallelGroup_1__hU ⟨l_automationModuleConfigurationJPanelLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), 0, 566, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setVerticalGroup_1__hU ⟨l_automationModuleConfigurationJPanelLayout, (Jm_addGap_3__hIII ⟨(Jm_createParallelGroup_1__hU ⟨l_automationModuleConfigurationJPanelLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), 0, 334, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addTab_2__hSO ⟨(InputAutomationJFrame__uget_gameRobotJTabbedPane ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_2fa2f8fae260cfef"⟩)⟩), (InputAutomationJFrame__uget_automationModuleConfigurationJPanel ⟨this⟩)⟩)
+    (Jm_addTab_2__hSO__xString_JPanel ⟨(InputAutomationJFrame__uget_gameRobotJTabbedPane ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_2fa2f8fae260cfef"⟩)⟩), (InputAutomationJFrame__uget_automationModuleConfigurationJPanel ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(InputAutomationJFrame__uget_processingJMenu ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_185f3de5ca119b56"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -236,13 +236,13 @@ InputAutomationJFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(InputAutomationJFrame__uget_startJMenuItem ⟨this⟩), (Jgetf_START ⟨(InputAutomationJFrame__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(InputAutomationJFrame__uget_startJMenuItem ⟨this⟩), (InputAutomationJFrame_4__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(InputAutomationJFrame__uget_startJMenuItem ⟨this⟩), (InputAutomationJFrame_4__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(InputAutomationJFrame__uget_processingJMenu ⟨this⟩), (InputAutomationJFrame__uget_startJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(InputAutomationJFrame__uget_stopJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_c08517d2de686fb9"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(InputAutomationJFrame__uget_stopJMenuItem ⟨this⟩), (InputAutomationJFrame_5__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(InputAutomationJFrame__uget_stopJMenuItem ⟨this⟩), (InputAutomationJFrame_5__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(InputAutomationJFrame__uget_processingJMenu ⟨this⟩), (InputAutomationJFrame__uget_stopJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -250,7 +250,7 @@ InputAutomationJFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(InputAutomationJFrame__uget_optionsJMenu ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_bf9c01cb89a5c222"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(InputAutomationJFrame__uget_optionsJMenu ⟨this⟩), (InputAutomationJFrame_6__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(InputAutomationJFrame__uget_optionsJMenu ⟨this⟩), (InputAutomationJFrame_6__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setSelected_1__hZ ⟨(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem ⟨this⟩), 1⟩)
     "jR" ! 0 = jexc
@@ -258,7 +258,7 @@ InputAutomationJFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setLabel_1__hS ⟨(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_a7a3805530530825"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem ⟨this⟩), (InputAutomationJFrame_7__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem ⟨this⟩), (InputAutomationJFrame_7__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(InputAutomationJFrame__uget_optionsJMenu ⟨this⟩), (InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -268,31 +268,31 @@ InputAutomationJFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(InputAutomationJFrame__uget_helpJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_6c774be7dae6cd53"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(InputAutomationJFrame__uget_helpJMenuItem ⟨this⟩), (InputAutomationJFrame_8__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(InputAutomationJFrame__uget_helpJMenuItem ⟨this⟩), (InputAutomationJFrame_8__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(InputAutomationJFrame__uget_toolsJMenu ⟨this⟩), (InputAutomationJFrame__uget_helpJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(InputAutomationJFrame__uget_updatesJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f67aabd47723a86b"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(InputAutomationJFrame__uget_updatesJMenuItem ⟨this⟩), (InputAutomationJFrame_9__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(InputAutomationJFrame__uget_updatesJMenuItem ⟨this⟩), (InputAutomationJFrame_9__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(InputAutomationJFrame__uget_toolsJMenu ⟨this⟩), (InputAutomationJFrame__uget_updatesJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(InputAutomationJFrame__uget_subscriptionJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_829dbf6c54616ca5"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(InputAutomationJFrame__uget_subscriptionJMenuItem ⟨this⟩), (InputAutomationJFrame_10__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(InputAutomationJFrame__uget_subscriptionJMenuItem ⟨this⟩), (InputAutomationJFrame_10__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(InputAutomationJFrame__uget_toolsJMenu ⟨this⟩), (InputAutomationJFrame__uget_subscriptionJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(InputAutomationJFrame__uget_modulesJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_159a15c260fba4b3"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(InputAutomationJFrame__uget_modulesJMenuItem ⟨this⟩), (InputAutomationJFrame_11__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(InputAutomationJFrame__uget_modulesJMenuItem ⟨this⟩), (InputAutomationJFrame_11__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(InputAutomationJFrame__uget_toolsJMenu ⟨this⟩), (InputAutomationJFrame__uget_modulesJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(InputAutomationJFrame__uget_aboutJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_39e567d1a0945354"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(InputAutomationJFrame__uget_aboutJMenuItem ⟨this⟩), (InputAutomationJFrame_12__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(InputAutomationJFrame__uget_aboutJMenuItem ⟨this⟩), (InputAutomationJFrame_12__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(InputAutomationJFrame__uget_toolsJMenu ⟨this⟩), (InputAutomationJFrame__uget_aboutJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -302,7 +302,7 @@ InputAutomationJFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_layout ↩ (GroupLayout__new_1 ⟨(InputAutomationJFrame__u_getContentPane_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(InputAutomationJFrame__u_getContentPane_0 ⟨this⟩), l_layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(InputAutomationJFrame__u_getContentPane_0 ⟨this⟩), l_layout⟩)
     "jR" ! 0 = jexc
     (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addComponent_5__hOUUII ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (InputAutomationJFrame__uget_gameRobotJTabbedPane ⟨this⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 571, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -313,7 +313,7 @@ InputAutomationJFrame__m_initComponents_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_e ← 0
   jrval ← 0
@@ -339,7 +339,7 @@ InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO ← {𝕊 �
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_e ← 0
   jrval ← 0
@@ -365,7 +365,7 @@ InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_textJDialog ← 0
   jrval ← 0
@@ -380,7 +380,7 @@ InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_e ← 0
   jrval ← 0
@@ -406,7 +406,7 @@ InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -416,17 +416,17 @@ InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-InputAutomationJFrame__m_formWindowLostFocus_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame__m_formWindowLostFocus_1__pO__xAwtWindowEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -436,7 +436,7 @@ InputAutomationJFrame__m_formWindowLostFocus_1__pO ← {𝕊 ⟨this, p_evt⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame__m_formWindowGainedFocus_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame__m_formWindowGainedFocus_1__pO__xAwtWindowEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -452,17 +452,17 @@ InputAutomationJFrame__m_formWindowGainedFocus_1__pO ← {𝕊 ⟨this, p_evt⟩
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame__m_formFocusLost_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame__m_formFocusLost_1__pO__xAwtFocusEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-InputAutomationJFrame__m_formFocusGained_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame__m_formFocusGained_1__pO__xAwtFocusEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO__xListSelectionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_gameAutomationRobotModuleNameString ← 0
   l_layout ← 0
@@ -529,7 +529,7 @@ InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO ← {𝕊 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -546,7 +546,7 @@ InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_e ← 0
   jrval ← 0
@@ -644,11 +644,11 @@ InputAutomationJFrame__s_create_1__pO ← {𝕊 ⟨p_inputAutomationBundleActiva
     "jR" ! 0 = jexc
     (Jm_setWebappPath_1__hS ⟨l_appUrlGlobals, (Jr_str ⟨(Jr_lit ⟨"jls_cd08584604935059"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (URLGLOBALS__s_init_1__hO ⟨l_appUrlGlobals⟩)
+    (URLGLOBALS__s_init_1__hO__xAppUrlGlobals ⟨l_appUrlGlobals⟩)
     "jR" ! 0 = jexc
     (WebappClassLoaderInfo__s_setLoader_1__hU ⟨(Jm_getClassLoader_0 ⟨(Jr_classNameOf ⟨l_appUrlGlobals⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (EventQueue__s_invokeLater_1__hO ⟨(InputAutomationJFrame_13__new_2 ⟨0, l_inputAutomationBundleActivatorListenerInterface⟩)⟩)
+    (EventQueue__s_invokeLater_1__hO__xARunnable ⟨(InputAutomationJFrame_13__new_2 ⟨0, l_inputAutomationBundleActivatorListenerInterface⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -667,13 +667,13 @@ InputAutomationJFrame__s_main_1__pA ← {𝕊 ⟨p_args⟩:
 InputAutomationJFrame__m_getAutomationModuleConfigurationJPanel_0 ← {𝕊 ⟨this⟩:
   (InputAutomationJFrame__uget_automationModuleConfigurationJPanel ⟨this⟩)
 }
-InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO ← {𝕊 ⟨this, p_automationModuleConfigurationJPanel⟩:
+InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO__xJPanel ← {𝕊 ⟨this, p_automationModuleConfigurationJPanel⟩:
   l_automationModuleConfigurationJPanel ← 0
   l_automationModuleConfigurationJPanel ↩ p_automationModuleConfigurationJPanel
   (InputAutomationJFrame__uset_automationModuleConfigurationJPanel ⟨this, l_automationModuleConfigurationJPanel⟩)
   0
 }
-InputAutomationJFrame__m_onAdd_1__pO ← {𝕊 ⟨this, p_inputAutomationRobotChangeEvent⟩:
+InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationRobotChangeEvent ← {𝕊 ⟨this, p_inputAutomationRobotChangeEvent⟩:
   l_inputAutomationRobotChangeEvent ← 0
   l_e ← 0
   jrval ← 0
@@ -703,7 +703,7 @@ InputAutomationJFrame__m_onAdd_1__pO ← {𝕊 ⟨this, p_inputAutomationRobotCh
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame__m_onRemove_1__pO ← {𝕊 ⟨this, p_inputAutomationRobotChangeEvent⟩:
+InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationRobotChangeEvent ← {𝕊 ⟨this, p_inputAutomationRobotChangeEvent⟩:
   l_inputAutomationRobotChangeEvent ← 0
   l_e ← 0
   jrval ← 0
@@ -733,7 +733,7 @@ InputAutomationJFrame__m_onRemove_1__pO ← {𝕊 ⟨this, p_inputAutomationRobo
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame__m_onAdd_1__pO ← {𝕊 ⟨this, p_inputAutomationConfigurationChangeEvent⟩:
+InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationConfigurationModuleChangeEvent ← {𝕊 ⟨this, p_inputAutomationConfigurationChangeEvent⟩:
   l_inputAutomationConfigurationChangeEvent ← 0
   l_e ← 0
   jrval ← 0
@@ -767,7 +767,7 @@ InputAutomationJFrame__m_onAdd_1__pO ← {𝕊 ⟨this, p_inputAutomationConfigu
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame__m_onRemove_1__pO ← {𝕊 ⟨this, p_inputAutomationConfigurationChangeEvent⟩:
+InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationConfigurationModuleChangeEvent ← {𝕊 ⟨this, p_inputAutomationConfigurationChangeEvent⟩:
   l_inputAutomationConfigurationChangeEvent ← 0
   l_inputAutomationConfiguration ← 0
   l_inputAutomationModuleConfigurationList ← 0
@@ -858,22 +858,22 @@ InputAutomationJFrame_1__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame_1__m_windowGainedFocus_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame_1__m_windowGainedFocus_1__pO__xAwtWindowEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU ⟨this, l_evt⟩)
+    (InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame_1__m_windowLostFocus_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame_1__m_windowLostFocus_1__pO__xAwtWindowEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (InputAutomationJFrame_1__u_formWindowLostFocus_1__hU ⟨this, l_evt⟩)
+    (InputAutomationJFrame_1__u_formWindowLostFocus_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -900,22 +900,22 @@ InputAutomationJFrame_2__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame_2__m_focusGained_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame_2__m_focusGained_1__pO__xAwtFocusEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (InputAutomationJFrame_2__u_formFocusGained_1__hU ⟨this, l_evt⟩)
+    (InputAutomationJFrame_2__u_formFocusGained_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame_2__m_focusLost_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame_2__m_focusLost_1__pO__xAwtFocusEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (InputAutomationJFrame_2__u_formFocusLost_1__hU ⟨this, l_evt⟩)
+    (InputAutomationJFrame_2__u_formFocusLost_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -942,12 +942,12 @@ InputAutomationJFrame_3__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame_3__m_valueChanged_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame_3__m_valueChanged_1__pO__xListSelectionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU ⟨this, l_evt⟩)
+    (InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -974,12 +974,12 @@ InputAutomationJFrame_4__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame_4__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame_4__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1006,12 +1006,12 @@ InputAutomationJFrame_5__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame_5__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame_5__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1038,12 +1038,12 @@ InputAutomationJFrame_6__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame_6__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame_6__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU ⟨this, l_evt⟩)
+    (InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1070,12 +1070,12 @@ InputAutomationJFrame_7__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame_7__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame_7__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1102,12 +1102,12 @@ InputAutomationJFrame_8__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame_8__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame_8__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1134,12 +1134,12 @@ InputAutomationJFrame_9__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame_9__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame_9__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1166,12 +1166,12 @@ InputAutomationJFrame_10__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame_10__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame_10__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1198,12 +1198,12 @@ InputAutomationJFrame_11__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame_11__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame_11__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1230,12 +1230,12 @@ InputAutomationJFrame_12__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationJFrame_12__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+InputAutomationJFrame_12__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU ⟨this, l_evt⟩)
+    (InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU__xAwtWindowEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

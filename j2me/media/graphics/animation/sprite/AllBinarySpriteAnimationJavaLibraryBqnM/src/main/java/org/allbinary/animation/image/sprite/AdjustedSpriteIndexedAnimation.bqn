@@ -63,7 +63,7 @@ AdjustedSpriteIndexedAnimation__new_6 ← {𝕊 ⟨p_sprite, p_image, p_basicCol
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII ← {𝕊 ⟨this, p_graphics, p_frame, p_x, p_y⟩:
+AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int ← {𝕊 ⟨this, p_graphics, p_frame, p_x, p_y⟩:
   l_graphics ← 0
   l_frame ← 0
   l_x ← 0
@@ -78,12 +78,12 @@ AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII ← {𝕊 ⟨this, p_graph
     "jR" ! 0 = jexc
     (Jm_setPosition_2__hII ⟨(AdjustedSpriteIndexedAnimation__uget_sprite ⟨this⟩), (Ji ⟨(+´ ⟨l_x, (AdjustedSpriteIndexedAnimation__uget_dx ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨l_y, (AdjustedSpriteIndexedAnimation__uget_dy ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (SpriteIndexedAnimation__m_paint_1__hO ⟨this, l_graphics⟩)
+    (SpriteIndexedAnimation__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_g, p_x, p_y⟩:
+AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_g, p_x, p_y⟩:
   l_g ← 0
   l_x ← 0
   l_y ← 0
@@ -94,19 +94,19 @@ AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_g, p_x, p
     l_y ↩ p_y
     (Jm_setPosition_2__hII ⟨(AdjustedSpriteIndexedAnimation__uget_sprite ⟨this⟩), (Ji ⟨(+´ ⟨l_x, (AdjustedSpriteIndexedAnimation__uget_dx ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨l_y, (AdjustedSpriteIndexedAnimation__uget_dy ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (SpriteIndexedAnimation__m_paint_1__hO ⟨this, l_g⟩)
+    (SpriteIndexedAnimation__m_paint_1__hO__xGraphics ⟨this, l_g⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdjustedSpriteIndexedAnimation__m_paint_1__pO ← {𝕊 ⟨this, p_g⟩:
+AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_g⟩:
   l_g ← 0
   jrval ← 0
   {𝕤
     l_g ↩ p_g
     (Jm_setPosition_2__hII ⟨(AdjustedSpriteIndexedAnimation__uget_sprite ⟨this⟩), (AdjustedSpriteIndexedAnimation__uget_dx ⟨this⟩), (AdjustedSpriteIndexedAnimation__uget_dy ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (SpriteIndexedAnimation__m_paint_1__hO ⟨this, l_g⟩)
+    (SpriteIndexedAnimation__m_paint_1__hO__xGraphics ⟨this, l_g⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

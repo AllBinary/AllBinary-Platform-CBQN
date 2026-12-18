@@ -65,7 +65,7 @@ ImageArrayRotationAnimationPool__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ImageArrayRotationAnimationPool__clinit ⟨⟩)
   (ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL ⟨⟩)
 }
-ImageArrayRotationAnimationPool__m_remove_1__pO ← {𝕊 ⟨this, p_key⟩:
+ImageArrayRotationAnimationPool__m_remove_1__pO__xAny ← {𝕊 ⟨this, p_key⟩:
   l_key ← 0
   l_cacheableInterface ← 0
   l_allBinaryImageRotationAnimationInfo ← 0
@@ -73,7 +73,7 @@ ImageArrayRotationAnimationPool__m_remove_1__pO ← {𝕊 ⟨this, p_key⟩:
   jrval ← 0
   {𝕤
     l_key ↩ p_key
-    l_cacheableInterface ↩ (BasicArrayListResetablePool__m_remove_1__hO ⟨this, l_key⟩)
+    l_cacheableInterface ↩ (BasicArrayListResetablePool__m_remove_1__hO__xAny ⟨this, l_key⟩)
     "jR" ! 0 = jexc
     l_allBinaryImageRotationAnimationInfo ↩ l_key
     l_imageArrayRotationAnimationCacheable ↩ l_cacheableInterface

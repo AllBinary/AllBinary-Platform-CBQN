@@ -90,7 +90,7 @@ OpenGLESGL10Image__m_initVertices_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESGL10Image__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
+OpenGLESGL10Image__m_set_1__pO__xGL ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_gl10 ← 0
   jrval ← 0
@@ -105,11 +105,11 @@ OpenGLESGL10Image__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
       (OpenGLESGL10Image__uset_openGLESImageDraw ⟨this, (OpenGLESGL10Image__uget_realOpenGLESImageDraw ⟨this⟩)⟩)
       (Jm_logError_2__hOO ⟨(OpenGLLogUtil__s_getInstance_0 ⟨⟩), l_gl10, this⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (OpenGLESImage__m_initTexture_1__hO ⟨this, l_gl10⟩)) @
+    }⍟(0 ≠ (OpenGLESImage__m_initTexture_1__hO__xGL10 ⟨this, l_gl10⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII ← {𝕊 ⟨this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z⟩:
+OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int ← {𝕊 ⟨this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z⟩:
   l_gl ← 0
   l_viewHeight ← 0
   l_x_src ← 0
@@ -130,12 +130,12 @@ OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII ← {𝕊 ⟨this, p_gl, p_viewHei
     l_x ↩ p_x
     l_y ↩ p_y
     l_z ↩ p_z
-    (Jm_drawRegion_9__hOIDDDDIII ⟨(OpenGLESGL10Image__uget_openGLESImageDraw ⟨this⟩), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z⟩)
+    (Jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int ⟨(OpenGLESGL10Image__uget_openGLESImageDraw ⟨this⟩), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESGL10Image__m_draw_4__pOIII ← {𝕊 ⟨this, p_gl, p_x, p_y, p_z⟩:
+OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int ← {𝕊 ⟨this, p_gl, p_x, p_y, p_z⟩:
   l_gl ← 0
   l_x ← 0
   l_y ← 0
@@ -146,7 +146,7 @@ OpenGLESGL10Image__m_draw_4__pOIII ← {𝕊 ⟨this, p_gl, p_x, p_y, p_z⟩:
     l_x ↩ p_x
     l_y ↩ p_y
     l_z ↩ p_z
-    (Jm_draw_4__hOIII ⟨(OpenGLESGL10Image__uget_openGLESImageDraw ⟨this⟩), l_gl, l_x, l_y, l_z⟩)
+    (Jm_draw_4__hOIII__xGL10_int_int_int ⟨(OpenGLESGL10Image__uget_openGLESImageDraw ⟨this⟩), l_gl, l_x, l_y, l_z⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -192,7 +192,7 @@ OpenGLESGL10Image_1__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII ← {𝕊 ⟨this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z⟩:
+OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int ← {𝕊 ⟨this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z⟩:
   l_gl ← 0
   l_viewHeight ← 0
   l_x_src ← 0
@@ -261,9 +261,9 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII ← {𝕊 ⟨this, p_gl, p_viewH
     l_imageProcessor ↩ (OpenGLESGL10Image_1__uget_imageProcessor ⟨this⟩)
     (Jm_translate_4__hUODD ⟨(OpenGLESGL10Image_1__uget_openGLESImageTranslate ⟨this⟩), l_gl, (OpenGLESGL10Image_1__uget_jouter ⟨this⟩), (Jr_f32 ⟨l_x⟩), (Jr_f32 ⟨(Ji ⟨(0 - l_y)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_scale_3__hUDD ⟨l_imageProcessor, l_gl, (Jgetf_scaleX ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_scaleY ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩)⟩)
+    (Jm_scale_3__hUDD__xGL10_float_float ⟨l_imageProcessor, l_gl, (Jgetf_scaleX ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_scaleY ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_colorMask_5__hUDDDD ⟨l_imageProcessor, l_gl, (Jgetf_redf ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_greenf ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_bluef ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_alphaf ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩)⟩)
+    (Jm_colorMask_5__hUDDDD__xGL10_float_float_float_float ⟨l_imageProcessor, l_gl, (Jgetf_redf ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_greenf ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_bluef ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_alphaf ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_translate2_2__hUO ⟨(OpenGLESGL10Image_1__uget_openGLESImageTranslate ⟨this⟩), l_gl, (OpenGLESGL10Image_1__uget_jouter ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -300,7 +300,7 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII ← {𝕊 ⟨this, p_gl, p_viewH
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESGL10Image_1__m_draw_4__pOIII ← {𝕊 ⟨this, p_gl, p_x, p_y, p_z⟩:
+OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int ← {𝕊 ⟨this, p_gl, p_x, p_y, p_z⟩:
   l_gl ← 0
   l_x ← 0
   l_y ← 0
@@ -351,9 +351,9 @@ OpenGLESGL10Image_1__m_draw_4__pOIII ← {𝕊 ⟨this, p_gl, p_x, p_y, p_z⟩:
     (Jm_translate_4__hUODD ⟨(OpenGLESGL10Image_1__uget_openGLESImageTranslate ⟨this⟩), l_gl, (OpenGLESGL10Image_1__uget_jouter ⟨this⟩), (Jr_f32 ⟨l_x⟩), (Jr_f32 ⟨(Ji ⟨(0 - l_y)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_imageProcessor ↩ (OpenGLESGL10Image_1__uget_imageProcessor ⟨this⟩)
-    (Jm_scale_3__hUDD ⟨l_imageProcessor, l_gl, (Jgetf_scaleX ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_scaleY ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩)⟩)
+    (Jm_scale_3__hUDD__xGL10_float_float ⟨l_imageProcessor, l_gl, (Jgetf_scaleX ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_scaleY ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_colorMask_5__hUDDDD ⟨l_imageProcessor, l_gl, (Jgetf_redf ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_greenf ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_bluef ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_alphaf ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩)⟩)
+    (Jm_colorMask_5__hUDDDD__xGL10_float_float_float_float ⟨l_imageProcessor, l_gl, (Jgetf_redf ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_greenf ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_bluef ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩), (Jgetf_alphaf ⟨(OpenGLESGL10Image_1__uget_openGLESImageProperties ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_translate2_2__hUO ⟨(OpenGLESGL10Image_1__uget_openGLESImageTranslate ⟨this⟩), l_gl, (OpenGLESGL10Image_1__uget_jouter ⟨this⟩)⟩)
     "jR" ! 0 = jexc

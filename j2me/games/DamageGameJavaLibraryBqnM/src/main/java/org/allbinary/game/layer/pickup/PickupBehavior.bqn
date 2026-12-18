@@ -82,7 +82,7 @@ PickupBehavior__new_2 ← {𝕊 ⟨p_ownerLayerInterface, p_countedIndex⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PickupBehavior__m_doPickup_1__pO ← {𝕊 ⟨this, p_pickupProcessorInterface⟩:
+PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface ← {𝕊 ⟨this, p_pickupProcessorInterface⟩:
   l_pickupProcessorInterface ← 0
   l_healthInterfaceCompositeInterface ← 0
   l_e ← 0
@@ -117,7 +117,7 @@ PickupBehavior__m_doPickup_1__pO ← {𝕊 ⟨this, p_pickupProcessorInterface�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PickupBehavior__m_doPickupLayer_1__pO ← {𝕊 ⟨this, p_pickupLayerInterface⟩:
+PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface ← {𝕊 ⟨this, p_pickupLayerInterface⟩:
   l_pickupLayerInterface ← 0
   l_pickedUpLayerInterfaceFactoryInterface ← 0
   l_pickedUpLayerType ← 0
@@ -145,7 +145,7 @@ PickupBehavior__m_doPickupLayer_1__pO ← {𝕊 ⟨this, p_pickupLayerInterface�
             (=´ ⟨(Jm_getPickedUpLayerType_0 ⟨l_pickedUpLayerInterfaceFactoryInterface⟩), (Jgetf_PART ⟨l_pickedUpLayerTypeFactory⟩)⟩) ◶ ⟨{𝕤
               (=´ ⟨l_pickedUpLayerType, (Jgetf_NONE ⟨l_pickedUpLayerTypeFactory⟩)⟩) ◶ ⟨{𝕤
                 l_pickupProcessorInterface ↩ l_pickedUpLayerInterfaceFactoryInterface
-                (Jm_doPickup_1__hO ⟨this, l_pickupProcessorInterface⟩)
+                (Jm_doPickup_1__hO__xPickupProcessorInterface ⟨this, l_pickupProcessorInterface⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -153,13 +153,13 @@ PickupBehavior__m_doPickupLayer_1__pO ← {𝕊 ⟨this, p_pickupLayerInterface�
               }⟩ @
             }, {𝕤
               l_collidableDestroyableDamageableLayer ↩ (PickupBehavior__uget_ownerLayerInterface ⟨this⟩)
-              (Jm_addPart_1__hO ⟨l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface⟩)
+              (Jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface ⟨l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⟩ @
           }, {𝕤
-            (Jm_add_1__hO ⟨this, l_pickedUpLayerInterfaceFactoryInterface⟩)
+            (Jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface ⟨this, l_pickedUpLayerInterfaceFactoryInterface⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -186,7 +186,7 @@ PickupBehavior__m_doPickupLayer_1__pO ← {𝕊 ⟨this, p_pickupLayerInterface�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PickupBehavior__m_add_1__pO ← {𝕊 ⟨this, p_countedPickedUpLayerInterfaceFactoryInterface⟩:
+PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface ← {𝕊 ⟨this, p_countedPickedUpLayerInterfaceFactoryInterface⟩:
   l_countedPickedUpLayerInterfaceFactoryInterface ← 0
   l_partIndex ← 0
   jrval ← 0
@@ -194,12 +194,12 @@ PickupBehavior__m_add_1__pO ← {𝕊 ⟨this, p_countedPickedUpLayerInterfaceFa
     l_countedPickedUpLayerInterfaceFactoryInterface ↩ p_countedPickedUpLayerInterfaceFactoryInterface
     l_partIndex ↩ (Ji ⟨(+´ ⟨(Jm_getId_0 ⟨l_countedPickedUpLayerInterfaceFactoryInterface⟩), (PickupBehavior__uget_countedIndex ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addAt_2__hOI ⟨this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex⟩)
+    (Jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int ⟨this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PickupBehavior__m_addAt_2__pOI ← {𝕊 ⟨this, p_countedPickedUpLayerInterfaceFactoryInterface, p_partIndex⟩:
+PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int ← {𝕊 ⟨this, p_countedPickedUpLayerInterfaceFactoryInterface, p_partIndex⟩:
   l_countedPickedUpLayerInterfaceFactoryInterface ← 0
   l_partIndex ← 0
   l_collidableDestroyableDamageableLayer ← 0
@@ -216,7 +216,7 @@ PickupBehavior__m_addAt_2__pOI ← {𝕊 ⟨this, p_countedPickedUpLayerInterfac
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA ← {𝕊 ⟨this, p_pickedUpLayerTypeArray⟩:
+PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA ← {𝕊 ⟨this, p_pickedUpLayerTypeArray⟩:
   l_pickedUpLayerTypeArray ← 0
   l_collidableDestroyableDamageableLayer ← 0
   l_partInterfaceArray ← 0
@@ -224,9 +224,9 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA ← {𝕊 
   l_nextCountedLayerInterfaceFactory ← 0
   l_countedPickedUpLayerInterfaceFactory ← 0
   l_index ← 0
-  jfirst_N74677 ← 0
+  jfirst_N74692 ← 0
   l_index2 ← 0
-  jfirst_N74775 ← 0
+  jfirst_N74790 ← 0
   jrval ← 0
   {𝕤
     l_pickedUpLayerTypeArray ↩ p_pickedUpLayerTypeArray
@@ -237,11 +237,11 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA ← {𝕊 
     l_nextCountedLayerInterfaceFactory ↩ 0
     l_countedPickedUpLayerInterfaceFactory ↩ 0
     l_index ↩ (PickupBehavior__uget_countedIndex ⟨this⟩)
-    jfirst_N74677 ↩ 1
+    jfirst_N74692 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N74677)) @
-    jfirst_N74677 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N74692)) @
+    jfirst_N74692 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -254,8 +254,8 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA ← {𝕊 
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index2 ↩ (Jr_alen ⟨l_pickedUpLayerTypeArray⟩)
-          jfirst_N74775 ↩ 1
-          jfirst_N74775 ↩ 0
+          jfirst_N74790 ↩ 1
+          jfirst_N74790 ↩ 0
           {𝕤
             (¬ (¬ ((l_index2 ↩ (Ji ⟨l_index2 - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
               {𝕤
@@ -264,7 +264,7 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA ← {𝕊 
                   "jR" ! 0
                 }⍟((Jm_getTotal_0 ⟨l_nextCountedLayerInterfaceFactory⟩) > 0) @
               }⍟(=´ ⟨(Jm_getPickedUpLayerType_0 ⟨l_countedPickedUpLayerInterfaceFactory⟩), (Jr_aget ⟨l_pickedUpLayerTypeArray, l_index2⟩)⟩) @
-                jfirst_N74775 ↩ 0
+                jfirst_N74790 ↩ 0
               1
             }⟩ @
           } •_while_ ⊢ 1
@@ -273,8 +273,8 @@ PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA ← {𝕊 
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74677)) @
-            jfirst_N74677 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N74692)) @
+            jfirst_N74692 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -291,7 +291,7 @@ PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI ← {𝕊 ⟨this
   l_size ← 0
   l_nextCountedLayerInterfaceFactory ← 0
   l_index ← 0
-  jfirst_N75310 ← 0
+  jfirst_N75325 ← 0
   jrval ← 0
   {𝕤
     l_slotIndex ↩ p_slotIndex
@@ -302,11 +302,11 @@ PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI ← {𝕊 ⟨this
     l_size ↩ (Jr_alen ⟨l_partInterfaceArray⟩)
     l_nextCountedLayerInterfaceFactory ↩ 0
     l_index ↩ (PickupBehavior__uget_countedIndex ⟨this⟩)
-    jfirst_N75310 ↩ 1
+    jfirst_N75325 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75310)) @
-    jfirst_N75310 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75325)) @
+    jfirst_N75325 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -324,8 +324,8 @@ PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI ← {𝕊 ⟨this
           }⍟((Jm_getTotal_0 ⟨l_nextCountedLayerInterfaceFactory⟩) > 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75310)) @
-            jfirst_N75310 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75325)) @
+            jfirst_N75325 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

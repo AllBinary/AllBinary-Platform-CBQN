@@ -58,7 +58,7 @@ TestInputAutomationCaptureWorker__init_4 ← {𝕊 ⟨this, p_inputAutomationAct
     (TestInputAutomationCaptureWorker__initFields ⟨this⟩)
     (Jm_putF_3__hSOS ⟨(TestInputAutomationCaptureWorker__uget_logUtil ⟨this⟩), (TestInputAutomationCaptureWorker__uget_MESSAGE ⟨this⟩), this, (Jgetf_CONSTRUCTOR ⟨(TestInputAutomationCaptureWorker__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setGenericProfileActions_1__hO ⟨this, l_genericProfileActions⟩)
+    (Jm_setGenericProfileActions_1__hO__xGenericProfileActions ⟨this, l_genericProfileActions⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -82,7 +82,7 @@ TestInputAutomationCaptureWorker__m_processDataWorkerResults_0 ← {𝕊 ⟨this
   l_actionNameArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71987 ← 0
+  jfirst_N72089 ← 0
   l_actionNameString ← 0
   l_genericProfileAction ← 0
   l_genericProfileActionScript ← 0
@@ -107,11 +107,11 @@ TestInputAutomationCaptureWorker__m_processDataWorkerResults_0 ← {𝕊 ⟨this
       "jR" ! 0 = jexc
       l_size ↩ (Jr_alen ⟨l_actionNameArray⟩)
       l_index ↩ 0
-      jfirst_N71987 ↩ 1
+      jfirst_N72089 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N71987)) @
-      jfirst_N71987 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N72089)) @
+      jfirst_N72089 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -133,14 +133,14 @@ TestInputAutomationCaptureWorker__m_processDataWorkerResults_0 ← {𝕊 ⟨this
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N71987)) @
-              jfirst_N71987 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N72089)) @
+              jfirst_N72089 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
       } _jtryb @
       "jR" ! 0 = jexc
-      (Jm_get_1__hO ⟨l_cacheInterface, l_anyType⟩)
+      (Jm_get_1__hO__xAny ⟨l_cacheInterface, l_anyType⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
@@ -161,7 +161,7 @@ TestInputAutomationCaptureWorker__m_process_0 ← {𝕊 ⟨this⟩:
 TestInputAutomationCaptureWorker__m_getGenericProfileActions_0 ← {𝕊 ⟨this⟩:
   (TestInputAutomationCaptureWorker__uget_genericProfileActions ⟨this⟩)
 }
-TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO ← {𝕊 ⟨this, p_genericProfileActions⟩:
+TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO__xGenericProfileActions ← {𝕊 ⟨this, p_genericProfileActions⟩:
   l_genericProfileActions ← 0
   l_genericProfileActions ↩ p_genericProfileActions
   (TestInputAutomationCaptureWorker__uset_genericProfileActions ⟨this, l_genericProfileActions⟩)

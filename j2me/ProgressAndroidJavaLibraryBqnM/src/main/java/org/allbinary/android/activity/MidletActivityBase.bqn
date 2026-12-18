@@ -47,17 +47,17 @@ MidletActivityBase__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MidletActivityBase__m_onGameFeatureChange_1__pO ← {𝕊 ⟨this, p_gameFeatureEvent⟩:
+MidletActivityBase__m_onGameFeatureChange_1__pO__xGameFeatureEvent ← {𝕊 ⟨this, p_gameFeatureEvent⟩:
   l_gameFeatureEvent ← 0
   l_gameFeatureEvent ↩ p_gameFeatureEvent
   0
 }
-MidletActivityBase__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+MidletActivityBase__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_eventObject ↩ p_eventObject
   0
 }
-MidletActivityBase__m_onGameInitialized_1__pO ← {𝕊 ⟨this, p_gameInitializedEvent⟩:
+MidletActivityBase__m_onGameInitialized_1__pO__xGameInitializedEvent ← {𝕊 ⟨this, p_gameInitializedEvent⟩:
   l_gameInitializedEvent ← 0
   l_gameInitializedEvent ↩ p_gameInitializedEvent
   0
@@ -69,12 +69,12 @@ MidletActivityBase__m_onSetProgress_2__pIS ← {𝕊 ⟨this, p_value, p_text⟩
   l_text ↩ p_text
   0
 }
-MidletActivityBase__m_onDismissProgress_1__pA ← {𝕊 ⟨this, p_animationSequence⟩:
+MidletActivityBase__m_onDismissProgress_1__pA__xintA ← {𝕊 ⟨this, p_animationSequence⟩:
   l_animationSequence ← 0
   l_animationSequence ↩ p_animationSequence
   0
 }
-MidletActivityBase__m_onShowProgress_2__pZA ← {𝕊 ⟨this, p_indeterminate, p_animationSequence⟩:
+MidletActivityBase__m_onShowProgress_2__pZA__xboolean_intA ← {𝕊 ⟨this, p_indeterminate, p_animationSequence⟩:
   l_indeterminate ← 0
   l_animationSequence ← 0
   l_indeterminate ↩ p_indeterminate
@@ -97,12 +97,12 @@ MidletActivityBase__m_getView_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MidletActivityBase__m_setKeyInputView_1__pO ← {𝕊 ⟨this, p_keyInputView⟩:
+MidletActivityBase__m_setKeyInputView_1__pO__xView ← {𝕊 ⟨this, p_keyInputView⟩:
   l_keyInputView ← 0
   l_keyInputView ↩ p_keyInputView
   0
 }
-MidletActivityBase__m_onGenericMotionEvent_1__pO ← {𝕊 ⟨this, p_event⟩:
+MidletActivityBase__m_onGenericMotionEvent_1__pO__xMotionEvent ← {𝕊 ⟨this, p_event⟩:
   l_event ← 0
   jrval ← 0
   {𝕤

@@ -46,7 +46,7 @@ UserEmailConfiguration__init_0 ← {𝕊 ⟨this⟩:
       (Jm_putF_3__hSOS ⟨(UserEmailConfiguration__uget_logUtil ⟨this⟩), (Jgetf_CONSTRUCTOR ⟨(UserEmailConfiguration__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(UserEmailConfiguration__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_EMAILLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (Jm_setUserEmailEventsConfigurationInterface_1__hO ⟨this, (UserEmailEventsConfiguration__new_0 ⟨⟩)⟩)
+    (Jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration ⟨this, (UserEmailEventsConfiguration__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -74,7 +74,7 @@ UserEmailConfiguration__init_1 ← {𝕊 ⟨this, p_hashMap⟩:
       (Jm_putF_3__hSOS ⟨(UserEmailConfiguration__uget_logUtil ⟨this⟩), (Jgetf_CONSTRUCTOR ⟨(UserEmailConfiguration__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(UserEmailConfiguration__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_EMAILLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (Jm_setUserEmailEventsConfigurationInterface_1__hO ⟨this, (UserEmailEventsConfiguration__new_1 ⟨l_hashMap⟩)⟩)
+    (Jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration ⟨this, (UserEmailEventsConfiguration__new_1 ⟨l_hashMap⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -93,7 +93,7 @@ UserEmailConfiguration__new_1 ← {𝕊 ⟨p_hashMap⟩:
 UserEmailConfiguration__m_getUserEmailEventsConfigurationInterface_0 ← {𝕊 ⟨this⟩:
   (UserEmailConfiguration__uget_userEmailEventsConfigurationInterface ⟨this⟩)
 }
-UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO ← {𝕊 ⟨this, p_userEmailEventsConfigurationInterface⟩:
+UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO__xUserEmailEventsConfigurationInterface ← {𝕊 ⟨this, p_userEmailEventsConfigurationInterface⟩:
   l_userEmailEventsConfigurationInterface ← 0
   l_userEmailEventsConfigurationInterface ↩ p_userEmailEventsConfigurationInterface
   (UserEmailConfiguration__uset_userEmailEventsConfigurationInterface ⟨this, l_userEmailEventsConfigurationInterface⟩)

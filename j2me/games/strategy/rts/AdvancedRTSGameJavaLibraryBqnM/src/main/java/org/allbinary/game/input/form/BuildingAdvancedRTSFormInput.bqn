@@ -62,14 +62,14 @@ BuildingAdvancedRTSFormInput__new_2 ← {𝕊 ⟨p_groupInterface, p_isUnitProdu
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
+BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
   l_allBinaryGameLayerManager ← 0
   l_geographicMapCompositeInterface ← 0
   l_geographicMapInterface ← 0
   jrval ← 0
   {𝕤
     l_allBinaryGameLayerManager ↩ p_allBinaryGameLayerManager
-    (BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO ⟨this, l_allBinaryGameLayerManager⟩)
+    (BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ⟨this, l_allBinaryGameLayerManager⟩)
     "jR" ! 0 = jexc
     l_geographicMapCompositeInterface ↩ l_allBinaryGameLayerManager
     l_geographicMapInterface ↩ (Jr_aget ⟨(Jm_getGeographicMapInterface_0 ⟨l_geographicMapCompositeInterface⟩), 0⟩)
@@ -86,7 +86,7 @@ BuildingAdvancedRTSFormInput__m_isPositionBlocked_0 ← {𝕊 ⟨this⟩:
     1
   }⟩ @
 }
-BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO ← {𝕊 ⟨this, p_rtsPlayerLayerInterface, p_layerInterface⟩:
+BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer ← {𝕊 ⟨this, p_rtsPlayerLayerInterface, p_layerInterface⟩:
   l_rtsPlayerLayerInterface ← 0
   l_layerInterface ← 0
   l_advancedRTSPlayerLayerInterface ← 0
@@ -102,7 +102,7 @@ BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO ← {𝕊 ⟨this, p_
     l_totalHouses ↩ (Jm_size_0 ⟨(Jm_getHouseList_0 ⟨l_advancedPlayerOwnedRTSLayers⟩)⟩)
     "jR" ! 0 = jexc
     ((l_totalHouses < 1) ◶ ⟨0, {𝕤 ⋄ ((Jm_indexOf_1__hS ⟨(Jm_getName_0 ⟨l_layerInterface⟩), (Jr_str ⟨(Jr_lit ⟨"jls_a98903ce33b8975e"⟩)⟩)⟩) < 0)}⟩ @) ◶ ⟨{𝕤
-      (BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO ⟨this, l_rtsPlayerLayerInterface, l_layerInterface⟩)
+      (BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer ⟨this, l_rtsPlayerLayerInterface, l_layerInterface⟩)
     }, {𝕤
       (Jm_add_1__hU ⟨l_rtsPlayerLayerInterface, (ErrorSound__s_getInstance_0 ⟨⟩)⟩)
       "jR" ! 0 = jexc
@@ -114,7 +114,7 @@ BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO ← {𝕊 ⟨this, p_
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BuildingAdvancedRTSFormInput__m_add_3__pOOO ← {𝕊 ⟨this, p_rtsPlayerLayerInterface, p_layerManager, p_layerInterface⟩:
+BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer ← {𝕊 ⟨this, p_rtsPlayerLayerInterface, p_layerManager, p_layerInterface⟩:
   l_rtsPlayerLayerInterface ← 0
   l_layerManager ← 0
   l_layerInterface ← 0
@@ -123,7 +123,7 @@ BuildingAdvancedRTSFormInput__m_add_3__pOOO ← {𝕊 ⟨this, p_rtsPlayerLayerI
     l_rtsPlayerLayerInterface ↩ p_rtsPlayerLayerInterface
     l_layerManager ↩ p_layerManager
     l_layerInterface ↩ p_layerInterface
-    (Jm_setRtsLayer_1__hO ⟨(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT ⟨this⟩), l_layerInterface⟩)
+    (Jm_setRtsLayer_1__hO__xRTSLayer ⟨(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT ⟨this⟩), l_layerInterface⟩)
     "jR" ! 0 = jexc
     (Jm_fireEvent_1__hO ⟨(BuildingEventHandler__s_getInstance_0 ⟨⟩), (BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -131,7 +131,7 @@ BuildingAdvancedRTSFormInput__m_add_3__pOOO ← {𝕊 ⟨this, p_rtsPlayerLayerI
       (Jm_fireEvent_1__hO ⟨(LocalPlayerBuildingEventHandler__s_getInstance_0 ⟨⟩), (BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_isLocalPlayer_0 ⟨l_rtsPlayerLayerInterface⟩)) @
-    (BuildingRTSFormInput__m_add_3__hOOO ⟨this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface⟩)
+    (BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer ⟨this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

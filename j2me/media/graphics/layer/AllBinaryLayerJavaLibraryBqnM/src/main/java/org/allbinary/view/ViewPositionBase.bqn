@@ -74,7 +74,7 @@ ViewPositionBase__m_getY2_0 ← {𝕊 ⟨this⟩:
 ViewPositionBase__m_getZ2_0 ← {𝕊 ⟨this⟩:
   (Jm_getZ_0 ⟨this⟩)
 }
-ViewPositionBase__m_setAllbinaryLayer_1__pO ← {𝕊 ⟨this, p_allbinaryLayer⟩:
+ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny ← {𝕊 ⟨this, p_allbinaryLayer⟩:
   l_allbinaryLayer ← 0
   l_allbinaryLayer ↩ p_allbinaryLayer
   0

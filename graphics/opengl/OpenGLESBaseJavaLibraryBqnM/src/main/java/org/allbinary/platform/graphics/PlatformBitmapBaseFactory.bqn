@@ -58,7 +58,7 @@ PlatformBitmapBaseFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PlatformBitmapBaseFactory__m_createBitmap_1__pO ← {𝕊 ⟨this, p_image⟩:
+PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_image ↩ p_image
   (PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE ⟨⟩)

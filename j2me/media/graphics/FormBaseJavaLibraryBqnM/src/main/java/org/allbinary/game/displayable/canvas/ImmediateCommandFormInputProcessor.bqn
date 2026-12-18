@@ -63,13 +63,13 @@ ImmediateCommandFormInputProcessor__new_4 ← {𝕊 ⟨p_gameKeyEventList, p_pla
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
+ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent ← {𝕊 ⟨this, p_gameKeyEvent⟩:
   l_gameKeyEvent ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_gameKeyEvent ↩ p_gameKeyEvent
-    (CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO ⟨this, l_gameKeyEvent⟩)
+    (CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent ⟨this, l_gameKeyEvent⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -84,7 +84,7 @@ ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO ← {𝕊 ⟨thi
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_isTimeTNT_0 ⟨(ImmediateCommandFormInputProcessor__uget_timeHelper ⟨this⟩)⟩)) @
           "jB" ! 0
-            (CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO ⟨this, l_gameKeyEvent⟩)
+            (CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent ⟨this, l_gameKeyEvent⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -99,13 +99,13 @@ ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO ← {𝕊 ⟨thi
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
+ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent ← {𝕊 ⟨this, p_gameKeyEvent⟩:
   l_gameKeyEvent ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_gameKeyEvent ↩ p_gameKeyEvent
-    (CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO ⟨this, l_gameKeyEvent⟩)
+    (CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent ⟨this, l_gameKeyEvent⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -120,7 +120,7 @@ ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO ← {𝕊 ⟨this
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_isTimeTNT_0 ⟨(ImmediateCommandFormInputProcessor__uget_timeHelper ⟨this⟩)⟩)) @
           "jB" ! 0
-            (CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO ⟨this, l_gameKeyEvent⟩)
+            (CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent ⟨this, l_gameKeyEvent⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -135,13 +135,13 @@ ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO ← {𝕊 ⟨this
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
+ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent ← {𝕊 ⟨this, p_gameKeyEvent⟩:
   l_gameKeyEvent ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_gameKeyEvent ↩ p_gameKeyEvent
-    (CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO ⟨this, l_gameKeyEvent⟩)
+    (CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent ⟨this, l_gameKeyEvent⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -156,7 +156,7 @@ ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO ← {𝕊 ⟨this, 
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_isTimeTNT_0 ⟨(ImmediateCommandFormInputProcessor__uget_timeHelper ⟨this⟩)⟩)) @
           "jB" ! 0
-            (CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO ⟨this, l_gameKeyEvent⟩)
+            (CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent ⟨this, l_gameKeyEvent⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -171,13 +171,13 @@ ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO ← {𝕊 ⟨this, 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO ← {𝕊 ⟨this, p_motionGestureEvent⟩:
+ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent ← {𝕊 ⟨this, p_motionGestureEvent⟩:
   l_motionGestureEvent ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_motionGestureEvent ↩ p_motionGestureEvent
-    (CommandFormInputProcessor__m_onMotionGestureEvent_1__hO ⟨this, l_motionGestureEvent⟩)
+    (CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent ⟨this, l_motionGestureEvent⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -192,7 +192,7 @@ ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO ← {𝕊 ⟨th
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_isTimeTNT_0 ⟨(ImmediateCommandFormInputProcessor__uget_timeHelper ⟨this⟩)⟩)) @
           "jB" ! 0
-            (CommandFormInputProcessor__m_onMotionGestureEvent_1__hO ⟨this, l_motionGestureEvent⟩)
+            (CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent ⟨this, l_motionGestureEvent⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

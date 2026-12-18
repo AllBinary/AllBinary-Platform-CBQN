@@ -60,13 +60,13 @@ CategoryView__new_1 ← {𝕊 ⟨p_categoryInterface⟩:
 CategoryView__m_getCategoryInterface_0 ← {𝕊 ⟨this⟩:
   (CategoryView__uget_categoryInterface ⟨this⟩)
 }
-CategoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+CategoryView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_childCategoryVector ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N69977 ← 0
+  jfirst_N71105 ← 0
   l_anyType ← 0
   l_categoryPropertiesInterface ← 0
   l_categoryInterface ← 0
@@ -86,11 +86,11 @@ CategoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     l_size ↩ (Jm_size_0 ⟨l_childCategoryVector⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
-    jfirst_N69977 ↩ 1
+    jfirst_N71105 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69977)) @
-    jfirst_N69977 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71105)) @
+    jfirst_N71105 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -99,8 +99,8 @@ CategoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_categoryPropertiesInterface ↩ 0
-          (0 ≠ (InterfaceUtil__s_isImplemented_2__hSO ⟨(Jr_str ⟨(Jr_lit ⟨"jls_c630fd44f434214f"⟩)⟩), l_anyType⟩)) ◶ ⟨{𝕤
-            (0 ≠ (InterfaceUtil__s_isImplemented_2__hSO ⟨(Jr_str ⟨(Jr_lit ⟨"jls_a34438917ad78ab2"⟩)⟩), l_anyType⟩)) ◶ ⟨{𝕤
+          (0 ≠ (InterfaceUtil__s_isImplemented_2__hSO__xString_Any ⟨(Jr_str ⟨(Jr_lit ⟨"jls_c630fd44f434214f"⟩)⟩), l_anyType⟩)) ◶ ⟨{𝕤
+            (0 ≠ (InterfaceUtil__s_isImplemented_2__hSO__xString_Any ⟨(Jr_str ⟨(Jr_lit ⟨"jls_a34438917ad78ab2"⟩)⟩), l_anyType⟩)) ◶ ⟨{𝕤
               l_isImpl ↩ (InterfaceUtil__s_viewAll_2__hUS ⟨(Jr_classNameOf ⟨l_anyType⟩), (Jgetf_NEW_LINE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩)
               {𝕤
                 "jB" ! 0
@@ -119,18 +119,18 @@ CategoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           }, {𝕤
             l_categoryPropertiesInterface ↩ l_anyType
           }⟩ @
-          l_childCategoryNode ↩ (Jm_toXmlNode_1__hO ⟨(CategoryPropertiesView__new_1 ⟨l_categoryPropertiesInterface⟩), l_document⟩)
+          l_childCategoryNode ↩ (Jm_toXmlNode_1__hO__xDocument ⟨(CategoryPropertiesView__new_1 ⟨l_categoryPropertiesInterface⟩), l_document⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_node, l_childCategoryNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_node, l_childCategoryNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69977)) @
-            jfirst_N69977 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71105)) @
+            jfirst_N71105 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -68,7 +68,7 @@ LayerDistanceUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (LayerDistanceUtil__clinit ⟨⟩)
   (LayerDistanceUtil__sget_instance ⟨⟩)
 }
-LayerDistanceUtil__m_getDistance_2__pOO ← {𝕊 ⟨this, p_layerInterface, p_layerInterface2⟩:
+LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer ← {𝕊 ⟨this, p_layerInterface, p_layerInterface2⟩:
   l_layerInterface ← 0
   l_layerInterface2 ← 0
   l_dx ← 0
@@ -84,7 +84,7 @@ LayerDistanceUtil__m_getDistance_2__pOO ← {𝕊 ⟨this, p_layerInterface, p_l
     (Jm_sqrt_1__hI ⟨(LayerDistanceUtil__uget_mathUtil ⟨this⟩), (Ji ⟨(+´ ⟨(Ji ⟨(Jr_imul ⟨l_dx, l_dx⟩)⟩), (Ji ⟨(Jr_imul ⟨l_dy, l_dy⟩)⟩)⟩)⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerDistanceUtil__m_getDistance3D_2__pOO ← {𝕊 ⟨this, p_layerInterface, p_layerInterface2⟩:
+LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer ← {𝕊 ⟨this, p_layerInterface, p_layerInterface2⟩:
   l_layerInterface ← 0
   l_layerInterface2 ← 0
   l_dx ← 0
@@ -103,7 +103,7 @@ LayerDistanceUtil__m_getDistance3D_2__pOO ← {𝕊 ⟨this, p_layerInterface, p
     (Jm_sqrt_1__hI ⟨(LayerDistanceUtil__uget_mathUtil ⟨this⟩), (Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨(Ji ⟨(Jr_imul ⟨l_dx, l_dx⟩)⟩), (Ji ⟨(Jr_imul ⟨l_dy, l_dy⟩)⟩)⟩)⟩), (Ji ⟨(Jr_imul ⟨l_dz, l_dz⟩)⟩)⟩)⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerDistanceUtil__m_getDistanceAt_2__pOO ← {𝕊 ⟨this, p_layerInterface, p_point⟩:
+LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint ← {𝕊 ⟨this, p_layerInterface, p_point⟩:
   l_layerInterface ← 0
   l_point ← 0
   l_dx ← 0

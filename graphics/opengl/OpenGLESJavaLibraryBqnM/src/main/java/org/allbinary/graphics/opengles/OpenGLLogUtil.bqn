@@ -58,7 +58,7 @@ OpenGLLogUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (OpenGLLogUtil__clinit ⟨⟩)
   (OpenGLLogUtil__sget_instance ⟨⟩)
 }
-OpenGLLogUtil__m_logError_1__pO ← {𝕊 ⟨this, p_gl⟩:
+OpenGLLogUtil__m_logError_1__pO__xGL10 ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_error ← 0
   l_stringBuffer ← 0
@@ -80,7 +80,7 @@ OpenGLLogUtil__m_logError_1__pO ← {𝕊 ⟨this, p_gl⟩:
         "jR" ! 0 = jexc
         l_maxTextureSize ↩ (Jr_newArray ⟨1⟩)
         "jR" ! 0 = jexc
-        (Jm_glGetIntegerv_3__hIAI ⟨l_gl, (GL10__sget_GL_MAX_TEXTURE_SIZE ⟨⟩), l_maxTextureSize, 0⟩)
+        (Jm_glGetIntegerv_3__hIAI__xint_intA_int ⟨l_gl, (GL10__sget_GL_MAX_TEXTURE_SIZE ⟨⟩), l_maxTextureSize, 0⟩)
         "jR" ! 0 = jexc
         (Jm_appendint_1__hI ⟨l_stringBuffer, (Jr_aget ⟨l_maxTextureSize, 0⟩)⟩)
         "jR" ! 0 = jexc
@@ -96,7 +96,7 @@ OpenGLLogUtil__m_logError_1__pO ← {𝕊 ⟨this, p_gl⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLLogUtil__m_logError_2__pOO ← {𝕊 ⟨this, p_gl, p_image⟩:
+OpenGLLogUtil__m_logError_2__pOO__xGL10_Image ← {𝕊 ⟨this, p_gl, p_image⟩:
   l_gl ← 0
   l_image ← 0
   l_error ← 0
@@ -120,7 +120,7 @@ OpenGLLogUtil__m_logError_2__pOO ← {𝕊 ⟨this, p_gl, p_image⟩:
         "jR" ! 0 = jexc
         l_maxTextureSize ↩ (Jr_newArray ⟨1⟩)
         "jR" ! 0 = jexc
-        (Jm_glGetIntegerv_3__hIAI ⟨l_gl, (GL10__sget_GL_MAX_TEXTURE_SIZE ⟨⟩), l_maxTextureSize, 0⟩)
+        (Jm_glGetIntegerv_3__hIAI__xint_intA_int ⟨l_gl, (GL10__sget_GL_MAX_TEXTURE_SIZE ⟨⟩), l_maxTextureSize, 0⟩)
         "jR" ! 0 = jexc
         (Jm_appendint_1__hI ⟨l_stringBuffer, (Jr_aget ⟨l_maxTextureSize, 0⟩)⟩)
         "jR" ! 0 = jexc

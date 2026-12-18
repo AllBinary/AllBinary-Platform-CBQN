@@ -58,7 +58,7 @@ NoShippingModule__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoShippingModule__m_getCost_1__pO ← {𝕊 ⟨this, p_order⟩:
+NoShippingModule__m_getCost_1__pO__xOrderInterface ← {𝕊 ⟨this, p_order⟩:
   l_order ← 0
   l_order ↩ p_order
   (Money__new_0 ⟨⟩)

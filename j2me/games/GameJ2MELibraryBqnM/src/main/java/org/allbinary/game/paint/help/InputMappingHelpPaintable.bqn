@@ -121,7 +121,7 @@ InputMappingHelpPaintable__new_3 ← {𝕊 ⟨p_gameInputMappingArray, p_backgro
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputMappingHelpPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   l_updateMyFontProperties ← 0
@@ -180,7 +180,7 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphi
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_keyMappings ↩ (Jm_get_1__hO ⟨this, l_list⟩)
+          l_keyMappings ↩ (Jm_get_1__hO__xBasicArrayList ⟨this, l_list⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -292,12 +292,12 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphi
     } _jtryb @
     "jR" ! 0 = jexc
     (InputMappingHelpPaintable__uset_updateMyFontProperties ⟨this, l_updateMyFontProperties⟩)
-    (HelpPaintable__m_updateMeasurement_1__hO ⟨this, l_graphics⟩)
+    (HelpPaintable__m_updateMeasurement_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputMappingHelpPaintable__m_update_2__pOO ← {𝕊 ⟨this, p_selectedGameKey, p_selectedInput⟩:
+InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input ← {𝕊 ⟨this, p_selectedGameKey, p_selectedInput⟩:
   l_selectedGameKey ← 0
   l_selectedInput ← 0
   l_stringMaker ← 0
@@ -322,7 +322,7 @@ InputMappingHelpPaintable__m_update_2__pOO ← {𝕊 ⟨this, p_selectedGameKey,
     l_selectedInput ↩ p_selectedInput
     l_stringMaker ↩ (StringMaker__new_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_putF_3__hSOS ⟨(InputMappingHelpPaintable__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨l_stringMaker, (Jgetf_START_LABEL ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_57a7651715cc2aa9"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(InputMappingHelpPaintable__uget_stringUtil ⟨this⟩), l_selectedGameKey⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_585714383829d4ee"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(InputMappingHelpPaintable__uget_stringUtil ⟨this⟩), l_selectedInput⟩)⟩)⟩), this, (Jgetf_UPDATE ⟨(InputMappingHelpPaintable__uget_commonStrings ⟨this⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(InputMappingHelpPaintable__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨l_stringMaker, (Jgetf_START_LABEL ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_57a7651715cc2aa9"⟩)⟩)⟩), (Jm_toString_1__hO__xGameKey ⟨(InputMappingHelpPaintable__uget_stringUtil ⟨this⟩), l_selectedGameKey⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_585714383829d4ee"⟩)⟩)⟩), (Jm_toString_1__hO__xInput ⟨(InputMappingHelpPaintable__uget_stringUtil ⟨this⟩), l_selectedInput⟩)⟩)⟩), this, (Jgetf_UPDATE ⟨(InputMappingHelpPaintable__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_gameKeyMapping ↩ (Jm_getPersistentInputMappingInstance_0 ⟨(PlatformInputMappingFactory__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
@@ -355,7 +355,7 @@ InputMappingHelpPaintable__m_update_2__pOO ← {𝕊 ⟨this, p_selectedGameKey,
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_list ↩ (Jm_getMappedInput_1__hO ⟨(Jm_getInputMapping_0 ⟨l_gameKeyMapping⟩), l_gameKey⟩)
+          l_list ↩ (Jm_getMappedInput_1__hO__xGameKey ⟨(Jm_getInputMapping_0 ⟨l_gameKeyMapping⟩), l_gameKey⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -401,7 +401,7 @@ InputMappingHelpPaintable__m_update_2__pOO ← {𝕊 ⟨this, p_selectedGameKey,
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_putF_3__hSOS ⟨(InputMappingHelpPaintable__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨l_stringMaker, (Jr_str ⟨(Jr_lit ⟨"jls_d6ed514c794b536e"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(InputMappingHelpPaintable__uget_stringUtil ⟨this⟩), l_selectedGameKey⟩)⟩)⟩), this, (Jgetf_UPDATE ⟨(InputMappingHelpPaintable__uget_commonStrings ⟨this⟩)⟩)⟩)
+            (Jm_putF_3__hSOS ⟨(InputMappingHelpPaintable__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨l_stringMaker, (Jr_str ⟨(Jr_lit ⟨"jls_d6ed514c794b536e"⟩)⟩)⟩), (Jm_toString_1__hO__xGameKey ⟨(InputMappingHelpPaintable__uget_stringUtil ⟨this⟩), l_selectedGameKey⟩)⟩)⟩), this, (Jgetf_UPDATE ⟨(InputMappingHelpPaintable__uget_commonStrings ⟨this⟩)⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -409,7 +409,7 @@ InputMappingHelpPaintable__m_update_2__pOO ← {𝕊 ⟨this, p_selectedGameKey,
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            l_indexOfSelectedInput ↩ (Jm_indexOf_1__hO ⟨l_list, l_selectedInput⟩)
+            l_indexOfSelectedInput ↩ (Jm_indexOf_1__hO__xInput ⟨l_list, l_selectedInput⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -418,7 +418,7 @@ InputMappingHelpPaintable__m_update_2__pOO ← {𝕊 ⟨this, p_selectedGameKey,
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_putF_3__hSOS ⟨(InputMappingHelpPaintable__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨l_stringMaker, (Jr_str ⟨(Jr_lit ⟨"jls_915838030b0ada29"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(InputMappingHelpPaintable__uget_stringUtil ⟨this⟩), l_selectedInput⟩)⟩)⟩), this, (Jgetf_UPDATE ⟨(InputMappingHelpPaintable__uget_commonStrings ⟨this⟩)⟩)⟩)
+              (Jm_putF_3__hSOS ⟨(InputMappingHelpPaintable__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨l_stringMaker, (Jr_str ⟨(Jr_lit ⟨"jls_915838030b0ada29"⟩)⟩)⟩), (Jm_toString_1__hO__xInput ⟨(InputMappingHelpPaintable__uget_stringUtil ⟨this⟩), l_selectedInput⟩)⟩)⟩), this, (Jgetf_UPDATE ⟨(InputMappingHelpPaintable__uget_commonStrings ⟨this⟩)⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -448,13 +448,13 @@ InputMappingHelpPaintable__m_update_2__pOO ← {𝕊 ⟨this, p_selectedGameKey,
     (InputMappingHelpPaintable__uset_keyMappingArray ⟨this, l_keyMappingArray⟩)
     (InputMappingHelpPaintable__uset_actionBasicColor ⟨this, l_actionBasicColor⟩)
     (InputMappingHelpPaintable__uset_inputBasicColorArray ⟨this, l_inputBasicColorArray⟩)
-    (HelpPaintable__m_setInputInfoP_1__hA ⟨this, l_keyInfo⟩)
+    (HelpPaintable__m_setInputInfoP_1__hA__xStringA ⟨this, l_keyInfo⟩)
     "jR" ! 0 = jexc
     (InputMappingHelpPaintable__uset_myFontProcessor ⟨this, (InputMappingHelpPaintable__uget_updateMyFontProcessor ⟨this⟩)⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputMappingHelpPaintable__m_get_1__pO ← {𝕊 ⟨this, p_keyList⟩:
+InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_keyList⟩:
   l_keyList ← 0
   l_stringBuffer ← 0
   l_key ← 0
@@ -518,7 +518,7 @@ InputMappingHelpPaintable__m_get_1__pO ← {𝕊 ⟨this, p_keyList⟩:
     (Jm_toString_0 ⟨l_stringBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputMappingHelpPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+InputMappingHelpPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_halfWidth ← 0
   l_inputInfo ← 0
@@ -538,7 +538,7 @@ InputMappingHelpPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(InputMappingHelpPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(InputMappingHelpPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     l_halfWidth ↩ (Jm_getLastHalfWidth_0 ⟨(InputMappingHelpPaintable__uget_displayInfo ⟨this⟩)⟩)
     "jR" ! 0 = jexc

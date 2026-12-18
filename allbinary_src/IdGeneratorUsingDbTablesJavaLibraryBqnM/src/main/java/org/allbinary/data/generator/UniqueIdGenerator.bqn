@@ -87,7 +87,7 @@ UniqueIdGenerator__m_initialize_1__pI ← {𝕊 ⟨this, p_value⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_insert_1__hO ⟨(UniqueIdGenerator__uget_idGeneratorEntity ⟨this⟩), l_vector⟩)
+          (Jm_insert_1__hO__xBasicArrayList ⟨(UniqueIdGenerator__uget_idGeneratorEntity ⟨this⟩), l_vector⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -134,7 +134,7 @@ UniqueIdGenerator__m_getNext_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_update_2__hSO ⟨(UniqueIdGenerator__uget_idGeneratorEntity ⟨this⟩), (UniqueIdGenerator__uget_name ⟨this⟩), l_newValue⟩)
+          (Jm_update_2__hSO__xString_Long ⟨(UniqueIdGenerator__uget_idGeneratorEntity ⟨this⟩), (UniqueIdGenerator__uget_name ⟨this⟩), l_newValue⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

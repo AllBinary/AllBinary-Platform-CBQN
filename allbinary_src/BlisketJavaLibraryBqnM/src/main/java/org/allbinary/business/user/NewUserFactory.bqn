@@ -71,7 +71,7 @@ NewUserFactory__s_getInstance_1__pO ← {𝕊 ⟨p_transformInfoInterface⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_hashMap, (Jm_toString_0 ⟨(UserRoleData__sget_NAME ⟨⟩)⟩), l_role⟩)
     "jR" ! 0 = jexc
-    (CreateUserFactory__s_getInstance_1__hO ⟨l_hashMap⟩)
+    (CreateUserFactory__s_getInstance_1__hO__xHashMap ⟨l_hashMap⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 NewUserFactory__s_getInstance_2__pOO ← {𝕊 ⟨p_httpServletRequest, p_propertiesHashMap⟩:
@@ -95,7 +95,7 @@ NewUserFactory__s_getInstance_2__pOO ← {𝕊 ⟨p_httpServletRequest, p_proper
       "jR" ! 0 = jexc
       (Jm_put_2__hSS ⟨l_requestHashMap, (Jm_toString_0 ⟨(UserRoleData__sget_NAME ⟨⟩)⟩), l_roleString⟩)
       "jR" ! 0 = jexc
-      (CreateUserFactory__s_getInstance_1__hO ⟨l_requestHashMap⟩)
+      (CreateUserFactory__s_getInstance_1__hO__xHashMap ⟨l_requestHashMap⟩)
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }

@@ -53,7 +53,7 @@ DynamicRaceTracksPathPrinter__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI ← {𝕊 ⟨this, p_raceTrackGeographicMapInterfaceFactoryInterface, p_pathFindingInfo, p_size⟩:
+DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI__xRaceTrackGeographicMapInterfaceFactoryInterface_PathFindingInfo_int ← {𝕊 ⟨this, p_raceTrackGeographicMapInterfaceFactoryInterface, p_pathFindingInfo, p_size⟩:
   l_raceTrackGeographicMapInterfaceFactoryInterface ← 0
   l_pathFindingInfo ← 0
   l_size ← 0
@@ -92,7 +92,7 @@ DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI ← {𝕊 ⟨this, p_raceT
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_printPaths_1__hO ⟨this, l_list⟩)
+                (Jm_printPaths_1__hO__xBasicArrayList ⟨this, l_list⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @

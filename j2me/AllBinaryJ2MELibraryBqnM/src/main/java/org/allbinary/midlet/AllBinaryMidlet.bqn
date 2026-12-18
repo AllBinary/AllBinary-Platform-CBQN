@@ -90,7 +90,7 @@ AllBinaryMidlet__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryMidlet__m_setDisplay_1__pO ← {𝕊 ⟨this, p_newDisplay⟩:
+AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable ← {𝕊 ⟨this, p_newDisplay⟩:
   l_newDisplay ← 0
   l_title ← 0
   l_display ← 0
@@ -102,12 +102,12 @@ AllBinaryMidlet__m_setDisplay_1__pO ← {𝕊 ⟨this, p_newDisplay⟩:
     {𝕤
       l_title ↩ (Jm_getTitle_0 ⟨l_newDisplay⟩)
       "jR" ! 0 = jexc
-      (Jm_putF_3__hSOS ⟨(AllBinaryMidlet__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (AllBinaryMidlet__uget_SETTING_ ⟨this⟩)⟩), l_title⟩), (AllBinaryMidlet__uget__DISPLAY_ ⟨this⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_newDisplay⟩)⟩)⟩), this, (AllBinaryMidlet__uget_SET_DISPLAY ⟨this⟩)⟩)
+      (Jm_putF_3__hSOS ⟨(AllBinaryMidlet__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (AllBinaryMidlet__uget_SETTING_ ⟨this⟩)⟩), l_title⟩), (AllBinaryMidlet__uget__DISPLAY_ ⟨this⟩)⟩), (Jm_toString_1__hO__xDisplayable ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_newDisplay⟩)⟩)⟩), this, (AllBinaryMidlet__uget_SET_DISPLAY ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(≠´ ⟨l_newDisplay, (NullCanvas__sget_NULL_CANVAS ⟨⟩)⟩) @
     l_display ↩ (Jm_getDisplay_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setCurrent_1__hO ⟨l_display, l_newDisplay⟩)
+    (Jm_setCurrent_1__hO__xDisplayable ⟨l_display, l_newDisplay⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -186,12 +186,12 @@ AllBinaryMidlet__m_destroyApp_1__pZ ← {𝕊 ⟨this, p_unconditional⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryMidlet__m_setStartStateHashtable_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
+AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable ← {𝕊 ⟨this, p_hashtable⟩:
   l_hashtable ← 0
   jrval ← 0
   {𝕤
     l_hashtable ↩ p_hashtable
-    (Jm_putF_3__hSOS ⟨(AllBinaryMidlet__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START_LABEL ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_f66077772872247b"⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(AllBinaryMidlet__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START_LABEL ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO__xABHashtable ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_f66077772872247b"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (AllBinaryMidlet__uset_hashtable ⟨this, l_hashtable⟩)
     0
@@ -213,7 +213,7 @@ AllBinaryMidlet__m_getCurrentStateHashtable_0 ← {𝕊 ⟨this⟩:
     (Jgetf_NULL_TABLE ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryMidlet__m_commandAction_2__pOO ← {𝕊 ⟨this, p_command, p_displayable⟩:
+AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable ← {𝕊 ⟨this, p_command, p_displayable⟩:
   l_command ← 0
   l_displayable ← 0
   l_command ↩ p_command

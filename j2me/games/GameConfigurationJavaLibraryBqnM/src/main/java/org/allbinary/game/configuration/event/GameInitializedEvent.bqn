@@ -70,7 +70,7 @@ GameInitializedEvent__m_setLevel_1__pI ← {𝕊 ⟨this, p_level⟩:
 GameInitializedEvent__m_getLevel_0 ← {𝕊 ⟨this⟩:
   (GameInitializedEvent__uget_level ⟨this⟩)
 }
-GameInitializedEvent__m_setResourceLoadingLevel_1__pO ← {𝕊 ⟨this, p_resourceLoadingLevel⟩:
+GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel ← {𝕊 ⟨this, p_resourceLoadingLevel⟩:
   l_resourceLoadingLevel ← 0
   jrval ← 0
   {𝕤

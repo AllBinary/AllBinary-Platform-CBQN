@@ -62,21 +62,21 @@ WaypointLogHelper__s_getInstance_0 ← {𝕊 ⟨⟩:
   (WaypointLogHelper__clinit ⟨⟩)
   (WaypointLogHelper__sget_instance ⟨⟩)
 }
-WaypointLogHelper__m_onWaypointEvent_2__pOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer⟩:
+WaypointLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_advancedRTSGameLayer ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   l_advancedRTSGameLayer ↩ p_advancedRTSGameLayer
   0
 }
-WaypointLogHelper__m_addWaypointFromBuilding_2__pOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer⟩:
+WaypointLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_advancedRTSGameLayer ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   l_advancedRTSGameLayer ↩ p_advancedRTSGameLayer
   0
 }
-WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer, p_list⟩:
+WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_advancedRTSGameLayer, p_list⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_advancedRTSGameLayer ← 0
   l_list ← 0
@@ -85,7 +85,7 @@ WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO ← {𝕊 ⟨this, p_as
   l_list ↩ p_list
   0
 }
-WaypointLogHelper__m_insertWaypoint_4__pOIOS ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName⟩:
+WaypointLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_index ← 0
   l_rtsLayer ← 0
@@ -96,7 +96,7 @@ WaypointLogHelper__m_insertWaypoint_4__pOIOS ← {𝕊 ⟨this, p_associatedAdva
   l_waypointName ↩ p_waypointName
   0
 }
-WaypointLogHelper__m_insertWaypointList_5__pOIOSO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName, p_list⟩:
+WaypointLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_index, p_rtsLayer, p_waypointName, p_list⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_index ← 0
   l_rtsLayer ← 0
@@ -109,31 +109,31 @@ WaypointLogHelper__m_insertWaypointList_5__pOIOSO ← {𝕊 ⟨this, p_associate
   l_list ↩ p_list
   0
 }
-WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_pathsList⟩:
+WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_pathsList⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_pathsList ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   l_pathsList ↩ p_pathsList
   0
 }
-WaypointLogHelper__m_moveAwayFromBuilding_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+WaypointLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   0
 }
-WaypointLogHelper__m_needToMove_2__pOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior⟩:
+WaypointLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_unitWaypointBehavior⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_unitWaypointBehavior ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   l_unitWaypointBehavior ↩ p_unitWaypointBehavior
   0
 }
-WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
+WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_associatedAdvancedRTSGameLayer ↩ p_associatedAdvancedRTSGameLayer
   0
 }
-WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_existingCurrentPathGeographicMapCellPosition, p_currentPathGeographicMapCellPosition⟩:
+WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_existingCurrentPathGeographicMapCellPosition, p_currentPathGeographicMapCellPosition⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_existingCurrentPathGeographicMapCellPosition ← 0
   l_currentPathGeographicMapCellPosition ← 0
@@ -142,7 +142,7 @@ WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO ← {𝕊 �
   l_currentPathGeographicMapCellPosition ↩ p_currentPathGeographicMapCellPosition
   0
 }
-WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_existingNextUnvisitedPathGeographicMapCellPosition, p_nextUnvisitedPathGeographicMapCellPosition⟩:
+WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition ← {𝕊 ⟨this, p_associatedAdvancedRTSGameLayer, p_existingNextUnvisitedPathGeographicMapCellPosition, p_nextUnvisitedPathGeographicMapCellPosition⟩:
   l_associatedAdvancedRTSGameLayer ← 0
   l_existingNextUnvisitedPathGeographicMapCellPosition ← 0
   l_nextUnvisitedPathGeographicMapCellPosition ← 0

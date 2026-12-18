@@ -59,7 +59,7 @@ NullCompleteMotionGestureReceiver__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO ← {𝕊 ⟨this, p_list⟩:
+NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_list ↩ p_list
   0

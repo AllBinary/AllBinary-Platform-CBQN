@@ -66,7 +66,7 @@ InputAutomationRobotBundleActivator__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationRobotBundleActivator__m_registerAsService_1__pO ← {𝕊 ⟨this, p_bundleContext⟩:
+InputAutomationRobotBundleActivator__m_registerAsService_1__pO__xBundleContext ← {𝕊 ⟨this, p_bundleContext⟩:
   l_bundleContext ← 0
   jrval ← 0
   {𝕤
@@ -76,7 +76,7 @@ InputAutomationRobotBundleActivator__m_registerAsService_1__pO ← {𝕊 ⟨this
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO ← {𝕊 ⟨this, p_context⟩:
+InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO__xBundleContext ← {𝕊 ⟨this, p_context⟩:
   l_context ← 0
   l_serviceReference ← 0
   l_inputAutomationRobotChangeListener ← 0
@@ -90,7 +90,7 @@ InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__
       "jR" ! 0 = jexc
       0
     }, {𝕤
-      l_inputAutomationRobotChangeListener ↩ (Jm_getService_1__hO ⟨l_context, l_serviceReference⟩)
+      l_inputAutomationRobotChangeListener ↩ (Jm_getService_1__hO__xServiceReference ⟨l_context, l_serviceReference⟩)
       "jR" ! 0 = jexc
       {𝕤
         (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_34634decd1a9b62e"⟩)⟩)⟩)⟩)
@@ -100,7 +100,7 @@ InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationRobotBundleActivator__m_addRobots_1__pO ← {𝕊 ⟨this, p_context⟩:
+InputAutomationRobotBundleActivator__m_addRobots_1__pO__xBundleContext ← {𝕊 ⟨this, p_context⟩:
   l_context ← 0
   l_inputAutomationRobotChangeListener ← 0
   l_index ← 0
@@ -114,7 +114,7 @@ InputAutomationRobotBundleActivator__m_addRobots_1__pO ← {𝕊 ⟨this, p_cont
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_inputAutomationRobotChangeListener ↩ (Jm_getInputAutomationRobotChangeListener_1__hO ⟨this, l_context⟩)
+          l_inputAutomationRobotChangeListener ↩ (Jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext ⟨this, l_context⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -132,7 +132,7 @@ InputAutomationRobotBundleActivator__m_addRobots_1__pO ← {𝕊 ⟨this, p_cont
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_onAdd_1__hO ⟨l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent⟩)
+                  (Jm_onAdd_1__hO__xInputAutomationRobotChangeEvent ⟨l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -164,7 +164,7 @@ InputAutomationRobotBundleActivator__m_addRobots_1__pO ← {𝕊 ⟨this, p_cont
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationRobotBundleActivator__m_removeRobots_1__pO ← {𝕊 ⟨this, p_context⟩:
+InputAutomationRobotBundleActivator__m_removeRobots_1__pO__xBundleContext ← {𝕊 ⟨this, p_context⟩:
   l_context ← 0
   l_inputAutomationRobotChangeListener ← 0
   l_index ← 0
@@ -178,7 +178,7 @@ InputAutomationRobotBundleActivator__m_removeRobots_1__pO ← {𝕊 ⟨this, p_c
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_inputAutomationRobotChangeListener ↩ (Jm_getInputAutomationRobotChangeListener_1__hO ⟨this, l_context⟩)
+          l_inputAutomationRobotChangeListener ↩ (Jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext ⟨this, l_context⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -196,7 +196,7 @@ InputAutomationRobotBundleActivator__m_removeRobots_1__pO ← {𝕊 ⟨this, p_c
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_onRemove_1__hO ⟨l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent⟩)
+                  (Jm_onRemove_1__hO__xInputAutomationRobotChangeEvent ⟨l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -228,28 +228,28 @@ InputAutomationRobotBundleActivator__m_removeRobots_1__pO ← {𝕊 ⟨this, p_c
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationRobotBundleActivator__m_start_1__pO ← {𝕊 ⟨this, p_context⟩:
+InputAutomationRobotBundleActivator__m_start_1__pO__xBundleContext ← {𝕊 ⟨this, p_context⟩:
   l_context ← 0
   jrval ← 0
   {𝕤
     l_context ↩ p_context
     (Jm_putF_3__hSOS ⟨(InputAutomationRobotBundleActivator__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(InputAutomationRobotBundleActivator__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_START ⟨(InputAutomationRobotBundleActivator__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addRobots_1__hO ⟨this, l_context⟩)
+    (Jm_addRobots_1__hO__xBundleContext ⟨this, l_context⟩)
     "jR" ! 0 = jexc
-    (Jm_registerAsService_1__hO ⟨this, l_context⟩)
+    (Jm_registerAsService_1__hO__xBundleContext ⟨this, l_context⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationRobotBundleActivator__m_stop_1__pO ← {𝕊 ⟨this, p_context⟩:
+InputAutomationRobotBundleActivator__m_stop_1__pO__xBundleContext ← {𝕊 ⟨this, p_context⟩:
   l_context ← 0
   jrval ← 0
   {𝕤
     l_context ↩ p_context
     (Jm_putF_3__hSOS ⟨(InputAutomationRobotBundleActivator__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_c08517d2de686fb9"⟩)⟩), this, (Jgetf_START ⟨(InputAutomationRobotBundleActivator__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_removeRobots_1__hO ⟨this, l_context⟩)
+    (Jm_removeRobots_1__hO__xBundleContext ⟨this, l_context⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -257,7 +257,7 @@ InputAutomationRobotBundleActivator__m_stop_1__pO ← {𝕊 ⟨this, p_context�
 InputAutomationRobotBundleActivator__m_getServiceFactory_0 ← {𝕊 ⟨this⟩:
   (InputAutomationRobotBundleActivator__uget_serviceFactory ⟨this⟩)
 }
-InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO ← {𝕊 ⟨this, p_serviceObject⟩:
+InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO__xServiceFactory ← {𝕊 ⟨this, p_serviceObject⟩:
   l_serviceObject ← 0
   l_serviceObject ↩ p_serviceObject
   (InputAutomationRobotBundleActivator__uset_serviceFactory ⟨this, l_serviceObject⟩)
@@ -266,7 +266,7 @@ InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO ← {𝕊 ⟨this
 InputAutomationRobotBundleActivator__m_getInputRobotInterface_0 ← {𝕊 ⟨this⟩:
   (InputAutomationRobotBundleActivator__uget_inputRobotInterface ⟨this⟩)
 }
-InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA ← {𝕊 ⟨this, p_inputRobotInterface⟩:
+InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA__xInputRobotInterfaceA ← {𝕊 ⟨this, p_inputRobotInterface⟩:
   l_inputRobotInterface ← 0
   l_inputRobotInterface ↩ p_inputRobotInterface
   (InputAutomationRobotBundleActivator__uset_inputRobotInterface ⟨this, l_inputRobotInterface⟩)

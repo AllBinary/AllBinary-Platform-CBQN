@@ -57,15 +57,15 @@ Advertisements__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Advertisements__m_addPage_1__pO ← {𝕊 ⟨this, p_advertisementProcessorInterface⟩:
+Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface ← {𝕊 ⟨this, p_advertisementProcessorInterface⟩:
   l_advertisementProcessorInterface ← 0
   jrval ← 0
   {𝕤
     l_advertisementProcessorInterface ↩ p_advertisementProcessorInterface
     {𝕤
-      (Jm_add_1__hO ⟨(Advertisements__uget_pageList ⟨this⟩), l_advertisementProcessorInterface⟩)
+      (Jm_add_1__hO__xAdvertisementProcessorInterface ⟨(Advertisements__uget_pageList ⟨this⟩), l_advertisementProcessorInterface⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(Advertisements__uget_pageList ⟨this⟩), l_advertisementProcessorInterface⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xAdvertisementProcessorInterface ⟨(Advertisements__uget_pageList ⟨this⟩), l_advertisementProcessorInterface⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -138,15 +138,15 @@ Advertisements__m_stopAllPage_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Advertisements__m_addBanner_1__pO ← {𝕊 ⟨this, p_advertisementProcessorInterface⟩:
+Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface ← {𝕊 ⟨this, p_advertisementProcessorInterface⟩:
   l_advertisementProcessorInterface ← 0
   jrval ← 0
   {𝕤
     l_advertisementProcessorInterface ↩ p_advertisementProcessorInterface
     {𝕤
-      (Jm_add_1__hO ⟨(Advertisements__uget_bannerList ⟨this⟩), l_advertisementProcessorInterface⟩)
+      (Jm_add_1__hO__xAdvertisementProcessorInterface ⟨(Advertisements__uget_bannerList ⟨this⟩), l_advertisementProcessorInterface⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(Advertisements__uget_bannerList ⟨this⟩), l_advertisementProcessorInterface⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xAdvertisementProcessorInterface ⟨(Advertisements__uget_bannerList ⟨this⟩), l_advertisementProcessorInterface⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }

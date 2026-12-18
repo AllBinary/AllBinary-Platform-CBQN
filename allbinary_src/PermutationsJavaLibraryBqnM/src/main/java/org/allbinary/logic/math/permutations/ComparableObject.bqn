@@ -47,11 +47,11 @@ ComparableObject__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ComparableObject__m_compareTo_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+ComparableObject__m_compareTo_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
-  (<´ ⟨(Jm_hashCode_1__hO ⟨(TsUtil__s_getInstance_0 ⟨⟩), this⟩), (Jm_hashCode_1__hO ⟨(TsUtil__s_getInstance_0 ⟨⟩), l_anyType⟩)⟩) ◶ ⟨{𝕤
-    (>´ ⟨(Jm_hashCode_1__hO ⟨(TsUtil__s_getInstance_0 ⟨⟩), this⟩), (Jm_hashCode_1__hO ⟨(TsUtil__s_getInstance_0 ⟨⟩), l_anyType⟩)⟩) ◶ ⟨{𝕤
+  (<´ ⟨(Jm_hashCode_1__hO ⟨(TsUtil__s_getInstance_0 ⟨⟩), this⟩), (Jm_hashCode_1__hO__xAny ⟨(TsUtil__s_getInstance_0 ⟨⟩), l_anyType⟩)⟩) ◶ ⟨{𝕤
+    (>´ ⟨(Jm_hashCode_1__hO ⟨(TsUtil__s_getInstance_0 ⟨⟩), this⟩), (Jm_hashCode_1__hO__xAny ⟨(TsUtil__s_getInstance_0 ⟨⟩), l_anyType⟩)⟩) ◶ ⟨{𝕤
       0
     }, {𝕤
       1

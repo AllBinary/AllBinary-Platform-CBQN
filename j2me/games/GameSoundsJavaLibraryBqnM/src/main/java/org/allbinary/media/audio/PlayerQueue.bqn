@@ -70,7 +70,7 @@ PlayerQueue__new_1 ← {𝕊 ⟨p_max⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PlayerQueue__m_add_1__pO ← {𝕊 ⟨this, p_sound⟩:
+PlayerQueue__m_add_1__pO__xSound ← {𝕊 ⟨this, p_sound⟩:
   l_sound ← 0
   l_e ← 0
   jrval ← 0
@@ -80,11 +80,11 @@ PlayerQueue__m_add_1__pO ← {𝕊 ⟨this, p_sound⟩:
       {𝕤
         1 ◶ ⟨0, {𝕤
           {𝕤
-            (Jm_add_1__hO ⟨(PlayerQueue__uget_list ⟨this⟩), l_sound⟩)
+            (Jm_add_1__hO__xSound ⟨(PlayerQueue__uget_list ⟨this⟩), l_sound⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-          }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(PlayerQueue__uget_list ⟨this⟩), l_sound⟩)⟩)) @
+          }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xSound ⟨(PlayerQueue__uget_list ⟨this⟩), l_sound⟩)⟩)) @
           "jB" ! 0
           1
         }⟩ @

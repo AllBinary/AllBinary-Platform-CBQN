@@ -83,24 +83,24 @@ BasicPlayer__m_getControls_0 ← {𝕊 ⟨this⟩:
 BasicPlayer__m_close_0 ← {𝕊 ⟨this⟩:
   0
 }
-BasicPlayer__m_addPlayerListener_1__pO ← {𝕊 ⟨this, p_playerListener⟩:
+BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener ← {𝕊 ⟨this, p_playerListener⟩:
   l_playerListener ← 0
   jrval ← 0
   {𝕤
     l_playerListener ↩ p_playerListener
     {𝕤
-      (Jm_add_1__hO ⟨(BasicPlayer__uget_listenersList ⟨this⟩), l_playerListener⟩)
+      (Jm_add_1__hO__xPlayerListener ⟨(BasicPlayer__uget_listenersList ⟨this⟩), l_playerListener⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(BasicPlayer__uget_listenersList ⟨this⟩), l_playerListener⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xPlayerListener ⟨(BasicPlayer__uget_listenersList ⟨this⟩), l_playerListener⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicPlayer__m_removePlayerListener_1__pO ← {𝕊 ⟨this, p_playerListener⟩:
+BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener ← {𝕊 ⟨this, p_playerListener⟩:
   l_playerListener ← 0
   jrval ← 0
   {𝕤
     l_playerListener ↩ p_playerListener
-    (Jm_remove_1__hO ⟨(BasicPlayer__uget_listenersList ⟨this⟩), l_playerListener⟩)
+    (Jm_remove_1__hO__xPlayerListener ⟨(BasicPlayer__uget_listenersList ⟨this⟩), l_playerListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -123,7 +123,7 @@ BasicPlayer__m_getMediaTime_0 ← {𝕊 ⟨this⟩:
 BasicPlayer__m_getTimeBase_0 ← {𝕊 ⟨this⟩:
   (BasicPlayer__uget_timeBase ⟨this⟩)
 }
-BasicPlayer__m_setTimeBase_1__pO ← {𝕊 ⟨this, p_timeBase⟩:
+BasicPlayer__m_setTimeBase_1__pO__xTimeBase ← {𝕊 ⟨this, p_timeBase⟩:
   l_timeBase ← 0
   l_timeBase ↩ p_timeBase
   (BasicPlayer__uset_timeBase ⟨this, l_timeBase⟩)

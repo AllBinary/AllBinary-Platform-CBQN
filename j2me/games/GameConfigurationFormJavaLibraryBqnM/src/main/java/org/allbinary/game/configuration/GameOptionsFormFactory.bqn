@@ -69,7 +69,7 @@ GameOptionsFormFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (GameOptionsFormFactory__clinit ⟨⟩)
   (GameOptionsFormFactory__sget_instance ⟨⟩)
 }
-GameOptionsFormFactory__m_init_4__pOSOO ← {𝕊 ⟨this, p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor⟩:
+GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor ← {𝕊 ⟨this, p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor⟩:
   l_commandListener ← 0
   l_title ← 0
   l_backgrounBasicColor ← 0

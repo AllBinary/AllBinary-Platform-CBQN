@@ -179,7 +179,7 @@ AbeClassLoader__m_loadClass_2__pSZ ← {𝕊 ⟨this, p_name, p_resolve⟩:
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(l_classBytes = 0) @
-            l_myClass ↩ (AbeClassLoader__u_defineClass_4__hSAII ⟨this, l_name, l_classBytes, 0, (Jr_alen ⟨l_classBytes⟩)⟩)
+            l_myClass ↩ (AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int ⟨this, l_name, l_classBytes, 0, (Jr_alen ⟨l_classBytes⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -189,12 +189,12 @@ AbeClassLoader__m_loadClass_2__pSZ ← {𝕊 ⟨this, p_name, p_resolve⟩:
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(l_myClass = 0) @
-            (Jm_put_2__hSO ⟨(AbeClassLoader__sget_classes ⟨⟩), l_name, l_myClass⟩)
+            (Jm_put_2__hSO__xString_Class ⟨(AbeClassLoader__sget_classes ⟨⟩), l_name, l_myClass⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⟩ @
-          (AbeClassLoader__u_resolveClass_1__hO ⟨this, l_myClass⟩)
+          (AbeClassLoader__u_resolveClass_1__hO__xClass ⟨this, l_myClass⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -243,7 +243,7 @@ AbeClassLoader__m_loadClassBytesFromFile_1__pS ← {𝕊 ⟨this, p_name⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_decrypted ↩ (Jm_decrypt_2__hOS ⟨(AbeClassLoader__uget_abCryptUtil ⟨this⟩), l_in, (AbeClassLoader__uget_key ⟨this⟩)⟩)
+          l_decrypted ↩ (Jm_decrypt_2__hOS__xFileInputStream_String ⟨(AbeClassLoader__uget_abCryptUtil ⟨this⟩), l_in, (AbeClassLoader__uget_key ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -282,7 +282,7 @@ AbeClassLoader__m_loadClassBytesFromFile_1__pS ← {𝕊 ⟨this, p_name⟩:
         (Jm_put_4__hSSSU ⟨(AbeClassLoader__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_concat ⟨(Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_22ebbd0a57d1c805"⟩)⟩), l_name⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ac70e8c2eb87f0b2"⟩)⟩)⟩), l_cname⟩), (Jr_str ⟨(Jr_lit ⟨"jls_598fad958c1b34ab"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_af33df3b3d74880b"⟩)⟩), l_e⟩)
         "jR" ! 0 = jexc
       }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_LOADERERROR ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-      (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_in⟩)
+      (Jm_close_1__hO__xFileInputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_in⟩)
       "jR" ! 0 = jexc
     }⟩ @
     "jR" ! 0 = jexc
@@ -376,7 +376,7 @@ AbeClassLoader__m_oldLoadClass_2__pSZ ← {𝕊 ⟨this, p_name, p_resolve⟩:
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(l_classBytes = 0) @
-            l_myClass ↩ (AbeClassLoader__u_defineClass_4__hSAII ⟨this, l_name, l_classBytes, 0, (Jr_alen ⟨l_classBytes⟩)⟩)
+            l_myClass ↩ (AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int ⟨this, l_name, l_classBytes, 0, (Jr_alen ⟨l_classBytes⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -386,12 +386,12 @@ AbeClassLoader__m_oldLoadClass_2__pSZ ← {𝕊 ⟨this, p_name, p_resolve⟩:
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(l_myClass = 0) @
-            (Jm_put_2__hSO ⟨(AbeClassLoader__sget_classes ⟨⟩), l_name, l_myClass⟩)
+            (Jm_put_2__hSO__xString_Class ⟨(AbeClassLoader__sget_classes ⟨⟩), l_name, l_myClass⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⟩ @
-          (AbeClassLoader__u_resolveClass_1__hO ⟨this, l_myClass⟩)
+          (AbeClassLoader__u_resolveClass_1__hO__xClass ⟨this, l_myClass⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

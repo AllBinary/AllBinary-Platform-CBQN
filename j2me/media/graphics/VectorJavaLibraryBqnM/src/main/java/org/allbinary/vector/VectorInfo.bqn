@@ -82,7 +82,7 @@ VectorInfo__m_setHeight_1__pI ← {𝕊 ⟨this, p_height⟩:
 VectorInfo__m_getPoints_0 ← {𝕊 ⟨this⟩:
   (VectorInfo__uget_points ⟨this⟩)
 }
-VectorInfo__m_setPoints_1__pA ← {𝕊 ⟨this, p_points⟩:
+VectorInfo__m_setPoints_1__pA__xintAA ← {𝕊 ⟨this, p_points⟩:
   l_points ← 0
   l_points ↩ p_points
   (VectorInfo__uset_points ⟨this, l_points⟩)

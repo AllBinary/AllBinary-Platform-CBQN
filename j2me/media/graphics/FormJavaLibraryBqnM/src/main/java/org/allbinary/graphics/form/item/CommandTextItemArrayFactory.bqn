@@ -57,7 +57,7 @@ CommandTextItemArrayFactory__new_1 ← {𝕊 ⟨p_visitorInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandTextItemArrayFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_vector, p_backgroundBasicColor, p_foregroundBasicColor⟩:
+CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor ← {𝕊 ⟨this, p_vector, p_backgroundBasicColor, p_foregroundBasicColor⟩:
   l_vector ← 0
   l_backgroundBasicColor ← 0
   l_foregroundBasicColor ← 0
@@ -69,11 +69,11 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_vector, 
   l_isLargeEnoughDisplayForBigMenu ← 0
   l_command ← 0
   l_index ← 0
-  jfirst_N73682 ← 0
+  jfirst_N73899 ← 0
   l_aBoolean ← 0
   l_textItemArray ← 0
   l_size2 ← 0
-  jfirst_N74217 ← 0
+  jfirst_N74434 ← 0
   jrval ← 0
   {𝕤
     l_vector ↩ p_vector
@@ -81,7 +81,7 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_vector, 
     l_foregroundBasicColor ↩ p_foregroundBasicColor
     l_vectorUtil ↩ (VectorUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_size ↩ (Jm_getSize_1__hO ⟨l_vectorUtil, l_vector⟩)
+    l_size ↩ (Jm_getSize_1__hO__xAny ⟨l_vectorUtil, l_vector⟩)
     "jR" ! 0 = jexc
     (Jm_clear_0 ⟨(CommandTextItemArrayFactory__uget_list ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -96,20 +96,20 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_vector, 
     }⍟((0 ≠ (Jnot ⟨l_isLargeEnoughDisplayForBigMenu⟩)) ∧ (l_size > 3)) @
     l_command ↩ 0
     l_index ↩ 0
-    jfirst_N73682 ↩ 1
+    jfirst_N73899 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73682)) @
-    jfirst_N73682 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73899)) @
+    jfirst_N73899 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          l_command ↩ (Jm_elementAt_2__hOI ⟨l_vectorUtil, l_vector, l_index⟩)
+          l_command ↩ (Jm_elementAt_2__hOI__xAny_int ⟨l_vectorUtil, l_vector, l_index⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            l_aBoolean ↩ (Jm_visit_1__hO ⟨(CommandTextItemArrayFactory__uget_visitorInterface ⟨this⟩), l_command⟩)
+            l_aBoolean ↩ (Jm_visit_1__hO__xCommand ⟨(CommandTextItemArrayFactory__uget_visitorInterface ⟨this⟩), l_command⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -118,7 +118,7 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_vector, 
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_add_1__hO ⟨(CommandTextItemArrayFactory__uget_list ⟨this⟩), l_textItem⟩)
+              (Jm_add_1__hO__xCommandTextItem ⟨(CommandTextItemArrayFactory__uget_list ⟨this⟩), l_textItem⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -126,8 +126,8 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_vector, 
           }⍟(<´ ⟨(Jm_getPriority_0 ⟨l_command⟩), l_priorityLimit⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73682)) @
-            jfirst_N73682 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73899)) @
+            jfirst_N73899 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -137,11 +137,11 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_vector, 
     "jR" ! 0 = jexc
     l_size2 ↩ (Jr_alen ⟨l_textItemArray⟩)
     l_index ↩ 0
-    jfirst_N74217 ↩ 1
+    jfirst_N74434 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N74217)) @
-    jfirst_N74217 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N74434)) @
+    jfirst_N74434 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size2))) ◶ ⟨0, {𝕤
@@ -151,8 +151,8 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_vector, 
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74217)) @
-            jfirst_N74217 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N74434)) @
+            jfirst_N74434 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

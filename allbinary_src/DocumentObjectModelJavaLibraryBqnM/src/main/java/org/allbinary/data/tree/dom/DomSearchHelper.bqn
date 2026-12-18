@@ -53,7 +53,7 @@ DomSearchHelper__s_getNodeNoThrow_2__pSO ← {𝕊 ⟨p_nodeName, p_nodeList⟩:
   l_nodeList ← 0
   l_numberOfNodes ← 0
   l_index ← 0
-  jfirst_N67134 ← 0
+  jfirst_N68262 ← 0
   l_node ← 0
   jrval ← 0
   {𝕤
@@ -63,11 +63,11 @@ DomSearchHelper__s_getNodeNoThrow_2__pSO ← {𝕊 ⟨p_nodeName, p_nodeList⟩:
     l_numberOfNodes ↩ (Jm_getLength_0 ⟨l_nodeList⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N67134 ↩ 1
+    jfirst_N68262 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N67134)) @
-    jfirst_N67134 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N68262)) @
+    jfirst_N68262 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_numberOfNodes))) ◶ ⟨0, {𝕤
@@ -81,8 +81,8 @@ DomSearchHelper__s_getNodeNoThrow_2__pSO ← {𝕊 ⟨p_nodeName, p_nodeList⟩:
           }⍟((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_node⟩), l_nodeName⟩) = 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N67134)) @
-            jfirst_N67134 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N68262)) @
+            jfirst_N68262 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -100,7 +100,7 @@ DomSearchHelper__s_getNode_2__pSO ← {𝕊 ⟨p_nodeName, p_nodeList⟩:
     (DomSearchHelper__clinit ⟨⟩)
     l_nodeName ↩ p_nodeName
     l_nodeList ↩ p_nodeList
-    l_node ↩ (DomSearchHelper__s_getNodeNoThrow_2__hSO ⟨l_nodeName, l_nodeList⟩)
+    l_node ↩ (DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList ⟨l_nodeName, l_nodeList⟩)
     "jR" ! 0 = jexc
     (l_node ≠ 0) ◶ ⟨{𝕤
       (Jthrow ⟨(Exception__new_1 ⟨(Jr_concat ⟨l_nodeName, (Jr_str ⟨(Jr_lit ⟨"jls_59f866a9ea3239ed"⟩)⟩)⟩)⟩)⟩)
@@ -120,7 +120,7 @@ DomSearchHelper__s_getChildNodeList_2__pSO ← {𝕊 ⟨p_nodeName, p_nodeList�
     (DomSearchHelper__clinit ⟨⟩)
     l_nodeName ↩ p_nodeName
     l_nodeList ↩ p_nodeList
-    l_node ↩ (DomSearchHelper__s_getNode_2__hSO ⟨l_nodeName, l_nodeList⟩)
+    l_node ↩ (DomSearchHelper__s_getNode_2__hSO__xString_NodeList ⟨l_nodeName, l_nodeList⟩)
     "jR" ! 0 = jexc
     (Jm_getChildNodes_0 ⟨l_node⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -134,7 +134,7 @@ DomSearchHelper__s_getAllNodes_2__pSO ← {𝕊 ⟨p_nodeName, p_nodeList⟩:
     (DomSearchHelper__clinit ⟨⟩)
     l_nodeName ↩ p_nodeName
     l_nodeList ↩ p_nodeList
-    l_vector ↩ (DomSearchHelper__s_getAllNodesNoThrow_2__hSO ⟨l_nodeName, l_nodeList⟩)
+    l_vector ↩ (DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList ⟨l_nodeName, l_nodeList⟩)
     "jR" ! 0 = jexc
     (l_vector = 0) ◶ ⟨{𝕤
       l_vector
@@ -151,7 +151,7 @@ DomSearchHelper__s_getAllNodesNoThrow_2__pSO ← {𝕊 ⟨p_nodeName, p_nodeList
   l_nodeVector ← 0
   l_numberOfNodes ← 0
   l_index ← 0
-  jfirst_N68120 ← 0
+  jfirst_N69248 ← 0
   l_node ← 0
   jrval ← 0
   {𝕤
@@ -163,11 +163,11 @@ DomSearchHelper__s_getAllNodesNoThrow_2__pSO ← {𝕊 ⟨p_nodeName, p_nodeList
     l_numberOfNodes ↩ (Jm_getLength_0 ⟨l_nodeList⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N68120 ↩ 1
+    jfirst_N69248 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N68120)) @
-    jfirst_N68120 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69248)) @
+    jfirst_N69248 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_numberOfNodes))) ◶ ⟨0, {𝕤
@@ -176,15 +176,15 @@ DomSearchHelper__s_getAllNodesNoThrow_2__pSO ← {𝕊 ⟨p_nodeName, p_nodeList
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_add_1__hO ⟨l_nodeVector, l_node⟩)
+            (Jm_add_1__hO__xNode ⟨l_nodeVector, l_node⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_node⟩), l_nodeName⟩) = 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N68120)) @
-            jfirst_N68120 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69248)) @
+            jfirst_N69248 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

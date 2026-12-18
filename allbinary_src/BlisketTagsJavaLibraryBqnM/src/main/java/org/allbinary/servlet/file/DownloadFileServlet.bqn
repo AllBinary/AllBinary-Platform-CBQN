@@ -59,7 +59,7 @@ DownloadFileServlet__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownloadFileServlet__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_response⟩:
+DownloadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse ← {𝕊 ⟨this, p_request, p_response⟩:
   l_request ← 0
   l_response ← 0
   l_inputStream ← 0
@@ -78,7 +78,7 @@ DownloadFileServlet__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_res
     l_request ↩ p_request
     l_response ↩ p_response
     l_inputStream ↩ 0
-    (Jm_init_1__hO ⟨(BlisketServletUtil__s_getInstance_0 ⟨⟩), l_request⟩)
+    (Jm_init_1__hO__xHttpServletRequest ⟨(BlisketServletUtil__s_getInstance_0 ⟨⟩), l_request⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -129,7 +129,7 @@ DownloadFileServlet__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_res
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_authenticationHelper ↩ (Jm_getInstance_2__hOO ⟨(AuthenticationHelperFactory__new_0 ⟨⟩), l_hashMap, l_request⟩)
+          l_authenticationHelper ↩ (Jm_getInstance_2__hOO__xHashMap_HttpServletRequest ⟨(AuthenticationHelperFactory__new_0 ⟨⟩), l_hashMap, l_request⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -139,13 +139,13 @@ DownloadFileServlet__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_res
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }, {𝕤
-            (0 ≠ (Jm_isAuthorized_2__hOS ⟨(AuthenticationHelperUtil__s_getInstance_0 ⟨⟩), l_authenticationHelper, l_filePath⟩)) ◶ ⟨{𝕤
+            (0 ≠ (Jm_isAuthorized_2__hOS__xAuthenticationHelper_String ⟨(AuthenticationHelperUtil__s_getInstance_0 ⟨⟩), l_authenticationHelper, l_filePath⟩)) ◶ ⟨{𝕤
               (Jm_sendError_2__hUS ⟨l_response, (HttpServletResponse__sget_SC_UNAUTHORIZED ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_d7cdbbdaf0295bc1"⟩)⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }, {𝕤
-              l_inputStream ↩ (Jm_getFile_1__hO ⟨(CloudStreamUtil__s_getInstance_0 ⟨⟩), l_file⟩)
+              l_inputStream ↩ (Jm_getFile_1__hO__xAbFile ⟨(CloudStreamUtil__s_getInstance_0 ⟨⟩), l_file⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -199,7 +199,7 @@ DownloadFileServlet__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_res
             }⟩ @
           }⟩ @
           "jB" ! 0
-            (Jm_init_1__hO ⟨(BlisketServletUtil__s_getInstance_0 ⟨⟩), l_request⟩)
+            (Jm_init_1__hO__xHttpServletRequest ⟨(BlisketServletUtil__s_getInstance_0 ⟨⟩), l_request⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -219,7 +219,7 @@ DownloadFileServlet__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_res
     (Jm_close_1__hU ⟨(StreamUtil__s_getInstance_0 ⟨⟩), (Jm_getOutputStream_0 ⟨l_response⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
-    }⍟(0 ≠ (Jnot ⟨(Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_close_1__hO__xInputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream⟩)⟩)) @
     {𝕤
       jexc ↩ jsave_N72801
     }⍟(jexc = 0) @
@@ -227,26 +227,26 @@ DownloadFileServlet__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_res
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownloadFileServlet__m_doGet_2__pOO ← {𝕊 ⟨this, p_request, p_response⟩:
+DownloadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse ← {𝕊 ⟨this, p_request, p_response⟩:
   l_request ← 0
   l_response ← 0
   jrval ← 0
   {𝕤
     l_request ↩ p_request
     l_response ↩ p_response
-    (Jm_processRequest_2__hOO ⟨this, l_request, l_response⟩)
+    (Jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ⟨this, l_request, l_response⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownloadFileServlet__m_doPost_2__pOO ← {𝕊 ⟨this, p_request, p_response⟩:
+DownloadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse ← {𝕊 ⟨this, p_request, p_response⟩:
   l_request ← 0
   l_response ← 0
   jrval ← 0
   {𝕤
     l_request ↩ p_request
     l_response ↩ p_response
-    (Jm_processRequest_2__hOO ⟨this, l_request, l_response⟩)
+    (Jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ⟨this, l_request, l_response⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

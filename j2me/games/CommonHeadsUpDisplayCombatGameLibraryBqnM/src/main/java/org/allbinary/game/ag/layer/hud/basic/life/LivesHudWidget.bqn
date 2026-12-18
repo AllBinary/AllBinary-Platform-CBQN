@@ -67,7 +67,7 @@ LivesHudWidget__new_4 ← {𝕊 ⟨p_animationInterface, p_lifeInterface, p_loca
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LivesHudWidget__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+LivesHudWidget__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_maxLives ← 0
   l_index ← 0
@@ -75,7 +75,7 @@ LivesHudWidget__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (BasicHud__m_updateMeasurement_1__hO ⟨this, l_graphics⟩)
+    (BasicHud__m_updateMeasurement_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     l_maxLives ↩ (Jm_getMaxlives_0 ⟨(Jm_getLifeInterface_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -104,12 +104,12 @@ LivesHudWidget__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LivesHudWidget__m_onDisplayChangeEvent_1__pO ← {𝕊 ⟨this, p_displayChangeEvent⟩:
+LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ← {𝕊 ⟨this, p_displayChangeEvent⟩:
   l_displayChangeEvent ← 0
   jrval ← 0
   {𝕤
     l_displayChangeEvent ↩ p_displayChangeEvent
-    (BasicHud__m_onDisplayChangeEvent_1__hO ⟨this, l_displayChangeEvent⟩)
+    (BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent ⟨this, l_displayChangeEvent⟩)
     "jR" ! 0 = jexc
     (LivesHudWidget__uset_myFontProcessor ⟨this, (LivesHudWidget__uget_updateMyFontProcessor ⟨this⟩)⟩)
     0
@@ -126,14 +126,14 @@ LivesHudWidget__m_setX_1__pI ← {𝕊 ⟨this, p_x⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LivesHudWidget__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+LivesHudWidget__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_index ← 0
   jfirst_N70275 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(LivesHudWidget__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(LivesHudWidget__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Jm_get_0 ⟨(Jm_getLifeInterface_0 ⟨this⟩)⟩)
     jfirst_N70275 ↩ 1
@@ -141,7 +141,7 @@ LivesHudWidget__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_paintXY_3__hOII ⟨(LivesHudWidget__uget_animationInterface ⟨this⟩), l_graphics, (Jr_aget ⟨(LivesHudWidget__uget_xArray ⟨this⟩), l_index⟩), (Jm_getY_0 ⟨this⟩)⟩)
+          (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(LivesHudWidget__uget_animationInterface ⟨this⟩), l_graphics, (Jr_aget ⟨(LivesHudWidget__uget_xArray ⟨this⟩), l_index⟩), (Jm_getY_0 ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -154,7 +154,7 @@ LivesHudWidget__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LivesHudWidget__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+LivesHudWidget__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

@@ -48,7 +48,7 @@ HealthBarAnimationInterfaceFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI ← {𝕊 ⟨this, p_layerInterface, p_location⟩:
+HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI__xAllBinaryLayer_int ← {𝕊 ⟨this, p_layerInterface, p_location⟩:
   l_layerInterface ← 0
   l_location ← 0
   l_layerInterface ↩ p_layerInterface
@@ -60,12 +60,12 @@ HealthBarAnimationInterfaceFactory__m_getInstance_1__pI ← {𝕊 ⟨this, p_ins
   l_instanceId ↩ p_instanceId
   0
 }
-HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO ← {𝕊 ⟨this, p_animationInterface⟩:
+HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation ← {𝕊 ⟨this, p_animationInterface⟩:
   l_animationInterface ← 0
   l_animationInterface ↩ p_animationInterface
   0
 }
-HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   0

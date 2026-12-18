@@ -47,24 +47,24 @@ LayerManagerLoggingBase__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManagerLoggingBase__m_append_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_layerInterface ↩ p_layerInterface
   0
 }
-LayerManagerLoggingBase__m_appendAt_2__pOI ← {𝕊 ⟨this, p_layerInterface, p_index⟩:
+LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int ← {𝕊 ⟨this, p_layerInterface, p_index⟩:
   l_layerInterface ← 0
   l_index ← 0
   l_layerInterface ↩ p_layerInterface
   l_index ↩ p_index
   0
 }
-LayerManagerLoggingBase__m_remove_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_layerInterface ↩ p_layerInterface
   0
 }
-LayerManagerLoggingBase__m_removeResult_3__pOOZ ← {𝕊 ⟨this, p_layerManager, p_layerInterface, p_result⟩:
+LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean ← {𝕊 ⟨this, p_layerManager, p_layerInterface, p_result⟩:
   l_layerManager ← 0
   l_layerInterface ← 0
   l_result ← 0

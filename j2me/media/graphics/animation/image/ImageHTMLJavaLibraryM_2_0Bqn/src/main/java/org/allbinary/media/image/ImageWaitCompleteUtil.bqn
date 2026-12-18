@@ -58,7 +58,7 @@ ImageWaitCompleteUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageWaitCompleteUtil__m_waitForImage_2__pOS ← {𝕊 ⟨this, p_image, p_name⟩:
+ImageWaitCompleteUtil__m_waitForImage_2__pOS__xImage_String ← {𝕊 ⟨this, p_image, p_name⟩:
   l_image ← 0
   l_name ← 0
   jrval ← 0
@@ -84,7 +84,7 @@ ImageWaitCompleteUtil__m_handleTimeout_1__pS ← {𝕊 ⟨this, p_name⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageWaitCompleteUtil__m_waitForATime_3__pOSO ← {𝕊 ⟨this, p_image, p_name, p_timeDelayHelper⟩:
+ImageWaitCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper ← {𝕊 ⟨this, p_image, p_name, p_timeDelayHelper⟩:
   l_image ← 0
   l_name ← 0
   l_timeDelayHelper ← 0
@@ -124,24 +124,24 @@ ImageWaitCompleteUtil__m_waitForAll_0 ← {𝕊 ⟨this⟩:
   l_objectArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N73906 ← 0
+  jfirst_N73976 ← 0
   jrval ← 0
   {𝕤
     (Jm_setStartTimeTNT_0 ⟨(ImageWaitCompleteUtil__uget_allTimeDelayHelper ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_hashtable ↩ (Jm_getHashtableP_0 ⟨(GameFeatureImageCacheFactory__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    l_objectArray ↩ (Jm_getKeysAsArray_1__hO ⟨(HashtableUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)
+    l_objectArray ↩ (Jm_getKeysAsArray_1__hO__xABHashtable ⟨(HashtableUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_objectArray⟩)
     (PreLogUtil__s_put_3__hSOS ⟨(Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_4efc82ddb4596c97"⟩)⟩), (Jr_strOfLong ⟨l_size⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_236217299fed2b11"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N73906 ↩ 1
+    jfirst_N73976 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N73906)) @
-    jfirst_N73906 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73976)) @
+    jfirst_N73976 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -151,8 +151,8 @@ ImageWaitCompleteUtil__m_waitForAll_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73906)) @
-            jfirst_N73906 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73976)) @
+            jfirst_N73976 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

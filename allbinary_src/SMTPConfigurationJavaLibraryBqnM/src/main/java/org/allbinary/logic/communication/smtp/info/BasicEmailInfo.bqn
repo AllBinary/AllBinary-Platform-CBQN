@@ -76,7 +76,7 @@ BasicEmailInfo__m_getTextBody_0 ← {𝕊 ⟨this⟩:
 BasicEmailInfo__m_getEmailServerConfigurationInterface_0 ← {𝕊 ⟨this⟩:
   (BasicEmailInfo__uget_emailServerConfigurationInterface ⟨this⟩)
 }
-BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO ← {𝕊 ⟨this, p_emailServerConfigurationInterface⟩:
+BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface ← {𝕊 ⟨this, p_emailServerConfigurationInterface⟩:
   l_emailServerConfigurationInterface ← 0
   l_emailServerConfigurationInterface ↩ p_emailServerConfigurationInterface
   (BasicEmailInfo__uset_emailServerConfigurationInterface ⟨this, l_emailServerConfigurationInterface⟩)

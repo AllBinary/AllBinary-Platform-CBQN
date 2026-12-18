@@ -95,7 +95,7 @@ PathFindingInfoFactory__new_2 ← {𝕊 ⟨p_pathFinderGraphVisitorFactoryInterf
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA ← {𝕊 ⟨this, p_geographicMapInterface, p_mapArray⟩:
+PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA ← {𝕊 ⟨this, p_geographicMapInterface, p_mapArray⟩:
   l_geographicMapInterface ← 0
   l_mapArray ← 0
   l_pathFindingInfo ← 0
@@ -107,16 +107,16 @@ PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA ← {𝕊 ⟨this, p
     "jR" ! 0 = jexc
     (Jm_init_0 ⟨(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_init_3__hOOA ⟨this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray⟩)
+    (Jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA ⟨this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray⟩)
     "jR" ! 0 = jexc
-    (Jm_init_3__hOOU ⟨(PathFindingInfoFactory__uget_basicGeographicMapPathFinder ⟨this⟩), l_geographicMapInterface, (PathFindingInfoFactory__uget_basicGeographicMapGraph ⟨this⟩), (Jm_getInstance_1__hO ⟨(PathFindingInfoFactory__uget_pathFinderGraphVisitorFactoryInterface ⟨this⟩), l_geographicMapInterface⟩)⟩)
+    (Jm_init_3__hOOU ⟨(PathFindingInfoFactory__uget_basicGeographicMapPathFinder ⟨this⟩), l_geographicMapInterface, (PathFindingInfoFactory__uget_basicGeographicMapGraph ⟨this⟩), (Jm_getInstance_1__hO__xBasicGeographicMap ⟨(PathFindingInfoFactory__uget_pathFinderGraphVisitorFactoryInterface ⟨this⟩), l_geographicMapInterface⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setPathFinder_1__hO ⟨l_pathFindingInfo, (PathFindingInfoFactory__uget_basicGeographicMapPathFinder ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_pathFindingInfo
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFindingInfoFactory__m_init_3__pOOA ← {𝕊 ⟨this, p_geographicMapInterface, p_pathFindingInfo, p_mapArray⟩:
+PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA ← {𝕊 ⟨this, p_geographicMapInterface, p_pathFindingInfo, p_mapArray⟩:
   l_geographicMapInterface ← 0
   l_pathFindingInfo ← 0
   l_mapArray ← 0
@@ -125,14 +125,14 @@ PathFindingInfoFactory__m_init_3__pOOA ← {𝕊 ⟨this, p_geographicMapInterfa
     l_geographicMapInterface ↩ p_geographicMapInterface
     l_pathFindingInfo ↩ p_pathFindingInfo
     l_mapArray ↩ p_mapArray
-    (BasePathFindingInfoFactory__m_init_3__hOOA ⟨this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray⟩)
+    (BasePathFindingInfoFactory__m_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA ⟨this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray⟩)
     "jR" ! 0 = jexc
-    (Jm_buildPathFindingNodes_3__hOOA ⟨this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray⟩)
+    (Jm_buildPathFindingNodes_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA ⟨this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO ← {𝕊 ⟨this, p_geographicMapInterface, p_pathFindingInfo, p_mapArray, p_cellPosition⟩:
+PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapInterface, p_pathFindingInfo, p_mapArray, p_cellPosition⟩:
   l_geographicMapInterface ← 0
   l_pathFindingInfo ← 0
   l_mapArray ← 0
@@ -184,11 +184,11 @@ PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO ← {�
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (PathFindingInfoFactory__uget_MAX_DIRECTIONS ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
-          l_row ↩ (Jm_getBorderingRow_2__hIO ⟨l_basicGeographicMapUtil, l_index, l_cellPosition⟩)
+          l_row ↩ (Jm_getBorderingRow_2__hIO__xint_GeographicMapCellPosition ⟨l_basicGeographicMapUtil, l_index, l_cellPosition⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_column ↩ (Jm_getBorderingColumn_2__hIO ⟨l_basicGeographicMapUtil, l_index, l_cellPosition⟩)
+          l_column ↩ (Jm_getBorderingColumn_2__hIO__xint_GeographicMapCellPosition ⟨l_basicGeographicMapUtil, l_index, l_cellPosition⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -202,7 +202,7 @@ PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO ← {�
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             l_costToEnd ↩ l_costFromStart
-            (Jm_create_5__hOOOII ⟨l_pathFindingNodeCostInfoFactoryInterface, l_geographicMapInterface, l_goingToGeographicMapCellPosition, l_cellPosition, l_costFromStart, l_costToEnd⟩)
+            (Jm_create_5__hOOOII__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_int_int ⟨l_pathFindingNodeCostInfoFactoryInterface, l_geographicMapInterface, l_goingToGeographicMapCellPosition, l_cellPosition, l_costFromStart, l_costToEnd⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -219,7 +219,7 @@ PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO ← {�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA ← {𝕊 ⟨this, p_geographicMapInterface, p_pathFindingInfo, p_mapArray⟩:
+PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA ← {𝕊 ⟨this, p_geographicMapInterface, p_pathFindingInfo, p_mapArray⟩:
   l_geographicMapInterface ← 0
   l_pathFindingInfo ← 0
   l_mapArray ← 0

@@ -80,7 +80,7 @@ LicenseInitInfoUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LicenseInitInfoUtil__m_write_1__pO ← {𝕊 ⟨this, p_initData⟩:
+LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo ← {𝕊 ⟨this, p_initData⟩:
   l_initData ← 0
   l_initData ↩ p_initData
   0

@@ -50,7 +50,7 @@ TimeIntervalActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
   l_actionNode ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N70347 ← 0
+  jfirst_N71645 ← 0
   l_childNode ← 0
   l_interval ← 0
   jrval ← 0
@@ -68,11 +68,11 @@ TimeIntervalActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
       l_nodeList ↩ (Jm_getChildNodes_0 ⟨l_actionNode⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N70347 ↩ 1
+      jfirst_N71645 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N70347)) @
-      jfirst_N70347 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N71645)) @
+      jfirst_N71645 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -86,19 +86,19 @@ TimeIntervalActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }, {𝕤
-              l_interval ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+              l_interval ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_setTimeDelayHelper_1__hO ⟨this, (TimeDelayHelper__new_1 ⟨(Integer__s_valueOfString_1 ⟨l_interval⟩)⟩)⟩)
+              (Jm_setTimeDelayHelper_1__hO__xTimeDelayHelper ⟨this, (TimeDelayHelper__new_1 ⟨(Integer__s_valueOfString_1 ⟨l_interval⟩)⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⟩ @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N70347)) @
-              jfirst_N70347 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N71645)) @
+              jfirst_N71645 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -127,7 +127,7 @@ TimeIntervalActionScriptCondition__init_0 ← {𝕊 ⟨this⟩:
     (BasicProfileActionScriptCondition__init_1 ⟨this, (TimeIntervalActionScriptCondition__sget_NAME ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (TimeIntervalActionScriptCondition__initFields ⟨this⟩)
-    (Jm_setTimeDelayHelper_1__hO ⟨this, (TimeDelayHelper__new_1 ⟨0⟩)⟩)
+    (Jm_setTimeDelayHelper_1__hO__xTimeDelayHelper ⟨this, (TimeDelayHelper__new_1 ⟨0⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_init_0 ⟨this⟩)
     "jR" ! 0 = jexc
@@ -174,13 +174,13 @@ TimeIntervalActionScriptCondition__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TimeIntervalActionScriptCondition__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+TimeIntervalActionScriptCondition__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   jrval ← 0
   {𝕤
     l_document ↩ p_document
-    l_node ↩ (BasicProfileActionScriptCondition__m_toXmlNode_1__hO ⟨this, l_document⟩)
+    l_node ↩ (BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument ⟨this, l_document⟩)
     "jR" ! 0 = jexc
     (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNodeWithValueNodes_3__hOSO ⟨l_document, (TimeIntervalActionScriptConditionData__sget_NAME ⟨⟩), (Jm_toHashMap_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -198,13 +198,13 @@ TimeIntervalActionScriptCondition__m_log_0 ← {𝕊 ⟨this⟩:
 TimeIntervalActionScriptCondition__m_getTimeDelayHelper_0 ← {𝕊 ⟨this⟩:
   (TimeIntervalActionScriptCondition__uget_timeHelper ⟨this⟩)
 }
-TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO ← {𝕊 ⟨this, p_timeHelper⟩:
+TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO__xTimeDelayHelper ← {𝕊 ⟨this, p_timeHelper⟩:
   l_timeHelper ← 0
   l_timeHelper ↩ p_timeHelper
   (TimeIntervalActionScriptCondition__uset_timeHelper ⟨this, l_timeHelper⟩)
   0
 }
-TimeIntervalActionScriptCondition__m_shouldProcess_1__pO ← {𝕊 ⟨this, p_frame⟩:
+TimeIntervalActionScriptCondition__m_shouldProcess_1__pO__xLong ← {𝕊 ⟨this, p_frame⟩:
   l_frame ← 0
   l_timeHelper ← 0
   jrval ← 0
@@ -217,7 +217,7 @@ TimeIntervalActionScriptCondition__m_shouldProcess_1__pO ← {𝕊 ⟨this, p_fr
     }, {𝕤
       (Jm_setStartTimeTNT_0 ⟨l_timeHelper⟩)
       "jR" ! 0 = jexc
-      (BasicProfileActionScriptCondition__m_shouldProcess_1__hO ⟨this, l_frame⟩)
+      (BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong ⟨this, l_frame⟩)
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }

@@ -39,9 +39,9 @@ TransformInfoCustomUriTransformer__init_2 ← {𝕊 ⟨this, p_abeClientInformat
     (BasicTransformer__init_2 ⟨this, l_abeClientInformation, l_transformInfoInterface⟩)
     "jR" ! 0 = jexc
     (TransformInfoCustomUriTransformer__initFields ⟨this⟩)
-    l_transformInfoObjectConfigInterface ↩ (Jm_getInstance_2__hOO ⟨(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_transformInfoInterface⟩)
+    l_transformInfoObjectConfigInterface ↩ (Jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface ⟨(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0 ⟨⟩), l_abeClientInformation, l_transformInfoInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_setURIResolver_1__hO ⟨this, (CustomUriResolver__new_2 ⟨(Jm_getImportUriPath_0 ⟨l_transformInfoObjectConfigInterface⟩), (Jm_getURIResolver_0 ⟨this⟩)⟩)⟩)
+    (Jm_setURIResolver_1__hO__xURIResolver ⟨this, (CustomUriResolver__new_2 ⟨(Jm_getImportUriPath_0 ⟨l_transformInfoObjectConfigInterface⟩), (Jm_getURIResolver_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

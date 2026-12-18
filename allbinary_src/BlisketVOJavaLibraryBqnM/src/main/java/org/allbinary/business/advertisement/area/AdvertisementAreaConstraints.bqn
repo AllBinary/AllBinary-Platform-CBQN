@@ -58,13 +58,13 @@ AdvertisementAreaConstraints__new_1 ← {𝕊 ⟨p_document⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO ← {𝕊 ⟨this, p_displayInBrowserContraintsInterface⟩:
+AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO__xDisplayInBrowserContraintsInterface ← {𝕊 ⟨this, p_displayInBrowserContraintsInterface⟩:
   l_displayInBrowserContraintsInterface ← 0
   l_displayInBrowserContraintsInterface ↩ p_displayInBrowserContraintsInterface
   (AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface ⟨this, l_displayInBrowserContraintsInterface⟩)
   0
 }
-AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO ← {𝕊 ⟨this, p_twoDimensionConstraintsInterface⟩:
+AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO__xTwoDimensionalConstraintInterface ← {𝕊 ⟨this, p_twoDimensionConstraintsInterface⟩:
   l_twoDimensionConstraintsInterface ← 0
   l_twoDimensionConstraintsInterface ↩ p_twoDimensionConstraintsInterface
   (AdvertisementAreaConstraints__uset_twoDimensionConstraintsInterface ⟨this, l_twoDimensionConstraintsInterface⟩)

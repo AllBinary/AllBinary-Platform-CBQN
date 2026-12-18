@@ -48,7 +48,7 @@ AllBinaryLayerCircularPool__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI ← {𝕊 ⟨this, p_allbinaryLayerFactoryInterface, p_total⟩:
+AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int ← {𝕊 ⟨this, p_allbinaryLayerFactoryInterface, p_total⟩:
   l_allbinaryLayerFactoryInterface ← 0
   l_total ← 0
   l_localIndex ← 0

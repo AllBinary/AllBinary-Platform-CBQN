@@ -72,7 +72,7 @@ PrimaryWaypointHelper__new_0 ← {𝕊 ⟨⟩:
 PrimaryWaypointHelper__m_getWaypointLayer_0 ← {𝕊 ⟨this⟩:
   (PrimaryWaypointHelper__uget_waypointLayer ⟨this⟩)
 }
-PrimaryWaypointHelper__m_setWaypointLayer_1__pO ← {𝕊 ⟨this, p_waypointLayer⟩:
+PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer ← {𝕊 ⟨this, p_waypointLayer⟩:
   l_waypointLayer ← 0
   l_waypointLayer ↩ p_waypointLayer
   (PrimaryWaypointHelper__uset_waypointLayer ⟨this, l_waypointLayer⟩)

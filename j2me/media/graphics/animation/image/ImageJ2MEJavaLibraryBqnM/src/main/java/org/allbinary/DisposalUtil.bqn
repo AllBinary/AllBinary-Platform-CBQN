@@ -62,12 +62,12 @@ DisposalUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (DisposalUtil__clinit ⟨⟩)
   (DisposalUtil__sget_instance ⟨⟩)
 }
-DisposalUtil__m_disposeImage_1__pO ← {𝕊 ⟨this, p_image⟩:
+DisposalUtil__m_disposeImage_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_image ↩ p_image
   0
 }
-DisposalUtil__m_disposeResource_1__pO ← {𝕊 ⟨this, p_resource⟩:
+DisposalUtil__m_disposeResource_1__pO__xResource ← {𝕊 ⟨this, p_resource⟩:
   l_resource ← 0
   jrval ← 0
   {𝕤

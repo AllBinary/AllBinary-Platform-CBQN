@@ -55,7 +55,7 @@ ItemView__new_2 ← {𝕊 ⟨p_itemInterface, p_vector⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ItemView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+ItemView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   l_keySet ← 0
@@ -65,7 +65,7 @@ ItemView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
   l_nameArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N69586 ← 0
+  jfirst_N70714 ← 0
   l_name ← 0
   l_value ← 0
   l_shippingAddressNode ← 0
@@ -80,7 +80,7 @@ ItemView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     l_basicItemView ↩ (BasicItemView__new_2 ⟨(ItemView__uget_itemInterface ⟨this⟩), (ItemView__uget_vector ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_basicItemView, l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_basicItemView, l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_stringUtil ↩ (StringUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -88,11 +88,11 @@ ItemView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_nameArray⟩)
     l_index ↩ 0
-    jfirst_N69586 ↩ 1
+    jfirst_N70714 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69586)) @
-    jfirst_N69586 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70714)) @
+    jfirst_N70714 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -108,14 +108,14 @@ ItemView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, l_name, l_value⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, l_name, l_value⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69586)) @
-            jfirst_N69586 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70714)) @
+            jfirst_N70714 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -123,7 +123,7 @@ ItemView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     l_shippingAddressNode ↩ (Jm_createElement_1__hS ⟨l_document, (StreetAddressData__sget_NAME ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_shippingAddressNode, (Jm_toXmlNode_1__hO ⟨(Jm_getShippingAddress_0 ⟨(ItemView__uget_itemInterface ⟨this⟩)⟩), l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_shippingAddressNode, (Jm_toXmlNode_1__hO__xDocument ⟨(Jm_getShippingAddress_0 ⟨(ItemView__uget_itemInterface ⟨this⟩)⟩), l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

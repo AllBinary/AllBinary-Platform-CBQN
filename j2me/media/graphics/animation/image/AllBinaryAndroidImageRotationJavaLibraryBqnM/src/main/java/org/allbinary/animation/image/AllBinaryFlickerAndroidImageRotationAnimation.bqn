@@ -75,7 +75,7 @@ AllBinaryFlickerAndroidImageRotationAnimation__new_5 ← {𝕊 ⟨p_originalImag
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_changed ← 0
   jrval ← 0
@@ -87,7 +87,7 @@ AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO ← {𝕊 
       "jR" ! 0 = jexc
       l_changed ↩ 1
     }⍟(((Jm_getBasicColorP_0 ⟨this⟩) = 0) ◶ ⟨{𝕤 ⋄ (≠´ ⟨(Jm_intValue_0 ⟨(Jm_getBasicColorP_0 ⟨this⟩)⟩), (Jm_intValue_0 ⟨l_basicColor⟩)⟩)}, 1⟩ @) @
-    (ImageBaseRotationAnimation__m_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_setRotate_3__hDDD ⟨(AllBinaryFlickerAndroidImageRotationAnimation__uget_matrix ⟨this⟩), 0.0, (Jr_f32 ⟨(AllBinaryFlickerAndroidImageRotationAnimation__uget_halfWidth ⟨this⟩)⟩), (Jr_f32 ⟨(AllBinaryFlickerAndroidImageRotationAnimation__uget_halfHeight ⟨this⟩)⟩)⟩)
@@ -98,12 +98,12 @@ AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO ← {𝕊 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   jrval ← 0
   {𝕤
     l_basicColor ↩ p_basicColor
-    (Jm_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

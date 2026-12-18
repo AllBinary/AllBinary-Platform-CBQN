@@ -111,7 +111,7 @@ PathParser__s_tokenize_1__pS ← {𝕊 ⟨p_d⟩:
     }⍟((Jm_length_0 ⟨l_sb⟩) > 0) @
     l_res ↩ (Jr_newArray ⟨(Jm_size_0 ⟨l_tokens⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_toArrayType_1__hA ⟨l_tokens, l_res⟩)
+    (Jm_toArrayType_1__hA__xStringA ⟨l_tokens, l_res⟩)
     "jR" ! 0 = jexc
     l_res
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -221,7 +221,7 @@ PathParser__s_parsePath_4__pSAAI ← {𝕊 ⟨p_d, p_outX, p_outY, p_maxPoints�
                     l_x3 ↩ (Ji ⟨(l_x3 + l_curX)⟩)
                     l_y3 ↩ (Ji ⟨(l_y3 + l_curY)⟩)
                   }⍟(l_cmd = 99) @
-                  (Jm_flattenCubicBezier_12__hIIIIIIIIAAAI ⟨(PGUtil__s_getInstance_0 ⟨⟩), l_curX, l_curY, l_x1, l_y1, l_x2, l_y2, l_x3, l_y3, l_outX, l_outY, l_count, l_maxPoints⟩)
+                  (Jm_flattenCubicBezier_12__hIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int ⟨(PGUtil__s_getInstance_0 ⟨⟩), l_curX, l_curY, l_x1, l_y1, l_x2, l_y2, l_x3, l_y3, l_outX, l_outY, l_count, l_maxPoints⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @

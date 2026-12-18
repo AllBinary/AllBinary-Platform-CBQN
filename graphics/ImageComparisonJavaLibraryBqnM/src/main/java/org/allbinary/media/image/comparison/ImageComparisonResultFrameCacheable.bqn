@@ -39,7 +39,7 @@ ImageComparisonResultFrameCacheable__init_2 ← {𝕊 ⟨this, p_imageComparison
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (ImageComparisonResultFrameCacheable__initFields ⟨this⟩)
-    (Jm_setImageComparisonResult_1__hO ⟨this, l_imageComparisonResult⟩)
+    (Jm_setImageComparisonResult_1__hO__xImageComparisonResult ⟨this, l_imageComparisonResult⟩)
     "jR" ! 0 = jexc
     (ImageComparisonResultFrameCacheable__uset_frame ⟨this, l_frame⟩)
     0
@@ -62,7 +62,7 @@ ImageComparisonResultFrameCacheable__m_getKey_0 ← {𝕊 ⟨this⟩:
 ImageComparisonResultFrameCacheable__m_getFrame_0 ← {𝕊 ⟨this⟩:
   (ImageComparisonResultFrameCacheable__uget_frame ⟨this⟩)
 }
-ImageComparisonResultFrameCacheable__m_setFrame_1__pO ← {𝕊 ⟨this, p_frame⟩:
+ImageComparisonResultFrameCacheable__m_setFrame_1__pO__xLong ← {𝕊 ⟨this, p_frame⟩:
   l_frame ← 0
   l_frame ↩ p_frame
   (ImageComparisonResultFrameCacheable__uset_frame ⟨this, l_frame⟩)
@@ -71,7 +71,7 @@ ImageComparisonResultFrameCacheable__m_setFrame_1__pO ← {𝕊 ⟨this, p_frame
 ImageComparisonResultFrameCacheable__m_getImageComparisonResult_0 ← {𝕊 ⟨this⟩:
   (ImageComparisonResultFrameCacheable__uget_imageComparisonResult ⟨this⟩)
 }
-ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO ← {𝕊 ⟨this, p_imageComparisonResult⟩:
+ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO__xImageComparisonResult ← {𝕊 ⟨this, p_imageComparisonResult⟩:
   l_imageComparisonResult ← 0
   l_imageComparisonResult ↩ p_imageComparisonResult
   (ImageComparisonResultFrameCacheable__uset_imageComparisonResult ⟨this, l_imageComparisonResult⟩)

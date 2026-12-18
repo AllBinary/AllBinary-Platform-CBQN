@@ -87,7 +87,7 @@ VectorToImageArrayRotationAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨thi
 VectorToImageArrayRotationAnimationFactory__m_getAngleIncrement_0 ← {𝕊 ⟨this⟩:
   (VectorToImageArrayRotationAnimationFactory__uget_angleIncrement ⟨this⟩)
 }
-VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   0

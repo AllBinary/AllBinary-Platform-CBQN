@@ -73,12 +73,12 @@ VectorRotationGenerator__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorRotationGenerator__m_getInstance_1__pO ← {𝕊 ⟨this, p_vectorRotationInfo⟩:
+VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo ← {𝕊 ⟨this, p_vectorRotationInfo⟩:
   l_vectorRotationInfo ← 0
   l_vectorRotationInfo ↩ p_vectorRotationInfo
   (Jm_getInstanceFrames_4__hIIUI ⟨this, (Jm_getWidth_0 ⟨l_vectorRotationInfo⟩), (Jm_getHeight_0 ⟨l_vectorRotationInfo⟩), (Jm_getPoints_0 ⟨l_vectorRotationInfo⟩), (Jm_getTotalFrames_0 ⟨l_vectorRotationInfo⟩)⟩)
 }
-VectorRotationGenerator__m_getInstanceFrames_4__pIIAI ← {𝕊 ⟨this, p_width, p_height, p_points, p_frames⟩:
+VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int ← {𝕊 ⟨this, p_width, p_height, p_points, p_frames⟩:
   l_width ← 0
   l_height ← 0
   l_points ← 0
@@ -155,7 +155,7 @@ VectorRotationGenerator__m_getInstanceFrames_4__pIIAI ← {𝕊 ⟨this, p_width
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_newPoints ↩ (Jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI ⟨(VectorRotationGenerator__uget_vectorAnimationUtil ⟨this⟩), l_pointsBasicArrayList, (Jm_size_0 ⟨l_pointBasicArrayList⟩)⟩)
+          l_newPoints ↩ (Jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int ⟨(VectorRotationGenerator__uget_vectorAnimationUtil ⟨this⟩), l_pointsBasicArrayList, (Jm_size_0 ⟨l_pointBasicArrayList⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -183,7 +183,7 @@ VectorRotationGenerator__m_getInstanceFrames_4__pIIAI ← {𝕊 ⟨this, p_width
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorRotationGenerator__m_getListAtAngle_4__pIIOO ← {𝕊 ⟨this, p_width, p_height, p_pointBasicArrayList, p_angle⟩:
+VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle ← {𝕊 ⟨this, p_width, p_height, p_pointBasicArrayList, p_angle⟩:
   l_width ← 0
   l_height ← 0
   l_pointBasicArrayList ← 0
@@ -201,7 +201,7 @@ VectorRotationGenerator__m_getListAtAngle_4__pIIOO ← {𝕊 ⟨this, p_width, p
     "jR" ! 0 = jexc
     (Jm_translate_2__hII ⟨l_graphicsPipe, (Ji ⟨(0 - (Jishr ⟨l_width, 1⟩))⟩), (Ji ⟨(0 - (Jishr ⟨l_height, 1⟩))⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_rotateToAngle_1__hO ⟨l_graphicsPipe, l_angle⟩)
+    (Jm_rotateToAngle_1__hO__xAngle ⟨l_graphicsPipe, l_angle⟩)
     "jR" ! 0 = jexc
     (Jm_translate_2__hII ⟨l_graphicsPipe, (Jishr ⟨l_width, 1⟩), (Jishr ⟨l_height, 1⟩)⟩)
     "jR" ! 0 = jexc

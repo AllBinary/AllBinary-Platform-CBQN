@@ -54,12 +54,12 @@ ComboSequenceAI__new_3 ← {𝕊 ⟨p_artificialIntelligenceInterface, p_ownerLa
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ComboSequenceAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_artificialIntelligenceInterfaceArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N70244 ← 0
+  jfirst_N70259 ← 0
   jrval ← 0
   {𝕤
     l_allBinaryLayerManager ↩ p_allBinaryLayerManager
@@ -67,11 +67,11 @@ ComboSequenceAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_artificialIntelligenceInterfaceArray⟩)
     l_index ↩ 0
-    jfirst_N70244 ↩ 1
+    jfirst_N70259 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70244)) @
-    jfirst_N70244 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70259)) @
+    jfirst_N70259 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -79,14 +79,14 @@ ComboSequenceAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (SequenceAI__m_processAI_1__hO ⟨this, l_allBinaryLayerManager⟩)
+          (SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager ⟨this, l_allBinaryLayerManager⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70244)) @
-            jfirst_N70244 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70259)) @
+            jfirst_N70259 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

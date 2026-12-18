@@ -52,7 +52,7 @@ StoreFrontAdvertisementsStatisticsView__new_1 ← {𝕊 ⟨p_storeFrontAdvertise
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreFrontAdvertisementsStatisticsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+StoreFrontAdvertisementsStatisticsView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   l_node ← 0
@@ -61,7 +61,7 @@ StoreFrontAdvertisementsStatisticsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_d
     l_document ↩ p_document
     l_hashMap ↩ (Jm_toHashMap_0 ⟨(StoreFrontAdvertisementsStatisticsView__uget_storeFrontAdvertisementsStatisticsInterface ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO ⟨l_document, (Jgetf_NAME ⟨(StoreFrontAdvertisementsStatisticsData__s_getInstance_0 ⟨⟩)⟩), l_hashMap⟩)
+    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (Jgetf_NAME ⟨(StoreFrontAdvertisementsStatisticsData__s_getInstance_0 ⟨⟩)⟩), l_hashMap⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

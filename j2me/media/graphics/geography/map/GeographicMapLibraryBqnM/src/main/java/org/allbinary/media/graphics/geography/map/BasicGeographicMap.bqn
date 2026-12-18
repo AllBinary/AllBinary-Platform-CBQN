@@ -87,7 +87,7 @@ BasicGeographicMap__new_9 ← {𝕊 ⟨p_id, p_name, p_cellTypeIdToGeographicMap
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGeographicMap__m_getCellPosition_2__pIO ← {𝕊 ⟨this, p_direction, p_oldGeographicMapCellPosition⟩:
+BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition ← {𝕊 ⟨this, p_direction, p_oldGeographicMapCellPosition⟩:
   l_direction ← 0
   l_oldGeographicMapCellPosition ← 0
   jcont_N69613 ← 0
@@ -134,7 +134,7 @@ BasicGeographicMap__m_getCellPosition_2__pIO ← {𝕊 ⟨this, p_direction, p_o
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGeographicMap__m_getCellPositionNoThrow_2__pIO ← {𝕊 ⟨this, p_direction, p_oldGeographicMapCellPosition⟩:
+BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition ← {𝕊 ⟨this, p_direction, p_oldGeographicMapCellPosition⟩:
   l_direction ← 0
   l_oldGeographicMapCellPosition ← 0
   jcont_N70084 ← 0
@@ -199,7 +199,7 @@ BasicGeographicMap__m_getCellPositionNoThrow_2__pIO ← {𝕊 ⟨this, p_directi
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGeographicMap__m_isOfFourDirections_2__pOO ← {𝕊 ⟨this, p_oldGeographicMapCellPosition, p_newGeographicMapCellPosition⟩:
+BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ← {𝕊 ⟨this, p_oldGeographicMapCellPosition, p_newGeographicMapCellPosition⟩:
   l_oldGeographicMapCellPosition ← 0
   l_newGeographicMapCellPosition ← 0
   l_index ← 0
@@ -219,7 +219,7 @@ BasicGeographicMap__m_isOfFourDirections_2__pOO ← {𝕊 ⟨this, p_oldGeograph
         {𝕤
           jrval ↩ 1
           "jR" ! 0
-        }⍟(=´ ⟨l_newGeographicMapCellPosition, (Jm_getCellPositionNoThrow_2__hIO ⟨this, l_index, l_oldGeographicMapCellPosition⟩)⟩) @
+        }⍟(=´ ⟨l_newGeographicMapCellPosition, (Jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition ⟨this, l_index, l_oldGeographicMapCellPosition⟩)⟩) @
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
           }⍟(¬ (0 ≠ jfirst_N70866)) @
@@ -291,7 +291,7 @@ BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII ← {𝕊 ⟨this, p_x, 
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGeographicMap__m_isOnMap_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   l_allBinaryTiledLayer ← 0
   l_i_column ← 0
@@ -312,7 +312,7 @@ BasicGeographicMap__m_isOnMap_1__pO ← {𝕊 ⟨this, p_geographicMapCellPositi
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO ← {𝕊 ⟨this, p_x, p_y, p_x2, p_y2, p_geographicMapCellPositionList⟩:
+BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList ← {𝕊 ⟨this, p_x, p_y, p_x2, p_y2, p_geographicMapCellPositionList⟩:
   l_x ← 0
   l_y ← 0
   l_x2 ← 0
@@ -393,7 +393,7 @@ BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO ← {𝕊 ⟨this, p_x,
     l_geographicMapCellPositionList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGeographicMap__m_getCellPositionsAt_3__pOAA ← {𝕊 ⟨this, p_layer, p_currentCellPositionArray, p_cellPositionArray⟩:
+BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA ← {𝕊 ⟨this, p_layer, p_currentCellPositionArray, p_cellPositionArray⟩:
   l_layer ← 0
   l_currentCellPositionArray ← 0
   l_cellPositionArray ← 0
@@ -481,7 +481,7 @@ BasicGeographicMap__m_getCellTypeAtXY_2__pII ← {𝕊 ⟨this, p_x, p_y⟩:
     l_y ↩ p_y
     l_cellPosition ↩ (Jm_getCellPositionAtXY_2__hII ⟨this, l_x, l_y⟩)
     "jR" ! 0 = jexc
-    (Jm_getCellTypeAt_1__hO ⟨this, l_cellPosition⟩)
+    (Jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ⟨this, l_cellPosition⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 BasicGeographicMap__m_getGeographicMapCellPositionFactory_0 ← {𝕊 ⟨this⟩:
@@ -515,10 +515,10 @@ BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI ← {𝕊 ⟨this, p_c
   l_cellTypeId ↩ p_cellTypeId
   (SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI ⟨this, l_cellTypeId⟩)
 }
-BasicGeographicMap__m_getCellTypeAt_1__pO ← {𝕊 ⟨this, p_cellPosition⟩:
+BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_cellPosition⟩:
   l_cellPosition ← 0
   l_cellPosition ↩ p_cellPosition
-  (SimpleGeographicMap__m_getCellTypeAt_1__hO ⟨this, l_cellPosition⟩)
+  (SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition ⟨this, l_cellPosition⟩)
 }
 BasicGeographicMap__m_getForegroundBasicColor_0 ← {𝕊 ⟨this⟩:
   (SimpleGeographicMap__m_getForegroundBasicColor_0 ⟨this⟩)

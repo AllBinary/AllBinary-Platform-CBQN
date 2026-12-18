@@ -63,7 +63,7 @@ ImageScaleUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageScaleUtil__m_createImage2_7__pOODDDDZ ← {𝕊 ⟨this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached⟩:
+ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean ← {𝕊 ⟨this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached⟩:
   l_imageCache ← 0
   l_originalImage ← 0
   l_scaleNominatorX ← 0
@@ -78,9 +78,9 @@ ImageScaleUtil__m_createImage2_7__pOODDDDZ ← {𝕊 ⟨this, p_imageCache, p_or
   l_scaleNominatorY ↩ p_scaleNominatorY
   l_scaleDenominatorY ↩ p_scaleDenominatorY
   l_cached ↩ p_cached
-  (Jm_createImage3_8__hOODDDDZZ ⟨this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1⟩)
+  (Jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean ⟨this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1⟩)
 }
-ImageScaleUtil__m_createImage3_8__pOODDDDZZ ← {𝕊 ⟨this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached, p_mutable⟩:
+ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean ← {𝕊 ⟨this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached, p_mutable⟩:
   l_imageCache ← 0
   l_originalImage ← 0
   l_scaleNominatorX ← 0
@@ -101,9 +101,9 @@ ImageScaleUtil__m_createImage3_8__pOODDDDZZ ← {𝕊 ⟨this, p_imageCache, p_o
   l_mutable ↩ p_mutable
   l_scaleX ↩ (Jr_f32 ⟨(l_scaleNominatorX ÷ l_scaleDenominatorX)⟩)
   l_scaleY ↩ (Jr_f32 ⟨(l_scaleNominatorY ÷ l_scaleDenominatorY)⟩)
-  (Jm_createImage_5__hOODDZ ⟨this, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached⟩)
+  (Jm_createImage_5__hOODDZ__xImageCache_Image_float_float_boolean ⟨this, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached⟩)
 }
-ImageScaleUtil__m_createImage_5__pOODDZ ← {𝕊 ⟨this, p_imageCache, p_originalImage, p_scaleX, p_scaleY, p_cached⟩:
+ImageScaleUtil__m_createImage_5__pOODDZ__xImageCache_Image_float_float_boolean ← {𝕊 ⟨this, p_imageCache, p_originalImage, p_scaleX, p_scaleY, p_cached⟩:
   l_imageCache ← 0
   l_originalImage ← 0
   l_scaleX ← 0
@@ -114,9 +114,9 @@ ImageScaleUtil__m_createImage_5__pOODDZ ← {𝕊 ⟨this, p_imageCache, p_origi
   l_scaleX ↩ p_scaleX
   l_scaleY ↩ p_scaleY
   l_cached ↩ p_cached
-  (Jm_createImageInternal_3__hODD ⟨this, l_originalImage, l_scaleX, l_scaleY⟩)
+  (Jm_createImageInternal_3__hODD__xImage_float_float ⟨this, l_originalImage, l_scaleX, l_scaleY⟩)
 }
-ImageScaleUtil__m_createImageInternal_3__pODD ← {𝕊 ⟨this, p_originalImage, p_scaleX, p_scaleY⟩:
+ImageScaleUtil__m_createImageInternal_3__pODD__xImage_float_float ← {𝕊 ⟨this, p_originalImage, p_scaleX, p_scaleY⟩:
   l_originalImage ← 0
   l_scaleX ← 0
   l_scaleY ← 0
@@ -151,7 +151,7 @@ ImageScaleUtil__m_createImageInternal_3__pODD ← {𝕊 ⟨this, p_originalImage
       l_htmlImage ↩ l_image
       l_canvasImage ↩ (Jm_getImage_0 ⟨l_htmlImage⟩)
       "jR" ! 0 = jexc
-      l_canvasSurface ↩ (Jm_getCanvasSurface_1__hO ⟨l_htmlImage, l_canvasImage⟩)
+      l_canvasSurface ↩ (Jm_getCanvasSurface_1__hO__xCanvasImage ⟨l_htmlImage, l_canvasImage⟩)
       "jR" ! 0 = jexc
       (Jm_drawImage_9__hOIIIIIIUU ⟨l_canvasSurface, l_originalPlayNImage, 0, 0, (Jm_getWidth_0 ⟨l_image⟩), (Jm_getHeight_0 ⟨l_image⟩), 0, 0, (Jm_width_0 ⟨l_originalPlayNImage⟩), (Jm_height_0 ⟨l_originalPlayNImage⟩)⟩)
       "jR" ! 0 = jexc

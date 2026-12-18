@@ -69,7 +69,7 @@ ImageAnalysis__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageAnalysis__m_process_2__pAO ← {𝕊 ⟨this, p_bufferedImageArray, p_colorRangeInterface⟩:
+ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface ← {𝕊 ⟨this, p_bufferedImageArray, p_colorRangeInterface⟩:
   l_bufferedImageArray ← 0
   l_colorRangeInterface ← 0
   l_commonStrings ← 0
@@ -159,7 +159,7 @@ ImageAnalysis__s_process_2__pOO ← {𝕊 ⟨p_bufferedImage, p_colorRangeInterf
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_colorCacheable ↩ (Jm_get_1__hO ⟨(ColorCacheFactory__s_getInstance_0 ⟨⟩), l_keyInteger⟩)
+                l_colorCacheable ↩ (Jm_get_1__hO__xInteger ⟨(ColorCacheFactory__s_getInstance_0 ⟨⟩), l_keyInteger⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -167,7 +167,7 @@ ImageAnalysis__s_process_2__pOO ← {𝕊 ⟨p_bufferedImage, p_colorRangeInterf
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (ImageAnalysis__s_processColorRangeResults_3__hOOO ⟨l_imageAnalysisResults, l_colorRangeInterface, l_color⟩)
+                (ImageAnalysis__s_processColorRangeResults_3__hOOO__xImageAnalysisResults_ColorRangeInterface_Color ⟨l_imageAnalysisResults, l_colorRangeInterface, l_color⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -230,7 +230,7 @@ ImageAnalysis__s_processColorRangeResults_3__pOOO ← {𝕊 ⟨p_imageAnalysisRe
     l_imageAnalysisResults ↩ p_imageAnalysisResults
     l_colorRangeInterface ↩ p_colorRangeInterface
     l_color ↩ p_color
-    (0 ≠ (Jm_isInRange_1__hO ⟨l_colorRangeInterface, l_color⟩)) ◶ ⟨{𝕤
+    (0 ≠ (Jm_isInRange_1__hO__xColor ⟨l_colorRangeInterface, l_color⟩)) ◶ ⟨{𝕤
     }, {𝕤
       (Jm_addMatchingPixelsChecked_0 ⟨(Jm_getImageColorRangeResults_0 ⟨l_imageAnalysisResults⟩)⟩)
       "jR" ! 0 = jexc

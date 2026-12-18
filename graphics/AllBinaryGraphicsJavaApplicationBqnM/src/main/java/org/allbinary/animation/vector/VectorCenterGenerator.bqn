@@ -68,12 +68,12 @@ VectorCenterGenerator__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorCenterGenerator__m_calculate_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+VectorCenterGenerator__m_calculate_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_graphicItemArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N69946 ← 0
+  jfirst_N70048 ← 0
   l_item ← 0
   l_max ← 0
   l_middle ← 0
@@ -88,11 +88,11 @@ VectorCenterGenerator__m_calculate_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_graphicItemArray⟩)
     l_index ↩ 0
-    jfirst_N69946 ↩ 1
+    jfirst_N70048 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69946)) @
-    jfirst_N69946 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70048)) @
+    jfirst_N70048 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -108,8 +108,8 @@ VectorCenterGenerator__m_calculate_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
           }⍟(=´ ⟨(Jm_getName_0 ⟨l_item⟩), (LinesGraphicItem__s_getStaticName_0 ⟨⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69946)) @
-            jfirst_N69946 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70048)) @
+            jfirst_N70048 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -143,19 +143,19 @@ VectorCenterGenerator__m_calculate_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorCenterGenerator__m_transform_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+VectorCenterGenerator__m_transform_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_graphicItemArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71412 ← 0
+  jfirst_N71514 ← 0
   l_item ← 0
   l_list ← 0
   l_newPoints ← 0
   jrval ← 0
   {𝕤
     l_hashMap ↩ p_hashMap
-    (Jm_calculate_1__hO ⟨this, l_hashMap⟩)
+    (Jm_calculate_1__hO__xHashMap ⟨this, l_hashMap⟩)
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(VectorCenterGenerator__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_b1ceb91f4bd138a4"⟩)⟩)⟩), (VectorCenterGenerator__uget_dx ⟨this⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_5aa435bbf6c903f6"⟩)⟩)⟩), (VectorCenterGenerator__uget_dy ⟨this⟩)⟩)⟩), this, (Jgetf_GET_INSTANCE ⟨(VectorCenterGenerator__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -163,11 +163,11 @@ VectorCenterGenerator__m_transform_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_graphicItemArray⟩)
     l_index ↩ 0
-    jfirst_N71412 ↩ 1
+    jfirst_N71514 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71412)) @
-    jfirst_N71412 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71514)) @
+    jfirst_N71514 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -183,18 +183,18 @@ VectorCenterGenerator__m_transform_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addPoints_1__hO ⟨l_newPoints, l_list⟩)
+          (Jm_addPoints_1__hO__xBasicArrayList ⟨l_newPoints, l_list⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setPointsInterface_1__hO ⟨l_item, l_newPoints⟩)
+          (Jm_setPointsInterface_1__hO__xPoints ⟨l_item, l_newPoints⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71412)) @
-            jfirst_N71412 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71514)) @
+            jfirst_N71514 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -203,11 +203,11 @@ VectorCenterGenerator__m_transform_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorCenterGenerator__m_getInstance_1__pO ← {𝕊 ⟨this, p_pointVector⟩:
+VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_pointVector⟩:
   l_pointVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71861 ← 0
+  jfirst_N71963 ← 0
   l_point ← 0
   l_e ← 0
   jrval ← 0
@@ -218,11 +218,11 @@ VectorCenterGenerator__m_getInstance_1__pO ← {𝕊 ⟨this, p_pointVector⟩:
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           l_index ↩ 0
-          jfirst_N71861 ↩ 1
+          jfirst_N71963 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N71861)) @
-          jfirst_N71861 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N71963)) @
+          jfirst_N71963 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -256,8 +256,8 @@ VectorCenterGenerator__m_getInstance_1__pO ← {𝕊 ⟨this, p_pointVector⟩:
                 }⍟(>´ ⟨(Jm_getY_0 ⟨l_point⟩), (VectorCenterGenerator__uget_maxY ⟨this⟩)⟩) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N71861)) @
-                  jfirst_N71861 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N71963)) @
+                  jfirst_N71963 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1

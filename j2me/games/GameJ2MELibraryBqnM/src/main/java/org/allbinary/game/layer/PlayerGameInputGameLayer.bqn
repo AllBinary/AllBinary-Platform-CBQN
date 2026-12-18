@@ -64,12 +64,12 @@ PlayerGameInputGameLayer__m_getPlayerGameInput_0 ← {𝕊 ⟨this⟩:
 PlayerGameInputGameLayer__m_initInputProcessors_0 ← {𝕊 ⟨this⟩:
   0
 }
-PlayerGameInputGameLayer__m_processInput_1__pO ← {𝕊 ⟨this, p_myManager⟩:
+PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_myManager⟩:
   l_myManager ← 0
   l_myManager ↩ p_myManager
   0
 }
-PlayerGameInputGameLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+PlayerGameInputGameLayer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

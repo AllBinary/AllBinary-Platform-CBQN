@@ -57,13 +57,13 @@ TwoDimensionalConstraint__m_getHeight_0 ← {𝕊 ⟨this⟩:
 TwoDimensionalConstraint__m_getWidth_0 ← {𝕊 ⟨this⟩:
   (TwoDimensionalConstraint__uget_widthSizeConstraintInterface ⟨this⟩)
 }
-TwoDimensionalConstraint__m_setHeight_1__pO ← {𝕊 ⟨this, p_heightSizeConstraintInterface⟩:
+TwoDimensionalConstraint__m_setHeight_1__pO__xSizeConstraintInterface ← {𝕊 ⟨this, p_heightSizeConstraintInterface⟩:
   l_heightSizeConstraintInterface ← 0
   l_heightSizeConstraintInterface ↩ p_heightSizeConstraintInterface
   (TwoDimensionalConstraint__uset_heightSizeConstraintInterface ⟨this, l_heightSizeConstraintInterface⟩)
   0
 }
-TwoDimensionalConstraint__m_setWidth_1__pO ← {𝕊 ⟨this, p_widthSizeConstraintInterface⟩:
+TwoDimensionalConstraint__m_setWidth_1__pO__xSizeConstraintInterface ← {𝕊 ⟨this, p_widthSizeConstraintInterface⟩:
   l_widthSizeConstraintInterface ← 0
   l_widthSizeConstraintInterface ↩ p_widthSizeConstraintInterface
   (TwoDimensionalConstraint__uset_widthSizeConstraintInterface ⟨this, l_widthSizeConstraintInterface⟩)

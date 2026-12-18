@@ -150,14 +150,14 @@ HealthHudWidget__m_onHealthChange_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HealthHudWidget__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+HealthHudWidget__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_index ← 0
   jfirst_N71174 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(HealthHudWidget__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(HealthHudWidget__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
     jfirst_N71174 ↩ 1
@@ -169,7 +169,7 @@ HealthHudWidget__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (HealthHudWidget__uget_max ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
           {𝕤
-            (Jm_paintXY_3__hOII ⟨(HealthHudWidget__uget_animationInterface ⟨this⟩), l_graphics, (Jr_aget ⟨(HealthHudWidget__uget_xArray ⟨this⟩), l_index⟩), (Jm_getY_0 ⟨this⟩)⟩)
+            (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(HealthHudWidget__uget_animationInterface ⟨this⟩), l_graphics, (Jr_aget ⟨(HealthHudWidget__uget_xArray ⟨this⟩), l_index⟩), (Jm_getY_0 ⟨this⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -186,7 +186,7 @@ HealthHudWidget__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HealthHudWidget__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+HealthHudWidget__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

@@ -56,7 +56,7 @@ ShakeAnimationListener__m_onMediumShakeEvent_0 ← {𝕊 ⟨this⟩:
 ShakeAnimationListener__m_onLargeShakeEvent_0 ← {𝕊 ⟨this⟩:
   0
 }
-ShakeAnimationListener__m_onShakeEvent_1__pO ← {𝕊 ⟨this, p_shakeEvent⟩:
+ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent ← {𝕊 ⟨this, p_shakeEvent⟩:
   l_shakeEvent ← 0
   l_shakeEvent ↩ p_shakeEvent
   0

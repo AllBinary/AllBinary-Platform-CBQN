@@ -63,22 +63,22 @@ BasicMenuInputProcessor__new_3 ← {𝕊 ⟨p_gameKeyEventList, p_playerInputId,
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO ← {𝕊 ⟨this, p_motionGestureEvent⟩:
+BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent ← {𝕊 ⟨this, p_motionGestureEvent⟩:
   l_motionGestureEvent ← 0
   jrval ← 0
   {𝕤
     l_motionGestureEvent ↩ p_motionGestureEvent
-    (Jm_add_1__hO ⟨(BasicMenuInputProcessor__uget_motionGestureEventList ⟨this⟩), l_motionGestureEvent⟩)
+    (Jm_add_1__hO__xMotionGestureEvent ⟨(BasicMenuInputProcessor__uget_motionGestureEventList ⟨this⟩), l_motionGestureEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO ← {𝕊 ⟨this, p_motionGestureEvent⟩:
+BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent ← {𝕊 ⟨this, p_motionGestureEvent⟩:
   l_motionGestureEvent ← 0
   l_motionGestureEvent ↩ p_motionGestureEvent
   0
 }
-BasicMenuInputProcessor__m_setCanvas_1__pO ← {𝕊 ⟨this, p_canvas⟩:
+BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas ← {𝕊 ⟨this, p_canvas⟩:
   l_canvas ← 0
   l_canvas ↩ p_canvas
   (BasicMenuInputProcessor__uset_canvas ⟨this, l_canvas⟩)

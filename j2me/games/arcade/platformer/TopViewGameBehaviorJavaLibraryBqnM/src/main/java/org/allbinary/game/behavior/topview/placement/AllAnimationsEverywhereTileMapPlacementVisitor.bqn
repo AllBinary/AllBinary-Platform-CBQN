@@ -47,15 +47,15 @@ AllAnimationsEverywhereTileMapPlacementVisitor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA ← {𝕊 ⟨this, p_lastMap, p_mapData⟩:
+AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA ← {𝕊 ⟨this, p_lastMap, p_mapData⟩:
   l_lastMap ← 0
   l_mapData ← 0
   l_size ← 0
   l_size2 ← 0
   l_index ← 0
-  jfirst_N67621 ← 0
+  jfirst_N67648 ← 0
   l_index2 ← 0
-  jfirst_N67629 ← 0
+  jfirst_N67656 ← 0
   jrval ← 0
   {𝕤
     l_lastMap ↩ p_lastMap
@@ -64,20 +64,20 @@ AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA ← {𝕊 ⟨this
     l_size2 ↩ (Ji ⟨((Jr_alen ⟨(Jr_aget ⟨l_mapData, 0⟩)⟩) - 7)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N67621 ↩ 1
+    jfirst_N67648 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N67621)) @
-    jfirst_N67621 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N67648)) @
+    jfirst_N67648 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
           l_index2 ↩ 0
-          jfirst_N67629 ↩ 1
+          jfirst_N67656 ↩ 1
           {𝕤
             l_index2 ↩ (Ji ⟨(l_index2 + 7)⟩)
-          }⍟(¬ (0 ≠ jfirst_N67629)) @
-          jfirst_N67629 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N67656)) @
+          jfirst_N67656 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index2 < l_size2))) ◶ ⟨0, {𝕤
@@ -111,8 +111,8 @@ AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA ← {𝕊 ⟨this
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index2 ↩ (Ji ⟨(l_index2 + 7)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N67629)) @
-                  jfirst_N67629 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N67656)) @
+                  jfirst_N67656 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -122,8 +122,8 @@ AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA ← {𝕊 ⟨this
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N67621)) @
-            jfirst_N67621 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N67648)) @
+            jfirst_N67648 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

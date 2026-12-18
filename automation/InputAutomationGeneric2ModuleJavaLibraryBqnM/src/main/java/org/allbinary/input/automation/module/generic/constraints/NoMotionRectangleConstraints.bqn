@@ -34,11 +34,11 @@ NoMotionRectangleConstraints__init_0 ← {𝕊 ⟨this⟩:
     (MotionRectangleConstraints__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (NoMotionRectangleConstraints__initFields ⟨this⟩)
-    (Jm_setMinDimension_1__hO ⟨this, (Dimension__new_2 ⟨0, 0⟩)⟩)
+    (Jm_setMinDimension_1__hO__xDimension ⟨this, (Dimension__new_2 ⟨0, 0⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setMinArea_1__hI ⟨this, 0⟩)
     "jR" ! 0 = jexc
-    (Jm_setMaxDimension_1__hO ⟨this, (Dimension__new_2 ⟨(Integer__sget_MAX_VALUE ⟨⟩), (Integer__sget_MAX_VALUE ⟨⟩)⟩)⟩)
+    (Jm_setMaxDimension_1__hO__xDimension ⟨this, (Dimension__new_2 ⟨(Integer__sget_MAX_VALUE ⟨⟩), (Integer__sget_MAX_VALUE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setMaxMotionRectangles_1__hI ⟨this, (Integer__sget_MAX_VALUE ⟨⟩)⟩)
     "jR" ! 0 = jexc
@@ -56,7 +56,7 @@ NoMotionRectangleConstraints__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoMotionRectangleConstraints__m_isValid_3__pOOO ← {𝕊 ⟨this, p_frame, p_bufferedImage, p_rectangle⟩:
+NoMotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle ← {𝕊 ⟨this, p_frame, p_bufferedImage, p_rectangle⟩:
   l_frame ← 0
   l_bufferedImage ← 0
   l_rectangle ← 0

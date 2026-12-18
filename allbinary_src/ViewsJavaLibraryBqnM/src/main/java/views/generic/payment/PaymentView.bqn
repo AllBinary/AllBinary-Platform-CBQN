@@ -56,13 +56,13 @@ PaymentView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+PaymentView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_paymentNode ← 0
   l_paymentVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71807 ← 0
+  jfirst_N72935 ← 0
   l_payment ← 0
   l_e ← 0
   jrval ← 0
@@ -72,7 +72,7 @@ PaymentView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_appendChild_1__hO ⟨l_document, l_paymentNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_document, l_paymentNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -85,11 +85,11 @@ PaymentView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N71807 ↩ 1
+          jfirst_N72935 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N71807)) @
-          jfirst_N71807 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N72935)) @
+          jfirst_N72935 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -97,14 +97,14 @@ PaymentView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_appendChild_1__hU ⟨l_paymentNode, (Jm_toXmlNode_1__hO ⟨l_payment, l_document⟩)⟩)
+                (Jm_appendChild_1__hU ⟨l_paymentNode, (Jm_toXmlNode_1__hO__xDocument ⟨l_payment, l_document⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N71807)) @
-                  jfirst_N71807 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N72935)) @
+                  jfirst_N72935 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -137,7 +137,7 @@ PaymentView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
 PaymentView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, this⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

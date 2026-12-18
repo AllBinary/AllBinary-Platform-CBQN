@@ -62,7 +62,7 @@ OpenGLESImageProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (OpenGLESImageProcessor__clinit ⟨⟩)
   (OpenGLESImageProcessor__sget_instance ⟨⟩)
 }
-OpenGLESImageProcessor__m_translate_3__pODD ← {𝕊 ⟨this, p_gl, p_translateX, p_translateY⟩:
+OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float ← {𝕊 ⟨this, p_gl, p_translateX, p_translateY⟩:
   l_gl ← 0
   l_translateX ← 0
   l_translateY ← 0
@@ -71,14 +71,14 @@ OpenGLESImageProcessor__m_translate_3__pODD ← {𝕊 ⟨this, p_gl, p_translate
   l_translateY ↩ p_translateY
   0
 }
-OpenGLESImageProcessor__m_rotate_2__pOD ← {𝕊 ⟨this, p_gl, p_angle⟩:
+OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float ← {𝕊 ⟨this, p_gl, p_angle⟩:
   l_gl ← 0
   l_angle ← 0
   l_gl ↩ p_gl
   l_angle ↩ p_angle
   0
 }
-OpenGLESImageProcessor__m_scale_3__pODD ← {𝕊 ⟨this, p_gl, p_scaleX, p_scaleY⟩:
+OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float ← {𝕊 ⟨this, p_gl, p_scaleX, p_scaleY⟩:
   l_gl ← 0
   l_scaleX ← 0
   l_scaleY ← 0
@@ -87,7 +87,7 @@ OpenGLESImageProcessor__m_scale_3__pODD ← {𝕊 ⟨this, p_gl, p_scaleX, p_sca
   l_scaleY ↩ p_scaleY
   0
 }
-OpenGLESImageProcessor__m_colorMask_5__pODDDD ← {𝕊 ⟨this, p_gl, p_red, p_green, p_blue, p_alpha⟩:
+OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float ← {𝕊 ⟨this, p_gl, p_red, p_green, p_blue, p_alpha⟩:
   l_gl ← 0
   l_red ← 0
   l_green ← 0

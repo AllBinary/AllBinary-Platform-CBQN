@@ -29,13 +29,13 @@ AndroidTitleProgressBar__clinit ← {𝕊 ⟨⟩:
 AndroidTitleProgressBar__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (AndroidTitleProgressBar__uset_showTitleProgressBarRunnable ⟨this, (ShowTitleProgressBarRunnable__new_2 ⟨this, this⟩)⟩)
+    (AndroidTitleProgressBar__uset_showTitleProgressBarRunnable ⟨this, (AndroidTitleProgressBar_ShowTitleProgressBarRunnable__new_2 ⟨this, this⟩)⟩)
     "jR" ! 0 = jexc
-    (AndroidTitleProgressBar__uset_dismissTitleProgressBarRunnable ⟨this, (DismissTitleProgressBarRunnable__new_2 ⟨this, this⟩)⟩)
+    (AndroidTitleProgressBar__uset_dismissTitleProgressBarRunnable ⟨this, (AndroidTitleProgressBar_DismissTitleProgressBarRunnable__new_2 ⟨this, this⟩)⟩)
     "jR" ! 0 = jexc
-    (AndroidTitleProgressBar__uset_progressDialogPortionSetProgressRunnable ⟨this, (TitleProgressBarPortionSetProgressRunnable__new_2 ⟨this, this⟩)⟩)
+    (AndroidTitleProgressBar__uset_progressDialogPortionSetProgressRunnable ⟨this, (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__new_2 ⟨this, this⟩)⟩)
     "jR" ! 0 = jexc
-    (AndroidTitleProgressBar__uset_progressDialogSetProgressRunnable ⟨this, (TitleProgressBarSetProgressRunnable__new_2 ⟨this, this⟩)⟩)
+    (AndroidTitleProgressBar__uset_progressDialogSetProgressRunnable ⟨this, (AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__new_2 ⟨this, this⟩)⟩)
     "jR" ! 0 = jexc
     (AndroidTitleProgressBar__uset_progressActivity ⟨this, (NullProgressActivity__sget_NULL_PROGRESS_ACTIVITY ⟨⟩)⟩)
     "jR" ! 0 = jexc
@@ -70,7 +70,7 @@ AndroidTitleProgressBar__new_3 ← {𝕊 ⟨p_title, p_backgroundBasicColor, p_f
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidTitleProgressBar__m_init_1__pO ← {𝕊 ⟨this, p_activity⟩:
+AndroidTitleProgressBar__m_init_1__pO__xProgressActivityInterface ← {𝕊 ⟨this, p_activity⟩:
   l_activity ← 0
   l_activity ↩ p_activity
   (AndroidTitleProgressBar__uset_progressActivity ⟨this, l_activity⟩)
@@ -248,51 +248,52 @@ AndroidTitleProgressBar__m_setValue_1__pI ← {𝕊 ⟨this, p_value⟩:
 AndroidTitleProgressBar__m_waitUntilDisplayed_0 ← {𝕊 ⟨this⟩:
   0
 }
-AndroidTitleProgressBar__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AndroidTitleProgressBar__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
 }
-# jclass TitleProgressBarSetProgressRunnable extends ProgressCanvas implements Runnable
-# jfield TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
-# jouter TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
-titleProgressBarSetProgressRunnable__sinit ← 0
-TitleProgressBarSetProgressRunnable__clinit ← {𝕊 ⟨⟩:
-  (titleProgressBarSetProgressRunnable__sinit ≠ 0) ◶ ⟨{𝕤
-    titleProgressBarSetProgressRunnable__sinit ↩ 1
-    (ProgressCanvas__clinit ⟨⟩)
+# jclass AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable extends Object implements Runnable
+# jfield AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
+# jouter AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
+androidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit ← 0
+AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit ← {𝕊 ⟨⟩:
+  (androidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit ≠ 0) ◶ ⟨{𝕤
+    androidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit ↩ 1
+    (Object__clinit ⟨⟩)
     0
   }, {𝕤
     0
   }⟩ @
 }
-TitleProgressBarSetProgressRunnable__initFields ← {𝕊 ⟨this⟩:
+AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__initFields ← {𝕊 ⟨this⟩:
   0
 }
-AndroidTitleProgressBar__init_1 ← {𝕊 ⟨this, p_androidTitleProgressBar⟩:
+AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__init_2 ← {𝕊 ⟨this, p_jouter, p_androidTitleProgressBar⟩:
   l_androidTitleProgressBar ← 0
   jrval ← 0
   {𝕤
+    (AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uset_jouter ⟨this, p_jouter⟩)
     l_androidTitleProgressBar ↩ p_androidTitleProgressBar
-    (ProgressCanvas__init_0 ⟨this⟩)
+    (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (AndroidTitleProgressBar__initFields ⟨this⟩)
-    (AndroidTitleProgressBar__uset_androidTitleProgressBar ⟨this, l_androidTitleProgressBar⟩)
+    (AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__initFields ⟨this⟩)
+    (AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uset_androidTitleProgressBar ⟨this, l_androidTitleProgressBar⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidTitleProgressBar__new_1 ← {𝕊 ⟨p_androidTitleProgressBar⟩:
+AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__new_2 ← {𝕊 ⟨p_jouter, p_androidTitleProgressBar⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (AndroidTitleProgressBar__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar⟩)
-    (AndroidTitleProgressBar__init_1 ⟨this, p_androidTitleProgressBar⟩)
+    (AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable, jsize_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable⟩)
+    (AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__init_2 ⟨this, p_jouter, p_androidTitleProgressBar⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidTitleProgressBar__m_run_0 ← {𝕊 ⟨this⟩:
+AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__m_run_0 ← {𝕊 ⟨this⟩:
   l_logUtil ← 0
   l_commonStrings ← 0
   l_value ← 0
@@ -303,16 +304,16 @@ AndroidTitleProgressBar__m_run_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_value ↩ (Jr_d2i ⟨(Jm_getValue_0 ⟨(AndroidTitleProgressBar__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)
+    l_value ↩ (Jr_d2i ⟨(Jm_getValue_0 ⟨(AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_onTitleProgressBarSetProgress_1__hI ⟨(Jgetf_progressActivity ⟨(AndroidTitleProgressBar__uget_androidTitleProgressBar ⟨this⟩)⟩), l_value⟩)
+          (Jm_onTitleProgressBarSetProgress_1__hI ⟨(Jgetf_progressActivity ⟨(AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar ⟨this⟩)⟩), l_value⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            l_value ↩ (Jr_d2i ⟨(Jm_getValue_0 ⟨(AndroidTitleProgressBar__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)
+            l_value ↩ (Jr_d2i ⟨(Jm_getValue_0 ⟨(AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -327,46 +328,47 @@ AndroidTitleProgressBar__m_run_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass TitleProgressBarPortionSetProgressRunnable extends ProgressCanvas implements Runnable
-# jfield TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
-# jouter TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
-titleProgressBarPortionSetProgressRunnable__sinit ← 0
-TitleProgressBarPortionSetProgressRunnable__clinit ← {𝕊 ⟨⟩:
-  (titleProgressBarPortionSetProgressRunnable__sinit ≠ 0) ◶ ⟨{𝕤
-    titleProgressBarPortionSetProgressRunnable__sinit ↩ 1
-    (ProgressCanvas__clinit ⟨⟩)
+# jclass AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable extends Object implements Runnable
+# jfield AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
+# jouter AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
+androidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit ← 0
+AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit ← {𝕊 ⟨⟩:
+  (androidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit ≠ 0) ◶ ⟨{𝕤
+    androidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit ↩ 1
+    (Object__clinit ⟨⟩)
     0
   }, {𝕤
     0
   }⟩ @
 }
-TitleProgressBarPortionSetProgressRunnable__initFields ← {𝕊 ⟨this⟩:
+AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__initFields ← {𝕊 ⟨this⟩:
   0
 }
-AndroidTitleProgressBar__init_1 ← {𝕊 ⟨this, p_androidTitleProgressBar⟩:
+AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__init_2 ← {𝕊 ⟨this, p_jouter, p_androidTitleProgressBar⟩:
   l_androidTitleProgressBar ← 0
   jrval ← 0
   {𝕤
+    (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uset_jouter ⟨this, p_jouter⟩)
     l_androidTitleProgressBar ↩ p_androidTitleProgressBar
-    (ProgressCanvas__init_0 ⟨this⟩)
+    (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (AndroidTitleProgressBar__initFields ⟨this⟩)
-    (AndroidTitleProgressBar__uset_androidTitleProgressBar ⟨this, l_androidTitleProgressBar⟩)
+    (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__initFields ⟨this⟩)
+    (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uset_androidTitleProgressBar ⟨this, l_androidTitleProgressBar⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidTitleProgressBar__new_1 ← {𝕊 ⟨p_androidTitleProgressBar⟩:
+AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__new_2 ← {𝕊 ⟨p_jouter, p_androidTitleProgressBar⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (AndroidTitleProgressBar__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar⟩)
-    (AndroidTitleProgressBar__init_1 ⟨this, p_androidTitleProgressBar⟩)
+    (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable, jsize_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable⟩)
+    (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__init_2 ⟨this, p_jouter, p_androidTitleProgressBar⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidTitleProgressBar__m_run_0 ← {𝕊 ⟨this⟩:
+AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__m_run_0 ← {𝕊 ⟨this⟩:
   l_logUtil ← 0
   l_commonStrings ← 0
   l_value ← 0
@@ -377,16 +379,16 @@ AndroidTitleProgressBar__m_run_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_value ↩ (Ji ⟨(Jr_f32 ⟨(+´ ⟨(Jm_getValue_0 ⟨(AndroidTitleProgressBar__uget_androidTitleProgressBar ⟨this⟩)⟩), (Jr_f32 ⟨(÷´ ⟨(Jm_getMaxValue_0 ⟨(AndroidTitleProgressBar__uget_androidTitleProgressBar ⟨this⟩)⟩), (Jgetf_portion ⟨(AndroidTitleProgressBar__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)⟩)⟩)⟩)⟩)
+    l_value ↩ (Ji ⟨(Jr_f32 ⟨(+´ ⟨(Jm_getValue_0 ⟨(AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar ⟨this⟩)⟩), (Jr_f32 ⟨(÷´ ⟨(Jm_getMaxValue_0 ⟨(AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar ⟨this⟩)⟩), (Jgetf_portion ⟨(AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)⟩)⟩)⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_onTitleProgressBarSetProgress_1__hI ⟨(Jgetf_progressActivity ⟨(AndroidTitleProgressBar__uget_androidTitleProgressBar ⟨this⟩)⟩), l_value⟩)
+          (Jm_onTitleProgressBarSetProgress_1__hI ⟨(Jgetf_progressActivity ⟨(AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar ⟨this⟩)⟩), l_value⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            l_value ↩ (Ji ⟨(Jr_f32 ⟨(+´ ⟨(Jm_getValue_0 ⟨(AndroidTitleProgressBar__uget_androidTitleProgressBar ⟨this⟩)⟩), (Jr_f32 ⟨(÷´ ⟨(Jm_getMaxValue_0 ⟨(AndroidTitleProgressBar__uget_androidTitleProgressBar ⟨this⟩)⟩), (Jgetf_portion ⟨(AndroidTitleProgressBar__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)⟩)⟩)⟩)⟩)
+            l_value ↩ (Ji ⟨(Jr_f32 ⟨(+´ ⟨(Jm_getValue_0 ⟨(AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar ⟨this⟩)⟩), (Jr_f32 ⟨(÷´ ⟨(Jm_getMaxValue_0 ⟨(AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar ⟨this⟩)⟩), (Jgetf_portion ⟨(AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)⟩)⟩)⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -401,46 +403,47 @@ AndroidTitleProgressBar__m_run_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass ShowTitleProgressBarRunnable extends ProgressCanvas implements Runnable
-# jfield ShowTitleProgressBarRunnable jouter androidTitleProgressBar
-# jouter ShowTitleProgressBarRunnable AndroidTitleProgressBar
-showTitleProgressBarRunnable__sinit ← 0
-ShowTitleProgressBarRunnable__clinit ← {𝕊 ⟨⟩:
-  (showTitleProgressBarRunnable__sinit ≠ 0) ◶ ⟨{𝕤
-    showTitleProgressBarRunnable__sinit ↩ 1
-    (ProgressCanvas__clinit ⟨⟩)
+# jclass AndroidTitleProgressBar_ShowTitleProgressBarRunnable extends Object implements Runnable
+# jfield AndroidTitleProgressBar_ShowTitleProgressBarRunnable jouter androidTitleProgressBar
+# jouter AndroidTitleProgressBar_ShowTitleProgressBarRunnable AndroidTitleProgressBar
+androidTitleProgressBar_ShowTitleProgressBarRunnable__sinit ← 0
+AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit ← {𝕊 ⟨⟩:
+  (androidTitleProgressBar_ShowTitleProgressBarRunnable__sinit ≠ 0) ◶ ⟨{𝕤
+    androidTitleProgressBar_ShowTitleProgressBarRunnable__sinit ↩ 1
+    (Object__clinit ⟨⟩)
     0
   }, {𝕤
     0
   }⟩ @
 }
-ShowTitleProgressBarRunnable__initFields ← {𝕊 ⟨this⟩:
+AndroidTitleProgressBar_ShowTitleProgressBarRunnable__initFields ← {𝕊 ⟨this⟩:
   0
 }
-AndroidTitleProgressBar__init_1 ← {𝕊 ⟨this, p_androidTitleProgressBar⟩:
+AndroidTitleProgressBar_ShowTitleProgressBarRunnable__init_2 ← {𝕊 ⟨this, p_jouter, p_androidTitleProgressBar⟩:
   l_androidTitleProgressBar ← 0
   jrval ← 0
   {𝕤
+    (AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uset_jouter ⟨this, p_jouter⟩)
     l_androidTitleProgressBar ↩ p_androidTitleProgressBar
-    (ProgressCanvas__init_0 ⟨this⟩)
+    (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (AndroidTitleProgressBar__initFields ⟨this⟩)
-    (AndroidTitleProgressBar__uset_androidTitleProgressBar ⟨this, l_androidTitleProgressBar⟩)
+    (AndroidTitleProgressBar_ShowTitleProgressBarRunnable__initFields ⟨this⟩)
+    (AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uset_androidTitleProgressBar ⟨this, l_androidTitleProgressBar⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidTitleProgressBar__new_1 ← {𝕊 ⟨p_androidTitleProgressBar⟩:
+AndroidTitleProgressBar_ShowTitleProgressBarRunnable__new_2 ← {𝕊 ⟨p_jouter, p_androidTitleProgressBar⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (AndroidTitleProgressBar__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar⟩)
-    (AndroidTitleProgressBar__init_1 ⟨this, p_androidTitleProgressBar⟩)
+    (AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_AndroidTitleProgressBar_ShowTitleProgressBarRunnable, jsize_AndroidTitleProgressBar_ShowTitleProgressBarRunnable⟩)
+    (AndroidTitleProgressBar_ShowTitleProgressBarRunnable__init_2 ⟨this, p_jouter, p_androidTitleProgressBar⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidTitleProgressBar__m_run_0 ← {𝕊 ⟨this⟩:
+AndroidTitleProgressBar_ShowTitleProgressBarRunnable__m_run_0 ← {𝕊 ⟨this⟩:
   l_logUtil ← 0
   l_commonStrings ← 0
   l_maxValue ← 0
@@ -451,16 +454,16 @@ AndroidTitleProgressBar__m_run_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_maxValue ↩ (Jr_d2i ⟨(Jm_getMaxValue_0 ⟨(AndroidTitleProgressBar__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)
+    l_maxValue ↩ (Jr_d2i ⟨(Jm_getMaxValue_0 ⟨(AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_onShowTitleProgressBar_2__hIZ ⟨(Jgetf_progressActivity ⟨(AndroidTitleProgressBar__uget_androidTitleProgressBar ⟨this⟩)⟩), l_maxValue, 0⟩)
+          (Jm_onShowTitleProgressBar_2__hIZ ⟨(Jgetf_progressActivity ⟨(AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar ⟨this⟩)⟩), l_maxValue, 0⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            l_maxValue ↩ (Jr_d2i ⟨(Jm_getMaxValue_0 ⟨(AndroidTitleProgressBar__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)
+            l_maxValue ↩ (Jr_d2i ⟨(Jm_getMaxValue_0 ⟨(AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -475,46 +478,47 @@ AndroidTitleProgressBar__m_run_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-# jclass DismissTitleProgressBarRunnable extends ProgressCanvas implements Runnable
-# jfield DismissTitleProgressBarRunnable jouter androidTitleProgressBar
-# jouter DismissTitleProgressBarRunnable AndroidTitleProgressBar
-dismissTitleProgressBarRunnable__sinit ← 0
-DismissTitleProgressBarRunnable__clinit ← {𝕊 ⟨⟩:
-  (dismissTitleProgressBarRunnable__sinit ≠ 0) ◶ ⟨{𝕤
-    dismissTitleProgressBarRunnable__sinit ↩ 1
-    (ProgressCanvas__clinit ⟨⟩)
+# jclass AndroidTitleProgressBar_DismissTitleProgressBarRunnable extends Object implements Runnable
+# jfield AndroidTitleProgressBar_DismissTitleProgressBarRunnable jouter androidTitleProgressBar
+# jouter AndroidTitleProgressBar_DismissTitleProgressBarRunnable AndroidTitleProgressBar
+androidTitleProgressBar_DismissTitleProgressBarRunnable__sinit ← 0
+AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit ← {𝕊 ⟨⟩:
+  (androidTitleProgressBar_DismissTitleProgressBarRunnable__sinit ≠ 0) ◶ ⟨{𝕤
+    androidTitleProgressBar_DismissTitleProgressBarRunnable__sinit ↩ 1
+    (Object__clinit ⟨⟩)
     0
   }, {𝕤
     0
   }⟩ @
 }
-DismissTitleProgressBarRunnable__initFields ← {𝕊 ⟨this⟩:
+AndroidTitleProgressBar_DismissTitleProgressBarRunnable__initFields ← {𝕊 ⟨this⟩:
   0
 }
-AndroidTitleProgressBar__init_1 ← {𝕊 ⟨this, p_androidTitleProgressBar⟩:
+AndroidTitleProgressBar_DismissTitleProgressBarRunnable__init_2 ← {𝕊 ⟨this, p_jouter, p_androidTitleProgressBar⟩:
   l_androidTitleProgressBar ← 0
   jrval ← 0
   {𝕤
+    (AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uset_jouter ⟨this, p_jouter⟩)
     l_androidTitleProgressBar ↩ p_androidTitleProgressBar
-    (ProgressCanvas__init_0 ⟨this⟩)
+    (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (AndroidTitleProgressBar__initFields ⟨this⟩)
-    (AndroidTitleProgressBar__uset_androidTitleProgressBar ⟨this, l_androidTitleProgressBar⟩)
+    (AndroidTitleProgressBar_DismissTitleProgressBarRunnable__initFields ⟨this⟩)
+    (AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uset_androidTitleProgressBar ⟨this, l_androidTitleProgressBar⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidTitleProgressBar__new_1 ← {𝕊 ⟨p_androidTitleProgressBar⟩:
+AndroidTitleProgressBar_DismissTitleProgressBarRunnable__new_2 ← {𝕊 ⟨p_jouter, p_androidTitleProgressBar⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (AndroidTitleProgressBar__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar⟩)
-    (AndroidTitleProgressBar__init_1 ⟨this, p_androidTitleProgressBar⟩)
+    (AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_AndroidTitleProgressBar_DismissTitleProgressBarRunnable, jsize_AndroidTitleProgressBar_DismissTitleProgressBarRunnable⟩)
+    (AndroidTitleProgressBar_DismissTitleProgressBarRunnable__init_2 ⟨this, p_jouter, p_androidTitleProgressBar⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidTitleProgressBar__m_run_0 ← {𝕊 ⟨this⟩:
+AndroidTitleProgressBar_DismissTitleProgressBarRunnable__m_run_0 ← {𝕊 ⟨this⟩:
   l_logUtil ← 0
   l_commonStrings ← 0
   l_e ← 0
@@ -524,12 +528,12 @@ AndroidTitleProgressBar__m_run_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_onDismissTitleProgressBar_0 ⟨(Jgetf_progressActivity ⟨(AndroidTitleProgressBar__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)
+    (Jm_onDismissTitleProgressBar_0 ⟨(Jgetf_progressActivity ⟨(AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           "jB" ! 0
-            (Jm_onDismissTitleProgressBar_0 ⟨(Jgetf_progressActivity ⟨(AndroidTitleProgressBar__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)
+            (Jm_onDismissTitleProgressBar_0 ⟨(Jgetf_progressActivity ⟨(AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uget_androidTitleProgressBar ⟨this⟩)⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

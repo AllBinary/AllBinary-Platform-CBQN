@@ -100,7 +100,7 @@ EmailInfo__new_3 ← {𝕊 ⟨p_basicEmailInfo, p_htmlAttachment, p_contentBase�
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-EmailInfo__m_init_3__pOSS ← {𝕊 ⟨this, p_basicEmailInfo, p_htmlAttachment, p_contentBase⟩:
+EmailInfo__m_init_3__pOSS__xBasicEmailInfo_String_String ← {𝕊 ⟨this, p_basicEmailInfo, p_htmlAttachment, p_contentBase⟩:
   l_basicEmailInfo ← 0
   l_htmlAttachment ← 0
   l_contentBase ← 0

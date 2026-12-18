@@ -56,7 +56,7 @@ GameDifficultyOptions__init_5 ← {𝕊 ⟨this, p_commandListener, p_title, p_l
     (GameDifficultyOptions__uset_list ⟨this, l_list⟩)
     (Jm_update_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_initCommands_1__hO ⟨this, l_commandListener⟩)
+    (Jm_initCommands_1__hO__xCommandListener ⟨this, l_commandListener⟩)
     "jR" ! 0 = jexc
     l_gameDifficultyFactory ↩ (GameDifficultyFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -105,7 +105,7 @@ GameDifficultyOptions__m_save_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameDifficultyOptions__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+GameDifficultyOptions__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   l_gameCommandsFactory ← 0
   jrval ← 0
@@ -117,7 +117,7 @@ GameDifficultyOptions__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
     "jR" ! 0 = jexc
     (Jm_addCommand_1__hU ⟨this, (Jgetf_CLOSE_AND_SHOW_GAME_CANVAS ⟨l_gameCommandsFactory⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCommandListener_1__hO ⟨this, l_cmdListener⟩)
+    (Jm_setCommandListener_1__hO__xCommandListener ⟨this, l_cmdListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -134,7 +134,7 @@ GameDifficultyOptions__m_update_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameDifficultyOptions__m_add_3__pOSI ← {𝕊 ⟨this, p_list, p_name, p_option⟩:
+GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int ← {𝕊 ⟨this, p_list, p_name, p_option⟩:
   l_list ← 0
   l_name ← 0
   l_option ← 0
@@ -144,7 +144,7 @@ GameDifficultyOptions__m_add_3__pOSI ← {𝕊 ⟨this, p_list, p_name, p_option
     l_list ↩ p_list
     l_name ↩ p_name
     l_option ↩ p_option
-    l_choiceGroup ↩ (Jm_getChoiceGroup_3__hOSI ⟨this, l_list, l_name, l_option⟩)
+    l_choiceGroup ↩ (Jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int ⟨this, l_list, l_name, l_option⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_setSelectedIndex_2__hIZ ⟨l_choiceGroup, 0, 1⟩)
@@ -155,7 +155,7 @@ GameDifficultyOptions__m_add_3__pOSI ← {𝕊 ⟨this, p_list, p_name, p_option
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameDifficultyOptions__m_getChoiceGroup_3__pOSI ← {𝕊 ⟨this, p_list, p_name, p_option⟩:
+GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int ← {𝕊 ⟨this, p_list, p_name, p_option⟩:
   l_list ← 0
   l_name ← 0
   l_option ← 0
@@ -165,7 +165,7 @@ GameDifficultyOptions__m_getChoiceGroup_3__pOSI ← {𝕊 ⟨this, p_list, p_nam
   l_size ← 0
   l_anyType ← 0
   l_index ← 0
-  jfirst_N80069 ← 0
+  jfirst_N80178 ← 0
   jrval ← 0
   {𝕤
     l_list ↩ p_list
@@ -179,11 +179,11 @@ GameDifficultyOptions__m_getChoiceGroup_3__pOSI ← {𝕊 ⟨this, p_list, p_nam
     "jR" ! 0 = jexc
     l_anyType ↩ 0
     l_index ↩ 0
-    jfirst_N80069 ↩ 1
+    jfirst_N80178 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N80069)) @
-    jfirst_N80069 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N80178)) @
+    jfirst_N80178 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -201,8 +201,8 @@ GameDifficultyOptions__m_getChoiceGroup_3__pOSI ← {𝕊 ⟨this, p_list, p_nam
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N80069)) @
-            jfirst_N80069 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N80178)) @
+            jfirst_N80178 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -52,7 +52,7 @@ ImageComparator__new_1 ← {𝕊 ⟨p_imageComparatorConstraintsInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageComparator__m_process_2__pOO ← {𝕊 ⟨this, p_imageComparisonInfo, p_point⟩:
+ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint ← {𝕊 ⟨this, p_imageComparisonInfo, p_point⟩:
   l_imageComparisonInfo ← 0
   l_point ← 0
   l_isCollsionWithAvoidRectangles ← 0
@@ -69,7 +69,7 @@ ImageComparator__m_process_2__pOO ← {𝕊 ⟨this, p_imageComparisonInfo, p_po
   {𝕤
     l_imageComparisonInfo ↩ p_imageComparisonInfo
     l_point ↩ p_point
-    l_isCollsionWithAvoidRectangles ↩ (Jm_isCollisionWithAvoidRectangles_1__hO ⟨(ImageComparator__uget_imageComparatorConstraintsInterface ⟨this⟩), l_point⟩)
+    l_isCollsionWithAvoidRectangles ↩ (Jm_isCollisionWithAvoidRectangles_1__hO__xGPoint ⟨(ImageComparator__uget_imageComparatorConstraintsInterface ⟨this⟩), l_point⟩)
     "jR" ! 0 = jexc
     (0 ≠ (Jnot ⟨l_isCollsionWithAvoidRectangles⟩)) ◶ ⟨{𝕤
       (Jsetf_pixelsIgnored ⟨l_imageComparisonInfo, (Ji ⟨((Jgetf_pixelsIgnored ⟨l_imageComparisonInfo⟩) + 1)⟩)⟩)
@@ -82,13 +82,13 @@ ImageComparator__m_process_2__pOO ← {𝕊 ⟨this, p_imageComparisonInfo, p_po
       "jR" ! 0 = jexc
       l_colorInteger ↩ (Integer__s_valueOf_1__hI ⟨l_rgb1⟩)
       "jR" ! 0 = jexc
-      l_colorCacheable ↩ (Jm_get_1__hO ⟨l_automaticCacheInterface, l_colorInteger⟩)
+      l_colorCacheable ↩ (Jm_get_1__hO__xInteger ⟨l_automaticCacheInterface, l_colorInteger⟩)
       "jR" ! 0 = jexc
       l_color ↩ (Jm_getColor_0 ⟨l_colorCacheable⟩)
       "jR" ! 0 = jexc
       l_colorInteger2 ↩ (Integer__s_valueOf_1__hI ⟨l_rgb2⟩)
       "jR" ! 0 = jexc
-      l_colorCacheable2 ↩ (Jm_get_1__hO ⟨l_automaticCacheInterface, l_colorInteger⟩)
+      l_colorCacheable2 ↩ (Jm_get_1__hO__xInteger ⟨l_automaticCacheInterface, l_colorInteger⟩)
       "jR" ! 0 = jexc
       l_color2 ↩ (Jm_getColor_0 ⟨l_colorCacheable⟩)
       "jR" ! 0 = jexc
@@ -99,12 +99,12 @@ ImageComparator__m_process_2__pOO ← {𝕊 ⟨this, p_imageComparisonInfo, p_po
         }, {𝕤
           (Jsetf_pixelsThatMatch ⟨l_imageComparisonInfo, (Ji ⟨((Jgetf_pixelsThatMatch ⟨l_imageComparisonInfo⟩) + 1)⟩)⟩)
         }⟩ @
-      }⍟((0 ≠ (Jm_isColorAllowed_3__hIOO ⟨(ImageComparator__uget_imageComparatorConstraintsInterface ⟨this⟩), 0, l_point, l_color⟩)) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jm_isColorAllowed_3__hIOO ⟨(ImageComparator__uget_imageComparatorConstraintsInterface ⟨this⟩), 1, l_point, l_color2⟩))}, 1⟩ @) @
+      }⍟((0 ≠ (Jm_isColorAllowed_3__hIOO__xint_GPoint_Color ⟨(ImageComparator__uget_imageComparatorConstraintsInterface ⟨this⟩), 0, l_point, l_color⟩)) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jm_isColorAllowed_3__hIOO__xint_GPoint_Color ⟨(ImageComparator__uget_imageComparatorConstraintsInterface ⟨this⟩), 1, l_point, l_color2⟩))}, 1⟩ @) @
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageComparator__m_compare_5__pOOOOI ← {𝕊 ⟨this, p_bufferedImage1, p_bufferedImage2, p_frameOne, p_frameTwo, p_tolerance⟩:
+ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int ← {𝕊 ⟨this, p_bufferedImage1, p_bufferedImage2, p_frameOne, p_frameTwo, p_tolerance⟩:
   l_bufferedImage1 ← 0
   l_bufferedImage2 ← 0
   l_frameOne ← 0
@@ -115,9 +115,9 @@ ImageComparator__m_compare_5__pOOOOI ← {𝕊 ⟨this, p_bufferedImage1, p_buff
   l_frameOne ↩ p_frameOne
   l_frameTwo ↩ p_frameTwo
   l_tolerance ↩ p_tolerance
-  (Jm_compare_6__hOOOOIS ⟨this, l_bufferedImage1, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance, (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
+  (Jm_compare_6__hOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String ⟨this, l_bufferedImage1, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance, (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
 }
-ImageComparator__m_compare_6__pOOOOIS ← {𝕊 ⟨this, p_bufferedImage1, p_bufferedImage2, p_frameOne, p_frameTwo, p_tolerance, p_name⟩:
+ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String ← {𝕊 ⟨this, p_bufferedImage1, p_bufferedImage2, p_frameOne, p_frameTwo, p_tolerance, p_name⟩:
   l_bufferedImage1 ← 0
   l_bufferedImage2 ← 0
   l_frameOne ← 0

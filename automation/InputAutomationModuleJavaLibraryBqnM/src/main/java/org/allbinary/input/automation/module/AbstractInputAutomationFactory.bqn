@@ -73,7 +73,7 @@ AbstractInputAutomationFactory__init_2 ← {𝕊 ⟨this, p_name, p_jPanel⟩:
     (AbstractInputAutomationFactory__uset_jPanel ⟨this, l_jPanel⟩)
     l_url ↩ (Jm_getResource_1__hS ⟨(Jr_classNameOf ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_0ae6e144978bf67b"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (AbstractInputAutomationFactory__uset_helpSet ⟨this, (Jm_getHelpSet_1__hO ⟨(JavaHelpUtil__s_getInstance_0 ⟨⟩), l_url⟩)⟩)
+    (AbstractInputAutomationFactory__uset_helpSet ⟨this, (Jm_getHelpSet_1__hO__xURL ⟨(JavaHelpUtil__s_getInstance_0 ⟨⟩), l_url⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -99,7 +99,7 @@ HorizontaRotationManeuverAI__m_transition_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HorizontaRotationManeuverAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_rotationAnimationInterface ← 0
   l_angleIncrementInfo ← 0

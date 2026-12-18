@@ -52,7 +52,7 @@ ScrollSelectionFormVerticalPaintable__new_1 ← {𝕊 ⟨p_scrollSelectionForm�
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_dx, p_dy⟩:
+ScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_dx, p_dy⟩:
   l_graphics ← 0
   l_index ← 0
   l_item ← 0
@@ -63,6 +63,6 @@ ScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII ← {𝕊 ⟨this, p_gra
   l_item ↩ p_item
   l_dx ↩ p_dx
   l_dy ↩ p_dy
-  (Jm_paintItemVertical_5__hOIOII ⟨(ScrollSelectionFormVerticalPaintable__uget_scrollSelectionForm ⟨this⟩), l_graphics, l_index, l_item, l_dx, l_dy⟩)
+  (Jm_paintItemVertical_5__hOIOII__xGraphics_int_ABCustomItem_int_int ⟨(ScrollSelectionFormVerticalPaintable__uget_scrollSelectionForm ⟨this⟩), l_graphics, l_index, l_item, l_dx, l_dy⟩)
 }
 

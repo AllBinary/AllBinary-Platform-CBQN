@@ -47,7 +47,7 @@ LurchRotationAIFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LurchRotationAIFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_hashtable, p_ownerLayerInterface, p_gameInput⟩:
+LurchRotationAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput ← {𝕊 ⟨this, p_hashtable, p_ownerLayerInterface, p_gameInput⟩:
   l_hashtable ← 0
   l_ownerLayerInterface ← 0
   l_gameInput ← 0

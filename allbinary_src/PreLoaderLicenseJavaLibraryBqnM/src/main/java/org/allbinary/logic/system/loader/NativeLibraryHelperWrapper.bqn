@@ -74,9 +74,9 @@ NativeLibraryHelperWrapper__m_load_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_myClass ↩ (Jm_loadClass_1__hS ⟨(NativeLibraryHelperWrapper__uget_loader ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_1f79d79245df6aeb"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_constructor ↩ (Jm_getConstructor_1__hA ⟨l_myClass, l_classes⟩)
+    l_constructor ↩ (Jm_getConstructor_1__hA__xClassA ⟨l_myClass, l_classes⟩)
     "jR" ! 0 = jexc
-    (NativeLibraryHelperWrapper__uset_anyType ⟨this, (Jm_newInstance_1__hA ⟨l_constructor, l_params⟩)⟩)
+    (NativeLibraryHelperWrapper__uset_anyType ⟨this, (Jm_newInstance_1__hA__xAnyA ⟨l_constructor, l_params⟩)⟩)
     "jR" ! 0 = jexc
     l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc

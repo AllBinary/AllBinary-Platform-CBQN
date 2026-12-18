@@ -101,7 +101,7 @@ IndexedAnimation__m_isLastFrame_0 ← {𝕊 ⟨this⟩:
     1
   }⟩ @
 }
-IndexedAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequence⟩:
+IndexedAnimation__m_setSequence_1__pA__xintA ← {𝕊 ⟨this, p_sequence⟩:
   l_sequence ← 0
   l_sequence ↩ p_sequence
   0
@@ -109,7 +109,7 @@ IndexedAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequence⟩:
 IndexedAnimation__m_getSequence_0 ← {𝕊 ⟨this⟩:
   (PrimitiveIntUtil__s_getArrayInstance_0 ⟨⟩)
 }
-IndexedAnimation__m_setState_1__pO ← {𝕊 ⟨this, p_indexedAnimation⟩:
+IndexedAnimation__m_setState_1__pO__xIndexedAnimation ← {𝕊 ⟨this, p_indexedAnimation⟩:
   l_indexedAnimation ← 0
   jrval ← 0
   {𝕤

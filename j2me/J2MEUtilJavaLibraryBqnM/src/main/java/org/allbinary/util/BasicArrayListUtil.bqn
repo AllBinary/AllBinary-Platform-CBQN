@@ -72,23 +72,23 @@ BasicArrayListUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (BasicArrayListUtil__clinit ⟨⟩)
   (BasicArrayListUtil__sget_instance ⟨⟩)
 }
-BasicArrayListUtil__m_getRandom_1__pO ← {𝕊 ⟨this, p_list⟩:
+BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_i_random ← 0
   jrval ← 0
   {𝕤
     l_list ↩ p_list
-    l_i_random ↩ (Jm_getRandomIndex_1__hO ⟨this, l_list⟩)
+    l_i_random ↩ (Jm_getRandomIndex_1__hO__xBasicArrayList ⟨this, l_list⟩)
     "jR" ! 0 = jexc
     (Jr_aget ⟨(Jgetf_objectArray ⟨l_list⟩), l_i_random⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicArrayListUtil__m_getRandomIndex_1__pO ← {𝕊 ⟨this, p_list⟩:
+BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_list ↩ p_list
   (Jm_getAbsoluteNextInt_1__hI ⟨(BasicArrayListUtil__uget_myRandomFactory ⟨this⟩), (Jm_size_0 ⟨l_list⟩)⟩)
 }
-BasicArrayListUtil__m_reverse_1__pO ← {𝕊 ⟨this, p_list⟩:
+BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_lastMinusOneIndex ← 0
   l_temp ← 0
@@ -122,7 +122,7 @@ BasicArrayListUtil__m_reverse_1__pO ← {𝕊 ⟨this, p_list⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_addAt_2__hIO ⟨l_list, (Ji ⟨(l_secondSwapIndex + 1)⟩), l_temp⟩)
+          (Jm_addAt_2__hIO__xint_Any ⟨l_list, (Ji ⟨(l_secondSwapIndex + 1)⟩), l_temp⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -138,7 +138,7 @@ BasicArrayListUtil__m_reverse_1__pO ← {𝕊 ⟨this, p_list⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicArrayListUtil__m_log_1__pO ← {𝕊 ⟨this, p_list⟩:
+BasicArrayListUtil__m_log_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_S_LABEL ← 0
   l_size ← 0
@@ -224,7 +224,7 @@ BasicArrayListUtil__s_main_1__pA ← {𝕊 ⟨p_args⟩:
     "jR" ! 0 = jexc
     (Jm_add_1__hS ⟨l_list, (Jgetf_NINE ⟨l_commonPhoneStrings⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_reverse_1__hO ⟨(BasicArrayListUtil__s_getInstance_0 ⟨⟩), l_list⟩)
+    (Jm_reverse_1__hO__xBasicArrayList ⟨(BasicArrayListUtil__s_getInstance_0 ⟨⟩), l_list⟩)
     "jR" ! 0 = jexc
     (Jr_println ⟨(Jm_toString_0 ⟨l_list⟩)⟩)
     "jR" ! 0 = jexc

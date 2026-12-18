@@ -69,7 +69,7 @@ BasicStoreFrontsEntity__m_getStoreFrontInterface_1__pS ← {𝕊 ⟨this, p_name
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_keysAndValues, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩), l_name⟩)
     "jR" ! 0 = jexc
-    l_storeHashMap ↩ (InitSql__m_getRow_1__hO ⟨this, l_keysAndValues⟩)
+    l_storeHashMap ↩ (InitSql__m_getRow_1__hO__xHashMap ⟨this, l_keysAndValues⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jthrow ⟨(Exception__new_1 ⟨(Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_ac8aad1bde0db520"⟩)⟩), l_name⟩)⟩)⟩)

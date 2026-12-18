@@ -91,9 +91,9 @@ LinuxHardware__init_0 ← {𝕊 ⟨this⟩:
     l_cpu ↩ (Cpu__new_0 ⟨⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_add_1__hO ⟨(LinuxHardware__uget_cpuInterfaceVector ⟨this⟩), l_cpu⟩)
+      (Jm_add_1__hO__xCpu ⟨(LinuxHardware__uget_cpuInterfaceVector ⟨this⟩), l_cpu⟩)
       "jR" ! 0 = jexc
-      (Jm_add_1__hO ⟨(LinuxHardware__uget_componentInterfaceVector ⟨this⟩), l_cpu⟩)
+      (Jm_add_1__hO__xCpu ⟨(LinuxHardware__uget_componentInterfaceVector ⟨this⟩), l_cpu⟩)
       "jR" ! 0 = jexc
     }⍟(l_cpu ≠ 0) @
     {𝕤
@@ -122,12 +122,12 @@ LinuxHardware__m_init_1__pS ← {𝕊 ⟨this, p_filePath⟩:
   {𝕤
     l_filePath ↩ p_filePath
     l_lineNumberReader ↩ 0
-    (Jm_init_2__hOS ⟨this, l_lineNumberReader, l_filePath⟩)
+    (Jm_init_2__hOS__xLineNumberReader_String ⟨this, l_lineNumberReader, l_filePath⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           "jB" ! 0
-            (Jm_init_2__hOS ⟨this, l_lineNumberReader, l_filePath⟩)
+            (Jm_init_2__hOS__xLineNumberReader_String ⟨this, l_lineNumberReader, l_filePath⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -146,7 +146,7 @@ LinuxHardware__m_init_1__pS ← {𝕊 ⟨this, p_filePath⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LinuxHardware__m_init_2__pOS ← {𝕊 ⟨this, p_lineNumberReader, p_filePath⟩:
+LinuxHardware__m_init_2__pOS__xLineNumberReader_String ← {𝕊 ⟨this, p_lineNumberReader, p_filePath⟩:
   l_lineNumberReader ← 0
   l_filePath ← 0
   l_pciFile ← 0
@@ -156,7 +156,7 @@ LinuxHardware__m_init_2__pOS ← {𝕊 ⟨this, p_lineNumberReader, p_filePath�
   l_componentData ← 0
   l_componentType ← 0
   l_componentInterface ← 0
-  jsave_N91296 ← 0
+  jsave_N91345 ← 0
   jrval ← 0
   {𝕤
     l_lineNumberReader ↩ p_lineNumberReader
@@ -333,7 +333,7 @@ LinuxHardware__m_init_2__pOS ← {𝕊 ⟨this, p_lineNumberReader, p_filePath�
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                   {𝕤
-                    (Jm_add_1__hO ⟨(LinuxHardware__uget_componentInterfaceVector ⟨this⟩), l_componentInterface⟩)
+                    (Jm_add_1__hO__xHardwareComponentInterface ⟨(LinuxHardware__uget_componentInterfaceVector ⟨this⟩), l_componentInterface⟩)
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
@@ -356,14 +356,14 @@ LinuxHardware__m_init_2__pOS ← {𝕊 ⟨this, p_lineNumberReader, p_filePath�
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
-    jsave_N91296 ↩ jexc
+    jsave_N91345 ↩ jexc
     jexc ↩ 0
     {𝕤
       (Jm_close_0 ⟨l_lineNumberReader⟩)
       "jR" ! 0 = jexc
     }⍟(l_lineNumberReader ≠ 0) @
     {𝕤
-      jexc ↩ jsave_N91296
+      jexc ↩ jsave_N91345
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0
@@ -433,7 +433,7 @@ LinuxHardware__m_toString_0 ← {𝕊 ⟨this⟩:
   l_hardwareBuffer ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N94618 ← 0
+  jfirst_N94667 ← 0
   l_componentInterface ← 0
   jrval ← 0
   {𝕤
@@ -442,11 +442,11 @@ LinuxHardware__m_toString_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨(LinuxHardware__uget_componentInterfaceVector ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N94618 ↩ 1
+    jfirst_N94667 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N94618)) @
-    jfirst_N94618 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N94667)) @
+    jfirst_N94667 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -476,8 +476,8 @@ LinuxHardware__m_toString_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N94618)) @
-            jfirst_N94618 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N94667)) @
+            jfirst_N94667 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -486,12 +486,12 @@ LinuxHardware__m_toString_0 ← {𝕊 ⟨this⟩:
     (Jm_toString_0 ⟨l_hardwareBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LinuxHardware__m_compareTo_1__pO ← {𝕊 ⟨this, p_hardwareInterface⟩:
+LinuxHardware__m_compareTo_1__pO__xHardwareInterface ← {𝕊 ⟨this, p_hardwareInterface⟩:
   l_hardwareInterface ← 0
   l_hardwareInterface ↩ p_hardwareInterface
   1
 }
-LinuxHardware__m_difference_1__pO ← {𝕊 ⟨this, p_hardwareInterface⟩:
+LinuxHardware__m_difference_1__pO__xHardwareInterface ← {𝕊 ⟨this, p_hardwareInterface⟩:
   l_hardwareInterface ← 0
   l_hardwareInterface ↩ p_hardwareInterface
   (Jgetf_NULL_TABLE ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)

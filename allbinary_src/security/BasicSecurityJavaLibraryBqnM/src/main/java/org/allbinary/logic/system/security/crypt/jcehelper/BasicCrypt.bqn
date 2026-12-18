@@ -81,7 +81,7 @@ BasicCrypt__new_1 ← {𝕊 ⟨p_keyAsString⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicCrypt__m_encrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
+BasicCrypt__m_encrypt_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_e ← 0
   jrval ← 0
@@ -90,7 +90,7 @@ BasicCrypt__m_encrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
     {𝕤
       {𝕤
         1 ◶ ⟨0, {𝕤
-          jrval ↩ (Jm_mutilate_1__hA ⟨this, l_array⟩)
+          jrval ↩ (Jm_mutilate_1__hA__xbyteA ⟨this, l_array⟩)
           "jR" ! 0
           "jB" ! 0
           1
@@ -109,7 +109,7 @@ BasicCrypt__m_encrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicCrypt__m_decrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
+BasicCrypt__m_decrypt_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_e ← 0
   jrval ← 0
@@ -118,7 +118,7 @@ BasicCrypt__m_decrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
     {𝕤
       {𝕤
         1 ◶ ⟨0, {𝕤
-          jrval ↩ (Jm_mutilate_1__hA ⟨this, l_array⟩)
+          jrval ↩ (Jm_mutilate_1__hA__xbyteA ⟨this, l_array⟩)
           "jR" ! 0
           "jB" ! 0
           1
@@ -137,7 +137,7 @@ BasicCrypt__m_decrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicCrypt__m_mutilate_1__pA ← {𝕊 ⟨this, p_array⟩:
+BasicCrypt__m_mutilate_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_value ← 0
   l_index ← 0
@@ -159,7 +159,7 @@ BasicCrypt__m_mutilate_1__pA ← {𝕊 ⟨this, p_array⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_array ↩ (Jm_xor_2__hAI ⟨(BasicCrypt__uget_byteUtil ⟨this⟩), l_array, l_value⟩)
+          l_array ↩ (Jm_xor_2__hAI__xbyteA_byte ⟨(BasicCrypt__uget_byteUtil ⟨this⟩), l_array, l_value⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

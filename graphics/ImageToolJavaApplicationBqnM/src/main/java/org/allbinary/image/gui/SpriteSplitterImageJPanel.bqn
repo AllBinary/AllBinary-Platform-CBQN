@@ -132,7 +132,7 @@ SpriteSplitterImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_setModel_1__hO ⟨(SpriteSplitterImageJPanel__uget_totalFramesJComboBox ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨l_animationStringArray2⟩)⟩)
+    (Jm_setModel_1__hO__xDefaultComboBoxModel ⟨(SpriteSplitterImageJPanel__uget_totalFramesJComboBox ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨l_animationStringArray2⟩)⟩)
     "jR" ! 0 = jexc
     (SpriteSplitterImageJPanel__uset_jLabel2 ⟨this, (JLabel__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
@@ -162,13 +162,13 @@ SpriteSplitterImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_setModel_1__hO ⟨(SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨l_animationStringArray⟩)⟩)
+    (Jm_setModel_1__hO__xDefaultComboBoxModel ⟨(SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨l_animationStringArray⟩)⟩)
     "jR" ! 0 = jexc
     (SpriteSplitterImageJPanel__uset_jLabel3 ⟨this, (JLabel__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (SpriteSplitterImageJPanel__uset_spriteTypeJComboBox ⟨this, (JComboBox__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setModel_1__hO ⟨(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨(Jr_arrayOfL ⟨⟨(Jgetf_DIRECTIONAL_ANIMATIONS ⟨(SpriteSplitterUtil__s_getInstance_0 ⟨⟩)⟩), (Jgetf_HORIZONTAL_ANIMATIONS ⟨(SpriteSplitterUtil__s_getInstance_0 ⟨⟩)⟩), (Jgetf_HORIZONTAL_SPRITE ⟨(SpriteSplitterUtil__s_getInstance_0 ⟨⟩)⟩)⟩⟩)⟩)⟩)
+    (Jm_setModel_1__hO__xDefaultComboBoxModel ⟨(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨(Jr_arrayOfL ⟨⟨(Jgetf_DIRECTIONAL_ANIMATIONS ⟨(SpriteSplitterUtil__s_getInstance_0 ⟨⟩)⟩), (Jgetf_HORIZONTAL_ANIMATIONS ⟨(SpriteSplitterUtil__s_getInstance_0 ⟨⟩)⟩), (Jgetf_HORIZONTAL_SPRITE ⟨(SpriteSplitterUtil__s_getInstance_0 ⟨⟩)⟩)⟩⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (SpriteSplitterImageJPanel__uset_jLabel7 ⟨this, (JLabel__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
@@ -180,11 +180,11 @@ SpriteSplitterImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ee6dcd8f7de80ff6"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩), (SpriteSplitterImageJPanel_3__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩), (SpriteSplitterImageJPanel_3__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(SpriteSplitterImageJPanel__uget_widthReductionTextField ⟨this⟩), (Jgetf_ZERO ⟨(CommonPhoneStrings__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(SpriteSplitterImageJPanel__uget_widthReductionTextField ⟨this⟩), (SpriteSplitterImageJPanel_4__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(SpriteSplitterImageJPanel__uget_widthReductionTextField ⟨this⟩), (SpriteSplitterImageJPanel_4__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(SpriteSplitterImageJPanel__uget_jLabel5 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_47c5d34a2df240ee"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -192,11 +192,11 @@ SpriteSplitterImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_jPanel1Layout ↩ (GroupLayout__new_1 ⟨(SpriteSplitterImageJPanel__uget_jPanel1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(SpriteSplitterImageJPanel__uget_jPanel1 ⟨this⟩), l_jPanel1Layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(SpriteSplitterImageJPanel__uget_jPanel1 ⟨this⟩), l_jPanel1Layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel1Layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel1Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel1Layout⟩), (SpriteSplitterImageJPanel__uget_jLabel4 ⟨this⟩)⟩), 0, 0, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel1Layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel1Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel1Layout⟩), (SpriteSplitterImageJPanel__uget_jLabel4 ⟨this⟩)⟩), 0, 0, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_jPanel1Layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel1Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel1Layout⟩), (SpriteSplitterImageJPanel__uget_jLabel4 ⟨this⟩)⟩), 0, 184, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_jPanel1Layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel1Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel1Layout⟩), (SpriteSplitterImageJPanel__uget_jLabel4 ⟨this⟩)⟩), 0, 184, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(SpriteSplitterImageJPanel__uget_jLabel6 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_748b6488f290c04a"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -204,37 +204,37 @@ SpriteSplitterImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(SpriteSplitterImageJPanel__uget_generateJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_1bd515f525c215f7"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(SpriteSplitterImageJPanel__uget_generateJButton ⟨this⟩), (SpriteSplitterImageJPanel_5__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(SpriteSplitterImageJPanel__uget_generateJButton ⟨this⟩), (SpriteSplitterImageJPanel_5__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(SpriteSplitterImageJPanel__uget_jLabel1 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ea1536b13a383bc1"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setSelectedIndex_1__hI ⟨(SpriteSplitterImageJPanel__uget_totalFramesJComboBox ⟨this⟩), 1⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(SpriteSplitterImageJPanel__uget_totalFramesJComboBox ⟨this⟩), (SpriteSplitterImageJPanel_6__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(SpriteSplitterImageJPanel__uget_totalFramesJComboBox ⟨this⟩), (SpriteSplitterImageJPanel_6__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(SpriteSplitterImageJPanel__uget_jLabel2 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_65752b5d6255ed68"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setSelectedIndex_1__hI ⟨(SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox ⟨this⟩), 3⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox ⟨this⟩), (SpriteSplitterImageJPanel_7__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox ⟨this⟩), (SpriteSplitterImageJPanel_7__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(SpriteSplitterImageJPanel__uget_jLabel3 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_16c72c6f6de2addc"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox ⟨this⟩), (SpriteSplitterImageJPanel_8__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox ⟨this⟩), (SpriteSplitterImageJPanel_8__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_jPanel2Layout ↩ (GroupLayout__new_1 ⟨(SpriteSplitterImageJPanel__uget_jPanel2 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(SpriteSplitterImageJPanel__uget_jPanel2 ⟨this⟩), l_jPanel2Layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(SpriteSplitterImageJPanel__uget_jPanel2 ⟨this⟩), l_jPanel2Layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel2Layout, (Jm_addGroup_2__hUU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addContainerGap_2__hUI ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel2Layout⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel1 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_totalFramesJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 48, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel2 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 39, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel3 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_spriteTypeJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 172, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_jPanel2Layout, (Jm_addGroup_2__hUU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jgetf_TRAILING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), (Jm_addContainerGap_2__hUI ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel2Layout⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel1 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_totalFramesJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 48, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel2 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 39, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel3 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_spriteTypeJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 172, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_jPanel2Layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addContainerGap_2__hUI ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel2Layout⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hI ⟨l_jPanel2Layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel1 ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_totalFramesJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel2 ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel3 ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_spriteTypeJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_jPanel2Layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_jPanel2Layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addContainerGap_2__hUI ⟨(Jm_createSequentialGroup_0 ⟨l_jPanel2Layout⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hI ⟨l_jPanel2Layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel1 ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_totalFramesJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel2 ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel3 ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_spriteTypeJComboBox ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(SpriteSplitterImageJPanel__uget_jLabel7 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_fac35616cdd8e95b"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(SpriteSplitterImageJPanel__uget_increaseWidthTextField ⟨this⟩), (Jgetf_ZERO ⟨(CommonPhoneStrings__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(SpriteSplitterImageJPanel__uget_increaseWidthTextField ⟨this⟩), (SpriteSplitterImageJPanel_9__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(SpriteSplitterImageJPanel__uget_increaseWidthTextField ⟨this⟩), (SpriteSplitterImageJPanel_9__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(SpriteSplitterImageJPanel__uget_jLabel8 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_a98d0086dbfe0a23"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -242,21 +242,21 @@ SpriteSplitterImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_layout ↩ (GroupLayout__new_1 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨this, l_layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨this, l_layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_4__hOUII ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (SpriteSplitterImageJPanel__uget_jPanel2 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 415, (Short__sget_MAX_VALUE ⟨⟩)⟩), 78, 78, 78⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addComponent_4__hOUUI ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jPanel1 ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_generateJButton ⟨this⟩)⟩)⟩), (Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (SpriteSplitterImageJPanel__uget_jLabel5 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_widthReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 41, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel6 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_heightReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 46, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel7 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_increaseWidthTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 41, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel8 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_increaseHeightTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 46, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩), 0, 0, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_4__hOUII ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (SpriteSplitterImageJPanel__uget_jPanel2 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 415, (Short__sget_MAX_VALUE ⟨⟩)⟩), 78, 78, 78⟩)⟩), (Jm_addContainerGap_0 ⟨(Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addComponent_4__hOUUI ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jPanel1 ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addGroup_1__hU ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJCheckBox ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_generateJButton ⟨this⟩)⟩)⟩), (Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (SpriteSplitterImageJPanel__uget_jLabel5 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_widthReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 41, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel6 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_heightReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 46, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel7 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_increaseWidthTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 41, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel8 ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_increaseHeightTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 46, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩), 0, 0, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUI ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (SpriteSplitterImageJPanel__uget_jPanel2 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hI ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel7 ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_increaseWidthTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 22, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel8 ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_increaseHeightTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hI ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel5 ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_widthReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 22, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel6 ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_heightReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hI ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_generateJButton ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jPanel1 ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUI ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (SpriteSplitterImageJPanel__uget_jPanel2 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hI ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel7 ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_increaseWidthTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 22, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel8 ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_increaseHeightTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hI ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel5 ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_widthReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 22, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (SpriteSplitterImageJPanel__uget_jLabel6 ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_heightReductionTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addComponent_1__hO__xJCheckBox ⟨(Jm_createParallelGroup_1__hI ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩)⟩), (SpriteSplitterImageJPanel__uget_generateJButton ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (SpriteSplitterImageJPanel__uget_jPanel1 ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpriteSplitterImageJPanel__m_writeOverOriginalJCheckBoxActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+SpriteSplitterImageJPanel__m_writeOverOriginalJCheckBoxActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-SpriteSplitterImageJPanel__m_generateJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+SpriteSplitterImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -266,7 +266,7 @@ SpriteSplitterImageJPanel__m_generateJButtonActionPerformed_1__pO ← {𝕊 ⟨t
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpriteSplitterImageJPanel__m_spriteTypeJComboBoxActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+SpriteSplitterImageJPanel__m_spriteTypeJComboBoxActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_spriteSplitterUtil ← 0
   jrval ← 0
@@ -281,22 +281,22 @@ SpriteSplitterImageJPanel__m_spriteTypeJComboBoxActionPerformed_1__pO ← {𝕊 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpriteSplitterImageJPanel__m_totalAnimationsJComboBoxActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+SpriteSplitterImageJPanel__m_totalAnimationsJComboBoxActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-SpriteSplitterImageJPanel__m_totalFramesJComboBoxActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+SpriteSplitterImageJPanel__m_totalFramesJComboBoxActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-SpriteSplitterImageJPanel__m_widthReductionTextFieldActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+SpriteSplitterImageJPanel__m_widthReductionTextFieldActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-SpriteSplitterImageJPanel__m_increaseWidthTextFieldActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+SpriteSplitterImageJPanel__m_increaseWidthTextFieldActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
@@ -304,13 +304,13 @@ SpriteSplitterImageJPanel__m_increaseWidthTextFieldActionPerformed_1__pO ← {�
 SpriteSplitterImageJPanel__m_getImageProcessorInput_0 ← {𝕊 ⟨this⟩:
   (SpriteSplitterImageJPanel__uget_imageProcessorInput ⟨this⟩)
 }
-SpriteSplitterImageJPanel__m_setImageProcessorInput_1__pO ← {𝕊 ⟨this, p_imageProcessorInput⟩:
+SpriteSplitterImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput ← {𝕊 ⟨this, p_imageProcessorInput⟩:
   l_imageProcessorInput ← 0
   l_imageProcessorInput ↩ p_imageProcessorInput
   (SpriteSplitterImageJPanel__uset_imageProcessorInput ⟨this, l_imageProcessorInput⟩)
   0
 }
-SpriteSplitterImageJPanel__m_visit_3__pOSI ← {𝕊 ⟨this, p_generatedBufferedImage, p_name, p_index⟩:
+SpriteSplitterImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int ← {𝕊 ⟨this, p_generatedBufferedImage, p_name, p_index⟩:
   l_generatedBufferedImage ← 0
   l_name ← 0
   l_index ← 0
@@ -340,9 +340,9 @@ SpriteSplitterImageJPanel__m_visit_3__pOSI ← {𝕊 ⟨this, p_generatedBuffere
       l_file ↩ (File__new_1 ⟨l_filePath⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jnot ⟨(Jm_isSelected_0 ⟨(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox ⟨this⟩)⟩)⟩)) @
-    l_isWritten ↩ (ImageIO__s_write_3__hOSO ⟨(SpriteSplitterImageJPanel__uget_result ⟨this⟩), (Jgetf_PNG ⟨(SpriteSplitterImageJPanel__uget_imageStrings ⟨this⟩)⟩), l_file⟩)
+    l_isWritten ↩ (ImageIO__s_write_3__hOSO__xRenderedImage_String_File ⟨(SpriteSplitterImageJPanel__uget_result ⟨this⟩), (Jgetf_PNG ⟨(SpriteSplitterImageJPanel__uget_imageStrings ⟨this⟩)⟩), l_file⟩)
     "jR" ! 0 = jexc
-    (Jm_putF_3__hSOS ⟨(SpriteSplitterImageJPanel__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendboolean_1__hZ ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f7140518dbd0003e"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_file⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_921d6e3407d2d836"⟩)⟩)⟩), l_isWritten⟩)⟩), this, (Jgetf_RUN ⟨(SpriteSplitterImageJPanel__uget_commonStrings ⟨this⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(SpriteSplitterImageJPanel__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendboolean_1__hZ ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f7140518dbd0003e"⟩)⟩)⟩), (Jm_toString_1__hO__xFile ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_file⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_921d6e3407d2d836"⟩)⟩)⟩), l_isWritten⟩)⟩), this, (Jgetf_RUN ⟨(SpriteSplitterImageJPanel__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -392,11 +392,11 @@ SpriteSplitterImageJPanel_1__m_run_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_totalFrames ↩ (Integer__s_valueOf_1__hO ⟨(Jm_getSelectedItem_0 ⟨(SpriteSplitterImageJPanel_1__uget_totalFramesJComboBox ⟨this⟩)⟩)⟩)
+          l_totalFrames ↩ (Integer__s_valueOf_1__hO__xString ⟨(Jm_getSelectedItem_0 ⟨(SpriteSplitterImageJPanel_1__uget_totalFramesJComboBox ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_totalAnimations ↩ (Integer__s_valueOf_1__hO ⟨(Jm_getSelectedItem_0 ⟨(SpriteSplitterImageJPanel_1__uget_totalAnimationsJComboBox ⟨this⟩)⟩)⟩)
+          l_totalAnimations ↩ (Integer__s_valueOf_1__hO__xString ⟨(Jm_getSelectedItem_0 ⟨(SpriteSplitterImageJPanel_1__uget_totalAnimationsJComboBox ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -458,7 +458,7 @@ SpriteSplitterImageJPanel_2__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpriteSplitterImageJPanel_2__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+SpriteSplitterImageJPanel_2__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
@@ -492,12 +492,12 @@ SpriteSplitterImageJPanel_3__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpriteSplitterImageJPanel_3__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+SpriteSplitterImageJPanel_3__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (SpriteSplitterImageJPanel_3__u_writeOverOriginalJCheckBoxActionPerformed_1__hU ⟨this, l_evt⟩)
+    (SpriteSplitterImageJPanel_3__u_writeOverOriginalJCheckBoxActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -524,12 +524,12 @@ SpriteSplitterImageJPanel_4__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpriteSplitterImageJPanel_4__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+SpriteSplitterImageJPanel_4__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (SpriteSplitterImageJPanel_4__u_widthReductionTextFieldActionPerformed_1__hU ⟨this, l_evt⟩)
+    (SpriteSplitterImageJPanel_4__u_widthReductionTextFieldActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -556,12 +556,12 @@ SpriteSplitterImageJPanel_5__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpriteSplitterImageJPanel_5__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+SpriteSplitterImageJPanel_5__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (SpriteSplitterImageJPanel_5__u_generateJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (SpriteSplitterImageJPanel_5__u_generateJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -588,12 +588,12 @@ SpriteSplitterImageJPanel_6__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpriteSplitterImageJPanel_6__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+SpriteSplitterImageJPanel_6__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (SpriteSplitterImageJPanel_6__u_totalFramesJComboBoxActionPerformed_1__hU ⟨this, l_evt⟩)
+    (SpriteSplitterImageJPanel_6__u_totalFramesJComboBoxActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -620,12 +620,12 @@ SpriteSplitterImageJPanel_7__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpriteSplitterImageJPanel_7__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+SpriteSplitterImageJPanel_7__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (SpriteSplitterImageJPanel_7__u_totalAnimationsJComboBoxActionPerformed_1__hU ⟨this, l_evt⟩)
+    (SpriteSplitterImageJPanel_7__u_totalAnimationsJComboBoxActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -652,12 +652,12 @@ SpriteSplitterImageJPanel_8__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpriteSplitterImageJPanel_8__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+SpriteSplitterImageJPanel_8__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (SpriteSplitterImageJPanel_8__u_spriteTypeJComboBoxActionPerformed_1__hU ⟨this, l_evt⟩)
+    (SpriteSplitterImageJPanel_8__u_spriteTypeJComboBoxActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -684,12 +684,12 @@ SpriteSplitterImageJPanel_9__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpriteSplitterImageJPanel_9__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+SpriteSplitterImageJPanel_9__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (SpriteSplitterImageJPanel_9__u_increaseWidthTextFieldActionPerformed_1__hU ⟨this, l_evt⟩)
+    (SpriteSplitterImageJPanel_9__u_increaseWidthTextFieldActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -63,7 +63,7 @@ DemoGameMidletEventHandler__s_getInstance_0 ← {𝕊 ⟨⟩:
   (DemoGameMidletEventHandler__clinit ⟨⟩)
   (DemoGameMidletEventHandler__sget_gameKeyEventHandler ⟨⟩)
 }
-DemoGameMidletEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+DemoGameMidletEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_demoGameMidletEventListener ← 0
@@ -72,7 +72,7 @@ DemoGameMidletEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_demoGameMidletEventListener ↩ l_eventListenerInterface
-    (Jm_onDemoGameMidletEvent_1__hO ⟨l_demoGameMidletEventListener, l_eventObject⟩)
+    (Jm_onDemoGameMidletEvent_1__hO__xDemoGameMidletEvent ⟨l_demoGameMidletEventListener, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -56,7 +56,7 @@ PathFinderGraphHackVisitor__new_4 ← {𝕊 ⟨p_geographicMapInterface, p_edgeM
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinderGraphHackVisitor__m_visit_3__pOOO ← {𝕊 ⟨this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList⟩:
+PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList ← {𝕊 ⟨this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList⟩:
   l_graph ← 0
   l_startPathFindingNodeList ← 0
   l_endPathFindingNodeList ← 0
@@ -65,35 +65,35 @@ PathFinderGraphHackVisitor__m_visit_3__pOOO ← {𝕊 ⟨this, p_graph, p_startP
     l_graph ↩ p_graph
     l_startPathFindingNodeList ↩ p_startPathFindingNodeList
     l_endPathFindingNodeList ↩ p_endPathFindingNodeList
-    (Jm_fixStart_2__hOO ⟨this, l_graph, l_startPathFindingNodeList⟩)
+    (Jm_fixStart_2__hOO__xAny_BasicArrayList ⟨this, l_graph, l_startPathFindingNodeList⟩)
     "jR" ! 0 = jexc
-    (Jm_fixEnd_2__hOO ⟨this, l_graph, l_endPathFindingNodeList⟩)
+    (Jm_fixEnd_2__hOO__xAny_BasicArrayList ⟨this, l_graph, l_endPathFindingNodeList⟩)
     "jR" ! 0 = jexc
-    (Jm_fixOverPassEdges_1__hO ⟨this, l_graph⟩)
+    (Jm_fixOverPassEdges_1__hO__xAny ⟨this, l_graph⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFinderGraphHackVisitor__m_fixStart_2__pOO ← {𝕊 ⟨this, p_graph, p_startPathFindingNodeList⟩:
+PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList ← {𝕊 ⟨this, p_graph, p_startPathFindingNodeList⟩:
   l_graph ← 0
   l_startPathFindingNodeList ← 0
   l_graph ↩ p_graph
   l_startPathFindingNodeList ↩ p_startPathFindingNodeList
   0
 }
-PathFinderGraphHackVisitor__m_fixEnd_2__pOO ← {𝕊 ⟨this, p_graph, p_endPathFindingNodeList⟩:
+PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList ← {𝕊 ⟨this, p_graph, p_endPathFindingNodeList⟩:
   l_graph ← 0
   l_endPathFindingNodeList ← 0
   l_graph ↩ p_graph
   l_endPathFindingNodeList ↩ p_endPathFindingNodeList
   0
 }
-PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO ← {𝕊 ⟨this, p_graph⟩:
+PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny ← {𝕊 ⟨this, p_graph⟩:
   l_graph ← 0
   l_graph ↩ p_graph
   0
 }
-PathFinderGraphHackVisitor__m_fixPath_3__pOOO ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList⟩:
+PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList⟩:
   l_startPathFindingNodeList ← 0
   l_endPathFindingNodeList ← 0
   l_pathList ← 0
@@ -102,12 +102,12 @@ PathFinderGraphHackVisitor__m_fixPath_3__pOOO ← {𝕊 ⟨this, p_startPathFind
   l_pathList ↩ p_pathList
   0
 }
-PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO ← {𝕊 ⟨this, p_pathList⟩:
+PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_pathList⟩:
   l_pathList ← 0
   l_pathList ↩ p_pathList
   0
 }
-PathFinderGraphHackVisitor__m_isValid_1__pO ← {𝕊 ⟨this, p_graphPath⟩:
+PathFinderGraphHackVisitor__m_isValid_1__pO__xAny ← {𝕊 ⟨this, p_graphPath⟩:
   l_graphPath ← 0
   l_graphPath ↩ p_graphPath
   0

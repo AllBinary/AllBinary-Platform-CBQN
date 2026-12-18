@@ -58,7 +58,7 @@ MotionGestureToMotionGestureActionAssociation__new_2 ← {𝕊 ⟨p_list, p_comm
 MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0 ← {𝕊 ⟨this⟩:
   (MotionGestureToMotionGestureActionAssociation__uget_list ⟨this⟩)
 }
-MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO ← {𝕊 ⟨this, p_list⟩:
+MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_list ↩ p_list
   (MotionGestureToMotionGestureActionAssociation__uset_list ⟨this, l_list⟩)
@@ -67,13 +67,13 @@ MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO ← {�
 MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0 ← {𝕊 ⟨this⟩:
   (MotionGestureToMotionGestureActionAssociation__uget_motionGestureAction ⟨this⟩)
 }
-MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO ← {𝕊 ⟨this, p_commandAction⟩:
+MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent ← {𝕊 ⟨this, p_commandAction⟩:
   l_commandAction ← 0
   l_commandAction ↩ p_commandAction
   (MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction ⟨this, l_commandAction⟩)
   0
 }
-MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO ← {𝕊 ⟨this, p_aList⟩:
+MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_aList⟩:
   l_aList ← 0
   l_size ← 0
   l_i ← 0

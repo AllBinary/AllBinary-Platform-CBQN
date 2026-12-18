@@ -40,9 +40,9 @@ CategoryTag__init_0 ← {𝕊 ⟨this⟩:
     (TableTag__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (CategoryTag__initFields ⟨this⟩)
-    (Jm_setTagHelperFactory_1__hO ⟨this, (CategoryHelperFactory__new_0 ⟨⟩)⟩)
+    (Jm_setTagHelperFactory_1__hO__xCategoryHelperFactory ⟨this, (CategoryHelperFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setTagRequestHelperFactory_1__hO ⟨this, (CategoryRequestHelperFactory__new_0 ⟨⟩)⟩)
+    (Jm_setTagRequestHelperFactory_1__hO__xCategoryRequestHelperFactory ⟨this, (CategoryRequestHelperFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -188,8 +188,8 @@ CategoryTag__m_doStartTag_0 ← {𝕊 ⟨this⟩:
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              ((Jm_compareTo_1__hU ⟨(Jm_getCommand_0 ⟨this⟩), (Jgetf_VIEW ⟨(CategoryData__s_getInstance_0 ⟨⟩)⟩)⟩) = 0) ◶ ⟨{𝕤
-                ((Jm_compareTo_1__hU ⟨(Jm_getCommand_0 ⟨this⟩), (Jgetf_VIEW ⟨(CategoryData__s_getInstance_0 ⟨⟩)⟩)⟩) = 0) ◶ ⟨{𝕤
+              ((Jm_compareTo_1__hS ⟨(Jm_getCommand_0 ⟨this⟩), (Jgetf_VIEW ⟨(CategoryData__s_getInstance_0 ⟨⟩)⟩)⟩) = 0) ◶ ⟨{𝕤
+                ((Jm_compareTo_1__hS ⟨(Jm_getCommand_0 ⟨this⟩), (Jgetf_VIEW ⟨(CategoryData__s_getInstance_0 ⟨⟩)⟩)⟩) = 0) ◶ ⟨{𝕤
                   jrval ↩ (TableTag__m_doStartTag_0 ⟨this⟩)
                   "jR" ! 0
                 }, {𝕤

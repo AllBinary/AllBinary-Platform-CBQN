@@ -37,7 +37,7 @@ InputAutomationRobotChangeEvent__init_1 ← {𝕊 ⟨this, p_inputAutomationRobo
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (InputAutomationRobotChangeEvent__initFields ⟨this⟩)
-    (Jm_setInputAutomationRobotInterfaceWrapper_1__hO ⟨this, l_inputAutomationRobotInterfaceWrapper⟩)
+    (Jm_setInputAutomationRobotInterfaceWrapper_1__hO__xInputAutomationRobotInterfaceWrapper ⟨this, l_inputAutomationRobotInterfaceWrapper⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -56,7 +56,7 @@ InputAutomationRobotChangeEvent__new_1 ← {𝕊 ⟨p_inputAutomationRobotInterf
 InputAutomationRobotChangeEvent__m_getInputAutomationRobotInterfaceWrapper_0 ← {𝕊 ⟨this⟩:
   (InputAutomationRobotChangeEvent__uget_inputAutomationRobotInterfaceWrapper ⟨this⟩)
 }
-InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO ← {𝕊 ⟨this, p_inputAutomationRobotInterfaceWrapper⟩:
+InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO__xInputAutomationRobotInterfaceWrapper ← {𝕊 ⟨this, p_inputAutomationRobotInterfaceWrapper⟩:
   l_inputAutomationRobotInterfaceWrapper ← 0
   l_inputAutomationRobotInterfaceWrapper ↩ p_inputAutomationRobotInterfaceWrapper
   (InputAutomationRobotChangeEvent__uset_inputAutomationRobotInterfaceWrapper ⟨this, l_inputAutomationRobotInterfaceWrapper⟩)

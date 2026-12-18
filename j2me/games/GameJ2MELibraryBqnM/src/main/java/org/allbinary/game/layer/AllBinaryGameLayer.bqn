@@ -76,7 +76,7 @@ AllBinaryGameLayer__new_3 ← {𝕊 ⟨p_name, p_layerInfo, p_viewPosition⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameLayer__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
+AllBinaryGameLayer__m_set_1__pO__xGL ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   jrval ← 0
   {𝕤
@@ -92,7 +92,7 @@ AllBinaryGameLayer__m_move_0 ← {𝕊 ⟨this⟩:
 AllBinaryGameLayer__m_getGameKeyEventList_0 ← {𝕊 ⟨this⟩:
   (AllBinaryGameLayer__uget_gameKeyEventList ⟨this⟩)
 }
-AllBinaryGameLayer__m_processInput_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   jrval ← 0
   {𝕤
@@ -102,7 +102,7 @@ AllBinaryGameLayer__m_processInput_1__pO ← {𝕊 ⟨this, p_allBinaryLayerMana
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameLayer__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   jrval ← 0
   {𝕤
@@ -112,7 +112,7 @@ AllBinaryGameLayer__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManag
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameLayer__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -130,7 +130,7 @@ AllBinaryGameLayer__m_onViewPositionChangeEvent_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameLayer__m_onChangeEvent_1__pO ← {𝕊 ⟨this, p_layerManagerEvent⟩:
+AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent ← {𝕊 ⟨this, p_layerManagerEvent⟩:
   l_layerManagerEvent ← 0
   jrval ← 0
   {𝕤
@@ -145,17 +145,17 @@ AllBinaryGameLayer__m_onChangeEvent_1__pO ← {𝕊 ⟨this, p_layerManagerEvent
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameLayer__m_paintFirst_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(AllBinaryGameLayer__uget_paintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(AllBinaryGameLayer__uget_paintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryGameLayer__m_paintDebug_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_viewPosition ← 0
   l_viewX ← 0

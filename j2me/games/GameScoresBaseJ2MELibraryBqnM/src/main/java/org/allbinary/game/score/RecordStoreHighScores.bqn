@@ -110,31 +110,31 @@ RecordStoreHighScores__s_getInstance_6__pOOSSSO ← {𝕊 ⟨p_abeClientInformat
     l_heading ↩ p_heading
     l_columnTwoHeading ↩ p_columnTwoHeading
     l_recordComparatorInterface ↩ p_recordComparatorInterface
-    l_highScoresCanBeNull ↩ (Jm_get_1__hO ⟨(RecordStoreHighScores__sget_hashTable ⟨⟩), l_highScoreName⟩)
+    l_highScoresCanBeNull ↩ (Jm_get_1__hO__xAny ⟨(RecordStoreHighScores__sget_hashTable ⟨⟩), l_highScoreName⟩)
     "jR" ! 0 = jexc
     (l_highScoresCanBeNull = 0) ◶ ⟨{𝕤
       l_highScoresCanBeNull
     }, {𝕤
       l_highScores ↩ (RecordStoreHighScores__new_6 ⟨l_abeClientInformation, l_gameInfo, l_highScoreName, l_heading, l_columnTwoHeading, l_recordComparatorInterface⟩)
       "jR" ! 0 = jexc
-      (Jm_put_2__hSO ⟨(RecordStoreHighScores__sget_hashTable ⟨⟩), (Jm_getName_0 ⟨l_highScores⟩), l_highScores⟩)
+      (Jm_put_2__hSO__xString_HighScores ⟨(RecordStoreHighScores__sget_hashTable ⟨⟩), (Jm_getName_0 ⟨l_highScores⟩), l_highScores⟩)
       "jR" ! 0 = jexc
       l_highScores
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RecordStoreHighScores__m_getRecordId_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   l_abeClientInformation ↩ p_abeClientInformation
-  (Jm_getRecordId_2__hOS ⟨(RecordStoreHighScores__uget_platformRecordIdUtil ⟨this⟩), l_abeClientInformation, (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_UNDERSCORE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_getName_0 ⟨this⟩)⟩), (RecordStoreHighScores__uget_RECORD_ID ⟨this⟩)⟩)⟩)⟩)
+  (Jm_getRecordId_2__hOS__xAbeClientInformationInterface_String ⟨(RecordStoreHighScores__uget_platformRecordIdUtil ⟨this⟩), l_abeClientInformation, (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_UNDERSCORE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_getName_0 ⟨this⟩)⟩), (RecordStoreHighScores__uget_RECORD_ID ⟨this⟩)⟩)⟩)⟩)
 }
-RecordStoreHighScores__m_addHighScore_1__pO ← {𝕊 ⟨this, p_newHighScore⟩:
+RecordStoreHighScores__m_addHighScore_1__pO__xHighScore ← {𝕊 ⟨this, p_newHighScore⟩:
   l_newHighScore ← 0
   l_recordStore ← 0
   l_highScoreBytes ← 0
   l_recordId ← 0
   l_e ← 0
-  jsave_N74206 ← 0
+  jsave_N74249 ← 0
   jrval ← 0
   {𝕤
     l_newHighScore ↩ p_newHighScore
@@ -161,7 +161,7 @@ RecordStoreHighScores__m_addHighScore_1__pO ← {𝕊 ⟨this, p_newHighScore⟩
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_recordId ↩ (Jm_addRecord_3__hAII ⟨l_recordStore, l_highScoreBytes, 0, (Jr_alen ⟨l_highScoreBytes⟩)⟩)
+          l_recordId ↩ (Jm_addRecord_3__hAII__xbyteA_int_int ⟨l_recordStore, l_highScoreBytes, 0, (Jr_alen ⟨l_highScoreBytes⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -195,7 +195,7 @@ RecordStoreHighScores__m_addHighScore_1__pO ← {𝕊 ⟨this, p_newHighScore⟩
       (Jm_put_4__hSOSU ⟨(RecordStoreHighScores__uget_logUtil ⟨this⟩), (Jgetf_EXCEPTION ⟨(RecordStoreHighScores__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_ADD ⟨(RecordStoreHighScores__uget_commonStrings ⟨this⟩)⟩), l_e⟩)
       "jR" ! 0 = jexc
     }⟩ @
-    jsave_N74206 ↩ jexc
+    jsave_N74249 ↩ jexc
     jexc ↩ 0
     {𝕤
       {𝕤
@@ -223,7 +223,7 @@ RecordStoreHighScores__m_addHighScore_1__pO ← {𝕊 ⟨this, p_newHighScore⟩
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_RecordStoreException⟩))}⟩ @) @
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N74206
+      jexc ↩ jsave_N74249
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0
@@ -242,7 +242,7 @@ RecordStoreHighScores__m_removeLowestHighScore_0 ← {𝕊 ⟨this⟩:
   l_nextScore ← 0
   l_nextCurrentHighScore ← 0
   l_e ← 0
-  jsave_N75288 ← 0
+  jsave_N75331 ← 0
   jrval ← 0
   {𝕤
     l_recordStore ↩ (NullRecordStore__sget_NULL_RECORD_STORE ⟨⟩)
@@ -269,7 +269,7 @@ RecordStoreHighScores__m_removeLowestHighScore_0 ← {𝕊 ⟨this⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_recordAsBytes ↩ (Jm_getRecord_2__hOI ⟨(RecordStoreHighScores__uget_tsUtil ⟨this⟩), l_recordStore, l_id⟩)
+                l_recordAsBytes ↩ (Jm_getRecord_2__hOI__xRecordStore_int ⟨(RecordStoreHighScores__uget_tsUtil ⟨this⟩), l_recordStore, l_id⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -334,7 +334,7 @@ RecordStoreHighScores__m_removeLowestHighScore_0 ← {𝕊 ⟨this⟩:
       (Jm_put_4__hSOSU ⟨(RecordStoreHighScores__uget_logUtil ⟨this⟩), (Jgetf_EXCEPTION ⟨(RecordStoreHighScores__uget_commonStrings ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_95fd211ca7c345e3"⟩)⟩), l_e⟩)
       "jR" ! 0 = jexc
     }⟩ @
-    jsave_N75288 ↩ jexc
+    jsave_N75331 ↩ jexc
     jexc ↩ 0
     {𝕤
       {𝕤
@@ -362,7 +362,7 @@ RecordStoreHighScores__m_removeLowestHighScore_0 ← {𝕊 ⟨this⟩:
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_RecordStoreException⟩))}⟩ @) @
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N75288
+      jexc ↩ jsave_N75331
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0
@@ -382,10 +382,10 @@ RecordStoreHighScores__m_load_0 ← {𝕊 ⟨this⟩:
   l_size ← 0
   l_lastIndex ← 0
   l_index ← 0
-  jfirst_N77882 ← 0
+  jfirst_N77925 ← 0
   l_highScore ← 0
   l_e ← 0
-  jsave_N76851 ← 0
+  jsave_N76894 ← 0
   jrval ← 0
   {𝕤
     l_recordStore ↩ (NullRecordStore__sget_NULL_RECORD_STORE ⟨⟩)
@@ -393,7 +393,7 @@ RecordStoreHighScores__m_load_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_setList_1__hO ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
+          (Jm_setList_1__hO__xBasicArrayListD ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -411,7 +411,7 @@ RecordStoreHighScores__m_load_0 ← {𝕊 ⟨this⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_recordAsBytes ↩ (Jm_getRecord_2__hOI ⟨(RecordStoreHighScores__uget_tsUtil ⟨this⟩), l_recordStore, l_id⟩)
+                l_recordAsBytes ↩ (Jm_getRecord_2__hOI__xRecordStore_int ⟨(RecordStoreHighScores__uget_tsUtil ⟨this⟩), l_recordStore, l_id⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -446,11 +446,11 @@ RecordStoreHighScores__m_load_0 ← {𝕊 ⟨this⟩:
                         }⍟(jexc ≠ 0) @
                         l_lastIndex ↩ l_size
                         l_index ↩ 0
-                        jfirst_N77882 ↩ 1
+                        jfirst_N77925 ↩ 1
                         {𝕤
                           l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                        }⍟(¬ (0 ≠ jfirst_N77882)) @
-                        jfirst_N77882 ↩ 0
+                        }⍟(¬ (0 ≠ jfirst_N77925)) @
+                        jfirst_N77925 ↩ 0
                         {𝕤
                           {𝕤
                             (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -464,8 +464,8 @@ RecordStoreHighScores__m_load_0 ← {𝕊 ⟨this⟩:
                               }⍟(=´ ⟨(Jm_compare_2__hUU ⟨(RecordStoreHighScores__uget_recordComparatorInterface ⟨this⟩), (Jm_getAsBytes_0 ⟨l_newHighScore⟩), (Jm_getAsBytes_0 ⟨l_highScore⟩)⟩), (RecordComparator__sget_PRECEDES ⟨⟩)⟩) @
                                 {𝕤
                                   l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                                }⍟(¬ (0 ≠ jfirst_N77882)) @
-                                jfirst_N77882 ↩ 0
+                                }⍟(¬ (0 ≠ jfirst_N77925)) @
+                                jfirst_N77925 ↩ 0
                               1
                             }⟩ @
                           } •_while_ ⊢ 1
@@ -473,7 +473,7 @@ RecordStoreHighScores__m_load_0 ← {𝕊 ⟨this⟩:
                         {𝕤
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
-                        (Jm_addAt_2__hIO ⟨l_list, l_lastIndex, l_newHighScore⟩)
+                        (Jm_addAt_2__hIO__xint_HighScore ⟨l_list, l_lastIndex, l_newHighScore⟩)
                         {𝕤
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
@@ -539,7 +539,7 @@ RecordStoreHighScores__m_load_0 ← {𝕊 ⟨this⟩:
       (Jm_put_4__hSOSU ⟨(RecordStoreHighScores__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_19d405fec29eb164"⟩)⟩), this, (Jgetf_LOAD ⟨(RecordStoreHighScores__uget_commonStrings ⟨this⟩)⟩), l_e⟩)
       "jR" ! 0 = jexc
     }⟩ @
-    jsave_N76851 ↩ jexc
+    jsave_N76894 ↩ jexc
     jexc ↩ 0
     {𝕤
       {𝕤
@@ -567,7 +567,7 @@ RecordStoreHighScores__m_load_0 ← {𝕊 ⟨this⟩:
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_RecordStoreException⟩))}⟩ @) @
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N76851
+      jexc ↩ jsave_N76894
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0
@@ -585,12 +585,12 @@ RecordStoreHighScores__m_isTooManyHighScores_0 ← {𝕊 ⟨this⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RecordStoreHighScores__m_isBestScore_1__pO ← {𝕊 ⟨this, p_newHighScore⟩:
+RecordStoreHighScores__m_isBestScore_1__pO__xHighScore ← {𝕊 ⟨this, p_newHighScore⟩:
   l_newHighScore ← 0
   l_list ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N79105 ← 0
+  jfirst_N79148 ← 0
   l_highScore ← 0
   l_e ← 0
   jrval ← 0
@@ -609,11 +609,11 @@ RecordStoreHighScores__m_isBestScore_1__pO ← {𝕊 ⟨this, p_newHighScore⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             l_index ↩ 0
-            jfirst_N79105 ↩ 1
+            jfirst_N79148 ↩ 1
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N79105)) @
-            jfirst_N79105 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79148)) @
+            jfirst_N79148 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -631,8 +631,8 @@ RecordStoreHighScores__m_isBestScore_1__pO ← {𝕊 ⟨this, p_newHighScore⟩:
                   }⍟(=´ ⟨(Jm_compare_2__hUU ⟨(RecordStoreHighScores__uget_recordComparatorInterface ⟨this⟩), (Jm_getAsBytes_0 ⟨l_newHighScore⟩), (Jm_getAsBytes_0 ⟨l_highScore⟩)⟩), (RecordComparator__sget_FOLLOWS ⟨⟩)⟩) @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N79105)) @
-                    jfirst_N79105 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N79148)) @
+                    jfirst_N79148 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -676,7 +676,7 @@ RecordStoreHighScores__m_toString_0 ← {𝕊 ⟨this⟩:
   l_list ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N79856 ← 0
+  jfirst_N79899 ← 0
   l_highScore ← 0
   jrval ← 0
   {𝕤
@@ -689,11 +689,11 @@ RecordStoreHighScores__m_toString_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨l_list⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N79856 ↩ 1
+    jfirst_N79899 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N79856)) @
-    jfirst_N79856 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N79899)) @
+    jfirst_N79899 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -711,8 +711,8 @@ RecordStoreHighScores__m_toString_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N79856)) @
-            jfirst_N79856 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79899)) @
+            jfirst_N79899 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

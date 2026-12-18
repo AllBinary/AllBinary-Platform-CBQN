@@ -61,7 +61,7 @@ InputAutomationGenericModuleServiceFactory__init_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setInputAutomationModuleInterfaceArray_1__hA ⟨this, l_inputAutomationModuleInterfaceArray⟩)
+          (Jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA ⟨this, l_inputAutomationModuleInterfaceArray⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

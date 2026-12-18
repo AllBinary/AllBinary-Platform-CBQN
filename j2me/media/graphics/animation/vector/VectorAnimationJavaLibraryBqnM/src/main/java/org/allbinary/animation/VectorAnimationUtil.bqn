@@ -63,7 +63,7 @@ VectorAnimationUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI ← {𝕊 ⟨this, p_vector, p_pointsPerFrame⟩:
+VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int ← {𝕊 ⟨this, p_vector, p_pointsPerFrame⟩:
   l_vector ← 0
   l_pointsPerFrame ← 0
   l_size ← 0
@@ -97,7 +97,7 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_framePoints ↩ (Jm_toFrameArrayFromPointBasicArrayList_1__hO ⟨this, l_nextBasicArrayList⟩)
+          l_framePoints ↩ (Jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList ⟨this, l_nextBasicArrayList⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -141,7 +141,7 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__
     l_points
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO ← {𝕊 ⟨this, p_vector⟩:
+VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_vector⟩:
   l_vector ← 0
   l_size ← 0
   l_points ← 0
@@ -173,7 +173,7 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO ← {𝕊 ⟨th
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_framePoints ↩ (Jm_toFrameArrayFromPointBasicArrayList_1__hO ⟨this, l_nextBasicArrayList⟩)
+          l_framePoints ↩ (Jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList ⟨this, l_nextBasicArrayList⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -221,7 +221,7 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO ← {𝕊 ⟨th
     l_points
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO ← {𝕊 ⟨this, p_list⟩:
+VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_points ← 0
   l_size ← 0

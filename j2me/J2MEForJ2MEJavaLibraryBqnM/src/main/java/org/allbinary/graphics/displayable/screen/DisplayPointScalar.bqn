@@ -72,7 +72,7 @@ DisplayPointScalar__m_processY_1__pI ← {𝕊 ⟨this, p_value⟩:
   l_value ↩ p_value
   l_value
 }
-DisplayPointScalar__m_process_1__pO ← {𝕊 ⟨this, p_point⟩:
+DisplayPointScalar__m_process_1__pO__xGPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   l_point ↩ p_point
   l_point

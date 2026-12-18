@@ -92,7 +92,7 @@ ResourceUtil__m_setLoadingPaths_2__pSS ← {𝕊 ⟨this, p_path, p_ext⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResourceUtil__m_setClassLoader_1__pO ← {𝕊 ⟨this, p_classLoader⟩:
+ResourceUtil__m_setClassLoader_1__pO__xClassLoader ← {𝕊 ⟨this, p_classLoader⟩:
   l_classLoader ← 0
   jrval ← 0
   {𝕤
@@ -162,7 +162,7 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI ← {𝕊 ⟨this, p_resource,
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResourceUtil__m_addResource_2__pSO ← {𝕊 ⟨this, p_resource, p_value⟩:
+ResourceUtil__m_addResource_2__pSO__xString_Integer ← {𝕊 ⟨this, p_resource, p_value⟩:
   l_resource ← 0
   l_value ← 0
   l_resource ↩ p_resource

@@ -47,17 +47,17 @@ LayerManagerEventListener__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManagerEventListener__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_eventObject ↩ p_eventObject
   0
 }
-LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO ← {𝕊 ⟨this, p_layerManagerEvent⟩:
+LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent ← {𝕊 ⟨this, p_layerManagerEvent⟩:
   l_layerManagerEvent ← 0
   l_layerManagerEvent ↩ p_layerManagerEvent
   0
 }
-LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO ← {𝕊 ⟨this, p_layerManagerEvent⟩:
+LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent ← {𝕊 ⟨this, p_layerManagerEvent⟩:
   l_layerManagerEvent ← 0
   l_layerManagerEvent ↩ p_layerManagerEvent
   0

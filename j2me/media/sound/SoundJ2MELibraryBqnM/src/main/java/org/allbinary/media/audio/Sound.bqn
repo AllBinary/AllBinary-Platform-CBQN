@@ -63,7 +63,7 @@ Sound__m_getResource_0 ← {𝕊 ⟨this⟩:
 Sound__m_getPlayerP_0 ← {𝕊 ⟨this⟩:
   (Sound__uget_player ⟨this⟩)
 }
-Sound__m_setPlayerP_1__pO ← {𝕊 ⟨this, p_player⟩:
+Sound__m_setPlayerP_1__pO__xPlayer ← {𝕊 ⟨this, p_player⟩:
   l_player ← 0
   l_player ↩ p_player
   (Sound__uset_player ⟨this, l_player⟩)

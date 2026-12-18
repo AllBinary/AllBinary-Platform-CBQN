@@ -61,7 +61,7 @@ BasePathFinderGraphVisitor__new_4 ← {𝕊 ⟨p_geographicMapInterface, p_edgeM
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasePathFinderGraphVisitor__m_visit_3__pOOO ← {𝕊 ⟨this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList⟩:
+BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList ← {𝕊 ⟨this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList⟩:
   l_graph ← 0
   l_startPathFindingNodeList ← 0
   l_endPathFindingNodeList ← 0
@@ -70,7 +70,7 @@ BasePathFinderGraphVisitor__m_visit_3__pOOO ← {𝕊 ⟨this, p_graph, p_startP
   l_endPathFindingNodeList ↩ p_endPathFindingNodeList
   0
 }
-BasePathFinderGraphVisitor__m_fixPath_3__pOOO ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList⟩:
+BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList ← {𝕊 ⟨this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList⟩:
   l_startPathFindingNodeList ← 0
   l_endPathFindingNodeList ← 0
   l_pathList ← 0
@@ -116,12 +116,12 @@ BasePathFinderGraphVisitor__m_fixPath_3__pOOO ← {𝕊 ⟨this, p_startPathFind
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasePathFinderGraphVisitor__m_isValid_1__pO ← {𝕊 ⟨this, p_graphPath⟩:
+BasePathFinderGraphVisitor__m_isValid_1__pO__xAny ← {𝕊 ⟨this, p_graphPath⟩:
   l_graphPath ← 0
   l_graphPath ↩ p_graphPath
   0
 }
-BasePathFinderGraphVisitor__m_getInvalidReason_1__pO ← {𝕊 ⟨this, p_graphPath⟩:
+BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xAny ← {𝕊 ⟨this, p_graphPath⟩:
   l_graphPath ← 0
   l_graphPath ↩ p_graphPath
   (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)

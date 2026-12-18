@@ -62,23 +62,23 @@ RTSLayerInfoPaintable__m_update_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerInfoPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+RTSLayerInfoPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(RTSLayerInfoPaintable__uget_initUpdatePaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(RTSLayerInfoPaintable__uget_initUpdatePaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO ← {𝕊 ⟨this, p_hudPaintable⟩:
+RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable ← {𝕊 ⟨this, p_hudPaintable⟩:
   l_hudPaintable ← 0
   l_hudPaintable ↩ p_hudPaintable
   (RTSLayerInfoPaintable__uset_initUpdatePaintable ⟨this, l_hudPaintable⟩)
   0
 }
-RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO ← {𝕊 ⟨this, p_hudPaintable⟩:
+RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable ← {𝕊 ⟨this, p_hudPaintable⟩:
   l_hudPaintable ← 0
   jrval ← 0
   {𝕤

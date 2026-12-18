@@ -62,7 +62,7 @@ ItemIndexPaintable__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ItemIndexPaintable__clinit ⟨⟩)
   (ItemIndexPaintable__sget_instance ⟨⟩)
 }
-ItemIndexPaintable__m_paint_5__pOIOII ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_dx, p_dy⟩:
+ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int ← {𝕊 ⟨this, p_graphics, p_index, p_item, p_dx, p_dy⟩:
   l_graphics ← 0
   l_index ← 0
   l_item ← 0

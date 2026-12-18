@@ -51,7 +51,7 @@ ProductStoreAdminUserFactory__new_0 ← {𝕊 ⟨⟩:
 ProductStoreAdminUserFactory__m_getInstance_0 ← {𝕊 ⟨this⟩:
   (ProductStoreAdminUser__new_0 ⟨⟩)
 }
-ProductStoreAdminUserFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+ProductStoreAdminUserFactory__m_getInstance_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_hashMap ↩ p_hashMap
   (ProductStoreAdminUser__new_1 ⟨l_hashMap⟩)

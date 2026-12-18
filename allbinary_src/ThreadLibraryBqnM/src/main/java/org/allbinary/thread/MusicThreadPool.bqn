@@ -69,34 +69,34 @@ MusicThreadPool__new_3 ← {𝕊 ⟨p_poolName, p_numThreads, p_priority⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MusicThreadPool__m_runTask_1__pO ← {𝕊 ⟨this, p_task⟩:
+MusicThreadPool__m_runTask_1__pO__xRunnable ← {𝕊 ⟨this, p_task⟩:
   l_task ← 0
   jrval ← 0
   {𝕤
     l_task ↩ p_task
-    (Jm_putF_3__hSOS ⟨(MusicThreadPool__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendlong_1__hL ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_task⟩)⟩), (System__s_currentTimeMillis_0 ⟨⟩)⟩)⟩), this, (Jgetf_ADD_TASK ⟨(MusicThreadPool__uget_threadPoolStrings ⟨this⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(MusicThreadPool__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendlong_1__hL ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jm_toString_1__hO__xRunnable ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_task⟩)⟩), (System__s_currentTimeMillis_0 ⟨⟩)⟩)⟩), this, (Jgetf_ADD_TASK ⟨(MusicThreadPool__uget_threadPoolStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (ThreadPool__m_runTask_1__hO ⟨this, l_task⟩)
-    "jR" ! 0 = jexc
-    0
-  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
-}
-MusicThreadPool__m_startTask_1__pO ← {𝕊 ⟨this, p_task⟩:
-  l_task ← 0
-  jrval ← 0
-  {𝕤
-    l_task ↩ p_task
-    (Jm_putF_3__hSOS ⟨(MusicThreadPool__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendlong_1__hL ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START_TASK ⟨(MusicThreadPool__uget_threadPoolStrings ⟨this⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_task⟩)⟩), (System__s_currentTimeMillis_0 ⟨⟩)⟩)⟩), this, (Jgetf_RUN ⟨(MusicThreadPool__uget_commonStrings ⟨this⟩)⟩)⟩)
+    (ThreadPool__m_runTask_1__hO__xRunnable ⟨this, l_task⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MusicThreadPool__m_completedTask_1__pO ← {𝕊 ⟨this, p_task⟩:
+MusicThreadPool__m_startTask_1__pO__xRunnable ← {𝕊 ⟨this, p_task⟩:
   l_task ← 0
   jrval ← 0
   {𝕤
     l_task ↩ p_task
-    (Jm_putF_3__hSOS ⟨(MusicThreadPool__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendlong_1__hL ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_COMPLETE_TASK ⟨(MusicThreadPool__uget_threadPoolStrings ⟨this⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_task⟩)⟩), (System__s_currentTimeMillis_0 ⟨⟩)⟩)⟩), this, (Jgetf_RUN ⟨(MusicThreadPool__uget_commonStrings ⟨this⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(MusicThreadPool__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendlong_1__hL ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START_TASK ⟨(MusicThreadPool__uget_threadPoolStrings ⟨this⟩)⟩)⟩), (Jm_toString_1__hO__xRunnable ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_task⟩)⟩), (System__s_currentTimeMillis_0 ⟨⟩)⟩)⟩), this, (Jgetf_RUN ⟨(MusicThreadPool__uget_commonStrings ⟨this⟩)⟩)⟩)
+    "jR" ! 0 = jexc
+    0
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+MusicThreadPool__m_completedTask_1__pO__xRunnable ← {𝕊 ⟨this, p_task⟩:
+  l_task ← 0
+  jrval ← 0
+  {𝕤
+    l_task ↩ p_task
+    (Jm_putF_3__hSOS ⟨(MusicThreadPool__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendlong_1__hL ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_COMPLETE_TASK ⟨(MusicThreadPool__uget_threadPoolStrings ⟨this⟩)⟩)⟩), (Jm_toString_1__hO__xRunnable ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_task⟩)⟩), (System__s_currentTimeMillis_0 ⟨⟩)⟩)⟩), this, (Jgetf_RUN ⟨(MusicThreadPool__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

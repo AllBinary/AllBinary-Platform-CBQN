@@ -110,7 +110,7 @@ NoTemplateTransformInfoObjectConfig__new_3 ← {𝕊 ⟨p_transformInfoInterface
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoTemplateTransformInfoObjectConfig__m_generate_1__pO ← {𝕊 ⟨this, p_objectConfigDocument⟩:
+NoTemplateTransformInfoObjectConfig__m_generate_1__pO__xDocument ← {𝕊 ⟨this, p_objectConfigDocument⟩:
   l_objectConfigDocument ← 0
   l_docString ← 0
   l_storeName ← 0
@@ -123,7 +123,7 @@ NoTemplateTransformInfoObjectConfig__m_generate_1__pO ← {𝕊 ⟨this, p_objec
   jrval ← 0
   {𝕤
     l_objectConfigDocument ↩ p_objectConfigDocument
-    l_docString ↩ (XmlDocumentHelper__s_toString_1__hO ⟨l_objectConfigDocument⟩)
+    l_docString ↩ (XmlDocumentHelper__s_toString_1__hO__xDocument ⟨l_objectConfigDocument⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_putF_3__hSOS ⟨(NoTemplateTransformInfoObjectConfig__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_cb8e3d315b272f2c"⟩)⟩), l_docString⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_9589b49b5825ffb9"⟩)⟩)⟩)
@@ -150,7 +150,7 @@ NoTemplateTransformInfoObjectConfig__m_generate_1__pO ← {𝕊 ⟨this, p_objec
     l_newObjectConfigDocument ↩ (DomDocumentHelper__s_create_1__hS ⟨(Jm_all_1__hS ⟨l_replace, l_docString⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_putF_3__hSOS ⟨(NoTemplateTransformInfoObjectConfig__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_4f4b33a74005914e"⟩)⟩), (XmlDocumentHelper__s_toString_1__hO ⟨l_newObjectConfigDocument⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_9589b49b5825ffb9"⟩)⟩)⟩)
+      (Jm_putF_3__hSOS ⟨(NoTemplateTransformInfoObjectConfig__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_4f4b33a74005914e"⟩)⟩), (XmlDocumentHelper__s_toString_1__hO__xDocument ⟨l_newObjectConfigDocument⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_9589b49b5825ffb9"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
     l_newObjectConfigDocument

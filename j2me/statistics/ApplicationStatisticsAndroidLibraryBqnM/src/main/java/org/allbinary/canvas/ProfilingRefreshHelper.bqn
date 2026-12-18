@@ -69,12 +69,12 @@ ProfilingRefreshHelper__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ProfilingRefreshHelper__m_initView_1__pO ← {𝕊 ⟨this, p_view⟩:
+ProfilingRefreshHelper__m_initView_1__pO__xView ← {𝕊 ⟨this, p_view⟩:
   l_view ← 0
   jrval ← 0
   {𝕤
     l_view ↩ p_view
-    (AndroidGameStatistics__m_initView_1__hO ⟨this, l_view⟩)
+    (AndroidGameStatistics__m_initView_1__hO__xView ⟨this, l_view⟩)
     "jR" ! 0 = jexc
     (ProfilingRefreshHelper__uset_frameProcessingTimeElapsed ⟨this, (Jm_getStartTime_0 ⟨(Jm_getTimeDelayHelper_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc

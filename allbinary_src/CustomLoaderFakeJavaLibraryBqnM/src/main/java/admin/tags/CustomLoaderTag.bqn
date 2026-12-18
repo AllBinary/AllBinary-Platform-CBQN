@@ -79,7 +79,7 @@ CustomLoaderTag__m_setCustomLoaderWebappPath_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (URLGLOBALS__s_init_1__hO ⟨l_urlGlobals⟩)
+          (URLGLOBALS__s_init_1__hO__xAppUrlGlobals ⟨l_urlGlobals⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

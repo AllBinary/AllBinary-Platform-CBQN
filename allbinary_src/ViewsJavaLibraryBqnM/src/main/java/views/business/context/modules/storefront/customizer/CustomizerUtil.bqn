@@ -69,7 +69,7 @@ CustomizerUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO ← {𝕊 ⟨this, p_customizerTransformInfoInterface, p_transformInfoInterface⟩:
+CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface ← {𝕊 ⟨this, p_customizerTransformInfoInterface, p_transformInfoInterface⟩:
   l_customizerTransformInfoInterface ← 0
   l_transformInfoInterface ← 0
   l_transformInfoEntityInterface ← 0
@@ -94,7 +94,7 @@ CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO ← {𝕊 ⟨this,
     l_customizedTransformInfoInterface
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO ← {𝕊 ⟨this, p_customizerTransformInfoInterface, p_transformInfoInterface⟩:
+CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface ← {𝕊 ⟨this, p_customizerTransformInfoInterface, p_transformInfoInterface⟩:
   l_customizerTransformInfoInterface ← 0
   l_transformInfoInterface ← 0
   l_transformInfoEntityInterface ← 0
@@ -116,10 +116,10 @@ CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO �
     l_httpTransformInfoInterface ↩ l_customizerTransformInfoInterface
     l_customizedTransformInfoInterface ↩ (Jm_get_3__hSUU ⟨l_transformInfoEntityInterface, l_viewName, (Jm_getPropertiesHashMap_0 ⟨l_httpTransformInfoInterface⟩), (Jm_getPageContext_0 ⟨l_httpTransformInfoInterface⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_getTransformInfoObjectConfigComponentNodes_1__hO ⟨this, l_customizedTransformInfoInterface⟩)
+    (Jm_getTransformInfoObjectConfigComponentNodes_1__hO__xTransformInfoInterface ⟨this, l_customizedTransformInfoInterface⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO ← {𝕊 ⟨this, p_transformInfoInterface⟩:
+CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO__xTransformInfoInterface ← {𝕊 ⟨this, p_transformInfoInterface⟩:
   l_transformInfoInterface ← 0
   l_transformInfoObjectConfigInterface ← 0
   jrval ← 0
@@ -134,7 +134,7 @@ CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO ← {𝕊 ⟨
     (Jm_getTransforms_0 ⟨l_transformInfoObjectConfigInterface⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO ← {𝕊 ⟨this, p_transformInfoInterface⟩:
+CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO__xTransformInfoInterface ← {𝕊 ⟨this, p_transformInfoInterface⟩:
   l_transformInfoInterface ← 0
   l_transformInfoObjectConfigInterface ← 0
   jrval ← 0
@@ -149,7 +149,7 @@ CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO ← {�
     (Jm_getGroupTransforms_0 ⟨l_transformInfoObjectConfigInterface⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CustomizerUtil__m_insert_2__pOO ← {𝕊 ⟨this, p_transformInfoInterface, p_domNodeInterface⟩:
+CustomizerUtil__m_insert_2__pOO__xTransformInfoInterface_DomNodeInterface ← {𝕊 ⟨this, p_transformInfoInterface, p_domNodeInterface⟩:
   l_transformInfoInterface ← 0
   l_domNodeInterface ← 0
   l_transformInfoEntityInterface ← 0
@@ -159,7 +159,7 @@ CustomizerUtil__m_insert_2__pOO ← {𝕊 ⟨this, p_transformInfoInterface, p_d
   l_stringBuffer ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N75553 ← 0
+  jfirst_N76681 ← 0
   l_transformInfo ← 0
   l_viewNameOfViewToBeModified ← 0
   l_httpTransformInfoInterface ← 0
@@ -174,13 +174,13 @@ CustomizerUtil__m_insert_2__pOO ← {𝕊 ⟨this, p_transformInfoInterface, p_d
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
     l_transformInfoEntityInterface ↩ (TransformInfoEntityBuilder__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_allViewsToBeModified ↩ (Jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO ⟨this, l_transformInfoInterface⟩)
+    l_allViewsToBeModified ↩ (Jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface ⟨this, l_transformInfoInterface⟩)
     "jR" ! 0 = jexc
     l_document ↩ (DomDocumentHelper__s_create_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_document, (Jm_toXmlNode_1__hO ⟨l_domNodeInterface, l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_document, (Jm_toXmlNode_1__hO__xDocument ⟨l_domNodeInterface, l_document⟩)⟩)
     "jR" ! 0 = jexc
-    l_documentString ↩ (XmlDocumentHelper__s_toString_1__hO ⟨l_document⟩)
+    l_documentString ↩ (XmlDocumentHelper__s_toString_1__hO__xDocument ⟨l_document⟩)
     "jR" ! 0 = jexc
     l_stringBuffer ↩ (StringMaker__new_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -201,11 +201,11 @@ CustomizerUtil__m_insert_2__pOO ← {𝕊 ⟨this, p_transformInfoInterface, p_d
     l_size ↩ (Jm_size_0 ⟨l_allViewsToBeModified⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N75553 ↩ 1
+    jfirst_N76681 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75553)) @
-    jfirst_N75553 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N76681)) @
+    jfirst_N76681 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -281,7 +281,7 @@ CustomizerUtil__m_insert_2__pOO ← {𝕊 ⟨this, p_transformInfoInterface, p_d
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-            (Jm_write_2__hOS ⟨this, l_specifiedTransformInfoInterface, l_documentString⟩)
+            (Jm_write_2__hOS__xTransformInfoInterface_String ⟨this, l_specifiedTransformInfoInterface, l_documentString⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -315,8 +315,8 @@ CustomizerUtil__m_insert_2__pOO ← {𝕊 ⟨this, p_transformInfoInterface, p_d
           }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75553)) @
-            jfirst_N75553 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76681)) @
+            jfirst_N76681 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -325,7 +325,7 @@ CustomizerUtil__m_insert_2__pOO ← {𝕊 ⟨this, p_transformInfoInterface, p_d
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CustomizerUtil__m_write_2__pOS ← {𝕊 ⟨this, p_specifiedTransformInfoInterface, p_documentString⟩:
+CustomizerUtil__m_write_2__pOS__xTransformInfoInterface_String ← {𝕊 ⟨this, p_specifiedTransformInfoInterface, p_documentString⟩:
   l_specifiedTransformInfoInterface ← 0
   l_documentString ← 0
   l_transformInfoEntityInterface ← 0
@@ -346,14 +346,14 @@ CustomizerUtil__m_write_2__pOS ← {𝕊 ⟨this, p_specifiedTransformInfoInterf
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO ← {𝕊 ⟨this, p_transformInfoInterface⟩:
+CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO__xTransformInfoInterface ← {𝕊 ⟨this, p_transformInfoInterface⟩:
   l_transformInfoInterface ← 0
   l_transformInfoObjectConfigInterface ← 0
   l_allViewsToBeModified ← 0
   l_transformInfoEntityInterface ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N77610 ← 0
+  jfirst_N78738 ← 0
   l_nextTransformInfoInterface ← 0
   l_viewNameOfViewToBeModified ← 0
   l_httpTransformInfoInterface ← 0
@@ -374,11 +374,11 @@ CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO ← {𝕊 ⟨this
     l_size ↩ (Jm_size_0 ⟨l_allViewsToBeModified⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N77610 ↩ 1
+    jfirst_N78738 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77610)) @
-    jfirst_N77610 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N78738)) @
+    jfirst_N78738 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -399,8 +399,8 @@ CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO ← {𝕊 ⟨this
           "jR" ! 0
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77610)) @
-            jfirst_N77610 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N78738)) @
+            jfirst_N78738 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

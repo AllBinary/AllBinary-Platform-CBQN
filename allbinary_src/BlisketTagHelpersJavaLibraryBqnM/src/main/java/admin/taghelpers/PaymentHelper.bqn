@@ -91,11 +91,11 @@ PaymentHelper__m_insert_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_2__hSO ⟨l_paymentEntity, (Jm_getUserName_0 ⟨(PaymentHelper__uget_weblisketSession ⟨this⟩)⟩), l_paymentInterface⟩)
+          (Jm_add_2__hSO__xString_PaymentInterface ⟨l_paymentEntity, (Jm_getUserName_0 ⟨(PaymentHelper__uget_weblisketSession ⟨this⟩)⟩), l_paymentInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setDefault_2__hSO ⟨l_paymentEntity, (Jm_getUserName_0 ⟨(PaymentHelper__uget_weblisketSession ⟨this⟩)⟩), (Integer__new_1 ⟨(Jm_getLastId_1__hS ⟨l_paymentEntity, (Jm_getUserName_0 ⟨(PaymentHelper__uget_weblisketSession ⟨this⟩)⟩)⟩)⟩)⟩)
+          (Jm_setDefault_2__hSO__xString_Integer ⟨l_paymentEntity, (Jm_getUserName_0 ⟨(PaymentHelper__uget_weblisketSession ⟨this⟩)⟩), (Integer__new_1 ⟨(Jm_getLastId_1__hS ⟨l_paymentEntity, (Jm_getUserName_0 ⟨(PaymentHelper__uget_weblisketSession ⟨this⟩)⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -141,7 +141,7 @@ PaymentHelper__m_select_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_setDefault_2__hSO ⟨l_paymentEntity, (Jm_getUserName_0 ⟨(PaymentHelper__uget_weblisketSession ⟨this⟩)⟩), (Integer__new_1 ⟨(PaymentHelper__uget_value ⟨this⟩)⟩)⟩)
+          (Jm_setDefault_2__hSO__xString_Integer ⟨l_paymentEntity, (Jm_getUserName_0 ⟨(PaymentHelper__uget_weblisketSession ⟨this⟩)⟩), (Integer__new_1 ⟨(PaymentHelper__uget_value ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -188,7 +188,7 @@ PaymentHelper__m_delete_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_remove_2__hSO ⟨l_paymentEntity, (Jm_getUserName_0 ⟨(PaymentHelper__uget_weblisketSession ⟨this⟩)⟩), (Integer__new_1 ⟨(PaymentHelper__uget_value ⟨this⟩)⟩)⟩)
+          (Jm_remove_2__hSO__xString_Integer ⟨l_paymentEntity, (Jm_getUserName_0 ⟨(PaymentHelper__uget_weblisketSession ⟨this⟩)⟩), (Integer__new_1 ⟨(PaymentHelper__uget_value ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -197,7 +197,7 @@ PaymentHelper__m_delete_0 ← {𝕊 ⟨this⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_setDefault_2__hSO ⟨l_paymentEntity, (Jm_getUserName_0 ⟨(PaymentHelper__uget_weblisketSession ⟨this⟩)⟩), (Integer__new_1 ⟨(Jm_getLastId_1__hS ⟨l_paymentEntity, (Jm_getUserName_0 ⟨(PaymentHelper__uget_weblisketSession ⟨this⟩)⟩)⟩)⟩)⟩)
+            (Jm_setDefault_2__hSO__xString_Integer ⟨l_paymentEntity, (Jm_getUserName_0 ⟨(PaymentHelper__uget_weblisketSession ⟨this⟩)⟩), (Integer__new_1 ⟨(Jm_getLastId_1__hS ⟨l_paymentEntity, (Jm_getUserName_0 ⟨(PaymentHelper__uget_weblisketSession ⟨this⟩)⟩)⟩)⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

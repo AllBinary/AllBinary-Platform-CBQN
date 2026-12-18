@@ -72,7 +72,7 @@ InsertCustomizerValidationView__m_isValid_0 ← {𝕊 ⟨this⟩:
   l_size ← 0
   l_stringBuffer ← 0
   l_index ← 0
-  jfirst_N73667 ← 0
+  jfirst_N74795 ← 0
   l_transformInfo ← 0
   l_transformInfoName ← 0
   l_componentInterface ← 0
@@ -135,11 +135,11 @@ InsertCustomizerValidationView__m_isValid_0 ← {𝕊 ⟨this⟩:
               }⍟(jexc ≠ 0) @
             }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
             l_index ↩ 0
-            jfirst_N73667 ↩ 1
+            jfirst_N74795 ↩ 1
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N73667)) @
-            jfirst_N73667 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N74795)) @
+            jfirst_N74795 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -296,7 +296,7 @@ InsertCustomizerValidationView__m_isValid_0 ← {𝕊 ⟨this⟩:
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
                   }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-                  (Jm_setObjectConfigInterface_1__hO ⟨(Jm_getTransformInfoInterface_0 ⟨l_componentInterface⟩), l_templateViewObjectConfig⟩)
+                  (Jm_setObjectConfigInterface_1__hO__xInsertTemplateCustomizerTransformInfoObjectConfig ⟨(Jm_getTransformInfoInterface_0 ⟨l_componentInterface⟩), l_templateViewObjectConfig⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -304,14 +304,14 @@ InsertCustomizerValidationView__m_isValid_0 ← {𝕊 ⟨this⟩:
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_update_1__hO ⟨(TransformInfoEntityBuilder__s_getInstance_0 ⟨⟩), l_updatedTransformInfoHashMap⟩)
+                  (Jm_update_1__hO__xHashMap ⟨(TransformInfoEntityBuilder__s_getInstance_0 ⟨⟩), l_updatedTransformInfoHashMap⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N73667)) @
-                    jfirst_N73667 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N74795)) @
+                    jfirst_N74795 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -381,7 +381,7 @@ InsertCustomizerValidationView__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 InsertCustomizerValidationView__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-InsertCustomizerValidationView__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+InsertCustomizerValidationView__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

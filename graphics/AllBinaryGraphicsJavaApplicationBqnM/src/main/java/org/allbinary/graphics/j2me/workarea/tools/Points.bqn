@@ -62,12 +62,12 @@ Points__m_init_0 ← {𝕊 ⟨this⟩:
 Points__m_getPoints_0 ← {𝕊 ⟨this⟩:
   (Points__uget_pointVector ⟨this⟩)
 }
-Points__m_addPoints_1__pO ← {𝕊 ⟨this, p_vector⟩:
+Points__m_addPoints_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_vector⟩:
   l_vector ← 0
   jrval ← 0
   {𝕤
     l_vector ↩ p_vector
-    (Jm_addAll2_1__hO ⟨(Points__uget_pointVector ⟨this⟩), l_vector⟩)
+    (Jm_addAll2_1__hO__xBasicArrayList ⟨(Points__uget_pointVector ⟨this⟩), l_vector⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -75,7 +75,7 @@ SmallBasicColorCacheFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SmallBasicColorCacheFactory__m_add_1__pO ← {𝕊 ⟨this, p_basicDefaultColor⟩:
+SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicDefaultColor⟩:
   l_basicDefaultColor ← 0
   jrval ← 0
   {𝕤
@@ -121,7 +121,7 @@ SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI ← {𝕊 ⟨this, p_colorAs
     l_ALPHA_MASK ↩ (Ji ⟨4278190080⟩)
     l_basicColor ↩ (Jm_createInstanceAN_3__hIIS ⟨(BasicColorFactory__s_getInstance_0 ⟨⟩), (Jr_and ⟨l_colorAsInt, l_ALPHA_MASK⟩), (Jr_and ⟨l_colorAsInt, 16777215⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨this, l_basicColor⟩)
+    (Jm_add_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     l_basicColor
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

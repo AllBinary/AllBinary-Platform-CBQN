@@ -83,7 +83,7 @@ InventorySearch__m_searchSingleStaticPage_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_file ↩ (Jm_getFile_2__hSS ⟨(StaticPagesEntity__new_0 ⟨⟩), (Jm_getName_0 ⟨l_storeFront⟩), (Jm_all_1__hO ⟨(Replace__new_2 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_910f29381ac9dd24"⟩)⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_get_1__hS ⟨l_columnValueHashMap, (Jgetf_KEYWORDS ⟨(InventorySearch__uget_basicItemData ⟨this⟩)⟩)⟩)⟩)⟩)
+          l_file ↩ (Jm_getFile_2__hSS ⟨(StaticPagesEntity__new_0 ⟨⟩), (Jm_getName_0 ⟨l_storeFront⟩), (Jm_all_1__hO__xString ⟨(Replace__new_2 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_910f29381ac9dd24"⟩)⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_get_1__hS ⟨l_columnValueHashMap, (Jgetf_KEYWORDS ⟨(InventorySearch__uget_basicItemData ⟨this⟩)⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -193,7 +193,7 @@ InventorySearch__m_search_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_vector ↩ (Jm_getBasicItemIdColumn_1__hO ⟨l_inventorySearchUtil, (InventorySearch__uget_searchRequest ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_search_3__hOOO ⟨l_inventorySearchUtil, l_abeClientInformation, (InventorySearch__uget_searchRequest ⟨this⟩), l_vector⟩)
+    (Jm_search_3__hOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList ⟨l_inventorySearchUtil, l_abeClientInformation, (InventorySearch__uget_searchRequest ⟨this⟩), l_vector⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 InventorySearch__m_getProduct_1__pS ← {𝕊 ⟨this, p_product⟩:

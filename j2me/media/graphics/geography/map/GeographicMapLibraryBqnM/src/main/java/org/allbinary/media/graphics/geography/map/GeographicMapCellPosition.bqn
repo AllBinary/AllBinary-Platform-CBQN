@@ -80,7 +80,7 @@ GeographicMapCellPosition__m_getPoint_0 ← {𝕊 ⟨this⟩:
 GeographicMapCellPosition__m_getMidPoint_0 ← {𝕊 ⟨this⟩:
   (GeographicMapCellPosition__uget_midPoint ⟨this⟩)
 }
-GeographicMapCellPosition__m_setMidPoint_1__pO ← {𝕊 ⟨this, p_midPoint⟩:
+GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint ← {𝕊 ⟨this, p_midPoint⟩:
   l_midPoint ← 0
   l_midPoint ↩ p_midPoint
   (GeographicMapCellPosition__uset_midPoint ⟨this, l_midPoint⟩)

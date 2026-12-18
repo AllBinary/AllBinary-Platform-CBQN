@@ -91,7 +91,7 @@ PageValidation__init_b_1 ← {𝕊 ⟨this, p_hashMap⟩:
     (Validation__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (PageValidation__initFields ⟨this⟩)
-    (Jm_getFormData_1__hO ⟨this, l_hashMap⟩)
+    (Jm_getFormData_1__hO__xHashMap ⟨this, l_hashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -107,7 +107,7 @@ PageValidation__new_b_1 ← {𝕊 ⟨p_hashMap⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PageValidation__m_getFormData_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+PageValidation__m_getFormData_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   jrval ← 0
   {𝕤
@@ -202,12 +202,12 @@ PageValidation__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 PageValidation__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-PageValidation__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+PageValidation__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0
 }
-PageValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+PageValidation__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   jrval ← 0
@@ -215,7 +215,7 @@ PageValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     l_document ↩ p_document
     l_node ↩ (Jm_createElement_1__hS ⟨l_document, (Jgetf_NAME ⟨(PageData__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨(PageValidation__uget_title ⟨this⟩), l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨(PageValidation__uget_title ⟨this⟩), l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

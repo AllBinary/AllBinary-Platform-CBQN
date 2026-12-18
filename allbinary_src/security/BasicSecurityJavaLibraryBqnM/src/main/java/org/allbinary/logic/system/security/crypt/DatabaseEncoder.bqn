@@ -53,7 +53,7 @@ DatabaseEncoder__s_encode_1__pA ← {𝕊 ⟨p_value⟩:
   l_array ← 0
   l_stringBuffer ← 0
   l_index ← 0
-  jfirst_N67942 ← 0
+  jfirst_N69125 ← 0
   l_e ← 0
   l_commonStrings ← 0
   jrval ← 0
@@ -66,11 +66,11 @@ DatabaseEncoder__s_encode_1__pA ← {𝕊 ⟨p_value⟩:
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           l_index ↩ 0
-          jfirst_N67942 ↩ 1
+          jfirst_N69125 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N67942)) @
-          jfirst_N67942 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N69125)) @
+          jfirst_N69125 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_array⟩)⟩))) ◶ ⟨0, {𝕤
@@ -86,8 +86,8 @@ DatabaseEncoder__s_encode_1__pA ← {𝕊 ⟨p_value⟩:
                 }⍟(<´ ⟨l_index, (Ji ⟨((Jr_alen ⟨l_array⟩) - 1)⟩)⟩) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N67942)) @
-                  jfirst_N67942 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N69125)) @
+                  jfirst_N69125 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -126,7 +126,7 @@ DatabaseEncoder__s_decode_1__pS ← {𝕊 ⟨p_value⟩:
   l_decode ← 0
   l_byteOfData ← 0
   l_index ← 0
-  jfirst_N68725 ← 0
+  jfirst_N69908 ← 0
   l_e ← 0
   l_commonStrings ← 0
   jrval ← 0
@@ -137,7 +137,7 @@ DatabaseEncoder__s_decode_1__pS ← {𝕊 ⟨p_value⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_vector ↩ (Jm_getTokensFromString_2__hSO ⟨l_tokenizer, l_value, (BasicArrayListD__new_0 ⟨⟩)⟩)
+          l_vector ↩ (Jm_getTokensFromString_2__hSO__xString_BasicArrayListD ⟨l_tokenizer, l_value, (BasicArrayListD__new_0 ⟨⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -151,11 +151,11 @@ DatabaseEncoder__s_decode_1__pS ← {𝕊 ⟨p_value⟩:
           }⍟(jexc ≠ 0) @
           l_byteOfData ↩ 0
           l_index ↩ 0
-          jfirst_N68725 ↩ 1
+          jfirst_N69908 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N68725)) @
-          jfirst_N68725 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N69908)) @
+          jfirst_N69908 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -169,8 +169,8 @@ DatabaseEncoder__s_decode_1__pS ← {𝕊 ⟨p_value⟩:
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N68725)) @
-                  jfirst_N68725 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N69908)) @
+                  jfirst_N69908 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1

@@ -108,9 +108,9 @@ CssPropertyView__new_c_1 ← {𝕊 ⟨p_cssProperty⟩:
 CssPropertyView__m_getProperty_0 ← {𝕊 ⟨this⟩:
   (CssPropertyView__uget_cssProperty ⟨this⟩)
 }
-CssPropertyView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+CssPropertyView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
-  (Jm_toXmlNode_1__hO ⟨(CssPropertyView__uget_cssProperty ⟨this⟩), l_document⟩)
+  (Jm_toXmlNode_1__hO__xDocument ⟨(CssPropertyView__uget_cssProperty ⟨this⟩), l_document⟩)
 }
 

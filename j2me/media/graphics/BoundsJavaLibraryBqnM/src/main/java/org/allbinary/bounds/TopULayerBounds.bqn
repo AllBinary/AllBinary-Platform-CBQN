@@ -50,7 +50,7 @@ TopULayerBounds__new_1 ← {𝕊 ⟨p_rectangle⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TopULayerBounds__m_visit_1__pO ← {𝕊 ⟨this, p_boundsVisitorInterface⟩:
+TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface ← {𝕊 ⟨this, p_boundsVisitorInterface⟩:
   l_boundsVisitorInterface ← 0
   jrval ← 0
   {𝕤

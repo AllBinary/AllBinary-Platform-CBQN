@@ -54,7 +54,7 @@ AllBinaryEventCircularPool__new_1 ← {𝕊 ⟨p_max⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO ← {𝕊 ⟨this, p_allBinaryEventObjectFactoryInterface⟩:
+AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface ← {𝕊 ⟨this, p_allBinaryEventObjectFactoryInterface⟩:
   l_allBinaryEventObjectFactoryInterface ← 0
   l_size ← 0
   l_index ← 0

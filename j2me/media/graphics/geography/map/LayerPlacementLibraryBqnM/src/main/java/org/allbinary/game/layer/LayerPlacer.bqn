@@ -60,12 +60,12 @@ LayerPlacer__new_2 ← {𝕊 ⟨p_layerInterfaceVisitor, p_dimension⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerPlacer__m_processList_1__pO ← {𝕊 ⟨this, p_list⟩:
+LayerPlacer__m_processList_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_size ← 0
   l_layerPlacementInterface ← 0
   l_index ← 0
-  jfirst_N70008 ← 0
+  jfirst_N70066 ← 0
   jrval ← 0
   {𝕤
     l_list ↩ p_list
@@ -73,11 +73,11 @@ LayerPlacer__m_processList_1__pO ← {𝕊 ⟨this, p_list⟩:
     "jR" ! 0 = jexc
     l_layerPlacementInterface ↩ 0
     l_index ↩ 0
-    jfirst_N70008 ↩ 1
+    jfirst_N70066 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70008)) @
-    jfirst_N70008 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70066)) @
+    jfirst_N70066 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -85,14 +85,14 @@ LayerPlacer__m_processList_1__pO ← {𝕊 ⟨this, p_list⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_process_1__hO ⟨this, l_layerPlacementInterface⟩)
+          (Jm_process_1__hO__xLayerPlacementInterface ⟨this, l_layerPlacementInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70008)) @
-            jfirst_N70008 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70066)) @
+            jfirst_N70066 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -101,7 +101,7 @@ LayerPlacer__m_processList_1__pO ← {𝕊 ⟨this, p_list⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerPlacer__m_process_1__pO ← {𝕊 ⟨this, p_layerPlacementInterface⟩:
+LayerPlacer__m_process_1__pO__xLayerPlacementInterface ← {𝕊 ⟨this, p_layerPlacementInterface⟩:
   l_layerPlacementInterface ← 0
   l_relativePoint ← 0
   l_layerInterfaceFactory ← 0
@@ -116,7 +116,7 @@ LayerPlacer__m_process_1__pO ← {𝕊 ⟨this, p_layerPlacementInterface⟩:
   jrval ← 0
   {𝕤
     l_layerPlacementInterface ↩ p_layerPlacementInterface
-    l_relativePoint ↩ (Jm_getPoint_1__hO ⟨this, l_layerPlacementInterface⟩)
+    l_relativePoint ↩ (Jm_getPoint_1__hO__xLayerPlacementInterface ⟨this, l_layerPlacementInterface⟩)
     "jR" ! 0 = jexc
     l_layerInterfaceFactory ↩ (LayerInterfaceFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -132,12 +132,12 @@ LayerPlacer__m_process_1__pO ← {𝕊 ⟨this, p_layerPlacementInterface⟩:
     l_layerInterface ↩ 0
     {𝕤
       {𝕤
-        (0 ≠ (Jm_hasMoreElements_1__hO ⟨(LayerPlacer__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
-          l_point ↩ (Jm_nextElement_1__hO ⟨(LayerPlacer__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)
+        (0 ≠ (Jm_hasMoreElements_1__hO__xEnumeration ⟨(LayerPlacer__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)) ◶ ⟨0, {𝕤
+          l_point ↩ (Jm_nextElement_1__hO__xEnumeration ⟨(LayerPlacer__uget_enumerationUtil ⟨this⟩), l_enumeration⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_layerHashtable ↩ (Jm_get_1__hO ⟨l_hashtable, l_point⟩)
+          l_layerHashtable ↩ (Jm_get_1__hO__xGPoint ⟨l_hashtable, l_point⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -153,11 +153,11 @@ LayerPlacer__m_process_1__pO ← {𝕊 ⟨this, p_layerPlacementInterface⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_layerInterface ↩ (Jm_getNexInstance_4__hOIII ⟨l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z⟩)
+          l_layerInterface ↩ (Jm_getNexInstance_4__hOIII__xABHashtable_int_int_int ⟨l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_visit_1__hO ⟨(LayerPlacer__uget_layerInterfaceVisitor ⟨this⟩), l_layerInterface⟩)
+          (Jm_visit_1__hO__xAllBinaryLayer ⟨(LayerPlacer__uget_layerInterfaceVisitor ⟨this⟩), l_layerInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -169,7 +169,7 @@ LayerPlacer__m_process_1__pO ← {𝕊 ⟨this, p_layerPlacementInterface⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerPlacer__m_getPoint_1__pO ← {𝕊 ⟨this, p_layerPlacementInterface⟩:
+LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface ← {𝕊 ⟨this, p_layerPlacementInterface⟩:
   l_layerPlacementInterface ← 0
   l_pointFactory ← 0
   l_layerPlacementType ← 0

@@ -107,7 +107,7 @@ MotionGestureRecognizer__new_1 ← {𝕊 ⟨p_id⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII ← {𝕊 ⟨this, p_current, p_deviceId, p_button⟩:
+MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int ← {𝕊 ⟨this, p_current, p_deviceId, p_button⟩:
   l_current ← 0
   l_deviceId ← 0
   l_button ← 0
@@ -123,14 +123,14 @@ MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII ← {𝕊 ⟨this, 
     "jR" ! 0 = jexc
     (Jm_setPreviousPoint_1__hO ⟨l_event, (MotionGestureRecognizer__uget_previous ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCurrentPoint_1__hO ⟨l_event, l_current⟩)
+    (Jm_setCurrentPoint_1__hO__xGPoint ⟨l_event, l_current⟩)
     "jR" ! 0 = jexc
-    (Jm_fireEvent_1__hO ⟨(MotionGestureRecognizer__uget_motionGesturesHandler ⟨this⟩), l_event⟩)
+    (Jm_fireEvent_1__hO__xMotionGestureEvent ⟨(MotionGestureRecognizer__uget_motionGesturesHandler ⟨this⟩), l_event⟩)
     "jR" ! 0 = jexc
     1
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII ← {𝕊 ⟨this, p_current, p_deviceId, p_button⟩:
+MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int ← {𝕊 ⟨this, p_current, p_deviceId, p_button⟩:
   l_current ← 0
   l_deviceId ← 0
   l_button ← 0
@@ -144,14 +144,14 @@ MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII ← {𝕊 ⟨this,
     "jR" ! 0 = jexc
     (Jm_setPreviousPoint_1__hO ⟨l_event, (MotionGestureRecognizer__uget_previous ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCurrentPoint_1__hO ⟨l_event, l_current⟩)
+    (Jm_setCurrentPoint_1__hO__xGPoint ⟨l_event, l_current⟩)
     "jR" ! 0 = jexc
-    (Jm_fireEvent_1__hO ⟨(MotionGestureRecognizer__uget_motionGesturesHandler ⟨this⟩), l_event⟩)
+    (Jm_fireEvent_1__hO__xMotionGestureEvent ⟨(MotionGestureRecognizer__uget_motionGesturesHandler ⟨this⟩), l_event⟩)
     "jR" ! 0 = jexc
     1
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII ← {𝕊 ⟨this, p_current, p_deviceId, p_buttonMask⟩:
+MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int ← {𝕊 ⟨this, p_current, p_deviceId, p_buttonMask⟩:
   l_current ← 0
   l_deviceId ← 0
   l_buttonMask ← 0
@@ -172,7 +172,7 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII ← {𝕊 ⟨this, 
     ((=´ ⟨(MotionGestureRecognizer__uget_previous ⟨this⟩), (MotionGestureRecognizer__uget_origin ⟨this⟩)⟩) ◶ ⟨{𝕤 ⋄ (=´ ⟨(MotionGestureRecognizer__uget_intermediate ⟨this⟩), (MotionGestureRecognizer__uget_origin ⟨this⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤
       (Jm_setP1_1__hO ⟨(MotionGestureRecognizer__uget_line ⟨this⟩), (MotionGestureRecognizer__uget_previous ⟨this⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_setP2_1__hO ⟨(MotionGestureRecognizer__uget_line ⟨this⟩), l_current⟩)
+      (Jm_setP2_1__hO__xGPoint ⟨(MotionGestureRecognizer__uget_line ⟨this⟩), l_current⟩)
       "jR" ! 0 = jexc
       l_minimumMotionGesture ↩ (Jm_getMinimumMotionGesture_0 ⟨(MotionGestureConfigurationFactory__s_getInstance_0 ⟨⟩)⟩)
       "jR" ! 0 = jexc
@@ -225,13 +225,13 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII ← {𝕊 ⟨this, 
         }⟩ @
         (MotionGestureRecognizer__uset_previous ⟨this, l_current⟩)
         (MotionGestureRecognizer__uset_intermediate ⟨this, l_current⟩)
-        l_event ↩ (Jm_getInstance_1__hO ⟨(MotionGestureRecognizer__uget_motionEventCircularPool ⟨this⟩), l_newMotionGesture⟩)
+        l_event ↩ (Jm_getInstance_1__hO__xMotionGestureInput ⟨(MotionGestureRecognizer__uget_motionEventCircularPool ⟨this⟩), l_newMotionGesture⟩)
         "jR" ! 0 = jexc
         (Jm_setPreviousPoint_1__hO ⟨l_event, (MotionGestureRecognizer__uget_previous ⟨this⟩)⟩)
         "jR" ! 0 = jexc
-        (Jm_setCurrentPoint_1__hO ⟨l_event, l_current⟩)
+        (Jm_setCurrentPoint_1__hO__xGPoint ⟨l_event, l_current⟩)
         "jR" ! 0 = jexc
-        (Jm_fireEvent_1__hO ⟨(MotionGestureRecognizer__uget_motionGesturesHandler ⟨this⟩), l_event⟩)
+        (Jm_fireEvent_1__hO__xMotionGestureEvent ⟨(MotionGestureRecognizer__uget_motionGesturesHandler ⟨this⟩), l_event⟩)
         "jR" ! 0 = jexc
         0
       }, {𝕤
@@ -245,7 +245,7 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII ← {𝕊 ⟨this, 
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII ← {𝕊 ⟨this, p_current, p_deviceId, p_button⟩:
+MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int ← {𝕊 ⟨this, p_current, p_deviceId, p_button⟩:
   l_current ← 0
   l_deviceId ← 0
   l_button ← 0
@@ -259,14 +259,14 @@ MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII ← {𝕊 ⟨this, p_
     "jR" ! 0 = jexc
     (Jm_setPreviousPoint_1__hO ⟨l_event, (MotionGestureRecognizer__uget_previous ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCurrentPoint_1__hO ⟨l_event, l_current⟩)
+    (Jm_setCurrentPoint_1__hO__xGPoint ⟨l_event, l_current⟩)
     "jR" ! 0 = jexc
-    (Jm_fireEvent_1__hO ⟨(MotionGestureRecognizer__uget_movedMotionGesturesHandler ⟨this⟩), l_event⟩)
+    (Jm_fireEvent_1__hO__xMotionGestureEvent ⟨(MotionGestureRecognizer__uget_movedMotionGesturesHandler ⟨this⟩), l_event⟩)
     "jR" ! 0 = jexc
     1
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII ← {𝕊 ⟨this, p_current, p_deviceId, p_button⟩:
+MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int ← {𝕊 ⟨this, p_current, p_deviceId, p_button⟩:
   l_current ← 0
   l_deviceId ← 0
   l_button ← 0
@@ -288,13 +288,13 @@ MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII ← {𝕊 ⟨this,
     }, {𝕤
       l_newMotionGesture ↩ (Jgetf_SCROLL_UP ⟨l_touchMotionGestureFactory⟩)
     }⟩ @
-    l_event ↩ (Jm_getInstance_1__hO ⟨(MotionGestureRecognizer__uget_motionEventCircularPool ⟨this⟩), l_newMotionGesture⟩)
+    l_event ↩ (Jm_getInstance_1__hO__xMotionGestureInput ⟨(MotionGestureRecognizer__uget_motionEventCircularPool ⟨this⟩), l_newMotionGesture⟩)
     "jR" ! 0 = jexc
     (Jm_setPreviousPoint_1__hO ⟨l_event, (MotionGestureRecognizer__uget_previous ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCurrentPoint_1__hO ⟨l_event, l_current⟩)
+    (Jm_setCurrentPoint_1__hO__xGPoint ⟨l_event, l_current⟩)
     "jR" ! 0 = jexc
-    (Jm_fireEvent_1__hO ⟨(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler ⟨this⟩), l_event⟩)
+    (Jm_fireEvent_1__hO__xMotionGestureEvent ⟨(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler ⟨this⟩), l_event⟩)
     "jR" ! 0 = jexc
     1
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

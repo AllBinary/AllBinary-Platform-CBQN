@@ -62,7 +62,7 @@ PointsUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (PointsUtil__clinit ⟨⟩)
   (PointsUtil__sget_instance ⟨⟩)
 }
-PointsUtil__m_adjustXY_3__pAII ← {𝕊 ⟨this, p_points, p_x, p_y⟩:
+PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int ← {𝕊 ⟨this, p_points, p_x, p_y⟩:
   l_points ← 0
   l_x ← 0
   l_y ← 0
@@ -149,14 +149,14 @@ PointsUtil__m_adjustXY_3__pAII ← {𝕊 ⟨this, p_points, p_x, p_y⟩:
     l_newPoints
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PointsUtil__m_adjust_2__pAI ← {𝕊 ⟨this, p_points, p_both⟩:
+PointsUtil__m_adjust_2__pAI__xintAA_int ← {𝕊 ⟨this, p_points, p_both⟩:
   l_points ← 0
   l_both ← 0
   l_points ↩ p_points
   l_both ↩ p_both
-  (Jm_adjust_3__hAII ⟨this, l_points, l_both, l_both⟩)
+  (Jm_adjust_3__hAII__xintAA_int_int ⟨this, l_points, l_both, l_both⟩)
 }
-PointsUtil__m_adjust_3__pAII ← {𝕊 ⟨this, p_points, p_x, p_y⟩:
+PointsUtil__m_adjust_3__pAII__xintAA_int_int ← {𝕊 ⟨this, p_points, p_x, p_y⟩:
   l_points ← 0
   l_x ← 0
   l_y ← 0

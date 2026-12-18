@@ -54,7 +54,7 @@ SimpleWeaponLayer__init_8 ← {𝕊 ⟨this, p_name, p_remoteInfo, p_multiPlayer
     (WeaponLayer__init_8 ⟨this, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition⟩)
     "jR" ! 0 = jexc
     (SimpleWeaponLayer__initFields ⟨this⟩)
-    (Jm_setCollidableInferface_1__hO ⟨this, (CollidableWeaponBehavior__new_1 ⟨1⟩)⟩)
+    (Jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior ⟨this, (CollidableWeaponBehavior__new_1 ⟨1⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

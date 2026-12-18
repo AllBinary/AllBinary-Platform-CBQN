@@ -62,14 +62,14 @@ CssPropertyValues__init_1 ← {𝕊 ⟨this, p_node⟩:
   l_cssPropertyNodeVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N70629 ← 0
+  jfirst_N71927 ← 0
   l_cssPropertyValueNode ← 0
   l_valueNode ← 0
   l_propertyValue ← 0
   l_indexNode ← 0
   l_indexValue ← 0
   l_size2 ← 0
-  jfirst_N71238 ← 0
+  jfirst_N72536 ← 0
   l_indexInt ← 0
   jrval ← 0
   {𝕤
@@ -90,11 +90,11 @@ CssPropertyValues__init_1 ← {𝕊 ⟨this, p_node⟩:
     l_size ↩ (Jm_size_0 ⟨l_cssPropertyNodeVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N70629 ↩ 1
+    jfirst_N71927 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70629)) @
-    jfirst_N70629 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71927)) @
+    jfirst_N71927 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -106,7 +106,7 @@ CssPropertyValues__init_1 ← {𝕊 ⟨this, p_node⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_propertyValue ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_valueNode⟩)
+          l_propertyValue ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_valueNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -120,7 +120,7 @@ CssPropertyValues__init_1 ← {𝕊 ⟨this, p_node⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_indexValue ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_indexNode⟩)
+          l_indexValue ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_indexNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -130,8 +130,8 @@ CssPropertyValues__init_1 ← {𝕊 ⟨this, p_node⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70629)) @
-            jfirst_N70629 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71927)) @
+            jfirst_N71927 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -140,11 +140,11 @@ CssPropertyValues__init_1 ← {𝕊 ⟨this, p_node⟩:
     l_size2 ↩ (Jm_size_0 ⟨(Jm_keySet_0 ⟨l_indexPropertyValueHashMap⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71238 ↩ 1
+    jfirst_N72536 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71238)) @
-    jfirst_N71238 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72536)) @
+    jfirst_N72536 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size2))) ◶ ⟨0, {𝕤
@@ -162,8 +162,8 @@ CssPropertyValues__init_1 ← {𝕊 ⟨this, p_node⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71238)) @
-            jfirst_N71238 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72536)) @
+            jfirst_N72536 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -190,7 +190,7 @@ CssPropertyValues__m_toHashMap_0 ← {𝕊 ⟨this⟩:
   l_stringBuffer ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71776 ← 0
+  jfirst_N73074 ← 0
   l_value ← 0
   jrval ← 0
   {𝕤
@@ -205,11 +205,11 @@ CssPropertyValues__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨(CssPropertyValues__uget_propertyValueVector ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71776 ↩ 1
+    jfirst_N73074 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71776)) @
-    jfirst_N71776 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73074)) @
+    jfirst_N73074 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -244,8 +244,8 @@ CssPropertyValues__m_toHashMap_0 ← {𝕊 ⟨this⟩:
           l_index ↩ (Ji ⟨(l_index + 1)⟩)
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71776)) @
-            jfirst_N71776 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73074)) @
+            jfirst_N73074 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -254,7 +254,7 @@ CssPropertyValues__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CssPropertyValues__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+CssPropertyValues__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   jrval ← 0
@@ -266,7 +266,7 @@ CssPropertyValues__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
       (Jm_putF_3__hSOS ⟨(CssPropertyValues__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_1b4fe7f9f709805a"⟩)⟩), (Jm_toString_0 ⟨l_hashMap⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_dd783253a05324a0"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (ModDomHelper__s_createNameValueIndexNodes_4__hOUSO ⟨l_document, (Jgetf_VALUES ⟨(CssPropertyData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_NAME ⟨(CssPropertyValueData__s_getInstance_0 ⟨⟩)⟩), (CssPropertyValues__uget_propertyValueVector ⟨this⟩)⟩)
+    (ModDomHelper__s_createNameValueIndexNodes_4__hOSSO ⟨l_document, (Jgetf_VALUES ⟨(CssPropertyData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_NAME ⟨(CssPropertyValueData__s_getInstance_0 ⟨⟩)⟩), (CssPropertyValues__uget_propertyValueVector ⟨this⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 # The String literals (UTF-16 code units) of this file

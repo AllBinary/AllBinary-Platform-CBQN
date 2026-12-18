@@ -62,7 +62,7 @@ ChangeColorProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ChangeColorProcessor__clinit ⟨⟩)
   (ChangeColorProcessor__sget_instanceC ⟨⟩)
 }
-ChangeColorProcessor__m_updateColor_5__pOOOIO ← {𝕊 ⟨this, p_imageModifierUtil, p_originalImage, p_imageToShow, p_index, p_basicColor⟩:
+ChangeColorProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor ← {𝕊 ⟨this, p_imageModifierUtil, p_originalImage, p_imageToShow, p_index, p_basicColor⟩:
   l_imageModifierUtil ← 0
   l_originalImage ← 0
   l_imageToShow ← 0
@@ -75,7 +75,7 @@ ChangeColorProcessor__m_updateColor_5__pOOOIO ← {𝕊 ⟨this, p_imageModifier
     l_imageToShow ↩ p_imageToShow
     l_index ↩ p_index
     l_basicColor ↩ p_basicColor
-    (Jm_changeColor_4__hOOIO ⟨l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor⟩)
+    (Jm_changeColor_4__hOOIO__xImage_Image_int_BasicColor ⟨l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

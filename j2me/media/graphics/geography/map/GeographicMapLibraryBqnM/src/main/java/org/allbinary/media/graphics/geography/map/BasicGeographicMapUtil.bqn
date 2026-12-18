@@ -68,7 +68,7 @@ BasicGeographicMapUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (BasicGeographicMapUtil__clinit ⟨⟩)
   (BasicGeographicMapUtil__sget_instance ⟨⟩)
 }
-BasicGeographicMapUtil__m_getBorderingRow_2__pIO ← {𝕊 ⟨this, p_direction, p_oldGeographicMapCellPosition⟩:
+BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition ← {𝕊 ⟨this, p_direction, p_oldGeographicMapCellPosition⟩:
   l_direction ← 0
   l_oldGeographicMapCellPosition ← 0
   l_LOCATION_CHANGE ← 0
@@ -117,7 +117,7 @@ BasicGeographicMapUtil__m_getBorderingRow_2__pIO ← {𝕊 ⟨this, p_direction,
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGeographicMapUtil__m_getBorderingColumn_2__pIO ← {𝕊 ⟨this, p_direction, p_oldGeographicMapCellPosition⟩:
+BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition ← {𝕊 ⟨this, p_direction, p_oldGeographicMapCellPosition⟩:
   l_direction ← 0
   l_oldGeographicMapCellPosition ← 0
   l_LOCATION_CHANGE ← 0
@@ -166,7 +166,7 @@ BasicGeographicMapUtil__m_getBorderingColumn_2__pIO ← {𝕊 ⟨this, p_directi
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGeographicMapUtil__m_isSameCellPosition_2__pOO ← {𝕊 ⟨this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition⟩:
+BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ← {𝕊 ⟨this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition⟩:
   l_fromGeographicMapCellPosition ← 0
   l_toGeographicMapCellPosition ← 0
   l_fromColumn ← 0
@@ -192,7 +192,7 @@ BasicGeographicMapUtil__m_isSameCellPosition_2__pOO ← {𝕊 ⟨this, p_fromGeo
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA ← {𝕊 ⟨this, p_geographicMapInterfaceArray⟩:
+BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA ← {𝕊 ⟨this, p_geographicMapInterfaceArray⟩:
   l_geographicMapInterfaceArray ← 0
   l_tiledLayerArray ← 0
   jrval ← 0
@@ -200,10 +200,10 @@ BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA ← {𝕊 ⟨this
     l_geographicMapInterfaceArray ↩ p_geographicMapInterfaceArray
     l_tiledLayerArray ↩ (Jr_newArray ⟨(Jr_alen ⟨l_geographicMapInterfaceArray⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_getAllBinaryTiledLayerArray_3__hAAI ⟨this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0⟩)
+    (Jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int ⟨this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_tiledLayerArray, p_startIndex⟩:
+BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_tiledLayerArray, p_startIndex⟩:
   l_geographicMapInterfaceArray ← 0
   l_tiledLayerArray ← 0
   l_startIndex ← 0
@@ -243,7 +243,7 @@ BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI ← {𝕊 ⟨this,
     l_tiledLayerArray
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGeographicMapUtil__m_move_3__pAII ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_dx, p_dy⟩:
+BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_dx, p_dy⟩:
   l_geographicMapInterfaceArray ← 0
   l_dx ← 0
   l_dy ← 0
@@ -281,7 +281,7 @@ BasicGeographicMapUtil__m_move_3__pAII ← {𝕊 ⟨this, p_geographicMapInterfa
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGeographicMapUtil__m_setPosition_3__pAII ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_x, p_y⟩:
+BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_x, p_y⟩:
   l_geographicMapInterfaceArray ← 0
   l_x ← 0
   l_y ← 0

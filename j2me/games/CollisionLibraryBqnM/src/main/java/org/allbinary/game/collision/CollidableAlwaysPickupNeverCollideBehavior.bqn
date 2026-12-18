@@ -48,7 +48,7 @@ CollidableAlwaysPickupNeverCollideBehavior__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_layerInterface ↩ p_layerInterface
   (Jgetf_PICKUP ⟨(CollisionTypeFactory__s_getInstance_0 ⟨⟩)⟩)

@@ -137,7 +137,7 @@ Money__m_isValid_0 ← {𝕊 ⟨this⟩:
     1
   }⟩ @
 }
-Money__m_add_1__pO ← {𝕊 ⟨this, p_moreMoney⟩:
+Money__m_add_1__pO__xMoney ← {𝕊 ⟨this, p_moreMoney⟩:
   l_moreMoney ← 0
   jrval ← 0
   {𝕤
@@ -167,7 +167,7 @@ Money__m_subtract_1__pS ← {𝕊 ⟨this, p_usDollarStr⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Money__m_multiply_1__pO ← {𝕊 ⟨this, p_multiplier⟩:
+Money__m_multiply_1__pO__xFloat ← {𝕊 ⟨this, p_multiplier⟩:
   l_multiplier ← 0
   jrval ← 0
   {𝕤

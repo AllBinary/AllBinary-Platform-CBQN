@@ -35,7 +35,7 @@ ImageColorResults__init_0 ← {𝕊 ⟨this⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (ImageColorResults__initFields ⟨this⟩)
-    (Jm_setColorRange_1__hO ⟨this, (ColorRange__new_0 ⟨⟩)⟩)
+    (Jm_setColorRange_1__hO__xColorRange ⟨this, (ColorRange__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setMaxRed_1__hI ⟨(Jm_getColorRange_0 ⟨this⟩), (- 1)⟩)
     "jR" ! 0 = jexc
@@ -49,7 +49,7 @@ ImageColorResults__init_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setMinBlue_1__hI ⟨(Jm_getColorRange_0 ⟨this⟩), 256⟩)
     "jR" ! 0 = jexc
-    (Jm_setColorAverage_1__hO ⟨this, (ColorAverage__new_0 ⟨⟩)⟩)
+    (Jm_setColorAverage_1__hO__xColorAverage ⟨this, (ColorAverage__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -68,7 +68,7 @@ ImageColorResults__new_0 ← {𝕊 ⟨⟩:
 ImageColorResults__m_getColorRange_0 ← {𝕊 ⟨this⟩:
   (ImageColorResults__uget_colorRange ⟨this⟩)
 }
-ImageColorResults__m_setColorRange_1__pO ← {𝕊 ⟨this, p_colorRange⟩:
+ImageColorResults__m_setColorRange_1__pO__xColorRange ← {𝕊 ⟨this, p_colorRange⟩:
   l_colorRange ← 0
   l_colorRange ↩ p_colorRange
   (ImageColorResults__uset_colorRange ⟨this, l_colorRange⟩)
@@ -77,7 +77,7 @@ ImageColorResults__m_setColorRange_1__pO ← {𝕊 ⟨this, p_colorRange⟩:
 ImageColorResults__m_getColorAverage_0 ← {𝕊 ⟨this⟩:
   (ImageColorResults__uget_colorAverage ⟨this⟩)
 }
-ImageColorResults__m_setColorAverage_1__pO ← {𝕊 ⟨this, p_colorAverage⟩:
+ImageColorResults__m_setColorAverage_1__pO__xColorAverage ← {𝕊 ⟨this, p_colorAverage⟩:
   l_colorAverage ← 0
   l_colorAverage ↩ p_colorAverage
   (ImageColorResults__uset_colorAverage ⟨this, l_colorAverage⟩)

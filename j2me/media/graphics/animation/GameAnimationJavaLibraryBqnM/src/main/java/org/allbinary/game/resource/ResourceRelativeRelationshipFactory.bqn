@@ -80,7 +80,7 @@ ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1__pS
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO ← {𝕊 ⟨this, p_resource, p_hardPoint⟩:
+ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship ← {𝕊 ⟨this, p_resource, p_hardPoint⟩:
   l_resource ← 0
   l_hardPoint ← 0
   l_list ← 0
@@ -94,9 +94,9 @@ ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO �
       l_list ↩ (BasicArrayListD__new_0 ⟨⟩)
       "jR" ! 0 = jexc
     }⍟(=´ ⟨l_list, (Jm_getImmutableInstance_0 ⟨(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil ⟨this⟩)⟩)⟩) @
-    (Jm_add_1__hO ⟨l_list, l_hardPoint⟩)
+    (Jm_add_1__hO__xRelativeRelationship ⟨l_list, l_hardPoint⟩)
     "jR" ! 0 = jexc
-    (Jm_put_2__hSO ⟨(ResourceRelativeRelationshipFactory__uget_hashtable ⟨this⟩), l_resource, l_list⟩)
+    (Jm_put_2__hSO__xString_BasicArrayList ⟨(ResourceRelativeRelationshipFactory__uget_hashtable ⟨this⟩), l_resource, l_list⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -55,12 +55,12 @@ HighScoresHelper__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresHelper__m_setHighScoresArray_1__pA ← {𝕊 ⟨this, p_highScoresArrayP⟩:
+HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA ← {𝕊 ⟨this, p_highScoresArrayP⟩:
   l_highScoresArrayP ← 0
   jrval ← 0
   {𝕤
     l_highScoresArrayP ↩ p_highScoresArrayP
-    (HighScoresHelperBase__m_setHighScoresArray_1__hA ⟨this, l_highScoresArrayP⟩)
+    (HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA ⟨this, l_highScoresArrayP⟩)
     "jR" ! 0 = jexc
     (Jm_setSize_1__hI ⟨(HighScoresHelper__uget_circularIndexUtil ⟨this⟩), (Jr_alen ⟨(HighScoresHelper__uget_highScoresArrayP ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc

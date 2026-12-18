@@ -56,7 +56,7 @@ NoLicense__s_init_2__pOS ← {𝕊 ⟨p_classLoader, p_pathString⟩:
     (NoLicense__clinit ⟨⟩)
     l_classLoader ↩ p_classLoader
     l_pathString ↩ p_pathString
-    (Globals__s_init_2__hOS ⟨l_classLoader, l_pathString⟩)
+    (Globals__s_init_2__hOS__xClassLoader_String ⟨l_classLoader, l_pathString⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

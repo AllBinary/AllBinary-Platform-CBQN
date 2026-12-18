@@ -84,21 +84,21 @@ Features__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Features__m_addDefault_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
+Features__m_addDefault_1__pO__xFeature ← {𝕊 ⟨this, p_gameFeature⟩:
   l_gameFeature ← 0
   jrval ← 0
   {𝕤
     l_gameFeature ↩ p_gameFeature
-    (Jm_add_1__hO ⟨this, l_gameFeature⟩)
+    (Jm_add_1__hO__xFeature ⟨this, l_gameFeature⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_add_1__hO ⟨(Features__uget_defaultList ⟨this⟩), l_gameFeature⟩)
+      (Jm_add_1__hO__xFeature ⟨(Features__uget_defaultList ⟨this⟩), l_gameFeature⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(Features__uget_defaultList ⟨this⟩), l_gameFeature⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xFeature ⟨(Features__uget_defaultList ⟨this⟩), l_gameFeature⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Features__m_add_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
+Features__m_add_1__pO__xFeature ← {𝕊 ⟨this, p_gameFeature⟩:
   l_gameFeature ← 0
   jrval ← 0
   {𝕤
@@ -106,29 +106,29 @@ Features__m_add_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
     {𝕤
       (Jm_putF_3__hSOS ⟨(Features__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START_LABEL ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_0 ⟨l_gameFeature⟩)⟩)⟩), this, (Jgetf_ADD ⟨(Features__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_add_1__hO ⟨(Features__uget_list ⟨this⟩), l_gameFeature⟩)
+      (Jm_add_1__hO__xFeature ⟨(Features__uget_list ⟨this⟩), l_gameFeature⟩)
       "jR" ! 0 = jexc
-      (Jm_fireEvent_1__hO ⟨(GameFeatureEventHandler__s_getInstance_0 ⟨⟩), (GameFeatureEvent__new_2 ⟨l_gameFeature, (Jm_toString_0 ⟨l_gameFeature⟩)⟩)⟩)
+      (Jm_fireEvent_1__hO__xGameFeatureEvent ⟨(GameFeatureEventHandler__s_getInstance_0 ⟨⟩), (GameFeatureEvent__new_2 ⟨l_gameFeature, (Jm_toString_0 ⟨l_gameFeature⟩)⟩)⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(Features__uget_list ⟨this⟩), l_gameFeature⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xFeature ⟨(Features__uget_list ⟨this⟩), l_gameFeature⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Features__m_removeDefault_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
+Features__m_removeDefault_1__pO__xFeature ← {𝕊 ⟨this, p_gameFeature⟩:
   l_gameFeature ← 0
   jrval ← 0
   {𝕤
     l_gameFeature ↩ p_gameFeature
     (Jm_putF_3__hSOS ⟨(Features__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START_LABEL ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_0 ⟨l_gameFeature⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_de10b8502e63f822"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_remove_1__hO ⟨this, l_gameFeature⟩)
+    (Jm_remove_1__hO__xFeature ⟨this, l_gameFeature⟩)
     "jR" ! 0 = jexc
-    (Jm_remove_1__hO ⟨(Features__uget_defaultList ⟨this⟩), l_gameFeature⟩)
+    (Jm_remove_1__hO__xFeature ⟨(Features__uget_defaultList ⟨this⟩), l_gameFeature⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Features__m_remove_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
+Features__m_remove_1__pO__xFeature ← {𝕊 ⟨this, p_gameFeature⟩:
   l_gameFeature ← 0
   jrval ← 0
   {𝕤
@@ -136,11 +136,11 @@ Features__m_remove_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
     {𝕤
       (Jm_putF_3__hSOS ⟨(Features__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(Features__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_REMOVE ⟨(Features__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_remove_1__hO ⟨(Features__uget_list ⟨this⟩), l_gameFeature⟩)
+      (Jm_remove_1__hO__xFeature ⟨(Features__uget_list ⟨this⟩), l_gameFeature⟩)
       "jR" ! 0 = jexc
-      (Jm_fireEvent_1__hO ⟨(GameFeatureEventHandler__s_getInstance_0 ⟨⟩), (GameFeatureEvent__new_2 ⟨l_gameFeature, (Jm_toString_0 ⟨l_gameFeature⟩)⟩)⟩)
+      (Jm_fireEvent_1__hO__xGameFeatureEvent ⟨(GameFeatureEventHandler__s_getInstance_0 ⟨⟩), (GameFeatureEvent__new_2 ⟨l_gameFeature, (Jm_toString_0 ⟨l_gameFeature⟩)⟩)⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jm_contains_1__hO ⟨(Features__uget_list ⟨this⟩), l_gameFeature⟩)) @
+    }⍟(0 ≠ (Jm_contains_1__hO__xFeature ⟨(Features__uget_list ⟨this⟩), l_gameFeature⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -252,26 +252,26 @@ Features__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Features__m_isDefault_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
+Features__m_isDefault_1__pO__xFeature ← {𝕊 ⟨this, p_gameFeature⟩:
   l_gameFeature ← 0
   l_gameFeature ↩ p_gameFeature
-  (Jm_contains_1__hO ⟨(Features__uget_defaultList ⟨this⟩), l_gameFeature⟩)
+  (Jm_contains_1__hO__xFeature ⟨(Features__uget_defaultList ⟨this⟩), l_gameFeature⟩)
 }
-Features__m_isFeature_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
+Features__m_isFeature_1__pO__xFeature ← {𝕊 ⟨this, p_gameFeature⟩:
   l_gameFeature ← 0
   l_gameFeature ↩ p_gameFeature
-  (Jm_contains_1__hO ⟨(Features__uget_list ⟨this⟩), l_gameFeature⟩)
+  (Jm_contains_1__hO__xFeature ⟨(Features__uget_list ⟨this⟩), l_gameFeature⟩)
 }
-Features__m_toggle_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
+Features__m_toggle_1__pO__xFeature ← {𝕊 ⟨this, p_gameFeature⟩:
   l_gameFeature ← 0
   jrval ← 0
   {𝕤
     l_gameFeature ↩ p_gameFeature
-    (0 ≠ (Jm_isFeature_1__hO ⟨this, l_gameFeature⟩)) ◶ ⟨{𝕤
-      (Jm_add_1__hO ⟨this, l_gameFeature⟩)
+    (0 ≠ (Jm_isFeature_1__hO__xFeature ⟨this, l_gameFeature⟩)) ◶ ⟨{𝕤
+      (Jm_add_1__hO__xFeature ⟨this, l_gameFeature⟩)
       "jR" ! 0 = jexc
     }, {𝕤
-      (Jm_remove_1__hO ⟨this, l_gameFeature⟩)
+      (Jm_remove_1__hO__xFeature ⟨this, l_gameFeature⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0

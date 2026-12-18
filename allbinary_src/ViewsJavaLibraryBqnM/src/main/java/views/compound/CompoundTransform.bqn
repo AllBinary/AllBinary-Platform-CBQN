@@ -46,7 +46,7 @@ CompoundTransform__init_1 ← {𝕊 ⟨this, p_transformInfoInterface⟩:
     (AbTransformer__init_1 ⟨this, l_transformInfoInterface⟩)
     "jR" ! 0 = jexc
     (CompoundTransform__initFields ⟨this⟩)
-    (Jm_setURIResolver_1__hO ⟨this, (StoreUriResolver__new_2 ⟨(Jm_getTransformInfoInterface_0 ⟨this⟩), (Jm_getURIResolver_0 ⟨this⟩)⟩)⟩)
+    (Jm_setURIResolver_1__hO__xURIResolver ⟨this, (StoreUriResolver__new_2 ⟨(Jm_getTransformInfoInterface_0 ⟨this⟩), (Jm_getURIResolver_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_objectConfig ↩ (CompoundContextTransformInfoObjectConfig__new_3 ⟨(CompoundTransform__uget_abeClientInformation ⟨this⟩), (Jm_getTransformInfoInterface_0 ⟨this⟩), (Jm_toXmlDoc_0 ⟨(Jm_getObjectConfigInterface_0 ⟨(Jm_getTransformInfoInterface_0 ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -56,7 +56,7 @@ CompoundTransform__init_1 ← {𝕊 ⟨this, p_transformInfoInterface⟩:
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
     l_templateInputStream ↩ (Jm_createInputStream_0 ⟨l_objectConfig⟩)
     "jR" ! 0 = jexc
-    (Jm_setInputStream_1__hO ⟨this, l_templateInputStream⟩)
+    (Jm_setInputStream_1__hO__xInputStream ⟨this, l_templateInputStream⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

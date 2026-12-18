@@ -50,14 +50,14 @@ SpecialFireGameInputInterfaceProcessor__new_1 ← {𝕊 ⟨p_collidableDestroyab
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpecialFireGameInputInterfaceProcessor__m_processEvent_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
+SpecialFireGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent⟩:
   l_allbinaryLayerManager ← 0
   l_gameKeyEvent ← 0
   jrval ← 0
   {𝕤
     l_allbinaryLayerManager ↩ p_allbinaryLayerManager
     l_gameKeyEvent ↩ p_gameKeyEvent
-    (Jm_fire_2__hOO ⟨(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface ⟨this⟩), l_allbinaryLayerManager, l_gameKeyEvent⟩)
+    (Jm_fire_2__hOO__xAllBinaryLayerManager_GameKeyEvent ⟨(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface ⟨this⟩), l_allbinaryLayerManager, l_gameKeyEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

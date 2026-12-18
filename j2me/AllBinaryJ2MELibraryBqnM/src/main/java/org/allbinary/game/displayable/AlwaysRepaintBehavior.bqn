@@ -68,7 +68,7 @@ AlwaysRepaintBehavior__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AlwaysRepaintBehavior__clinit ⟨⟩)
   (AlwaysRepaintBehavior__sget_instanceC ⟨⟩)
 }
-AlwaysRepaintBehavior__m_repaint_1__pO ← {𝕊 ⟨this, p_canvas⟩:
+AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas ← {𝕊 ⟨this, p_canvas⟩:
   l_canvas ← 0
   l_features ← 0
   l_openGLFeatureFactory ← 0
@@ -92,7 +92,7 @@ AlwaysRepaintBehavior__m_repaint_1__pO ← {𝕊 ⟨this, p_canvas⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AlwaysRepaintBehavior__m_onChangeRepaint_1__pO ← {𝕊 ⟨this, p_canvas⟩:
+AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas ← {𝕊 ⟨this, p_canvas⟩:
   l_canvas ← 0
   l_canvas ↩ p_canvas
   0

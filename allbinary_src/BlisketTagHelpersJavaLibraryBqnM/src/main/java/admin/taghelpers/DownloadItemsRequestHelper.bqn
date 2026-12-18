@@ -51,7 +51,7 @@ DownloadItemsRequestHelper__init_2 ← {𝕊 ⟨this, p_hashMap, p_pageContext�
     "jR" ! 0 = jexc
     l_inventoryItemViewParentTagHelper ↩ (InventoryItemViewParentTagHelper__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_downloadableInventoryItemView ↩ (Jm_getDownloadableInventoryItemView_1__hO ⟨l_inventoryItemViewParentTagHelper, l_inventoryTag⟩)
+    l_downloadableInventoryItemView ↩ (Jm_getDownloadableInventoryItemView_1__hO__xHelperTag ⟨l_inventoryItemViewParentTagHelper, l_inventoryTag⟩)
     "jR" ! 0 = jexc
     (DownloadItemsRequestHelper__uset_downloadableItem ⟨this, (Jm_getDownloadableItem_0 ⟨l_downloadableInventoryItemView⟩)⟩)
     "jR" ! 0 = jexc
@@ -80,7 +80,7 @@ DownloadItemsRequestHelper__m_insert_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_insert_1__hO ⟨(Jm_getDownloadItemsEntityInstance_0 ⟨(DownloadItemsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_vector⟩)
+          (Jm_insert_1__hO__xBasicArrayList ⟨(Jm_getDownloadItemsEntityInstance_0 ⟨(DownloadItemsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_vector⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -170,7 +170,7 @@ DownloadItemsRequestHelper__m_update_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_update_1__hO ⟨(Jm_getDownloadItemsEntityInstance_0 ⟨(DownloadItemsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
+          (Jm_update_1__hO__xHashMap ⟨(Jm_getDownloadItemsEntityInstance_0 ⟨(DownloadItemsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

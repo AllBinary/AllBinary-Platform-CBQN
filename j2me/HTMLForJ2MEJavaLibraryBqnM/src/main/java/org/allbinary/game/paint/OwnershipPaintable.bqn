@@ -68,7 +68,7 @@ OwnershipPaintable__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OwnershipPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -85,7 +85,7 @@ OwnershipPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OwnershipPaintable__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   jrval ← 0
   {𝕤
@@ -99,14 +99,14 @@ OwnershipPaintable__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
 OwnershipPaintable__m_getBasicColorP_0 ← {𝕊 ⟨this⟩:
   (OwnershipPaintable__uget_basicColor ⟨this⟩)
 }
-OwnershipPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+OwnershipPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_halfWidth ← 0
   l_height ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(OwnershipPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(OwnershipPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_setColor_1__hI ⟨l_graphics, (OwnershipPaintable__uget_color ⟨this⟩)⟩)
     "jR" ! 0 = jexc

@@ -81,7 +81,7 @@ AllBinaryPreloaderActivator__s_getBundleContext_0 ← {𝕊 ⟨⟩:
   (AllBinaryPreloaderActivator__clinit ⟨⟩)
   (AllBinaryPreloaderActivator__sget_context ⟨⟩)
 }
-AllBinaryPreloaderActivator__m_start_1__pO ← {𝕊 ⟨this, p_context⟩:
+AllBinaryPreloaderActivator__m_start_1__pO__xBundleContext ← {𝕊 ⟨this, p_context⟩:
   l_context ← 0
   l_e ← 0
   jrval ← 0
@@ -122,7 +122,7 @@ AllBinaryPreloaderActivator__m_registerAsService_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_properties ↩ (Jm_createHashtable_0 ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    l_serviceRegistration ↩ (Jm_registerService_3__hSOO ⟨(AllBinaryPreloaderActivator__sget_context ⟨⟩), (AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME ⟨this⟩), (CryptServiceFactory__new_0 ⟨⟩), l_properties⟩)
+    l_serviceRegistration ↩ (Jm_registerService_3__hSOO__xString_CryptServiceFactory_ABHashtable ⟨(AllBinaryPreloaderActivator__sget_context ⟨⟩), (AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME ⟨this⟩), (CryptServiceFactory__new_0 ⟨⟩), l_properties⟩)
     "jR" ! 0 = jexc
     l_serviceReference ↩ (Jm_getReference_0 ⟨l_serviceRegistration⟩)
     "jR" ! 0 = jexc
@@ -135,7 +135,7 @@ AllBinaryPreloaderActivator__m_registerAsService_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryPreloaderActivator__m_stop_1__pO ← {𝕊 ⟨this, p_context⟩:
+AllBinaryPreloaderActivator__m_stop_1__pO__xBundleContext ← {𝕊 ⟨this, p_context⟩:
   l_context ← 0
   jrval ← 0
   {𝕤

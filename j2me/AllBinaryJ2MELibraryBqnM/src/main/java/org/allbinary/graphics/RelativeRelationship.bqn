@@ -83,7 +83,7 @@ RelativeRelationship__m_getZ_0 ← {𝕊 ⟨this⟩:
 RelativeRelationship__m_getTypesAllowedList_0 ← {𝕊 ⟨this⟩:
   (RelativeRelationship__uget_typesAllowedList ⟨this⟩)
 }
-RelativeRelationship__m_setTypesAllowedList_1__pO ← {𝕊 ⟨this, p_typesAllowedList⟩:
+RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_typesAllowedList⟩:
   l_typesAllowedList ← 0
   l_typesAllowedList ↩ p_typesAllowedList
   (RelativeRelationship__uset_typesAllowedList ⟨this, l_typesAllowedList⟩)

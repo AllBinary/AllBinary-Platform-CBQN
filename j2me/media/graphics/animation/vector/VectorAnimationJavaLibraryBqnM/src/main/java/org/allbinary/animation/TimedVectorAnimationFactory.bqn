@@ -47,7 +47,7 @@ TimedVectorAnimationFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TimedVectorAnimationFactory__m_getInstance_2__pAO ← {𝕊 ⟨this, p_points, p_basicColor⟩:
+TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor ← {𝕊 ⟨this, p_points, p_basicColor⟩:
   l_points ← 0
   l_basicColor ← 0
   l_points ↩ p_points

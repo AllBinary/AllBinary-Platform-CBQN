@@ -71,7 +71,7 @@ ImagesRatioUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImagesRatioUtil__m_isEqual_2__pAI ← {𝕊 ⟨this, p_bufferedImageArray, p_totalImages⟩:
+ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int ← {𝕊 ⟨this, p_bufferedImageArray, p_totalImages⟩:
   l_bufferedImageArray ← 0
   l_totalImages ← 0
   l_end ← 0
@@ -111,7 +111,7 @@ ImagesRatioUtil__m_isEqual_2__pAI ← {𝕊 ⟨this, p_bufferedImageArray, p_tot
     1
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImagesRatioUtil__m_getAverage_2__pAI ← {𝕊 ⟨this, p_bufferedImageArray, p_totalImages⟩:
+ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int ← {𝕊 ⟨this, p_bufferedImageArray, p_totalImages⟩:
   l_bufferedImageArray ← 0
   l_totalImages ← 0
   l_ratio ← 0
@@ -152,7 +152,7 @@ ImagesRatioUtil__m_getAverage_2__pAI ← {𝕊 ⟨this, p_bufferedImageArray, p_
     (l_ratio ÷ l_end)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImagesRatioUtil__m_fudge_2__pOD ← {𝕊 ⟨this, p_bufferedImage, p_ratio⟩:
+ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double ← {𝕊 ⟨this, p_bufferedImage, p_ratio⟩:
   l_bufferedImage ← 0
   l_ratio ← 0
   l_imageRatio ← 0
@@ -273,7 +273,7 @@ ImagesRatioUtil__m_fudge_2__pOD ← {𝕊 ⟨this, p_bufferedImage, p_ratio⟩:
     l_newBufferedImage
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImagesRatioUtil__m_fudge_3__pAID ← {𝕊 ⟨this, p_bufferedImageArray, p_totalImages, p_ratio⟩:
+ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double ← {𝕊 ⟨this, p_bufferedImageArray, p_totalImages, p_ratio⟩:
   l_bufferedImageArray ← 0
   l_totalImages ← 0
   l_ratio ← 0

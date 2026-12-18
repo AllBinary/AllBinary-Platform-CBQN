@@ -81,7 +81,7 @@ CustomTextBoxIndexedAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨this, p_i
     (CustomTextBoxIndexedAnimation__new_1 ⟨l_customTextBox⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_fontSize ← 0
   l_scaleProperties ↩ p_scaleProperties

@@ -75,7 +75,7 @@ GameNotificationHud__new_4 ← {𝕊 ⟨p_location, p_direction, p_bufferZone, p
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameNotificationHud__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -85,7 +85,7 @@ GameNotificationHud__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameNotificationHud__m_onGameNotificationEvent_1__pO ← {𝕊 ⟨this, p_gameNotificationEvent⟩:
+GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent ← {𝕊 ⟨this, p_gameNotificationEvent⟩:
   l_gameNotificationEvent ← 0
   jrval ← 0
   {𝕤
@@ -100,7 +100,7 @@ GameNotificationHud__m_onGameNotificationEvent_1__pO ← {𝕊 ⟨this, p_gameNo
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameNotificationHud__m_add_4__pSOOO ← {𝕊 ⟨this, p_string, p_seconds, p_basicColor, p_permanent⟩:
+GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean ← {𝕊 ⟨this, p_string, p_seconds, p_basicColor, p_permanent⟩:
   l_string ← 0
   l_seconds ← 0
   l_basicColor ← 0
@@ -114,7 +114,7 @@ GameNotificationHud__m_add_4__pSOOO ← {𝕊 ⟨this, p_string, p_seconds, p_ba
 GameNotificationHud__m_processTick_0 ← {𝕊 ⟨this⟩:
   0
 }
-GameNotificationHud__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+GameNotificationHud__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

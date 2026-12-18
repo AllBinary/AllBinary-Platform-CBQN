@@ -68,7 +68,7 @@ AnimationFactoryImageScaleUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AnimationFactoryImageScaleUtil__clinit ⟨⟩)
   (AnimationFactoryImageScaleUtil__sget_instance ⟨⟩)
 }
-AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII ← {𝕊 ⟨this, p_image, p_width, p_height, p_scaleWidth, p_scaleHeight⟩:
+AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int ← {𝕊 ⟨this, p_image, p_width, p_height, p_scaleWidth, p_scaleHeight⟩:
   l_image ← 0
   l_width ← 0
   l_height ← 0
@@ -95,7 +95,7 @@ AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII ← {𝕊 ⟨this, p_ima
       (((l_scaleX = 1.0) ∧ (l_scaleY = 1.0)) ∨ ((l_scaleX = 0.0) ∨ (l_scaleY = 0.0))) ◶ ⟨{𝕤
         l_scaledWidth ↩ (Jr_d2i ⟨(Jr_f32 ⟨(×´ ⟨l_scaleX, (Jr_f32 ⟨l_width⟩)⟩)⟩)⟩)
         l_scaledHeight ↩ (Jr_d2i ⟨(Jr_f32 ⟨(×´ ⟨l_scaleY, (Jr_f32 ⟨l_height⟩)⟩)⟩)⟩)
-        l_scaledImage ↩ (Jm_scale_3__hOII ⟨(AnimationFactoryImageScaleUtil__uget_imageScaleUtil ⟨this⟩), l_image, l_scaledWidth, l_scaledHeight⟩)
+        l_scaledImage ↩ (Jm_scale_3__hOII__xImage_int_int ⟨(AnimationFactoryImageScaleUtil__uget_imageScaleUtil ⟨this⟩), l_image, l_scaledWidth, l_scaledHeight⟩)
         "jR" ! 0 = jexc
       }, {𝕤
         l_scaledImage ↩ l_image
@@ -104,7 +104,7 @@ AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII ← {𝕊 ⟨this, p_ima
     l_scaledImage
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnimationFactoryImageScaleUtil__m_processAdjust_1__pO ← {𝕊 ⟨this, p_baseImageAnimationFactory⟩:
+AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory ← {𝕊 ⟨this, p_baseImageAnimationFactory⟩:
   l_baseImageAnimationFactory ← 0
   l_scaleProperties ← 0
   l_animationFactoryInitializationVisitor ← 0

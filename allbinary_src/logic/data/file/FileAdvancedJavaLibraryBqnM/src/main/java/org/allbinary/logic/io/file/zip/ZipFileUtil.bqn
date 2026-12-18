@@ -70,7 +70,7 @@ ZipFileUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ZipFileUtil__clinit ⟨⟩)
   (ZipFileUtil__sget_instance ⟨⟩)
 }
-ZipFileUtil__m_create_2__pSO ← {𝕊 ⟨this, p_outFilename, p_fileBasicArrayList⟩:
+ZipFileUtil__m_create_2__pSO__xString_BasicArrayList ← {𝕊 ⟨this, p_outFilename, p_fileBasicArrayList⟩:
   l_outFilename ← 0
   l_fileBasicArrayList ← 0
   l_zipFile ← 0
@@ -103,7 +103,7 @@ ZipFileUtil__m_create_2__pSO ← {𝕊 ⟨this, p_outFilename, p_fileBasicArrayL
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_outputStream ↩ (ZipOutputStream__new_1 ⟨(AbFileOutputStream__s_createFromAbFile_1__hO ⟨l_zipFile⟩)⟩)
+          l_outputStream ↩ (ZipOutputStream__new_1 ⟨(AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_zipFile⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -160,15 +160,15 @@ ZipFileUtil__m_create_2__pSO ← {𝕊 ⟨this, p_outFilename, p_fileBasicArrayL
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
-                    l_fileInputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO ⟨l_file⟩)
+                    l_fileInputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_file⟩)
                     {𝕤
                       {𝕤
                         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                          (Jm_putNextEntry_1__hO ⟨l_outputStream, (ZipEntry__new_1 ⟨(Jm_getPath_0 ⟨l_file⟩)⟩)⟩)
+                          (Jm_putNextEntry_1__hO__xZipEntry ⟨l_outputStream, (ZipEntry__new_1 ⟨(Jm_getPath_0 ⟨l_file⟩)⟩)⟩)
                           {𝕤
                             "jB" ! 0
                           }⍟(jexc ≠ 0) @
-                          (Jm_get_3__hOOA ⟨l_streamUtil, l_fileInputStream, l_outputStream, l_byteArray⟩)
+                          (Jm_get_3__hOOA__xAbFileInputStream_ZipOutputStream_byteA ⟨l_streamUtil, l_fileInputStream, l_outputStream, l_byteArray⟩)
                           {𝕤
                             "jB" ! 0
                           }⍟(jexc ≠ 0) @
@@ -176,12 +176,12 @@ ZipFileUtil__m_create_2__pSO ← {𝕊 ⟨this, p_outFilename, p_fileBasicArrayL
                           {𝕤
                             "jB" ! 0
                           }⍟(jexc ≠ 0) @
-                          (Jm_close_1__hO ⟨l_streamUtil, l_fileInputStream⟩)
+                          (Jm_close_1__hO__xAbFileInputStream ⟨l_streamUtil, l_fileInputStream⟩)
                           {𝕤
                             "jB" ! 0
                           }⍟(jexc ≠ 0) @
                           "jB" ! 0
-                            l_fileInputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO ⟨l_file⟩)
+                            l_fileInputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_file⟩)
                           1
                         }⟩ @
                       } •_while_ ⊢ 1
@@ -212,7 +212,7 @@ ZipFileUtil__m_create_2__pSO ← {𝕊 ⟨this, p_outFilename, p_fileBasicArrayL
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_close_1__hO ⟨l_streamUtil, l_outputStream⟩)
+          (Jm_close_1__hO__xZipOutputStream ⟨l_streamUtil, l_outputStream⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -232,7 +232,7 @@ ZipFileUtil__m_create_2__pSO ← {𝕊 ⟨this, p_outFilename, p_fileBasicArrayL
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ZipFileUtil__m_unzip_3__pSOS ← {𝕊 ⟨this, p_path, p_zipFile, p_fileName⟩:
+ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String ← {𝕊 ⟨this, p_path, p_zipFile, p_fileName⟩:
   l_path ← 0
   l_zipFile ← 0
   l_fileName ← 0
@@ -253,7 +253,7 @@ ZipFileUtil__m_unzip_3__pSOS ← {𝕊 ⟨this, p_path, p_zipFile, p_fileName⟩
     l_buffer ↩ (Jr_newArray ⟨16384⟩)
     "jR" ! 0 = jexc
     l_inputStream ↩ 0
-    l_inputStream ↩ (ZipInputStream__new_1 ⟨(AbFileInputStream__s_createFromAbFile_1__hO ⟨l_zipFile⟩)⟩)
+    l_inputStream ↩ (ZipInputStream__new_1 ⟨(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_zipFile⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -318,11 +318,11 @@ ZipFileUtil__m_unzip_3__pSOS ← {𝕊 ⟨this, p_path, p_zipFile, p_fileName⟩
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  l_dataOutputStream ↩ (Jm_getInstanceForAbFile_1__hO ⟨(DataOutputStreamFactory__s_getInstance_0 ⟨⟩), l_entryFile⟩)
+                  l_dataOutputStream ↩ (Jm_getInstanceForAbFile_1__hO__xAbFile ⟨(DataOutputStreamFactory__s_getInstance_0 ⟨⟩), l_entryFile⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_write_3__hOOA ⟨l_fileUtil, l_inputStream, l_dataOutputStream, l_buffer⟩)
+                  (Jm_write_3__hOOA__xZipInputStream_AbDataOutputStream_byteA ⟨l_fileUtil, l_inputStream, l_dataOutputStream, l_buffer⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -340,14 +340,14 @@ ZipFileUtil__m_unzip_3__pSOS ← {𝕊 ⟨this, p_path, p_zipFile, p_fileName⟩
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            l_inputStream ↩ (ZipInputStream__new_1 ⟨(AbFileInputStream__s_createFromAbFile_1__hO ⟨l_zipFile⟩)⟩)
+            l_inputStream ↩ (ZipInputStream__new_1 ⟨(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_zipFile⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     jsave_N73424 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream⟩)
+    (Jm_close_1__hO__xZipInputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream⟩)
     "jR" ! 0 = jexc
     {𝕤
       jexc ↩ jsave_N73424

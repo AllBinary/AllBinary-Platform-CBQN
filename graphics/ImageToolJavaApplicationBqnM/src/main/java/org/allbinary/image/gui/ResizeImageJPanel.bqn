@@ -77,7 +77,7 @@ ResizeImageJPanel__init_1 ← {𝕊 ⟨this, p_imageProcessorInput⟩:
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_setModel_1__hO ⟨(ResizeImageJPanel__uget_jComboBox1 ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨l_numberStringArray⟩)⟩)
+    (Jm_setModel_1__hO__xDefaultComboBoxModel ⟨(ResizeImageJPanel__uget_jComboBox1 ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨l_numberStringArray⟩)⟩)
     "jR" ! 0 = jexc
     l_araster ↩ (Jm_getAlphaRaster_0 ⟨(Jr_aget ⟨(Jm_getBufferedImageArray_0 ⟨(ResizeImageJPanel__uget_imageProcessorInput ⟨this⟩)⟩), 0⟩)⟩)
     "jR" ! 0 = jexc
@@ -137,7 +137,7 @@ ResizeImageJPanel__m_updateFor16Below_0 ← {𝕊 ⟨this⟩:
 ResizeImageJPanel__m_getImageProcessorInput_0 ← {𝕊 ⟨this⟩:
   (ResizeImageJPanel__uget_imageProcessorInput ⟨this⟩)
 }
-ResizeImageJPanel__m_setImageProcessorInput_1__pO ← {𝕊 ⟨this, p_imageProcessorInput⟩:
+ResizeImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput ← {𝕊 ⟨this, p_imageProcessorInput⟩:
   l_imageProcessorInput ← 0
   l_imageProcessorInput ↩ p_imageProcessorInput
   (ResizeImageJPanel__uset_imageProcessorInput ⟨this, l_imageProcessorInput⟩)
@@ -171,11 +171,11 @@ ResizeImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ResizeImageJPanel__uget_jLabel1 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_5a967877a690bf16"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setModel_1__hO ⟨(ResizeImageJPanel__uget_jComboBox1 ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨(Jr_arrayOfL ⟨⟨(Jr_str ⟨(Jr_lit ⟨"jls_fbd538429d17b082"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_e6bef603c90655f6"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_6adf74834431084d"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ce109074177af84d"⟩)⟩)⟩⟩)⟩)⟩)
+    (Jm_setModel_1__hO__xDefaultComboBoxModel ⟨(ResizeImageJPanel__uget_jComboBox1 ⟨this⟩), (DefaultComboBoxModel__new_1 ⟨(Jr_arrayOfL ⟨⟨(Jr_str ⟨(Jr_lit ⟨"jls_fbd538429d17b082"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_e6bef603c90655f6"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_6adf74834431084d"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ce109074177af84d"⟩)⟩)⟩⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ResizeImageJPanel__uget_aboveJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_32ef4ece815499a4"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ResizeImageJPanel__uget_aboveJButton ⟨this⟩), (ResizeImageJPanel_5__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ResizeImageJPanel__uget_aboveJButton ⟨this⟩), (ResizeImageJPanel_5__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ResizeImageJPanel__uget_jLabel2 ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_6b9d4fe5ba9c3455"⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -183,32 +183,32 @@ ResizeImageJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ResizeImageJPanel__uget_updateJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f3a3e591d8002187"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ResizeImageJPanel__uget_updateJButton ⟨this⟩), (ResizeImageJPanel_6__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ResizeImageJPanel__uget_updateJButton ⟨this⟩), (ResizeImageJPanel_6__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ResizeImageJPanel__uget_floatPercentJTextField ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_bfc8badde29819fd"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMinimumSize_1__hO ⟨(ResizeImageJPanel__uget_floatPercentJTextField ⟨this⟩), (Dimension__new_2 ⟨120, 22⟩)⟩)
+    (Jm_setMinimumSize_1__hO__xDimension ⟨(ResizeImageJPanel__uget_floatPercentJTextField ⟨this⟩), (Dimension__new_2 ⟨120, 22⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ResizeImageJPanel__uget_adjustFor16AboveJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_f86f5c37606d82a4"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ResizeImageJPanel__uget_adjustFor16AboveJButton ⟨this⟩), (ResizeImageJPanel_7__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ResizeImageJPanel__uget_adjustFor16AboveJButton ⟨this⟩), (ResizeImageJPanel_7__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(ResizeImageJPanel__uget_adjustFor16BelowJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_e1f82f30edef43ad"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(ResizeImageJPanel__uget_adjustFor16BelowJButton ⟨this⟩), (ResizeImageJPanel_8__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(ResizeImageJPanel__uget_adjustFor16BelowJButton ⟨this⟩), (ResizeImageJPanel_8__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_layout ↩ (GroupLayout__new_1 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨this, l_layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨this, l_layout⟩)
     "jR" ! 0 = jexc
-    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_2__hUI ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ResizeImageJPanel__uget_jLabel1 ⟨this⟩)⟩), (ResizeImageJPanel__uget_jLabel2 ⟨this⟩)⟩), (ResizeImageJPanel__uget_jLabel3 ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_addComponent_4__hOIUI ⟨(Jm_createParallelGroup_2__hUZ ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), 0⟩), (ResizeImageJPanel__uget_jComboBox1 ⟨this⟩), 0, (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (ResizeImageJPanel__uget_jTextField1 ⟨this⟩)⟩), (ResizeImageJPanel__uget_jTextField2 ⟨this⟩)⟩)⟩), (Jgetf_UNRELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ResizeImageJPanel__uget_floatPercentJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (ResizeImageJPanel__uget_adjustFor16AboveJButton ⟨this⟩)⟩), (ResizeImageJPanel__uget_adjustFor16BelowJButton ⟨this⟩)⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (ResizeImageJPanel__uget_updateJButton ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (ResizeImageJPanel__uget_aboveJButton ⟨this⟩)⟩), 0, 250, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_2__hUI ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ResizeImageJPanel__uget_jLabel1 ⟨this⟩)⟩), (ResizeImageJPanel__uget_jLabel2 ⟨this⟩)⟩), (ResizeImageJPanel__uget_jLabel3 ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJTextField ⟨(Jm_addComponent_1__hO__xJTextField ⟨(Jm_addComponent_4__hOIUI ⟨(Jm_createParallelGroup_2__hUZ ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩), 0⟩), (ResizeImageJPanel__uget_jComboBox1 ⟨this⟩), 0, (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩), (ResizeImageJPanel__uget_jTextField1 ⟨this⟩)⟩), (ResizeImageJPanel__uget_jTextField2 ⟨this⟩)⟩)⟩), (Jgetf_UNRELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addComponent_1__hO__xJButton ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ResizeImageJPanel__uget_floatPercentJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (ResizeImageJPanel__uget_adjustFor16AboveJButton ⟨this⟩)⟩), (ResizeImageJPanel__uget_adjustFor16BelowJButton ⟨this⟩)⟩)⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), (Jm_addGap_3__hIII ⟨(Jm_addComponent_1__hO__xJButton ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_1__hO__xJButton ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (ResizeImageJPanel__uget_updateJButton ⟨this⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (ResizeImageJPanel__uget_aboveJButton ⟨this⟩)⟩), 0, 250, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_2__hII ⟨(Jm_addGroup_1__hU ⟨(Jm_addGap_3__hIII ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ResizeImageJPanel__uget_jLabel1 ⟨this⟩)⟩), (ResizeImageJPanel__uget_jComboBox1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (ResizeImageJPanel__uget_floatPercentJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ResizeImageJPanel__uget_jTextField1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (ResizeImageJPanel__uget_jLabel2 ⟨this⟩)⟩), (ResizeImageJPanel__uget_adjustFor16AboveJButton ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ResizeImageJPanel__uget_jLabel3 ⟨this⟩)⟩), (ResizeImageJPanel__uget_jTextField2 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (ResizeImageJPanel__uget_adjustFor16BelowJButton ⟨this⟩)⟩)⟩), 18, 18, 18⟩), (Jm_addComponent_1__hO ⟨(Jm_addComponent_1__hO ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ResizeImageJPanel__uget_aboveJButton ⟨this⟩)⟩), (ResizeImageJPanel__uget_updateJButton ⟨this⟩)⟩)⟩), 175, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
+    (Jm_setVerticalGroup_1__hU ⟨l_layout, (Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addContainerGap_2__hII ⟨(Jm_addGroup_1__hU ⟨(Jm_addGap_3__hIII ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addGroup_1__hU ⟨(Jm_addContainerGap_0 ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩)⟩), (Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ResizeImageJPanel__uget_jLabel1 ⟨this⟩)⟩), (ResizeImageJPanel__uget_jComboBox1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (ResizeImageJPanel__uget_floatPercentJTextField ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ResizeImageJPanel__uget_jTextField1 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (ResizeImageJPanel__uget_jLabel2 ⟨this⟩)⟩), (ResizeImageJPanel__uget_adjustFor16AboveJButton ⟨this⟩)⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addComponent_4__hOUUU ⟨(Jm_addComponent_1__hO__xJLabel ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ResizeImageJPanel__uget_jLabel3 ⟨this⟩)⟩), (ResizeImageJPanel__uget_jTextField2 ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (ResizeImageJPanel__uget_adjustFor16BelowJButton ⟨this⟩)⟩)⟩), 18, 18, 18⟩), (Jm_addComponent_1__hO__xJButton ⟨(Jm_addComponent_1__hO__xJButton ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_BASELINE ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (ResizeImageJPanel__uget_aboveJButton ⟨this⟩)⟩), (ResizeImageJPanel__uget_updateJButton ⟨this⟩)⟩)⟩), 175, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResizeImageJPanel__m_aboveJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ResizeImageJPanel__m_aboveJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -218,7 +218,7 @@ ResizeImageJPanel__m_aboveJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResizeImageJPanel__m_updateJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ResizeImageJPanel__m_updateJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -228,7 +228,7 @@ ResizeImageJPanel__m_updateJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResizeImageJPanel__m_adjustFor16AboveJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ResizeImageJPanel__m_adjustFor16AboveJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -238,7 +238,7 @@ ResizeImageJPanel__m_adjustFor16AboveJButtonActionPerformed_1__pO ← {𝕊 ⟨t
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResizeImageJPanel__m_adjustFor16BelowJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ResizeImageJPanel__m_adjustFor16BelowJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
@@ -293,7 +293,7 @@ ResizeImageJPanel_1__m_run_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_percent ↩ (Integer__s_valueOf_1__hO ⟨(Jm_getSelectedItem_0 ⟨(ResizeImageJPanel_1__uget_jComboBox1 ⟨this⟩)⟩)⟩)
+          l_percent ↩ (Integer__s_valueOf_1__hO__xString ⟨(Jm_getSelectedItem_0 ⟨(ResizeImageJPanel_1__uget_jComboBox1 ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -312,11 +312,11 @@ ResizeImageJPanel_1__m_run_0 ← {𝕊 ⟨this⟩:
           l_generatedBufferedImageArray ↩ 0
           (≠´ ⟨(Jm_intValue_0 ⟨l_percentAsFloat⟩), (- 1)⟩) ◶ ⟨{𝕤
             (≠´ ⟨(Jm_intValue_0 ⟨l_percent⟩), (- 1)⟩) ◶ ⟨{𝕤
-              l_width ↩ (Integer__s_valueOf_1__hO ⟨(Jm_getText_0 ⟨(ResizeImageJPanel_1__uget_jTextField1 ⟨this⟩)⟩)⟩)
+              l_width ↩ (Integer__s_valueOf_1__hO__xString ⟨(Jm_getText_0 ⟨(ResizeImageJPanel_1__uget_jTextField1 ⟨this⟩)⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              l_height ↩ (Integer__s_valueOf_1__hO ⟨(Jm_getText_0 ⟨(ResizeImageJPanel_1__uget_jTextField2 ⟨this⟩)⟩)⟩)
+              l_height ↩ (Integer__s_valueOf_1__hO__xString ⟨(Jm_getText_0 ⟨(ResizeImageJPanel_1__uget_jTextField2 ⟨this⟩)⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -721,12 +721,12 @@ ResizeImageJPanel_5__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResizeImageJPanel_5__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ResizeImageJPanel_5__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ResizeImageJPanel_5__u_aboveJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ResizeImageJPanel_5__u_aboveJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -753,12 +753,12 @@ ResizeImageJPanel_6__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResizeImageJPanel_6__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ResizeImageJPanel_6__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ResizeImageJPanel_6__u_updateJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ResizeImageJPanel_6__u_updateJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -785,12 +785,12 @@ ResizeImageJPanel_7__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResizeImageJPanel_7__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ResizeImageJPanel_7__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ResizeImageJPanel_7__u_adjustFor16AboveJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ResizeImageJPanel_7__u_adjustFor16AboveJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -817,12 +817,12 @@ ResizeImageJPanel_8__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResizeImageJPanel_8__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+ResizeImageJPanel_8__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (ResizeImageJPanel_8__u_adjustFor16BelowJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (ResizeImageJPanel_8__u_adjustFor16BelowJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -102,7 +102,7 @@ UniqueTokens__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO ← {𝕊 ⟨this, p_stringVector⟩:
+UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_stringVector⟩:
   l_stringVector ← 0
   l_hashSet ← 0
   l_index ← 0
@@ -111,12 +111,12 @@ UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO ← {𝕊 ⟨this
   l_tokenizer ← 0
   l_keywordVector ← 0
   l_forIndex ← 0
-  jfirst_N68815 ← 0
+  jfirst_N69998 ← 0
   l_cleanString ← 0
   l_spaceTokenizer ← 0
   l_subKeywordVector ← 0
   l_spaceIndex ← 0
-  jfirst_N69234 ← 0
+  jfirst_N70417 ← 0
   l_subCleanString ← 0
   l_e ← 0
   jrval ← 0
@@ -142,16 +142,16 @@ UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO ← {𝕊 ⟨this
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_keywordVector ↩ (Jm_getTokensFromString_2__hSO ⟨l_tokenizer, l_keywords, (BasicArrayListD__new_0 ⟨⟩)⟩)
+                l_keywordVector ↩ (Jm_getTokensFromString_2__hSO__xString_BasicArrayListD ⟨l_tokenizer, l_keywords, (BasicArrayListD__new_0 ⟨⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 l_forIndex ↩ 0
-                jfirst_N68815 ↩ 1
+                jfirst_N69998 ↩ 1
                 {𝕤
                   l_forIndex ↩ (Ji ⟨(l_forIndex + 1)⟩)
-                }⍟(¬ (0 ≠ jfirst_N68815)) @
-                jfirst_N68815 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N69998)) @
+                jfirst_N69998 ↩ 0
                 {𝕤
                   {𝕤
                     (¬ (¬ (<´ ⟨l_forIndex, (Jm_size_0 ⟨l_keywordVector⟩)⟩))) ◶ ⟨0, {𝕤
@@ -178,16 +178,16 @@ UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO ← {𝕊 ⟨this
                         {𝕤
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
-                        l_subKeywordVector ↩ (Jm_getTokensFromString_2__hSO ⟨l_spaceTokenizer, l_cleanString, (BasicArrayListD__new_0 ⟨⟩)⟩)
+                        l_subKeywordVector ↩ (Jm_getTokensFromString_2__hSO__xString_BasicArrayListD ⟨l_spaceTokenizer, l_cleanString, (BasicArrayListD__new_0 ⟨⟩)⟩)
                         {𝕤
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
                         l_spaceIndex ↩ 0
-                        jfirst_N69234 ↩ 1
+                        jfirst_N70417 ↩ 1
                         {𝕤
                           l_spaceIndex ↩ (Ji ⟨(l_spaceIndex + 1)⟩)
-                        }⍟(¬ (0 ≠ jfirst_N69234)) @
-                        jfirst_N69234 ↩ 0
+                        }⍟(¬ (0 ≠ jfirst_N70417)) @
+                        jfirst_N70417 ↩ 0
                         {𝕤
                           {𝕤
                             (¬ (¬ (<´ ⟨l_spaceIndex, (Jm_size_0 ⟨l_subKeywordVector⟩)⟩))) ◶ ⟨0, {𝕤
@@ -203,8 +203,8 @@ UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO ← {𝕊 ⟨this
                               }⍟((0 ≠ (Jnot ⟨(UniqueTokens__u_isSpecialCharacter_1__hS ⟨this, l_subCleanString⟩)⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(UniqueTokens__u_numberOnly_1__hS ⟨this, l_subCleanString⟩)⟩))}⟩ @) @
                                 {𝕤
                                   l_spaceIndex ↩ (Ji ⟨(l_spaceIndex + 1)⟩)
-                                }⍟(¬ (0 ≠ jfirst_N69234)) @
-                                jfirst_N69234 ↩ 0
+                                }⍟(¬ (0 ≠ jfirst_N70417)) @
+                                jfirst_N70417 ↩ 0
                               1
                             }⟩ @
                           } •_while_ ⊢ 1
@@ -215,8 +215,8 @@ UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO ← {𝕊 ⟨this
                       }⍟(≠´ ⟨(String__m_indexOfChar_1 ⟨l_cleanString, 32⟩), (- 1)⟩) @
                         {𝕤
                           l_forIndex ↩ (Ji ⟨(l_forIndex + 1)⟩)
-                        }⍟(¬ (0 ≠ jfirst_N68815)) @
-                        jfirst_N68815 ↩ 0
+                        }⍟(¬ (0 ≠ jfirst_N69998)) @
+                        jfirst_N69998 ↩ 0
                       1
                     }⟩ @
                   } •_while_ ⊢ 1
@@ -281,26 +281,26 @@ UniqueTokens__m_numberOnly_1__pS ← {𝕊 ⟨this, p_subCleaningString⟩:
 UniqueTokens__m_isSpecialCharacter_1__pS ← {𝕊 ⟨this, p_subCleaningString⟩:
   l_subCleaningString ← 0
   l_index ← 0
-  jfirst_N69864 ← 0
+  jfirst_N71047 ← 0
   jrval ← 0
   {𝕤
     l_subCleaningString ↩ p_subCleaningString
     l_index ↩ 0
-    jfirst_N69864 ↩ 1
+    jfirst_N71047 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69864)) @
-    jfirst_N69864 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71047)) @
+    jfirst_N71047 ↩ 0
     {𝕤
       (¬ (¬ (<´ ⟨l_index, (Jm_size_0 ⟨(UniqueTokens__uget_specialCharacters ⟨this⟩)⟩)⟩))) ◶ ⟨0, {𝕤
         {𝕤
           jrval ↩ 1
           "jR" ! 0
-        }⍟((Jm_compareTo_1__hO ⟨l_subCleaningString, (Jm_get_1__hI ⟨(UniqueTokens__uget_specialCharacters ⟨this⟩), l_index⟩)⟩) = 0) @
+        }⍟((Jm_compareTo_1__hO__xString ⟨l_subCleaningString, (Jm_get_1__hI ⟨(UniqueTokens__uget_specialCharacters ⟨this⟩), l_index⟩)⟩) = 0) @
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N69864)) @
-          jfirst_N69864 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N71047)) @
+          jfirst_N71047 ↩ 0
         1
       }⟩ @
     } •_while_ ⊢ 1

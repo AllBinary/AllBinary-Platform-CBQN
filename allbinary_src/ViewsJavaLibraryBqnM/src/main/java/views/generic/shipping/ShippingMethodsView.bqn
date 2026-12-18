@@ -60,7 +60,7 @@ ShippingMethodsView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ShippingMethodsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+ShippingMethodsView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_shippingMethodsNode ← 0
   l_order ← 0
@@ -70,7 +70,7 @@ ShippingMethodsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
   l_shippingVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N73750 ← 0
+  jfirst_N74878 ← 0
   l_shippingMethodNode ← 0
   l_shipping ← 0
   l_shippingView ← 0
@@ -112,11 +112,11 @@ ShippingMethodsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N73750 ↩ 1
+          jfirst_N74878 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N73750)) @
-          jfirst_N73750 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N74878)) @
+          jfirst_N74878 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -129,11 +129,11 @@ ShippingMethodsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 l_shippingView ↩ l_shipping
-                (Jm_appendChild_1__hU ⟨l_shippingMethodNode, (Jm_toXmlNode_1__hO ⟨l_shippingView, l_document⟩)⟩)
+                (Jm_appendChild_1__hU ⟨l_shippingMethodNode, (Jm_toXmlNode_1__hO__xDocument ⟨l_shippingView, l_document⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_shippingCost ↩ (Jm_getCost_1__hO ⟨l_shipping, l_order⟩)
+                l_shippingCost ↩ (Jm_getCost_1__hO__xOrderInterface ⟨l_shipping, l_order⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -141,7 +141,7 @@ ShippingMethodsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_taxRate ↩ (Jm_getTaxRate_2__hOO ⟨(Jm_getInstance_2__hUO ⟨(TaxFactory__s_getInstance_0 ⟨⟩), (ShippingMethodsView__uget_abeClientInformation ⟨this⟩), (ShippingMethodsView__uget_storeFrontInterface ⟨this⟩)⟩), l_streetAddress, (ShippingMethodsView__uget_storeFrontInterface ⟨this⟩)⟩)
+                l_taxRate ↩ (Jm_getTaxRate_2__hOO__xStreetAddress_StoreFrontInterface ⟨(Jm_getInstance_2__hUO ⟨(TaxFactory__s_getInstance_0 ⟨⟩), (ShippingMethodsView__uget_abeClientInformation ⟨this⟩), (ShippingMethodsView__uget_storeFrontInterface ⟨this⟩)⟩), l_streetAddress, (ShippingMethodsView__uget_storeFrontInterface ⟨this⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -165,7 +165,7 @@ ShippingMethodsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_multiply_1__hO ⟨l_tax, l_taxRate⟩)
+                (Jm_multiply_1__hO__xFloat ⟨l_tax, l_taxRate⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -173,15 +173,15 @@ ShippingMethodsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_appendChild_1__hU ⟨l_shippingMethodNode, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (ShippingMethodsData__sget_SHIPPINGCOST ⟨⟩), (Jm_toString_0 ⟨l_shippingCost⟩)⟩)⟩)
+                (Jm_appendChild_1__hU ⟨l_shippingMethodNode, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (ShippingMethodsData__sget_SHIPPINGCOST ⟨⟩), (Jm_toString_0 ⟨l_shippingCost⟩)⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_appendChild_1__hU ⟨l_shippingMethodNode, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (ShippingMethodsData__sget_TAXRATE ⟨⟩), (Jm_toString_0 ⟨l_taxRate⟩)⟩)⟩)
+                (Jm_appendChild_1__hU ⟨l_shippingMethodNode, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (ShippingMethodsData__sget_TAXRATE ⟨⟩), (Jm_toString_0 ⟨l_taxRate⟩)⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_appendChild_1__hU ⟨l_shippingMethodNode, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (ShippingMethodsData__sget_SUBTOTAL ⟨⟩), (Jm_toString_0 ⟨l_subTotal⟩)⟩)⟩)
+                (Jm_appendChild_1__hU ⟨l_shippingMethodNode, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (ShippingMethodsData__sget_SUBTOTAL ⟨⟩), (Jm_toString_0 ⟨l_subTotal⟩)⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -189,22 +189,22 @@ ShippingMethodsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_appendChild_1__hU ⟨l_shippingMethodNode, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (ShippingMethodsData__sget_TOTAL ⟨⟩), (Jm_toString_0 ⟨l_total⟩)⟩)⟩)
+                (Jm_appendChild_1__hU ⟨l_shippingMethodNode, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (ShippingMethodsData__sget_TOTAL ⟨⟩), (Jm_toString_0 ⟨l_total⟩)⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_appendChild_1__hU ⟨l_shippingMethodNode, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (Jgetf_DEFAULT ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩), (Jm_getName_0 ⟨(Jm_getDefault_0 ⟨(ShippingMethodsView__uget_shippingMethods ⟨this⟩)⟩)⟩)⟩)⟩)
+                (Jm_appendChild_1__hU ⟨l_shippingMethodNode, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (Jgetf_DEFAULT ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩), (Jm_getName_0 ⟨(Jm_getDefault_0 ⟨(ShippingMethodsView__uget_shippingMethods ⟨this⟩)⟩)⟩)⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_appendChild_1__hO ⟨l_shippingMethodsNode, l_shippingMethodNode⟩)
+                (Jm_appendChild_1__hO__xNode ⟨l_shippingMethodsNode, l_shippingMethodNode⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N73750)) @
-                  jfirst_N73750 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N74878)) @
+                  jfirst_N74878 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -237,7 +237,7 @@ ShippingMethodsView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
 ShippingMethodsView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, this⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

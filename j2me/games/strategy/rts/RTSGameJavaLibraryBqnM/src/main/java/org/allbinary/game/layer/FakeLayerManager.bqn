@@ -60,7 +60,7 @@ FakeLayerManager__new_1 ← {𝕊 ⟨p_gameInfo⟩:
 FakeLayerManager__m_getGeographicMapInterface_0 ← {𝕊 ⟨this⟩:
   (FakeLayerManager__uget_geographicMapInterfaceArray ⟨this⟩)
 }
-FakeLayerManager__m_setGeographicMapInterface_1__pA ← {𝕊 ⟨this, p_geographicMapInterfaceArray⟩:
+FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA ← {𝕊 ⟨this, p_geographicMapInterfaceArray⟩:
   l_geographicMapInterfaceArray ← 0
   jrval ← 0
   {𝕤

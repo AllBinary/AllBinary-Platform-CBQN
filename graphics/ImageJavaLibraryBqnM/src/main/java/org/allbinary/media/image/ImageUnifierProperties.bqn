@@ -58,7 +58,7 @@ ImageUnifierProperties__m_getHeight_0 ← {𝕊 ⟨this⟩:
 ImageUnifierProperties__m_getRows_0 ← {𝕊 ⟨this⟩:
   (ImageUnifierProperties__uget_rows ⟨this⟩)
 }
-ImageUnifierProperties__m_setRows_1__pO ← {𝕊 ⟨this, p_rows⟩:
+ImageUnifierProperties__m_setRows_1__pO__xInteger ← {𝕊 ⟨this, p_rows⟩:
   l_rows ← 0
   l_rows ↩ p_rows
   (ImageUnifierProperties__uset_rows ⟨this, l_rows⟩)
@@ -67,7 +67,7 @@ ImageUnifierProperties__m_setRows_1__pO ← {𝕊 ⟨this, p_rows⟩:
 ImageUnifierProperties__m_getColumns_0 ← {𝕊 ⟨this⟩:
   (ImageUnifierProperties__uget_columns ⟨this⟩)
 }
-ImageUnifierProperties__m_setColumns_1__pO ← {𝕊 ⟨this, p_columns⟩:
+ImageUnifierProperties__m_setColumns_1__pO__xInteger ← {𝕊 ⟨this, p_columns⟩:
   l_columns ← 0
   l_columns ↩ p_columns
   (ImageUnifierProperties__uset_columns ⟨this, l_columns⟩)
@@ -76,7 +76,7 @@ ImageUnifierProperties__m_setColumns_1__pO ← {𝕊 ⟨this, p_columns⟩:
 ImageUnifierProperties__m_getImageUnifierCell_0 ← {𝕊 ⟨this⟩:
   (ImageUnifierProperties__uget_imageUnifierCell ⟨this⟩)
 }
-ImageUnifierProperties__m_setImageUnifierCell_1__pO ← {𝕊 ⟨this, p_imageUnifierCell⟩:
+ImageUnifierProperties__m_setImageUnifierCell_1__pO__xImageUnifierCell ← {𝕊 ⟨this, p_imageUnifierCell⟩:
   l_imageUnifierCell ← 0
   l_imageUnifierCell ↩ p_imageUnifierCell
   (ImageUnifierProperties__uset_imageUnifierCell ⟨this, l_imageUnifierCell⟩)

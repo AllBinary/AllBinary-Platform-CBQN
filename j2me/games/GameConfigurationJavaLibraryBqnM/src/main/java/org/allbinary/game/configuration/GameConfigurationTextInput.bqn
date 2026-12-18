@@ -109,7 +109,7 @@ GameConfigurationTextInput__s_update_1__pO ← {𝕊 ⟨p_textField⟩:
     l_textField ↩ p_textField
     l_anyType ↩ (Jm_getLabel_0 ⟨l_textField⟩)
     "jR" ! 0 = jexc
-    l_gameConfigurationTextInput ↩ (Jm_get_1__hO ⟨(GameConfigurationTextInput__sget_hashtable ⟨⟩), l_anyType⟩)
+    l_gameConfigurationTextInput ↩ (Jm_get_1__hO__xAny ⟨(GameConfigurationTextInput__sget_hashtable ⟨⟩), l_anyType⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨l_gameConfigurationTextInput, (Jm_getString_0 ⟨l_textField⟩)⟩)
     "jR" ! 0 = jexc

@@ -57,7 +57,7 @@ BasicGraphicsPipeline__new_1 ← {𝕊 ⟨p_points⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGraphicsPipeline__m_setInitMatrix_1__pO ← {𝕊 ⟨this, p_points⟩:
+BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_points⟩:
   l_points ← 0
   l_points ↩ p_points
   (BasicGraphicsPipeline__uset_pointBasicArrayList ⟨this, l_points⟩)
@@ -100,7 +100,7 @@ BasicGraphicsPipeline__m_translate_2__pII ← {𝕊 ⟨this, p_x, p_y⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           ((Jm_getX_0 ⟨l_secondPoint⟩) ≠ 1000) ◶ ⟨{𝕤
-            (Jm_add_1__hO ⟨l_newBasicArrayList, l_secondPoint⟩)
+            (Jm_add_1__hO__xGPoint ⟨l_newBasicArrayList, l_secondPoint⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -123,7 +123,7 @@ BasicGraphicsPipeline__m_translate_2__pII ← {𝕊 ⟨this, p_x, p_y⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGraphicsPipeline__m_rotateToAngle_1__pO ← {𝕊 ⟨this, p_angle⟩:
+BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle ← {𝕊 ⟨this, p_angle⟩:
   l_angle ← 0
   jrval ← 0
   {𝕤
@@ -177,7 +177,7 @@ BasicGraphicsPipeline__m_rotate_1__pI ← {𝕊 ⟨this, p_angle⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           ((Jm_getX_0 ⟨l_secondPoint⟩) ≠ 1000) ◶ ⟨{𝕤
-            (Jm_add_1__hO ⟨l_newBasicArrayList, l_secondPoint⟩)
+            (Jm_add_1__hO__xGPoint ⟨l_newBasicArrayList, l_secondPoint⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -206,7 +206,7 @@ BasicGraphicsPipeline__m_rotate_1__pI ← {𝕊 ⟨this, p_angle⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_add_1__hO ⟨l_newBasicArrayList, l_point⟩)
+            (Jm_add_1__hO__xGPoint ⟨l_newBasicArrayList, l_point⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -262,7 +262,7 @@ BasicGraphicsPipeline__m_mirror_1__pI ← {𝕊 ⟨this, p_width⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           ((Jm_getX_0 ⟨l_secondPoint⟩) ≠ 1000) ◶ ⟨{𝕤
-            (Jm_add_1__hO ⟨l_newBasicArrayList, l_secondPoint⟩)
+            (Jm_add_1__hO__xGPoint ⟨l_newBasicArrayList, l_secondPoint⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -283,7 +283,7 @@ BasicGraphicsPipeline__m_mirror_1__pI ← {𝕊 ⟨this, p_width⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_add_1__hO ⟨l_newBasicArrayList, l_point⟩)
+            (Jm_add_1__hO__xGPoint ⟨l_newBasicArrayList, l_point⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

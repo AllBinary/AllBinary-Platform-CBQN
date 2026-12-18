@@ -57,12 +57,12 @@ XYOscillateVelocityMovement__new_3 ← {𝕊 ⟨p_speedBasicDecimal, p_oscillate
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-XYOscillateVelocityMovement__m_process_1__pO ← {𝕊 ⟨this, p_layer⟩:
+XYOscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer ← {𝕊 ⟨this, p_layer⟩:
   l_layer ← 0
   jrval ← 0
   {𝕤
     l_layer ↩ p_layer
-    (BasicConstantVelocityMovement__m_process_1__hO ⟨this, l_layer⟩)
+    (BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer ⟨this, l_layer⟩)
     "jR" ! 0 = jexc
     (<´ ⟨(XYOscillateVelocityMovement__uget_oscillate ⟨this⟩), (XYOscillateVelocityMovement__uget_oscillateMin ⟨this⟩)⟩) ◶ ⟨{𝕤
       {𝕤

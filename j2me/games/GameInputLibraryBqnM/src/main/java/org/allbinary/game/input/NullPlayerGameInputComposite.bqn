@@ -61,7 +61,7 @@ NullPlayerGameInputComposite__new_0 ← {𝕊 ⟨⟩:
 NullPlayerGameInputComposite__m_getName_0 ← {𝕊 ⟨this⟩:
   (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)
 }
-NullPlayerGameInputComposite__m_processInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
+NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_layerManager⟩:
   l_layerManager ← 0
   l_layerManager ↩ p_layerManager
   0

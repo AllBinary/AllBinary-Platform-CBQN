@@ -106,7 +106,7 @@ HumanRTSPlayerGameInput__new_8 ← {𝕊 ⟨p_gameCanvas, p_inputList, p_playerI
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
+HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
   l_allBinaryGameLayerManager ← 0
   l_geographicMapCompositeInterface ← 0
   l_geographicMapInterface ← 0
@@ -121,7 +121,7 @@ HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this,
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
+HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_layerManager⟩:
   l_layerManager ← 0
   l_motionGestureEvent ← 0
   l_motionGestureInput ← 0
@@ -141,13 +141,13 @@ HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO ← {𝕊 ⟨this, p
       {𝕤
         l_point ↩ (Jm_getCurrentPoint_0 ⟨l_motionGestureEvent⟩)
         "jR" ! 0 = jexc
-        (0 ≠ (Jm_isInForm_1__hO ⟨(Jm_getCurrentScrollSelectionForm_0 ⟨(Jm_getRtsPlayerLayerInterface_0 ⟨this⟩)⟩), l_point⟩)) ◶ ⟨{𝕤
+        (0 ≠ (Jm_isInForm_1__hO__xGPoint ⟨(Jm_getCurrentScrollSelectionForm_0 ⟨(Jm_getRtsPlayerLayerInterface_0 ⟨this⟩)⟩), l_point⟩)) ◶ ⟨{𝕤
           (0 ≠ (Jm_isStickyItemSelected_0 ⟨l_rtsFormInput⟩)) ◶ ⟨{𝕤
-            (Jm_select_1__hO ⟨this, l_motionGestureEvent⟩)
+            (Jm_select_1__hO__xMotionGestureEvent ⟨this, l_motionGestureEvent⟩)
             "jR" ! 0 = jexc
           }, {𝕤
             l_previousRtsFormInput ↩ l_rtsFormInput
-            (Jm_select_1__hO ⟨this, l_motionGestureEvent⟩)
+            (Jm_select_1__hO__xMotionGestureEvent ⟨this, l_motionGestureEvent⟩)
             "jR" ! 0 = jexc
             (Jm_selectAllPreselected_0 ⟨(Jm_getSelectedBuildingPlayerGameInput_0 ⟨this⟩)⟩)
             "jR" ! 0 = jexc
@@ -175,7 +175,7 @@ HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO ← {𝕊 ⟨this, p
       {𝕤
         (HumanRTSPlayerGameInput__uset_isDragging ⟨this, (Jm_processSticky_4__hOUOO ⟨l_rtsFormInput, (Jm_getSelectedRtsLayer_0 ⟨this⟩), (Jm_getRtsPlayerLayerInterface_0 ⟨this⟩), l_layerManager, l_point⟩)⟩)
         "jR" ! 0 = jexc
-      }⍟(0 ≠ (Jm_isInForm_1__hO ⟨(Jm_getCurrentScrollSelectionForm_0 ⟨(Jm_getRtsPlayerLayerInterface_0 ⟨this⟩)⟩), l_point⟩)) @
+      }⍟(0 ≠ (Jm_isInForm_1__hO__xGPoint ⟨(Jm_getCurrentScrollSelectionForm_0 ⟨(Jm_getRtsPlayerLayerInterface_0 ⟨this⟩)⟩), l_point⟩)) @
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -189,7 +189,7 @@ HumanRTSPlayerGameInput__m_makeSelection_0 ← {𝕊 ⟨this⟩:
   l_stringBuffer ← 0
   l_rtsLayer ← 0
   l_index ← 0
-  jfirst_N100889 ← 0
+  jfirst_N101017 ← 0
   l_viewPosition ← 0
   l_gameLayer ← 0
   l_lastRTSLayer ← 0
@@ -237,11 +237,11 @@ HumanRTSPlayerGameInput__m_makeSelection_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_rtsLayer ↩ 0
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_rtsLayerList⟩) - 1)⟩)
-    jfirst_N100889 ↩ 1
+    jfirst_N101017 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N100889)) @
-    jfirst_N100889 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N101017)) @
+    jfirst_N101017 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -298,15 +298,15 @@ HumanRTSPlayerGameInput__m_makeSelection_0 ← {𝕊 ⟨this⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_addSelectedRTSLayer_1__hO ⟨(Jm_getSelectedBuildingPlayerGameInput_0 ⟨this⟩), l_rtsLayer⟩)
+            (Jm_addSelectedRTSLayer_1__hO__xRTSLayer ⟨(Jm_getSelectedBuildingPlayerGameInput_0 ⟨this⟩), l_rtsLayer⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_isInside_6__hIIIIII ⟨(HumanRTSPlayerGameInput__uget_rectangleCollisionUtil ⟨this⟩), l_rectX1, l_rectY1, l_rectX2, l_rectY2, (Ji ⟨(+´ ⟨(Jm_getX_0 ⟨l_viewPosition⟩), (Jm_getHalfWidth_0 ⟨l_rtsLayer⟩)⟩)⟩), (Ji ⟨(+´ ⟨(Jm_getY_0 ⟨l_viewPosition⟩), (Jm_getHalfHeight_0 ⟨l_rtsLayer⟩)⟩)⟩)⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N100889)) @
-            jfirst_N100889 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N101017)) @
+            jfirst_N101017 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -319,7 +319,7 @@ HumanRTSPlayerGameInput__m_makeSelection_0 ← {𝕊 ⟨this⟩:
       {𝕤
         (Jm_updateForm_2__hUU ⟨this, (Jm_getScrollSelectionForm_0 ⟨l_lastRTSLayer⟩), (Jm_getRTSFormInput_0 ⟨l_lastRTSLayer⟩)⟩)
         "jR" ! 0 = jexc
-        (Jm_setSelectedRtsLayer_1__hO ⟨this, l_lastRTSLayer⟩)
+        (Jm_setSelectedRtsLayer_1__hO__xRTSLayer ⟨this, l_lastRTSLayer⟩)
         "jR" ! 0 = jexc
       }⍟(≠´ ⟨(Jm_getScrollSelectionForm_0 ⟨l_lastRTSLayer⟩), (ScrollSelectionForm__s_getNullScrollSelectionForm_0 ⟨⟩)⟩) @
     }⍟(≠´ ⟨l_gameLayer, (CollidableDestroyableDamageableLayer__s_getNullInstance_0 ⟨⟩)⟩) @
@@ -328,10 +328,10 @@ HumanRTSPlayerGameInput__m_makeSelection_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
+HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_layerManager⟩:
   l_layerManager ← 0
   l_index ← 0
-  jfirst_N102105 ← 0
+  jfirst_N102233 ← 0
   l_motionGestureEvent ← 0
   l_motionGestureInput ← 0
   l_point ← 0
@@ -339,11 +339,11 @@ HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO ← {𝕊 ⟨thi
   {𝕤
     l_layerManager ↩ p_layerManager
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨(Jm_getMotionGestureInputList_0 ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N102105 ↩ 1
+    jfirst_N102233 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N102105)) @
-    jfirst_N102105 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N102233)) @
+    jfirst_N102233 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -383,8 +383,8 @@ HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO ← {𝕊 ⟨thi
           }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N102105)) @
-            jfirst_N102105 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N102233)) @
+            jfirst_N102233 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -393,17 +393,17 @@ HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO ← {𝕊 ⟨thi
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HumanRTSPlayerGameInput__m_processMotionInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
+HumanRTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_layerManager⟩:
   l_layerManager ← 0
   l_endDrag ← 0
   jrval ← 0
   {𝕤
     l_layerManager ↩ p_layerManager
     {𝕤
-      l_endDrag ↩ (Jm_processDraggingMotionInput_1__hO ⟨this, l_layerManager⟩)
+      l_endDrag ↩ (Jm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager ⟨this, l_layerManager⟩)
       "jR" ! 0 = jexc
       {𝕤
-        (Jm_processSelectionBoxMotionInput_1__hO ⟨this, l_layerManager⟩)
+        (Jm_processSelectionBoxMotionInput_1__hO__xAllBinaryLayerManager ⟨this, l_layerManager⟩)
         "jR" ! 0 = jexc
       }⍟(0 ≠ (Jnot ⟨(HumanRTSPlayerGameInput__uget_isDragging ⟨this⟩)⟩)) @
       {𝕤
@@ -415,7 +415,7 @@ HumanRTSPlayerGameInput__m_processMotionInput_1__pO ← {𝕊 ⟨this, p_layerMa
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO ← {𝕊 ⟨this, p_selectedRtsFormInput⟩:
+HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput ← {𝕊 ⟨this, p_selectedRtsFormInput⟩:
   l_selectedRtsFormInput ← 0
   l_logUtil ← 0
   jrval ← 0
@@ -423,16 +423,16 @@ HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO ← {𝕊 ⟨this, p_se
     l_selectedRtsFormInput ↩ p_selectedRtsFormInput
     l_logUtil ↩ (LogUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_putF_3__hSOS ⟨(HumanRTSPlayerGameInput__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_selectedRtsFormInput⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_998441f6eff93c42"⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(HumanRTSPlayerGameInput__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO__xRTSFormInput ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_selectedRtsFormInput⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_998441f6eff93c42"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO ⟨this, l_selectedRtsFormInput⟩)
+    (RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO__xRTSFormInput ⟨this, l_selectedRtsFormInput⟩)
     "jR" ! 0 = jexc
     (Jm_setSelectedRtsLayer_1__hU ⟨this, (CollidableDestroyableDamageableLayer__s_getNullInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   l_scrollSelectionForm ← 0
   jrval ← 0
@@ -452,27 +452,27 @@ HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO ← {𝕊 ⟨this, p_rtsLaye
       "jR" ! 0 = jexc
       (Jm_setSelectedRTSLayer_1__hU ⟨(Jm_getSelectedBuildingPlayerGameInput_0 ⟨this⟩), (CollidableDestroyableDamageableLayer__s_getNullInstance_0 ⟨⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_setSelectedRtsLayer_1__hO ⟨this, l_rtsLayer⟩)
+      (Jm_setSelectedRtsLayer_1__hO__xRTSLayer ⟨this, l_rtsLayer⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HumanRTSPlayerGameInput__m_updateForm_2__pOO ← {𝕊 ⟨this, p_scrollSelectionForm, p_rtfFormInput⟩:
+HumanRTSPlayerGameInput__m_updateForm_2__pOO__xScrollSelectionForm_RTSFormInput ← {𝕊 ⟨this, p_scrollSelectionForm, p_rtfFormInput⟩:
   l_scrollSelectionForm ← 0
   l_rtfFormInput ← 0
   jrval ← 0
   {𝕤
     l_scrollSelectionForm ↩ p_scrollSelectionForm
     l_rtfFormInput ↩ p_rtfFormInput
-    (Jm_setCurrentScrollSelectionForm_1__hO ⟨(Jm_getRtsPlayerLayerInterface_0 ⟨this⟩), l_scrollSelectionForm⟩)
+    (Jm_setCurrentScrollSelectionForm_1__hO__xScrollSelectionForm ⟨(Jm_getRtsPlayerLayerInterface_0 ⟨this⟩), l_scrollSelectionForm⟩)
     "jR" ! 0 = jexc
-    (Jm_setSelectedRtsFormInput_1__hO ⟨this, l_rtfFormInput⟩)
+    (Jm_setSelectedRtsFormInput_1__hO__xRTSFormInput ⟨this, l_rtfFormInput⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO ← {𝕊 ⟨this, p_rtSLayer, p_geographicMapCellPosition⟩:
+HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition ← {𝕊 ⟨this, p_rtSLayer, p_geographicMapCellPosition⟩:
   l_rtSLayer ← 0
   l_geographicMapCellPosition ← 0
   l_gameCanvas ← 0
@@ -502,10 +502,10 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO ← {𝕊 ⟨this, p_rtSLa
             (Jm_add_1__hU ⟨l_endLevelNoBuildingSelectedTouchButtonsBuilder, (Jm_getInstance_0 ⟨(HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory ⟨this⟩)⟩)⟩)
             "jR" ! 0 = jexc
           }⍟((HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory ⟨this⟩) ≠ 0) @
-          (Jm_updateCurrentTouchInputFactory_1__hO ⟨l_gameCanvas, l_endLevelNoBuildingSelectedTouchButtonsBuilder⟩)
+          (Jm_updateCurrentTouchInputFactory_1__hO__xEndLevelNoBuildingSelectedTouchButtonsBuilder ⟨l_gameCanvas, l_endLevelNoBuildingSelectedTouchButtonsBuilder⟩)
           "jR" ! 0 = jexc
         }, {𝕤
-          (Jm_updateCurrentTouchInputFactory_1__hO ⟨l_gameCanvas, (NoBuildingSelectedTouchButtonsBuilder__new_0 ⟨⟩)⟩)
+          (Jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder ⟨l_gameCanvas, (NoBuildingSelectedTouchButtonsBuilder__new_0 ⟨⟩)⟩)
           "jR" ! 0 = jexc
         }⟩ @
       }, {𝕤
@@ -514,7 +514,7 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO ← {𝕊 ⟨this, p_rtSLa
         l_rtsLayer ↩ l_rtSLayer
         (Jm_select_0 ⟨l_rtsLayer⟩)
         "jR" ! 0 = jexc
-        (Jm_updateFormForLayer_1__hO ⟨this, l_rtsLayer⟩)
+        (Jm_updateFormForLayer_1__hO__xRTSLayer ⟨this, l_rtsLayer⟩)
         "jR" ! 0 = jexc
         (=´ ⟨(Jm_getGameState_0 ⟨l_gameCanvas⟩), (Jgetf_PLAYING_GAME_STATE ⟨(HumanRTSPlayerGameInput__uget_gameStateFactory ⟨this⟩)⟩)⟩) ◶ ⟨{𝕤
           l_endLevelTouchButtonsBuilder ↩ (EndLevelTouchButtonsBuilder__new_0 ⟨⟩)
@@ -523,21 +523,21 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO ← {𝕊 ⟨this, p_rtSLa
             (Jm_add_1__hU ⟨l_endLevelTouchButtonsBuilder, (Jm_getInstance_0 ⟨(HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory ⟨this⟩)⟩)⟩)
             "jR" ! 0 = jexc
           }⍟((HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory ⟨this⟩) ≠ 0) @
-          (Jm_updateCurrentTouchInputFactory_1__hO ⟨l_gameCanvas, l_endLevelTouchButtonsBuilder⟩)
+          (Jm_updateCurrentTouchInputFactory_1__hO__xEndLevelTouchButtonsBuilder ⟨l_gameCanvas, l_endLevelTouchButtonsBuilder⟩)
           "jR" ! 0 = jexc
         }, {𝕤
           (0 ≠ (Jm_isSelfUpgradeable_0 ⟨l_rtsLayer⟩)) ◶ ⟨{𝕤
-            (Jm_updateCurrentTouchInputFactory_1__hO ⟨l_gameCanvas, (NoBuildingSelectedTouchButtonsBuilder__new_0 ⟨⟩)⟩)
+            (Jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder ⟨l_gameCanvas, (NoBuildingSelectedTouchButtonsBuilder__new_0 ⟨⟩)⟩)
             "jR" ! 0 = jexc
           }, {𝕤
-            (Jm_updateCurrentTouchInputFactory_1__hO ⟨l_gameCanvas, (RTSTouchButtonsBuilder__new_0 ⟨⟩)⟩)
+            (Jm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder ⟨l_gameCanvas, (RTSTouchButtonsBuilder__new_0 ⟨⟩)⟩)
             "jR" ! 0 = jexc
           }⟩ @
         }⟩ @
       }⟩ @
-      (Jm_setSelectedGeographicCellPosition_1__hO ⟨(Jm_getSelectedRtsFormInput_0 ⟨this⟩), l_geographicMapCellPosition⟩)
+      (Jm_setSelectedGeographicCellPosition_1__hO__xGeographicMapCellPosition ⟨(Jm_getSelectedRtsFormInput_0 ⟨this⟩), l_geographicMapCellPosition⟩)
       "jR" ! 0 = jexc
-      (Jm_setSelectedRTSLayer_1__hO ⟨(Jm_getSelectedBuildingPlayerGameInput_0 ⟨this⟩), l_rtSLayer⟩)
+      (Jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer ⟨(Jm_getSelectedBuildingPlayerGameInput_0 ⟨this⟩), l_rtSLayer⟩)
       "jR" ! 0 = jexc
       (Jm_updatePaintable_0 ⟨this⟩)
       "jR" ! 0 = jexc
@@ -577,7 +577,7 @@ HumanRTSPlayerGameInput__m_updatePaintable_0 ← {𝕊 ⟨this⟩:
       "jR" ! 0 = jexc
       (Jm_setBasicColorP_1__hU ⟨(HumanRTSPlayerGameInput__uget_multiSelectPaintable ⟨this⟩), (Jm_getForegroundBasicColor_0 ⟨l_geographicMapInterface⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_update_1__hO ⟨(HumanRTSPlayerGameInput__uget_multiSelectPaintable ⟨this⟩), l_list⟩)
+      (Jm_update_1__hO__xBasicArrayList ⟨(HumanRTSPlayerGameInput__uget_multiSelectPaintable ⟨this⟩), l_list⟩)
       "jR" ! 0 = jexc
       (Jm_updateRTSLayerInfoSelection_1__hO ⟨(Jm_getRTSLayerInfoPaintable_0 ⟨this⟩), (HumanRTSPlayerGameInput__uget_multiSelectPaintable ⟨this⟩)⟩)
       "jR" ! 0 = jexc
@@ -585,7 +585,7 @@ HumanRTSPlayerGameInput__m_updatePaintable_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HumanRTSPlayerGameInput__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+HumanRTSPlayerGameInput__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_rectX1 ← 0
   l_rectY1 ← 0
@@ -594,7 +594,7 @@ HumanRTSPlayerGameInput__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (RTSPlayerGameInput__m_paint_1__hO ⟨this, l_graphics⟩)
+    (RTSPlayerGameInput__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_setColor_1__hI ⟨l_graphics, (Jm_intValue_0 ⟨(Jgetf_RED ⟨(BasicColorFactory__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
@@ -623,17 +623,17 @@ HumanRTSPlayerGameInput__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO ← {𝕊 ⟨this, p_motionGestureEvent⟩:
+HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO__xMotionGestureEvent ← {𝕊 ⟨this, p_motionGestureEvent⟩:
   l_motionGestureEvent ← 0
   jrval ← 0
   {𝕤
     l_motionGestureEvent ↩ p_motionGestureEvent
-    (Jm_add_1__hO ⟨(Jm_getMotionGestureInputList_0 ⟨this⟩), l_motionGestureEvent⟩)
+    (Jm_add_1__hO__xMotionGestureEvent ⟨(Jm_getMotionGestureInputList_0 ⟨this⟩), l_motionGestureEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO ← {𝕊 ⟨this, p_motionGestureEvent⟩:
+HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent ← {𝕊 ⟨this, p_motionGestureEvent⟩:
   l_motionGestureEvent ← 0
   l_motionGestureEvent ↩ p_motionGestureEvent
   0
@@ -641,7 +641,7 @@ HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO ← {𝕊 ⟨this,
 HumanRTSPlayerGameInput__m_getSelectedRtsLayer_0 ← {𝕊 ⟨this⟩:
   (HumanRTSPlayerGameInput__uget_selectedRtsLayer ⟨this⟩)
 }
-HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO ← {𝕊 ⟨this, p_selectedRtsLayer⟩:
+HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO__xCollidableDestroyableDamageableLayer ← {𝕊 ⟨this, p_selectedRtsLayer⟩:
   l_selectedRtsLayer ← 0
   l_selectedRtsLayer ↩ p_selectedRtsLayer
   (HumanRTSPlayerGameInput__uset_selectedRtsLayer ⟨this, l_selectedRtsLayer⟩)

@@ -58,7 +58,7 @@ AbstractInputAutomationWorker__new_1 ← {𝕊 ⟨p_inputAutomationActionInterfa
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbstractInputAutomationWorker__m_setThread_1__pO ← {𝕊 ⟨this, p_thread⟩:
+AbstractInputAutomationWorker__m_setThread_1__pO__xThread ← {𝕊 ⟨this, p_thread⟩:
   l_thread ← 0
   l_thread ↩ p_thread
   0
@@ -202,7 +202,7 @@ AbstractInputAutomationWorker__m_run_0 ← {𝕊 ⟨this⟩:
 AbstractInputAutomationWorker__m_getInputAutomationActionInterface_0 ← {𝕊 ⟨this⟩:
   (AbstractInputAutomationWorker__uget_inputAutomationActionInterface ⟨this⟩)
 }
-AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO ← {𝕊 ⟨this, p_inputAutomationActionInterface⟩:
+AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO__xInputAutomationActionInterface ← {𝕊 ⟨this, p_inputAutomationActionInterface⟩:
   l_inputAutomationActionInterface ← 0
   l_inputAutomationActionInterface ↩ p_inputAutomationActionInterface
   (AbstractInputAutomationWorker__uset_inputAutomationActionInterface ⟨this, l_inputAutomationActionInterface⟩)
@@ -211,7 +211,7 @@ AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO ← {�
 AbstractInputAutomationWorker__m_getCaptureWorker_0 ← {𝕊 ⟨this⟩:
   (AbstractInputAutomationWorker__uget_captureWorkerInterface ⟨this⟩)
 }
-AbstractInputAutomationWorker__m_setCaptureWorker_1__pO ← {𝕊 ⟨this, p_captureWorkerInterface⟩:
+AbstractInputAutomationWorker__m_setCaptureWorker_1__pO__xCaptureWorkerInterface ← {𝕊 ⟨this, p_captureWorkerInterface⟩:
   l_captureWorkerInterface ← 0
   l_captureWorkerInterface ↩ p_captureWorkerInterface
   (AbstractInputAutomationWorker__uset_captureWorkerInterface ⟨this, l_captureWorkerInterface⟩)
@@ -220,7 +220,7 @@ AbstractInputAutomationWorker__m_setCaptureWorker_1__pO ← {𝕊 ⟨this, p_cap
 AbstractInputAutomationWorker__m_getImageComparisonWorker_0 ← {𝕊 ⟨this⟩:
   (AbstractInputAutomationWorker__uget_imageComparisonWorker ⟨this⟩)
 }
-AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO ← {𝕊 ⟨this, p_imageComparisonWorker⟩:
+AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO__xImageComparisonWorker ← {𝕊 ⟨this, p_imageComparisonWorker⟩:
   l_imageComparisonWorker ← 0
   l_imageComparisonWorker ↩ p_imageComparisonWorker
   (AbstractInputAutomationWorker__uset_imageComparisonWorker ⟨this, l_imageComparisonWorker⟩)
@@ -229,7 +229,7 @@ AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO ← {𝕊 ⟨thi
 AbstractInputAutomationWorker__m_getMotionRectanglesWorker_0 ← {𝕊 ⟨this⟩:
   (AbstractInputAutomationWorker__uget_motionRectanglesWorker ⟨this⟩)
 }
-AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO ← {𝕊 ⟨this, p_motionRectanglesWorker⟩:
+AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO__xMotionRectanglesWorker ← {𝕊 ⟨this, p_motionRectanglesWorker⟩:
   l_motionRectanglesWorker ← 0
   l_motionRectanglesWorker ↩ p_motionRectanglesWorker
   (AbstractInputAutomationWorker__uset_motionRectanglesWorker ⟨this, l_motionRectanglesWorker⟩)

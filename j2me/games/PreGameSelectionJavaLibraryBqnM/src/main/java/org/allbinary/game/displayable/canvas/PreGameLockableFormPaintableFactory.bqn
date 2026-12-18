@@ -52,7 +52,7 @@ PreGameLockableFormPaintableFactory__new_1 ← {𝕊 ⟨p_lockedIndex⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO ← {𝕊 ⟨this, p_paintableForm⟩:
+PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm ← {𝕊 ⟨this, p_paintableForm⟩:
   l_paintableForm ← 0
   l_paintableForm ↩ p_paintableForm
   (PreGameLockablePaintable__new_2 ⟨l_paintableForm, (PreGameLockableFormPaintableFactory__uget_lockedIndex ⟨this⟩)⟩)

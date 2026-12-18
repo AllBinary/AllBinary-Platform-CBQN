@@ -52,12 +52,12 @@ PointsLayer__new_1 ← {𝕊 ⟨p_points⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PointsLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+PointsLayer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
 }
-PointsLayer__m_visit_1__pO ← {𝕊 ⟨this, p_scoreableInterface⟩:
+PointsLayer__m_visit_1__pO__xScoreableInterface ← {𝕊 ⟨this, p_scoreableInterface⟩:
   l_scoreableInterface ← 0
   jrval ← 0
   {𝕤

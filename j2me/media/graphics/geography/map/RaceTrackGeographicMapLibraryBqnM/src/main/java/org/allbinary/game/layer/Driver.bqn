@@ -59,9 +59,9 @@ Driver__init_3 ← {𝕊 ⟨this, p_turnSpeed, p_trackPathSelectionSkill, p_aggr
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (Driver__initFields ⟨this⟩)
-    (Jm_setTurnSpeed_1__hO ⟨this, l_turnSpeed⟩)
+    (Jm_setTurnSpeed_1__hO__xInteger ⟨this, l_turnSpeed⟩)
     "jR" ! 0 = jexc
-    (Jm_setTrackPathSelectionSkill_1__hO ⟨this, l_trackPathSelectionSkill⟩)
+    (Jm_setTrackPathSelectionSkill_1__hO__xInteger ⟨this, l_trackPathSelectionSkill⟩)
     "jR" ! 0 = jexc
     (Driver__uset_aggression ⟨this, l_aggression⟩)
     0
@@ -81,7 +81,7 @@ Driver__new_3 ← {𝕊 ⟨p_turnSpeed, p_trackPathSelectionSkill, p_aggression�
 Driver__m_getTurnSpeed_0 ← {𝕊 ⟨this⟩:
   (Driver__uget_turnSpeed ⟨this⟩)
 }
-Driver__m_setTurnSpeed_1__pO ← {𝕊 ⟨this, p_turnSpeed⟩:
+Driver__m_setTurnSpeed_1__pO__xInteger ← {𝕊 ⟨this, p_turnSpeed⟩:
   l_turnSpeed ← 0
   l_turnSpeed ↩ p_turnSpeed
   (Driver__uset_turnSpeed ⟨this, l_turnSpeed⟩)
@@ -90,7 +90,7 @@ Driver__m_setTurnSpeed_1__pO ← {𝕊 ⟨this, p_turnSpeed⟩:
 Driver__m_getTrackPathSelectionSkill_0 ← {𝕊 ⟨this⟩:
   (Driver__uget_trackPathSelectionSkill ⟨this⟩)
 }
-Driver__m_setTrackPathSelectionSkill_1__pO ← {𝕊 ⟨this, p_trackPathSelectionSkill⟩:
+Driver__m_setTrackPathSelectionSkill_1__pO__xInteger ← {𝕊 ⟨this, p_trackPathSelectionSkill⟩:
   l_trackPathSelectionSkill ← 0
   l_trackPathSelectionSkill ↩ p_trackPathSelectionSkill
   (Driver__uset_trackPathSelectionSkill ⟨this, l_trackPathSelectionSkill⟩)
@@ -99,7 +99,7 @@ Driver__m_setTrackPathSelectionSkill_1__pO ← {𝕊 ⟨this, p_trackPathSelecti
 Driver__m_getAggression_0 ← {𝕊 ⟨this⟩:
   (Driver__uget_aggression ⟨this⟩)
 }
-Driver__m_setAggression_1__pO ← {𝕊 ⟨this, p_aggression⟩:
+Driver__m_setAggression_1__pO__xAggression ← {𝕊 ⟨this, p_aggression⟩:
   l_aggression ← 0
   l_aggression ↩ p_aggression
   (Driver__uset_aggression ⟨this, l_aggression⟩)

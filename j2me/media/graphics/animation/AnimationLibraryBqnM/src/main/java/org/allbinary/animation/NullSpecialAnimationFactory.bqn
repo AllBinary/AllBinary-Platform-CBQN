@@ -68,12 +68,12 @@ NullSpecialAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨this, p_instanceId
   l_instanceId ↩ p_instanceId
   (SpecialAnimation__s_getInstance_0 ⟨⟩)
 }
-NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO ← {𝕊 ⟨this, p_animationInterface⟩:
+NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation ← {𝕊 ⟨this, p_animationInterface⟩:
   l_animationInterface ← 0
   l_animationInterface ↩ p_animationInterface
   (SpecialAnimation__s_getInstance_0 ⟨⟩)
 }
-NullSpecialAnimationFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+NullSpecialAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   0

@@ -58,12 +58,12 @@ BaseSecretComposite__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseSecretComposite__m_encrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
+BaseSecretComposite__m_encrypt_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_array ↩ p_array
   (Jgetf_NULL_BYTE_ARRAY ⟨(NullUtil__s_getInstance_0 ⟨⟩)⟩)
 }
-BaseSecretComposite__m_decrypt_1__pA ← {𝕊 ⟨this, p_array⟩:
+BaseSecretComposite__m_decrypt_1__pA__xbyteA ← {𝕊 ⟨this, p_array⟩:
   l_array ← 0
   l_array ↩ p_array
   (Jgetf_NULL_BYTE_ARRAY ⟨(NullUtil__s_getInstance_0 ⟨⟩)⟩)

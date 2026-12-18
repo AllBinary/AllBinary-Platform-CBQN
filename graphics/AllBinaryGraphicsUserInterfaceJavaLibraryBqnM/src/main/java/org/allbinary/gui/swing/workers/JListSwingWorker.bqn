@@ -39,9 +39,9 @@ JListSwingWorker__init_2 ← {𝕊 ⟨this, p_jList, p_listModel⟩:
     (SwingWorker__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (JListSwingWorker__initFields ⟨this⟩)
-    (Jm_setJList_1__hO ⟨this, l_jList⟩)
+    (Jm_setJList_1__hO__xJList ⟨this, l_jList⟩)
     "jR" ! 0 = jexc
-    (Jm_setListModel_1__hO ⟨this, l_listModel⟩)
+    (Jm_setListModel_1__hO__xListModel ⟨this, l_listModel⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -71,7 +71,7 @@ JListSwingWorker__m_done_0 ← {𝕊 ⟨this⟩:
 JListSwingWorker__m_getJList_0 ← {𝕊 ⟨this⟩:
   (JListSwingWorker__uget_jList ⟨this⟩)
 }
-JListSwingWorker__m_setJList_1__pO ← {𝕊 ⟨this, p_jList⟩:
+JListSwingWorker__m_setJList_1__pO__xJList ← {𝕊 ⟨this, p_jList⟩:
   l_jList ← 0
   l_jList ↩ p_jList
   (JListSwingWorker__uset_jList ⟨this, l_jList⟩)
@@ -80,7 +80,7 @@ JListSwingWorker__m_setJList_1__pO ← {𝕊 ⟨this, p_jList⟩:
 JListSwingWorker__m_getListModel_0 ← {𝕊 ⟨this⟩:
   (JListSwingWorker__uget_listModel ⟨this⟩)
 }
-JListSwingWorker__m_setListModel_1__pO ← {𝕊 ⟨this, p_listModel⟩:
+JListSwingWorker__m_setListModel_1__pO__xListModel ← {𝕊 ⟨this, p_listModel⟩:
   l_listModel ← 0
   l_listModel ↩ p_listModel
   (JListSwingWorker__uset_listModel ⟨this, l_listModel⟩)

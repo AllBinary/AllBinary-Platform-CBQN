@@ -50,7 +50,7 @@ AllBinaryJ2METiledLayer__init_4 ← {𝕊 ⟨this, p_dataId, p_tiledLayer, p_map
     (AllBinaryJ2METiledLayer__initFields ⟨this⟩)
     (AllBinaryJ2METiledLayer__uset_tiledLayerP ⟨this, l_tiledLayer⟩)
     (AllBinaryJ2METiledLayer__uset_debugColor ⟨this, l_debugColor⟩)
-    (Jm_setCells_1__hA ⟨this, l_mapTwoDArray⟩)
+    (Jm_setCells_1__hA__xintAA ⟨this, l_mapTwoDArray⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -66,17 +66,17 @@ AllBinaryJ2METiledLayer__new_4 ← {𝕊 ⟨p_dataId, p_tiledLayer, p_mapTwoDArr
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryJ2METiledLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(AllBinaryJ2METiledLayer__uget_tiledLayerP ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(AllBinaryJ2METiledLayer__uget_tiledLayerP ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryJ2METiledLayer__m_paintDebug_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   l_x ← 0
@@ -191,7 +191,7 @@ AllBinaryJ2METiledLayer__m_paintDebug_1__pO ← {𝕊 ⟨this, p_graphics⟩:
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_setFont_1__hO ⟨l_graphics, l_font⟩)
+    (Jm_setFont_1__hO__xFont ⟨l_graphics, l_font⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

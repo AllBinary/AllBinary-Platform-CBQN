@@ -73,7 +73,7 @@ WaypointBase__new_1 ← {𝕊 ⟨p_sound⟩:
 WaypointBase__m_getSound_0 ← {𝕊 ⟨this⟩:
   (WaypointBase__uget_sound ⟨this⟩)
 }
-WaypointBase__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
+WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
   l_allBinaryGameLayerManager ← 0
   l_allBinaryGameLayerManager ↩ p_allBinaryGameLayerManager
   (WaypointBase__uset_allBinaryGameLayerManagerP ⟨this, l_allBinaryGameLayerManager⟩)
@@ -82,7 +82,7 @@ WaypointBase__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinar
 WaypointBase__m_getConnectedWaypointList_0 ← {𝕊 ⟨this⟩:
   (WaypointBase__uget_connectedWaypointList ⟨this⟩)
 }
-WaypointBase__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -92,7 +92,7 @@ WaypointBase__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointBase__m_getPathFindingInfo_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   jrval ← 0
   {𝕤
@@ -102,7 +102,7 @@ WaypointBase__m_getPathFindingInfo_1__pO ← {𝕊 ⟨this, p_geographicMapCellP
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointBase__m_getPathsList_3__pOOO ← {𝕊 ⟨this, p_geographicMapCellPosition, p_pathFindingInfo, p_multipassState⟩:
+WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState ← {𝕊 ⟨this, p_geographicMapCellPosition, p_pathFindingInfo, p_multipassState⟩:
   l_geographicMapCellPosition ← 0
   l_pathFindingInfo ← 0
   l_multipassState ← 0
@@ -116,7 +116,7 @@ WaypointBase__m_getPathsList_3__pOOO ← {𝕊 ⟨this, p_geographicMapCellPosit
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointBase__m_getPathsListRunnable_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   jrval ← 0
   {𝕤
@@ -126,7 +126,7 @@ WaypointBase__m_getPathsListRunnable_1__pO ← {𝕊 ⟨this, p_geographicMapCel
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointBase__m_getPathsListFromCacheOnly_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   jrval ← 0
   {𝕤
@@ -136,7 +136,7 @@ WaypointBase__m_getPathsListFromCacheOnly_1__pO ← {𝕊 ⟨this, p_geographicM
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointBase__m_visit_1__pO ← {𝕊 ⟨this, p_unitLayer⟩:
+WaypointBase__m_visit_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_unitLayer⟩:
   l_unitLayer ← 0
   l_unitLayer ↩ p_unitLayer
   0

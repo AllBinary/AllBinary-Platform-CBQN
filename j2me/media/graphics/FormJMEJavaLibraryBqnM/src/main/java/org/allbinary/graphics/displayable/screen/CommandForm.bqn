@@ -108,7 +108,7 @@ CommandForm__new_4 ← {𝕊 ⟨p_commandListener, p_formTitle, p_backgrounBasic
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CommandForm__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+CommandForm__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   l_cmdListener ↩ p_cmdListener
   0
@@ -140,14 +140,14 @@ CommandForm__m_update_0 ← {𝕊 ⟨this⟩:
 CommandForm__m_getSourceId_0 ← {𝕊 ⟨this⟩:
   0
 }
-CommandForm__m_addCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
+CommandForm__m_addCommand_1__pO__xCommand ← {𝕊 ⟨this, p_command⟩:
   l_command ← 0
   jrval ← 0
   {𝕤
     l_command ↩ p_command
-    (Jm_push_1__hO ⟨(CommandForm__uget_commandStack ⟨this⟩), l_command⟩)
+    (Jm_push_1__hO__xCommand ⟨(CommandForm__uget_commandStack ⟨this⟩), l_command⟩)
     "jR" ! 0 = jexc
-    (Form__m_addCommand_1__hO ⟨this, l_command⟩)
+    (Form__m_addCommand_1__hO__xCommand ⟨this, l_command⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -155,28 +155,28 @@ CommandForm__m_addCommand_1__pO ← {𝕊 ⟨this, p_command⟩:
 CommandForm__m_removeAllCommands_0 ← {𝕊 ⟨this⟩:
   l_size ← 0
   l_index ← 0
-  jfirst_N77903 ← 0
+  jfirst_N78666 ← 0
   jrval ← 0
   {𝕤
     l_size ↩ (Jm_size_0 ⟨(CommandForm__uget_commandStack ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N77903 ↩ 1
+    jfirst_N78666 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77903)) @
-    jfirst_N77903 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N78666)) @
+    jfirst_N78666 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          (Form__m_removeCommand_1__hO ⟨this, (Jm_pop_0 ⟨(CommandForm__uget_commandStack ⟨this⟩)⟩)⟩)
+          (Form__m_removeCommand_1__hO__xCommand ⟨this, (Jm_pop_0 ⟨(CommandForm__uget_commandStack ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77903)) @
-            jfirst_N77903 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N78666)) @
+            jfirst_N78666 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

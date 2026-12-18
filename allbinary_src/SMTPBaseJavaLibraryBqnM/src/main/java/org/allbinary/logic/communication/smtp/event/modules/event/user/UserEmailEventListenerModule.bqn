@@ -57,7 +57,7 @@ UserEmailEventListenerModule__new_1 ← {𝕊 ⟨p_userInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserEmailEventListenerModule__m_onEmailSendFailure_1__pO ← {𝕊 ⟨this, p_emailEvent⟩:
+UserEmailEventListenerModule__m_onEmailSendFailure_1__pO__xEmailEvent ← {𝕊 ⟨this, p_emailEvent⟩:
   l_emailEvent ← 0
   l_to ← 0
   l_email ← 0
@@ -68,12 +68,12 @@ UserEmailEventListenerModule__m_onEmailSendFailure_1__pO ← {𝕊 ⟨this, p_em
     "jR" ! 0 = jexc
     l_email ↩ (BasicEmail__new_2 ⟨(Jm_getEmailInfo_0 ⟨l_emailEvent⟩), l_to⟩)
     "jR" ! 0 = jexc
-    (Jm_offer_1__hO ⟨(EmailQueueFactory__s_getInstance_0 ⟨⟩), (Jm_getEmail_0 ⟨l_email⟩)⟩)
+    (Jm_offer_1__hO__xEmailInterface ⟨(EmailQueueFactory__s_getInstance_0 ⟨⟩), (Jm_getEmail_0 ⟨l_email⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserEmailEventListenerModule__m_onEmailSendRequest_1__pO ← {𝕊 ⟨this, p_emailEvent⟩:
+UserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent ← {𝕊 ⟨this, p_emailEvent⟩:
   l_emailEvent ← 0
   l_to ← 0
   l_email ← 0
@@ -88,7 +88,7 @@ UserEmailEventListenerModule__m_onEmailSendRequest_1__pO ← {𝕊 ⟨this, p_em
     "jR" ! 0 = jexc
     l_email ↩ (BasicEmail__new_2 ⟨(Jm_getEmailInfo_0 ⟨l_emailEvent⟩), l_to⟩)
     "jR" ! 0 = jexc
-    (Jm_offer_1__hO ⟨(EmailQueueFactory__s_getInstance_0 ⟨⟩), (Jm_getEmail_0 ⟨l_email⟩)⟩)
+    (Jm_offer_1__hO__xEmailInterface ⟨(EmailQueueFactory__s_getInstance_0 ⟨⟩), (Jm_getEmail_0 ⟨l_email⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

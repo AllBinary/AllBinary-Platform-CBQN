@@ -226,7 +226,7 @@ PCKeyFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (PCKeyFactory__clinit ⟨⟩)
   (PCKeyFactory__sget_SINGLETON ⟨⟩)
 }
-PCKeyFactory__m_isSubmission_1__pO ← {𝕊 ⟨this, p_input⟩:
+PCKeyFactory__m_isSubmission_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (PCKeyFactory__uget_ENTER ⟨this⟩)⟩) ◶ ⟨{𝕤
@@ -235,7 +235,7 @@ PCKeyFactory__m_isSubmission_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-PCKeyFactory__m_isDelete_1__pO ← {𝕊 ⟨this, p_input⟩:
+PCKeyFactory__m_isDelete_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (PCKeyFactory__uget_DEL ⟨this⟩)⟩) ◶ ⟨{𝕤
@@ -244,7 +244,7 @@ PCKeyFactory__m_isDelete_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-PCKeyFactory__m_isBackSpace_1__pO ← {𝕊 ⟨this, p_input⟩:
+PCKeyFactory__m_isBackSpace_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (PCKeyFactory__uget_BACK_SPACE ⟨this⟩)⟩) ◶ ⟨{𝕤
@@ -253,7 +253,7 @@ PCKeyFactory__m_isBackSpace_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-PCKeyFactory__m_isUp_1__pO ← {𝕊 ⟨this, p_input⟩:
+PCKeyFactory__m_isUp_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   ((=´ ⟨l_input, (PCKeyFactory__uget_DPAD_UP ⟨this⟩)⟩) ◶ ⟨{𝕤 ⋄ (=´ ⟨l_input, (PCKeyFactory__uget_DPAD_UP2 ⟨this⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤
@@ -262,7 +262,7 @@ PCKeyFactory__m_isUp_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-PCKeyFactory__m_isDown_1__pO ← {𝕊 ⟨this, p_input⟩:
+PCKeyFactory__m_isDown_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   ((=´ ⟨l_input, (PCKeyFactory__uget_DPAD_DOWN ⟨this⟩)⟩) ◶ ⟨{𝕤 ⋄ (=´ ⟨l_input, (PCKeyFactory__uget_DPAD_DOWN2 ⟨this⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤
@@ -271,7 +271,7 @@ PCKeyFactory__m_isDown_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-PCKeyFactory__m_isLeft_1__pO ← {𝕊 ⟨this, p_input⟩:
+PCKeyFactory__m_isLeft_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   ((=´ ⟨l_input, (PCKeyFactory__uget_DPAD_LEFT ⟨this⟩)⟩) ◶ ⟨{𝕤 ⋄ (=´ ⟨l_input, (PCKeyFactory__uget_DPAD_LEFT2 ⟨this⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤
@@ -280,7 +280,7 @@ PCKeyFactory__m_isLeft_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-PCKeyFactory__m_isRight_1__pO ← {𝕊 ⟨this, p_input⟩:
+PCKeyFactory__m_isRight_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   ((=´ ⟨l_input, (PCKeyFactory__uget_DPAD_RIGHT ⟨this⟩)⟩) ◶ ⟨{𝕤 ⋄ (=´ ⟨l_input, (PCKeyFactory__uget_DPAD_RIGHT2 ⟨this⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤
@@ -289,7 +289,7 @@ PCKeyFactory__m_isRight_1__pO ← {𝕊 ⟨this, p_input⟩:
     1
   }⟩ @
 }
-PCKeyFactory__m_isEnter_1__pO ← {𝕊 ⟨this, p_input⟩:
+PCKeyFactory__m_isEnter_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
   (=´ ⟨l_input, (PCKeyFactory__uget_ENTER ⟨this⟩)⟩) ◶ ⟨{𝕤

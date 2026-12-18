@@ -63,7 +63,7 @@ TransformInfoHttpStoreFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfoHttpStoreFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_databaseHashMap, p_propertiesHashMap, p_pageContext⟩:
+TransformInfoHttpStoreFactory__m_getInstance_3__pOOO__xHashMap_HashMap_PageContext ← {𝕊 ⟨this, p_databaseHashMap, p_propertiesHashMap, p_pageContext⟩:
   l_databaseHashMap ← 0
   l_propertiesHashMap ← 0
   l_pageContext ← 0

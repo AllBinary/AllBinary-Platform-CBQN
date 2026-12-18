@@ -90,7 +90,7 @@ SelectedRTSLayersPlayerGameInput__new_5 ← {𝕊 ⟨p_towerInfoPaintable, p_rts
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
+SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
   l_allBinaryGameLayerManager ← 0
   l_geographicMapCompositeInterface ← 0
   l_geographicMapInterface ← 0
@@ -109,10 +109,10 @@ SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO ← {𝕊
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   l_rtsLayer ↩ p_rtsLayer
-  (0 ≠ (Jm_contains_1__hO ⟨(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ⟨this⟩), l_rtsLayer⟩)) ◶ ⟨{𝕤
+  (0 ≠ (Jm_contains_1__hO__xRTSLayer ⟨(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ⟨this⟩), l_rtsLayer⟩)) ◶ ⟨{𝕤
     0
   }, {𝕤
     1
@@ -121,7 +121,7 @@ SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO ← {𝕊 ⟨this, p_rtsLay
 SelectedRTSLayersPlayerGameInput__m_upgrade_0 ← {𝕊 ⟨this⟩:
   l_anyChanged ← 0
   l_index ← 0
-  jfirst_N90781 ← 0
+  jfirst_N90874 ← 0
   l_rtsLayer ← 0
   l_capital ← 0
   l_upgradeCost ← 0
@@ -130,11 +130,11 @@ SelectedRTSLayersPlayerGameInput__m_upgrade_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_anyChanged ↩ 0
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N90781 ↩ 1
+    jfirst_N90874 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N90781)) @
-    jfirst_N90781 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N90874)) @
+    jfirst_N90874 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -186,8 +186,8 @@ SelectedRTSLayersPlayerGameInput__m_upgrade_0 ← {𝕊 ⟨this⟩:
           }⍟(0 ≠ (Jm_isUpgradeable_0 ⟨l_rtsLayer⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N90781)) @
-            jfirst_N90781 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N90874)) @
+            jfirst_N90874 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -205,7 +205,7 @@ SelectedRTSLayersPlayerGameInput__m_upgrade_0 ← {𝕊 ⟨this⟩:
 SelectedRTSLayersPlayerGameInput__m_downgrade_0 ← {𝕊 ⟨this⟩:
   l_anyChanged ← 0
   l_index ← 0
-  jfirst_N91596 ← 0
+  jfirst_N91689 ← 0
   l_rtsLayer ← 0
   l_downgradeCost ← 0
   l_capital ← 0
@@ -214,8 +214,8 @@ SelectedRTSLayersPlayerGameInput__m_downgrade_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_anyChanged ↩ 0
     l_index ↩ (Jm_size_0 ⟨(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ⟨this⟩)⟩)
-    jfirst_N91596 ↩ 1
-    jfirst_N91596 ↩ 0
+    jfirst_N91689 ↩ 1
+    jfirst_N91689 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -252,7 +252,7 @@ SelectedRTSLayersPlayerGameInput__m_downgrade_0 ← {𝕊 ⟨this⟩:
               }⍟(jexc ≠ 0) @
             }⍟(0 ≠ (Jnot ⟨(Jm_implmentsArtificialIntelligenceCompositeInterface_0 ⟨(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface ⟨this⟩)⟩)⟩)) @
           }⍟(0 ≠ (Jm_isDowngradeable_0 ⟨l_rtsLayer⟩)) @
-            jfirst_N91596 ↩ 0
+            jfirst_N91689 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -291,12 +291,12 @@ SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI ← {𝕊 ⟨this, p_k
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SelectedRTSLayersPlayerGameInput__m_processInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
+SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_layerManager⟩:
   l_layerManager ← 0
   l_size ← 0
   l_key ← 0
   l_index ← 0
-  jfirst_N92598 ← 0
+  jfirst_N92691 ← 0
   l_gameKeyEvent ← 0
   l_e ← 0
   jrval ← 0
@@ -308,11 +308,11 @@ SelectedRTSLayersPlayerGameInput__m_processInput_1__pO ← {𝕊 ⟨this, p_laye
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           l_key ↩ 0
           l_index ↩ 0
-          jfirst_N92598 ↩ 1
+          jfirst_N92691 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N92598)) @
-          jfirst_N92598 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N92691)) @
+          jfirst_N92691 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -330,8 +330,8 @@ SelectedRTSLayersPlayerGameInput__m_processInput_1__pO ← {𝕊 ⟨this, p_laye
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N92598)) @
-                  jfirst_N92598 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N92691)) @
+                  jfirst_N92691 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -369,7 +369,7 @@ SelectedRTSLayersPlayerGameInput__m_processInput_1__pO ← {𝕊 ⟨this, p_laye
 SelectedRTSLayersPlayerGameInput__m_getSelectedBasicArrayList_0 ← {𝕊 ⟨this⟩:
   (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ⟨this⟩)
 }
-SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO ← {𝕊 ⟨this, p_selectedLayer⟩:
+SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer ← {𝕊 ⟨this, p_selectedLayer⟩:
   l_selectedLayer ← 0
   jrval ← 0
   {𝕤
@@ -378,9 +378,9 @@ SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO ← {𝕊 ⟨this,
     "jR" ! 0 = jexc
     (=´ ⟨l_selectedLayer, (CollidableDestroyableDamageableLayer__s_getNullInstance_0 ⟨⟩)⟩) ◶ ⟨{𝕤
       {𝕤
-        (Jm_add_1__hO ⟨(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ⟨this⟩), l_selectedLayer⟩)
+        (Jm_add_1__hO__xRTSLayer ⟨(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ⟨this⟩), l_selectedLayer⟩)
         "jR" ! 0 = jexc
-      }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ⟨this⟩), l_selectedLayer⟩)⟩)) @
+      }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xRTSLayer ⟨(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ⟨this⟩), l_selectedLayer⟩)⟩)) @
     }, {𝕤
       (Jm_deselectAll_0 ⟨this⟩)
       "jR" ! 0 = jexc
@@ -391,7 +391,7 @@ SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO ← {𝕊 ⟨this,
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO ← {𝕊 ⟨this, p_selectedLayer⟩:
+SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer ← {𝕊 ⟨this, p_selectedLayer⟩:
   l_selectedLayer ← 0
   l_stringBuffer ← 0
   l_tempList ← 0
@@ -410,7 +410,7 @@ SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO ← {𝕊 ⟨this,
     "jR" ! 0 = jexc
     (SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList ⟨this, (Jm_getImmutableInstance_0 ⟨(BasicArrayListUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_visit_1__hO ⟨(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface ⟨this⟩), l_selectedLayer⟩)
+    (Jm_visit_1__hO__xCollidableDestroyableDamageableLayer ⟨(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface ⟨this⟩), l_selectedLayer⟩)
     "jR" ! 0 = jexc
     (Jm_deselectAll_0 ⟨this⟩)
     "jR" ! 0 = jexc
@@ -425,7 +425,7 @@ SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO ← {𝕊 ⟨this,
       "jR" ! 0 = jexc
     }⍟((Jm_size_0 ⟨(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ⟨this⟩)⟩) > 0) @
     {𝕤
-      (Jm_add_1__hO ⟨(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ⟨this⟩), l_selectedLayer⟩)
+      (Jm_add_1__hO__xCollidableDestroyableDamageableLayer ⟨(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ⟨this⟩), l_selectedLayer⟩)
       "jR" ! 0 = jexc
     }⍟(≠´ ⟨l_selectedLayer, (CollidableDestroyableDamageableLayer__s_getNullInstance_0 ⟨⟩)⟩) @
     (SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList ⟨this, (SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ⟨this⟩)⟩)
@@ -442,7 +442,7 @@ SelectedRTSLayersPlayerGameInput__m_getLastSelectedRtsLayer_0 ← {𝕊 ⟨this�
 SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0 ← {𝕊 ⟨this⟩:
   l_stringBuffer ← 0
   l_index ← 0
-  jfirst_N94374 ← 0
+  jfirst_N94467 ← 0
   l_rtsLayer ← 0
   jrval ← 0
   {𝕤
@@ -455,11 +455,11 @@ SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0 ← {𝕊 ⟨this⟩:
     (Jm_putF_3__hSOS ⟨(SelectedRTSLayersPlayerGameInput__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_a1d1b134fd8cbfd3"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N94374 ↩ 1
+    jfirst_N94467 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N94374)) @
-    jfirst_N94374 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N94467)) @
+    jfirst_N94467 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -473,8 +473,8 @@ SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N94374)) @
-            jfirst_N94374 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N94467)) @
+            jfirst_N94467 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -486,7 +486,7 @@ SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0 ← {𝕊 ⟨this⟩:
 SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0 ← {𝕊 ⟨this⟩:
   l_stringBuffer ← 0
   l_index ← 0
-  jfirst_N94746 ← 0
+  jfirst_N94839 ← 0
   l_rtsLayer ← 0
   jrval ← 0
   {𝕤
@@ -499,11 +499,11 @@ SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0 ← {𝕊 ⟨this�
     (Jm_putF_3__hSOS ⟨(SelectedRTSLayersPlayerGameInput__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_757ebd6e5558c0c6"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N94746 ↩ 1
+    jfirst_N94839 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N94746)) @
-    jfirst_N94746 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N94839)) @
+    jfirst_N94839 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -517,8 +517,8 @@ SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0 ← {𝕊 ⟨this�
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N94746)) @
-            jfirst_N94746 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N94839)) @
+            jfirst_N94839 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -531,16 +531,16 @@ SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0 ← {𝕊 ⟨this�
 }
 SelectedRTSLayersPlayerGameInput__m_deselectAll_0 ← {𝕊 ⟨this⟩:
   l_index ← 0
-  jfirst_N94977 ← 0
+  jfirst_N95070 ← 0
   l_rtsLayer ← 0
   jrval ← 0
   {𝕤
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N94977 ↩ 1
+    jfirst_N95070 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N94977)) @
-    jfirst_N94977 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N95070)) @
+    jfirst_N95070 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -554,8 +554,8 @@ SelectedRTSLayersPlayerGameInput__m_deselectAll_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N94977)) @
-            jfirst_N94977 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N95070)) @
+            jfirst_N95070 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

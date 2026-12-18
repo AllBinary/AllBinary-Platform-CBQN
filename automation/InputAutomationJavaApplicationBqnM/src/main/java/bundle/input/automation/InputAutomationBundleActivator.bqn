@@ -79,7 +79,7 @@ InputAutomationBundleActivator__s_getBundleContext_0 ← {𝕊 ⟨⟩:
   (InputAutomationBundleActivator__clinit ⟨⟩)
   (InputAutomationBundleActivator__sget_bundleContext ⟨⟩)
 }
-InputAutomationBundleActivator__m_start_1__pO ← {𝕊 ⟨this, p_bundleContext⟩:
+InputAutomationBundleActivator__m_start_1__pO__xBundleContext ← {𝕊 ⟨this, p_bundleContext⟩:
   l_bundleContext ← 0
   l_e ← 0
   jrval ← 0
@@ -140,7 +140,7 @@ InputAutomationBundleActivator__m_useServices_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationBundleActivator__m_stop_1__pO ← {𝕊 ⟨this, p_context⟩:
+InputAutomationBundleActivator__m_stop_1__pO__xBundleContext ← {𝕊 ⟨this, p_context⟩:
   l_context ← 0
   jrval ← 0
   {𝕤

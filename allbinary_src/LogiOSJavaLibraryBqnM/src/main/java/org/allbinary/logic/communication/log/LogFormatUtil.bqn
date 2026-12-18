@@ -93,7 +93,7 @@ LogFormatUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogFormatUtil__m_get_4__pSSSO ← {𝕊 ⟨this, p_className, p_functionName, p_specialMessage, p_exception⟩:
+LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any ← {𝕊 ⟨this, p_className, p_functionName, p_specialMessage, p_exception⟩:
   l_className ← 0
   l_functionName ← 0
   l_specialMessage ← 0
@@ -107,7 +107,7 @@ LogFormatUtil__m_get_4__pSSSO ← {𝕊 ⟨this, p_className, p_functionName, p_
     l_exception ↩ p_exception
     l_stringBuffer ↩ (Jm_getF_2__hSS ⟨this, l_className, l_functionName⟩)
     "jR" ! 0 = jexc
-    (Jm_append_1 ⟨l_stringBuffer, (Jr_strOf ⟨(Jm_getO_1__hO ⟨this, l_exception⟩)⟩)⟩)
+    (Jm_append_1 ⟨l_stringBuffer, (Jr_strOf ⟨(Jm_getO_1__hO__xAny ⟨this, l_exception⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (LogFormatUtil__uget_SPECIAL_MESSAGE ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -167,7 +167,7 @@ LogFormatUtil__m_getF_2__pSS ← {𝕊 ⟨this, p_className, p_functionName⟩:
     l_stringBuffer
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogFormatUtil__m_getO_1__pO ← {𝕊 ⟨this, p_exception⟩:
+LogFormatUtil__m_getO_1__pO__xAny ← {𝕊 ⟨this, p_exception⟩:
   l_exception ← 0
   l_stringBuffer ← 0
   l_exceptionAsString ← 0
@@ -196,7 +196,7 @@ LogFormatUtil__m_getO_1__pO ← {𝕊 ⟨this, p_exception⟩:
         (Jm_append_1__hS ⟨l_stringBuffer, (Jgetf_NULL_STRING ⟨(LogFormatUtil__uget_stringUtil ⟨this⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        (Jm_append_1__hS ⟨l_stringBuffer, (Jm_getStackTrace_1__hO ⟨(LogFormatUtil__uget_exceptionUtil ⟨this⟩), l_exception⟩)⟩)
+        (Jm_append_1__hS ⟨l_stringBuffer, (Jm_getStackTrace_1__hO__xThrowable ⟨(LogFormatUtil__uget_exceptionUtil ⟨this⟩), l_exception⟩)⟩)
         "jR" ! 0 = jexc
       }⟩ @
       (Jm_toString_0 ⟨l_stringBuffer⟩)

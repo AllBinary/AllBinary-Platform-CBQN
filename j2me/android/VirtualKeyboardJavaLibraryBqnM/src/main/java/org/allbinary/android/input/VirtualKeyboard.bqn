@@ -58,7 +58,7 @@ VirtualKeyboard__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VirtualKeyboard__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+VirtualKeyboard__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -68,7 +68,7 @@ VirtualKeyboard__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO ← {𝕊 ⟨this, p_virtualKeyboardEvent⟩:
+VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent ← {𝕊 ⟨this, p_virtualKeyboardEvent⟩:
   l_virtualKeyboardEvent ← 0
   l_virtualKeyboardEvent ↩ p_virtualKeyboardEvent
   0

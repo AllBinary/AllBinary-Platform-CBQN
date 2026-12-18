@@ -81,7 +81,7 @@ TechnologyRTSInterfaceImageItem__new_6 ← {𝕊 ⟨p_label, p_img, p_layout, p_
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   l_fontHeight ← 0
@@ -126,7 +126,7 @@ TechnologyRTSInterfaceImageItem__m_update_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -136,9 +136,9 @@ TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics
     l_graphics ↩ p_graphics
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_process_1__hO ⟨(TechnologyRTSInterfaceImageItem__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(TechnologyRTSInterfaceImageItem__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (ABCustomImageItem__m_paintXY_3__hOII ⟨this, l_graphics, l_x, l_y⟩)
+    (ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int ⟨this, l_graphics, l_x, l_y⟩)
     "jR" ! 0 = jexc
     l_xa ↩ (Ji ⟨(l_x + 2)⟩)
     (Jm_drawString_4__hSIII ⟨l_graphics, (TechnologyRTSInterfaceImageItem__uget_COST ⟨this⟩), l_xa, (Ji ⟨(+´ ⟨l_y, (TechnologyRTSInterfaceImageItem__uget_adjustedCostLabelY ⟨this⟩)⟩)⟩), 0⟩)

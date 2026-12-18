@@ -122,7 +122,7 @@ AllBinaryMediaManager__s_createPlayer_1__pS ← {𝕊 ⟨p_resource⟩:
       ((Jm_compareTo_2__hSS ⟨(TsUtil__s_getInstance_0 ⟨⟩), l_resource, (Manager__sget_TONE_DEVICE_LOCATOR ⟨⟩)⟩) = 0) ◶ ⟨{𝕤
         l_inputStream ↩ (Jm_getResourceAsStream_1__hS ⟨(ResourceUtil__s_getInstance_0 ⟨⟩), l_resource⟩)
         "jR" ! 0 = jexc
-        (Jm_createPlayerFromInputStream_2__hOS ⟨(MIDPUtil__s_getInstance_0 ⟨⟩), l_inputStream, (Jm_getName_0 ⟨(Jgetf_MIME_AUDIO_WAV ⟨(AudioContentTypeDataFactory__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+        (Jm_createPlayerFromInputStream_2__hOS__xInputStream_String ⟨(MIDPUtil__s_getInstance_0 ⟨⟩), l_inputStream, (Jm_getName_0 ⟨(Jgetf_MIME_AUDIO_WAV ⟨(AudioContentTypeDataFactory__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
       }, {𝕤
         (Manager__s_createPlayer_1__hS ⟨l_resource⟩)
       }⟩ @

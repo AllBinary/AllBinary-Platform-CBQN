@@ -77,7 +77,7 @@ InGameOptionsFormFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
     (InGameOptionsFormFactory__sget_instance ⟨⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InGameOptionsFormFactory__m_init_5__pOOSOO ← {𝕊 ⟨this, p_commandListener, p_initInterface, p_title, p_backgrounBasicColor, p_foregroundBasicColor⟩:
+InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor ← {𝕊 ⟨this, p_commandListener, p_initInterface, p_title, p_backgrounBasicColor, p_foregroundBasicColor⟩:
   l_commandListener ← 0
   l_initInterface ← 0
   l_title ← 0

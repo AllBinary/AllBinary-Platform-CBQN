@@ -68,12 +68,12 @@ TestInputExample__m_strafeLeft_0 ← {𝕊 ⟨this⟩:
 TestInputExample__m_strafeRight_0 ← {𝕊 ⟨this⟩:
   0
 }
-TestInputExample__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+TestInputExample__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
 }
-TestInputExample__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+TestInputExample__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

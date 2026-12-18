@@ -166,12 +166,12 @@ CategoryRequestHelper__m_getXmlData_0 ← {𝕊 ⟨this⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             {𝕤
-              (Jm_putF_3__hSOS ⟨(CategoryRequestHelper__uget_logUtil ⟨this⟩), (XmlDocumentHelper__s_toString_1__hO ⟨l_document⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_30267f62f600045c"⟩)⟩)⟩)
+              (Jm_putF_3__hSOS ⟨(CategoryRequestHelper__uget_logUtil ⟨this⟩), (XmlDocumentHelper__s_toString_1__hO__xDocument ⟨l_document⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_30267f62f600045c"⟩)⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_TAGHELPER ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-            (Jm_setCategoryLoader_1__hO ⟨this, l_requestNode⟩)
+            (Jm_setCategoryLoader_1__hO__xNode ⟨this, l_requestNode⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -183,7 +183,7 @@ CategoryRequestHelper__m_getXmlData_0 ← {𝕊 ⟨this⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (CategoryRequestHelper__uset_categoryInterface ⟨this, (Jm_getRootInstanceFromNode_1__hO ⟨(StoreCategoryFactory__new_1 ⟨(CategoryRequestHelper__uget_transformInfoInterface ⟨this⟩)⟩), l_categoryNode⟩)⟩)
+            (CategoryRequestHelper__uset_categoryInterface ⟨this, (Jm_getRootInstanceFromNode_1__hO__xNode ⟨(StoreCategoryFactory__new_1 ⟨(CategoryRequestHelper__uget_transformInfoInterface ⟨this⟩)⟩), l_categoryNode⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -214,7 +214,7 @@ CategoryRequestHelper__m_getXmlData_0 ← {𝕊 ⟨this⟩:
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
               }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_TAGHELPER ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-              (CategoryRequestHelper__uset_childCategoryInterface ⟨this, (Jm_getInstance_1__hO ⟨(StoreCategoryFactory__new_1 ⟨(CategoryRequestHelper__uget_transformInfoInterface ⟨this⟩)⟩), l_childCategoryNode⟩)⟩)
+              (CategoryRequestHelper__uset_childCategoryInterface ⟨this, (Jm_getInstance_1__hO__xNode ⟨(StoreCategoryFactory__new_1 ⟨(CategoryRequestHelper__uget_transformInfoInterface ⟨this⟩)⟩), l_childCategoryNode⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -248,7 +248,7 @@ CategoryRequestHelper__m_getXmlData_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CategoryRequestHelper__m_setCategoryLoader_1__pO ← {𝕊 ⟨this, p_requestNode⟩:
+CategoryRequestHelper__m_setCategoryLoader_1__pO__xNode ← {𝕊 ⟨this, p_requestNode⟩:
   l_requestNode ← 0
   l_storeNameNode ← 0
   l_storeName ← 0
@@ -260,7 +260,7 @@ CategoryRequestHelper__m_setCategoryLoader_1__pO ← {𝕊 ⟨this, p_requestNod
     l_storeNameNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩), (Jm_getChildNodes_0 ⟨l_requestNode⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
-      l_storeName ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_storeNameNode⟩)
+      l_storeName ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_storeNameNode⟩)
       "jR" ! 0 = jexc
       (l_storeName ≠ 0) ◶ ⟨{𝕤
         (Jthrow ⟨(Exception__new_1 ⟨(Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_7b667f1d9ce0bfaa"⟩)⟩), l_storeName⟩)⟩)⟩)
@@ -276,7 +276,7 @@ CategoryRequestHelper__m_setCategoryLoader_1__pO ← {𝕊 ⟨this, p_requestNod
         }⍟((CategoryRequestHelper__uget_transformInfoInterface ⟨this⟩) = 0) @
         l_storeCategoryFactory ↩ (StoreCategoryFactory__new_1 ⟨(CategoryRequestHelper__uget_transformInfoInterface ⟨this⟩)⟩)
         "jR" ! 0 = jexc
-        (CategoryRequestHelper__uset_categoryLoaderInterface ⟨this, (CategoryLoaderFactory__s_getInstance_1__hO ⟨l_storeCategoryFactory⟩)⟩)
+        (CategoryRequestHelper__uset_categoryLoaderInterface ⟨this, (CategoryLoaderFactory__s_getInstance_1__hO__xStoreCategoryFactory ⟨l_storeCategoryFactory⟩)⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }⍟(l_storeNameNode ≠ 0) @
@@ -415,7 +415,7 @@ CategoryRequestHelper__m_viewCategory_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_xmlString ↩ (XmlDocumentHelper__s_toString_1__hO ⟨l_document⟩)
+          l_xmlString ↩ (XmlDocumentHelper__s_toString_1__hO__xDocument ⟨l_document⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

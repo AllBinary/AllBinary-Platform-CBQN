@@ -88,15 +88,15 @@ InputToGameKeyMapping__new_0 ← {𝕊 ⟨⟩:
 }
 InputToGameKeyMapping__m_clear_0 ← {𝕊 ⟨this⟩:
   l_index ← 0
-  jfirst_N75509 ← 0
+  jfirst_N75587 ← 0
   jrval ← 0
   {𝕤
     l_index ↩ (Ji ⟨((Jr_alen ⟨(InputToGameKeyMapping__uget_platformToGameKeyMapping ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N75509 ↩ 1
+    jfirst_N75587 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75509)) @
-    jfirst_N75509 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75587)) @
+    jfirst_N75587 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -106,8 +106,8 @@ InputToGameKeyMapping__m_clear_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75509)) @
-            jfirst_N75509 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75587)) @
+            jfirst_N75587 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -126,20 +126,20 @@ InputToGameKeyMapping__m_removeAll_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputToGameKeyMapping__m_addMapping_1__pO ← {𝕊 ⟨this, p_inputToGameKeyMapping⟩:
+InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping ← {𝕊 ⟨this, p_inputToGameKeyMapping⟩:
   l_inputToGameKeyMapping ← 0
   l_index ← 0
-  jfirst_N75745 ← 0
+  jfirst_N75823 ← 0
   l_input ← 0
   jrval ← 0
   {𝕤
     l_inputToGameKeyMapping ↩ p_inputToGameKeyMapping
     l_index ↩ (Ji ⟨((Jm_getMaxMappable_0 ⟨l_inputToGameKeyMapping⟩) - 1)⟩)
-    jfirst_N75745 ↩ 1
+    jfirst_N75823 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75745)) @
-    jfirst_N75745 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75823)) @
+    jfirst_N75823 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -148,15 +148,15 @@ InputToGameKeyMapping__m_addMapping_1__pO ← {𝕊 ⟨this, p_inputToGameKeyMap
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_addAll_2__hOU ⟨this, l_input, (Jm_getMappedInput_1__hO ⟨l_inputToGameKeyMapping, l_input⟩)⟩)
+            (Jm_addAll_2__hOU ⟨this, l_input, (Jm_getMappedInput_1__hO__xInput ⟨l_inputToGameKeyMapping, l_input⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(≠´ ⟨l_input, (Jgetf_NONE ⟨(InputToGameKeyMapping__uget_gameKeyFactory ⟨this⟩)⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75745)) @
-            jfirst_N75745 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75823)) @
+            jfirst_N75823 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -165,22 +165,22 @@ InputToGameKeyMapping__m_addMapping_1__pO ← {𝕊 ⟨this, p_inputToGameKeyMap
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputToGameKeyMapping__m_addAll_2__pOO ← {𝕊 ⟨this, p_input, p_list⟩:
+InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList ← {𝕊 ⟨this, p_input, p_list⟩:
   l_input ← 0
   l_list ← 0
   l_index ← 0
-  jfirst_N76064 ← 0
+  jfirst_N76142 ← 0
   l_mappedToInput ← 0
   jrval ← 0
   {𝕤
     l_input ↩ p_input
     l_list ↩ p_list
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_list⟩) - 1)⟩)
-    jfirst_N76064 ↩ 1
+    jfirst_N76142 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N76064)) @
-    jfirst_N76064 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N76142)) @
+    jfirst_N76142 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -188,14 +188,14 @@ InputToGameKeyMapping__m_addAll_2__pOO ← {𝕊 ⟨this, p_input, p_list⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_2__hOO ⟨this, l_input, l_mappedToInput⟩)
+          (Jm_add_2__hOO__xInput_Input ⟨this, l_input, l_mappedToInput⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N76064)) @
-            jfirst_N76064 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76142)) @
+            jfirst_N76142 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -204,37 +204,37 @@ InputToGameKeyMapping__m_addAll_2__pOO ← {𝕊 ⟨this, p_input, p_list⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputToGameKeyMapping__m_add_2__pOO ← {𝕊 ⟨this, p_input, p_mappedToInput⟩:
+InputToGameKeyMapping__m_add_2__pOO__xInput_Input ← {𝕊 ⟨this, p_input, p_mappedToInput⟩:
   l_input ← 0
   l_mappedToInput ← 0
   jrval ← 0
   {𝕤
     l_input ↩ p_input
     l_mappedToInput ↩ p_mappedToInput
-    (InputMapping__m_add_2__hOO ⟨this, l_input, l_mappedToInput⟩)
+    (InputMapping__m_add_2__hOO__xInput_Input ⟨this, l_input, l_mappedToInput⟩)
     "jR" ! 0 = jexc
-    (Jm_set_2__hOO ⟨this, l_input, l_mappedToInput⟩)
+    (Jm_set_2__hOO__xInput_Input ⟨this, l_input, l_mappedToInput⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputToGameKeyMapping__m_remove_2__pOO ← {𝕊 ⟨this, p_input, p_mappedToInput⟩:
+InputToGameKeyMapping__m_remove_2__pOO__xInput_Input ← {𝕊 ⟨this, p_input, p_mappedToInput⟩:
   l_input ← 0
   l_mappedToInput ← 0
   jrval ← 0
   {𝕤
     l_input ↩ p_input
     l_mappedToInput ↩ p_mappedToInput
-    (Jm_putF_3__hSOS ⟨(InputToGameKeyMapping__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START_LABEL ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_input⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_b94c0891000282f6"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_mappedToInput⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_bd716ea559e27a2a"⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(InputToGameKeyMapping__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START_LABEL ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_1__hO__xInput ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_input⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_b94c0891000282f6"⟩)⟩)⟩), (Jm_toString_1__hO__xInput ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_mappedToInput⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_bd716ea559e27a2a"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (InputMapping__m_remove_2__hOO ⟨this, l_input, l_mappedToInput⟩)
+    (InputMapping__m_remove_2__hOO__xInput_Input ⟨this, l_input, l_mappedToInput⟩)
     "jR" ! 0 = jexc
     (Jm_set_2__hOU ⟨this, l_input, (Jgetf_NONE ⟨(InputToGameKeyMapping__uget_gameKeyFactory ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputToGameKeyMapping__m_set_2__pOO ← {𝕊 ⟨this, p_input, p_mappedToInput⟩:
+InputToGameKeyMapping__m_set_2__pOO__xInput_Input ← {𝕊 ⟨this, p_input, p_mappedToInput⟩:
   l_input ← 0
   l_mappedToInput ← 0
   l_id ← 0
@@ -259,7 +259,7 @@ InputToGameKeyMapping__m_getReverseInstance_1__pI ← {𝕊 ⟨this, p_id⟩:
   l_list ← 0
   l_inputFactory ← 0
   l_index ← 0
-  jfirst_N77178 ← 0
+  jfirst_N77256 ← 0
   l_input ← 0
   jrval ← 0
   {𝕤
@@ -269,11 +269,11 @@ InputToGameKeyMapping__m_getReverseInstance_1__pI ← {𝕊 ⟨this, p_id⟩:
     l_inputFactory ↩ (InputFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N77178 ↩ 1
+    jfirst_N77256 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77178)) @
-    jfirst_N77178 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N77256)) @
+    jfirst_N77256 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨(InputToGameKeyMapping__uget_platformToGameKeyMapping ⟨this⟩)⟩)⟩))) ◶ ⟨0, {𝕤
@@ -283,7 +283,7 @@ InputToGameKeyMapping__m_getReverseInstance_1__pI ← {𝕊 ⟨this, p_id⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             {𝕤
-              (Jm_add_1__hO ⟨l_list, l_input⟩)
+              (Jm_add_1__hO__xInput ⟨l_list, l_input⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -291,8 +291,8 @@ InputToGameKeyMapping__m_getReverseInstance_1__pI ← {𝕊 ⟨this, p_id⟩:
           }⍟(=´ ⟨(Jm_getId_0 ⟨(Jr_aget ⟨(InputToGameKeyMapping__uget_platformToGameKeyMapping ⟨this⟩), l_index⟩)⟩), l_id⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77178)) @
-            jfirst_N77178 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N77256)) @
+            jfirst_N77256 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -301,7 +301,7 @@ InputToGameKeyMapping__m_getReverseInstance_1__pI ← {𝕊 ⟨this, p_id⟩:
     l_list
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputToGameKeyMapping__m_initGameKey_2__pOO ← {𝕊 ⟨this, p_canvas, p_gameKey⟩:
+InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey ← {𝕊 ⟨this, p_canvas, p_gameKey⟩:
   l_canvas ← 0
   l_gameKey ← 0
   l_key ← 0
@@ -328,20 +328,20 @@ InputToGameKeyMapping__m_initGameKey_2__pOO ← {𝕊 ⟨this, p_canvas, p_gameK
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO ← {𝕊 ⟨this, p_canvas⟩:
+InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas ← {𝕊 ⟨this, p_canvas⟩:
   l_canvas ← 0
   l_nextKey ← 0
   l_smallestKey ← 0
   l_index ← 0
-  jfirst_N78087 ← 0
+  jfirst_N78165 ← 0
   jrval ← 0
   {𝕤
     l_canvas ↩ p_canvas
     l_nextKey ↩ 0
     l_smallestKey ↩ 0
     l_index ↩ (Jr_alen ⟨(InputToGameKeyMapping__uget_mappedGameKeys ⟨this⟩)⟩)
-    jfirst_N78087 ↩ 1
-    jfirst_N78087 ↩ 0
+    jfirst_N78165 ↩ 1
+    jfirst_N78165 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -352,7 +352,7 @@ InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO ← {𝕊 ⟨this, p
           {𝕤
             l_smallestKey ↩ l_nextKey
           }⍟(l_nextKey < l_smallestKey) @
-            jfirst_N78087 ↩ 0
+            jfirst_N78165 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -361,13 +361,13 @@ InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO ← {𝕊 ⟨this, p
     l_smallestKey
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputToGameKeyMapping__m_init_1__pO ← {𝕊 ⟨this, p_canvas⟩:
+InputToGameKeyMapping__m_init_1__pO__xCanvas ← {𝕊 ⟨this, p_canvas⟩:
   l_canvas ← 0
   l_negativePlatformToGameKeyMapping ← 0
   l_smallestKey ← 0
   l_index ← 0
-  jfirst_N78612 ← 0
-  jfirst_N78762 ← 0
+  jfirst_N78690 ← 0
+  jfirst_N78840 ← 0
   l_t ← 0
   jrval ← 0
   {𝕤
@@ -376,7 +376,7 @@ InputToGameKeyMapping__m_init_1__pO ← {𝕊 ⟨this, p_canvas⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_smallestKey ↩ (Jm_getSmallestCanvasGameKeyCode_1__hO ⟨this, l_canvas⟩)
+          l_smallestKey ↩ (Jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas ⟨this, l_canvas⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -390,8 +390,8 @@ InputToGameKeyMapping__m_init_1__pO ← {𝕊 ⟨this, p_canvas⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             l_index ↩ (Jr_alen ⟨l_negativePlatformToGameKeyMapping⟩)
-            jfirst_N78612 ↩ 1
-            jfirst_N78612 ↩ 0
+            jfirst_N78690 ↩ 1
+            jfirst_N78690 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -399,7 +399,7 @@ InputToGameKeyMapping__m_init_1__pO ← {𝕊 ⟨this, p_canvas⟩:
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                    jfirst_N78612 ↩ 0
+                    jfirst_N78690 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -410,8 +410,8 @@ InputToGameKeyMapping__m_init_1__pO ← {𝕊 ⟨this, p_canvas⟩:
             (InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping ⟨this, l_negativePlatformToGameKeyMapping⟩)
           }⍟(l_smallestKey < 0) @
           l_index ↩ (Jr_alen ⟨(InputToGameKeyMapping__uget_mappedGameKeys ⟨this⟩)⟩)
-          jfirst_N78762 ↩ 1
-          jfirst_N78762 ↩ 0
+          jfirst_N78840 ↩ 1
+          jfirst_N78840 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -419,7 +419,7 @@ InputToGameKeyMapping__m_init_1__pO ← {𝕊 ⟨this, p_canvas⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                  jfirst_N78762 ↩ 0
+                  jfirst_N78840 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -443,7 +443,7 @@ InputToGameKeyMapping__m_init_1__pO ← {𝕊 ⟨this, p_canvas⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI ← {𝕊 ⟨this, p_canvas, p_id⟩:
+InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI__xCanvas_int ← {𝕊 ⟨this, p_canvas, p_id⟩:
   l_canvas ← 0
   l_id ← 0
   l_canvas ↩ p_canvas

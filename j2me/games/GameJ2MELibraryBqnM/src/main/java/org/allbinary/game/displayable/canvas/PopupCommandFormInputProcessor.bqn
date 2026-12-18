@@ -63,12 +63,12 @@ PopupCommandFormInputProcessor__m_processInput_1__pI ← {𝕊 ⟨this, p_key⟩
   l_key ↩ p_key
   (CommandFormInputProcessor__m_processInput_1__hI ⟨this, l_key⟩)
 }
-PopupCommandFormInputProcessor__m_processMotionInput_1__pO ← {𝕊 ⟨this, p_motionGestureEvent⟩:
+PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent ← {𝕊 ⟨this, p_motionGestureEvent⟩:
   l_motionGestureEvent ← 0
   jrval ← 0
   {𝕤
     l_motionGestureEvent ↩ p_motionGestureEvent
-    (CommandFormInputProcessor__m_processMotionInput_1__hO ⟨this, l_motionGestureEvent⟩)
+    (CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent ⟨this, l_motionGestureEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

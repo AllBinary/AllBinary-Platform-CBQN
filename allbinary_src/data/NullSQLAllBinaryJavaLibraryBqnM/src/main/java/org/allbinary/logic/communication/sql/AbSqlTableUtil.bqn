@@ -76,7 +76,7 @@ AbSqlTableUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AbSqlTableUtil__clinit ⟨⟩)
   (AbSqlTableUtil__sget_instance ⟨⟩)
 }
-AbSqlTableUtil__m_backupTable_1__pO ← {𝕊 ⟨this, p_abSqlTable⟩:
+AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable ← {𝕊 ⟨this, p_abSqlTable⟩:
   l_abSqlTable ← 0
   l_tableName ← 0
   jrval ← 0
@@ -87,7 +87,7 @@ AbSqlTableUtil__m_backupTable_1__pO ← {𝕊 ⟨this, p_abSqlTable⟩:
     (Jr_concat ⟨(Jr_concat ⟨(AbSqlTableUtil__uget_TABLE_LABEL ⟨this⟩), l_tableName⟩), (Jr_str ⟨(Jr_lit ⟨"jls_dfba89ccfda13af7"⟩)⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbSqlTableUtil__m_restoreTable_2__pOO ← {𝕊 ⟨this, p_abSqlTable, p_portion⟩:
+AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion ← {𝕊 ⟨this, p_abSqlTable, p_portion⟩:
   l_abSqlTable ← 0
   l_portion ← 0
   l_tableName ← 0

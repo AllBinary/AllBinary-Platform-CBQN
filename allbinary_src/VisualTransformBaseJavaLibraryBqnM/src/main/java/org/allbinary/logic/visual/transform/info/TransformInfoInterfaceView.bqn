@@ -52,7 +52,7 @@ TransformInfoInterfaceView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfoInterfaceView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+TransformInfoInterfaceView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   (ModDomHelper__s_createNameValueNodes_3__hOSU ⟨l_document, (Jgetf_NAME ⟨(TransformInfoData__s_getInstance_0 ⟨⟩)⟩), (Jm_toHashMap_0 ⟨(TransformInfoInterfaceView__uget_transformInfoInterface ⟨this⟩)⟩)⟩)

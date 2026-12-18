@@ -71,14 +71,14 @@ OpenGLESImageExclusionUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO ← {𝕊 ⟨this, p_image⟩:
+OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_imageName ← 0
   l_isNormalScaling ← 0
   l_size ← 0
   l_name ← 0
   l_index ← 0
-  jfirst_N70735 ← 0
+  jfirst_N70762 ← 0
   jrval ← 0
   {𝕤
     l_image ↩ p_image
@@ -91,11 +91,11 @@ OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO ← {𝕊 ⟨this, p_image�
       "jR" ! 0 = jexc
       l_name ↩ 0
       l_index ↩ 0
-      jfirst_N70735 ↩ 1
+      jfirst_N70762 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N70735)) @
-      jfirst_N70735 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N70762)) @
+      jfirst_N70762 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -108,8 +108,8 @@ OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO ← {𝕊 ⟨this, p_image�
             }⍟(0 ≠ (Jm_startsWith_1__hS ⟨l_imageName, l_name⟩)) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N70735)) @
-              jfirst_N70735 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N70762)) @
+              jfirst_N70762 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1

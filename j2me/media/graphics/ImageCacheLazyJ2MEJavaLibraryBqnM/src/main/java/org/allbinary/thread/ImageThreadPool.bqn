@@ -75,22 +75,22 @@ ImageThreadPool__new_3 ← {𝕊 ⟨p_poolName, p_numThreads, p_priority⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageThreadPool__m_runTask_1__pO ← {𝕊 ⟨this, p_task⟩:
+ImageThreadPool__m_runTask_1__pO__xRunnable ← {𝕊 ⟨this, p_task⟩:
   l_task ← 0
   jrval ← 0
   {𝕤
     l_task ↩ p_task
-    (ThreadPool__m_runTask_1__hO ⟨this, l_task⟩)
+    (ThreadPool__m_runTask_1__hO__xRunnable ⟨this, l_task⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageThreadPool__m_startTask_1__pO ← {𝕊 ⟨this, p_task⟩:
+ImageThreadPool__m_startTask_1__pO__xRunnable ← {𝕊 ⟨this, p_task⟩:
   l_task ← 0
   l_task ↩ p_task
   0
 }
-ImageThreadPool__m_completedTask_1__pO ← {𝕊 ⟨this, p_task⟩:
+ImageThreadPool__m_completedTask_1__pO__xRunnable ← {𝕊 ⟨this, p_task⟩:
   l_task ← 0
   l_task ↩ p_task
   0

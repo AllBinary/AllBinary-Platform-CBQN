@@ -142,7 +142,7 @@ MyCanvasEventService__s_addListener_1__pO ← {𝕊 ⟨p_listener⟩:
   {𝕤
     (MyCanvasEventService__clinit ⟨⟩)
     l_listener ↩ p_listener
-    (Jm_add_2__hOO ⟨(MyCanvasEventService__sget_listenerList ⟨⟩), (Jr_classNameOf ⟨l_listener⟩), l_listener⟩)
+    (Jm_add_2__hOO__xClass_EventListener ⟨(MyCanvasEventService__sget_listenerList ⟨⟩), (Jr_classNameOf ⟨l_listener⟩), l_listener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -153,7 +153,7 @@ MyCanvasEventService__s_removeListener_1__pO ← {𝕊 ⟨p_listener⟩:
   {𝕤
     (MyCanvasEventService__clinit ⟨⟩)
     l_listener ↩ p_listener
-    (Jm_remove_2__hOO ⟨(MyCanvasEventService__sget_listenerList ⟨⟩), (Jr_classNameOf ⟨l_listener⟩), l_listener⟩)
+    (Jm_remove_2__hOO__xClass_EventListener ⟨(MyCanvasEventService__sget_listenerList ⟨⟩), (Jr_classNameOf ⟨l_listener⟩), l_listener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -186,43 +186,43 @@ MyCanvasEventService__s_fire_1__pO ← {𝕊 ⟨p_evt⟩:
                     ((Jm_compareTo_1__hS ⟨(Jm_getCommand_0 ⟨l_evt⟩), (MyCanvasEventService__sget_EXPLODE ⟨⟩)⟩) = 0) ◶ ⟨{𝕤
                       ((Jm_compareTo_1__hS ⟨(Jm_getCommand_0 ⟨l_evt⟩), (MyCanvasEventService__sget_AUTOEXPLODE ⟨⟩)⟩) = 0) ◶ ⟨{𝕤
                         {𝕤
-                          (Jm_center_1__hO ⟨(Jr_aget ⟨l_listeners, (Ji ⟨(l_i + 1)⟩)⟩), l_evt⟩)
+                          (Jm_center_1__hO__xMyCanvasEvent ⟨(Jr_aget ⟨l_listeners, (Ji ⟨(l_i + 1)⟩)⟩), l_evt⟩)
                           {𝕤
                             "jB" ! 0
                           }⍟(jexc ≠ 0) @
                         }⍟((Jm_compareTo_1__hS ⟨(Jm_getCommand_0 ⟨l_evt⟩), (MyCanvasEventService__sget_CENTER ⟨⟩)⟩) = 0) @
                       }, {𝕤
-                        (Jm_autoExplode_1__hO ⟨(Jr_aget ⟨l_listeners, (Ji ⟨(l_i + 1)⟩)⟩), l_evt⟩)
+                        (Jm_autoExplode_1__hO__xMyCanvasEvent ⟨(Jr_aget ⟨l_listeners, (Ji ⟨(l_i + 1)⟩)⟩), l_evt⟩)
                         {𝕤
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
                       }⟩ @
                     }, {𝕤
-                      (Jm_explode_1__hO ⟨(Jr_aget ⟨l_listeners, (Ji ⟨(l_i + 1)⟩)⟩), l_evt⟩)
+                      (Jm_explode_1__hO__xMyCanvasEvent ⟨(Jr_aget ⟨l_listeners, (Ji ⟨(l_i + 1)⟩)⟩), l_evt⟩)
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
                     }⟩ @
                   }, {𝕤
-                    (Jm_rotate_1__hO ⟨(Jr_aget ⟨l_listeners, (Ji ⟨(l_i + 1)⟩)⟩), l_evt⟩)
+                    (Jm_rotate_1__hO__xMyCanvasEvent ⟨(Jr_aget ⟨l_listeners, (Ji ⟨(l_i + 1)⟩)⟩), l_evt⟩)
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
                   }⟩ @
                 }, {𝕤
-                  (Jm_select_1__hO ⟨(Jr_aget ⟨l_listeners, (Ji ⟨(l_i + 1)⟩)⟩), l_evt⟩)
+                  (Jm_select_1__hO__xMyCanvasEvent ⟨(Jr_aget ⟨l_listeners, (Ji ⟨(l_i + 1)⟩)⟩), l_evt⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⟩ @
               }, {𝕤
-                (Jm_duplicate_1__hO ⟨(Jr_aget ⟨l_listeners, (Ji ⟨(l_i + 1)⟩)⟩), l_evt⟩)
+                (Jm_duplicate_1__hO__xMyCanvasEvent ⟨(Jr_aget ⟨l_listeners, (Ji ⟨(l_i + 1)⟩)⟩), l_evt⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
               }⟩ @
             }, {𝕤
-              (Jm_delete_1__hO ⟨(Jr_aget ⟨l_listeners, (Ji ⟨(l_i + 1)⟩)⟩), l_evt⟩)
+              (Jm_delete_1__hO__xMyCanvasEvent ⟨(Jr_aget ⟨l_listeners, (Ji ⟨(l_i + 1)⟩)⟩), l_evt⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @

@@ -71,13 +71,13 @@ RTSLayerHudPaintable__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerHudPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (SelectionHudPaintable__m_updateMeasurement_1__hO ⟨this, l_graphics⟩)
+    (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     l_font ↩ (Jm_getFont_0 ⟨l_graphics⟩)
     "jR" ! 0 = jexc
@@ -106,23 +106,23 @@ RTSLayerHudPaintable__m_updateSelectionInfo_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+RTSLayerHudPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N77858 ← 0
+  jfirst_N77873 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (SelectionHudPaintable__m_paint_1__hO ⟨this, l_graphics⟩)
+    (SelectionHudPaintable__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨(RTSLayerHudPaintable__uget_weaponProperties ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N77858 ↩ 1
+    jfirst_N77873 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77858)) @
-    jfirst_N77858 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N77873)) @
+    jfirst_N77873 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -132,8 +132,8 @@ RTSLayerHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77858)) @
-            jfirst_N77858 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N77873)) @
+            jfirst_N77873 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -142,7 +142,7 @@ RTSLayerHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerHudPaintable__m_setRtsLayer_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   l_rtsLayer ↩ p_rtsLayer
   (RTSLayerHudPaintable__uset_rtsLayer ⟨this, l_rtsLayer⟩)

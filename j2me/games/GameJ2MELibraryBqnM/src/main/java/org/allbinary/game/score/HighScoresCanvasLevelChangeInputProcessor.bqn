@@ -64,7 +64,7 @@ HighScoresCanvasLevelChangeInputProcessor__new_1 ← {𝕊 ⟨p_highScoresCanvas
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -99,7 +99,7 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0 ← {𝕊 ⟨this⟩:
   l_list ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N79925 ← 0
+  jfirst_N80030 ← 0
   l_anyType ← 0
   l_key ← 0
   jrval ← 0
@@ -109,11 +109,11 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨l_list⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N79925 ↩ 1
+    jfirst_N80030 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N79925)) @
-    jfirst_N79925 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N80030)) @
+    jfirst_N80030 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -121,7 +121,7 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_key ↩ (GameKeyEventUtil__s_getKey_1__hO ⟨l_anyType⟩)
+          l_key ↩ (GameKeyEventUtil__s_getKey_1__hO__xAny ⟨l_anyType⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -144,8 +144,8 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N79925)) @
-            jfirst_N79925 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N80030)) @
+            jfirst_N80030 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -156,14 +156,14 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_width ← 0
   l_topScoresWidth ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     l_width ↩ (Jm_getLastWidth_0 ⟨(HighScoresCanvasLevelChangeInputProcessor__uget_displayInfoSingleton ⟨this⟩)⟩)
     "jR" ! 0 = jexc

@@ -44,7 +44,7 @@ PreciseConstantVelocityMovement__new_2 ← {𝕊 ⟨p_basicDecimal, p_velocityPr
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PreciseConstantVelocityMovement__m_init_3__pOII ← {𝕊 ⟨this, p_speedBasicDecimal, p_angle, p_otherAngle⟩:
+PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int ← {𝕊 ⟨this, p_speedBasicDecimal, p_angle, p_otherAngle⟩:
   l_speedBasicDecimal ← 0
   l_angle ← 0
   l_otherAngle ← 0
@@ -53,7 +53,7 @@ PreciseConstantVelocityMovement__m_init_3__pOII ← {𝕊 ⟨this, p_speedBasicD
   l_otherAngle ↩ p_otherAngle
   0
 }
-PreciseConstantVelocityMovement__m_process_1__pO ← {𝕊 ⟨this, p_layer⟩:
+PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer ← {𝕊 ⟨this, p_layer⟩:
   l_layer ← 0
   l_mathUtil ← 0
   l_velocityProperties ← 0

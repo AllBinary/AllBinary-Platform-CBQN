@@ -62,7 +62,7 @@ ItemIndexDx__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ItemIndexDx__clinit ⟨⟩)
   (ItemIndexDx__sget_instance ⟨⟩)
 }
-ItemIndexDx__m_getDx_4__pIOII ← {𝕊 ⟨this, p_index, p_item, p_dx, p_dy⟩:
+ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int ← {𝕊 ⟨this, p_index, p_item, p_dx, p_dy⟩:
   l_index ← 0
   l_item ← 0
   l_dx ← 0

@@ -61,14 +61,14 @@ TechRTSFormInput__new_1 ← {𝕊 ⟨p_groupInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
+TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
   l_allBinaryGameLayerManager ← 0
   l_geographicMapCompositeInterface ← 0
   l_geographicMapInterface ← 0
   jrval ← 0
   {𝕤
     l_allBinaryGameLayerManager ↩ p_allBinaryGameLayerManager
-    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO ⟨this, l_allBinaryGameLayerManager⟩)
+    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ⟨this, l_allBinaryGameLayerManager⟩)
     "jR" ! 0 = jexc
     l_geographicMapCompositeInterface ↩ l_allBinaryGameLayerManager
     l_geographicMapInterface ↩ (Jr_aget ⟨(Jm_getGeographicMapInterface_0 ⟨l_geographicMapCompositeInterface⟩), 0⟩)
@@ -78,7 +78,7 @@ TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allB
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TechRTSFormInput__m_processGameSpecific_5__pOOOOI ← {𝕊 ⟨this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex⟩:
+TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ← {𝕊 ⟨this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex⟩:
   l_associatedRtsLayer ← 0
   l_rtsPlayerLayerInterface ← 0
   l_layerManager ← 0
@@ -97,7 +97,7 @@ TechRTSFormInput__m_processGameSpecific_5__pOOOOI ← {𝕊 ⟨this, p_associate
     l_layerManager ↩ p_layerManager
     l_item ↩ p_item
     l_itemIndex ↩ p_itemIndex
-    (RTSFormInput__m_process_1__hO ⟨this, l_layerManager⟩)
+    (RTSFormInput__m_process_1__hO__xAllBinaryLayerManager ⟨this, l_layerManager⟩)
     "jR" ! 0 = jexc
     l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc

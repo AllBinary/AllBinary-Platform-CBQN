@@ -86,7 +86,7 @@ MusicManager__m_startNewSong_0 ← {𝕊 ⟨this⟩:
     {𝕤
       l_randomSongSound ↩ (Jm_getRandom_1__hO ⟨(MusicManager__uget_basicArrayListUtil ⟨this⟩), (MusicManager__uget_songList ⟨this⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_nextSong_3__hOII ⟨this, l_randomSongSound, 0, 0⟩)
+      (Jm_nextSong_3__hOII__xSound_int_int ⟨this, l_randomSongSound, 0, 0⟩)
       "jR" ! 0 = jexc
     }⍟(=´ ⟨(MusicManager__uget_nextSongSound ⟨this⟩), (NoSound__s_getInstance_0 ⟨⟩)⟩) @
     (Jm_process_0 ⟨this⟩)
@@ -94,7 +94,7 @@ MusicManager__m_startNewSong_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MusicManager__m_nextSong_3__pOII ← {𝕊 ⟨this, p_nextSongSound, p_leftVolume, p_rightVolume⟩:
+MusicManager__m_nextSong_3__pOII__xSound_int_int ← {𝕊 ⟨this, p_nextSongSound, p_leftVolume, p_rightVolume⟩:
   l_nextSongSound ← 0
   l_leftVolume ← 0
   l_rightVolume ← 0
@@ -166,7 +166,7 @@ MusicManager__m_process_0 ← {𝕊 ⟨this⟩:
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_addPlayerListener_1__hO ⟨(Jm_getPlayerP_0 ⟨(MusicManager__uget_currentSongSound ⟨this⟩)⟩), (MusicManager__uget_playerListener ⟨this⟩)⟩)
+              (Jm_addPlayerListener_1__hO__xPlayerListener ⟨(Jm_getPlayerP_0 ⟨(MusicManager__uget_currentSongSound ⟨this⟩)⟩), (MusicManager__uget_playerListener ⟨this⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -211,7 +211,7 @@ MusicManager__m_process_0 ← {𝕊 ⟨this⟩:
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_waitForStateChange_2__hOO ⟨this, l_endingCurrentSongSound, l_startingCurrentSongSound⟩)
+                  (Jm_waitForStateChange_2__hOO__xSound_Sound ⟨this, l_endingCurrentSongSound, l_startingCurrentSongSound⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -229,7 +229,7 @@ MusicManager__m_process_0 ← {𝕊 ⟨this⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_waitForStateChange_2__hOO ⟨this, l_endingCurrentSongSound, l_startingCurrentSongSound⟩)
+                (Jm_waitForStateChange_2__hOO__xSound_Sound ⟨this, l_endingCurrentSongSound, l_startingCurrentSongSound⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -257,7 +257,7 @@ MusicManager__m_process_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MusicManager__m_waitForStateChange_2__pOO ← {𝕊 ⟨this, p_endingCurrentSongSound, p_startingCurrentSongSound⟩:
+MusicManager__m_waitForStateChange_2__pOO__xSound_Sound ← {𝕊 ⟨this, p_endingCurrentSongSound, p_startingCurrentSongSound⟩:
   l_endingCurrentSongSound ← 0
   l_startingCurrentSongSound ← 0
   jrval ← 0
@@ -312,7 +312,7 @@ MusicManager__m_stop_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_END ⟨(MusicManager__uget_commonStrings ⟨this⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_currentSongSound⟩)⟩)⟩), this, (Jgetf_END ⟨(MusicManager__uget_commonStrings ⟨this⟩)⟩)⟩)
+          (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_END ⟨(MusicManager__uget_commonStrings ⟨this⟩)⟩)⟩), (Jm_toString_1__hO__xSound ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_currentSongSound⟩)⟩)⟩), this, (Jgetf_END ⟨(MusicManager__uget_commonStrings ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -327,9 +327,9 @@ MusicManager__m_stop_0 ← {𝕊 ⟨this⟩:
       l_resource ↩ (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)
       "jR" ! 0 = jexc
       {𝕤
-        l_resource ↩ (Jm_getResource_0 ⟨l_currentSongSound⟩)
+        l_resource ↩ (Jm_getResource_0 ⟨(MusicManager__uget_currentSongSound ⟨this⟩)⟩)
         "jR" ! 0 = jexc
-      }⍟(≠´ ⟨l_currentSongSound, (NoSound__s_getInstance_0 ⟨⟩)⟩) @
+      }⍟(≠´ ⟨(MusicManager__uget_currentSongSound ⟨this⟩), (NoSound__s_getInstance_0 ⟨⟩)⟩) @
       (PreLogUtil__s_putOE_4__hSOSU ⟨(Jr_concat ⟨(Jgetf_EXCEPTION_LABEL ⟨(MusicManager__uget_commonStrings ⟨this⟩)⟩), l_resource⟩), this, (Jgetf_END ⟨(MusicManager__uget_commonStrings ⟨this⟩)⟩), l_e⟩)
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
@@ -353,30 +353,31 @@ MusicManagerPlayerListener__clinit ← {𝕊 ⟨⟩:
 MusicManagerPlayerListener__initFields ← {𝕊 ⟨this⟩:
   0
 }
-MusicManager__init_1 ← {𝕊 ⟨this, p_musicManager⟩:
+MusicManagerPlayerListener__init_2 ← {𝕊 ⟨this, p_jouter, p_musicManager⟩:
   l_musicManager ← 0
   jrval ← 0
   {𝕤
+    (MusicManagerPlayerListener__uset_jouter ⟨this, p_jouter⟩)
     l_musicManager ↩ p_musicManager
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (MusicManager__initFields ⟨this⟩)
-    (MusicManager__uset_musicManager ⟨this, l_musicManager⟩)
+    (MusicManagerPlayerListener__initFields ⟨this⟩)
+    (MusicManagerPlayerListener__uset_musicManager ⟨this, l_musicManager⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MusicManager__new_1 ← {𝕊 ⟨p_musicManager⟩:
+MusicManagerPlayerListener__new_2 ← {𝕊 ⟨p_jouter, p_musicManager⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (MusicManager__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_MusicManager, jsize_MusicManager⟩)
-    (MusicManager__init_1 ⟨this, p_musicManager⟩)
+    (MusicManagerPlayerListener__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_MusicManagerPlayerListener, jsize_MusicManagerPlayerListener⟩)
+    (MusicManagerPlayerListener__init_2 ⟨this, p_jouter, p_musicManager⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MusicManager__m_playerUpdate_3__pOSO ← {𝕊 ⟨this, p_player, p_event, p_eventData⟩:
+MusicManagerPlayerListener__m_playerUpdate_3__pOSO__xPlayer_String_Any ← {𝕊 ⟨this, p_player, p_event, p_eventData⟩:
   l_player ← 0
   l_event ← 0
   l_eventData ← 0
@@ -385,10 +386,10 @@ MusicManager__m_playerUpdate_3__pOSO ← {𝕊 ⟨this, p_player, p_event, p_eve
     l_player ↩ p_player
     l_event ↩ p_event
     l_eventData ↩ p_eventData
-    (PreLogUtil__s_put_3__hSOS ⟨l_event, this, (Jgetf_PROCESS ⟨(Jgetf_commonStrings ⟨(MusicManager__uget_musicManager ⟨this⟩)⟩)⟩)⟩)
+    (PreLogUtil__s_put_3__hSOS ⟨l_event, this, (Jgetf_PROCESS ⟨(Jgetf_commonStrings ⟨(MusicManagerPlayerListener__uget_musicManager ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_reset_0 ⟨(MusicManager__uget_musicManager ⟨this⟩)⟩)
+      (Jm_reset_0 ⟨(MusicManagerPlayerListener__uget_musicManager ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(((=´ ⟨l_event, (PlayerListener__sget_END_OF_MEDIA ⟨⟩)⟩) ◶ ⟨{𝕤 ⋄ (=´ ⟨l_event, (PlayerListener__sget_STOPPED ⟨⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤 ⋄ (=´ ⟨l_event, (PlayerListener__sget_CLOSED ⟨⟩)⟩)}, 1⟩ @) @
     0

@@ -327,7 +327,7 @@ DisplayInfoSingleton__m_add_1__pS ← {𝕊 ⟨this, p_reason⟩:
     "jR" ! 0 = jexc
     (Jm_delete_2__hII ⟨l_stringMaker, 0, (Jm_length_0 ⟨l_stringMaker⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_putF_3__hOOS ⟨(DisplayInfoSingleton__uget_logUtil ⟨this⟩), (Jm_toStringAppend_1__hO ⟨this, l_stringMaker⟩), this, (DisplayInfoSingleton__uget_FIRE_METHOD_NAME ⟨this⟩)⟩)
+    (Jm_putF_3__hOOS ⟨(DisplayInfoSingleton__uget_logUtil ⟨this⟩), (Jm_toStringAppend_1__hO__xStringMaker ⟨this, l_stringMaker⟩), this, (DisplayInfoSingleton__uget_FIRE_METHOD_NAME ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hS ⟨(DisplayInfoSingleton__uget_list ⟨this⟩), l_reason⟩)
     "jR" ! 0 = jexc
@@ -407,7 +407,7 @@ DisplayInfoSingleton__m_processForced_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DisplayInfoSingleton__m_update_2__pOS ← {𝕊 ⟨this, p_displayable, p_reason⟩:
+DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String ← {𝕊 ⟨this, p_displayable, p_reason⟩:
   l_displayable ← 0
   l_reason ← 0
   l_aLastWidth ← 0
@@ -524,10 +524,10 @@ DisplayInfoSingleton__m_toString_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_stringBuffer ↩ (StringMaker__new_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_toStringAppend_1__hO ⟨this, l_stringBuffer⟩)
+    (Jm_toStringAppend_1__hO__xStringMaker ⟨this, l_stringBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DisplayInfoSingleton__m_toStringAppend_1__pO ← {𝕊 ⟨this, p_stringBuffer⟩:
+DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker ← {𝕊 ⟨this, p_stringBuffer⟩:
   l_stringBuffer ← 0
   jrval ← 0
   {𝕤
@@ -635,7 +635,7 @@ DisplayInfoSingleton__m_setCustom_2__pII ← {𝕊 ⟨this, p_width, p_height⟩
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DisplayInfoSingleton__m_setScalableListener_1__pO ← {𝕊 ⟨this, p_scalableListener⟩:
+DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable ← {𝕊 ⟨this, p_scalableListener⟩:
   l_scalableListener ← 0
   l_scalableListener ↩ p_scalableListener
   (DisplayInfoSingleton__uset_scalableListener ⟨this, l_scalableListener⟩)

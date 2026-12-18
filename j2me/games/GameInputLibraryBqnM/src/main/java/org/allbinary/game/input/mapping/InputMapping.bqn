@@ -79,7 +79,7 @@ InputMapping__m_removeAll_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputMapping__m_remove_2__pOO ← {𝕊 ⟨this, p_input, p_mappedToInput⟩:
+InputMapping__m_remove_2__pOO__xInput_Input ← {𝕊 ⟨this, p_input, p_mappedToInput⟩:
   l_input ← 0
   l_mappedToInput ← 0
   l_stringBuffer ← 0
@@ -95,43 +95,43 @@ InputMapping__m_remove_2__pOO ← {𝕊 ⟨this, p_input, p_mappedToInput⟩:
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jgetf_START_LABEL ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO ⟨l_stringUtil, l_input⟩)⟩)
+    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO__xInput ⟨l_stringUtil, l_input⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_b94c0891000282f6"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO ⟨l_stringUtil, l_mappedToInput⟩)⟩)
+    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO__xInput ⟨l_stringUtil, l_mappedToInput⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(InputMapping__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_c2b6d66bd90dd495"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_list ↩ (Jm_getMappedInput_1__hO ⟨this, l_input⟩)
+    l_list ↩ (Jm_getMappedInput_1__hO__xInput ⟨this, l_input⟩)
     "jR" ! 0 = jexc
-    (0 ≠ (Jm_contains_1__hO ⟨l_list, l_mappedToInput⟩)) ◶ ⟨{𝕤
+    (0 ≠ (Jm_contains_1__hO__xInput ⟨l_list, l_mappedToInput⟩)) ◶ ⟨{𝕤
       (Jm_delete_2__hII ⟨l_stringBuffer, 0, (Jm_length_0 ⟨l_stringBuffer⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_0b86e18ba190b64d"⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO ⟨l_stringUtil, l_input⟩)⟩)
+      (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO__xInput ⟨l_stringUtil, l_input⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_b94c0891000282f6"⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO ⟨l_stringUtil, l_mappedToInput⟩)⟩)
+      (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO__xInput ⟨l_stringUtil, l_mappedToInput⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_putF_3__hSOS ⟨(InputMapping__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_c2b6d66bd90dd495"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }, {𝕤
-      (Jm_remove_1__hO ⟨l_list, l_mappedToInput⟩)
+      (Jm_remove_1__hO__xInput ⟨l_list, l_mappedToInput⟩)
       "jR" ! 0 = jexc
-      (Jm_remove_1__hO ⟨(InputMapping__uget_mappedList ⟨this⟩), l_mappedToInput⟩)
+      (Jm_remove_1__hO__xInput ⟨(InputMapping__uget_mappedList ⟨this⟩), l_mappedToInput⟩)
       "jR" ! 0 = jexc
       (Jm_delete_2__hII ⟨l_stringBuffer, 0, (Jm_length_0 ⟨l_stringBuffer⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_369d7b4b413e51f6"⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO ⟨l_stringUtil, l_input⟩)⟩)
+      (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO__xInput ⟨l_stringUtil, l_input⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_b94c0891000282f6"⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO ⟨l_stringUtil, l_mappedToInput⟩)⟩)
+      (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO__xInput ⟨l_stringUtil, l_mappedToInput⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_putF_3__hSOS ⟨(InputMapping__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_c2b6d66bd90dd495"⟩)⟩)⟩)
       "jR" ! 0 = jexc
@@ -139,7 +139,7 @@ InputMapping__m_remove_2__pOO ← {𝕊 ⟨this, p_input, p_mappedToInput⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputMapping__m_addMapping_1__pO ← {𝕊 ⟨this, p_inputToGameKeyMapping⟩:
+InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping ← {𝕊 ⟨this, p_inputToGameKeyMapping⟩:
   l_inputToGameKeyMapping ← 0
   jrval ← 0
   {𝕤
@@ -149,7 +149,7 @@ InputMapping__m_addMapping_1__pO ← {𝕊 ⟨this, p_inputToGameKeyMapping⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputMapping__m_add_2__pOO ← {𝕊 ⟨this, p_input, p_mappedToInput⟩:
+InputMapping__m_add_2__pOO__xInput_Input ← {𝕊 ⟨this, p_input, p_mappedToInput⟩:
   l_input ← 0
   l_mappedToInput ← 0
   l_list ← 0
@@ -157,37 +157,37 @@ InputMapping__m_add_2__pOO ← {𝕊 ⟨this, p_input, p_mappedToInput⟩:
   {𝕤
     l_input ↩ p_input
     l_mappedToInput ↩ p_mappedToInput
-    l_list ↩ (Jm_getMappedInput_1__hO ⟨this, l_input⟩)
+    l_list ↩ (Jm_getMappedInput_1__hO__xInput ⟨this, l_input⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_add_1__hO ⟨l_list, l_mappedToInput⟩)
+      (Jm_add_1__hO__xInput ⟨l_list, l_mappedToInput⟩)
       "jR" ! 0 = jexc
-      (Jm_add_1__hO ⟨(InputMapping__uget_mappedList ⟨this⟩), l_mappedToInput⟩)
+      (Jm_add_1__hO__xInput ⟨(InputMapping__uget_mappedList ⟨this⟩), l_mappedToInput⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨l_list, l_mappedToInput⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xInput ⟨l_list, l_mappedToInput⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputMapping__m_isMapped_1__pO ← {𝕊 ⟨this, p_input⟩:
+InputMapping__m_isMapped_1__pO__xInput ← {𝕊 ⟨this, p_input⟩:
   l_input ← 0
   l_input ↩ p_input
-  (Jm_contains_1__hO ⟨(InputMapping__uget_mappedList ⟨this⟩), l_input⟩)
+  (Jm_contains_1__hO__xInput ⟨(InputMapping__uget_mappedList ⟨this⟩), l_input⟩)
 }
-InputMapping__m_getMappedInput_1__pO ← {𝕊 ⟨this, p_id⟩:
+InputMapping__m_getMappedInput_1__pO__xInput ← {𝕊 ⟨this, p_id⟩:
   l_id ← 0
   l_mappingInputCanBeNullList ← 0
   l_list ← 0
   jrval ← 0
   {𝕤
     l_id ↩ p_id
-    l_mappingInputCanBeNullList ↩ (Jm_get_1__hO ⟨(InputMapping__uget_hashtable ⟨this⟩), l_id⟩)
+    l_mappingInputCanBeNullList ↩ (Jm_get_1__hO__xInput ⟨(InputMapping__uget_hashtable ⟨this⟩), l_id⟩)
     "jR" ! 0 = jexc
     (l_mappingInputCanBeNullList = 0) ◶ ⟨{𝕤
       l_mappingInputCanBeNullList
     }, {𝕤
       l_list ↩ (BasicArrayListD__new_0 ⟨⟩)
       "jR" ! 0 = jexc
-      (Jm_put_2__hOO ⟨(InputMapping__uget_hashtable ⟨this⟩), l_id, l_list⟩)
+      (Jm_put_2__hOO__xInput_BasicArrayList ⟨(InputMapping__uget_hashtable ⟨this⟩), l_id, l_list⟩)
       "jR" ! 0 = jexc
       l_list
     }⟩ @

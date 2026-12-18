@@ -92,7 +92,7 @@ LicenseRegistrationUtil__s_process_2__pOS ← {𝕊 ⟨p_abeClientInformation, p
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_get_1__hO ⟨(XmlRpcRemoteLicenseRegistrationClient__new_1 ⟨l_abeClientInformation⟩), l_hashtable⟩)
+          (Jm_get_1__hO__xABHashtable ⟨(XmlRpcRemoteLicenseRegistrationClient__new_1 ⟨l_abeClientInformation⟩), l_hashtable⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

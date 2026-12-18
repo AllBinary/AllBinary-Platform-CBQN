@@ -71,7 +71,7 @@ PaymentGatewayComponent__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_domNodeInterface ↩ (Jm_getInstance_1__hO ⟨l_paymentGatewayDomNodeFactoryInterface, (PaymentGatewayComponent__uget_paymentGatewayInterface ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addDomNodeInterface_1__hO ⟨this, l_domNodeInterface⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, l_domNodeInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

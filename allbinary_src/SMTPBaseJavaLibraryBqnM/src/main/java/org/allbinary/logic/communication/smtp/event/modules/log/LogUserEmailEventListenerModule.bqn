@@ -54,7 +54,7 @@ LogUserEmailEventListenerModule__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO ← {𝕊 ⟨this, p_userEmailInfoEvent⟩:
+LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent ← {𝕊 ⟨this, p_userEmailInfoEvent⟩:
   l_userEmailInfoEvent ← 0
   l_message ← 0
   jrval ← 0

@@ -66,7 +66,7 @@ BasicTerrainInfo__new_1 ← {𝕊 ⟨p_angle⟩:
 BasicTerrainInfo__m_getAngle_0 ← {𝕊 ⟨this⟩:
   (BasicTerrainInfo__uget_angle ⟨this⟩)
 }
-BasicTerrainInfo__m_setAngle_1__pO ← {𝕊 ⟨this, p_angle⟩:
+BasicTerrainInfo__m_setAngle_1__pO__xAngle ← {𝕊 ⟨this, p_angle⟩:
   l_angle ← 0
   l_angle ↩ p_angle
   (BasicTerrainInfo__uset_angle ⟨this, l_angle⟩)

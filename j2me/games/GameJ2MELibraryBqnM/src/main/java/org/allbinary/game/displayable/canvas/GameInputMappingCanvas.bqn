@@ -129,7 +129,7 @@ GameInputMappingCanvas__m_close_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInputMappingCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   jrval ← 0
   {𝕤
@@ -142,7 +142,7 @@ GameInputMappingCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩
     "jR" ! 0 = jexc
     (Jm_addCommand_1__hU ⟨this, (GameInputMappingInstructionsCanvas__sget_DISPLAY ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCommandListener_1__hO ⟨this, l_cmdListener⟩)
+    (Jm_setCommandListener_1__hO__xCommandListener ⟨this, l_cmdListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -213,7 +213,7 @@ GameInputMappingCanvas__m_addGameKey_2__pIZ ← {𝕊 ⟨this, p_keyCode, p_repe
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_processInputMapping_2__hOO ⟨this, l_gameKey, l_input⟩)
+          (Jm_processInputMapping_2__hOO__xGameKey_Input ⟨this, l_gameKey, l_input⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -233,7 +233,7 @@ GameInputMappingCanvas__m_addGameKey_2__pIZ ← {𝕊 ⟨this, p_keyCode, p_repe
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInputMappingCanvas__m_processInputMapping_2__pOO ← {𝕊 ⟨this, p_gameKey, p_input⟩:
+GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input ← {𝕊 ⟨this, p_gameKey, p_input⟩:
   l_gameKey ← 0
   l_input ← 0
   l_stringBuffer ← 0
@@ -245,30 +245,30 @@ GameInputMappingCanvas__m_processInputMapping_2__pOO ← {𝕊 ⟨this, p_gameKe
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_93415d61f66c806e"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO ⟨(GameInputMappingCanvas__uget_stringUtil ⟨this⟩), l_gameKey⟩)⟩)
+    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO__xGameKey ⟨(GameInputMappingCanvas__uget_stringUtil ⟨this⟩), l_gameKey⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_585714383829d4ee"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO ⟨(GameInputMappingCanvas__uget_stringUtil ⟨this⟩), l_input⟩)⟩)
+    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO__xInput ⟨(GameInputMappingCanvas__uget_stringUtil ⟨this⟩), l_input⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(GameInputMappingCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, (Jgetf_PROCESS ⟨(GameInputMappingCanvas__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (≠´ ⟨(GameInputMappingCanvas__uget_selectedGameKey ⟨this⟩), (GameInputMappingCanvas__uget_NONE ⟨this⟩)⟩) ◶ ⟨{𝕤
-      (Jm_setSelectedAction_1__hO ⟨this, l_gameKey⟩)
+      (Jm_setSelectedAction_1__hO__xGameKey ⟨this, l_gameKey⟩)
       "jR" ! 0 = jexc
     }, {𝕤
-      (Jm_gameActionCrud_2__hOO ⟨this, l_gameKey, l_input⟩)
+      (Jm_gameActionCrud_2__hOO__xGameKey_Input ⟨this, l_gameKey, l_input⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInputMappingCanvas__m_setSelectedAction_1__pO ← {𝕊 ⟨this, p_gameKey⟩:
+GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey ← {𝕊 ⟨this, p_gameKey⟩:
   l_gameKey ← 0
   jrval ← 0
   {𝕤
     l_gameKey ↩ p_gameKey
-    (Jm_putF_3__hSOS ⟨(GameInputMappingCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_a73ca26510fbf00d"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(GameInputMappingCanvas__uget_stringUtil ⟨this⟩), l_gameKey⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_6cdf79cbe24dc9a3"⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(GameInputMappingCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_a73ca26510fbf00d"⟩)⟩)⟩), (Jm_toString_1__hO__xGameKey ⟨(GameInputMappingCanvas__uget_stringUtil ⟨this⟩), l_gameKey⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_6cdf79cbe24dc9a3"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (GameInputMappingCanvas__uset_selectedGameKey ⟨this, l_gameKey⟩)
     (GameInputMappingCanvas__uset_selectedInput ⟨this, (GameInputMappingCanvas__uget_NONE ⟨this⟩)⟩)
@@ -279,7 +279,7 @@ GameInputMappingCanvas__m_setSelectedAction_1__pO ← {𝕊 ⟨this, p_gameKey�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInputMappingCanvas__m_gameActionCrud_2__pOO ← {𝕊 ⟨this, p_gameKey, p_input⟩:
+GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input ← {𝕊 ⟨this, p_gameKey, p_input⟩:
   l_gameKey ← 0
   l_input ← 0
   l_stringBuffer ← 0
@@ -302,8 +302,8 @@ GameInputMappingCanvas__m_gameActionCrud_2__pOO ← {𝕊 ⟨this, p_gameKey, p_
     (Jm_putF_3__hSOS ⟨(GameInputMappingCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_6eead135b90d8d35"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (=´ ⟨(GameInputMappingCanvas__uget_selectedInput ⟨this⟩), (GameInputMappingCanvas__uget_NONE ⟨this⟩)⟩) ◶ ⟨{𝕤
-      (0 ≠ (Jm_isDelete_1__hO ⟨(GameInputMappingCanvas__uget_inputMapping ⟨this⟩), l_input⟩)) ◶ ⟨{𝕤
-        (Jm_setSelectedAction_1__hO ⟨this, l_gameKey⟩)
+      (0 ≠ (Jm_isDelete_1__hO__xInput ⟨(GameInputMappingCanvas__uget_inputMapping ⟨this⟩), l_input⟩)) ◶ ⟨{𝕤
+        (Jm_setSelectedAction_1__hO__xGameKey ⟨this, l_gameKey⟩)
         "jR" ! 0 = jexc
       }, {𝕤
         (Jm_deleteCurrentMapping_0 ⟨this⟩)
@@ -312,13 +312,13 @@ GameInputMappingCanvas__m_gameActionCrud_2__pOO ← {𝕊 ⟨this, p_gameKey, p_
     }, {𝕤
       l_list ↩ (Jm_getMappedInput_1__hO ⟨(Jm_getInputMapping_0 ⟨(GameInputMappingCanvas__uget_inputMapping ⟨this⟩)⟩), (GameInputMappingCanvas__uget_selectedGameKey ⟨this⟩)⟩)
       "jR" ! 0 = jexc
-      l_isInputAlreadyMappedToSelectedAction ↩ (Jm_contains_1__hO ⟨l_list, l_input⟩)
+      l_isInputAlreadyMappedToSelectedAction ↩ (Jm_contains_1__hO__xInput ⟨l_list, l_input⟩)
       "jR" ! 0 = jexc
       (0 ≠ l_isInputAlreadyMappedToSelectedAction) ◶ ⟨{𝕤
-        (Jm_addNewMapping_2__hOO ⟨this, l_gameKey, l_input⟩)
+        (Jm_addNewMapping_2__hOO__xGameKey_Input ⟨this, l_gameKey, l_input⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        (Jm_putF_3__hSOS ⟨(GameInputMappingCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_7958fcb7433c9bd1"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(GameInputMappingCanvas__uget_stringUtil ⟨this⟩), l_input⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_6eead135b90d8d35"⟩)⟩)⟩)
+        (Jm_putF_3__hSOS ⟨(GameInputMappingCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_7958fcb7433c9bd1"⟩)⟩)⟩), (Jm_toString_1__hO__xInput ⟨(GameInputMappingCanvas__uget_stringUtil ⟨this⟩), l_input⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_6eead135b90d8d35"⟩)⟩)⟩)
         "jR" ! 0 = jexc
         (GameInputMappingCanvas__uset_selectedInput ⟨this, l_input⟩)
         (Jm_update_2__hOO ⟨(GameInputMappingCanvas__uget_helpPaintable ⟨this⟩), (GameInputMappingCanvas__uget_selectedGameKey ⟨this⟩), (GameInputMappingCanvas__uget_selectedInput ⟨this⟩)⟩)
@@ -330,7 +330,7 @@ GameInputMappingCanvas__m_gameActionCrud_2__pOO ← {𝕊 ⟨this, p_gameKey, p_
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInputMappingCanvas__m_addNewMapping_2__pOO ← {𝕊 ⟨this, p_gameKey, p_input⟩:
+GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input ← {𝕊 ⟨this, p_gameKey, p_input⟩:
   l_gameKey ← 0
   l_input ← 0
   l_METHOD_NAME ← 0
@@ -343,12 +343,12 @@ GameInputMappingCanvas__m_addNewMapping_2__pOO ← {𝕊 ⟨this, p_gameKey, p_i
     l_METHOD_NAME ↩ (Jr_str ⟨(Jr_lit ⟨"jls_a4087de2f979bb93"⟩)⟩)
     (Jm_putF_3__hSOS ⟨(GameInputMappingCanvas__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(GameInputMappingCanvas__uget_commonStrings ⟨this⟩)⟩), this, l_METHOD_NAME⟩)
     "jR" ! 0 = jexc
-    l_isInputAlreadyMapped ↩ (Jm_isMapped_1__hO ⟨(Jm_getInputMapping_0 ⟨(GameInputMappingCanvas__uget_inputMapping ⟨this⟩)⟩), l_input⟩)
+    l_isInputAlreadyMapped ↩ (Jm_isMapped_1__hO__xInput ⟨(Jm_getInputMapping_0 ⟨(GameInputMappingCanvas__uget_inputMapping ⟨this⟩)⟩), l_input⟩)
     "jR" ! 0 = jexc
-    ((0 ≠ (Jnot ⟨l_isInputAlreadyMapped⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_isSystemInput_1__hO ⟨(GameInputMappingCanvas__uget_inputMapping ⟨this⟩), l_input⟩)⟩))}⟩ @) ◶ ⟨{𝕤
+    ((0 ≠ (Jnot ⟨l_isInputAlreadyMapped⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_isSystemInput_1__hO__xInput ⟨(GameInputMappingCanvas__uget_inputMapping ⟨this⟩), l_input⟩)⟩))}⟩ @) ◶ ⟨{𝕤
       (Jm_putF_3__hSOS ⟨(GameInputMappingCanvas__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_5b7b31883e6f189e"⟩)⟩), this, l_METHOD_NAME⟩)
       "jR" ! 0 = jexc
-      (Jm_setSelectedAction_1__hO ⟨this, l_gameKey⟩)
+      (Jm_setSelectedAction_1__hO__xGameKey ⟨this, l_gameKey⟩)
       "jR" ! 0 = jexc
     }, {𝕤
       l_stringBuffer ↩ (StringMaker__new_0 ⟨⟩)
@@ -432,18 +432,18 @@ GameInputMappingCanvas__m_update_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInputMappingCanvas__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+GameInputMappingCanvas__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(GameInputMappingCanvas__uget_colorFillPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(GameInputMappingCanvas__uget_colorFillPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(GameInputMappingCanvas__uget_helpPaintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(GameInputMappingCanvas__uget_helpPaintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(GameInputMappingCanvas__uget_paintable ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(GameInputMappingCanvas__uget_paintable ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (GameCommandCanvas__m_paint_1__hO ⟨this, l_graphics⟩)
+    (GameCommandCanvas__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

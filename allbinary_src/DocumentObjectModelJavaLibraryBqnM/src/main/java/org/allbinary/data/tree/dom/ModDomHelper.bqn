@@ -64,7 +64,7 @@ ModDomHelper__s_createTextNode_3__pOSS ← {𝕊 ⟨p_document, p_name, p_text�
     "jR" ! 0 = jexc
     l_newValueTextNode ↩ (Jm_createTextNode_1__hS ⟨l_document, l_text⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_newValueNode, l_newValueTextNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_newValueNode, l_newValueTextNode⟩)
     "jR" ! 0 = jexc
     l_newValueNode
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -75,7 +75,7 @@ ModDomHelper__s_createValueNode_2__pOS ← {𝕊 ⟨p_document, p_text⟩:
   (ModDomHelper__clinit ⟨⟩)
   l_document ↩ p_document
   l_text ↩ p_text
-  (ModDomHelper__s_createTextNode_3__hOSS ⟨l_document, (DomData__sget_VALUE ⟨⟩), l_text⟩)
+  (ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ⟨l_document, (DomData__sget_VALUE ⟨⟩), l_text⟩)
 }
 ModDomHelper__s_createNameNode_2__pOS ← {𝕊 ⟨p_document, p_text⟩:
   l_document ← 0
@@ -83,7 +83,7 @@ ModDomHelper__s_createNameNode_2__pOS ← {𝕊 ⟨p_document, p_text⟩:
   (ModDomHelper__clinit ⟨⟩)
   l_document ↩ p_document
   l_text ↩ p_text
-  (ModDomHelper__s_createTextNode_3__hOSS ⟨l_document, (DomData__sget_NAME ⟨⟩), l_text⟩)
+  (ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ⟨l_document, (DomData__sget_NAME ⟨⟩), l_text⟩)
 }
 ModDomHelper__s_createIndexNode_2__pOI ← {𝕊 ⟨p_document, p_index⟩:
   l_document ← 0
@@ -91,7 +91,7 @@ ModDomHelper__s_createIndexNode_2__pOI ← {𝕊 ⟨p_document, p_index⟩:
   (ModDomHelper__clinit ⟨⟩)
   l_document ↩ p_document
   l_index ↩ p_index
-  (ModDomHelper__s_createTextNode_3__hOSS ⟨l_document, (DomData__sget_INDEX ⟨⟩), (Jm_toString_0 ⟨(Integer__new_1 ⟨l_index⟩)⟩)⟩)
+  (ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ⟨l_document, (DomData__sget_INDEX ⟨⟩), (Jm_toString_0 ⟨(Integer__new_1 ⟨l_index⟩)⟩)⟩)
 }
 ModDomHelper__s_createNameValueNodes_4__pOSSS ← {𝕊 ⟨p_document, p_elementName, p_nameText, p_valueText⟩:
   l_document ← 0
@@ -108,9 +108,9 @@ ModDomHelper__s_createNameValueNodes_4__pOSSS ← {𝕊 ⟨p_document, p_element
     l_valueText ↩ p_valueText
     l_newNode ↩ (Jm_createElement_1__hS ⟨l_document, l_elementName⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_newNode, (ModDomHelper__s_createNameNode_2__hOS ⟨l_document, l_nameText⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_newNode, (ModDomHelper__s_createNameNode_2__hOS__xDocument_String ⟨l_document, l_nameText⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_newNode, (ModDomHelper__s_createValueNode_2__hOS ⟨l_document, l_valueText⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_newNode, (ModDomHelper__s_createValueNode_2__hOS__xDocument_String ⟨l_document, l_valueText⟩)⟩)
     "jR" ! 0 = jexc
     l_newNode
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -126,7 +126,7 @@ ModDomHelper__s_createNameValueNodes_3__pOSS ← {𝕊 ⟨p_document, p_elementN
     l_document ↩ p_document
     l_elementNameAndNameText ↩ p_elementNameAndNameText
     l_valueText ↩ p_valueText
-    l_newNode ↩ (ModDomHelper__s_createNameValueNodes_4__hOSSS ⟨l_document, l_elementNameAndNameText, l_elementNameAndNameText, l_valueText⟩)
+    l_newNode ↩ (ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String ⟨l_document, l_elementNameAndNameText, l_elementNameAndNameText, l_valueText⟩)
     "jR" ! 0 = jexc
     l_newNode
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -144,9 +144,9 @@ ModDomHelper__s_createNameValueIndexNodes_4__pOSIS ← {𝕊 ⟨p_document, p_el
     l_elementNameAndNameText ↩ p_elementNameAndNameText
     l_index ↩ p_index
     l_valueText ↩ p_valueText
-    l_newNode ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, l_elementNameAndNameText, l_valueText⟩)
+    l_newNode ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, l_elementNameAndNameText, l_valueText⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_newNode, (ModDomHelper__s_createIndexNode_2__hOI ⟨l_document, l_index⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_newNode, (ModDomHelper__s_createIndexNode_2__hOI__xDocument_int ⟨l_document, l_index⟩)⟩)
     "jR" ! 0 = jexc
     l_newNode
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -164,7 +164,7 @@ ModDomHelper__s_createNameValueNodes_3__pOSO ← {𝕊 ⟨p_document, p_rootNode
     l_hashMap ↩ p_hashMap
     l_node ↩ (Jm_createElement_1__hS ⟨l_document, l_rootNode⟩)
     "jR" ! 0 = jexc
-    (ModDomHelper__s_createNameValueNodes_3__hOOO ⟨l_document, l_node, l_hashMap⟩)
+    (ModDomHelper__s_createNameValueNodes_3__hOOO__xDocument_Node_HashMap ⟨l_document, l_node, l_hashMap⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 ModDomHelper__s_createNameValueNodes_3__pOOO ← {𝕊 ⟨p_document, p_node, p_hashMap⟩:
@@ -176,7 +176,7 @@ ModDomHelper__s_createNameValueNodes_3__pOOO ← {𝕊 ⟨p_document, p_node, p_
   l_keyArray ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N69600 ← 0
+  jfirst_N70728 ← 0
   l_objectKey ← 0
   l_name ← 0
   l_anyType ← 0
@@ -195,11 +195,11 @@ ModDomHelper__s_createNameValueNodes_3__pOOO ← {𝕊 ⟨p_document, p_node, p_
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_keyArray⟩)
     l_i ↩ 0
-    jfirst_N69600 ↩ 1
+    jfirst_N70728 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69600)) @
-    jfirst_N69600 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70728)) @
+    jfirst_N70728 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -208,44 +208,44 @@ ModDomHelper__s_createNameValueNodes_3__pOOO ← {𝕊 ⟨p_document, p_node, p_
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_name ↩ l_objectKey
-          l_anyType ↩ (Jm_get_1__hO ⟨l_hashMap, l_objectKey⟩)
+          l_anyType ↩ (Jm_get_1__hO__xAny ⟨l_hashMap, l_objectKey⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           (l_anyType = 0) ◶ ⟨{𝕤
             (0 ≠ (Jisa ⟨(Jclass ⟨l_anyType⟩), jcid_String⟩)) ◶ ⟨{𝕤
               (0 ≠ (Jisa ⟨(Jclass ⟨l_anyType⟩), jcid_HashMap⟩)) ◶ ⟨{𝕤
-                (Jthrow ⟨(Exception__new_1 ⟨(Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_e012f769eb0a05da"⟩)⟩), (ClassUtil__s_viewAll_2__hOS ⟨l_anyType, (Jgetf_NEW_LINE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)⟩)
+                (Jthrow ⟨(Exception__new_1 ⟨(Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_e012f769eb0a05da"⟩)⟩), (ClassUtil__s_viewAll_2__hOS__xAny_String ⟨l_anyType, (Jgetf_NEW_LINE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
               }, {𝕤
-                (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSO ⟨l_document, l_name, l_hashMap⟩)⟩)
+                (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, l_name, l_hashMap⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
               }⟩ @
             }, {𝕤
-              l_value ↩ (Jm_getNonNull_1__hO ⟨l_stringUtil, l_anyType⟩)
+              l_value ↩ (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, l_anyType⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, l_name, l_value⟩)⟩)
+              (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, l_name, l_value⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⟩ @
           }, {𝕤
             l_value ↩ (Jgetf_EMPTY_STRING ⟨l_stringUtil⟩)
-            (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, l_name, l_value⟩)⟩)
+            (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, l_name, l_value⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⟩ @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69600)) @
-            jfirst_N69600 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70728)) @
+            jfirst_N70728 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -263,7 +263,7 @@ ModDomHelper__s_createNameValueNodes_4__pOSSO ← {𝕊 ⟨p_document, p_rootNod
   l_node ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N70579 ← 0
+  jfirst_N71707 ← 0
   l_value ← 0
   jrval ← 0
   {𝕤
@@ -279,26 +279,26 @@ ModDomHelper__s_createNameValueNodes_4__pOSSO ← {𝕊 ⟨p_document, p_rootNod
     l_size ↩ (Jm_size_0 ⟨l_valueVector⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
-    jfirst_N70579 ↩ 1
+    jfirst_N71707 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70579)) @
-    jfirst_N70579 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71707)) @
+    jfirst_N71707 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
-          l_value ↩ (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hI ⟨l_valueVector, l_i⟩)⟩)
+          l_value ↩ (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hI ⟨l_valueVector, l_i⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, l_duplicateNodeName, l_value⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, l_duplicateNodeName, l_value⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70579)) @
-            jfirst_N70579 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71707)) @
+            jfirst_N71707 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -316,7 +316,7 @@ ModDomHelper__s_createNameValueIndexNodes_4__pOSSO ← {𝕊 ⟨p_document, p_ro
   l_node ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71072 ← 0
+  jfirst_N72200 ← 0
   l_value ← 0
   jrval ← 0
   {𝕤
@@ -332,26 +332,26 @@ ModDomHelper__s_createNameValueIndexNodes_4__pOSSO ← {𝕊 ⟨p_document, p_ro
     l_size ↩ (Jm_size_0 ⟨l_valueVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71072 ↩ 1
+    jfirst_N72200 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71072)) @
-    jfirst_N71072 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72200)) @
+    jfirst_N72200 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          l_value ↩ (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hI ⟨l_valueVector, l_index⟩)⟩)
+          l_value ↩ (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hI ⟨l_valueVector, l_index⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueIndexNodes_4__hOSIS ⟨l_document, l_duplicateNodeName, l_index, l_value⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueIndexNodes_4__hOSIS__xDocument_String_int_String ⟨l_document, l_duplicateNodeName, l_index, l_value⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71072)) @
-            jfirst_N71072 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72200)) @
+            jfirst_N72200 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -373,7 +373,7 @@ ModDomHelper__s_createNodeWithValueNodes_3__pOSO ← {𝕊 ⟨p_document, p_root
     l_hashMap ↩ p_hashMap
     l_node ↩ (Jm_createElement_1__hS ⟨l_document, l_rootNode⟩)
     "jR" ! 0 = jexc
-    (ModDomHelper__s_createNodeWithValueNodes_3__hOOO ⟨l_document, l_node, l_hashMap⟩)
+    (ModDomHelper__s_createNodeWithValueNodes_3__hOOO__xDocument_Node_HashMap ⟨l_document, l_node, l_hashMap⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 ModDomHelper__s_createNodeWithValueNodes_3__pOOO ← {𝕊 ⟨p_document, p_node, p_hashMap⟩:
@@ -385,7 +385,7 @@ ModDomHelper__s_createNodeWithValueNodes_3__pOOO ← {𝕊 ⟨p_document, p_node
   l_keyArray ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N71810 ← 0
+  jfirst_N72938 ← 0
   l_name ← 0
   l_anyType ← 0
   l_value ← 0
@@ -403,11 +403,11 @@ ModDomHelper__s_createNodeWithValueNodes_3__pOOO ← {𝕊 ⟨p_document, p_node
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_keyArray⟩)
     l_i ↩ 0
-    jfirst_N71810 ↩ 1
+    jfirst_N72938 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71810)) @
-    jfirst_N71810 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72938)) @
+    jfirst_N72938 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -419,18 +419,18 @@ ModDomHelper__s_createNodeWithValueNodes_3__pOOO ← {𝕊 ⟨p_document, p_node
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_value ↩ (Jm_getNonNull_1__hO ⟨l_stringUtil, l_anyType⟩)
+          l_value ↩ (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, l_anyType⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createTextNode_3__hOSS ⟨l_document, l_name, l_value⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ⟨l_document, l_name, l_value⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71810)) @
-            jfirst_N71810 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72938)) @
+            jfirst_N72938 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

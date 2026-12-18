@@ -235,7 +235,7 @@ UploadMediaSingleton__m_isWriterMedia_2__pSS ← {𝕊 ⟨this, p_mediaFileType,
   l_aMediaType ↩ p_aMediaType
   (Jm_isMedia_3__hSSO ⟨this, l_mediaFileType, l_aMediaType, (UploadMediaSingleton__uget_writerFileTypesHashMap ⟨this⟩)⟩)
 }
-UploadMediaSingleton__m_isMedia_3__pSSO ← {𝕊 ⟨this, p_mediaFileType, p_aMediaType, p_hashMap⟩:
+UploadMediaSingleton__m_isMedia_3__pSSO__xString_String_HashMap ← {𝕊 ⟨this, p_mediaFileType, p_aMediaType, p_hashMap⟩:
   l_mediaFileType ← 0
   l_aMediaType ← 0
   l_hashMap ← 0

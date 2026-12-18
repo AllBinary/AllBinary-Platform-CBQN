@@ -62,14 +62,14 @@ FontDebugFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (FontDebugFactory__clinit ⟨⟩)
   (FontDebugFactory__sget_instance ⟨⟩)
 }
-FontDebugFactory__m_setFont_2__pOO ← {𝕊 ⟨this, p_font, p_graphics⟩:
+FontDebugFactory__m_setFont_2__pOO__xFont_Graphics ← {𝕊 ⟨this, p_font, p_graphics⟩:
   l_font ← 0
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_font ↩ p_font
     l_graphics ↩ p_graphics
-    (Jm_setFont_1__hO ⟨l_graphics, l_font⟩)
+    (Jm_setFont_1__hO__xFont ⟨l_graphics, l_font⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

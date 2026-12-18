@@ -61,13 +61,13 @@ TouchButtonsPaintable__new_1 ← {𝕊 ⟨p_basicColor⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TouchButtonsPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+TouchButtonsPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_list ← 0
   l_touchButton ← 0
   l_index ← 0
-  jfirst_N68955 ← 0
-  jfirst_N69114 ← 0
+  jfirst_N68982 ← 0
+  jfirst_N69141 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
@@ -77,8 +77,8 @@ TouchButtonsPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     "jR" ! 0 = jexc
     l_touchButton ↩ 0
     l_index ↩ (Jm_size_0 ⟨l_list⟩)
-    jfirst_N68955 ↩ 1
-    jfirst_N68955 ↩ 0
+    jfirst_N68982 ↩ 1
+    jfirst_N68982 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -86,19 +86,19 @@ TouchButtonsPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_paint_1__hO ⟨l_touchButton, l_graphics⟩)
+          (Jm_paint_1__hO__xGraphics ⟨l_touchButton, l_graphics⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N68955 ↩ 0
+            jfirst_N68982 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
     l_index ↩ (Jm_size_0 ⟨l_list⟩)
-    jfirst_N69114 ↩ 1
-    jfirst_N69114 ↩ 0
+    jfirst_N69141 ↩ 1
+    jfirst_N69141 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -106,11 +106,11 @@ TouchButtonsPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_paintHint_1__hO ⟨l_touchButton, l_graphics⟩)
+          (Jm_paintHint_1__hO__xGraphics ⟨l_touchButton, l_graphics⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N69114 ↩ 0
+            jfirst_N69141 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

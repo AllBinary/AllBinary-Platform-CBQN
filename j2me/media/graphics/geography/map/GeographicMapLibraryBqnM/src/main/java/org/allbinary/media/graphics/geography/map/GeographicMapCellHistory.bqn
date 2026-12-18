@@ -85,7 +85,7 @@ GeographicMapCellHistory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellHistory__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -109,7 +109,7 @@ GeographicMapCellHistory__m_getTotalNotVisited_0 ← {𝕊 ⟨this⟩:
 GeographicMapCellHistory__m_getSize_0 ← {𝕊 ⟨this⟩:
   (Jm_size_0 ⟨(GeographicMapCellHistory__uget_list ⟨this⟩)⟩)
 }
-GeographicMapCellHistory__m_trackAll_1__pO ← {𝕊 ⟨this, p_list⟩:
+GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_size ← 0
   l_geographicMapCellPosition ← 0
@@ -138,7 +138,7 @@ GeographicMapCellHistory__m_trackAll_1__pO ← {𝕊 ⟨this, p_list⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_track_1__hO ⟨this, l_geographicMapCellPosition⟩)
+          (Jm_track_1__hO__xGeographicMapCellPosition ⟨this, l_geographicMapCellPosition⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -154,17 +154,17 @@ GeographicMapCellHistory__m_trackAll_1__pO ← {𝕊 ⟨this, p_list⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellHistory__m_track_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   jrval ← 0
   {𝕤
     l_geographicMapCellPosition ↩ p_geographicMapCellPosition
     {𝕤
-      (Jm_add_1__hO ⟨(GeographicMapCellHistory__uget_list ⟨this⟩), l_geographicMapCellPosition⟩)
+      (Jm_add_1__hO__xGeographicMapCellPosition ⟨(GeographicMapCellHistory__uget_list ⟨this⟩), l_geographicMapCellPosition⟩)
       "jR" ! 0 = jexc
       (Jm_add_1__hU ⟨(GeographicMapCellHistory__uget_visitedList ⟨this⟩), (Jgetf_FALSE ⟨(GeographicMapCellHistory__uget_booleanFactory ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(GeographicMapCellHistory__uget_list ⟨this⟩), l_geographicMapCellPosition⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xGeographicMapCellPosition ⟨(GeographicMapCellHistory__uget_list ⟨this⟩), l_geographicMapCellPosition⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -174,7 +174,7 @@ GeographicMapCellHistory__m_getTracked_0 ← {𝕊 ⟨this⟩:
 GeographicMapCellHistory__m_getVisited_0 ← {𝕊 ⟨this⟩:
   (GeographicMapCellHistory__uget_visitedList ⟨this⟩)
 }
-GeographicMapCellHistory__m_getAfterIfNotLast_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   l_localList ← 0
   l_index ← 0
@@ -182,7 +182,7 @@ GeographicMapCellHistory__m_getAfterIfNotLast_1__pO ← {𝕊 ⟨this, p_geograp
   {𝕤
     l_geographicMapCellPosition ↩ p_geographicMapCellPosition
     l_localList ↩ (GeographicMapCellHistory__uget_list ⟨this⟩)
-    l_index ↩ (Jm_indexOf_1__hO ⟨l_localList, l_geographicMapCellPosition⟩)
+    l_index ↩ (Jm_indexOf_1__hO__xGeographicMapCellPosition ⟨l_localList, l_geographicMapCellPosition⟩)
     "jR" ! 0 = jexc
     (>´ ⟨(Jm_size_0 ⟨l_localList⟩), (Ji ⟨(l_index + 1)⟩)⟩) ◶ ⟨{𝕤
       l_geographicMapCellPosition
@@ -275,7 +275,7 @@ GeographicMapCellHistory__m_getFirstUnvisitedIndex_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellHistory__m_getInPathButNotTracked_1__pO ← {𝕊 ⟨this, p_pathList⟩:
+GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_pathList⟩:
   l_pathList ← 0
   l_inPathButNotTrackedList ← 0
   l_localList ← 0
@@ -306,11 +306,11 @@ GeographicMapCellHistory__m_getInPathButNotTracked_1__pO ← {𝕊 ⟨this, p_pa
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_add_1__hO ⟨l_inPathButNotTrackedList, l_geographicMapCellPosition⟩)
+            (Jm_add_1__hO__xGeographicMapCellPosition ⟨l_inPathButNotTrackedList, l_geographicMapCellPosition⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-          }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨l_localList, l_geographicMapCellPosition⟩)⟩)) @
+          }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xGeographicMapCellPosition ⟨l_localList, l_geographicMapCellPosition⟩)⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
             }⍟(¬ (0 ≠ jfirst_N75744)) @
@@ -323,14 +323,14 @@ GeographicMapCellHistory__m_getInPathButNotTracked_1__pO ← {𝕊 ⟨this, p_pa
     l_inPathButNotTrackedList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellHistory__m_isVisited_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   l_index ← 0
   l_value ← 0
   jrval ← 0
   {𝕤
     l_geographicMapCellPosition ↩ p_geographicMapCellPosition
-    l_index ↩ (Jm_indexOf_1__hO ⟨(GeographicMapCellHistory__uget_list ⟨this⟩), l_geographicMapCellPosition⟩)
+    l_index ↩ (Jm_indexOf_1__hO__xGeographicMapCellPosition ⟨(GeographicMapCellHistory__uget_list ⟨this⟩), l_geographicMapCellPosition⟩)
     "jR" ! 0 = jexc
     (l_index ≠ (- 1)) ◶ ⟨{𝕤
     }, {𝕤
@@ -344,7 +344,7 @@ GeographicMapCellHistory__m_isVisited_1__pO ← {𝕊 ⟨this, p_geographicMapCe
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellHistory__m_visit_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   l_index ← 0
   l_value ← 0
@@ -352,7 +352,7 @@ GeographicMapCellHistory__m_visit_1__pO ← {𝕊 ⟨this, p_geographicMapCellPo
   jrval ← 0
   {𝕤
     l_geographicMapCellPosition ↩ p_geographicMapCellPosition
-    l_index ↩ (Jm_indexOf_1__hO ⟨(GeographicMapCellHistory__uget_list ⟨this⟩), l_geographicMapCellPosition⟩)
+    l_index ↩ (Jm_indexOf_1__hO__xGeographicMapCellPosition ⟨(GeographicMapCellHistory__uget_list ⟨this⟩), l_geographicMapCellPosition⟩)
     "jR" ! 0 = jexc
     l_value ↩ 0
     (l_index ≠ (- 1)) ◶ ⟨{𝕤
@@ -361,7 +361,7 @@ GeographicMapCellHistory__m_visit_1__pO ← {𝕊 ⟨this, p_geographicMapCellPo
       "jR" ! 0 = jexc
       l_TRUE ↩ (Jgetf_TRUE ⟨(GeographicMapCellHistory__uget_booleanFactory ⟨this⟩)⟩)
       {𝕤
-        (Jm_set_2__hIO ⟨(GeographicMapCellHistory__uget_visitedList ⟨this⟩), l_index, l_TRUE⟩)
+        (Jm_set_2__hIO__xint_Boolean ⟨(GeographicMapCellHistory__uget_visitedList ⟨this⟩), l_index, l_TRUE⟩)
         "jR" ! 0 = jexc
         (GeographicMapCellHistory__uset_totalVisited ⟨this, (Ji ⟨((GeographicMapCellHistory__uget_totalVisited ⟨this⟩) + 1)⟩)⟩)
         jrval ↩ 1
@@ -385,7 +385,7 @@ GeographicMapCellHistory__m_isAllVisited2_0 ← {𝕊 ⟨this⟩:
     1
   }⟩ @
 }
-GeographicMapCellHistory__m_isPortionVisited_1__pO ← {𝕊 ⟨this, p_basicDecimal⟩:
+GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal ← {𝕊 ⟨this, p_basicDecimal⟩:
   l_basicDecimal ← 0
   l_size ← 0
   l_numberRequired ← 0
@@ -427,7 +427,7 @@ GeographicMapCellHistory__m_reset_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_set_2__hIO ⟨l_localVisitedList, l_index, l_localFalseBoolean⟩)
+          (Jm_set_2__hIO__xint_Boolean ⟨l_localVisitedList, l_index, l_localFalseBoolean⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -444,7 +444,7 @@ GeographicMapCellHistory__m_reset_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO ← {𝕊 ⟨this, p_graphics, p_tiledLayer, p_point⟩:
+GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint ← {𝕊 ⟨this, p_graphics, p_tiledLayer, p_point⟩:
   l_graphics ← 0
   l_tiledLayer ← 0
   l_point ← 0
@@ -465,12 +465,12 @@ GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO ← {𝕊 ⟨
       "jR" ! 0 = jexc
     }⍟((GeographicMapCellHistory__uget_halfWidth ⟨this⟩) = 0) @
     l_height ↩ (Ji ⟨(Jr_imul ⟨2, (GeographicMapCellHistory__uget_fontHeight ⟨this⟩)⟩)⟩)
-    (Jm_paintXY_3__hOII ⟨(GeographicMapCellHistory__uget_animation ⟨this⟩), l_graphics, (Ji ⟨(+´ ⟨l_x, (GeographicMapCellHistory__uget_halfWidth ⟨this⟩)⟩)⟩), (Ji ⟨(l_y + l_height)⟩)⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(GeographicMapCellHistory__uget_animation ⟨this⟩), l_graphics, (Ji ⟨(+´ ⟨l_x, (GeographicMapCellHistory__uget_halfWidth ⟨this⟩)⟩)⟩), (Ji ⟨(l_y + l_height)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapCellHistory__m_paintNotVisited_2__pOO ← {𝕊 ⟨this, p_graphics, p_geographicMapInterface⟩:
+GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap ← {𝕊 ⟨this, p_graphics, p_geographicMapInterface⟩:
   l_graphics ← 0
   l_geographicMapInterface ← 0
   l_localVisitedList ← 0
@@ -485,7 +485,7 @@ GeographicMapCellHistory__m_paintNotVisited_2__pOO ← {𝕊 ⟨this, p_graphics
   {𝕤
     l_graphics ↩ p_graphics
     l_geographicMapInterface ↩ p_geographicMapInterface
-    (Jm_process_1__hO ⟨(GeographicMapCellHistory__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(GeographicMapCellHistory__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -529,7 +529,7 @@ GeographicMapCellHistory__m_paintNotVisited_2__pOO ← {𝕊 ⟨this, p_graphics
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            (Jm_process_1__hO ⟨(GeographicMapCellHistory__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+            (Jm_process_1__hO__xGraphics ⟨(GeographicMapCellHistory__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

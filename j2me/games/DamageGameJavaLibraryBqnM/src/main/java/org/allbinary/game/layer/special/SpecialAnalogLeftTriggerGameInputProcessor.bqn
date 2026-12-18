@@ -50,7 +50,7 @@ SpecialAnalogLeftTriggerGameInputProcessor__new_1 ← {𝕊 ⟨p_collidableDestr
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue⟩:
+SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int ← {𝕊 ⟨this, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue⟩:
   l_allbinaryLayerManager ← 0
   l_gameKeyEvent ← 0
   l_yAnalogValue ← 0
@@ -59,7 +59,7 @@ SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI ← {𝕊 �
     l_allbinaryLayerManager ↩ p_allbinaryLayerManager
     l_gameKeyEvent ↩ p_gameKeyEvent
     l_yAnalogValue ↩ p_yAnalogValue
-    (Jm_leftTrigger_3__hOOI ⟨(SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer ⟨this⟩), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue⟩)
+    (Jm_leftTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int ⟨(SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer ⟨this⟩), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

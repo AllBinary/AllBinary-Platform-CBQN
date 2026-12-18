@@ -49,7 +49,7 @@ ABTextItem__m_keyPressed_1__pI ← {𝕊 ⟨this, p_keyCode⟩:
   l_keyCode ↩ p_keyCode
   0
 }
-ABTextItem__m_paintUnselected_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+ABTextItem__m_paintUnselected_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -70,7 +70,7 @@ ABTextItem__m_getMinimumHeight_0 ← {𝕊 ⟨this⟩:
 ABTextItem__m_getLabel_0 ← {𝕊 ⟨this⟩:
   (CustomCustomItem__m_getLabel_0 ⟨this⟩)
 }
-ABTextItem__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+ABTextItem__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -79,7 +79,7 @@ ABTextItem__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
     l_graphics ↩ p_graphics
     l_x ↩ p_x
     l_y ↩ p_y
-    (CustomCustomItem__m_paintXY_3__hOII ⟨this, l_graphics, l_x, l_y⟩)
+    (CustomCustomItem__m_paintXY_3__hOII__xGraphics_int_int ⟨this, l_graphics, l_x, l_y⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

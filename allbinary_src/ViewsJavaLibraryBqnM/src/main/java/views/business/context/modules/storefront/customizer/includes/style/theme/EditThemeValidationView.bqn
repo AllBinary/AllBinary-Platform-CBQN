@@ -73,7 +73,7 @@ EditThemeValidationView__m_isValid_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_categoryLoaderInterface ↩ (CategoryLoaderFactory__s_getInstance_1__hO ⟨l_categoryFactoryInterface⟩)
+          l_categoryLoaderInterface ↩ (CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface ⟨l_categoryFactoryInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -81,7 +81,7 @@ EditThemeValidationView__m_isValid_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_storeThemeCategoryInterface ↩ (Jm_getAll_1__hO ⟨l_categoryLoaderInterface, l_rootStoreThemeCategoryInterface⟩)
+          l_storeThemeCategoryInterface ↩ (Jm_getAll_1__hO__xCategoryInterface ⟨l_categoryLoaderInterface, l_rootStoreThemeCategoryInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -98,11 +98,11 @@ EditThemeValidationView__m_isValid_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_document, (Jm_toXmlNode_1__hO ⟨l_domNodeInterface, l_document⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_document, (Jm_toXmlNode_1__hO__xDocument ⟨l_domNodeInterface, l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_documentString ↩ (XmlDocumentHelper__s_toString_1__hO ⟨l_document⟩)
+          l_documentString ↩ (XmlDocumentHelper__s_toString_1__hO__xDocument ⟨l_document⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -177,7 +177,7 @@ EditThemeValidationView__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 EditThemeValidationView__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-EditThemeValidationView__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+EditThemeValidationView__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

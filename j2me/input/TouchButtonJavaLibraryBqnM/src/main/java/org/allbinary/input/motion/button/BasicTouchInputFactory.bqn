@@ -109,7 +109,7 @@ BasicTouchInputFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicTouchInputFactory__m_init_1__pO ← {𝕊 ⟨this, p_inputToGameKeyMapping⟩:
+BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping ← {𝕊 ⟨this, p_inputToGameKeyMapping⟩:
   l_inputToGameKeyMapping ← 0
   jrval ← 0
   {𝕤
@@ -148,7 +148,7 @@ BasicTouchInputFactory__m_init_1__pO ← {𝕊 ⟨this, p_inputToGameKeyMapping�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicTouchInputFactory__m_updateAll_1__pO ← {𝕊 ⟨this, p_inputToGameKeyMapping⟩:
+BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping ← {𝕊 ⟨this, p_inputToGameKeyMapping⟩:
   l_inputToGameKeyMapping ← 0
   jrval ← 0
   {𝕤
@@ -158,7 +158,7 @@ BasicTouchInputFactory__m_updateAll_1__pO ← {𝕊 ⟨this, p_inputToGameKeyMap
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicTouchInputFactory__m_updateAllFromList_2__pOO ← {𝕊 ⟨this, p_list, p_inputToGameKeyMapping⟩:
+BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping ← {𝕊 ⟨this, p_list, p_inputToGameKeyMapping⟩:
   l_list ← 0
   l_inputToGameKeyMapping ← 0
   l_touchButtonInput ← 0
@@ -184,7 +184,7 @@ BasicTouchInputFactory__m_updateAllFromList_2__pOO ← {𝕊 ⟨this, p_list, p_
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_update_1__hO ⟨l_touchButtonInput, l_inputToGameKeyMapping⟩)
+          (Jm_update_1__hO__xInputToGameKeyMapping ⟨l_touchButtonInput, l_inputToGameKeyMapping⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

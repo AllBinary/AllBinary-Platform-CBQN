@@ -118,7 +118,7 @@ UpdateView__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 UpdateView__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-UpdateView__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+UpdateView__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

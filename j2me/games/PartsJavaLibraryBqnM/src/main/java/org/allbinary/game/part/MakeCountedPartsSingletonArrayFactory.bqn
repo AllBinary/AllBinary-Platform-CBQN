@@ -70,7 +70,7 @@ MakeCountedPartsSingletonArrayFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (MakeCountedPartsSingletonArrayFactory__clinit ⟨⟩)
   (MakeCountedPartsSingletonArrayFactory__sget_instance ⟨⟩)
 }
-MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA ← {𝕊 ⟨this, p_partInterfaceArray⟩:
+MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA ← {𝕊 ⟨this, p_partInterfaceArray⟩:
   l_partInterfaceArray ← 0
   l_index ← 0
   jfirst_N69594 ← 0
@@ -128,7 +128,7 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA ← {𝕊 ⟨this, p_p
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(MakeCountedPartsSingletonArrayFactory__uget_list ⟨this⟩), (CountedLayerInterfaceFactoryPart__new_2 ⟨0, l_layerInterfaceFactoryInterface⟩)⟩)
+          (Jm_add_1__hO__xCountedLayerInterfaceFactoryPart ⟨(MakeCountedPartsSingletonArrayFactory__uget_list ⟨this⟩), (CountedLayerInterfaceFactoryPart__new_2 ⟨0, l_layerInterfaceFactoryInterface⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

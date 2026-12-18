@@ -85,7 +85,7 @@ MineCountedPickedUpLayerInterfaceFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
 MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0 ← {𝕊 ⟨this⟩:
   3
 }
-MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII ← {𝕊 ⟨this, p_hashtable, p_x, p_y, p_z⟩:
+MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int ← {𝕊 ⟨this, p_hashtable, p_x, p_y, p_z⟩:
   l_hashtable ← 0
   l_x ← 0
   l_y ← 0
@@ -99,9 +99,9 @@ MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII ← {𝕊 �
     l_x ↩ p_x
     l_y ↩ p_y
     l_z ↩ p_z
-    l_sourceLayerInterface ↩ (Jm_get_1__hO ⟨l_hashtable, (Jm_getAt_1__hI ⟨(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory ⟨this⟩), 0⟩)⟩)
+    l_sourceLayerInterface ↩ (Jm_get_1__hO__xAny ⟨l_hashtable, (Jm_getAt_1__hI ⟨(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory ⟨this⟩), 0⟩)⟩)
     "jR" ! 0 = jexc
-    l_angle ↩ (Jm_get_1__hO ⟨l_hashtable, (Jm_getAt_1__hI ⟨(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory ⟨this⟩), 1⟩)⟩)
+    l_angle ↩ (Jm_get_1__hO__xAny ⟨l_hashtable, (Jm_getAt_1__hI ⟨(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory ⟨this⟩), 1⟩)⟩)
     "jR" ! 0 = jexc
     l_scoreableInterface ↩ l_sourceLayerInterface
     (Jm_getInstanceWeaponLayer_8__hOIIIIIOO ⟨(MineCountedPickedUpLayerInterfaceFactory__uget_weaponLayerCircularStaticPool ⟨this⟩), l_sourceLayerInterface, l_x, l_y, l_z, (Jm_intValue_0 ⟨l_angle⟩), 0, (MineCountedPickedUpLayerInterfaceFactory__uget_weaponProperties ⟨this⟩), l_scoreableInterface⟩)

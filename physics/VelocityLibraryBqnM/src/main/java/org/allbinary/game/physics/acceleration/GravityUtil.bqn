@@ -70,7 +70,7 @@ GravityUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (GravityUtil__clinit ⟨⟩)
   (GravityUtil__sget_instance ⟨⟩)
 }
-GravityUtil__m_process_2__pOI ← {𝕊 ⟨this, p_velocityProperties, p_customGravity⟩:
+GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int ← {𝕊 ⟨this, p_velocityProperties, p_customGravity⟩:
   l_velocityProperties ← 0
   l_customGravity ← 0
   jrval ← 0

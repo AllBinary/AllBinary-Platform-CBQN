@@ -73,7 +73,7 @@ CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO ← {𝕊 ⟨p_ti
     }, {𝕤
       l_scrollSelectionForm ↩ (CommandCurrentSelectionForm__new_6 ⟨l_title, l_items, l_border, l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor⟩)
       "jR" ! 0 = jexc
-      (Jm_init_2__hOO ⟨l_scrollSelectionForm, l_rectangle, l_formType⟩)
+      (Jm_init_2__hOO__xRectangle_FormType ⟨l_scrollSelectionForm, l_rectangle, l_formType⟩)
       "jR" ! 0 = jexc
       l_scrollSelectionForm
     }⟩ @

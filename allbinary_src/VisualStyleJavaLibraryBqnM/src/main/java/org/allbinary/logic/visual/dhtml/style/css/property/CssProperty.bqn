@@ -71,13 +71,13 @@ CssProperty__init_b_1 ← {𝕊 ⟨this, p_node⟩:
     (CssProperty__initFields ⟨this⟩)
     l_propertyNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(DomData__sget_VALUE ⟨⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
-    (CssProperty__uset_propertyName ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_propertyNode⟩)⟩)
+    (CssProperty__uset_propertyName ⟨this, (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_propertyNode⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_putF_3__hSOS ⟨(CssProperty__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_5e76f9640107b2bb"⟩)⟩), (Jm_getName_0 ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_435d727904d8f763"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_STYLE ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    l_propertyValuesNode ↩ (DomSearchHelper__s_getNode_2__hUU ⟨(Jgetf_VALUES ⟨(CssPropertyData__s_getInstance_0 ⟨⟩)⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
+    l_propertyValuesNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(Jgetf_VALUES ⟨(CssPropertyData__s_getInstance_0 ⟨⟩)⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
     (CssProperty__uset_cssPropertyValues ⟨this, (CssPropertyValues__new_1 ⟨l_propertyValuesNode⟩)⟩)
     "jR" ! 0 = jexc
@@ -109,7 +109,7 @@ CssProperty__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CssProperty__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+CssProperty__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   l_node ← 0
@@ -122,9 +122,9 @@ CssProperty__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
       (Jm_putF_3__hSOS ⟨(CssProperty__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_5a540bc383fb9a48"⟩)⟩), (Jm_toString_0 ⟨l_hashMap⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_dd783253a05324a0"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (Jgetf_NAME ⟨(CssPropertyData__s_getInstance_0 ⟨⟩)⟩), (CssProperty__uget_propertyName ⟨this⟩)⟩)
+    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (Jgetf_NAME ⟨(CssPropertyData__s_getInstance_0 ⟨⟩)⟩), (CssProperty__uget_propertyName ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨(CssProperty__uget_cssPropertyValues ⟨this⟩), l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨(CssProperty__uget_cssPropertyValues ⟨this⟩), l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -52,12 +52,12 @@ CompleteMotionGestureInputEvent__init_2 ← {𝕊 ⟨this, p_name, p_motionGestu
     (CompleteMotionGestureInputEvent__initFields ⟨this⟩)
     (Jm_setName_1__hS ⟨this, l_name⟩)
     "jR" ! 0 = jexc
-    (Jm_setMotionGestureInput_1__hO ⟨this, l_motionGestureInput⟩)
+    (Jm_setMotionGestureInput_1__hO__xMotionGestureInput ⟨this, l_motionGestureInput⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           "jB" ! 0
-            (Jm_setMotionGestureInput_1__hO ⟨this, l_motionGestureInput⟩)
+            (Jm_setMotionGestureInput_1__hO__xMotionGestureInput ⟨this, l_motionGestureInput⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -94,7 +94,7 @@ CompleteMotionGestureInputEvent__m_setName_1__pS ← {𝕊 ⟨this, p_name⟩:
 CompleteMotionGestureInputEvent__m_getName_0 ← {𝕊 ⟨this⟩:
   (CompleteMotionGestureInputEvent__uget_name ⟨this⟩)
 }
-CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO ← {𝕊 ⟨this, p_motionGestureInput⟩:
+CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput ← {𝕊 ⟨this, p_motionGestureInput⟩:
   l_motionGestureInput ← 0
   l_motionGestureInput ↩ p_motionGestureInput
   (CompleteMotionGestureInputEvent__uset_motionGestureInput ⟨this, l_motionGestureInput⟩)

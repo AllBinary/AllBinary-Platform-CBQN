@@ -69,7 +69,7 @@ BasicGameResources__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicGameResources__m_init_2__pSA ← {𝕊 ⟨this, p_ROOT, p_SIZE⟩:
+BasicGameResources__m_init_2__pSA__xString_StringA ← {𝕊 ⟨this, p_ROOT, p_SIZE⟩:
   l_ROOT ← 0
   l_SIZE ← 0
   l_scale ← 0

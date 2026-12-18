@@ -42,7 +42,7 @@ UserEmailEventsConfigurationView__init_1 ← {𝕊 ⟨this, p_node⟩:
   l_emailEventConfigurationNodeVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N69887 ← 0
+  jfirst_N71015 ← 0
   l_userEmailConfigurationNode ← 0
   l_userEmailEventConfigurationView ← 0
   jrval ← 0
@@ -55,16 +55,16 @@ UserEmailEventsConfigurationView__init_1 ← {𝕊 ⟨this, p_node⟩:
     "jR" ! 0 = jexc
     l_childNodeList ↩ (Jm_getChildNodes_0 ⟨l_node⟩)
     "jR" ! 0 = jexc
-    l_emailEventConfigurationNodeVector ↩ (DomSearchHelper__s_getAllNodesNoThrow_2__hSO ⟨(UserEmailEventConfigurationData__sget_NAME ⟨⟩), l_childNodeList⟩)
+    l_emailEventConfigurationNodeVector ↩ (DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList ⟨(UserEmailEventConfigurationData__sget_NAME ⟨⟩), l_childNodeList⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨l_emailEventConfigurationNodeVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N69887 ↩ 1
+    jfirst_N71015 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69887)) @
-    jfirst_N69887 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71015)) @
+    jfirst_N71015 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -82,8 +82,8 @@ UserEmailEventsConfigurationView__init_1 ← {𝕊 ⟨this, p_node⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69887)) @
-            jfirst_N69887 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71015)) @
+            jfirst_N71015 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -129,7 +129,7 @@ UserEmailEventsConfigurationView__new_b_1 ← {𝕊 ⟨p_userEmailEventsConfigur
 UserEmailEventsConfigurationView__m_getUserEmailEventsConfigurationInterface_0 ← {𝕊 ⟨this⟩:
   (UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface ⟨this⟩)
 }
-UserEmailEventsConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_userEmailConfigurationMapping ← 0
   l_node ← 0
@@ -138,7 +138,7 @@ UserEmailEventsConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_documen
   l_eventNameArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N70731 ← 0
+  jfirst_N71859 ← 0
   l_eventName ← 0
   l_userEmailEventsConfigurationInterface ← 0
   l_userEmailEventConfigurationView ← 0
@@ -161,11 +161,11 @@ UserEmailEventsConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_documen
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_eventNameArray⟩)
     l_index ↩ 0
-    jfirst_N70731 ↩ 1
+    jfirst_N71859 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70731)) @
-    jfirst_N70731 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71859)) @
+    jfirst_N71859 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -181,14 +181,14 @@ UserEmailEventsConfigurationView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_documen
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_userEmailEventConfigurationView, l_document⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_userEmailEventConfigurationView, l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70731)) @
-            jfirst_N70731 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71859)) @
+            jfirst_N71859 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

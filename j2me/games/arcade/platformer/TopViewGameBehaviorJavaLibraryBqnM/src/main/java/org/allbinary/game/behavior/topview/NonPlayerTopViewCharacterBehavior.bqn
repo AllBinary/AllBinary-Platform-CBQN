@@ -55,7 +55,7 @@ NonPlayerTopViewCharacterBehavior__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO ← {𝕊 ⟨this, p_layer, p_direction, p_x, p_y, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition⟩:
+NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition ← {𝕊 ⟨this, p_layer, p_direction, p_x, p_y, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition⟩:
   l_layer ← 0
   l_direction ← 0
   l_x ← 0
@@ -92,21 +92,21 @@ NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO ← {𝕊 ⟨this,
         l_nextTerrainGeographicMapCellPosition ↩ (Jm_getAt_2__hII ⟨l_geographicMapCellPositionFactory, (Ji ⟨((Jm_getColumn_0 ⟨l_geographicMapCellPosition⟩) - 1)⟩), (Jm_getRow_0 ⟨l_geographicMapCellPosition⟩)⟩)
         "jR" ! 0 = jexc
       }⟩ @
-      (Jm_getCellTypeAt_3__hAAO ⟨(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior ⟨this⟩), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition⟩)
+      (Jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition ⟨(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior ⟨this⟩), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition⟩)
       "jR" ! 0 = jexc
-      l_hasSolidBlock ↩ (Jm_hasSolidBlock_2__hAA ⟨this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray⟩)
+      l_hasSolidBlock ↩ (Jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA ⟨this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray⟩)
       "jR" ! 0 = jexc
       {𝕤
         l_terrainEvent ↩ (Jm_getNext_1__hO ⟨(TerrainEventCircularStaticPool__s_getInstance_0 ⟨⟩), (NonPlayerTopViewCharacterBehavior__uget_CLIFF ⟨this⟩)⟩)
         "jR" ! 0 = jexc
-        (Jm_fireEvent_1__hO ⟨(TerrainEventHandler__s_getInstance_1__hO ⟨l_layer⟩), l_terrainEvent⟩)
+        (Jm_fireEvent_1__hO__xTerrainEvent ⟨(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer ⟨l_layer⟩), l_terrainEvent⟩)
         "jR" ! 0 = jexc
       }⍟(0 ≠ (Jnot ⟨l_hasSolidBlock⟩)) @
     }⍟(((Jm_getColumn_0 ⟨l_geographicMapCellPosition⟩) > 0) ◶ ⟨0, {𝕤 ⋄ (<´ ⟨(Jm_getColumn_0 ⟨l_geographicMapCellPosition⟩), l_maxColumns⟩)}⟩ @) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII ← {𝕊 ⟨this, p_layer, p_geographicMapInterfaceArray, p_x, p_y⟩:
+NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int ← {𝕊 ⟨this, p_layer, p_geographicMapInterfaceArray, p_x, p_y⟩:
   l_layer ← 0
   l_geographicMapInterfaceArray ← 0
   l_x ← 0

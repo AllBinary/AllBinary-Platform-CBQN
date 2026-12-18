@@ -55,14 +55,14 @@ MainGameDemoStatePaintable__new_2 ← {𝕊 ⟨p_ownershipPaintableInterface, p_
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MainGameDemoStatePaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+MainGameDemoStatePaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paint_1__hO ⟨(MainGameDemoStatePaintable__uget_menuPaintableInterface ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(MainGameDemoStatePaintable__uget_menuPaintableInterface ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(MainGameDemoStatePaintable__uget_ownershipPaintableInterface ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(MainGameDemoStatePaintable__uget_ownershipPaintableInterface ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

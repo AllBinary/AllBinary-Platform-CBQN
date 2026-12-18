@@ -51,7 +51,7 @@ Payment__init_1 ← {𝕊 ⟨this, p_payment⟩:
     "jR" ! 0 = jexc
     (Payment__uset_encryption ⟨this, (Jm_get_1__hS ⟨l_payment, (Jgetf_ENCRYPTION ⟨(EntryData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Payment__uset_number ⟨this, (Jm_decrypt_1__hO ⟨(SuperCrypt__new_1 ⟨(Jm_intValue_0 ⟨(Integer__new_1 ⟨(Payment__uget_encryption ⟨this⟩)⟩)⟩)⟩), (Jm_get_1__hS ⟨l_payment, (PaymentData__sget_NUMBER ⟨⟩)⟩)⟩)⟩)
+    (Payment__uset_number ⟨this, (Jm_decrypt_1__hO__xString ⟨(SuperCrypt__new_1 ⟨(Jm_intValue_0 ⟨(Integer__new_1 ⟨(Payment__uget_encryption ⟨this⟩)⟩)⟩)⟩), (Jm_get_1__hS ⟨l_payment, (PaymentData__sget_NUMBER ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Payment__uset_id ⟨this, (Jm_get_1__hS ⟨l_payment, (PaymentData__sget_ID ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -375,7 +375,7 @@ Payment__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Payment__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+Payment__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   l_node ← 0
@@ -384,7 +384,7 @@ Payment__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     l_document ↩ p_document
     l_hashMap ↩ (Jm_toHashMap_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO ⟨l_document, (PaymentData__sget_PAYMENT ⟨⟩), l_hashMap⟩)
+    l_node ↩ (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (PaymentData__sget_PAYMENT ⟨⟩), l_hashMap⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -398,7 +398,7 @@ Payment__m_view_0 ← {𝕊 ⟨this⟩:
 Payment__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-Payment__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+Payment__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

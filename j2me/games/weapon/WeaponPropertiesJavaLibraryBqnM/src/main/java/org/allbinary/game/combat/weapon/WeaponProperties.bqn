@@ -130,7 +130,7 @@ WeaponProperties__init_5 ← {𝕊 ⟨this, p_reloadTime, p_targetingTime, p_spe
     "jR" ! 0 = jexc
     (Jm_setDissipation_1__hI ⟨this, l_dissipation⟩)
     "jR" ! 0 = jexc
-    (Jm_setSpeed_1__hO ⟨this, (BasicDecimal__new_1 ⟨l_speed⟩)⟩)
+    (Jm_setSpeed_1__hO__xBasicDecimal ⟨this, (BasicDecimal__new_1 ⟨l_speed⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_unscaledDamage ↩ (Jlmul ⟨(Jm_getUnscaled_0 ⟨(WeaponProperties__uget_speed ⟨this⟩)⟩), l_damage⟩)
@@ -176,7 +176,7 @@ WeaponProperties__m_getTargetingTime_0 ← {𝕊 ⟨this⟩:
 WeaponProperties__m_getSpeed_0 ← {𝕊 ⟨this⟩:
   (WeaponProperties__uget_speed ⟨this⟩)
 }
-WeaponProperties__m_setSpeed_1__pO ← {𝕊 ⟨this, p_speed⟩:
+WeaponProperties__m_setSpeed_1__pO__xBasicDecimal ← {𝕊 ⟨this, p_speed⟩:
   l_speed ← 0
   l_speed ↩ p_speed
   (WeaponProperties__uset_speed ⟨this, l_speed⟩)

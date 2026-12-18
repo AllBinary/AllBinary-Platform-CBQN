@@ -109,7 +109,7 @@ ColorRange__m_setMaxBlue_1__pI ← {𝕊 ⟨this, p_maxBlue⟩:
   (ColorRange__uset_maxBlue ⟨this, l_maxBlue⟩)
   0
 }
-ColorRange__m_isInRange_1__pO ← {𝕊 ⟨this, p_color⟩:
+ColorRange__m_isInRange_1__pO__xColor ← {𝕊 ⟨this, p_color⟩:
   l_color ← 0
   l_color ↩ p_color
   ((((((≥´ ⟨(Jm_getRed_0 ⟨l_color⟩), (Jm_getMinRed_0 ⟨this⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (≤´ ⟨(Jm_getRed_0 ⟨l_color⟩), (Jm_getMaxRed_0 ⟨this⟩)⟩)}⟩ @) ◶ ⟨0, {𝕤 ⋄ (≥´ ⟨(Jm_getGreen_0 ⟨l_color⟩), (Jm_getMinGreen_0 ⟨this⟩)⟩)}⟩ @) ◶ ⟨0, {𝕤 ⋄ (≤´ ⟨(Jm_getGreen_0 ⟨l_color⟩), (Jm_getMaxGreen_0 ⟨this⟩)⟩)}⟩ @) ◶ ⟨0, {𝕤 ⋄ (≥´ ⟨(Jm_getBlue_0 ⟨l_color⟩), (Jm_getMinBlue_0 ⟨this⟩)⟩)}⟩ @) ◶ ⟨0, {𝕤 ⋄ (≤´ ⟨(Jm_getBlue_0 ⟨l_color⟩), (Jm_getMaxBlue_0 ⟨this⟩)⟩)}⟩ @) ◶ ⟨{𝕤

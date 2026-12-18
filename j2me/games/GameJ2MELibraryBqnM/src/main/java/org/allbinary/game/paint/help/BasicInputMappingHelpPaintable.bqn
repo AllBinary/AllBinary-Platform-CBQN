@@ -61,7 +61,7 @@ BasicInputMappingHelpPaintable__new_2 ← {𝕊 ⟨p_gameInputMappingArray, p_ba
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicInputMappingHelpPaintable__m_update_2__pOO ← {𝕊 ⟨this, p_selectedGameKey, p_selectedInput⟩:
+BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input ← {𝕊 ⟨this, p_selectedGameKey, p_selectedInput⟩:
   l_selectedGameKey ← 0
   l_selectedInput ← 0
   l_gameKeyMapping ← 0
@@ -106,7 +106,7 @@ BasicInputMappingHelpPaintable__m_update_2__pOO ← {𝕊 ⟨this, p_selectedGam
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_list ↩ (Jm_getMappedInput_1__hO ⟨(Jm_getInputMapping_0 ⟨l_gameKeyMapping⟩), l_gameKey⟩)
+          l_list ↩ (Jm_getMappedInput_1__hO__xGameKey ⟨(Jm_getInputMapping_0 ⟨l_gameKeyMapping⟩), l_gameKey⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -114,7 +114,7 @@ BasicInputMappingHelpPaintable__m_update_2__pOO ← {𝕊 ⟨this, p_selectedGam
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jr_aset ⟨l_keyInfo, l_index, (Jm_toString_0 ⟨(Jm_append_1 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨l_stringMaker, (Jm_getName_0 ⟨l_gameInputMapping⟩)⟩), l_EQUAL⟩), (Jr_strOf ⟨(Jm_get_1__hO ⟨this, l_list⟩)⟩)⟩)⟩)⟩)
+          (Jr_aset ⟨l_keyInfo, l_index, (Jm_toString_0 ⟨(Jm_append_1 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨l_stringMaker, (Jm_getName_0 ⟨l_gameInputMapping⟩)⟩), l_EQUAL⟩), (Jr_strOf ⟨(Jm_get_1__hO__xBasicArrayList ⟨this, l_list⟩)⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -127,12 +127,12 @@ BasicInputMappingHelpPaintable__m_update_2__pOO ← {𝕊 ⟨this, p_selectedGam
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (HelpPaintable__m_setInputInfoP_1__hA ⟨this, l_keyInfo⟩)
+    (HelpPaintable__m_setInputInfoP_1__hA__xStringA ⟨this, l_keyInfo⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicInputMappingHelpPaintable__m_get_1__pO ← {𝕊 ⟨this, p_keyList⟩:
+BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_keyList⟩:
   l_keyList ← 0
   l_commonSeps ← 0
   l_stringBuffer ← 0

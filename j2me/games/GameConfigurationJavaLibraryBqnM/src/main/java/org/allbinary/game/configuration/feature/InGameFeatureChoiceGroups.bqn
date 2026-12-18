@@ -87,14 +87,14 @@ InGameFeatureChoiceGroups__s_getMultipleInstance_0 ← {𝕊 ⟨⟩:
 InGameFeatureChoiceGroups__m_get_0 ← {𝕊 ⟨this⟩:
   (InGameFeatureChoiceGroups__uget_hashtable ⟨this⟩)
 }
-InGameFeatureChoiceGroups__m_add_2__pSO ← {𝕊 ⟨this, p_name, p_list⟩:
+InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList ← {𝕊 ⟨this, p_name, p_list⟩:
   l_name ← 0
   l_list ← 0
   jrval ← 0
   {𝕤
     l_name ↩ p_name
     l_list ↩ p_list
-    (Jm_put_2__hSO ⟨(InGameFeatureChoiceGroups__uget_hashtable ⟨this⟩), l_name, l_list⟩)
+    (Jm_put_2__hSO__xString_BasicArrayList ⟨(InGameFeatureChoiceGroups__uget_hashtable ⟨this⟩), l_name, l_list⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

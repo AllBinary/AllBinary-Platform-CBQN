@@ -36,7 +36,7 @@ AbeClientLicense__init_1 ← {𝕊 ⟨this, p_hashtable⟩:
   l_vector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N69126 ← 0
+  jfirst_N69169 ← 0
   l_stringUtil ← 0
   l_licenseTypeString ← 0
   jrval ← 0
@@ -53,7 +53,7 @@ AbeClientLicense__init_1 ← {𝕊 ⟨this, p_hashtable⟩:
     "jR" ! 0 = jexc
     {𝕤
       {𝕤
-        (Jm_put_2__hSO ⟨(AbeClientLicense__uget_hashtable ⟨this⟩), (Jgetf_KEY ⟨l_abeClientInformationData⟩), l_keyValue⟩)
+        (Jm_put_2__hSO__xString_Any ⟨(AbeClientLicense__uget_hashtable ⟨this⟩), (Jgetf_KEY ⟨l_abeClientInformationData⟩), l_keyValue⟩)
         "jR" ! 0 = jexc
       }⍟(0 ≠ (Jisa ⟨(Jclass ⟨l_keyValue⟩), jcid_String⟩)) @
     }⍟(l_keyValue ≠ 0) @
@@ -66,11 +66,11 @@ AbeClientLicense__init_1 ← {𝕊 ⟨this, p_hashtable⟩:
     l_size ↩ (Jm_size_0 ⟨l_vector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N69126 ↩ 1
+    jfirst_N69169 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69126)) @
-    jfirst_N69126 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69169)) @
+    jfirst_N69169 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -80,8 +80,8 @@ AbeClientLicense__init_1 ← {𝕊 ⟨this, p_hashtable⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69126)) @
-            jfirst_N69126 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69169)) @
+            jfirst_N69169 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -89,9 +89,9 @@ AbeClientLicense__init_1 ← {𝕊 ⟨this, p_hashtable⟩:
     "jR" ! 0 = jexc
     l_stringUtil ↩ (StringUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_setSpecial_1__hS ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashtable, (Jgetf_SPECIAL ⟨l_abeClientInformationData⟩)⟩)⟩)⟩)
+    (Jm_setSpecial_1__hS ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashtable, (Jgetf_SPECIAL ⟨l_abeClientInformationData⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_licenseTypeString ↩ (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashtable, (Jgetf_LICENSE_TYPE ⟨l_abeClientInformationData⟩)⟩)⟩)
+    l_licenseTypeString ↩ (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashtable, (Jgetf_LICENSE_TYPE ⟨l_abeClientInformationData⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (AbeClientLicense__uset_licenseType ⟨this, (Jm_getInstance_1__hS ⟨(LicenseTypeFactory__s_getInstance_0 ⟨⟩), l_licenseTypeString⟩)⟩)
     "jR" ! 0 = jexc
@@ -158,7 +158,7 @@ AbeClientLicense__m_toString_0 ← {𝕊 ⟨this⟩:
   l_serverVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N70742 ← 0
+  jfirst_N70785 ← 0
   l_nextServerString ← 0
   jrval ← 0
   {𝕤
@@ -188,11 +188,11 @@ AbeClientLicense__m_toString_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨l_serverVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N70742 ↩ 1
+    jfirst_N70785 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70742)) @
-    jfirst_N70742 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70785)) @
+    jfirst_N70785 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -214,8 +214,8 @@ AbeClientLicense__m_toString_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70742)) @
-            jfirst_N70742 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70785)) @
+            jfirst_N70785 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -82,7 +82,7 @@ ViewPosition__m_getY2_0 ← {𝕊 ⟨this⟩:
 ViewPosition__m_getZ2_0 ← {𝕊 ⟨this⟩:
   (Ji ⟨(Jladd ⟨(Jm_getZ_0 ⟨this⟩), (Jm_getDepth_0 ⟨(ViewPosition__uget_allbinaryLayer ⟨this⟩)⟩)⟩)⟩)
 }
-ViewPosition__m_setAllbinaryLayer_1__pO ← {𝕊 ⟨this, p_allbinaryLayer⟩:
+ViewPosition__m_setAllbinaryLayer_1__pO__xAny ← {𝕊 ⟨this, p_allbinaryLayer⟩:
   l_allbinaryLayer ← 0
   l_allbinaryLayer ↩ p_allbinaryLayer
   (ViewPosition__uset_allbinaryLayer ⟨this, l_allbinaryLayer⟩)

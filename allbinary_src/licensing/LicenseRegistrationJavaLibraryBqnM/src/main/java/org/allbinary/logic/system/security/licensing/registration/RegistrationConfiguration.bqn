@@ -128,7 +128,7 @@ RegistrationConfiguration__m_write_0 ← {𝕊 ⟨this⟩:
   l_dataOutputStream ← 0
   l_fileInputStreamFactory ← 0
   l_fileOutputStream ← 0
-  jsave_N71475 ← 0
+  jsave_N71595 ← 0
   jrval ← 0
   {𝕤
     l_dataOutputStream ↩ 0
@@ -162,12 +162,12 @@ RegistrationConfiguration__m_write_0 ← {𝕊 ⟨this⟩:
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
-    jsave_N71475 ↩ jexc
+    jsave_N71595 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataOutputStream⟩)
+    (Jm_close_1__hO__xAbDataOutputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataOutputStream⟩)
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N71475
+      jexc ↩ jsave_N71595
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0

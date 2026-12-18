@@ -56,7 +56,7 @@ CustomGameMenuUtil__s_add_1__pO ← {𝕊 ⟨p_canvas⟩:
     l_canvas ↩ p_canvas
     l_gameCommandsFactory ↩ (GameCommandsFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (0 ≠ (AppletUtil__s_isAppletLoader_1__hO ⟨l_canvas⟩)) ◶ ⟨{𝕤
+    (0 ≠ (AppletUtil__s_isAppletLoader_1__hO__xMyCanvas ⟨l_canvas⟩)) ◶ ⟨{𝕤
       (0 ≠ (J2MEUtil__s_isHTML_0 ⟨⟩)) ◶ ⟨{𝕤
         (Jm_addCommand_1__hU ⟨l_canvas, (Jgetf_EXIT_COMMAND ⟨l_gameCommandsFactory⟩)⟩)
         "jR" ! 0 = jexc

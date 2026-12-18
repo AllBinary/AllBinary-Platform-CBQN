@@ -266,7 +266,7 @@ CanvasDom__init_1 ← {𝕊 ⟨this, p_canvasNode⟩:
       l_graphicItemNodeList ↩ (Jm_getChildrenWithoutTextNodes_2__hSU ⟨(DomHelper__s_getInstance_0 ⟨⟩), (CanvasDom__uget_GRAPHICITEMS ⟨this⟩), (Jm_getChildNodes_0 ⟨l_canvasNode⟩)⟩)
       "jR" ! 0 = jexc
       {𝕤
-        (CanvasDom__uset_graphicItemHashMap ⟨this, (Jm_getInstance_1__hO ⟨(GraphicItemFactory__s_getInstance_0 ⟨⟩), l_graphicItemNodeList⟩)⟩)
+        (CanvasDom__uset_graphicItemHashMap ⟨this, (Jm_getInstance_1__hO__xBasicArrayList ⟨(GraphicItemFactory__s_getInstance_0 ⟨⟩), l_graphicItemNodeList⟩)⟩)
         "jR" ! 0 = jexc
       }⍟(l_graphicItemNodeList ≠ 0) @
     }⟩ @
@@ -335,7 +335,7 @@ CanvasDom__m_setWorkArea_2__pII ← {𝕊 ⟨this, p_x, p_y⟩:
   {𝕤
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_setDimension_1__hO ⟨this, (IntegerDimension__new_2 ⟨l_x, l_y⟩)⟩)
+    (Jm_setDimension_1__hO__xIntegerDimension ⟨this, (IntegerDimension__new_2 ⟨l_x, l_y⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -352,7 +352,7 @@ CanvasDom__m_setGrid_2__pII ← {𝕊 ⟨this, p_gridX, p_gridY⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CanvasDom__m_getPointNode_2__pOS ← {𝕊 ⟨this, p_point, p_pointName⟩:
+CanvasDom__m_getPointNode_2__pOS__xGPoint_String ← {𝕊 ⟨this, p_point, p_pointName⟩:
   l_point ← 0
   l_pointName ← 0
   l_document ← 0
@@ -373,17 +373,17 @@ CanvasDom__m_getPointNode_2__pOS ← {𝕊 ⟨this, p_point, p_pointName⟩:
     "jR" ! 0 = jexc
     l_xTextNode ↩ (Jm_createTextNode_1__hS ⟨l_document, (Jr_strOfLong ⟨(Jm_getX_0 ⟨l_point⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_xNode, l_xTextNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_xNode, l_xTextNode⟩)
     "jR" ! 0 = jexc
     l_yNode ↩ (Jm_createElement_1__hS ⟨l_document, (CanvasDom__uget_Y ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_yTextNode ↩ (Jm_createTextNode_1__hS ⟨l_document, (Jr_strOfLong ⟨(Jm_getY_0 ⟨l_point⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_yNode, l_yTextNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_yNode, l_yTextNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_pointNode, l_xNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_pointNode, l_xNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_pointNode, l_yNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_pointNode, l_yNode⟩)
     "jR" ! 0 = jexc
     l_pointNode
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -412,7 +412,7 @@ CanvasDom__m_toDom_0 ← {𝕊 ⟨this⟩:
   l_graphicItemArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N78430 ← 0
+  jfirst_N79764 ← 0
   l_item ← 0
   jrval ← 0
   {𝕤
@@ -424,7 +424,7 @@ CanvasDom__m_toDom_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_angleTextNode ↩ (Jm_createTextNode_1__hS ⟨l_document, (Jm_toString_0 ⟨(Double__new_1 ⟨(Jm_getAngle_0 ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_angleNode, l_angleTextNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_angleNode, l_angleTextNode⟩)
     "jR" ! 0 = jexc
     l_sizeNode ↩ (Jm_getPointNode_2__hUS ⟨this, (Jm_createXY_2__hII ⟨(PointFactory__s_getInstance_0 ⟨⟩), (Jm_getWidth_0 ⟨(Jm_getDimension_0 ⟨this⟩)⟩), (Jm_getHeight_0 ⟨(Jm_getDimension_0 ⟨this⟩)⟩)⟩), (CanvasDom__uget_SIZE ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -432,29 +432,29 @@ CanvasDom__m_toDom_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_zoomTextNode ↩ (Jm_createTextNode_1__hS ⟨l_document, (Jm_toString_0 ⟨(Integer__new_1 ⟨(Jm_getZoom_0 ⟨(Jm_getGrid_0 ⟨this⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_zoomNode, l_zoomTextNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_zoomNode, l_zoomTextNode⟩)
     "jR" ! 0 = jexc
     l_gridNode ↩ (Jm_createElement_1__hS ⟨l_document, (CanvasDom__uget_GRID ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_gridSizeNode ↩ (Jm_getPointNode_2__hUS ⟨this, (Jgetf_grid ⟨(Jm_getGrid_0 ⟨this⟩)⟩), (CanvasDom__uget_SIZE ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_gridNode, l_gridSizeNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_gridNode, l_gridSizeNode⟩)
     "jR" ! 0 = jexc
     l_enableNode ↩ (Jm_createElement_1__hS ⟨l_document, (CanvasDom__uget_ENABLED ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_enableTextNode ↩ (Jm_createTextNode_1__hS ⟨l_document, (Jm_toString_0 ⟨(Boolean__new_1 ⟨(Jm_isGridOn_0 ⟨(Jm_getGrid_0 ⟨this⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_enableNode, l_enableTextNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_enableNode, l_enableTextNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_gridNode, l_enableNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_gridNode, l_enableNode⟩)
     "jR" ! 0 = jexc
     l_possibleNode ↩ (Jm_createElement_1__hS ⟨l_document, (CanvasDom__uget_POSSIBLE ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_possibleTextNode ↩ (Jm_createTextNode_1__hS ⟨l_document, (Jm_toString_0 ⟨(Boolean__new_1 ⟨(Jm_isGridPossible_0 ⟨(Jm_getGrid_0 ⟨this⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_possibleNode, l_possibleTextNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_possibleNode, l_possibleTextNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_gridNode, l_possibleNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_gridNode, l_possibleNode⟩)
     "jR" ! 0 = jexc
     l_realSizeNode ↩ (Jm_createElement_1__hS ⟨l_document, (CanvasDom__uget_REAL_SIZE ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -466,27 +466,27 @@ CanvasDom__m_toDom_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_widthTextNode ↩ (Jm_createTextNode_1__hS ⟨l_document, (Jr_strOfLong ⟨(Jm_getWidth_0 ⟨l_vectorCenterGenerator⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_widthNode, l_widthTextNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_widthNode, l_widthTextNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_realSizeNode, l_widthNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_realSizeNode, l_widthNode⟩)
     "jR" ! 0 = jexc
     l_heightNode ↩ (Jm_createElement_1__hS ⟨l_document, (Jgetf_HEIGHT ⟨(CanvasDom__uget_graphicsStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_heightTextNode ↩ (Jm_createTextNode_1__hS ⟨l_document, (Jr_strOfLong ⟨(Jm_getHeight_0 ⟨l_vectorCenterGenerator⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_heightNode, l_heightTextNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_heightNode, l_heightTextNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_realSizeNode, l_heightNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_realSizeNode, l_heightNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_frameNode, l_angleNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_frameNode, l_angleNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_frameNode, l_sizeNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_frameNode, l_sizeNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_frameNode, l_zoomNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_frameNode, l_zoomNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_frameNode, l_gridNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_frameNode, l_gridNode⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_frameNode, l_realSizeNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_frameNode, l_realSizeNode⟩)
     "jR" ! 0 = jexc
     l_graphicItemNode ↩ (Jm_createElement_1__hS ⟨l_document, (CanvasDom__uget_GRAPHICITEMS ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -494,11 +494,11 @@ CanvasDom__m_toDom_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_graphicItemArray⟩)
     l_index ↩ 0
-    jfirst_N78430 ↩ 1
+    jfirst_N79764 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N78430)) @
-    jfirst_N78430 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N79764)) @
+    jfirst_N79764 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -516,14 +516,14 @@ CanvasDom__m_toDom_0 ← {𝕊 ⟨this⟩:
           }⍟(=´ ⟨(Jm_getName_0 ⟨l_item⟩), (LinesGraphicItem__s_getStaticName_0 ⟨⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N78430)) @
-            jfirst_N78430 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79764)) @
+            jfirst_N79764 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_frameNode, l_graphicItemNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_frameNode, l_graphicItemNode⟩)
     "jR" ! 0 = jexc
     l_frameNode
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -531,7 +531,7 @@ CanvasDom__m_toDom_0 ← {𝕊 ⟨this⟩:
 CanvasDom__m_getDimension_0 ← {𝕊 ⟨this⟩:
   (CanvasDom__uget_dimension ⟨this⟩)
 }
-CanvasDom__m_setDimension_1__pO ← {𝕊 ⟨this, p_dimension⟩:
+CanvasDom__m_setDimension_1__pO__xIntegerDimension ← {𝕊 ⟨this, p_dimension⟩:
   l_dimension ← 0
   l_dimension ↩ p_dimension
   (CanvasDom__uset_dimension ⟨this, l_dimension⟩)

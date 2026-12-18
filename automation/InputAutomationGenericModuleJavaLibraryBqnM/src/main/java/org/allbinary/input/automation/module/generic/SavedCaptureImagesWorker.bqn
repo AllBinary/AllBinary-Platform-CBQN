@@ -73,7 +73,7 @@ SavedCaptureImagesWorker__new_1 ← {𝕊 ⟨p_savedCaptureGenericProfileDataWor
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SavedCaptureImagesWorker__m_setThread_1__pO ← {𝕊 ⟨this, p_thread⟩:
+SavedCaptureImagesWorker__m_setThread_1__pO__xThread ← {𝕊 ⟨this, p_thread⟩:
   l_thread ← 0
   l_thread ↩ p_thread
   0
@@ -155,12 +155,12 @@ SavedCaptureImagesWorker__m_run_0 ← {𝕊 ⟨this⟩:
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }, {𝕤
-                  l_bufferedImage ↩ (ImageIO__s_read_1__hO ⟨l_file⟩)
+                  l_bufferedImage ↩ (ImageIO__s_read_1__hO__xFile ⟨l_file⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                   (SavedCaptureImagesWorker__sset_index ⟨(Jladd ⟨(SavedCaptureImagesWorker__sget_index ⟨⟩), 1⟩)⟩)
-                  (Jm_add_1__hO ⟨(CapturedBufferedImagesCacheSingleton__s_getInstance_0 ⟨⟩), (BufferedImageFrameCacheable__new_2 ⟨l_bufferedImage, l_frame⟩)⟩)
+                  (Jm_add_1__hO__xBufferedImageFrameCacheable ⟨(CapturedBufferedImagesCacheSingleton__s_getInstance_0 ⟨⟩), (BufferedImageFrameCacheable__new_2 ⟨l_bufferedImage, l_frame⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -168,7 +168,7 @@ SavedCaptureImagesWorker__m_run_0 ← {𝕊 ⟨this⟩:
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_fireEvent_1__hO ⟨this, l_capturedImageEvent⟩)
+                  (Jm_fireEvent_1__hO__xCapturedImageWorkerResultsEvent ⟨this, l_capturedImageEvent⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @

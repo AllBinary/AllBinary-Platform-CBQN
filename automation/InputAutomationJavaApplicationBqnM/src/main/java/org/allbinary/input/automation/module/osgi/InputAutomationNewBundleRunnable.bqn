@@ -105,7 +105,7 @@ InputAutomationNewBundleRunnable__new_1 ← {𝕊 ⟨p_inputAutomationBundleActi
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationNewBundleRunnable__m_setThread_1__pO ← {𝕊 ⟨this, p_thread⟩:
+InputAutomationNewBundleRunnable__m_setThread_1__pO__xThread ← {𝕊 ⟨this, p_thread⟩:
   l_thread ← 0
   l_thread ↩ p_thread
   0
@@ -143,7 +143,7 @@ InputAutomationNewBundleRunnable__m_updateModules_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          l_bundle ↩ (Jm_install_1__hO ⟨this, (Jm_get_1__hI ⟨l_list, l_index⟩)⟩)
+          l_bundle ↩ (Jm_install_1__hO__xURL ⟨this, (Jm_get_1__hI ⟨l_list, l_index⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -221,7 +221,7 @@ InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0 ← {𝕊 ⟨
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
               {𝕤
-                (Jm_put_2__hSO ⟨l_hashMap, l_symbolicName, (URL__new_1 ⟨(Jr_concat ⟨(InputAutomationNewBundleRunnable__sget_FILE ⟨⟩), (Jm_getAbsolutePath_0 ⟨l_file⟩)⟩)⟩)⟩)
+                (Jm_put_2__hSO__xString_URL ⟨l_hashMap, l_symbolicName, (URL__new_1 ⟨(Jr_concat ⟨(InputAutomationNewBundleRunnable__sget_FILE ⟨⟩), (Jm_getAbsolutePath_0 ⟨l_file⟩)⟩)⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -265,7 +265,7 @@ InputAutomationNewBundleRunnable__m_getJarModuleFileBasicArrayList_0 ← {𝕊 �
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(InputAutomationNewBundleRunnable__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_concat ⟨(Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_f7140518dbd0003e"⟩)⟩), (Jm_getAbsolutePath_0 ⟨l_file⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_5b5831b4592a81a4"⟩)⟩)⟩), (Jr_strOfBool ⟨(Jm_isDirectory_0 ⟨l_file⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_f07235b26ee8e579"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_search_2__hOU ⟨(SubDirectory__s_getInstance_0 ⟨⟩), l_jarFileFilter, (FileWrapperUtil__s_wrapFile_1__hO ⟨l_file⟩)⟩)
+    (Jm_search_2__hOU ⟨(SubDirectory__s_getInstance_0 ⟨⟩), l_jarFileFilter, (FileWrapperUtil__s_wrapFile_1__hO__xFile ⟨l_file⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 InputAutomationNewBundleRunnable__m_getInstalledJarSymbolicNameBasicArrayList_0 ← {𝕊 ⟨this⟩:
@@ -419,7 +419,7 @@ InputAutomationNewBundleRunnable__m_findNewModules_0 ← {𝕊 ⟨this⟩:
     l_vector
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationNewBundleRunnable__m_install_1__pO ← {𝕊 ⟨this, p_url⟩:
+InputAutomationNewBundleRunnable__m_install_1__pO__xURL ← {𝕊 ⟨this, p_url⟩:
   l_url ← 0
   l_bundleContext ← 0
   jrval ← 0

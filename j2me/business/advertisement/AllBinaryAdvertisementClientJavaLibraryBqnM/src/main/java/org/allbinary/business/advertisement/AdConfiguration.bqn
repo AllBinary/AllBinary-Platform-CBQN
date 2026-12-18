@@ -60,7 +60,7 @@ AdConfiguration__new_1 ← {𝕊 ⟨p_advertIdArray⟩:
 AdConfiguration__m_getValidAdSpots_0 ← {𝕊 ⟨this⟩:
   (Jr_newArray ⟨0⟩)
 }
-AdConfiguration__m_process_1__pO ← {𝕊 ⟨this, p_gameState⟩:
+AdConfiguration__m_process_1__pO__xGameState ← {𝕊 ⟨this, p_gameState⟩:
   l_gameState ← 0
   l_gameState ↩ p_gameState
   0

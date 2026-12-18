@@ -71,7 +71,7 @@ OnDemandResources__m_waitFor_0 ← {𝕊 ⟨this⟩:
 OnDemandResources__m_init_0 ← {𝕊 ⟨this⟩:
   0
 }
-OnDemandResources__m_initAt_5__pOOISI ← {𝕊 ⟨this, p_imageCache, p_resourceAnimationInterfaceFactoryInterfaceFactory, p_portion, p_loadingString, p_index⟩:
+OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int ← {𝕊 ⟨this, p_imageCache, p_resourceAnimationInterfaceFactoryInterfaceFactory, p_portion, p_loadingString, p_index⟩:
   l_imageCache ← 0
   l_resourceAnimationInterfaceFactoryInterfaceFactory ← 0
   l_portion ← 0

@@ -84,7 +84,7 @@ InputRobot__m_getMousePoint_0 ← {𝕊 ⟨this⟩:
     l_point
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputRobot__m_mouseMoveToTarget_3__pOOO ← {𝕊 ⟨this, p_rectangle, p_x, p_y⟩:
+InputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer ← {𝕊 ⟨this, p_rectangle, p_x, p_y⟩:
   l_rectangle ← 0
   l_x ← 0
   l_y ← 0
@@ -95,18 +95,18 @@ InputRobot__m_mouseMoveToTarget_3__pOOO ← {𝕊 ⟨this, p_rectangle, p_x, p_y
     l_rectangle ↩ p_rectangle
     l_x ↩ p_x
     l_y ↩ p_y
-    l_point ↩ (PointHelper__s_getCenterPoint_1__hO ⟨l_rectangle⟩)
+    l_point ↩ (PointHelper__s_getCenterPoint_1__hO__xRectangle ⟨l_rectangle⟩)
     "jR" ! 0 = jexc
     (Jm_mouseMove_2__hUU ⟨(InputRobot__uget_robot ⟨this⟩), (Jladd ⟨(Jgetf_x ⟨l_point⟩), l_x⟩), (Jladd ⟨(Jgetf_y ⟨l_point⟩), l_y⟩)⟩)
     "jR" ! 0 = jexc
-    l_message ↩ (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_7a4fae4bc912db69"⟩)⟩)⟩), (Jgetf_x ⟨l_point⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_cde30ef03a33059f"⟩)⟩)⟩), (Jgetf_y ⟨l_point⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_7c0110c408dcb1c4"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_rectangle⟩)⟩)⟩)
+    l_message ↩ (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_7a4fae4bc912db69"⟩)⟩)⟩), (Jgetf_x ⟨l_point⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_cde30ef03a33059f"⟩)⟩)⟩), (Jgetf_y ⟨l_point⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_7c0110c408dcb1c4"⟩)⟩)⟩), (Jm_toString_1__hO__xRectangle ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_rectangle⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(InputRobot__uget_logUtil ⟨this⟩), l_message, this, (Jr_str ⟨(Jr_lit ⟨"jls_a4c85ba22cb2d5c1"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputRobot__m_mouseMove_1__pO ← {𝕊 ⟨this, p_point⟩:
+InputRobot__m_mouseMove_1__pO__xPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   jrval ← 0
   {𝕤
@@ -133,27 +133,27 @@ InputRobot__m_mouseMove_2__pII ← {𝕊 ⟨this, p_x, p_y⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputRobot__m_mouseMoveToTarget_1__pO ← {𝕊 ⟨this, p_rectangle⟩:
+InputRobot__m_mouseMoveToTarget_1__pO__xRectangle ← {𝕊 ⟨this, p_rectangle⟩:
   l_rectangle ← 0
   jrval ← 0
   {𝕤
     l_rectangle ↩ p_rectangle
-    (Jm_mouseMoveToTarget_3__hOII ⟨this, l_rectangle, 0, 0⟩)
+    (Jm_mouseMoveToTarget_3__hOII__xRectangle_int_int ⟨this, l_rectangle, 0, 0⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputRobot__m_createScreenCapture_1__pO ← {𝕊 ⟨this, p_screenRect⟩:
+InputRobot__m_createScreenCapture_1__pO__xRectangle ← {𝕊 ⟨this, p_screenRect⟩:
   l_screenRect ← 0
   l_screenRect ↩ p_screenRect
-  (Jm_createScreenCapture_1__hO ⟨(InputRobot__uget_robot ⟨this⟩), l_screenRect⟩)
+  (Jm_createScreenCapture_1__hO__xRectangle ⟨(InputRobot__uget_robot ⟨this⟩), l_screenRect⟩)
 }
-InputRobot__m_delay_1__pO ← {𝕊 ⟨this, p_ms⟩:
+InputRobot__m_delay_1__pO__xInteger ← {𝕊 ⟨this, p_ms⟩:
   l_ms ← 0
   jrval ← 0
   {𝕤
     l_ms ↩ p_ms
-    (Jm_delay_1__hO ⟨(InputRobot__uget_robot ⟨this⟩), l_ms⟩)
+    (Jm_delay_1__hO__xInteger ⟨(InputRobot__uget_robot ⟨this⟩), l_ms⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -161,84 +161,84 @@ InputRobot__m_delay_1__pO ← {𝕊 ⟨this, p_ms⟩:
 InputRobot__m_getAutoDelay_0 ← {𝕊 ⟨this⟩:
   (Jm_getAutoDelay_0 ⟨(InputRobot__uget_robot ⟨this⟩)⟩)
 }
-InputRobot__m_getPixelColor_2__pOO ← {𝕊 ⟨this, p_x, p_y⟩:
+InputRobot__m_getPixelColor_2__pOO__xInteger_Integer ← {𝕊 ⟨this, p_x, p_y⟩:
   l_x ← 0
   l_y ← 0
   l_x ↩ p_x
   l_y ↩ p_y
-  (Jm_getPixelColor_2__hOO ⟨(InputRobot__uget_robot ⟨this⟩), l_x, l_y⟩)
+  (Jm_getPixelColor_2__hOO__xInteger_Integer ⟨(InputRobot__uget_robot ⟨this⟩), l_x, l_y⟩)
 }
 InputRobot__m_isAutoWaitForIdle_0 ← {𝕊 ⟨this⟩:
   (Jm_isAutoWaitForIdle_0 ⟨(InputRobot__uget_robot ⟨this⟩)⟩)
 }
-InputRobot__m_keyPress_1__pO ← {𝕊 ⟨this, p_keycode⟩:
+InputRobot__m_keyPress_1__pO__xInteger ← {𝕊 ⟨this, p_keycode⟩:
   l_keycode ← 0
   jrval ← 0
   {𝕤
     l_keycode ↩ p_keycode
-    (Jm_keyPress_1__hO ⟨(InputRobot__uget_robot ⟨this⟩), l_keycode⟩)
+    (Jm_keyPress_1__hO__xInteger ⟨(InputRobot__uget_robot ⟨this⟩), l_keycode⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputRobot__m_keyRelease_1__pO ← {𝕊 ⟨this, p_keycode⟩:
+InputRobot__m_keyRelease_1__pO__xInteger ← {𝕊 ⟨this, p_keycode⟩:
   l_keycode ← 0
   jrval ← 0
   {𝕤
     l_keycode ↩ p_keycode
-    (Jm_keyRelease_1__hO ⟨(InputRobot__uget_robot ⟨this⟩), l_keycode⟩)
+    (Jm_keyRelease_1__hO__xInteger ⟨(InputRobot__uget_robot ⟨this⟩), l_keycode⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputRobot__m_mouseMove_2__pOO ← {𝕊 ⟨this, p_x, p_y⟩:
+InputRobot__m_mouseMove_2__pOO__xInteger_Integer ← {𝕊 ⟨this, p_x, p_y⟩:
   l_x ← 0
   l_y ← 0
   jrval ← 0
   {𝕤
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_mouseMove_2__hOO ⟨(InputRobot__uget_robot ⟨this⟩), l_x, l_y⟩)
+    (Jm_mouseMove_2__hOO__xInteger_Integer ⟨(InputRobot__uget_robot ⟨this⟩), l_x, l_y⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputRobot__m_mousePress_1__pO ← {𝕊 ⟨this, p_buttons⟩:
+InputRobot__m_mousePress_1__pO__xInteger ← {𝕊 ⟨this, p_buttons⟩:
   l_buttons ← 0
   jrval ← 0
   {𝕤
     l_buttons ↩ p_buttons
-    (Jm_mousePress_1__hO ⟨(InputRobot__uget_robot ⟨this⟩), l_buttons⟩)
+    (Jm_mousePress_1__hO__xInteger ⟨(InputRobot__uget_robot ⟨this⟩), l_buttons⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputRobot__m_mouseRelease_1__pO ← {𝕊 ⟨this, p_buttons⟩:
+InputRobot__m_mouseRelease_1__pO__xInteger ← {𝕊 ⟨this, p_buttons⟩:
   l_buttons ← 0
   jrval ← 0
   {𝕤
     l_buttons ↩ p_buttons
-    (Jm_mouseRelease_1__hO ⟨(InputRobot__uget_robot ⟨this⟩), l_buttons⟩)
+    (Jm_mouseRelease_1__hO__xInteger ⟨(InputRobot__uget_robot ⟨this⟩), l_buttons⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputRobot__m_mouseWheel_1__pO ← {𝕊 ⟨this, p_wheelAmt⟩:
+InputRobot__m_mouseWheel_1__pO__xInteger ← {𝕊 ⟨this, p_wheelAmt⟩:
   l_wheelAmt ← 0
   jrval ← 0
   {𝕤
     l_wheelAmt ↩ p_wheelAmt
-    (Jm_mouseWheel_1__hO ⟨(InputRobot__uget_robot ⟨this⟩), l_wheelAmt⟩)
+    (Jm_mouseWheel_1__hO__xInteger ⟨(InputRobot__uget_robot ⟨this⟩), l_wheelAmt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputRobot__m_setAutoDelay_1__pO ← {𝕊 ⟨this, p_ms⟩:
+InputRobot__m_setAutoDelay_1__pO__xInteger ← {𝕊 ⟨this, p_ms⟩:
   l_ms ← 0
   jrval ← 0
   {𝕤
     l_ms ↩ p_ms
-    (Jm_setAutoDelay_1__hO ⟨(InputRobot__uget_robot ⟨this⟩), l_ms⟩)
+    (Jm_setAutoDelay_1__hO__xInteger ⟨(InputRobot__uget_robot ⟨this⟩), l_ms⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

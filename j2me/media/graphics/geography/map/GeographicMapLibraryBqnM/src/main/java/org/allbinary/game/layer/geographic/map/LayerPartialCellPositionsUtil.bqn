@@ -58,7 +58,7 @@ LayerPartialCellPositionsUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerPartialCellPositionsUtil__m_getAll_3__pOOO ← {𝕊 ⟨this, p_geographicMapInterface, p_layerInterface, p_reusableList⟩:
+LayerPartialCellPositionsUtil__m_getAll_3__pOOO__xBasicGeographicMap_AllBinaryLayer_BasicArrayList ← {𝕊 ⟨this, p_geographicMapInterface, p_layerInterface, p_reusableList⟩:
   l_geographicMapInterface ← 0
   l_layerInterface ← 0
   l_reusableList ← 0
@@ -82,25 +82,25 @@ LayerPartialCellPositionsUtil__m_getAll_3__pOOO ← {𝕊 ⟨this, p_geographicM
     l_bottomRightGeographicMapCellPosition ↩ (Jm_getCellPositionAtXYNoThrow_2__hII ⟨l_geographicMapInterface, (Ji ⟨(+´ ⟨(Jm_getXP_0 ⟨l_layerInterface⟩), (Jm_getWidth_0 ⟨l_layerInterface⟩)⟩)⟩), (Ji ⟨(+´ ⟨(Jm_getYP_0 ⟨l_layerInterface⟩), (Jm_getHeight_0 ⟨l_layerInterface⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_add_1__hO ⟨l_reusableList, l_topLeftGeographicMapCellPosition⟩)
+      (Jm_add_1__hO__xGeographicMapCellPosition ⟨l_reusableList, l_topLeftGeographicMapCellPosition⟩)
       "jR" ! 0 = jexc
     }⍟(≠´ ⟨l_topLeftGeographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) @
     {𝕤
-      (Jm_add_1__hO ⟨l_reusableList, l_topRightGeographicMapCellPosition⟩)
+      (Jm_add_1__hO__xGeographicMapCellPosition ⟨l_reusableList, l_topRightGeographicMapCellPosition⟩)
       "jR" ! 0 = jexc
     }⍟((≠´ ⟨l_topRightGeographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) ∧ (l_topLeftGeographicMapCellPosition ≠ l_topRightGeographicMapCellPosition)) @
     {𝕤
-      (Jm_add_1__hO ⟨l_reusableList, l_bottomLeftGeographicMapCellPosition⟩)
+      (Jm_add_1__hO__xGeographicMapCellPosition ⟨l_reusableList, l_bottomLeftGeographicMapCellPosition⟩)
       "jR" ! 0 = jexc
-    }⍟((≠´ ⟨l_bottomLeftGeographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨l_reusableList, l_bottomLeftGeographicMapCellPosition⟩)⟩))}⟩ @) @
+    }⍟((≠´ ⟨l_bottomLeftGeographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_contains_1__hO__xGeographicMapCellPosition ⟨l_reusableList, l_bottomLeftGeographicMapCellPosition⟩)⟩))}⟩ @) @
     {𝕤
-      (Jm_add_1__hO ⟨l_reusableList, l_bottomRightGeographicMapCellPosition⟩)
+      (Jm_add_1__hO__xGeographicMapCellPosition ⟨l_reusableList, l_bottomRightGeographicMapCellPosition⟩)
       "jR" ! 0 = jexc
-    }⍟((≠´ ⟨l_bottomRightGeographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨l_reusableList, l_bottomRightGeographicMapCellPosition⟩)⟩))}⟩ @) @
+    }⍟((≠´ ⟨l_bottomRightGeographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_contains_1__hO__xGeographicMapCellPosition ⟨l_reusableList, l_bottomRightGeographicMapCellPosition⟩)⟩))}⟩ @) @
     l_reusableList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO ← {𝕊 ⟨this, p_geographicMapInterface, p_layerInterface, p_dx, p_dy, p_reusableList⟩:
+LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList ← {𝕊 ⟨this, p_geographicMapInterface, p_layerInterface, p_dx, p_dy, p_reusableList⟩:
   l_geographicMapInterface ← 0
   l_layerInterface ← 0
   l_dx ← 0
@@ -128,21 +128,21 @@ LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO ← {𝕊 ⟨this, p_geogra
     l_bottomRightGeographicMapCellPosition ↩ (Jm_getCellPositionAtXYNoThrow_2__hII ⟨l_geographicMapInterface, (Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨(Jm_getXP_0 ⟨l_layerInterface⟩), (Jm_getWidth_0 ⟨l_layerInterface⟩)⟩)⟩), l_dx⟩)⟩), (Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨(Jm_getYP_0 ⟨l_layerInterface⟩), (Jm_getHeight_0 ⟨l_layerInterface⟩)⟩)⟩), l_dy⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
-      (Jm_add_1__hO ⟨l_reusableList, l_topLeftGeographicMapCellPosition⟩)
+      (Jm_add_1__hO__xGeographicMapCellPosition ⟨l_reusableList, l_topLeftGeographicMapCellPosition⟩)
       "jR" ! 0 = jexc
     }⍟(≠´ ⟨l_topLeftGeographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) @
     {𝕤
-      (Jm_add_1__hO ⟨l_reusableList, l_topRightGeographicMapCellPosition⟩)
+      (Jm_add_1__hO__xGeographicMapCellPosition ⟨l_reusableList, l_topRightGeographicMapCellPosition⟩)
       "jR" ! 0 = jexc
     }⍟((≠´ ⟨l_topRightGeographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) ∧ (l_topLeftGeographicMapCellPosition ≠ l_topRightGeographicMapCellPosition)) @
     {𝕤
-      (Jm_add_1__hO ⟨l_reusableList, l_bottomLeftGeographicMapCellPosition⟩)
+      (Jm_add_1__hO__xGeographicMapCellPosition ⟨l_reusableList, l_bottomLeftGeographicMapCellPosition⟩)
       "jR" ! 0 = jexc
-    }⍟((≠´ ⟨l_bottomLeftGeographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨l_reusableList, l_bottomLeftGeographicMapCellPosition⟩)⟩))}⟩ @) @
+    }⍟((≠´ ⟨l_bottomLeftGeographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_contains_1__hO__xGeographicMapCellPosition ⟨l_reusableList, l_bottomLeftGeographicMapCellPosition⟩)⟩))}⟩ @) @
     {𝕤
-      (Jm_add_1__hO ⟨l_reusableList, l_bottomRightGeographicMapCellPosition⟩)
+      (Jm_add_1__hO__xGeographicMapCellPosition ⟨l_reusableList, l_bottomRightGeographicMapCellPosition⟩)
       "jR" ! 0 = jexc
-    }⍟((≠´ ⟨l_bottomRightGeographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨l_reusableList, l_bottomRightGeographicMapCellPosition⟩)⟩))}⟩ @) @
+    }⍟((≠´ ⟨l_bottomRightGeographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_contains_1__hO__xGeographicMapCellPosition ⟨l_reusableList, l_bottomRightGeographicMapCellPosition⟩)⟩))}⟩ @) @
     l_reusableList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }

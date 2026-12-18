@@ -87,7 +87,7 @@ BufferedImageInfoFactory__s_getInstance_3__pIII ← {𝕊 ⟨p_width, p_height, 
     {𝕤
       l_bufferedImageInfo ↩ (BufferedImageInfo__new_3 ⟨l_width, l_height, l_type⟩)
       "jR" ! 0 = jexc
-      (Jm_put_2__hSO ⟨(BufferedImageInfoFactory__sget_hashMap ⟨⟩), l_key, l_bufferedImageInfo⟩)
+      (Jm_put_2__hSO__xString_BufferedImageInfo ⟨(BufferedImageInfoFactory__sget_hashMap ⟨⟩), l_key, l_bufferedImageInfo⟩)
       "jR" ! 0 = jexc
     }⍟(l_bufferedImageInfo = 0) @
     l_bufferedImageInfo

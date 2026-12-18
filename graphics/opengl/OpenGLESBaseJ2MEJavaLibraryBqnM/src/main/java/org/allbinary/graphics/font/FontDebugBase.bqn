@@ -54,7 +54,7 @@ FontDebugBase__s_getInstance_0 ← {𝕊 ⟨⟩:
   (FontDebugBase__clinit ⟨⟩)
   (FontDebugBase__sget_instanceBase ⟨⟩)
 }
-FontDebugBase__m_debugMetrics_4__pODOO ← {𝕊 ⟨this, p_currentFont, p_convertedTextSize, p_displayMetrics, p_stringBuffer⟩:
+FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker ← {𝕊 ⟨this, p_currentFont, p_convertedTextSize, p_displayMetrics, p_stringBuffer⟩:
   l_currentFont ← 0
   l_convertedTextSize ← 0
   l_displayMetrics ← 0
@@ -65,14 +65,14 @@ FontDebugBase__m_debugMetrics_4__pODOO ← {𝕊 ⟨this, p_currentFont, p_conve
   l_stringBuffer ↩ p_stringBuffer
   0
 }
-FontDebugBase__m_debugDpi_2__pIO ← {𝕊 ⟨this, p_densityDpi, p_stringBuffer⟩:
+FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker ← {𝕊 ⟨this, p_densityDpi, p_stringBuffer⟩:
   l_densityDpi ← 0
   l_stringBuffer ← 0
   l_densityDpi ↩ p_densityDpi
   l_stringBuffer ↩ p_stringBuffer
   0
 }
-FontDebugBase__m_debugDimension_4__pODIO ← {𝕊 ⟨this, p_currentFont, p_convertedTextSize, p_longestDimensionTotalPixels, p_stringBuffer⟩:
+FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker ← {𝕊 ⟨this, p_currentFont, p_convertedTextSize, p_longestDimensionTotalPixels, p_stringBuffer⟩:
   l_currentFont ← 0
   l_convertedTextSize ← 0
   l_longestDimensionTotalPixels ← 0

@@ -82,7 +82,7 @@ BaseGameInitialization__m_initKey_1__pI ← {𝕊 ⟨this, p_portion⟩:
   l_portion ↩ p_portion
   0
 }
-BaseGameInitialization__m_initKeyMapping_2__pOI ← {𝕊 ⟨this, p_abeClientInformation, p_portion⟩:
+BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int ← {𝕊 ⟨this, p_abeClientInformation, p_portion⟩:
   l_abeClientInformation ← 0
   l_portion ← 0
   jrval ← 0
@@ -90,7 +90,7 @@ BaseGameInitialization__m_initKeyMapping_2__pOI ← {𝕊 ⟨this, p_abeClientIn
     l_abeClientInformation ↩ p_abeClientInformation
     l_portion ↩ p_portion
     {𝕤
-      (Jm_init_1__hO ⟨(Jm_getPersistentInputMappingInstance_0 ⟨(PlatformInputMappingFactory__s_getInstance_0 ⟨⟩)⟩), l_abeClientInformation⟩)
+      (Jm_init_1__hO__xAbeClientInformationInterface ⟨(Jm_getPersistentInputMappingInstance_0 ⟨(PlatformInputMappingFactory__s_getInstance_0 ⟨⟩)⟩), l_abeClientInformation⟩)
       "jR" ! 0 = jexc
       (Jm_addNormalPortion_2__hIS ⟨(ProgressCanvasFactory__s_getInstance_0 ⟨⟩), 50, (Jr_str ⟨(Jr_lit ⟨"jls_61b6802087093666"⟩)⟩)⟩)
       "jR" ! 0 = jexc
@@ -100,7 +100,7 @@ BaseGameInitialization__m_initKeyMapping_2__pOI ← {𝕊 ⟨this, p_abeClientIn
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseGameInitialization__m_init_3__pOOI ← {𝕊 ⟨this, p_abeClientInformation, p_commandListener, p_level⟩:
+BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int ← {𝕊 ⟨this, p_abeClientInformation, p_commandListener, p_level⟩:
   l_abeClientInformation ← 0
   l_commandListener ← 0
   l_level ← 0
@@ -123,7 +123,7 @@ BaseGameInitialization__m_init_3__pOOI ← {𝕊 ⟨this, p_abeClientInformation
       "jR" ! 0 = jexc
       (Jm_initKey_1__hI ⟨this, (Jm_getPortion_0 ⟨this⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_initKeyMapping_2__hOI ⟨this, l_abeClientInformation, (Jm_getPortion_0 ⟨this⟩)⟩)
+      (Jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int ⟨this, l_abeClientInformation, (Jm_getPortion_0 ⟨this⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_init_0 ⟨(GameKeyEventFactory__s_getInstance_0 ⟨⟩)⟩)
       "jR" ! 0 = jexc

@@ -70,9 +70,9 @@ UserEmailEventConfiguration__init_1 ← {𝕊 ⟨this, p_hashMap⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (UserEmailEventConfiguration__initFields ⟨this⟩)
-    (Jm_setName_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (UserEmailEventConfigurationData__sget_NAME ⟨⟩)⟩)⟩)
+    (Jm_setName_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (UserEmailEventConfigurationData__sget_NAME ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setEventListenerClassPath_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH ⟨⟩)⟩)⟩)
+    (Jm_setEventListenerClassPath_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_putF_3__hSOS ⟨(UserEmailEventConfiguration__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_4f4f61639380a340"⟩)⟩), (Jr_strOf ⟨(Jm_log_0 ⟨this⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_f00e3887fb98af38"⟩)⟩)⟩)

@@ -60,7 +60,7 @@ PickUpShippingModuleView__m_isValid_0 ← {𝕊 ⟨this⟩:
 PickUpShippingModuleView__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-PickUpShippingModuleView__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+PickUpShippingModuleView__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0
@@ -68,7 +68,7 @@ PickUpShippingModuleView__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_docu
 PickUpShippingModuleView__m_toXmlDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-PickUpShippingModuleView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+PickUpShippingModuleView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_shippingMethodNode ← 0
   l_e ← 0
@@ -79,7 +79,7 @@ PickUpShippingModuleView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_appendChild_1__hU ⟨l_shippingMethodNode, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (ShippingMethodData__sget_NAME ⟨⟩), (Jm_getName_0 ⟨this⟩)⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_shippingMethodNode, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (ShippingMethodData__sget_NAME ⟨⟩), (Jm_getName_0 ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

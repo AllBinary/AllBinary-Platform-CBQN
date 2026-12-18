@@ -69,15 +69,15 @@ ViewPositionEventHandler__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ViewPositionEventHandler__m_addListener_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+ViewPositionEventHandler__m_addListener_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   jrval ← 0
   {𝕤
     l_layerInterface ↩ p_layerInterface
     {𝕤
-      (Jm_add_1__hO ⟨(ViewPositionEventHandler__uget_list ⟨this⟩), l_layerInterface⟩)
+      (Jm_add_1__hO__xAllBinaryLayer ⟨(ViewPositionEventHandler__uget_list ⟨this⟩), l_layerInterface⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(ViewPositionEventHandler__uget_list ⟨this⟩), l_layerInterface⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xAllBinaryLayer ⟨(ViewPositionEventHandler__uget_list ⟨this⟩), l_layerInterface⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -91,30 +91,30 @@ ViewPositionEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ViewPositionEventHandler__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+ViewPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_remove_1__hO ⟨(ViewPositionEventHandler__uget_list ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_remove_1__hO__xEventListenerInterface ⟨(ViewPositionEventHandler__uget_list ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_removeListener_1__hO ⟨this, l_eventListenerInterface⟩)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ViewPositionEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+ViewPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_index ← 0
-  jfirst_N69686 ← 0
+  jfirst_N69701 ← 0
   l_layerInterface ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_eventObject ↩ p_eventObject
     l_index ↩ (Jm_size_0 ⟨(ViewPositionEventHandler__uget_list ⟨this⟩)⟩)
-    jfirst_N69686 ↩ 1
-    jfirst_N69686 ↩ 0
+    jfirst_N69701 ↩ 1
+    jfirst_N69701 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -122,7 +122,7 @@ ViewPositionEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_onChangeEvent_1__hO ⟨l_layerInterface, l_eventObject⟩)
+                (Jm_onChangeEvent_1__hO__xViewPositionEvent ⟨l_layerInterface, l_eventObject⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -143,18 +143,18 @@ ViewPositionEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N69686 ↩ 0
+            jfirst_N69701 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_fireEvent_1__hO ⟨this, l_eventObject⟩)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject ⟨this, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ViewPositionEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+ViewPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_viewPositionEventListenerInterface ← 0
@@ -163,7 +163,7 @@ ViewPositionEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_e
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_viewPositionEventListenerInterface ↩ l_eventListenerInterface
-    (Jm_onChangeEvent_1__hO ⟨l_viewPositionEventListenerInterface, l_eventObject⟩)
+    (Jm_onChangeEvent_1__hO__xViewPositionEvent ⟨l_viewPositionEventListenerInterface, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

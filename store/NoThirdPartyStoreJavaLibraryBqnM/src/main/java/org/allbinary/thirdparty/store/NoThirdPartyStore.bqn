@@ -48,7 +48,7 @@ NoThirdPartyStore__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoThirdPartyStore__m_authorize_1__pO ← {𝕊 ⟨this, p_clientInformationInterface⟩:
+NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_clientInformationInterface⟩:
   l_clientInformationInterface ← 0
   jrval ← 0
   {𝕤

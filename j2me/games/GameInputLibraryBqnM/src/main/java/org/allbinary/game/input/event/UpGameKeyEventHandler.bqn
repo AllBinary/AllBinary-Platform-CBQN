@@ -128,14 +128,14 @@ UpGameKeyEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   l_index ← 0
   jfirst_N67640 ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO ⟨this, l_eventListenerInterface⟩)
+    (UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jr_alen ⟨(UpGameKeyEventHandler__sget_instanceArray ⟨⟩)⟩) - 1)⟩)
     jfirst_N67640 ↩ 1
@@ -146,7 +146,7 @@ UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO ← {𝕊 ⟨this, p
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_removeListenerSingleThreaded_1__hO ⟨(Jr_aget ⟨(UpGameKeyEventHandler__sget_instanceArray ⟨⟩), l_index⟩), l_eventListenerInterface⟩)
+          (Jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface ⟨(Jr_aget ⟨(UpGameKeyEventHandler__sget_instanceArray ⟨⟩), l_index⟩), l_eventListenerInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -162,14 +162,14 @@ UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO ← {𝕊 ⟨this, p
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UpGameKeyEventHandler__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+UpGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   l_index ← 0
   jfirst_N67872 ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (UpGameKeyEventHandlerBase__m_removeListener_1__hO ⟨this, l_eventListenerInterface⟩)
+    (UpGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jr_alen ⟨(UpGameKeyEventHandler__sget_instanceArray ⟨⟩)⟩) - 1)⟩)
     jfirst_N67872 ↩ 1
@@ -180,7 +180,7 @@ UpGameKeyEventHandler__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListener
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_removeListener_1__hO ⟨(Jr_aget ⟨(UpGameKeyEventHandler__sget_instanceArray ⟨⟩), l_index⟩), l_eventListenerInterface⟩)
+          (Jm_removeListener_1__hO__xEventListenerInterface ⟨(Jr_aget ⟨(UpGameKeyEventHandler__sget_instanceArray ⟨⟩), l_index⟩), l_eventListenerInterface⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

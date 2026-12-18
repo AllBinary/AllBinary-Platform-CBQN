@@ -50,28 +50,28 @@ CollidableNeverCollideBehavior__new_1 ← {𝕊 ⟨p_isCollidable⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableNeverCollideBehavior__m_isCollision_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_allbinaryCollidableLayer⟩:
+CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_allbinaryCollidableLayer⟩:
   l_ownerLayer ← 0
   l_allbinaryCollidableLayer ← 0
   l_ownerLayer ↩ p_ownerLayer
   l_allbinaryCollidableLayer ↩ p_allbinaryCollidableLayer
   0
 }
-CollidableNeverCollideBehavior__m_collide_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_allbinaryCollidableLayer⟩:
+CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_allbinaryCollidableLayer⟩:
   l_ownerLayer ← 0
   l_allbinaryCollidableLayer ← 0
   l_ownerLayer ↩ p_ownerLayer
   l_allbinaryCollidableLayer ↩ p_allbinaryCollidableLayer
   0
 }
-CollidableNeverCollideBehavior__m_collideInterface_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   l_ownerLayer ↩ p_ownerLayer
   l_collidableInterfaceCompositeInterface ↩ p_collidableInterfaceCompositeInterface
   0
 }
-CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   l_ownerLayer ↩ p_ownerLayer

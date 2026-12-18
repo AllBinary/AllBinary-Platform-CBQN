@@ -53,7 +53,7 @@ GenericProfileActionScript__init_2 ← {𝕊 ⟨this, p_genericProfileActionJPan
   l_actionScriptNode ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N70421 ← 0
+  jfirst_N71719 ← 0
   l_actionConditionNode ← 0
   jrval ← 0
   {𝕤
@@ -63,7 +63,7 @@ GenericProfileActionScript__init_2 ← {𝕊 ⟨this, p_genericProfileActionJPan
     "jR" ! 0 = jexc
     (GenericProfileActionScript__initFields ⟨this⟩)
     (GenericProfileActionScript__uset_genericProfileActionJPanel ⟨this, l_genericProfileActionJPanel⟩)
-    (Jm_setProfileActionConditionInterfaceVector_1__hO ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
+    (Jm_setProfileActionConditionInterfaceVector_1__hO__xBasicArrayListD ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_actionScriptNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(GenericProfileActionData__sget_SCRIPT ⟨⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
@@ -74,11 +74,11 @@ GenericProfileActionScript__init_2 ← {𝕊 ⟨this, p_genericProfileActionJPan
       l_nodeList ↩ (Jm_getChildNodes_0 ⟨l_actionScriptNode⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N70421 ↩ 1
+      jfirst_N71719 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N70421)) @
-      jfirst_N70421 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N71719)) @
+      jfirst_N71719 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -87,15 +87,15 @@ GenericProfileActionScript__init_2 ← {𝕊 ⟨this, p_genericProfileActionJPan
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             {𝕤
-              (Jm_addCondition_1__hU ⟨this, (ProfileActionScriptConditionFactory__s_getInstance_1__hO ⟨l_actionConditionNode⟩)⟩)
+              (Jm_addCondition_1__hU ⟨this, (ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode ⟨l_actionConditionNode⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(=´ ⟨(Jm_getNodeType_0 ⟨l_actionConditionNode⟩), (Node__sget_ELEMENT_NODE ⟨⟩)⟩) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N70421)) @
-              jfirst_N70421 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N71719)) @
+              jfirst_N71719 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -125,7 +125,7 @@ GenericProfileActionScript__init_1 ← {𝕊 ⟨this, p_genericProfileActionJPan
     "jR" ! 0 = jexc
     (GenericProfileActionScript__initFields ⟨this⟩)
     (GenericProfileActionScript__uset_genericProfileActionJPanel ⟨this, l_genericProfileActionJPanel⟩)
-    (Jm_setProfileActionConditionInterfaceVector_1__hO ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
+    (Jm_setProfileActionConditionInterfaceVector_1__hO__xBasicArrayListD ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -141,30 +141,30 @@ GenericProfileActionScript__new_1 ← {𝕊 ⟨p_genericProfileActionJPanel⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericProfileActionScript__m_addCondition_1__pO ← {𝕊 ⟨this, p_profileActionScriptNodeInterface⟩:
+GenericProfileActionScript__m_addCondition_1__pO__xProfileActionScriptNodeInterface ← {𝕊 ⟨this, p_profileActionScriptNodeInterface⟩:
   l_profileActionScriptNodeInterface ← 0
   jrval ← 0
   {𝕤
     l_profileActionScriptNodeInterface ↩ p_profileActionScriptNodeInterface
     (Jm_putF_3__hSOS ⟨(GenericProfileActionScript__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(GenericProfileActionScript__uget_commonStrings ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_9c4a19403304522e"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(Jm_getProfileActionConditionInterfaceVector_0 ⟨this⟩), l_profileActionScriptNodeInterface⟩)
+    (Jm_add_1__hO__xProfileActionScriptNodeInterface ⟨(Jm_getProfileActionConditionInterfaceVector_0 ⟨this⟩), l_profileActionScriptNodeInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨this, l_profileActionScriptNodeInterface⟩)
+    (Jm_add_1__hO__xProfileActionScriptNodeInterface ⟨this, l_profileActionScriptNodeInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GenericProfileActionScript__m_removeCondition_1__pO ← {𝕊 ⟨this, p_profileActionScriptNodeInterface⟩:
+GenericProfileActionScript__m_removeCondition_1__pO__xProfileActionScriptNodeInterface ← {𝕊 ⟨this, p_profileActionScriptNodeInterface⟩:
   l_profileActionScriptNodeInterface ← 0
   jrval ← 0
   {𝕤
     l_profileActionScriptNodeInterface ↩ p_profileActionScriptNodeInterface
     (Jm_putF_3__hSOS ⟨(GenericProfileActionScript__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(GenericProfileActionScript__uget_commonStrings ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_730b7588bd9b1d87"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_remove_1__hO ⟨(Jm_getProfileActionConditionInterfaceVector_0 ⟨this⟩), l_profileActionScriptNodeInterface⟩)
+    (Jm_remove_1__hO__xProfileActionScriptNodeInterface ⟨(Jm_getProfileActionConditionInterfaceVector_0 ⟨this⟩), l_profileActionScriptNodeInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_remove_1__hO ⟨this, l_profileActionScriptNodeInterface⟩)
+    (Jm_remove_1__hO__xProfileActionScriptNodeInterface ⟨this, l_profileActionScriptNodeInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -183,19 +183,19 @@ GenericProfileActionScript__m_toHashMap_0 ← {𝕊 ⟨this⟩:
 GenericProfileActionScript__m_getProfileActionConditionInterfaceVector_0 ← {𝕊 ⟨this⟩:
   (GenericProfileActionScript__uget_profileActionConditionInterfaceVector ⟨this⟩)
 }
-GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO ← {𝕊 ⟨this, p_profileActionConditionInterfaceVector⟩:
+GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_profileActionConditionInterfaceVector⟩:
   l_profileActionConditionInterfaceVector ← 0
   l_profileActionConditionInterfaceVector ↩ p_profileActionConditionInterfaceVector
   (GenericProfileActionScript__uset_profileActionConditionInterfaceVector ⟨this, l_profileActionConditionInterfaceVector⟩)
   0
 }
-GenericProfileActionScript__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+GenericProfileActionScript__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_vector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71570 ← 0
+  jfirst_N72868 ← 0
   l_profileActionConditionInterface ← 0
   jrval ← 0
   {𝕤
@@ -207,11 +207,11 @@ GenericProfileActionScript__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     l_size ↩ (Jm_size_0 ⟨l_vector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N71570 ↩ 1
+    jfirst_N72868 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71570)) @
-    jfirst_N71570 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72868)) @
+    jfirst_N72868 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -219,14 +219,14 @@ GenericProfileActionScript__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_profileActionConditionInterface, l_document⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_profileActionConditionInterface, l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71570)) @
-            jfirst_N71570 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72868)) @
+            jfirst_N72868 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

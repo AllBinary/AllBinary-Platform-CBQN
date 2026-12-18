@@ -138,7 +138,7 @@ InitInfo__m_set_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InitInfo__m_set_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+InitInfo__m_set_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_e ← 0
   jrval ← 0
@@ -320,24 +320,24 @@ InitInfo__m_setTesting_1__pS ← {𝕊 ⟨this, p_value⟩:
   (InitInfo__uset_testing ⟨this, l_value⟩)
   0
 }
-InitInfo__m_setTestHtmlPath_1__pO ← {𝕊 ⟨this, p_value⟩:
+InitInfo__m_setTestHtmlPath_1__pO__xAbPath ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
   (InitInfo__uset_testHtmlPath ⟨this, l_value⟩)
   0
 }
-InitInfo__m_setMainPath_1__pO ← {𝕊 ⟨this, p_value⟩:
+InitInfo__m_setMainPath_1__pO__xAbPath ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
   (InitInfo__uset_mainPath ⟨this, l_value⟩)
   0
 }
-InitInfo__m_isMainPathValid_1__pO ← {𝕊 ⟨this, p_abPath⟩:
+InitInfo__m_isMainPathValid_1__pO__xAbPath ← {𝕊 ⟨this, p_abPath⟩:
   l_abPath ← 0
   l_abPath ↩ p_abPath
   1
 }
-InitInfo__m_isTestHtmlPathValid_1__pO ← {𝕊 ⟨this, p_abPath⟩:
+InitInfo__m_isTestHtmlPathValid_1__pO__xAbPath ← {𝕊 ⟨this, p_abPath⟩:
   l_abPath ← 0
   l_abPath ↩ p_abPath
   1

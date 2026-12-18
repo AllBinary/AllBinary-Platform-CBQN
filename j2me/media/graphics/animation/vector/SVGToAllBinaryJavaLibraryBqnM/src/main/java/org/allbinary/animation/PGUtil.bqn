@@ -48,7 +48,7 @@ PGUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (PGUtil__clinit ⟨⟩)
   (PGUtil__sget_instance ⟨⟩)
 }
-PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI ← {𝕊 ⟨this, p_x0, p_y0, p_x1, p_y1, p_x2, p_y2, p_x3, p_y3, p_outX, p_outY, p_count, p_maxPoints⟩:
+PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int ← {𝕊 ⟨this, p_x0, p_y0, p_x1, p_y1, p_x2, p_y2, p_x3, p_y3, p_outX, p_outY, p_count, p_maxPoints⟩:
   l_x0 ← 0
   l_y0 ← 0
   l_x1 ← 0

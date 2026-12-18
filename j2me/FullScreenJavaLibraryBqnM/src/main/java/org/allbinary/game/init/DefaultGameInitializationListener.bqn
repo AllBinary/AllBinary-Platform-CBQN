@@ -49,7 +49,7 @@ DefaultGameInitializationListener__init_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_removeAllListeners_0 ⟨l_gameInitializedEventHandler⟩)
     "jR" ! 0 = jexc
-    (Jm_addListenerInterface_1__hO ⟨l_gameInitializedEventHandler, this⟩)
+    (Jm_addListenerInterface_1__hO__xGameInitializedListenerInterface ⟨l_gameInitializedEventHandler, this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -65,7 +65,7 @@ DefaultGameInitializationListener__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DefaultGameInitializationListener__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -75,7 +75,7 @@ DefaultGameInitializationListener__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObj
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DefaultGameInitializationListener__m_onGameInitialized_1__pO ← {𝕊 ⟨this, p_gameInitializedEvent⟩:
+DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent ← {𝕊 ⟨this, p_gameInitializedEvent⟩:
   l_gameInitializedEvent ← 0
   l_ON_GAME_INITIALIZED ← 0
   l_commonStrings ← 0

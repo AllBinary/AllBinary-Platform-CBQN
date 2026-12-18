@@ -58,7 +58,7 @@ PathFindingNodeCostInfoFactoryBase__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL ← {𝕊 ⟨this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd⟩:
+PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long ← {𝕊 ⟨this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd⟩:
   l_geographicMapInterface ← 0
   l_comingFromGeographicMapCellPosition ← 0
   l_geographicMapCellPosition ← 0
@@ -76,7 +76,7 @@ PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL ← {𝕊 ⟨this, p_geog
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO ← {𝕊 ⟨this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition⟩:
+PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition⟩:
   l_geographicMapInterface ← 0
   l_comingFromGeographicMapCellPosition ← 0
   l_geographicMapCellPosition ← 0

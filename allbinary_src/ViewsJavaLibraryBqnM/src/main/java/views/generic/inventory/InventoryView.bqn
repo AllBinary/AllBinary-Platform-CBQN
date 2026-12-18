@@ -56,14 +56,14 @@ InventoryView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InventoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+InventoryView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_inventoryEntityInterface ← 0
   l_inventoryNode ← 0
   l_itemVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N75994 ← 0
+  jfirst_N77122 ← 0
   l_itemInterface ← 0
   l_node ← 0
   l_e ← 0
@@ -91,7 +91,7 @@ InventoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_inventoryNode, (ModDomHelper__s_createNameValueNodes_3__hOSS ⟨l_document, (SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE ⟨⟩), (Jm_toString_0 ⟨(Integer__new_1 ⟨(Jm_size_0 ⟨l_itemVector⟩)⟩)⟩)⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_inventoryNode, (ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ⟨l_document, (SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE ⟨⟩), (Jm_toString_0 ⟨(Integer__new_1 ⟨(Jm_size_0 ⟨l_itemVector⟩)⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -100,11 +100,11 @@ InventoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N75994 ↩ 1
+          jfirst_N77122 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N75994)) @
-          jfirst_N75994 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N77122)) @
+          jfirst_N77122 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -118,19 +118,19 @@ InventoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }, {𝕤
-                  l_node ↩ (Jm_toXmlNode_1__hO ⟨(BasicItemView__new_2 ⟨l_itemInterface, (BasicArrayListD__new_0 ⟨⟩)⟩), l_document⟩)
+                  l_node ↩ (Jm_toXmlNode_1__hO__xDocument ⟨(BasicItemView__new_2 ⟨l_itemInterface, (BasicArrayListD__new_0 ⟨⟩)⟩), l_document⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_appendChild_1__hO ⟨l_inventoryNode, l_node⟩)
+                  (Jm_appendChild_1__hO__xNode ⟨l_inventoryNode, l_node⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⟩ @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N75994)) @
-                  jfirst_N75994 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N77122)) @
+                  jfirst_N77122 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -162,7 +162,7 @@ InventoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
 InventoryView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, this⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

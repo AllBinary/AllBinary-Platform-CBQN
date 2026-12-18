@@ -55,7 +55,7 @@ ConstrainedMotionRectangles__init_2 ← {𝕊 ⟨this, p_motionRectangleConstrai
     (MotionRectangles__init_2 ⟨this, (ConstrainedMotionRectangles__uget_NAME ⟨this⟩), (Jm_getImageComparisonResult_0 ⟨l_motionRectangles⟩)⟩)
     "jR" ! 0 = jexc
     (ConstrainedMotionRectangles__initFields ⟨this⟩)
-    (Jm_setMotionRectangleConstraintsInterface_1__hO ⟨this, l_motionRectangleConstraintsInterface⟩)
+    (Jm_setMotionRectangleConstraintsInterface_1__hO__xMotionRectangleConstraintsInterface ⟨this, l_motionRectangleConstraintsInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -71,7 +71,7 @@ ConstrainedMotionRectangles__new_2 ← {𝕊 ⟨p_motionRectangleConstraintsInte
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO ← {𝕊 ⟨this, p_motionRectangles⟩:
+ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRectangles ← {𝕊 ⟨this, p_motionRectangles⟩:
   l_motionRectangles ← 0
   l_bufferedImageArray ← 0
   l_bufferedImage ← 0
@@ -79,7 +79,7 @@ ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO ← {𝕊 �
   l_vector2 ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N69578 ← 0
+  jfirst_N69605 ← 0
   l_motionRectangle ← 0
   l_rectangle ← 0
   l_isTooSmall ← 0
@@ -102,11 +102,11 @@ ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO ← {𝕊 �
     l_size ↩ (Jm_size_0 ⟨l_vector2⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N69578 ↩ 1
+    jfirst_N69605 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69578)) @
-    jfirst_N69578 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69605)) @
+    jfirst_N69605 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -119,21 +119,21 @@ ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO ← {𝕊 �
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            l_isTooSmall ↩ (Jm_isTooSmall_1__hO ⟨(Jm_getMotionRectangleConstraintsInterface_0 ⟨this⟩), l_rectangle⟩)
+            l_isTooSmall ↩ (Jm_isTooSmall_1__hO__xRectangle ⟨(Jm_getMotionRectangleConstraintsInterface_0 ⟨this⟩), l_rectangle⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             {𝕤
               "jC" ! 0
             }⍟(0 ≠ l_isTooSmall) @
-            l_isAreaTooSmall ↩ (Jm_isAreaTooSmall_1__hO ⟨(Jm_getMotionRectangleConstraintsInterface_0 ⟨this⟩), l_rectangle⟩)
+            l_isAreaTooSmall ↩ (Jm_isAreaTooSmall_1__hO__xRectangle ⟨(Jm_getMotionRectangleConstraintsInterface_0 ⟨this⟩), l_rectangle⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             {𝕤
               "jC" ! 0
             }⍟(0 ≠ l_isAreaTooSmall) @
-            l_isTooBig ↩ (Jm_isTooBig_1__hO ⟨(Jm_getMotionRectangleConstraintsInterface_0 ⟨this⟩), l_rectangle⟩)
+            l_isTooBig ↩ (Jm_isTooBig_1__hO__xRectangle ⟨(Jm_getMotionRectangleConstraintsInterface_0 ⟨this⟩), l_rectangle⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -148,7 +148,7 @@ ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO ← {𝕊 �
               "jC" ! 0
             }⍟(0 ≠ (Jnot ⟨l_isValid⟩)) @
             {𝕤
-              (Jm_add_1__hO ⟨l_vector, l_motionRectangle⟩)
+              (Jm_add_1__hO__xMotionRectangle ⟨l_vector, l_motionRectangle⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -156,14 +156,14 @@ ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO ← {𝕊 �
           } _jtryc @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69578)) @
-            jfirst_N69578 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69605)) @
+            jfirst_N69605 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_setVector_1__hO ⟨this, l_vector⟩)
+    (Jm_setVector_1__hO__xBasicArrayList ⟨this, l_vector⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -171,7 +171,7 @@ ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO ← {𝕊 �
 ConstrainedMotionRectangles__m_getMotionRectangleConstraintsInterface_0 ← {𝕊 ⟨this⟩:
   (ConstrainedMotionRectangles__uget_motionRectangleConstraintsInterface ⟨this⟩)
 }
-ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO ← {𝕊 ⟨this, p_motionRectangleConstraintsInterface⟩:
+ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO__xMotionRectangleConstraintsInterface ← {𝕊 ⟨this, p_motionRectangleConstraintsInterface⟩:
   l_motionRectangleConstraintsInterface ← 0
   l_motionRectangleConstraintsInterface ↩ p_motionRectangleConstraintsInterface
   (ConstrainedMotionRectangles__uset_motionRectangleConstraintsInterface ⟨this, l_motionRectangleConstraintsInterface⟩)

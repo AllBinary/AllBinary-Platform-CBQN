@@ -55,7 +55,7 @@ MotionRectangleConstraints__m_getMinDimension_0 ← {𝕊 ⟨this⟩:
 MotionRectangleConstraints__m_getMaxDimension_0 ← {𝕊 ⟨this⟩:
   (MotionRectangleConstraints__uget_maxDimension ⟨this⟩)
 }
-MotionRectangleConstraints__m_isTooSmall_1__pO ← {𝕊 ⟨this, p_rectangle⟩:
+MotionRectangleConstraints__m_isTooSmall_1__pO__xRectangle ← {𝕊 ⟨this, p_rectangle⟩:
   l_rectangle ← 0
   l_rectangle ↩ p_rectangle
   ((<´ ⟨(Jgetf_width ⟨l_rectangle⟩), (Jgetf_width ⟨(Jm_getMinDimension_0 ⟨this⟩)⟩)⟩) ◶ ⟨{𝕤 ⋄ (<´ ⟨(Jgetf_height ⟨l_rectangle⟩), (Jgetf_height ⟨(Jm_getMinDimension_0 ⟨this⟩)⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤
@@ -64,7 +64,7 @@ MotionRectangleConstraints__m_isTooSmall_1__pO ← {𝕊 ⟨this, p_rectangle⟩
     1
   }⟩ @
 }
-MotionRectangleConstraints__m_isAreaTooSmall_1__pO ← {𝕊 ⟨this, p_rectangle⟩:
+MotionRectangleConstraints__m_isAreaTooSmall_1__pO__xRectangle ← {𝕊 ⟨this, p_rectangle⟩:
   l_rectangle ← 0
   l_rectangle ↩ p_rectangle
   (<´ ⟨(Ji ⟨(Jr_imul ⟨(Jgetf_width ⟨l_rectangle⟩), (Jgetf_height ⟨l_rectangle⟩)⟩)⟩), (Jm_getMinArea_0 ⟨this⟩)⟩) ◶ ⟨{𝕤
@@ -73,7 +73,7 @@ MotionRectangleConstraints__m_isAreaTooSmall_1__pO ← {𝕊 ⟨this, p_rectangl
     1
   }⟩ @
 }
-MotionRectangleConstraints__m_isTooBig_1__pO ← {𝕊 ⟨this, p_rectangle⟩:
+MotionRectangleConstraints__m_isTooBig_1__pO__xRectangle ← {𝕊 ⟨this, p_rectangle⟩:
   l_rectangle ← 0
   l_rectangle ↩ p_rectangle
   ((>´ ⟨(Jgetf_width ⟨l_rectangle⟩), (Jgetf_width ⟨(Jm_getMaxDimension_0 ⟨this⟩)⟩)⟩) ◶ ⟨{𝕤 ⋄ (>´ ⟨(Jgetf_height ⟨l_rectangle⟩), (Jgetf_height ⟨(Jm_getMaxDimension_0 ⟨this⟩)⟩)⟩)}, 1⟩ @) ◶ ⟨{𝕤
@@ -82,7 +82,7 @@ MotionRectangleConstraints__m_isTooBig_1__pO ← {𝕊 ⟨this, p_rectangle⟩:
     1
   }⟩ @
 }
-MotionRectangleConstraints__m_isValid_3__pOOO ← {𝕊 ⟨this, p_frame, p_bufferedImage, p_rectangle⟩:
+MotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle ← {𝕊 ⟨this, p_frame, p_bufferedImage, p_rectangle⟩:
   l_frame ← 0
   l_bufferedImage ← 0
   l_rectangle ← 0
@@ -96,13 +96,13 @@ MotionRectangleConstraints__m_isValid_3__pOOO ← {𝕊 ⟨this, p_frame, p_buff
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MotionRectangleConstraints__m_setMinDimension_1__pO ← {𝕊 ⟨this, p_minDimension⟩:
+MotionRectangleConstraints__m_setMinDimension_1__pO__xDimension ← {𝕊 ⟨this, p_minDimension⟩:
   l_minDimension ← 0
   l_minDimension ↩ p_minDimension
   (MotionRectangleConstraints__uset_minDimension ⟨this, l_minDimension⟩)
   0
 }
-MotionRectangleConstraints__m_setMaxDimension_1__pO ← {𝕊 ⟨this, p_maxDimension⟩:
+MotionRectangleConstraints__m_setMaxDimension_1__pO__xDimension ← {𝕊 ⟨this, p_maxDimension⟩:
   l_maxDimension ← 0
   l_maxDimension ↩ p_maxDimension
   (MotionRectangleConstraints__uset_maxDimension ⟨this, l_maxDimension⟩)

@@ -62,7 +62,7 @@ TiledLayerUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (TiledLayerUtil__clinit ⟨⟩)
   (TiledLayerUtil__sget_instance ⟨⟩)
 }
-TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII ← {𝕊 ⟨this, p_terrainTiledLayer, p_x, p_width, p_mapBorderBufferWidth⟩:
+TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int ← {𝕊 ⟨this, p_terrainTiledLayer, p_x, p_width, p_mapBorderBufferWidth⟩:
   l_terrainTiledLayer ← 0
   l_x ← 0
   l_width ← 0
@@ -87,7 +87,7 @@ TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII ← {𝕊 ⟨this, p_terrainTiledLa
     l_newX
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII ← {𝕊 ⟨this, p_terrainTiledLayer, p_y, p_height, p_mapBorderBufferHeight⟩:
+TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int ← {𝕊 ⟨this, p_terrainTiledLayer, p_y, p_height, p_mapBorderBufferHeight⟩:
   l_terrainTiledLayer ← 0
   l_y ← 0
   l_height ← 0
@@ -112,7 +112,7 @@ TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII ← {𝕊 ⟨this, p_terrainTiledLa
     l_newY
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TiledLayerUtil__m_keepOnMapX_3__pOII ← {𝕊 ⟨this, p_terrainTiledLayer, p_x, p_width⟩:
+TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int ← {𝕊 ⟨this, p_terrainTiledLayer, p_x, p_width⟩:
   l_terrainTiledLayer ← 0
   l_x ← 0
   l_width ← 0
@@ -135,7 +135,7 @@ TiledLayerUtil__m_keepOnMapX_3__pOII ← {𝕊 ⟨this, p_terrainTiledLayer, p_x
     l_newX
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TiledLayerUtil__m_keepOnMapY_3__pOII ← {𝕊 ⟨this, p_terrainTiledLayer, p_y, p_height⟩:
+TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int ← {𝕊 ⟨this, p_terrainTiledLayer, p_y, p_height⟩:
   l_terrainTiledLayer ← 0
   l_y ← 0
   l_height ← 0

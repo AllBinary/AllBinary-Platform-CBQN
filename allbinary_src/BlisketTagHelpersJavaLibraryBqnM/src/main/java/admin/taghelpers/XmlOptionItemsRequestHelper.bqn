@@ -144,7 +144,7 @@ XmlOptionItemsRequestHelper__m_insert_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_insert_1__hO ⟨(Jm_getXmlOptionItemsEntityInstance_0 ⟨(XmlOptionItemsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
+          (Jm_insert_1__hO__xBasicArrayList ⟨(Jm_getXmlOptionItemsEntityInstance_0 ⟨(XmlOptionItemsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -230,7 +230,7 @@ XmlOptionItemsRequestHelper__m_update_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_update_1__hO ⟨(Jm_getXmlOptionItemsEntityInstance_0 ⟨(XmlOptionItemsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
+          (Jm_update_1__hO__xHashMap ⟨(Jm_getXmlOptionItemsEntityInstance_0 ⟨(XmlOptionItemsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

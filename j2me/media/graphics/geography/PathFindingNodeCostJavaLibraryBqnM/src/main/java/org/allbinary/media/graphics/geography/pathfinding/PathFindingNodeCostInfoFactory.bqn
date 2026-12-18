@@ -53,7 +53,7 @@ PathFindingNodeCostInfoFactory__new_1 ← {𝕊 ⟨p_max⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFindingNodeCostInfoFactory__m_create_5__pOOOLL ← {𝕊 ⟨this, p_geographicMapInterface, p_goingToGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd⟩:
+PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long ← {𝕊 ⟨this, p_geographicMapInterface, p_goingToGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd⟩:
   l_geographicMapInterface ← 0
   l_goingToGeographicMapCellPosition ← 0
   l_geographicMapCellPosition ← 0
@@ -66,12 +66,12 @@ PathFindingNodeCostInfoFactory__m_create_5__pOOOLL ← {𝕊 ⟨this, p_geograph
     l_geographicMapCellPosition ↩ p_geographicMapCellPosition
     l_costFromStart ↩ p_costFromStart
     l_costToEnd ↩ p_costToEnd
-    (Jm_getInstance_4__hOOLL ⟨this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd⟩)
+    (Jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long ⟨this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL ← {𝕊 ⟨this, p_goingToGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd⟩:
+PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long ← {𝕊 ⟨this, p_goingToGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd⟩:
   l_goingToGeographicMapCellPosition ← 0
   l_geographicMapCellPosition ← 0
   l_costFromStart ← 0
@@ -83,7 +83,7 @@ PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL ← {𝕊 ⟨this, p_goin
     l_geographicMapCellPosition ↩ p_geographicMapCellPosition
     l_costFromStart ↩ p_costFromStart
     l_costToEnd ↩ p_costToEnd
-    l_pathFindingNodeCostInfo ↩ (Jm_getInstance_2__hOO ⟨this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition⟩)
+    l_pathFindingNodeCostInfo ↩ (Jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ⟨this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition⟩)
     "jR" ! 0 = jexc
     (l_pathFindingNodeCostInfo = 0) ◶ ⟨{𝕤
       (Jm_setCostFromStart_1__hL ⟨l_pathFindingNodeCostInfo, l_costFromStart⟩)
@@ -103,20 +103,20 @@ PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL ← {𝕊 ⟨this, p_goin
     l_pathFindingNodeCostInfo
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFindingNodeCostInfoFactory__m_getInstance_2__pOO ← {𝕊 ⟨this, p_goingToFromGeographicMapCellPosition, p_geographicMapCellPosition⟩:
+PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ← {𝕊 ⟨this, p_goingToFromGeographicMapCellPosition, p_geographicMapCellPosition⟩:
   l_goingToFromGeographicMapCellPosition ← 0
   l_geographicMapCellPosition ← 0
   l_goingToFromGeographicMapCellPosition ↩ p_goingToFromGeographicMapCellPosition
   l_geographicMapCellPosition ↩ p_geographicMapCellPosition
   (Jr_aget ⟨(Jr_aget ⟨(PathFindingNodeCostInfoFactory__uget_pathFindingNodeCostInfoAdjacencyList ⟨this⟩), (Jm_getId_0 ⟨l_geographicMapCellPosition⟩)⟩), (Jm_getId_0 ⟨l_goingToFromGeographicMapCellPosition⟩)⟩)
 }
-PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO ← {𝕊 ⟨this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition⟩:
+PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition⟩:
   l_geographicMapInterface ← 0
   l_comingFromGeographicMapCellPosition ← 0
   l_geographicMapCellPosition ← 0
   l_geographicMapInterface ↩ p_geographicMapInterface
   l_comingFromGeographicMapCellPosition ↩ p_comingFromGeographicMapCellPosition
   l_geographicMapCellPosition ↩ p_geographicMapCellPosition
-  (Jgetf_totalCostP ⟨(Jm_getInstance_2__hOO ⟨this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition⟩)⟩)
+  (Jgetf_totalCostP ⟨(Jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ⟨this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition⟩)⟩)
 }
 

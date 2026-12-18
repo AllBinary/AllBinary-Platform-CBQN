@@ -62,7 +62,7 @@ HighScoresPaintable__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
@@ -77,7 +77,7 @@ HighScoresPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresPaintable__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_colorChangeEvent ← 0
   jrval ← 0
@@ -89,7 +89,7 @@ HighScoresPaintable__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+HighScoresPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_width ← 0
   l_height ← 0
@@ -108,7 +108,7 @@ HighScoresPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(HighScoresPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(HighScoresPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     l_width ↩ (Jm_getLastWidth_0 ⟨(HighScoresPaintable__uget_displayInfoSingleton ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -185,7 +185,7 @@ HighScoresPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresPaintable__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_basicColor ↩ p_basicColor
   (HighScoresPaintable__uset_basicColor ⟨this, l_basicColor⟩)
@@ -194,7 +194,7 @@ HighScoresPaintable__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
 HighScoresPaintable__m_getBasicColorP_0 ← {𝕊 ⟨this⟩:
   (HighScoresPaintable__uget_basicColor ⟨this⟩)
 }
-HighScoresPaintable__m_setHighScores_1__pO ← {𝕊 ⟨this, p_highScores⟩:
+HighScoresPaintable__m_setHighScores_1__pO__xHighScores ← {𝕊 ⟨this, p_highScores⟩:
   l_highScores ← 0
   l_highScores ↩ p_highScores
   (HighScoresPaintable__uset_highScores ⟨this, l_highScores⟩)

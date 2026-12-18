@@ -63,7 +63,7 @@ BasicTransformer__new_2 ← {𝕊 ⟨p_abeClientInformation, p_transformInfoInte
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO ← {𝕊 ⟨this, p_file⟩:
+BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO__xAbFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   l_outputStream ← 0
   l_inputStream ← 0
@@ -71,7 +71,7 @@ BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO ← {𝕊 ⟨thi
   l_decrypted ← 0
   l_e ← 0
   l_stringBuffer ← 0
-  jsave_N73428 ← 0
+  jsave_N73565 ← 0
   jrval ← 0
   {𝕤
     l_file ↩ p_file
@@ -81,11 +81,11 @@ BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO ← {𝕊 ⟨thi
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_inputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO ⟨l_file⟩)
+          l_inputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_file⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_outputStream ↩ (Jm_get_3__hOOA ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_inputStream, l_outputStream, (Jr_newArray ⟨16384⟩)⟩)
+          l_outputStream ↩ (Jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_inputStream, l_outputStream, (Jr_newArray ⟨16384⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -103,11 +103,11 @@ BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO ← {𝕊 ⟨thi
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_TAGHELPERFACTORY ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-          (Jm_setInputStream_1__hO ⟨this, (ByteArrayInputStream__new_1 ⟨l_decrypted⟩)⟩)
+          (Jm_setInputStream_1__hO__xInputStream ⟨this, (ByteArrayInputStream__new_1 ⟨l_decrypted⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setURIResolver_1__hO ⟨this, (BasicUriResolver__new_1 ⟨(Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoTemplateData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+          (Jm_setURIResolver_1__hO__xURIResolver ⟨this, (BasicUriResolver__new_1 ⟨(Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoTemplateData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -137,14 +137,14 @@ BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO ← {𝕊 ⟨thi
       (Jthrow ⟨l_e⟩)
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
-    jsave_N73428 ↩ jexc
+    jsave_N73565 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_outputStream⟩)
+    (Jm_close_1__hO__xByteArrayOutputStream ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_outputStream⟩)
     "jR" ! 0 = jexc
-    (Jm_close_1__hO ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_inputStream⟩)
+    (Jm_close_1__hO__xAbFileInputStream ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_inputStream⟩)
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N73428
+      jexc ↩ jsave_N73565
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0
@@ -156,7 +156,7 @@ BasicTransformer__m_setEncryptedTemplateAsInputStream_0 ← {𝕊 ⟨this⟩:
   l_abCrypt ← 0
   l_decrypted ← 0
   l_e ← 0
-  jsave_N74571 ← 0
+  jsave_N74708 ← 0
   jrval ← 0
   {𝕤
     l_outputStream ↩ 0
@@ -169,7 +169,7 @@ BasicTransformer__m_setEncryptedTemplateAsInputStream_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_outputStream ↩ (Jm_get_3__hOOA ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_inputStream, l_outputStream, (Jr_newArray ⟨16384⟩)⟩)
+          l_outputStream ↩ (Jm_get_3__hOOA__xByteArrayInputStream_ByteArrayOutputStream_byteA ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_inputStream, l_outputStream, (Jr_newArray ⟨16384⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -187,11 +187,11 @@ BasicTransformer__m_setEncryptedTemplateAsInputStream_0 ← {𝕊 ⟨this⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_TAGHELPERFACTORY ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-          (Jm_setInputStream_1__hO ⟨this, (ByteArrayInputStream__new_1 ⟨l_decrypted⟩)⟩)
+          (Jm_setInputStream_1__hO__xInputStream ⟨this, (ByteArrayInputStream__new_1 ⟨l_decrypted⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setURIResolver_1__hO ⟨this, (BasicUriResolver__new_1 ⟨(Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoTemplateData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+          (Jm_setURIResolver_1__hO__xURIResolver ⟨this, (BasicUriResolver__new_1 ⟨(Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoTemplateData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -211,14 +211,14 @@ BasicTransformer__m_setEncryptedTemplateAsInputStream_0 ← {𝕊 ⟨this⟩:
       (Jthrow ⟨l_e⟩)
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
-    jsave_N74571 ↩ jexc
+    jsave_N74708 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_outputStream⟩)
+    (Jm_close_1__hO__xByteArrayOutputStream ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_outputStream⟩)
     "jR" ! 0 = jexc
-    (Jm_close_1__hO ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_inputStream⟩)
+    (Jm_close_1__hO__xByteArrayInputStream ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_inputStream⟩)
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N74571
+      jexc ↩ jsave_N74708
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0
@@ -235,7 +235,7 @@ BasicTransformer__m_setTemplateAsInputStream_0 ← {𝕊 ⟨this⟩:
   l_encFile ← 0
   l_file ← 0
   l_e ← 0
-  jsave_N75535 ← 0
+  jsave_N75672 ← 0
   jrval ← 0
   {𝕤
     l_inputStream ↩ 0
@@ -305,7 +305,7 @@ BasicTransformer__m_setTemplateAsInputStream_0 ← {𝕊 ⟨this⟩:
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 {𝕤
-                  (Jm_setEncryptedTemplateFileAsInputStream_1__hO ⟨this, l_file⟩)
+                  (Jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile ⟨this, l_file⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -382,7 +382,7 @@ BasicTransformer__m_setTemplateAsInputStream_0 ← {𝕊 ⟨this⟩:
                   }⍟(jexc ≠ 0) @
                 }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_TAGHELPERFACTORY ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
                 {𝕤
-                  l_inputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO ⟨l_file⟩)
+                  l_inputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_file⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -390,7 +390,7 @@ BasicTransformer__m_setTemplateAsInputStream_0 ← {𝕊 ⟨this⟩:
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  l_outputStream ↩ (Jm_get_3__hOOA ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_inputStream, l_outputStream, (Jr_newArray ⟨16384⟩)⟩)
+                  l_outputStream ↩ (Jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_inputStream, l_outputStream, (Jr_newArray ⟨16384⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -400,11 +400,11 @@ BasicTransformer__m_setTemplateAsInputStream_0 ← {𝕊 ⟨this⟩:
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
                   }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_TAGHELPERFACTORY ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-                  (Jm_setInputStream_1__hO ⟨this, (ByteArrayInputStream__new_1 ⟨(Jm_toByteArray_0 ⟨l_outputStream⟩)⟩)⟩)
+                  (Jm_setInputStream_1__hO__xInputStream ⟨this, (ByteArrayInputStream__new_1 ⟨(Jm_toByteArray_0 ⟨l_outputStream⟩)⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_setURIResolver_1__hO ⟨this, (BasicUriResolver__new_1 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨l_transformInfoTemplateData⟩)⟩)⟩)
+                  (Jm_setURIResolver_1__hO__xURIResolver ⟨this, (BasicUriResolver__new_1 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨l_transformInfoTemplateData⟩)⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -412,7 +412,7 @@ BasicTransformer__m_setTemplateAsInputStream_0 ← {𝕊 ⟨this⟩:
                   "jR" ! 0
                 }⍟(0 ≠ (Jm_isFile_0 ⟨l_file⟩)) @
               }, {𝕤
-                (Jm_setEncryptedTemplateFileAsInputStream_1__hO ⟨this, l_encFile⟩)
+                (Jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile ⟨this, l_encFile⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -436,14 +436,14 @@ BasicTransformer__m_setTemplateAsInputStream_0 ← {𝕊 ⟨this⟩:
       (Jthrow ⟨l_e⟩)
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
-    jsave_N75535 ↩ jexc
+    jsave_N75672 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_outputStream⟩)
+    (Jm_close_1__hO__xByteArrayOutputStream ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_outputStream⟩)
     "jR" ! 0 = jexc
-    (Jm_close_1__hO ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_inputStream⟩)
+    (Jm_close_1__hO__xAbFileInputStream ⟨(BasicTransformer__uget_streamUtil ⟨this⟩), l_inputStream⟩)
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N75535
+      jexc ↩ jsave_N75672
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_da865fdc088bfd11"⟩)⟩)⟩)⟩)

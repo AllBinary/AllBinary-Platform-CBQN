@@ -315,13 +315,13 @@ AuthenticationHelper__m_isAuthenticated_0 ← {𝕊 ⟨this⟩:
     1
   }⟩ @
 }
-AuthenticationHelper__m_isAuthenticationSessionValid_1__pO ← {𝕊 ⟨this, p_roles⟩:
+AuthenticationHelper__m_isAuthenticationSessionValid_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_roles⟩:
   l_roles ← 0
   l_basicUserRole ← 0
   l_basicUserRoleArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N76171 ← 0
+  jfirst_N76273 ← 0
   l_mustBeOfRole ← 0
   l_userEntityInterface ← 0
   l_userInterface ← 0
@@ -352,11 +352,11 @@ AuthenticationHelper__m_isAuthenticationSessionValid_1__pO ← {𝕊 ⟨this, p_
                 }⍟(jexc ≠ 0) @
                 l_size ↩ (Jr_alen ⟨l_basicUserRoleArray⟩)
                 l_index ↩ 0
-                jfirst_N76171 ↩ 1
+                jfirst_N76273 ↩ 1
                 {𝕤
                   l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                }⍟(¬ (0 ≠ jfirst_N76171)) @
-                jfirst_N76171 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N76273)) @
+                jfirst_N76273 ↩ 0
                 {𝕤
                   {𝕤
                     (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -381,11 +381,11 @@ AuthenticationHelper__m_isAuthenticationSessionValid_1__pO ← {𝕊 ⟨this, p_
                         }⍟(0 ≠ (Jm_equals_1__hU ⟨l_basicUserRole, (Jgetf_CUSTOMER ⟨(UserRoleFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
                         jrval ↩ 1
                         "jR" ! 0
-                      }⍟(0 ≠ (Jm_equals_1__hO ⟨l_basicUserRole, l_mustBeOfRole⟩)) @
+                      }⍟(0 ≠ (Jm_equals_1__hO__xBasicUserRole ⟨l_basicUserRole, l_mustBeOfRole⟩)) @
                         {𝕤
                           l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                        }⍟(¬ (0 ≠ jfirst_N76171)) @
-                        jfirst_N76171 ↩ 0
+                        }⍟(¬ (0 ≠ jfirst_N76273)) @
+                        jfirst_N76273 ↩ 0
                       1
                     }⟩ @
                   } •_while_ ⊢ 1
@@ -423,10 +423,10 @@ AuthenticationHelper__m_nextAttempt_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
     (((AuthenticationHelper__uget_attemptsInteger ⟨this⟩) ≠ 0) ◶ ⟨0, {𝕤 ⋄ ((Jm_intValue_0 ⟨(AuthenticationHelper__uget_attemptsInteger ⟨this⟩)⟩) > 0)}⟩ @) ◶ ⟨{𝕤
-      (Jm_setAttempts_1__hO ⟨(AuthenticationHelper__uget_weblisketSession ⟨this⟩), (Integer__new_1 ⟨1⟩)⟩)
+      (Jm_setAttempts_1__hO__xInteger ⟨(AuthenticationHelper__uget_weblisketSession ⟨this⟩), (Integer__new_1 ⟨1⟩)⟩)
       "jR" ! 0 = jexc
     }, {𝕤
-      (Jm_setAttempts_1__hO ⟨(AuthenticationHelper__uget_weblisketSession ⟨this⟩), (Integer__new_1 ⟨(Ji ⟨((Jm_intValue_0 ⟨(AuthenticationHelper__uget_attemptsInteger ⟨this⟩)⟩) + 1)⟩)⟩)⟩)
+      (Jm_setAttempts_1__hO__xInteger ⟨(AuthenticationHelper__uget_weblisketSession ⟨this⟩), (Integer__new_1 ⟨(Ji ⟨((Jm_intValue_0 ⟨(AuthenticationHelper__uget_attemptsInteger ⟨this⟩)⟩) + 1)⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
@@ -468,7 +468,7 @@ AuthenticationHelper__m_processIfNewLogin_2__pSS ← {𝕊 ⟨this, p_userName, 
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
               {𝕤
-                (Jm_setAttempts_1__hO ⟨(AuthenticationHelper__uget_weblisketSession ⟨this⟩), (Integer__new_1 ⟨0⟩)⟩)
+                (Jm_setAttempts_1__hO__xInteger ⟨(AuthenticationHelper__uget_weblisketSession ⟨this⟩), (Integer__new_1 ⟨0⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @

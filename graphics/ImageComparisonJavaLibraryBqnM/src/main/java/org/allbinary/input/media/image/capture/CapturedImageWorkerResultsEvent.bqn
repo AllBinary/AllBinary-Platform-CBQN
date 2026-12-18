@@ -42,7 +42,7 @@ CapturedImageWorkerResultsEvent__init_3 ← {𝕊 ⟨this, p_anyType, p_frame, p
     "jR" ! 0 = jexc
     (CapturedImageWorkerResultsEvent__initFields ⟨this⟩)
     (CapturedImageWorkerResultsEvent__uset_frame ⟨this, l_frame⟩)
-    (Jm_setBufferedImage_1__hO ⟨this, l_bufferedImage⟩)
+    (Jm_setBufferedImage_1__hO__xBufferedImage ⟨this, l_bufferedImage⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -61,7 +61,7 @@ CapturedImageWorkerResultsEvent__new_3 ← {𝕊 ⟨p_anyType, p_frame, p_buffer
 CapturedImageWorkerResultsEvent__m_getBufferedImage_0 ← {𝕊 ⟨this⟩:
   (CapturedImageWorkerResultsEvent__uget_bufferedImage ⟨this⟩)
 }
-CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO ← {𝕊 ⟨this, p_bufferedImage⟩:
+CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO__xBufferedImage ← {𝕊 ⟨this, p_bufferedImage⟩:
   l_bufferedImage ← 0
   l_bufferedImage ↩ p_bufferedImage
   (CapturedImageWorkerResultsEvent__uset_bufferedImage ⟨this, l_bufferedImage⟩)

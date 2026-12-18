@@ -60,13 +60,13 @@ InventoryEntity__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InventoryEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
+InventoryEntity__m_insert_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_values ↩ p_values
-    (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+    (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -77,7 +77,7 @@ InventoryEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
           "jB" ! 0
-            (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+            (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -128,7 +128,7 @@ InventoryEntity__m_delete_1__pS ← {𝕊 ⟨this, p_value⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InventoryEntity__m_getItems_1__pO ← {𝕊 ⟨this, p_storeFrontInterface⟩:
+InventoryEntity__m_getItems_1__pO__xStoreFrontInterface ← {𝕊 ⟨this, p_storeFrontInterface⟩:
   l_storeFrontInterface ← 0
   l_itemVector ← 0
   l_keysAndValues ← 0
@@ -149,7 +149,7 @@ InventoryEntity__m_getItems_1__pO ← {𝕊 ⟨this, p_storeFrontInterface⟩:
     "jR" ! 0 = jexc
     l_keysAndValues ↩ (Jm_createHashMap_0 ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    l_itemHashMapVector ↩ (AbSqlBean__m_getRows_1__hO ⟨this, l_keysAndValues⟩)
+    l_itemHashMapVector ↩ (AbSqlBean__m_getRows_1__hO__xHashMap ⟨this, l_keysAndValues⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨l_itemHashMapVector⟩)
     "jR" ! 0 = jexc
@@ -172,7 +172,7 @@ InventoryEntity__m_getItems_1__pO ← {𝕊 ⟨this, p_storeFrontInterface⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             {𝕤
-              (Jm_add_1__hO ⟨l_itemVector, (BasicItem__new_1 ⟨l_itemHashMap⟩)⟩)
+              (Jm_add_1__hO__xBasicItem ⟨l_itemVector, (BasicItem__new_1 ⟨l_itemHashMap⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -201,7 +201,7 @@ InventoryEntity__m_getItem_1__pS ← {𝕊 ⟨this, p_id⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_keysAndValues, (Jgetf_ID ⟨(InventoryEntity__uget_basicItemData ⟨this⟩)⟩), l_id⟩)
     "jR" ! 0 = jexc
-    l_itemHashMap ↩ (AbSqlBean__m_getRow_1__hO ⟨this, l_keysAndValues⟩)
+    l_itemHashMap ↩ (AbSqlBean__m_getRow_1__hO__xHashMap ⟨this, l_keysAndValues⟩)
     "jR" ! 0 = jexc
     (l_itemHashMap ≠ 0) ◶ ⟨{𝕤
       0
@@ -355,12 +355,12 @@ InventoryEntity__m_createTableStatement_0 ← {𝕊 ⟨this⟩:
 InventoryEntity__m_createTable_0 ← {𝕊 ⟨this⟩:
   (AbSqlBean__m_createTable_1__hO ⟨this, (Jm_createTableStatement_0 ⟨this⟩)⟩)
 }
-InventoryEntity__m_update_1__pO ← {𝕊 ⟨this, p_updatedValues⟩:
+InventoryEntity__m_update_1__pO__xHashMap ← {𝕊 ⟨this, p_updatedValues⟩:
   l_updatedValues ← 0
   jrval ← 0
   {𝕤
     l_updatedValues ↩ p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSOO ⟨this, (Jgetf_ID ⟨(InventoryEntity__uget_basicItemData ⟨this⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_ID ⟨(InventoryEntity__uget_basicItemData ⟨this⟩)⟩)⟩), l_updatedValues⟩)
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap ⟨this, (Jgetf_ID ⟨(InventoryEntity__uget_basicItemData ⟨this⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_ID ⟨(InventoryEntity__uget_basicItemData ⟨this⟩)⟩)⟩), l_updatedValues⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

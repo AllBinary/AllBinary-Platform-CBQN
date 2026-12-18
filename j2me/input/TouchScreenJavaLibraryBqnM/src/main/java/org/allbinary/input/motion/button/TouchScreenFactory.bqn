@@ -123,7 +123,7 @@ TouchScreenFactory__m_setMultiTouchDistinct_1__pZ ← {𝕊 ⟨this, p_multiTouc
 TouchScreenFactory__m_isMultiTouchDistinct_0 ← {𝕊 ⟨this⟩:
   (TouchScreenFactory__uget_multiTouchDistinct ⟨this⟩)
 }
-TouchScreenFactory__m_setTouchScreenType_1__pO ← {𝕊 ⟨this, p_touchScreenType⟩:
+TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType ← {𝕊 ⟨this, p_touchScreenType⟩:
   l_touchScreenType ← 0
   l_touchScreenType ↩ p_touchScreenType
   (TouchScreenFactory__uset_touchScreenType ⟨this, l_touchScreenType⟩)

@@ -65,7 +65,7 @@ RaceTrackPickupLayer__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RaceTrackPickupLayer__m_setTiledLayer_1__pO ← {𝕊 ⟨this, p_tiledLayer⟩:
+RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer ← {𝕊 ⟨this, p_tiledLayer⟩:
   l_tiledLayer ← 0
   l_viewPosition ← 0
   jrval ← 0
@@ -73,9 +73,9 @@ RaceTrackPickupLayer__m_setTiledLayer_1__pO ← {𝕊 ⟨this, p_tiledLayer⟩:
     l_tiledLayer ↩ p_tiledLayer
     l_viewPosition ↩ (Jm_getViewPosition_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setTiledLayer_1__hO ⟨l_viewPosition, l_tiledLayer⟩)
+    (Jm_setTiledLayer_1__hO__xAllBinaryTiledLayer ⟨l_viewPosition, l_tiledLayer⟩)
     "jR" ! 0 = jexc
-    (Jm_addListener_1__hO ⟨(RaceTrackPickupLayer__uget_viewPositionEventHandler ⟨this⟩), this⟩)
+    (Jm_addListener_1__hO__xAllBinaryLayer ⟨(RaceTrackPickupLayer__uget_viewPositionEventHandler ⟨this⟩), this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

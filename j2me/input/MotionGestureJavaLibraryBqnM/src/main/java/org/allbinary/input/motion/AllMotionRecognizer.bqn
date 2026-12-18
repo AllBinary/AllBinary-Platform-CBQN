@@ -105,7 +105,7 @@ AllMotionRecognizer__m_processStartMotionEvent_4__pIIII ← {𝕊 ⟨this, p_x, 
       "jR" ! 0 = jexc
       (Jm_setY_1__hI ⟨l_point, l_y⟩)
       "jR" ! 0 = jexc
-      (Jm_processPressedMotionEvent_3__hOII ⟨(AllMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
+      (Jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int ⟨(AllMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jnot ⟨(AllMotionRecognizer__uget_touchButtonProcessing ⟨this⟩)⟩)) @
     0
@@ -132,7 +132,7 @@ AllMotionRecognizer__m_processEndMotionEvent_4__pIIII ← {𝕊 ⟨this, p_x, p_
       "jR" ! 0 = jexc
       (Jm_setY_1__hI ⟨l_point, l_y⟩)
       "jR" ! 0 = jexc
-      (Jm_processReleasedMotionEvent_3__hOII ⟨(AllMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
+      (Jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int ⟨(AllMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jnot ⟨(AllMotionRecognizer__uget_touchButtonProcessing ⟨this⟩)⟩)) @
     {𝕤
@@ -164,7 +164,7 @@ AllMotionRecognizer__m_processDraggedMotionEvent_4__pIIII ← {𝕊 ⟨this, p_x
       "jR" ! 0 = jexc
       (Jm_setY_1__hI ⟨l_point, l_y⟩)
       "jR" ! 0 = jexc
-      (Jm_processDraggedMotionEvent_3__hOII ⟨(AllMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
+      (Jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int ⟨(AllMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jnot ⟨(AllMotionRecognizer__uget_touchButtonProcessing ⟨this⟩)⟩)) @
     0
@@ -191,7 +191,7 @@ AllMotionRecognizer__m_processMovedMotionEvent_4__pIIII ← {𝕊 ⟨this, p_x, 
       "jR" ! 0 = jexc
       (Jm_setY_1__hI ⟨l_point, l_y⟩)
       "jR" ! 0 = jexc
-      (Jm_processMovedMotionEvent_3__hOII ⟨(AllMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
+      (Jm_processMovedMotionEvent_3__hOII__xCustomGPoint_int_int ⟨(AllMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
       "jR" ! 0 = jexc
     }⍟((≠´ ⟨l_x, (AllMotionRecognizer__uget_lastX ⟨this⟩)⟩) ◶ ⟨{𝕤 ⋄ (≠´ ⟨l_y, (AllMotionRecognizer__uget_lastY ⟨this⟩)⟩)}, 1⟩ @) @
     0
@@ -215,7 +215,7 @@ AllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII ← {𝕊 ⟨this, p_
     "jR" ! 0 = jexc
     (Jm_setY_1__hI ⟨l_point, l_y⟩)
     "jR" ! 0 = jexc
-    (Jm_processScrolledMotionEvent_3__hOII ⟨(AllMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
+    (Jm_processScrolledMotionEvent_3__hOII__xCustomGPoint_int_int ⟨(AllMotionRecognizer__uget_motionGestureRecognizer ⟨this⟩), l_point, l_deviceId, l_modifiers⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

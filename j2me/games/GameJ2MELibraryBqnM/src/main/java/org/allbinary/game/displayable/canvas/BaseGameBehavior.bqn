@@ -73,7 +73,7 @@ BaseGameBehavior__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseGameBehavior__m_pause_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   l_features ← 0
   l_currentDisplayableFactory ← 0
@@ -91,7 +91,7 @@ BaseGameBehavior__m_pause_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseGameBehavior__m_unPause_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   l_currentDisplayableFactory ← 0
   jrval ← 0
@@ -102,13 +102,13 @@ BaseGameBehavior__m_unPause_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
       "jR" ! 0 = jexc
       (Jm_setRunnable_1__hU ⟨l_currentDisplayableFactory, (Jgetf_gameRunnable ⟨l_allBinaryGameCanvas⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_setDisplayable_1__hO ⟨l_currentDisplayableFactory, l_allBinaryGameCanvas⟩)
+      (Jm_setDisplayable_1__hO__xAllBinaryGameCanvas ⟨l_currentDisplayableFactory, l_allBinaryGameCanvas⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_isDefault_1__hU ⟨(Features__s_getInstance_0 ⟨⟩), (Jgetf_OPENGL_AS_GAME_THREAD ⟨(OpenGLFeatureFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseGameBehavior__m_updateTouch_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+BaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   jrval ← 0
   {𝕤
@@ -118,7 +118,7 @@ BaseGameBehavior__m_updateTouch_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseGameBehavior__m_updateScreenButtonPaintable_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+BaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   jrval ← 0
   {𝕤
@@ -128,7 +128,7 @@ BaseGameBehavior__m_updateScreenButtonPaintable_1__pO ← {𝕊 ⟨this, p_allBi
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseGameBehavior__m_setGameState_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+BaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   jrval ← 0
   {𝕤
@@ -138,7 +138,7 @@ BaseGameBehavior__m_setGameState_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   jrval ← 0
   {𝕤
@@ -148,7 +148,7 @@ BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO ← {𝕊 ⟨this, p_al
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseGameBehavior__m_updateEndGameProcessor_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+BaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   jrval ← 0
   {𝕤
@@ -158,7 +158,7 @@ BaseGameBehavior__m_updateEndGameProcessor_1__pO ← {𝕊 ⟨this, p_allBinaryG
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseGameBehavior__m_buildGame_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+BaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   jrval ← 0
   {𝕤
@@ -168,7 +168,7 @@ BaseGameBehavior__m_buildGame_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseGameBehavior__m_run_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
+BaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
   l_allBinaryGameCanvas ← 0
   jrval ← 0
   {𝕤
@@ -178,7 +178,7 @@ BaseGameBehavior__m_run_1__pO ← {𝕊 ⟨this, p_allBinaryGameCanvas⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseGameBehavior__m_setHighScore_6__pOOSLZZ ← {𝕊 ⟨this, p_abeClientInformation, p_allBinaryGameCanvas, p_name, p_score, p_autoSubmit, p_isLast⟩:
+BaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean ← {𝕊 ⟨this, p_abeClientInformation, p_allBinaryGameCanvas, p_name, p_score, p_autoSubmit, p_isLast⟩:
   l_abeClientInformation ← 0
   l_allBinaryGameCanvas ← 0
   l_name ← 0
@@ -193,7 +193,7 @@ BaseGameBehavior__m_setHighScore_6__pOOSLZZ ← {𝕊 ⟨this, p_abeClientInform
     l_score ↩ p_score
     l_autoSubmit ↩ p_autoSubmit
     l_isLast ↩ p_isLast
-    (Jm_setHighScore2_5__hOSLZZ ⟨l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast⟩)
+    (Jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean ⟨l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

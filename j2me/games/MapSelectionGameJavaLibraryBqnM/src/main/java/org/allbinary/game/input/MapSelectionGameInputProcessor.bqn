@@ -80,7 +80,7 @@ MapSelectionGameInputProcessor__m_process_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MapSelectionGameInputProcessor__m_onInput_1__pO ← {𝕊 ⟨this, p_list⟩:
+MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_size ← 0
   l_index ← 0
@@ -106,7 +106,7 @@ MapSelectionGameInputProcessor__m_onInput_1__pO ← {𝕊 ⟨this, p_list⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_key ↩ (GameKeyEventUtil__s_getKey_1__hO ⟨l_anyType⟩)
+          l_key ↩ (GameKeyEventUtil__s_getKey_1__hO__xAny ⟨l_anyType⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -127,7 +127,7 @@ MapSelectionGameInputProcessor__m_onInput_1__pO ← {𝕊 ⟨this, p_list⟩:
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_processThread_1__hO ⟨(ThreadObjectUtil__s_getInstance_0 ⟨⟩), (MapSelectionGameInputProcessor__uget_abRunnable ⟨this⟩)⟩)
+                  (Jm_processThread_1__hO__xABRunnable ⟨(ThreadObjectUtil__s_getInstance_0 ⟨⟩), (MapSelectionGameInputProcessor__uget_abRunnable ⟨this⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -164,7 +164,7 @@ MapSelectionGameInputProcessor__m_onInput_1__pO ← {𝕊 ⟨this, p_list⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MapSelectionGameInputProcessor__m_processInput_1__pO ← {𝕊 ⟨this, p_layerManager⟩:
+MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_layerManager⟩:
   l_layerManager ← 0
   l_layerManager ↩ p_layerManager
   0
@@ -178,14 +178,14 @@ MapSelectionGameInputProcessor__m_getName_0 ← {𝕊 ⟨this⟩:
 MapSelectionGameInputProcessor__m_getPlayerGameInput_0 ← {𝕊 ⟨this⟩:
   (MapSelectionGameInputProcessor__uget_playerGameInput ⟨this⟩)
 }
-# jclass MapSelectionRunnable extends Processor
+# jclass MapSelectionRunnable extends ABRunnable
 # jfield MapSelectionRunnable jouter inputProcessor
 # jouter MapSelectionRunnable MapSelectionGameInputProcessor
 mapSelectionRunnable__sinit ← 0
 MapSelectionRunnable__clinit ← {𝕊 ⟨⟩:
   (mapSelectionRunnable__sinit ≠ 0) ◶ ⟨{𝕤
     mapSelectionRunnable__sinit ↩ 1
-    (Processor__clinit ⟨⟩)
+    (ABRunnable__clinit ⟨⟩)
     0
   }, {𝕤
     0
@@ -194,30 +194,31 @@ MapSelectionRunnable__clinit ← {𝕊 ⟨⟩:
 MapSelectionRunnable__initFields ← {𝕊 ⟨this⟩:
   0
 }
-MapSelectionGameInputProcessor__init_1 ← {𝕊 ⟨this, p_inputProcessor⟩:
+MapSelectionRunnable__init_2 ← {𝕊 ⟨this, p_jouter, p_inputProcessor⟩:
   l_inputProcessor ← 0
   jrval ← 0
   {𝕤
+    (MapSelectionRunnable__uset_jouter ⟨this, p_jouter⟩)
     l_inputProcessor ↩ p_inputProcessor
-    (Processor__init_0 ⟨this⟩)
+    (ABRunnable__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (MapSelectionGameInputProcessor__initFields ⟨this⟩)
-    (MapSelectionGameInputProcessor__uset_inputProcessor ⟨this, l_inputProcessor⟩)
+    (MapSelectionRunnable__initFields ⟨this⟩)
+    (MapSelectionRunnable__uset_inputProcessor ⟨this, l_inputProcessor⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MapSelectionGameInputProcessor__new_1 ← {𝕊 ⟨p_inputProcessor⟩:
+MapSelectionRunnable__new_2 ← {𝕊 ⟨p_jouter, p_inputProcessor⟩:
   this ← 0
   jrval ← 0
   {𝕤
-    (MapSelectionGameInputProcessor__clinit ⟨⟩)
-    this ↩ (Jnew ⟨jcid_MapSelectionGameInputProcessor, jsize_MapSelectionGameInputProcessor⟩)
-    (MapSelectionGameInputProcessor__init_1 ⟨this, p_inputProcessor⟩)
+    (MapSelectionRunnable__clinit ⟨⟩)
+    this ↩ (Jnew ⟨jcid_MapSelectionRunnable, jsize_MapSelectionRunnable⟩)
+    (MapSelectionRunnable__init_2 ⟨this, p_jouter, p_inputProcessor⟩)
     "jR" ! 0 = jexc
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MapSelectionGameInputProcessor__m_run_0 ← {𝕊 ⟨this⟩:
+MapSelectionRunnable__m_run_0 ← {𝕊 ⟨this⟩:
   l_track ← 0
   l_wave ← 0
   l_e ← 0
@@ -233,23 +234,23 @@ MapSelectionGameInputProcessor__m_run_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_track ↩ (Ji ⟨((Jm_getSelectedIndex_0 ⟨(Jm_getPreGameSelectionForm_0 ⟨(Jgetf_preGameSelectorPaintable ⟨(MapSelectionGameInputProcessor__uget_inputProcessor ⟨this⟩)⟩)⟩)⟩) + 1)⟩)
+          l_track ↩ (Ji ⟨((Jm_getSelectedIndex_0 ⟨(Jm_getPreGameSelectionForm_0 ⟨(Jgetf_preGameSelectorPaintable ⟨(MapSelectionRunnable__uget_inputProcessor ⟨this⟩)⟩)⟩)⟩) + 1)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_wave ↩ (Jm_getFirstWaveWithTrack_1__hI ⟨(Jgetf_raceTrackGeographicMapInterfaceFactoryInterface ⟨(MapSelectionGameInputProcessor__uget_inputProcessor ⟨this⟩)⟩), l_track⟩)
+          l_wave ↩ (Jm_getFirstWaveWithTrack_1__hI ⟨(Jgetf_raceTrackGeographicMapInterfaceFactoryInterface ⟨(MapSelectionRunnable__uget_inputProcessor ⟨this⟩)⟩), l_track⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setCurrentLevel_1__hI ⟨(Jm_getGameInfo_0 ⟨(Jm_getLayerManager_0 ⟨(Jgetf_gameCanvas ⟨(MapSelectionGameInputProcessor__uget_inputProcessor ⟨this⟩)⟩)⟩)⟩), l_wave⟩)
+          (Jm_setCurrentLevel_1__hI ⟨(Jm_getGameInfo_0 ⟨(Jm_getLayerManager_0 ⟨(Jgetf_gameCanvas ⟨(MapSelectionRunnable__uget_inputProcessor ⟨this⟩)⟩)⟩)⟩), l_wave⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_buildGameInit_1__hZ ⟨(Jgetf_gameCanvas ⟨(MapSelectionGameInputProcessor__uget_inputProcessor ⟨this⟩)⟩), 0⟩)
+          (Jm_buildGameInit_1__hZ ⟨(Jgetf_gameCanvas ⟨(MapSelectionRunnable__uget_inputProcessor ⟨this⟩)⟩), 0⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_removeListener_1__hU ⟨(GameKeyEventHandler__s_getInstance_0 ⟨⟩), (Jm_getPlayerGameInput_0 ⟨(MapSelectionGameInputProcessor__uget_inputProcessor ⟨this⟩)⟩)⟩)
+          (Jm_removeListener_1__hU ⟨(GameKeyEventHandler__s_getInstance_0 ⟨⟩), (Jm_getPlayerGameInput_0 ⟨(MapSelectionRunnable__uget_inputProcessor ⟨this⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

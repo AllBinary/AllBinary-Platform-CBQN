@@ -62,7 +62,7 @@ TileLayerItem__new_6 ← {𝕊 ⟨p_label, p_tiledLayer, p_layout, p_altText, p_
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TileLayerItem__m_setOwner_1__pO ← {𝕊 ⟨this, p_owner⟩:
+TileLayerItem__m_setOwner_1__pO__xScreen ← {𝕊 ⟨this, p_owner⟩:
   l_owner ← 0
   l_owner ↩ p_owner
   0
@@ -89,7 +89,7 @@ TileLayerItem__m_getPrefContentWidth_1__pI ← {𝕊 ⟨this, p_height⟩:
   l_height ↩ p_height
   (Jm_getWidth_0 ⟨(TileLayerItem__uget_tiledLayer ⟨this⟩)⟩)
 }
-TileLayerItem__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -100,12 +100,12 @@ TileLayerItem__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
     l_y ↩ p_y
     (Jm_setPosition_3__hIII ⟨(TileLayerItem__uget_tiledLayer ⟨this⟩), l_x, l_y, (Jm_getZP_0 ⟨(TileLayerItem__uget_tiledLayer ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(TileLayerItem__uget_tiledLayer ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(TileLayerItem__uget_tiledLayer ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TileLayerItem__m_paintUnselected_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0

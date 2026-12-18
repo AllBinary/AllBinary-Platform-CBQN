@@ -56,13 +56,13 @@ WaypointInfoHudPaintable__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointInfoHudPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (SelectionHudPaintable__m_updateMeasurement_1__hO ⟨this, l_graphics⟩)
+    (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     l_font ↩ (Jm_getFont_0 ⟨l_graphics⟩)
     "jR" ! 0 = jexc
@@ -85,7 +85,7 @@ WaypointInfoHudPaintable__m_updateSelectionInfo_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WaypointInfoHudPaintable__m_setRtsLayer_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   l_rtsLayer ↩ p_rtsLayer
   (WaypointInfoHudPaintable__uset_rtsLayerP ⟨this, l_rtsLayer⟩)
@@ -94,14 +94,14 @@ WaypointInfoHudPaintable__m_setRtsLayer_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
 WaypointInfoHudPaintable__m_getRtsLayer_0 ← {𝕊 ⟨this⟩:
   (WaypointInfoHudPaintable__uget_rtsLayerP ⟨this⟩)
 }
-WaypointInfoHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+WaypointInfoHudPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (SelectionHudPaintable__m_paint_1__hO ⟨this, l_graphics⟩)
+    (SelectionHudPaintable__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_2__hOI ⟨(WaypointInfoHudPaintable__uget_keyvalueDrawString ⟨this⟩), l_graphics, (WaypointInfoHudPaintable__uget_textLine2Y ⟨this⟩)⟩)
+    (Jm_paint_2__hOI__xGraphics_int ⟨(WaypointInfoHudPaintable__uget_keyvalueDrawString ⟨this⟩), l_graphics, (WaypointInfoHudPaintable__uget_textLine2Y ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_paintXY_3__hOUU ⟨(Jm_getAnimationInterface_0 ⟨this⟩), l_graphics, (WaypointInfoHudPaintable__uget_imageX ⟨this⟩), (WaypointInfoHudPaintable__uget_y ⟨this⟩)⟩)
     "jR" ! 0 = jexc

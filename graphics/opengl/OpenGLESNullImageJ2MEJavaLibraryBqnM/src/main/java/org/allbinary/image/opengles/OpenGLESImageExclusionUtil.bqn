@@ -68,7 +68,7 @@ OpenGLESImageExclusionUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (OpenGLESImageExclusionUtil__clinit ⟨⟩)
   (OpenGLESImageExclusionUtil__sget_instance ⟨⟩)
 }
-OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO ← {𝕊 ⟨this, p_image⟩:
+OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_image ↩ p_image
   0

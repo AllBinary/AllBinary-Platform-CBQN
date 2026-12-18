@@ -100,7 +100,7 @@ OpenGLESGL11VBOImage__m_initVertices_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESGL11VBOImage__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
+OpenGLESGL11VBOImage__m_set_1__pO__xGL ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_gl10 ← 0
   jrval ← 0
@@ -114,11 +114,11 @@ OpenGLESGL11VBOImage__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
       "jR" ! 0 = jexc
       (Jm_logError_2__hOO ⟨(OpenGLLogUtil__s_getInstance_0 ⟨⟩), l_gl10, this⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (OpenGLESImage__m_initTexture_1__hO ⟨this, l_gl10⟩)) @
+    }⍟(0 ≠ (OpenGLESImage__m_initTexture_1__hO__xGL10 ⟨this, l_gl10⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII ← {𝕊 ⟨this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z⟩:
+OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int ← {𝕊 ⟨this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z⟩:
   l_gl ← 0
   l_viewHeight ← 0
   l_x_src ← 0
@@ -198,7 +198,7 @@ OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII ← {𝕊 ⟨this, p_gl, p_view
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESGL11VBOImage__m_draw_4__pOIII ← {𝕊 ⟨this, p_gl, p_x, p_y, p_z⟩:
+OpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int ← {𝕊 ⟨this, p_gl, p_x, p_y, p_z⟩:
   l_gl ← 0
   l_x ← 0
   l_y ← 0

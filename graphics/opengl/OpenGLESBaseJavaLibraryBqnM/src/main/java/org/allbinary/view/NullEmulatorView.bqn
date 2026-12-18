@@ -58,17 +58,17 @@ NullEmulatorView__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullEmulatorView__m_setMidlet_1__pO ← {𝕊 ⟨this, p_midlet⟩:
+NullEmulatorView__m_setMidlet_1__pO__xMIDlet ← {𝕊 ⟨this, p_midlet⟩:
   l_midlet ← 0
   l_midlet ↩ p_midlet
   0
 }
-NullEmulatorView__m_onEmulatorInitComplete_1__pO ← {𝕊 ⟨this, p_midletActivity⟩:
+NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny ← {𝕊 ⟨this, p_midletActivity⟩:
   l_midletActivity ← 0
   l_midletActivity ↩ p_midletActivity
   0
 }
-NullEmulatorView__m_onSetDisplayable_1__pO ← {𝕊 ⟨this, p_displayable⟩:
+NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable ← {𝕊 ⟨this, p_displayable⟩:
   l_displayable ← 0
   l_displayable ↩ p_displayable
   0

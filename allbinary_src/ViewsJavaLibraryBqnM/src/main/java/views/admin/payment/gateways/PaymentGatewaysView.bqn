@@ -59,13 +59,13 @@ PaymentGatewaysView__new_2 ← {𝕊 ⟨p_transformInfoInterface, p_gatewayVecto
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentGatewaysView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+PaymentGatewaysView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_storeName ← 0
   l_paymentGatewaysNode ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71319 ← 0
+  jfirst_N72447 ← 0
   l_paymentType ← 0
   l_hashMap ← 0
   l_paymentGatewayNode ← 0
@@ -86,11 +86,11 @@ PaymentGatewaysView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N71319 ↩ 1
+          jfirst_N72447 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N71319)) @
-          jfirst_N71319 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N72447)) @
+          jfirst_N72447 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -106,18 +106,18 @@ PaymentGatewaysView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_paymentGatewayNode ↩ (ModDomHelper__s_createNodeWithValueNodes_3__hOSO ⟨l_document, (Jm_toString_0 ⟨(PaymentGatewayData__sget_NAME ⟨⟩)⟩), l_hashMap⟩)
+                l_paymentGatewayNode ↩ (ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (Jm_toString_0 ⟨(PaymentGatewayData__sget_NAME ⟨⟩)⟩), l_hashMap⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_appendChild_1__hO ⟨l_paymentGatewaysNode, l_paymentGatewayNode⟩)
+                (Jm_appendChild_1__hO__xNode ⟨l_paymentGatewaysNode, l_paymentGatewayNode⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N71319)) @
-                  jfirst_N71319 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N72447)) @
+                  jfirst_N72447 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -150,7 +150,7 @@ PaymentGatewaysView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
 PaymentGatewaysView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, this⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

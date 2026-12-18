@@ -76,7 +76,7 @@ IdGeneratorEntity__m_get_1__pS ← {𝕊 ⟨this, p_name⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_keysAndValues, (IdGeneratorEntity__uget_NAME ⟨this⟩), l_name⟩)
     "jR" ! 0 = jexc
-    l_hashMap ↩ (AbSqlBean__m_getRow_1__hO ⟨this, l_keysAndValues⟩)
+    l_hashMap ↩ (AbSqlBean__m_getRow_1__hO__xHashMap ⟨this, l_keysAndValues⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_6974e471e13cba29"⟩)⟩)⟩)⟩)
@@ -87,13 +87,13 @@ IdGeneratorEntity__m_get_1__pS ← {𝕊 ⟨this, p_name⟩:
     (Long__s_parseLong_1__hS ⟨l_value⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-IdGeneratorEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
+IdGeneratorEntity__m_insert_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_values ↩ p_values
-    (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+    (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -102,7 +102,7 @@ IdGeneratorEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+            (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -147,7 +147,7 @@ IdGeneratorEntity__m_delete_1__pS ← {𝕊 ⟨this, p_value⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-IdGeneratorEntity__m_update_2__pSO ← {𝕊 ⟨this, p_name, p_value⟩:
+IdGeneratorEntity__m_update_2__pSO__xString_Long ← {𝕊 ⟨this, p_name, p_value⟩:
   l_name ← 0
   l_value ← 0
   l_map ← 0
@@ -161,17 +161,17 @@ IdGeneratorEntity__m_update_2__pSO ← {𝕊 ⟨this, p_name, p_value⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_map, (IdGeneratorEntity__uget_VALUE ⟨this⟩), (Jm_toString_0 ⟨l_value⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_update_1__hO ⟨this, l_map⟩)
+    (Jm_update_1__hO__xHashMap ⟨this, l_map⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-IdGeneratorEntity__m_update_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+IdGeneratorEntity__m_update_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   jrval ← 0
   {𝕤
     l_hashMap ↩ p_hashMap
-    (AbSqlBean__m_updateWhere_3__hSOO ⟨this, (IdGeneratorEntity__uget_NAME ⟨this⟩), (Jm_get_1__hS ⟨l_hashMap, (IdGeneratorEntity__uget_NAME ⟨this⟩)⟩), l_hashMap⟩)
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap ⟨this, (IdGeneratorEntity__uget_NAME ⟨this⟩), (Jm_get_1__hS ⟨l_hashMap, (IdGeneratorEntity__uget_NAME ⟨this⟩)⟩), l_hashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

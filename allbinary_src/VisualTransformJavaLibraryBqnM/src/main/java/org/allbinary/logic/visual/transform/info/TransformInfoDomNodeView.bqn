@@ -120,7 +120,7 @@ TransformInfoDomNodeView__new_b_1 ← {𝕊 ⟨p_name⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfoDomNodeView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+TransformInfoDomNodeView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_transformInfoData ← 0
   l_subViewNode ← 0
@@ -140,14 +140,14 @@ TransformInfoDomNodeView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     l_componentNodeAttributes ↩ (Jm_getAttributes_0 ⟨l_subViewNode⟩)
     "jR" ! 0 = jexc
-    (Jm_setNamedItem_1__hO ⟨l_componentNodeAttributes, l_viewNameAttr⟩)
+    (Jm_setNamedItem_1__hO__xAttr ⟨l_componentNodeAttributes, l_viewNameAttr⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_mappedNameAttr ↩ (Jm_createAttribute_1__hS ⟨l_document, (Jgetf_MAPPED ⟨l_transformInfoData⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_setValue_1__hU ⟨l_mappedNameAttr, (Jm_getMappedName_0 ⟨this⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_setNamedItem_1__hO ⟨l_componentNodeAttributes, l_mappedNameAttr⟩)
+      (Jm_setNamedItem_1__hO__xAttr ⟨l_componentNodeAttributes, l_mappedNameAttr⟩)
       "jR" ! 0 = jexc
     }⍟((Jm_getMappedName_0 ⟨this⟩) ≠ 0) @
     l_subViewNode

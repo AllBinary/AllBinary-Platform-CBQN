@@ -97,7 +97,7 @@ PartnerIdentifierFileUtil__m_get_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_size ↩ (Jm_read_1__hA ⟨l_inputStreamReader, l_chars⟩)
+          l_size ↩ (Jm_read_1__hA__xcharA ⟨l_inputStreamReader, l_chars⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

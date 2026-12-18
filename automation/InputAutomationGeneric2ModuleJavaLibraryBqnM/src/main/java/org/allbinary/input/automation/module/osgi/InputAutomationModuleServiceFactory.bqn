@@ -56,7 +56,7 @@ InputAutomationModuleServiceFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationModuleServiceFactory__m_getService_2__pOO ← {𝕊 ⟨this, p_bundle, p_registration⟩:
+InputAutomationModuleServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration ← {𝕊 ⟨this, p_bundle, p_registration⟩:
   l_bundle ← 0
   l_registration ← 0
   jrval ← 0
@@ -68,7 +68,7 @@ InputAutomationModuleServiceFactory__m_getService_2__pOO ← {𝕊 ⟨this, p_bu
     (InputAutomationModuleService__new_1 ⟨(Jm_getInputAutomationModuleInterfaceArray_0 ⟨this⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationModuleServiceFactory__m_ungetService_3__pOOO ← {𝕊 ⟨this, p_bundle, p_registration, p_service⟩:
+InputAutomationModuleServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any ← {𝕊 ⟨this, p_bundle, p_registration, p_service⟩:
   l_bundle ← 0
   l_registration ← 0
   l_service ← 0
@@ -80,7 +80,7 @@ InputAutomationModuleServiceFactory__m_ungetService_3__pOOO ← {𝕊 ⟨this, p
 InputAutomationModuleServiceFactory__m_getInputAutomationModuleInterfaceArray_0 ← {𝕊 ⟨this⟩:
   (InputAutomationModuleServiceFactory__uget_inputAutomationModuleInterfaceArray ⟨this⟩)
 }
-InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA ← {𝕊 ⟨this, p_inputAutomationModuleInterfaceArray⟩:
+InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA ← {𝕊 ⟨this, p_inputAutomationModuleInterfaceArray⟩:
   l_inputAutomationModuleInterfaceArray ← 0
   l_inputAutomationModuleInterfaceArray ↩ p_inputAutomationModuleInterfaceArray
   (InputAutomationModuleServiceFactory__uset_inputAutomationModuleInterfaceArray ⟨this, l_inputAutomationModuleInterfaceArray⟩)

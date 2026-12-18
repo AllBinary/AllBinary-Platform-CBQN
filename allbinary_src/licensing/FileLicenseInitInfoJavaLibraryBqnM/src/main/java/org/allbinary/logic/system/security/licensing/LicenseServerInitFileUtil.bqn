@@ -106,7 +106,7 @@ LicenseServerInitFileUtil__m_write_0 ← {𝕊 ⟨this⟩:
   l_b ← 0
   l_index ← 0
   l_e ← 0
-  jsave_N71670 ← 0
+  jsave_N72461 ← 0
   jrval ← 0
   {𝕤
     l_fileOutputStream ↩ (LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM ⟨this⟩)
@@ -178,12 +178,12 @@ LicenseServerInitFileUtil__m_write_0 ← {𝕊 ⟨this⟩:
       (Jm_put_4__hSOSU ⟨(LicenseServerInitFileUtil__uget_logUtil ⟨this⟩), (Jgetf_EXCEPTION ⟨(LicenseServerInitFileUtil__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_INIT ⟨(LicenseServerInitFileUtil__uget_commonStrings ⟨this⟩)⟩), l_e⟩)
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
-    jsave_N71670 ↩ jexc
+    jsave_N72461 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_fileOutputStream⟩)
+    (Jm_close_1__hO__xOutputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_fileOutputStream⟩)
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N71670
+      jexc ↩ jsave_N72461
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0

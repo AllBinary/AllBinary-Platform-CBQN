@@ -47,7 +47,7 @@ NoGeographicMapCellPositionFactoryInitVisitor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO ← {𝕊 ⟨this, p_tiledLayer, p_cellPosition⟩:
+NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition ← {𝕊 ⟨this, p_tiledLayer, p_cellPosition⟩:
   l_tiledLayer ← 0
   l_cellPosition ← 0
   l_tiledLayer ↩ p_tiledLayer

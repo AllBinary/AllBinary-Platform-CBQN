@@ -62,7 +62,7 @@ SimpleStateTaxModule__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimpleStateTaxModule__m_getTaxRate_2__pOO ← {𝕊 ⟨this, p_streetAddress, p_storeFrontInterface⟩:
+SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface ← {𝕊 ⟨this, p_streetAddress, p_storeFrontInterface⟩:
   l_streetAddress ← 0
   l_storeFrontInterface ← 0
   l_fileAbPath ← 0
@@ -71,7 +71,7 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO ← {𝕊 ⟨this, p_streetAddress, p_
   l_country ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N72908 ← 0
+  jfirst_N74036 ← 0
   l_node ← 0
   l_taxNodeChildren ← 0
   l_streetAddressNode ← 0
@@ -88,7 +88,7 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO ← {𝕊 ⟨this, p_streetAddress, p_
     (SimpleStateTaxModule__uset_storeFrontInterface ⟨this, l_storeFrontInterface⟩)
     l_fileAbPath ↩ (AbPath__new_2 ⟨(Jr_concat ⟨(Jr_concat ⟨(Jr_concat ⟨(URLGLOBALS__s_getMainPath_0 ⟨⟩), (Jgetf_XSLPATH ⟨(FREEBLISKET_PATH_GLOBALS__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_getName_0 ⟨(SimpleStateTaxModule__uget_storeFrontInterface ⟨this⟩)⟩)⟩), (SimpleStateTaxModule__uget_STATETAXPATH ⟨this⟩)⟩), (SimpleStateTaxModule__uget_STATETAXFILE ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    l_data ↩ (Jm_get_1__hO ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩)⟩), l_fileAbPath⟩)
+    l_data ↩ (Jm_get_1__hO__xAbPath ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩)⟩), l_fileAbPath⟩)
     "jR" ! 0 = jexc
     (SimpleStateTaxModule__uset_document ⟨this, (DomDocumentHelper__s_create_1__hS ⟨l_data⟩)⟩)
     "jR" ! 0 = jexc
@@ -105,11 +105,11 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO ← {𝕊 ⟨this, p_streetAddress, p_
     l_nodeList ↩ (Jm_getElementsByTagName_1__hS ⟨(SimpleStateTaxModule__uget_document ⟨this⟩), (TaxData__sget_NAME ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N72908 ↩ 1
+    jfirst_N74036 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N72908)) @
-    jfirst_N72908 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N74036)) @
+    jfirst_N74036 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -121,7 +121,7 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO ← {𝕊 ⟨this, p_streetAddress, p_
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_streetAddressNode ↩ (DomSearchHelper__s_getNode_2__hSO ⟨(StreetAddressData__sget_NAME ⟨⟩), l_taxNodeChildren⟩)
+          l_streetAddressNode ↩ (DomSearchHelper__s_getNode_2__hSO__xString_NodeList ⟨(StreetAddressData__sget_NAME ⟨⟩), l_taxNodeChildren⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -135,11 +135,11 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO ← {𝕊 ⟨this, p_streetAddress, p_
           }⍟(jexc ≠ 0) @
           {𝕤
             {𝕤
-              l_rateNode ↩ (DomSearchHelper__s_getNode_2__hSO ⟨(TaxData__sget_RATE ⟨⟩), l_taxNodeChildren⟩)
+              l_rateNode ↩ (DomSearchHelper__s_getNode_2__hSO__xString_NodeList ⟨(TaxData__sget_RATE ⟨⟩), l_taxNodeChildren⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              l_taxRate ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_rateNode⟩)
+              l_taxRate ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_rateNode⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -153,8 +153,8 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO ← {𝕊 ⟨this, p_streetAddress, p_
           }⍟(((0 ≠ (Jnot ⟨(Jm_isEmpty_1__hS ⟨l_stringValidationUtil, l_country⟩)⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_isEmpty_1__hS ⟨l_stringValidationUtil, (Jm_getCountry_0 ⟨l_taxableStreetAddress⟩)⟩)⟩))}⟩ @) ◶ ⟨0, {𝕤 ⋄ ((Jm_compareTo_1__hS ⟨l_country, (Jm_getCountry_0 ⟨l_taxableStreetAddress⟩)⟩) = 0)}⟩ @) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N72908)) @
-            jfirst_N72908 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N74036)) @
+            jfirst_N74036 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -163,7 +163,7 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO ← {𝕊 ⟨this, p_streetAddress, p_
     (Float__new_1 ⟨0⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimpleStateTaxModule__m_isValid_2__pOO ← {𝕊 ⟨this, p_streetAddress, p_storeFrontInterface⟩:
+SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface ← {𝕊 ⟨this, p_streetAddress, p_storeFrontInterface⟩:
   l_streetAddress ← 0
   l_storeFrontInterface ← 0
   l_fileAbPath ← 0
@@ -172,7 +172,7 @@ SimpleStateTaxModule__m_isValid_2__pOO ← {𝕊 ⟨this, p_streetAddress, p_sto
   l_rootNode ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N74525 ← 0
+  jfirst_N75653 ← 0
   l_node ← 0
   l_taxNodeChildren ← 0
   l_streetAddressNode ← 0
@@ -191,7 +191,7 @@ SimpleStateTaxModule__m_isValid_2__pOO ← {𝕊 ⟨this, p_streetAddress, p_sto
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_data ↩ (Jm_get_1__hO ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩)⟩), l_fileAbPath⟩)
+          l_data ↩ (Jm_get_1__hO__xAbPath ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩)⟩), l_fileAbPath⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -218,11 +218,11 @@ SimpleStateTaxModule__m_isValid_2__pOO ← {𝕊 ⟨this, p_streetAddress, p_sto
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N74525 ↩ 1
+          jfirst_N75653 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N74525)) @
-          jfirst_N74525 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N75653)) @
+          jfirst_N75653 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -234,7 +234,7 @@ SimpleStateTaxModule__m_isValid_2__pOO ← {𝕊 ⟨this, p_streetAddress, p_sto
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_streetAddressNode ↩ (DomSearchHelper__s_getNode_2__hSO ⟨(StreetAddressData__sget_NAME ⟨⟩), l_taxNodeChildren⟩)
+                l_streetAddressNode ↩ (DomSearchHelper__s_getNode_2__hSO__xString_NodeList ⟨(StreetAddressData__sget_NAME ⟨⟩), l_taxNodeChildren⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -296,8 +296,8 @@ SimpleStateTaxModule__m_isValid_2__pOO ← {𝕊 ⟨this, p_streetAddress, p_sto
                 }⍟(((0 ≠ (Jnot ⟨(Jm_isEmpty_1__hS ⟨l_stringValidationUtil, l_country⟩)⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_isEmpty_1__hS ⟨l_stringValidationUtil, (Jm_getCountry_0 ⟨l_taxableStreetAddress⟩)⟩)⟩))}⟩ @) ◶ ⟨0, {𝕤 ⋄ ((Jm_compareTo_1__hS ⟨l_country, (Jm_getCountry_0 ⟨l_taxableStreetAddress⟩)⟩) = 0)}⟩ @) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N74525)) @
-                  jfirst_N74525 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N75653)) @
+                  jfirst_N75653 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1

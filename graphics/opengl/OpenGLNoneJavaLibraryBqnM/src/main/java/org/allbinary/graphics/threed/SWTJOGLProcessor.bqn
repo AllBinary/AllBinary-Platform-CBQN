@@ -62,7 +62,7 @@ SWTJOGLProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (SWTJOGLProcessor__clinit ⟨⟩)
   (SWTJOGLProcessor__sget_instance ⟨⟩)
 }
-SWTJOGLProcessor__m_init_2__pOO ← {𝕊 ⟨this, p_display, p_comp⟩:
+SWTJOGLProcessor__m_init_2__pOO__xAny_Any ← {𝕊 ⟨this, p_display, p_comp⟩:
   l_display ← 0
   l_comp ← 0
   l_display ↩ p_display
@@ -72,7 +72,7 @@ SWTJOGLProcessor__m_init_2__pOO ← {𝕊 ⟨this, p_display, p_comp⟩:
 SWTJOGLProcessor__m_isHolderCreated_0 ← {𝕊 ⟨this⟩:
   1
 }
-SWTJOGLProcessor__m_setRenderer_1__pO ← {𝕊 ⟨this, p_renderer⟩:
+SWTJOGLProcessor__m_setRenderer_1__pO__xAny ← {𝕊 ⟨this, p_renderer⟩:
   l_renderer ← 0
   l_renderer ↩ p_renderer
   0
@@ -86,7 +86,7 @@ SWTJOGLProcessor__m_createSurface_0 ← {𝕊 ⟨this⟩:
 SWTJOGLProcessor__m_onSurfaceCreated_0 ← {𝕊 ⟨this⟩:
   0
 }
-SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO ← {𝕊 ⟨this, p_event⟩:
+SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny ← {𝕊 ⟨this, p_event⟩:
   l_event ← 0
   l_event ↩ p_event
   0
@@ -104,7 +104,7 @@ SWTJOGLProcessor__m_onSurfaceChangedWH_2__pII ← {𝕊 ⟨this, p_width, p_heig
 SWTJOGLProcessor__m_addListener_0 ← {𝕊 ⟨this⟩:
   0
 }
-SWTJOGLProcessor__m_addListeners_1__pO ← {𝕊 ⟨this, p_midlet⟩:
+SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet ← {𝕊 ⟨this, p_midlet⟩:
   l_midlet ← 0
   l_midlet ↩ p_midlet
   0
@@ -124,7 +124,7 @@ SWTJOGLProcessor__m_setCustom_3__pIID ← {𝕊 ⟨this, p_width, p_height, p_ra
   l_ratio ↩ p_ratio
   0
 }
-SWTJOGLProcessor__m_setRatioProcessor_1__pO ← {𝕊 ⟨this, p_ratioProcessor⟩:
+SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor ← {𝕊 ⟨this, p_ratioProcessor⟩:
   l_ratioProcessor ← 0
   l_ratioProcessor ↩ p_ratioProcessor
   0
@@ -132,7 +132,7 @@ SWTJOGLProcessor__m_setRatioProcessor_1__pO ← {𝕊 ⟨this, p_ratioProcessor�
 SWTJOGLProcessor__m_isPortraitRatioProcessor_0 ← {𝕊 ⟨this⟩:
   1
 }
-SWTJOGLProcessor__m_charWidth_2__pOC ← {𝕊 ⟨this, p_font, p_ch⟩:
+SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char ← {𝕊 ⟨this, p_font, p_ch⟩:
   l_font ← 0
   l_ch ← 0
   jrval ← 0
@@ -144,7 +144,7 @@ SWTJOGLProcessor__m_charWidth_2__pOC ← {𝕊 ⟨this, p_font, p_ch⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SWTJOGLProcessor__m_charsWidth_4__pOAII ← {𝕊 ⟨this, p_font, p_ch, p_offset, p_length⟩:
+SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int ← {𝕊 ⟨this, p_font, p_ch, p_offset, p_length⟩:
   l_font ← 0
   l_ch ← 0
   l_offset ← 0
@@ -160,7 +160,7 @@ SWTJOGLProcessor__m_charsWidth_4__pOAII ← {𝕊 ⟨this, p_font, p_ch, p_offse
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SWTJOGLProcessor__m_stringWidth_2__pOS ← {𝕊 ⟨this, p_font, p_str⟩:
+SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String ← {𝕊 ⟨this, p_font, p_str⟩:
   l_font ← 0
   l_str ← 0
   jrval ← 0
@@ -172,7 +172,7 @@ SWTJOGLProcessor__m_stringWidth_2__pOS ← {𝕊 ⟨this, p_font, p_str⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SWTJOGLProcessor__m_substringWidth_4__pOSII ← {𝕊 ⟨this, p_font, p_str, p_offset, p_len⟩:
+SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int ← {𝕊 ⟨this, p_font, p_str, p_offset, p_len⟩:
   l_font ← 0
   l_str ← 0
   l_offset ← 0

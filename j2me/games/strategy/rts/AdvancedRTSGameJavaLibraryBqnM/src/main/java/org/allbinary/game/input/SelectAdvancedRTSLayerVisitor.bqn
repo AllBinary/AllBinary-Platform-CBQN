@@ -52,7 +52,7 @@ SelectAdvancedRTSLayerVisitor__new_1 ← {𝕊 ⟨p_selectedRTSLayersPlayerGameI
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SelectAdvancedRTSLayerVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_selectedLayer ← 0
   l_rtsGameLayer ← 0
@@ -61,7 +61,7 @@ SelectAdvancedRTSLayerVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
   l_currentRTSLayer ← 0
   l_unitLayer ← 0
   l_index ← 0
-  jfirst_N78922 ← 0
+  jfirst_N78937 ← 0
   jrval ← 0
   {𝕤
     l_anyType ↩ p_anyType
@@ -75,11 +75,11 @@ SelectAdvancedRTSLayerVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
       l_currentRTSLayer ↩ 0
       l_unitLayer ↩ 0
       l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_list⟩) - 1)⟩)
-      jfirst_N78922 ↩ 1
+      jfirst_N78937 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index - 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N78922)) @
-      jfirst_N78922 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N78937)) @
+      jfirst_N78937 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -89,19 +89,19 @@ SelectAdvancedRTSLayerVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_anyType⟩:
             }⍟(jexc ≠ 0) @
             {𝕤
               l_unitLayer ↩ l_currentRTSLayer
-              (Jm_setParentLayer_1__hO ⟨l_unitLayer, l_rtsGameLayer⟩)
+              (Jm_setParentLayer_1__hO__xAdvancedRTSGameLayer ⟨l_unitLayer, l_rtsGameLayer⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_set_2__hOO ⟨l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer⟩)
+              (Jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer ⟨l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(=´ ⟨(Jm_getType_0 ⟨l_currentRTSLayer⟩), (UnitLayer__s_getStaticType_0 ⟨⟩)⟩) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index - 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N78922)) @
-              jfirst_N78922 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N78937)) @
+              jfirst_N78937 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1

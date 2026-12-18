@@ -70,12 +70,12 @@ TransformInfoHelperFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfoHelperFactory__m_getInstance_2__pOO ← {𝕊 ⟨this, p_hashMap, p_pageContext⟩:
+TransformInfoHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext ← {𝕊 ⟨this, p_hashMap, p_pageContext⟩:
   l_hashMap ← 0
   l_pageContext ← 0
   l_hashMap ↩ p_hashMap
   l_pageContext ↩ p_pageContext
-  (HelperFactory__s_getInstance_4__hSSOO ⟨(TransformInfoHelperFactory__uget_FACTORYNAME ⟨this⟩), (TransformInfoHelperFactory__uget_CLASSNAME ⟨this⟩), l_hashMap, l_pageContext⟩)
+  (HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext ⟨(TransformInfoHelperFactory__uget_FACTORYNAME ⟨this⟩), (TransformInfoHelperFactory__uget_CLASSNAME ⟨this⟩), l_hashMap, l_pageContext⟩)
 }
 # The String literals (UTF-16 code units) of this file
 Jr_deflit ⟨"jls_c42108697877f309", ⟨116, 97, 103, 104, 101, 108, 112, 101, 114, 115, 46, 116, 114, 97, 110, 115, 102, 111, 114, 109, 46, 105, 110, 102, 111, 46, 84, 114, 97, 110, 115, 102, 111, 114, 109, 73, 110, 102, 111, 72, 101, 108, 112, 101, 114⟩⟩

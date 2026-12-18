@@ -62,7 +62,7 @@ AlphaBaseProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AlphaBaseProcessor__clinit ⟨⟩)
   (AlphaBaseProcessor__sget_instance ⟨⟩)
 }
-AlphaBaseProcessor__m_setAlpha_4__pOOOI ← {𝕊 ⟨this, p_imageModifierUtil, p_originalImage, p_imageToShow, p_alpha⟩:
+AlphaBaseProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int ← {𝕊 ⟨this, p_imageModifierUtil, p_originalImage, p_imageToShow, p_alpha⟩:
   l_imageModifierUtil ← 0
   l_originalImage ← 0
   l_imageToShow ← 0

@@ -94,7 +94,7 @@ PreLogUtil__s_putOE_4__pSOSO ← {𝕊 ⟨p_specialMessage, p_anyType, p_functio
       l_className ↩ (Jr_newString1 ⟨(Jr_classNameOf ⟨l_anyType⟩)⟩)
       "jR" ! 0 = jexc
     }⍟((Jr_classNameOf ⟨l_anyType⟩) ≠ 0) @
-    l_message ↩ (Jm_get_4__hSSSO ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
+    l_message ↩ (Jm_get_4__hSSSO__xString_String_String_Any ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
     "jR" ! 0 = jexc
     (Jr_print ⟨(PreLogUtil__uget_LOG_SUCCESS ⟨0⟩)⟩)
     "jR" ! 0 = jexc
@@ -116,7 +116,7 @@ PreLogUtil__s_putSE_4__pSSSO ← {𝕊 ⟨p_specialMessage, p_className, p_funct
     l_className ↩ p_className
     l_functionName ↩ p_functionName
     l_exception ↩ p_exception
-    l_message ↩ (Jm_get_4__hSSSO ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
+    l_message ↩ (Jm_get_4__hSSSO__xString_String_String_Any ⟨(LogFormatUtil__s_getInstance_0 ⟨⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
     "jR" ! 0 = jexc
     (Jr_print ⟨(PreLogUtil__uget_LOG_SUCCESS ⟨0⟩)⟩)
     "jR" ! 0 = jexc

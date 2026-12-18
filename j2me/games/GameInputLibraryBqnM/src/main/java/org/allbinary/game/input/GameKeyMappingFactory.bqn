@@ -132,7 +132,7 @@ GameKeyMappingFactory__m_getGameKey_1__pI ← {𝕊 ⟨this, p_key⟩:
   l_key ↩ p_key
   (Jr_aget ⟨(GameKeyMappingFactory__uget_intKeyToGameKey ⟨this⟩), l_key⟩)
 }
-GameKeyMappingFactory__m_setGameKey_1__pO ← {𝕊 ⟨this, p_gameKey⟩:
+GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey ← {𝕊 ⟨this, p_gameKey⟩:
   l_gameKey ← 0
   jrval ← 0
   {𝕤

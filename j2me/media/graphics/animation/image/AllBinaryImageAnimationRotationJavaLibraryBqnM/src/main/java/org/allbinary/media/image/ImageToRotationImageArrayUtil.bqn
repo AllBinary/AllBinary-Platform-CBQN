@@ -63,7 +63,7 @@ ImageToRotationImageArrayUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageToRotationImageArrayUtil__m_generate_3__pOII ← {𝕊 ⟨this, p_image, p_angleIncrement, p_totalAngle⟩:
+ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int ← {𝕊 ⟨this, p_image, p_angleIncrement, p_totalAngle⟩:
   l_image ← 0
   l_angleIncrement ← 0
   l_totalAngle ← 0
@@ -71,7 +71,7 @@ ImageToRotationImageArrayUtil__m_generate_3__pOII ← {𝕊 ⟨this, p_image, p_
   l_totalFrames ← 0
   l_imageArray ← 0
   l_index ← 0
-  jfirst_N70815 ← 0
+  jfirst_N70842 ← 0
   jrval ← 0
   {𝕤
     l_image ↩ p_image
@@ -85,22 +85,22 @@ ImageToRotationImageArrayUtil__m_generate_3__pOII ← {𝕊 ⟨this, p_image, p_
     (Jr_aset ⟨l_imageArray, 0, l_image⟩)
     "jR" ! 0 = jexc
     l_index ↩ 1
-    jfirst_N70815 ↩ 1
+    jfirst_N70842 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70815)) @
-    jfirst_N70815 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70842)) @
+    jfirst_N70842 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_totalFrames))) ◶ ⟨0, {𝕤
-          (Jr_aset ⟨l_imageArray, l_index, (Jm_createRotatedImage_2__hOI ⟨l_imageRotationUtil, l_image, (Ji ⟨(Jr_imul ⟨l_index, l_angleIncrement⟩)⟩)⟩)⟩)
+          (Jr_aset ⟨l_imageArray, l_index, (Jm_createRotatedImage_2__hOI__xImage_int ⟨l_imageRotationUtil, l_image, (Ji ⟨(Jr_imul ⟨l_index, l_angleIncrement⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70815)) @
-            jfirst_N70815 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70842)) @
+            jfirst_N70842 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

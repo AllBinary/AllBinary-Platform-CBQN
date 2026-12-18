@@ -62,7 +62,7 @@ AboutCommandProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (AboutCommandProcessor__clinit ⟨⟩)
   (AboutCommandProcessor__sget_instance ⟨⟩)
 }
-AboutCommandProcessor__m_process_3__pOOO ← {𝕊 ⟨this, p_midletCommandListener, p_command, p_canvas⟩:
+AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas ← {𝕊 ⟨this, p_midletCommandListener, p_command, p_canvas⟩:
   l_midletCommandListener ← 0
   l_command ← 0
   l_canvas ← 0
@@ -71,7 +71,7 @@ AboutCommandProcessor__m_process_3__pOOO ← {𝕊 ⟨this, p_midletCommandListe
     l_midletCommandListener ↩ p_midletCommandListener
     l_command ↩ p_command
     l_canvas ↩ p_canvas
-    (Jm_commandAction_2__hOO ⟨l_midletCommandListener, l_command, l_canvas⟩)
+    (Jm_commandAction_2__hOO__xCommand_Canvas ⟨l_midletCommandListener, l_command, l_canvas⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

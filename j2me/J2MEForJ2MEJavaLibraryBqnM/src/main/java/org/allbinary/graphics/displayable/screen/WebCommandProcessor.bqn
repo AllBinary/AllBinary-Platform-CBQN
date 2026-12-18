@@ -72,7 +72,7 @@ WebCommandProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (WebCommandProcessor__clinit ⟨⟩)
   (WebCommandProcessor__sget_instance ⟨⟩)
 }
-WebCommandProcessor__m_process_3__pOOO ← {𝕊 ⟨this, p_midletCommandListener, p_command, p_canvas⟩:
+WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas ← {𝕊 ⟨this, p_midletCommandListener, p_command, p_canvas⟩:
   l_midletCommandListener ← 0
   l_command ← 0
   l_canvas ← 0

@@ -93,7 +93,7 @@ NullGameCanvasRunnable__m_processGameOver_0 ← {𝕊 ⟨this⟩:
 NullGameCanvasRunnable__m_isGameOver_0 ← {𝕊 ⟨this⟩:
   0
 }
-NullGameCanvasRunnable__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   l_cmdListener ↩ p_cmdListener
   0
@@ -104,7 +104,7 @@ NullGameCanvasRunnable__m_getCurrentStateHashtable_0 ← {𝕊 ⟨this⟩:
 NullGameCanvasRunnable__m_getLoadStateHashtable_0 ← {𝕊 ⟨this⟩:
   (Jgetf_NULL_TABLE ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)
 }
-NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO ← {𝕊 ⟨this, p_hashtable⟩:
+NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable ← {𝕊 ⟨this, p_hashtable⟩:
   l_hashtable ← 0
   l_hashtable ↩ p_hashtable
   0
@@ -112,7 +112,7 @@ NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO ← {𝕊 ⟨this, p_hasht
 NullGameCanvasRunnable__m_getType_0 ← {𝕊 ⟨this⟩:
   (- 1)
 }
-NullGameCanvasRunnable__m_setGameState_1__pO ← {𝕊 ⟨this, p_gameState⟩:
+NullGameCanvasRunnable__m_setGameState_1__pO__xGameState ← {𝕊 ⟨this, p_gameState⟩:
   l_gameState ← 0
   l_gameState ↩ p_gameState
   0
@@ -120,17 +120,17 @@ NullGameCanvasRunnable__m_setGameState_1__pO ← {𝕊 ⟨this, p_gameState⟩:
 NullGameCanvasRunnable__m_getGameState_0 ← {𝕊 ⟨this⟩:
   (Jgetf_NO_GAME_STATE ⟨(NullGameCanvasRunnable__uget_gameStateFactory ⟨this⟩)⟩)
 }
-NullGameCanvasRunnable__m_itemStateChanged_1__pO ← {𝕊 ⟨this, p_item⟩:
+NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem ← {𝕊 ⟨this, p_item⟩:
   l_item ← 0
   l_item ↩ p_item
   0
 }
-NullGameCanvasRunnable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+NullGameCanvasRunnable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
 }
-NullGameCanvasRunnable__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
@@ -143,7 +143,7 @@ NullGameCanvasRunnable__m_setRunning_1__pZ ← {𝕊 ⟨this, p_isRunning⟩:
   l_isRunning ↩ p_isRunning
   0
 }
-NullGameCanvasRunnable__m_setThread_1__pO ← {𝕊 ⟨this, p_thread⟩:
+NullGameCanvasRunnable__m_setThread_1__pO__xThread ← {𝕊 ⟨this, p_thread⟩:
   l_thread ← 0
   l_thread ↩ p_thread
   0

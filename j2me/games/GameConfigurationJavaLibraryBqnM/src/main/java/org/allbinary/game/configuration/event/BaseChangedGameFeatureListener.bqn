@@ -59,7 +59,7 @@ BaseChangedGameFeatureListener__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseChangedGameFeatureListener__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -69,7 +69,7 @@ BaseChangedGameFeatureListener__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO ← {𝕊 ⟨this, p_gameFeatureEvent⟩:
+BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent ← {𝕊 ⟨this, p_gameFeatureEvent⟩:
   l_gameFeatureEvent ← 0
   jrval ← 0
   {𝕤
@@ -83,22 +83,22 @@ BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO ← {𝕊 ⟨this, p
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseChangedGameFeatureListener__m_add_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
+BaseChangedGameFeatureListener__m_add_1__pO__xFeature ← {𝕊 ⟨this, p_gameFeature⟩:
   l_gameFeature ← 0
   jrval ← 0
   {𝕤
     l_gameFeature ↩ p_gameFeature
-    (Jm_add_1__hO ⟨(BaseChangedGameFeatureListener__uget_list ⟨this⟩), l_gameFeature⟩)
+    (Jm_add_1__hO__xFeature ⟨(BaseChangedGameFeatureListener__uget_list ⟨this⟩), l_gameFeature⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseChangedGameFeatureListener__m_remove_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
+BaseChangedGameFeatureListener__m_remove_1__pO__xFeature ← {𝕊 ⟨this, p_gameFeature⟩:
   l_gameFeature ← 0
   jrval ← 0
   {𝕤
     l_gameFeature ↩ p_gameFeature
-    (Jm_remove_1__hO ⟨(BaseChangedGameFeatureListener__uget_list ⟨this⟩), l_gameFeature⟩)
+    (Jm_remove_1__hO__xFeature ⟨(BaseChangedGameFeatureListener__uget_list ⟨this⟩), l_gameFeature⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -116,24 +116,24 @@ BaseChangedGameFeatureListener__m_setChanged_1__pZ ← {𝕊 ⟨this, p_initiali
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BaseChangedGameFeatureListener__m_isChangedFeature_1__pO ← {𝕊 ⟨this, p_gameFeature⟩:
+BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature ← {𝕊 ⟨this, p_gameFeature⟩:
   l_gameFeature ← 0
   l_isChanged ← 0
   l_stringBuffer ← 0
   jrval ← 0
   {𝕤
     l_gameFeature ↩ p_gameFeature
-    l_isChanged ↩ (Jm_contains_1__hO ⟨(BaseChangedGameFeatureListener__uget_list ⟨this⟩), l_gameFeature⟩)
+    l_isChanged ↩ (Jm_contains_1__hO__xFeature ⟨(BaseChangedGameFeatureListener__uget_list ⟨this⟩), l_gameFeature⟩)
     "jR" ! 0 = jexc
     l_stringBuffer ↩ (StringMaker__new_0 ⟨⟩)
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_0bcb083230406f59"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_gameFeature⟩)⟩)
+    (Jm_append_1__hS ⟨l_stringBuffer, (Jm_toString_1__hO__xFeature ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_gameFeature⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_116893ea38a2b7fe"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendboolean_1__hZ ⟨l_stringBuffer, (Jm_isFeature_1__hO ⟨(Features__s_getInstance_0 ⟨⟩), l_gameFeature⟩)⟩)
+    (Jm_appendboolean_1__hZ ⟨l_stringBuffer, (Jm_isFeature_1__hO__xFeature ⟨(Features__s_getInstance_0 ⟨⟩), l_gameFeature⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jr_str ⟨(Jr_lit ⟨"jls_02729755adc07924"⟩)⟩)⟩)
     "jR" ! 0 = jexc

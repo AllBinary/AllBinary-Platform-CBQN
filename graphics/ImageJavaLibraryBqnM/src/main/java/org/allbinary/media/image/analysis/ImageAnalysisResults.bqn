@@ -56,7 +56,7 @@ ImageAnalysisResults__new_0 ← {𝕊 ⟨⟩:
 ImageAnalysisResults__m_getImageColorRangeResults_0 ← {𝕊 ⟨this⟩:
   (ImageAnalysisResults__uget_imageColorRangeResults ⟨this⟩)
 }
-ImageAnalysisResults__m_setImageColorRangeResults_1__pO ← {𝕊 ⟨this, p_imageColorRangeResults⟩:
+ImageAnalysisResults__m_setImageColorRangeResults_1__pO__xImageColorRangeResults ← {𝕊 ⟨this, p_imageColorRangeResults⟩:
   l_imageColorRangeResults ← 0
   l_imageColorRangeResults ↩ p_imageColorRangeResults
   (ImageAnalysisResults__uset_imageColorRangeResults ⟨this, l_imageColorRangeResults⟩)
@@ -74,7 +74,7 @@ ImageAnalysisResults__m_setAverageAmbientLevel_1__pD ← {𝕊 ⟨this, p_averag
 ImageAnalysisResults__m_getImageColorResults_0 ← {𝕊 ⟨this⟩:
   (ImageAnalysisResults__uget_imageColorResults ⟨this⟩)
 }
-ImageAnalysisResults__m_setImageColorResults_1__pO ← {𝕊 ⟨this, p_imageColorResults⟩:
+ImageAnalysisResults__m_setImageColorResults_1__pO__xImageColorResults ← {𝕊 ⟨this, p_imageColorResults⟩:
   l_imageColorResults ← 0
   l_imageColorResults ↩ p_imageColorResults
   (ImageAnalysisResults__uset_imageColorResults ⟨this, l_imageColorResults⟩)

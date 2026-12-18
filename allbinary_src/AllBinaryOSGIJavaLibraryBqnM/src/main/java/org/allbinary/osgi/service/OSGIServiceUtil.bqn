@@ -69,7 +69,7 @@ OSGIServiceUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OSGIServiceUtil__m_getServicesObjectVector_2__pOA ← {𝕊 ⟨this, p_bundleContext, p_serviceReferences⟩:
+OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferenceA ← {𝕊 ⟨this, p_bundleContext, p_serviceReferences⟩:
   l_bundleContext ← 0
   l_serviceReferences ← 0
   l_vector ← 0
@@ -102,7 +102,7 @@ OSGIServiceUtil__m_getServicesObjectVector_2__pOA ← {𝕊 ⟨this, p_bundleCon
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             {𝕤
-              l_osgiServiceInterface ↩ (Jm_getService_1__hO ⟨l_bundleContext, l_serviceReference⟩)
+              l_osgiServiceInterface ↩ (Jm_getService_1__hO__xServiceReference ⟨l_bundleContext, l_serviceReference⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -112,7 +112,7 @@ OSGIServiceUtil__m_getServicesObjectVector_2__pOA ← {𝕊 ⟨this, p_bundleCon
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
               }⍟(l_osgiServiceInterface = 0) @
-              (Jm_add_1__hO ⟨l_vector, l_osgiServiceInterface⟩)
+              (Jm_add_1__hO__xOSGIServiceInterface ⟨l_vector, l_osgiServiceInterface⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @

@@ -50,7 +50,7 @@ PathFindingNodeCostInfoFactory__new_1 ← {𝕊 ⟨p_max⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFindingNodeCostInfoFactory__m_create_5__pOOOLL ← {𝕊 ⟨this, p_geographicMapInterface, p_goingToGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd⟩:
+PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long ← {𝕊 ⟨this, p_geographicMapInterface, p_goingToGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd⟩:
   l_geographicMapInterface ← 0
   l_goingToGeographicMapCellPosition ← 0
   l_geographicMapCellPosition ← 0
@@ -63,7 +63,7 @@ PathFindingNodeCostInfoFactory__m_create_5__pOOOLL ← {𝕊 ⟨this, p_geograph
   l_costToEnd ↩ p_costToEnd
   0
 }
-PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO ← {𝕊 ⟨this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition⟩:
+PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition⟩:
   l_geographicMapInterface ← 0
   l_comingFromGeographicMapCellPosition ← 0
   l_geographicMapCellPosition ← 0
@@ -76,9 +76,9 @@ PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO ← {𝕊 ⟨this, p_geog
     l_geographicMapInterface ↩ p_geographicMapInterface
     l_comingFromGeographicMapCellPosition ↩ p_comingFromGeographicMapCellPosition
     l_geographicMapCellPosition ↩ p_geographicMapCellPosition
-    l_geographicMapCellType ↩ (Jm_getCellTypeAt_1__hO ⟨l_geographicMapInterface, l_comingFromGeographicMapCellPosition⟩)
+    l_geographicMapCellType ↩ (Jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ⟨l_geographicMapInterface, l_comingFromGeographicMapCellPosition⟩)
     "jR" ! 0 = jexc
-    l_geographicMapCellType2 ↩ (Jm_getCellTypeAt_1__hO ⟨l_geographicMapInterface, l_geographicMapCellPosition⟩)
+    l_geographicMapCellType2 ↩ (Jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ⟨l_geographicMapInterface, l_geographicMapCellPosition⟩)
     "jR" ! 0 = jexc
     l_raceTrackGeographicMapCellType ↩ l_geographicMapCellType
     l_raceTrackGeographicMapCellType2 ↩ l_geographicMapCellType2

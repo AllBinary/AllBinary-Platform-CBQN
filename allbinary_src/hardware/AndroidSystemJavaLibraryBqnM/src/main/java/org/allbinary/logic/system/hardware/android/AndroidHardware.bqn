@@ -77,7 +77,7 @@ AndroidHardware__m_init_1__pS ← {𝕊 ⟨this, p_filePath⟩:
   l_filePath ← 0
   l_lineNumberReader ← 0
   l_e ← 0
-  jsave_N69939 ← 0
+  jsave_N69982 ← 0
   jrval ← 0
   {𝕤
     l_filePath ↩ p_filePath
@@ -100,14 +100,14 @@ AndroidHardware__m_init_1__pS ← {𝕊 ⟨this, p_filePath⟩:
       (Jthrow ⟨l_e⟩)
       "jR" ! 0 = jexc
     }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
-    jsave_N69939 ↩ jexc
+    jsave_N69982 ↩ jexc
     jexc ↩ 0
     {𝕤
       (Jm_close_0 ⟨l_lineNumberReader⟩)
       "jR" ! 0 = jexc
     }⍟(l_lineNumberReader ≠ 0) @
     {𝕤
-      jexc ↩ jsave_N69939
+      jexc ↩ jsave_N69982
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0
@@ -138,7 +138,7 @@ AndroidHardware__m_get_1__pS ← {𝕊 ⟨this, p_filePath⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(AndroidHardware__uget_componentInterfaceVector ⟨this⟩), (UnknownHardware__new_1 ⟨l_nextLine⟩)⟩)
+          (Jm_add_1__hO__xUnknownHardware ⟨(AndroidHardware__uget_componentInterfaceVector ⟨this⟩), (UnknownHardware__new_1 ⟨l_nextLine⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -159,7 +159,7 @@ AndroidHardware__m_toString_0 ← {𝕊 ⟨this⟩:
   l_stringBuilder ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N70873 ← 0
+  jfirst_N70916 ← 0
   l_componentInterface ← 0
   jrval ← 0
   {𝕤
@@ -168,11 +168,11 @@ AndroidHardware__m_toString_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨(AndroidHardware__uget_componentInterfaceVector ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N70873 ↩ 1
+    jfirst_N70916 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70873)) @
-    jfirst_N70873 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70916)) @
+    jfirst_N70916 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -190,8 +190,8 @@ AndroidHardware__m_toString_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70873)) @
-            jfirst_N70873 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70916)) @
+            jfirst_N70916 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -200,12 +200,12 @@ AndroidHardware__m_toString_0 ← {𝕊 ⟨this⟩:
     (Jm_toString_0 ⟨l_stringBuilder⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidHardware__m_compareTo_1__pO ← {𝕊 ⟨this, p_hardwareInterface⟩:
+AndroidHardware__m_compareTo_1__pO__xHardwareInterface ← {𝕊 ⟨this, p_hardwareInterface⟩:
   l_hardwareInterface ← 0
   l_hardwareInterface ↩ p_hardwareInterface
   1
 }
-AndroidHardware__m_difference_1__pO ← {𝕊 ⟨this, p_hardwareInterface⟩:
+AndroidHardware__m_difference_1__pO__xHardwareInterface ← {𝕊 ⟨this, p_hardwareInterface⟩:
   l_hardwareInterface ← 0
   l_hardwareInterface ↩ p_hardwareInterface
   (Jgetf_NULL_TABLE ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)

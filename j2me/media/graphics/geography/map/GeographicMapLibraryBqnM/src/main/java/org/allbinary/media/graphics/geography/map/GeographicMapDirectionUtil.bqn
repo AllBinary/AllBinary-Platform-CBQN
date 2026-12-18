@@ -73,7 +73,7 @@ GeographicMapDirectionUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO ← {𝕊 ⟨this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition⟩:
+GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ← {𝕊 ⟨this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition⟩:
   l_fromGeographicMapCellPosition ← 0
   l_toGeographicMapCellPosition ← 0
   l_fromColumn ← 0
@@ -122,7 +122,7 @@ GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO ← {𝕊 ⟨this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition⟩:
+GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ← {𝕊 ⟨this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition⟩:
   l_fromGeographicMapCellPosition ← 0
   l_toGeographicMapCellPosition ← 0
   l_fromColumn ← 0
@@ -200,7 +200,7 @@ GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPos
     (Jgetf_NOT_BORDERED_WITH ⟨l_directionFactory⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO ← {𝕊 ⟨this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition⟩:
+GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ← {𝕊 ⟨this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition⟩:
   l_fromGeographicMapCellPosition ← 0
   l_toGeographicMapCellPosition ← 0
   l_fromColumn ← 0
@@ -230,7 +230,7 @@ GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO 
           (l_fromRow < l_goRow) ◶ ⟨{𝕤
             l_stringMaker ↩ (StringMaker__new_0 ⟨⟩)
             "jR" ! 0 = jexc
-            l_string ↩ (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨l_stringMaker, (CellPosition__s_toStringCellPosition_1__hO ⟨l_fromGeographicMapCellPosition⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_b94c0891000282f6"⟩)⟩)⟩), (CellPosition__s_toStringCellPosition_1__hO ⟨l_toGeographicMapCellPosition⟩)⟩)⟩)
+            l_string ↩ (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨l_stringMaker, (CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition ⟨l_fromGeographicMapCellPosition⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_b94c0891000282f6"⟩)⟩)⟩), (CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition ⟨l_toGeographicMapCellPosition⟩)⟩)⟩)
             "jR" ! 0 = jexc
             (Jm_delete_2__hII ⟨l_stringMaker, 0, (Jm_length_0 ⟨l_stringMaker⟩)⟩)
             "jR" ! 0 = jexc
@@ -251,7 +251,7 @@ GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO 
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO ← {𝕊 ⟨this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition⟩:
+GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition ← {𝕊 ⟨this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition⟩:
   l_fromGeographicMapCellPosition ← 0
   l_toGeographicMapCellPosition ← 0
   l_fromColumn ← 0
@@ -324,11 +324,11 @@ GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2_
       "jR" ! 0 = jexc
       (Jm_append_1__hS ⟨l_stringBuffer, (GeographicMapDirectionUtil__uget_ERROR ⟨this⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_append_1__hS ⟨l_stringBuffer, (CellPosition__s_toStringCellPosition_1__hO ⟨l_fromGeographicMapCellPosition⟩)⟩)
+      (Jm_append_1__hS ⟨l_stringBuffer, (CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition ⟨l_fromGeographicMapCellPosition⟩)⟩)
       "jR" ! 0 = jexc
       (Jm_append_1__hS ⟨l_stringBuffer, (GeographicMapDirectionUtil__uget_EQUAL ⟨this⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_append_1__hS ⟨l_stringBuffer, (CellPosition__s_toStringCellPosition_1__hO ⟨l_toGeographicMapCellPosition⟩)⟩)
+      (Jm_append_1__hS ⟨l_stringBuffer, (CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition ⟨l_toGeographicMapCellPosition⟩)⟩)
       "jR" ! 0 = jexc
       (Jthrow ⟨(Exception__new_1 ⟨(Jm_toString_0 ⟨l_stringBuffer⟩)⟩)⟩)
       "jR" ! 0 = jexc

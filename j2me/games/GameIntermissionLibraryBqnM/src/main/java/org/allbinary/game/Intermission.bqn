@@ -56,7 +56,7 @@ Intermission__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Intermission__m_setListener_1__pO ← {𝕊 ⟨this, p_enableListener⟩:
+Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface ← {𝕊 ⟨this, p_enableListener⟩:
   l_enableListener ← 0
   l_enableListener ↩ p_enableListener
   (Intermission__uset_intermissionEnableListener ⟨this, l_enableListener⟩)

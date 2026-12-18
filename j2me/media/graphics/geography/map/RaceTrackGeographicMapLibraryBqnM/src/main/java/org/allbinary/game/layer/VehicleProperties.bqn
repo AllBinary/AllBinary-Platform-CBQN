@@ -58,7 +58,7 @@ VehicleProperties__new_2 ← {𝕊 ⟨p_velocityProperties, p_vehicleFrictionPro
 VehicleProperties__m_getVehicleFrictionProperties_0 ← {𝕊 ⟨this⟩:
   (VehicleProperties__uget_vehicleFrictionProperties ⟨this⟩)
 }
-VehicleProperties__m_setVehicleFrictionProperties_1__pO ← {𝕊 ⟨this, p_vehicleFrictionProperties⟩:
+VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties ← {𝕊 ⟨this, p_vehicleFrictionProperties⟩:
   l_vehicleFrictionProperties ← 0
   l_vehicleFrictionProperties ↩ p_vehicleFrictionProperties
   (VehicleProperties__uset_vehicleFrictionProperties ⟨this, l_vehicleFrictionProperties⟩)

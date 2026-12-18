@@ -55,7 +55,7 @@ TempExplosionWeaponLayer__new_6 ← {𝕊 ⟨p_name, p_movement, p_animationInte
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TempExplosionWeaponLayer__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   jrval ← 0
   {𝕤
@@ -66,7 +66,7 @@ TempExplosionWeaponLayer__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLaye
       (TempExplosionWeaponLayer__uset_totalDamage ⟨this, (Ji ⟨((Jm_getInitDamage_0 ⟨this⟩) + 1)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_isTime_1__hL ⟨(TempExplosionWeaponLayer__uget_timeDelayHelper ⟨this⟩), (Jgetf_startTime ⟨(GameTickTimeDelayHelperFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (SimpleWeaponLayer__m_processTick_1__hO ⟨this, l_allBinaryLayerManager⟩)
+    (SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager ⟨this, l_allBinaryLayerManager⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -47,7 +47,7 @@ PathFindingNode__init_2 ← {𝕊 ⟨this, p_parent, p_geographicMapCellPosition
     "jR" ! 0 = jexc
     (PathFindingNode__initFields ⟨this⟩)
     (PathFindingNode__uset_parent ⟨this, l_parent⟩)
-    (Jm_setGeographicMapCellPositionP_1__hO ⟨this, l_geographicMapCellPosition⟩)
+    (Jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition ⟨this, l_geographicMapCellPosition⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_c316e1f1c9bf2236"⟩)⟩)⟩)⟩)
@@ -70,7 +70,7 @@ PathFindingNode__new_2 ← {𝕊 ⟨p_parent, p_geographicMapCellPosition⟩:
 PathFindingNode__m_getParentP_0 ← {𝕊 ⟨this⟩:
   (PathFindingNode__uget_parent ⟨this⟩)
 }
-PathFindingNode__m_setGeographicMapCellPositionP_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   l_geographicMapCellPosition ↩ p_geographicMapCellPosition
   (PathFindingNode__uset_geographicMapCellPosition ⟨this, l_geographicMapCellPosition⟩)

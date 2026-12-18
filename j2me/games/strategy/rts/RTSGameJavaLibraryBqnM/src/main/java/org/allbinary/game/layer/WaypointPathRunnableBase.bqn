@@ -68,12 +68,12 @@ WaypointPathRunnableBase__m_setRunning_1__pZ ← {𝕊 ⟨this, p_isRunning⟩:
   (WaypointPathRunnableBase__uset_runningP ⟨this, l_isRunning⟩)
   0
 }
-WaypointPathRunnableBase__m_setThread_1__pO ← {𝕊 ⟨this, p_thread⟩:
+WaypointPathRunnableBase__m_setThread_1__pO__xThread ← {𝕊 ⟨this, p_thread⟩:
   l_thread ← 0
   l_thread ↩ p_thread
   0
 }
-WaypointPathRunnableBase__m_setTargetLayer_1__pO ← {𝕊 ⟨this, p_waypointLayer⟩:
+WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_waypointLayer⟩:
   l_waypointLayer ← 0
   jrval ← 0
   {𝕤
@@ -94,7 +94,7 @@ WaypointPathRunnableBase__m_setPriority_0 ← {𝕊 ⟨this⟩:
     l_pathFindingLayer ↩ (WaypointPathRunnableBase__uget_pathFindingLayer ⟨this⟩)
     l_targetLayer ↩ (WaypointPathRunnableBase__uget_targetPathFindingLayer ⟨this⟩)
     {𝕤
-      l_distance ↩ (Jm_getDistance_2__hOO ⟨(WaypointPathRunnableBase__uget_layerDistanceUtil ⟨this⟩), l_targetLayer, l_pathFindingLayer⟩)
+      l_distance ↩ (Jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer ⟨(WaypointPathRunnableBase__uget_layerDistanceUtil ⟨this⟩), l_targetLayer, l_pathFindingLayer⟩)
       "jR" ! 0 = jexc
       l_distanceCategory ↩ (Jidiv ⟨l_distance, 70⟩)
       (WaypointPathRunnableBase__uset_priorityP ⟨this, l_distanceCategory⟩)
@@ -105,7 +105,7 @@ WaypointPathRunnableBase__m_setPriority_0 ← {𝕊 ⟨this⟩:
 WaypointPathRunnableBase__m_getTargetLayer_0 ← {𝕊 ⟨this⟩:
   (WaypointPathRunnableBase__uget_targetPathFindingLayer ⟨this⟩)
 }
-WaypointPathRunnableBase__m_setUnitLayer_1__pO ← {𝕊 ⟨this, p_unitLayer⟩:
+WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface ← {𝕊 ⟨this, p_unitLayer⟩:
   l_unitLayer ← 0
   l_unitLayer ↩ p_unitLayer
   (WaypointPathRunnableBase__uset_pathFindingLayer ⟨this, l_unitLayer⟩)

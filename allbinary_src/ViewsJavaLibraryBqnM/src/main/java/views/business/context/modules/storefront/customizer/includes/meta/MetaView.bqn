@@ -61,12 +61,12 @@ MetaView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
 MetaView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, (MetaView__uget_metasValidation ⟨this⟩)⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, (MetaView__uget_metasValidation ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MetaView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+MetaView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_e ← 0
   jrval ← 0
@@ -75,7 +75,7 @@ MetaView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     {𝕤
       {𝕤
         1 ◶ ⟨0, {𝕤
-          jrval ↩ (Jm_toXmlNode_1__hO ⟨(MetaView__uget_metasValidation ⟨this⟩), l_document⟩)
+          jrval ↩ (Jm_toXmlNode_1__hO__xDocument ⟨(MetaView__uget_metasValidation ⟨this⟩), l_document⟩)
           "jR" ! 0
           "jB" ! 0
           1

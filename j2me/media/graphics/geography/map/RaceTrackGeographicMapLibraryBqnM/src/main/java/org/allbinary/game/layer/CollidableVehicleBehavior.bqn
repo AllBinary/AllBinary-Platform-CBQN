@@ -56,7 +56,7 @@ CollidableVehicleBehavior__new_1 ← {𝕊 ⟨p_collidable⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableVehicleBehavior__m_collide_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   l_collisionTypeFactory ← 0
@@ -68,25 +68,25 @@ CollidableVehicleBehavior__m_collide_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_c
     l_collidableInterfaceCompositeInterface ↩ p_collidableInterfaceCompositeInterface
     l_collisionTypeFactory ↩ (CollisionTypeFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_collisionType ↩ (Jm_getCollisionTypeWith_1__hO ⟨(Jm_getCollidableInferface_0 ⟨l_collidableInterfaceCompositeInterface⟩), l_ownerLayer⟩)
+    l_collisionType ↩ (Jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer ⟨(Jm_getCollidableInferface_0 ⟨l_collidableInterfaceCompositeInterface⟩), l_ownerLayer⟩)
     "jR" ! 0 = jexc
     (=´ ⟨l_collisionType, (Jgetf_PICKUP ⟨l_collisionTypeFactory⟩)⟩) ◶ ⟨{𝕤
       (=´ ⟨l_collisionType, (Jgetf_COLLISION ⟨l_collisionTypeFactory⟩)⟩) ◶ ⟨{𝕤
-        (Jm_collideVehicle_2__hOO ⟨this, l_ownerLayer, l_collidableInterfaceCompositeInterface⟩)
+        (Jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface ⟨this, l_ownerLayer, l_collidableInterfaceCompositeInterface⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        (CollidableDestroyableDamageableBehavior__m_collide_2__hOO ⟨this, l_ownerLayer, l_collidableInterfaceCompositeInterface⟩)
+        (CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ⟨this, l_ownerLayer, l_collidableInterfaceCompositeInterface⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }, {𝕤
       l_collidableDestroyableDamageableLayer ↩ l_ownerLayer
-      (Jm_doPickupLayer_1__hO ⟨(Jm_getPickupBehavior_0 ⟨l_collidableDestroyableDamageableLayer⟩), l_collidableInterfaceCompositeInterface⟩)
+      (Jm_doPickupLayer_1__hO__xPickedUpLayerInterface ⟨(Jm_getPickupBehavior_0 ⟨l_collidableDestroyableDamageableLayer⟩), l_collidableInterfaceCompositeInterface⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableVehicleBehavior__m_collideInterface_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
+CollidableVehicleBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterfaceCompositeInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterfaceCompositeInterface ← 0
   jrval ← 0
@@ -98,7 +98,7 @@ CollidableVehicleBehavior__m_collideInterface_2__pOO ← {𝕊 ⟨this, p_ownerL
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableVehicleBehavior__m_collideVehicle_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_vehiclePropertiesCompositeInterface⟩:
+CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface ← {𝕊 ⟨this, p_ownerLayer, p_vehiclePropertiesCompositeInterface⟩:
   l_ownerLayer ← 0
   l_vehiclePropertiesCompositeInterface ← 0
   l_ownerVehicleLayerInterface ← 0
@@ -135,15 +135,15 @@ CollidableVehicleBehavior__m_collideVehicle_2__pOO ← {𝕊 ⟨this, p_ownerLay
       (Jm_addlong_1__hL ⟨(Jm_getVelocityXBasicDecimalP_0 ⟨(Jm_getVelocityProperties_0 ⟨l_vehicleProperties⟩)⟩), (CollidableVehicleBehavior__uget_halfImpactVelocityY ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
-    (Jm_collideFriction_1__hO ⟨this, l_ownerVehicleLayerInterface⟩)
+    (Jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface ⟨this, l_ownerVehicleLayerInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_collideFriction_1__hO ⟨this, l_vehiclePropertiesCompositeInterface⟩)
+    (Jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface ⟨this, l_vehiclePropertiesCompositeInterface⟩)
     "jR" ! 0 = jexc
     (CollidableVehicleBehavior__uset_totalImpactVelocity ⟨this, (Jladd ⟨l_impactVelocityX, l_impactVelocityY⟩)⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableVehicleBehavior__m_collideFriction_1__pO ← {𝕊 ⟨this, p_vehiclePropertiesCompositeInterface⟩:
+CollidableVehicleBehavior__m_collideFriction_1__pO__xVehiclePropertiesCompositeInterface ← {𝕊 ⟨this, p_vehiclePropertiesCompositeInterface⟩:
   l_vehiclePropertiesCompositeInterface ← 0
   l_vehicleFrictionProperties ← 0
   jrval ← 0

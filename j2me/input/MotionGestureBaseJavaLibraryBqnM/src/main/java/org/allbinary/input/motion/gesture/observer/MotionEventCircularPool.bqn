@@ -50,7 +50,7 @@ MotionEventCircularPool__init_1 ← {𝕊 ⟨this, p_id⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (MotionEventCircularPool__initFields ⟨this⟩)
-    (Jm_initAllBinaryEventCircularPool_1__hO ⟨(MotionEventCircularPool__uget_eventPool ⟨this⟩), (MotionEventFactory__new_2 ⟨(MotionEventCircularPool__uget_eventPool ⟨this⟩), l_id⟩)⟩)
+    (Jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory ⟨(MotionEventCircularPool__uget_eventPool ⟨this⟩), (MotionEventFactory__new_2 ⟨(MotionEventCircularPool__uget_eventPool ⟨this⟩), l_id⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -66,7 +66,7 @@ MotionEventCircularPool__new_1 ← {𝕊 ⟨p_id⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MotionEventCircularPool__m_getInstance_1__pO ← {𝕊 ⟨this, p_motionGestureInput⟩:
+MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput ← {𝕊 ⟨this, p_motionGestureInput⟩:
   l_motionGestureInput ← 0
   l_motionGestureInput ↩ p_motionGestureInput
   (Jm_getInstance_1__hI ⟨(MotionEventCircularPool__uget_eventPool ⟨this⟩), (Ji ⟨(-´ ⟨(Jm_getId_0 ⟨l_motionGestureInput⟩), (MotionEventCircularPool__uget_MIN ⟨this⟩)⟩)⟩)⟩)

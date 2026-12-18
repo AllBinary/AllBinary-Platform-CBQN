@@ -47,7 +47,7 @@ BasicRandomAIFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicRandomAIFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_hashtable, p_ownerLayerInterface, p_gameInput⟩:
+BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput ← {𝕊 ⟨this, p_hashtable, p_ownerLayerInterface, p_gameInput⟩:
   l_hashtable ← 0
   l_ownerLayerInterface ← 0
   l_gameInput ← 0
@@ -58,13 +58,13 @@ BasicRandomAIFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_hashtable, p_ow
     l_hashtable ↩ p_hashtable
     l_ownerLayerInterface ↩ p_ownerLayerInterface
     l_gameInput ↩ p_gameInput
-    l_visitor ↩ (Jm_get_1__hO ⟨l_hashtable, (BasicAI__sget_AI_VISITOR ⟨⟩)⟩)
+    l_visitor ↩ (Jm_get_1__hO__xAny ⟨l_hashtable, (BasicAI__sget_AI_VISITOR ⟨⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_08b14a310e209c91"⟩)⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(l_visitor = 0) @
-    l_inputProbability ↩ (Jm_get_1__hO ⟨l_hashtable, (InputProbability__sget_INPUT_PROBABILITY ⟨⟩)⟩)
+    l_inputProbability ↩ (Jm_get_1__hO__xAny ⟨l_hashtable, (InputProbability__sget_INPUT_PROBABILITY ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (BasicRandomAI__new_4 ⟨l_ownerLayerInterface, l_gameInput, l_inputProbability, l_visitor⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

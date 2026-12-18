@@ -62,7 +62,7 @@ BlisketServletUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (BlisketServletUtil__clinit ⟨⟩)
   (BlisketServletUtil__sget_instance ⟨⟩)
 }
-BlisketServletUtil__m_init_1__pO ← {𝕊 ⟨this, p_request⟩:
+BlisketServletUtil__m_init_1__pO__xHttpServletRequest ← {𝕊 ⟨this, p_request⟩:
   l_request ← 0
   l_urlGlobals ← 0
   jrval ← 0
@@ -72,7 +72,7 @@ BlisketServletUtil__m_init_1__pO ← {𝕊 ⟨this, p_request⟩:
     "jR" ! 0 = jexc
     (Jm_setWebappPath_1__hU ⟨l_urlGlobals, (Jm_getRealPath_1__hS ⟨(Jm_getServletContext_0 ⟨l_request⟩), (Jgetf_SEPARATOR ⟨(AbPathData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (URLGLOBALS__s_init_1__hO ⟨l_urlGlobals⟩)
+    (URLGLOBALS__s_init_1__hO__xAppUrlGlobals ⟨l_urlGlobals⟩)
     "jR" ! 0 = jexc
     (WebappClassLoaderInfo__s_setLoader_1__hU ⟨(Jm_getClassLoader_0 ⟨(BlisketServletUtil__u_getClass_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc

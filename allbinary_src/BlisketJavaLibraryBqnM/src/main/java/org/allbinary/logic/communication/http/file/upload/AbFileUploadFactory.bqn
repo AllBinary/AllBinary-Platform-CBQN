@@ -69,7 +69,7 @@ AbFileUploadFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbFileUploadFactory__m_getFileItemStreamList_1__pO ← {𝕊 ⟨this, p_httpServletRequest⟩:
+AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest ← {𝕊 ⟨this, p_httpServletRequest⟩:
   l_httpServletRequest ← 0
   l_fileUpload ← 0
   l_iterator ← 0
@@ -85,7 +85,7 @@ AbFileUploadFactory__m_getFileItemStreamList_1__pO ← {𝕊 ⟨this, p_httpServ
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_iterator ↩ (Jm_getItemIterator_1__hO ⟨l_fileUpload, l_httpServletRequest⟩)
+          l_iterator ↩ (Jm_getItemIterator_1__hO__xHttpServletRequest ⟨l_fileUpload, l_httpServletRequest⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -100,15 +100,15 @@ AbFileUploadFactory__m_getFileItemStreamList_1__pO ← {𝕊 ⟨this, p_httpServ
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (HttpFileUploadUtil__s_log_1__hO ⟨l_fileItemStream⟩)
+                (HttpFileUploadUtil__s_log_1__hO__xFileItemStream ⟨l_fileItemStream⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_fileItem ↩ (AbFileItem__new_3 ⟨(Jm_getName_0 ⟨l_fileItemStream⟩), (Jm_getFieldName_0 ⟨l_fileItemStream⟩), (Jm_getBytes_1__hO ⟨(FileItemUtil__s_getInstance_0 ⟨⟩), l_fileItemStream⟩)⟩)
+                l_fileItem ↩ (AbFileItem__new_3 ⟨(Jm_getName_0 ⟨l_fileItemStream⟩), (Jm_getFieldName_0 ⟨l_fileItemStream⟩), (Jm_getBytes_1__hO__xFileItemStream ⟨(FileItemUtil__s_getInstance_0 ⟨⟩), l_fileItemStream⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_add_1__hO ⟨l_items, l_fileItem⟩)
+                (Jm_add_1__hO__xAbFileItem ⟨l_items, l_fileItem⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -143,7 +143,7 @@ AbFileUploadFactory__m_getFileItemStreamList_1__pO ← {𝕊 ⟨this, p_httpServ
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbFileUploadFactory__m_getFileItemList_1__pO ← {𝕊 ⟨this, p_httpServletRequest⟩:
+AbFileUploadFactory__m_getFileItemList_1__pO__xHttpServletRequest ← {𝕊 ⟨this, p_httpServletRequest⟩:
   l_httpServletRequest ← 0
   l_abFileUpload ← 0
   l_e ← 0
@@ -155,7 +155,7 @@ AbFileUploadFactory__m_getFileItemList_1__pO ← {𝕊 ⟨this, p_httpServletReq
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          jrval ↩ (Jm_parseRequest_1__hO ⟨l_abFileUpload, l_httpServletRequest⟩)
+          jrval ↩ (Jm_parseRequest_1__hO__xHttpServletRequest ⟨l_abFileUpload, l_httpServletRequest⟩)
           "jR" ! 0
           "jB" ! 0
             l_abFileUpload ↩ (AbFileUpload__new_1 ⟨(AbFileItemFactory__new_0 ⟨⟩)⟩)

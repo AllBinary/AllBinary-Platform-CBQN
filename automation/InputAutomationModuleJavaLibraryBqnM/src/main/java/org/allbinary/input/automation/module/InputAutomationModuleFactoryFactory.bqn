@@ -64,7 +64,7 @@ InputAutomationModuleFactoryFactory__init_2 ← {𝕊 ⟨this, p_inputAutomation
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨this, l_inputAutomationModuleConfiguration⟩)
+          (Jm_add_1__hO__xInputAutomationModuleConfiguration ⟨this, l_inputAutomationModuleConfiguration⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -91,7 +91,7 @@ InputAutomationModuleFactoryFactory__new_2 ← {𝕊 ⟨p_inputAutomationModuleC
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationModuleFactoryFactory__m_add_1__pO ← {𝕊 ⟨this, p_inputAutomationModuleConfiguration⟩:
+InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfiguration ← {𝕊 ⟨this, p_inputAutomationModuleConfiguration⟩:
   l_inputAutomationModuleConfiguration ← 0
   l_inputAutomationModuleInterface ← 0
   l_helpSet ← 0
@@ -101,7 +101,7 @@ InputAutomationModuleFactoryFactory__m_add_1__pO ← {𝕊 ⟨this, p_inputAutom
     l_inputAutomationModuleConfiguration ↩ p_inputAutomationModuleConfiguration
     l_inputAutomationModuleInterface ↩ (Jm_getInputAutomationModuleInterface_0 ⟨l_inputAutomationModuleConfiguration⟩)
     "jR" ! 0 = jexc
-    (Jm_put_2__hSO ⟨(InputAutomationModuleFactoryFactory__uget_hashMap ⟨this⟩), (Jm_getName_0 ⟨l_inputAutomationModuleConfiguration⟩), l_inputAutomationModuleInterface⟩)
+    (Jm_put_2__hSO__xString_InputAutomationModuleFactoryInterface ⟨(InputAutomationModuleFactoryFactory__uget_hashMap ⟨this⟩), (Jm_getName_0 ⟨l_inputAutomationModuleConfiguration⟩), l_inputAutomationModuleInterface⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hS ⟨(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper ⟨this⟩), (Jm_getName_0 ⟨l_inputAutomationModuleConfiguration⟩)⟩)
     "jR" ! 0 = jexc
@@ -110,9 +110,9 @@ InputAutomationModuleFactoryFactory__m_add_1__pO ← {𝕊 ⟨this, p_inputAutom
     {𝕤
       l_helpSetEvent ↩ (HelpSetEvent__new_3 ⟨this, l_helpSet, (HelpSetEvent__sget_HELPSET_ADDED ⟨⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_helpSetAdded_1__hO ⟨(InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface ⟨this⟩), l_helpSetEvent⟩)
+      (Jm_helpSetAdded_1__hO__xHelpSetEvent ⟨(InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface ⟨this⟩), l_helpSetEvent⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(JavaHelpSetNotifier__s_isNotified_1__hO ⟨l_helpSet⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet ⟨l_helpSet⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }

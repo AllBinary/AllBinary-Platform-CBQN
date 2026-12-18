@@ -53,15 +53,15 @@ QuoteRequest__init_2 ← {𝕊 ⟨this, p_userName, p_request⟩:
     "jR" ! 0 = jexc
     (Jm_setUserName_1__hS ⟨this, l_userName⟩)
     "jR" ! 0 = jexc
-    (Jm_setProjectInfo_1__hO ⟨this, (Jm_getParameter_1__hS ⟨l_request, (Jgetf_PROJECT_INFO ⟨l_quoteRequestData⟩)⟩)⟩)
+    (Jm_setProjectInfo_1__hO__xString ⟨this, (Jm_getParameter_1__hS ⟨l_request, (Jgetf_PROJECT_INFO ⟨l_quoteRequestData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setUserComments_1__hO ⟨this, (Jm_getParameter_1__hS ⟨l_request, (Jgetf_CUSTOMER_COMMENTS ⟨l_quoteRequestData⟩)⟩)⟩)
+    (Jm_setUserComments_1__hO__xString ⟨this, (Jm_getParameter_1__hS ⟨l_request, (Jgetf_CUSTOMER_COMMENTS ⟨l_quoteRequestData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setBudget_1__hO ⟨this, (Jm_getParameter_1__hS ⟨l_request, (Jgetf_BUDGET ⟨l_quoteRequestData⟩)⟩)⟩)
+    (Jm_setBudget_1__hO__xString ⟨this, (Jm_getParameter_1__hS ⟨l_request, (Jgetf_BUDGET ⟨l_quoteRequestData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setTimeFrame_1__hO ⟨this, (Jm_getParameter_1__hS ⟨l_request, (Jgetf_TIMEFRAME ⟨l_quoteRequestData⟩)⟩)⟩)
+    (Jm_setTimeFrame_1__hO__xString ⟨this, (Jm_getParameter_1__hS ⟨l_request, (Jgetf_TIMEFRAME ⟨l_quoteRequestData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setComments_1__hO ⟨this, (Jm_getParameter_1__hS ⟨l_request, (Jgetf_COMMENTS ⟨l_quoteRequestData⟩)⟩)⟩)
+    (Jm_setComments_1__hO__xString ⟨this, (Jm_getParameter_1__hS ⟨l_request, (Jgetf_COMMENTS ⟨l_quoteRequestData⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_putF_3__hSOS ⟨(QuoteRequest__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_9fa6ef7ef5091ee0"⟩)⟩), (Jr_strOf ⟨(Jm_toHashMap_0 ⟨this⟩)⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(QuoteRequest__uget_commonStrings ⟨this⟩)⟩)⟩)
@@ -94,17 +94,17 @@ QuoteRequest__init_1 ← {𝕊 ⟨this, p_hashMap⟩:
     "jR" ! 0 = jexc
     (QuoteRequest__uset_id ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_ID ⟨l_quoteRequestData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setUserName_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (UserData__sget_USERNAME ⟨⟩)⟩)⟩)
+    (Jm_setUserName_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (UserData__sget_USERNAME ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setProjectInfo_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_PROJECT_INFO ⟨l_quoteRequestData⟩)⟩)⟩)
+    (Jm_setProjectInfo_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_PROJECT_INFO ⟨l_quoteRequestData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setUserComments_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_CUSTOMER_COMMENTS ⟨l_quoteRequestData⟩)⟩)⟩)
+    (Jm_setUserComments_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_CUSTOMER_COMMENTS ⟨l_quoteRequestData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setBudget_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_BUDGET ⟨l_quoteRequestData⟩)⟩)⟩)
+    (Jm_setBudget_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_BUDGET ⟨l_quoteRequestData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setTimeFrame_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_TIMEFRAME ⟨l_quoteRequestData⟩)⟩)⟩)
+    (Jm_setTimeFrame_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_TIMEFRAME ⟨l_quoteRequestData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setComments_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_COMMENTS ⟨l_quoteRequestData⟩)⟩)⟩)
+    (Jm_setComments_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_COMMENTS ⟨l_quoteRequestData⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_putF_3__hSOS ⟨(QuoteRequest__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_9fa6ef7ef5091ee0"⟩)⟩), (Jr_strOf ⟨(Jm_toHashMap_0 ⟨this⟩)⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(QuoteRequest__uget_commonStrings ⟨this⟩)⟩)⟩)

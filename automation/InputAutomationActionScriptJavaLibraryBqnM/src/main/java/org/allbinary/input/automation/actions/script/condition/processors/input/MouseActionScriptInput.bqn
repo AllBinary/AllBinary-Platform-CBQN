@@ -50,7 +50,7 @@ MouseActionScriptInput__init_1 ← {𝕊 ⟨this, p_node⟩:
   l_actionNode ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N70923 ← 0
+  jfirst_N72221 ← 0
   l_childNode ← 0
   l_buttons ← 0
   l_mouseXNode ← 0
@@ -79,11 +79,11 @@ MouseActionScriptInput__init_1 ← {𝕊 ⟨this, p_node⟩:
       l_nodeList ↩ (Jm_getChildNodes_0 ⟨l_actionNode⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N70923 ↩ 1
+      jfirst_N72221 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N70923)) @
-      jfirst_N70923 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N72221)) @
+      jfirst_N72221 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -102,7 +102,7 @@ MouseActionScriptInput__init_1 ← {𝕊 ⟨this, p_node⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_mouseXString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_mouseXNode⟩)
+                l_mouseXString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_mouseXNode⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -114,7 +114,7 @@ MouseActionScriptInput__init_1 ← {𝕊 ⟨this, p_node⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_mouseYString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_mouseYNode⟩)
+                l_mouseYString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_mouseYNode⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -126,13 +126,13 @@ MouseActionScriptInput__init_1 ← {𝕊 ⟨this, p_node⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_setPoint_1__hO ⟨this, l_newPoint⟩)
+                (Jm_setPoint_1__hO__xPoint ⟨this, l_newPoint⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
               }⟩ @
             }, {𝕤
-              l_buttons ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+              l_buttons ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -143,8 +143,8 @@ MouseActionScriptInput__init_1 ← {𝕊 ⟨this, p_node⟩:
             }⟩ @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N70923)) @
-              jfirst_N70923 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N72221)) @
+              jfirst_N72221 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -195,7 +195,7 @@ MouseActionScriptInput__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MouseActionScriptInput__m_setPoint_1__pO ← {𝕊 ⟨this, p_point⟩:
+MouseActionScriptInput__m_setPoint_1__pO__xPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   l_point ↩ p_point
   (MouseActionScriptInput__uset_point ⟨this, l_point⟩)
@@ -234,7 +234,7 @@ MouseActionScriptInput__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MouseActionScriptInput__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+MouseActionScriptInput__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_mouseNode ← 0
@@ -242,11 +242,11 @@ MouseActionScriptInput__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
   jrval ← 0
   {𝕤
     l_document ↩ p_document
-    l_node ↩ (BasicProfileActionScriptInput__m_toXmlNode_1__hO ⟨this, l_document⟩)
+    l_node ↩ (BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument ⟨this, l_document⟩)
     "jR" ! 0 = jexc
     l_mouseNode ↩ (ModDomHelper__s_createNodeWithValueNodes_3__hOSO ⟨l_document, (MouseActionScriptInputData__sget_NAME ⟨⟩), (Jm_toHashMap_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_node, l_mouseNode⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_node, l_mouseNode⟩)
     "jR" ! 0 = jexc
     l_hashMap ↩ (Jm_createHashMap_0 ⟨(StdUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
@@ -254,12 +254,12 @@ MouseActionScriptInput__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_hashMap, (MouseActionScriptInputData__sget_MOVE_Y ⟨⟩), (Jr_strOfLong ⟨(Jgetf_y ⟨(Jm_getPoint_0 ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_mouseNode, (ModDomHelper__s_createNodeWithValueNodes_3__hOSO ⟨l_document, (MouseActionScriptInputData__sget_MOVE ⟨⟩), l_hashMap⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_mouseNode, (ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (MouseActionScriptInputData__sget_MOVE ⟨⟩), l_hashMap⟩)⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MouseActionScriptInput__m_process_1__pO ← {𝕊 ⟨this, p_frame⟩:
+MouseActionScriptInput__m_process_1__pO__xLong ← {𝕊 ⟨this, p_frame⟩:
   l_frame ← 0
   jrval ← 0
   {𝕤

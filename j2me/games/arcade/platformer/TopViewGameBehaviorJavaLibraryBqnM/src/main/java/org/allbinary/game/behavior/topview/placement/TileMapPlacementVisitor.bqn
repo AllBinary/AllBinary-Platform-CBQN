@@ -47,7 +47,7 @@ TileMapPlacementVisitor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TileMapPlacementVisitor__m_visit_2__pOA ← {𝕊 ⟨this, p_lastMap, p_mapData⟩:
+TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA ← {𝕊 ⟨this, p_lastMap, p_mapData⟩:
   l_lastMap ← 0
   l_mapData ← 0
   l_lastMap ↩ p_lastMap

@@ -68,12 +68,12 @@ WorkAreaJTreeJPanel__new_1 ← {𝕊 ⟨p_workAreaName⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel__m_add_1__pO ← {𝕊 ⟨this, p_treeNode⟩:
+WorkAreaJTreeJPanel__m_add_1__pO__xMutableTreeNode ← {𝕊 ⟨this, p_treeNode⟩:
   l_treeNode ← 0
   jrval ← 0
   {𝕤
     l_treeNode ↩ p_treeNode
-    (Jm_add_1__hO ⟨(WorkAreaJTreeJPanel__uget_rootTreeNode ⟨this⟩), l_treeNode⟩)
+    (Jm_add_1__hO__xMutableTreeNode ⟨(WorkAreaJTreeJPanel__uget_rootTreeNode ⟨this⟩), l_treeNode⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -83,7 +83,7 @@ WorkAreaJTreeJPanel__m_updateTree_0 ← {𝕊 ⟨this⟩:
   {𝕤
     (WorkAreaJTreeJPanel__uset_workAreaJTree ⟨this, (JTree__new_1 ⟨(WorkAreaJTreeJPanel__uget_rootTreeNode ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addMouseListener_1__hO ⟨(WorkAreaJTreeJPanel__uget_workAreaJTree ⟨this⟩), (WorkAreaJTreeJPanel_1__new_1 ⟨this⟩)⟩)
+    (Jm_addMouseListener_1__hO__xMouseAdapter ⟨(WorkAreaJTreeJPanel__uget_workAreaJTree ⟨this⟩), (WorkAreaJTreeJPanel_1__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_removeAll_0 ⟨(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -92,7 +92,7 @@ WorkAreaJTreeJPanel__m_updateTree_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel__m_getNode_1__pA ← {𝕊 ⟨this, p_treePathArray⟩:
+WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA ← {𝕊 ⟨this, p_treePathArray⟩:
   l_treePathArray ← 0
   l_basicArrayList ← 0
   l_index ← 0
@@ -129,7 +129,7 @@ WorkAreaJTreeJPanel__m_getNode_1__pA ← {𝕊 ⟨this, p_treePathArray⟩:
     l_basicArrayList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel__m_getNode_1__pO ← {𝕊 ⟨this, p_treePath⟩:
+WorkAreaJTreeJPanel__m_getNode_1__pO__xTreePath ← {𝕊 ⟨this, p_treePath⟩:
   l_treePath ← 0
   l_obj ← 0
   l_node ← 0
@@ -173,7 +173,7 @@ WorkAreaJTreeJPanel__m_deselectAll_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (MyGraphicItemEventService__s_fire_1__hO ⟨(MyGraphicItemEvent__new_1 ⟨(MyGraphicItemEventSource__new_2 ⟨(MyGraphicItemEventService__sget_DESELECT ⟨⟩), l_node⟩)⟩)⟩)
+          (MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent ⟨(MyGraphicItemEvent__new_1 ⟨(MyGraphicItemEventSource__new_2 ⟨(MyGraphicItemEventService__sget_DESELECT ⟨⟩), l_node⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -191,59 +191,59 @@ WorkAreaJTreeJPanel__m_deselectAll_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO ← {𝕊 ⟨this, p_node⟩:
+WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO__xDefaultMutableTreeNode ← {𝕊 ⟨this, p_node⟩:
   l_node ← 0
   jrval ← 0
   {𝕤
     l_node ↩ p_node
-    (Jm_add_1__hO ⟨(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList ⟨this⟩), l_node⟩)
+    (Jm_add_1__hO__xDefaultMutableTreeNode ⟨(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList ⟨this⟩), l_node⟩)
     "jR" ! 0 = jexc
-    (MyGraphicItemEventService__s_fire_1__hO ⟨(MyGraphicItemEvent__new_1 ⟨(MyGraphicItemEventSource__new_2 ⟨(MyGraphicItemEventService__sget_SELECT ⟨⟩), l_node⟩)⟩)⟩)
+    (MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent ⟨(MyGraphicItemEvent__new_1 ⟨(MyGraphicItemEventSource__new_2 ⟨(MyGraphicItemEventService__sget_SELECT ⟨⟩), l_node⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO ← {𝕊 ⟨this, p_node⟩:
+WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO__xDefaultMutableTreeNode ← {𝕊 ⟨this, p_node⟩:
   l_node ← 0
   jrval ← 0
   {𝕤
     l_node ↩ p_node
-    (MyGraphicItemEventService__s_fire_1__hO ⟨(MyGraphicItemEvent__new_1 ⟨(MyGraphicItemEventSource__new_2 ⟨(MyGraphicItemEventService__sget_DELETE ⟨⟩), l_node⟩)⟩)⟩)
+    (MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent ⟨(MyGraphicItemEvent__new_1 ⟨(MyGraphicItemEventSource__new_2 ⟨(MyGraphicItemEventService__sget_DELETE ⟨⟩), l_node⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel__m_removeCanvas_1__pO ← {𝕊 ⟨this, p_node⟩:
+WorkAreaJTreeJPanel__m_removeCanvas_1__pO__xDefaultMutableTreeNode ← {𝕊 ⟨this, p_node⟩:
   l_node ← 0
   jrval ← 0
   {𝕤
     l_node ↩ p_node
-    (MyCanvasEventService__s_fire_1__hO ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_DELETE ⟨⟩), l_node⟩)⟩)⟩)
+    (MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_DELETE ⟨⟩), l_node⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel__m_remove_1__pO ← {𝕊 ⟨this, p_treePath⟩:
+WorkAreaJTreeJPanel__m_remove_1__pO__xTreePath ← {𝕊 ⟨this, p_treePath⟩:
   l_treePath ← 0
   l_node ← 0
   l_parent ← 0
   jrval ← 0
   {𝕤
     l_treePath ↩ p_treePath
-    l_node ↩ (Jm_getNode_1__hO ⟨this, l_treePath⟩)
+    l_node ↩ (Jm_getNode_1__hO__xTreePath ⟨this, l_treePath⟩)
     "jR" ! 0 = jexc
     {𝕤
       (0 ≠ (Jisa ⟨(Jclass ⟨(Jm_getUserObject_0 ⟨l_node⟩)⟩), jcid_CanvasTreeLabel⟩)) ◶ ⟨{𝕤
-        (Jm_removeGraphicItem_1__hO ⟨this, l_node⟩)
+        (Jm_removeGraphicItem_1__hO__xDefaultMutableTreeNode ⟨this, l_node⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        (Jm_removeCanvas_1__hO ⟨this, l_node⟩)
+        (Jm_removeCanvas_1__hO__xDefaultMutableTreeNode ⟨this, l_node⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }⍟(l_node ≠ 0) @
     l_parent ↩ (Jm_getParent_0 ⟨l_node⟩)
     "jR" ! 0 = jexc
-    (Jm_remove_1__hO ⟨l_parent, l_node⟩)
+    (Jm_remove_1__hO__xDefaultMutableTreeNode ⟨l_parent, l_node⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -254,7 +254,7 @@ WorkAreaJTreeJPanel__m_copy_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_treePath ↩ (Jm_getSelectionPath_0 ⟨(WorkAreaJTreeJPanel__uget_workAreaJTree ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_copy_1__hO ⟨this, l_treePath⟩)
+    (Jm_copy_1__hO__xTreePath ⟨this, l_treePath⟩)
     "jR" ! 0 = jexc
     (Jm_updateTree_0 ⟨this⟩)
     "jR" ! 0 = jexc
@@ -265,27 +265,27 @@ WorkAreaJTreeJPanel__m_copy_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel__m_copy_1__pO ← {𝕊 ⟨this, p_treePath⟩:
+WorkAreaJTreeJPanel__m_copy_1__pO__xTreePath ← {𝕊 ⟨this, p_treePath⟩:
   l_treePath ← 0
   l_node ← 0
   jrval ← 0
   {𝕤
     l_treePath ↩ p_treePath
-    l_node ↩ (Jm_getNode_1__hO ⟨this, l_treePath⟩)
+    l_node ↩ (Jm_getNode_1__hO__xTreePath ⟨this, l_treePath⟩)
     "jR" ! 0 = jexc
     {𝕤
       (0 ≠ (Jisa ⟨(Jclass ⟨(Jm_getUserObject_0 ⟨l_node⟩)⟩), jcid_CanvasTreeLabel⟩)) ◶ ⟨{𝕤
-        (MyGraphicItemEventService__s_fire_1__hO ⟨(MyGraphicItemEvent__new_1 ⟨(MyGraphicItemEventSource__new_2 ⟨(MyGraphicItemEventService__sget_DUPLICATE ⟨⟩), l_node⟩)⟩)⟩)
+        (MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent ⟨(MyGraphicItemEvent__new_1 ⟨(MyGraphicItemEventSource__new_2 ⟨(MyGraphicItemEventService__sget_DUPLICATE ⟨⟩), l_node⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        (MyCanvasEventService__s_fire_1__hO ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_DUPLICATE ⟨⟩), l_node⟩)⟩)⟩)
+        (MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_DUPLICATE ⟨⟩), l_node⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }⍟(l_node ≠ 0) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel__m_rotate_2__pOD ← {𝕊 ⟨this, p_treePath, p_angle⟩:
+WorkAreaJTreeJPanel__m_rotate_2__pOD__xTreePath_double ← {𝕊 ⟨this, p_treePath, p_angle⟩:
   l_treePath ← 0
   l_angle ← 0
   l_node ← 0
@@ -293,14 +293,14 @@ WorkAreaJTreeJPanel__m_rotate_2__pOD ← {𝕊 ⟨this, p_treePath, p_angle⟩:
   {𝕤
     l_treePath ↩ p_treePath
     l_angle ↩ p_angle
-    l_node ↩ (Jm_getNode_1__hO ⟨this, l_treePath⟩)
+    l_node ↩ (Jm_getNode_1__hO__xTreePath ⟨this, l_treePath⟩)
     "jR" ! 0 = jexc
     {𝕤
       (0 ≠ (Jisa ⟨(Jclass ⟨(Jm_getUserObject_0 ⟨l_node⟩)⟩), jcid_CanvasTreeLabel⟩)) ◶ ⟨{𝕤
-        (MyGraphicItemEventService__s_fire_1__hO ⟨(MyGraphicItemEvent__new_1 ⟨(MyGraphicItemEventSource__new_3 ⟨(MyGraphicItemEventService__sget_ROTATE ⟨⟩), l_angle, l_node⟩)⟩)⟩)
+        (MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent ⟨(MyGraphicItemEvent__new_1 ⟨(MyGraphicItemEventSource__new_3 ⟨(MyGraphicItemEventService__sget_ROTATE ⟨⟩), l_angle, l_node⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        (MyCanvasEventService__s_fire_1__hO ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_3 ⟨(MyCanvasEventService__sget_ROTATE ⟨⟩), l_angle, l_node⟩)⟩)⟩)
+        (MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_3 ⟨(MyCanvasEventService__sget_ROTATE ⟨⟩), l_angle, l_node⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }⍟(l_node ≠ 0) @
@@ -320,12 +320,12 @@ WorkAreaJTreeJPanel__m_expand_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel__m_expand_1__pO ← {𝕊 ⟨this, p_treePath⟩:
+WorkAreaJTreeJPanel__m_expand_1__pO__xTreePath ← {𝕊 ⟨this, p_treePath⟩:
   l_treePath ← 0
   jrval ← 0
   {𝕤
     l_treePath ↩ p_treePath
-    (Jm_expandPath_1__hO ⟨(WorkAreaJTreeJPanel__uget_workAreaJTree ⟨this⟩), l_treePath⟩)
+    (Jm_expandPath_1__hO__xTreePath ⟨(WorkAreaJTreeJPanel__uget_workAreaJTree ⟨this⟩), l_treePath⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -345,31 +345,31 @@ WorkAreaJTreeJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (WorkAreaJTreeJPanel__uset_workAreaPropertiesJPanel ⟨this, (JPanel__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addPopupMenuListener_1__hO ⟨(WorkAreaJTreeJPanel__uget_itemJPopupMenu ⟨this⟩), (WorkAreaJTreeJPanel_2__new_1 ⟨this⟩)⟩)
+    (Jm_addPopupMenuListener_1__hO__xPopupMenuListener ⟨(WorkAreaJTreeJPanel__uget_itemJPopupMenu ⟨this⟩), (WorkAreaJTreeJPanel_2__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(WorkAreaJTreeJPanel__uget_deleteJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_c4e50c49ffe8a0da"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addMouseListener_1__hO ⟨(WorkAreaJTreeJPanel__uget_deleteJMenuItem ⟨this⟩), (WorkAreaJTreeJPanel_3__new_1 ⟨this⟩)⟩)
+    (Jm_addMouseListener_1__hO__xMouseAdapter ⟨(WorkAreaJTreeJPanel__uget_deleteJMenuItem ⟨this⟩), (WorkAreaJTreeJPanel_3__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(WorkAreaJTreeJPanel__uget_itemJPopupMenu ⟨this⟩), (WorkAreaJTreeJPanel__uget_deleteJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(WorkAreaJTreeJPanel__uget_copyJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_7884f1e38461ef51"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addMouseListener_1__hO ⟨(WorkAreaJTreeJPanel__uget_copyJMenuItem ⟨this⟩), (WorkAreaJTreeJPanel_4__new_1 ⟨this⟩)⟩)
+    (Jm_addMouseListener_1__hO__xMouseAdapter ⟨(WorkAreaJTreeJPanel__uget_copyJMenuItem ⟨this⟩), (WorkAreaJTreeJPanel_4__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(WorkAreaJTreeJPanel__uget_itemJPopupMenu ⟨this⟩), (WorkAreaJTreeJPanel__uget_copyJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(WorkAreaJTreeJPanel__uget_rotateJMenuItem ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_880b74fc215613d0"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addMouseListener_1__hO ⟨(WorkAreaJTreeJPanel__uget_rotateJMenuItem ⟨this⟩), (WorkAreaJTreeJPanel_5__new_1 ⟨this⟩)⟩)
+    (Jm_addMouseListener_1__hO__xMouseAdapter ⟨(WorkAreaJTreeJPanel__uget_rotateJMenuItem ⟨this⟩), (WorkAreaJTreeJPanel_5__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(WorkAreaJTreeJPanel__uget_itemJPopupMenu ⟨this⟩), (WorkAreaJTreeJPanel__uget_rotateJMenuItem ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (WorkAreaJTreeJPanel__u_setLayout_1__hO ⟨this, (GridLayout__new_2 ⟨1, 1⟩)⟩)
+    (WorkAreaJTreeJPanel__u_setLayout_1__hO__xGridLayout ⟨this, (GridLayout__new_2 ⟨1, 1⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addMouseListener_1__hO ⟨(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel ⟨this⟩), (WorkAreaJTreeJPanel_6__new_1 ⟨this⟩)⟩)
+    (Jm_addMouseListener_1__hO__xMouseAdapter ⟨(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel ⟨this⟩), (WorkAreaJTreeJPanel_6__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setViewportView_1__hO ⟨(WorkAreaJTreeJPanel__uget_itemJScrollPane1 ⟨this⟩), (WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -378,7 +378,7 @@ WorkAreaJTreeJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_treePath ← 0
   l_e ← 0
@@ -389,7 +389,7 @@ WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_ev
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_rotate_2__hOI ⟨this, l_treePath, 45⟩)
+          (Jm_rotate_2__hOI__xTreePath_int ⟨this, l_treePath, 45⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -421,7 +421,7 @@ WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_ev
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_selectedTreePathArray ← 0
   l_list ← 0
@@ -437,7 +437,7 @@ WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO ← {𝕊 ⟨this, p_evt�
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_list ↩ (Jm_getNode_1__hA ⟨this, l_selectedTreePathArray⟩)
+          l_list ↩ (Jm_getNode_1__hA__xTreePathA ⟨this, l_selectedTreePathArray⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -498,12 +498,12 @@ WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO ← {𝕊 ⟨this, p_evt�
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
                     (0 ≠ (Jisa ⟨(Jclass ⟨(Jm_getUserObject_0 ⟨l_defaultMutableTreeNode⟩)⟩), jcid_CanvasTreeLabel⟩)) ◶ ⟨{𝕤
-                      (Jm_selectGraphicItem_1__hO ⟨this, l_defaultMutableTreeNode⟩)
+                      (Jm_selectGraphicItem_1__hO__xDefaultMutableTreeNode ⟨this, l_defaultMutableTreeNode⟩)
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
                     }, {𝕤
-                      (MyCanvasEventService__s_fire_1__hO ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_SELECT ⟨⟩), l_defaultMutableTreeNode⟩)⟩)⟩)
+                      (MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ⟨(MyCanvasEvent__new_1 ⟨(MyCanvasEventSource__new_2 ⟨(MyCanvasEventService__sget_SELECT ⟨⟩), l_defaultMutableTreeNode⟩)⟩)⟩)
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
@@ -537,17 +537,17 @@ WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO ← {𝕊 ⟨this, p_evt�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO__xPopupMenuEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_e ← 0
   jrval ← 0
@@ -573,7 +573,7 @@ WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_evt�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_selectedTreePathArray ← 0
   l_index ← 0
@@ -600,7 +600,7 @@ WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_ev
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_remove_1__hO ⟨this, l_treePath⟩)
+                (Jm_remove_1__hO__xTreePath ⟨this, l_treePath⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -643,7 +643,7 @@ WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO ← {𝕊 ⟨this, p_ev
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
@@ -670,12 +670,12 @@ WorkAreaJTreeJPanel_1__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel_1__m_mousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJTreeJPanel_1__m_mousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU ⟨this, l_evt⟩)
+    (WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU__xMouseEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -702,27 +702,27 @@ WorkAreaJTreeJPanel_2__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO__xPopupMenuEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_evt ↩ p_evt
   0
 }
-WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU ⟨this, l_evt⟩)
+    (WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU__xMouseEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO__xPopupMenuEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU ⟨this, l_evt⟩)
+    (WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU__xMouseEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -749,12 +749,12 @@ WorkAreaJTreeJPanel_3__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel_3__m_mousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJTreeJPanel_3__m_mousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU ⟨this, l_evt⟩)
+    (WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU__xMouseEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -781,12 +781,12 @@ WorkAreaJTreeJPanel_4__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel_4__m_mousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJTreeJPanel_4__m_mousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU ⟨this, l_evt⟩)
+    (WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU__xMouseEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -813,12 +813,12 @@ WorkAreaJTreeJPanel_5__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel_5__m_mousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJTreeJPanel_5__m_mousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU ⟨this, l_evt⟩)
+    (WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU__xMouseEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -845,12 +845,12 @@ WorkAreaJTreeJPanel_6__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkAreaJTreeJPanel_6__m_mousePressed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+WorkAreaJTreeJPanel_6__m_mousePressed_1__pO__xMouseEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU ⟨this, l_evt⟩)
+    (WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU__xMouseEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

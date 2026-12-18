@@ -50,28 +50,28 @@ CollidableWaypointBehavior__new_1 ← {𝕊 ⟨p_collidable⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableWaypointBehavior__m_isCollision_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collisionLayer⟩:
+CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_collisionLayer⟩:
   l_ownerLayer ← 0
   l_collisionLayer ← 0
   l_ownerLayer ↩ p_ownerLayer
   l_collisionLayer ↩ p_collisionLayer
   0
 }
-CollidableWaypointBehavior__m_collide_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collisionLayer⟩:
+CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_ownerLayer, p_collisionLayer⟩:
   l_ownerLayer ← 0
   l_collisionLayer ← 0
   l_ownerLayer ↩ p_ownerLayer
   l_collisionLayer ↩ p_collisionLayer
   0
 }
-CollidableWaypointBehavior__m_isCollisionInterface_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterface⟩:
+CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterface ← 0
   l_ownerLayer ↩ p_ownerLayer
   l_collidableInterface ↩ p_collidableInterface
   0
 }
-CollidableWaypointBehavior__m_collideInterface_2__pOO ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterface⟩:
+CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface ← {𝕊 ⟨this, p_ownerLayer, p_collidableInterface⟩:
   l_ownerLayer ← 0
   l_collidableInterface ← 0
   l_ownerLayer ↩ p_ownerLayer

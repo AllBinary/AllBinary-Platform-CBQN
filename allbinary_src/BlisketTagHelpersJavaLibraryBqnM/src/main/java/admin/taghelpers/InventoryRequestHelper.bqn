@@ -50,7 +50,7 @@ InventoryRequestHelper__init_2 ← {𝕊 ⟨this, p_propertiesHashMap, p_pageCon
     (InventoryRequestHelper__initFields ⟨this⟩)
     l_inventoryTag ↩ (Jm_get_1__hS ⟨l_propertiesHashMap, (AbTagData__sget_PARENT ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    l_itemView ↩ (Jm_getInventoryItemView_1__hO ⟨(InventoryItemViewParentTagHelper__s_getInstance_0 ⟨⟩), l_inventoryTag⟩)
+    l_itemView ↩ (Jm_getInventoryItemView_1__hO__xHelperTag ⟨(InventoryItemViewParentTagHelper__s_getInstance_0 ⟨⟩), l_inventoryTag⟩)
     "jR" ! 0 = jexc
     (InventoryRequestHelper__uset_itemInterface ⟨this, (Jm_getItemInterface_0 ⟨l_itemView⟩)⟩)
     "jR" ! 0 = jexc
@@ -84,7 +84,7 @@ InventoryRequestHelper__m_insert_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_insert_1__hO ⟨(Jm_getInventoryEntityInstance_0 ⟨(InventoryEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
+          (Jm_insert_1__hO__xBasicArrayList ⟨(Jm_getInventoryEntityInstance_0 ⟨(InventoryEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

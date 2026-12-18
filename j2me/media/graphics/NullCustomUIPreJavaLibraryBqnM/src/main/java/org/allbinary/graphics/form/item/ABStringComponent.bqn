@@ -55,7 +55,7 @@ ABStringComponent__new_2 ← {𝕊 ⟨p_backgroundBasicColor, p_foregroundBasicC
 ABStringComponent__m_getForegroundBasicColor_0 ← {𝕊 ⟨this⟩:
   (Jgetf_WHITE ⟨(BasicColorFactory__s_getInstance_0 ⟨⟩)⟩)
 }
-ABStringComponent__m_setForegroundBasicColor_1__pO ← {𝕊 ⟨this, p_foregroundBasicColor⟩:
+ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_foregroundBasicColor⟩:
   l_foregroundBasicColor ← 0
   l_foregroundBasicColor ↩ p_foregroundBasicColor
   0

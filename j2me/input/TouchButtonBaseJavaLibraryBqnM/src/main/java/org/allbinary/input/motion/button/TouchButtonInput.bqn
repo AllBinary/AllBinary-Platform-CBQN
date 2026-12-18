@@ -69,7 +69,7 @@ TouchButtonInput__new_2 ← {𝕊 ⟨p_id, p_name⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TouchButtonInput__m_update_1__pO ← {𝕊 ⟨this, p_inputToGameKeyMapping⟩:
+TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping ← {𝕊 ⟨this, p_inputToGameKeyMapping⟩:
   l_inputToGameKeyMapping ← 0
   l_gameKey ← 0
   l_e ← 0

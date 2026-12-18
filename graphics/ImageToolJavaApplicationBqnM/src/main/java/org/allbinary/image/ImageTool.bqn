@@ -60,7 +60,7 @@ ImageTool__s_main_1__pA ← {𝕊 ⟨p_args⟩:
   {𝕤
     (ImageTool__clinit ⟨⟩)
     l_args ↩ p_args
-    (EventQueue__s_invokeLater_1__hO ⟨(ImageTool_1__new_1 ⟨0⟩)⟩)
+    (EventQueue__s_invokeLater_1__hO__xARunnable ⟨(ImageTool_1__new_1 ⟨0⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

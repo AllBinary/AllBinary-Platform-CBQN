@@ -39,9 +39,9 @@ PixelDelta__init_2 ← {𝕊 ⟨this, p_point, p_colorDelta⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (PixelDelta__initFields ⟨this⟩)
-    (Jm_setPoint_1__hO ⟨this, l_point⟩)
+    (Jm_setPoint_1__hO__xGPoint ⟨this, l_point⟩)
     "jR" ! 0 = jexc
-    (Jm_setColorDelta_1__hO ⟨this, l_colorDelta⟩)
+    (Jm_setColorDelta_1__hO__xColorDelta ⟨this, l_colorDelta⟩)
     "jR" ! 0 = jexc
     (PixelDelta__uset_key ⟨this, (PixelDelta__s_getKey_2__hOO ⟨(Jm_getPoint_0 ⟨this⟩), (Jm_getColorDelta_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -68,12 +68,12 @@ PixelDelta__s_getKey_2__pOO ← {𝕊 ⟨p_point, p_colorDelta⟩:
   (PixelDelta__clinit ⟨⟩)
   l_point ↩ p_point
   l_colorDelta ↩ p_colorDelta
-  (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(StringMaker__new_0 ⟨⟩), (Jm_hashCode_1__hO ⟨(TsUtil__s_getInstance_0 ⟨⟩), l_point⟩)⟩), (Jgetf_UNDERSCORE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_0 ⟨(Jm_getKey_0 ⟨l_colorDelta⟩)⟩)⟩)⟩)
+  (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_appendint_1__hI ⟨(StringMaker__new_0 ⟨⟩), (Jm_hashCode_1__hO__xGPoint ⟨(TsUtil__s_getInstance_0 ⟨⟩), l_point⟩)⟩), (Jgetf_UNDERSCORE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_toString_0 ⟨(Jm_getKey_0 ⟨l_colorDelta⟩)⟩)⟩)⟩)
 }
 PixelDelta__m_getPoint_0 ← {𝕊 ⟨this⟩:
   (PixelDelta__uget_point ⟨this⟩)
 }
-PixelDelta__m_setPoint_1__pO ← {𝕊 ⟨this, p_point⟩:
+PixelDelta__m_setPoint_1__pO__xGPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   l_point ↩ p_point
   (PixelDelta__uset_point ⟨this, l_point⟩)
@@ -82,7 +82,7 @@ PixelDelta__m_setPoint_1__pO ← {𝕊 ⟨this, p_point⟩:
 PixelDelta__m_getColorDelta_0 ← {𝕊 ⟨this⟩:
   (PixelDelta__uget_colorDelta ⟨this⟩)
 }
-PixelDelta__m_setColorDelta_1__pO ← {𝕊 ⟨this, p_colorDelta⟩:
+PixelDelta__m_setColorDelta_1__pO__xColorDelta ← {𝕊 ⟨this, p_colorDelta⟩:
   l_colorDelta ← 0
   l_colorDelta ↩ p_colorDelta
   (PixelDelta__uset_colorDelta ⟨this, l_colorDelta⟩)

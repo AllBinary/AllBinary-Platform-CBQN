@@ -61,12 +61,12 @@ NumberTextFieldItemValidator__new_4 ← {𝕊 ⟨p_textFieldItem, p_maxChars, p_
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NumberTextFieldItemValidator__m_isNumberValid_1__pO ← {𝕊 ⟨this, p_value⟩:
+NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
   (Jgetf_TRUE ⟨(BooleanFactory__s_getInstance_0 ⟨⟩)⟩)
 }
-NumberTextFieldItemValidator__m_toNumberVector_1__pO ← {𝕊 ⟨this, p_value⟩:
+NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
   (BasicArrayListD__new_0 ⟨⟩)

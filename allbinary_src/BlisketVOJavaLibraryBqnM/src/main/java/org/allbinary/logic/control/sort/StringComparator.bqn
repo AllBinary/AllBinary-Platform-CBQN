@@ -48,7 +48,7 @@ StringComparator__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StringComparator__m_compare_2__pOO ← {𝕊 ⟨this, p_anyType, p_object2⟩:
+StringComparator__m_compare_2__pOO__xAny_Any ← {𝕊 ⟨this, p_anyType, p_object2⟩:
   l_anyType ← 0
   l_object2 ← 0
   l_string ← 0

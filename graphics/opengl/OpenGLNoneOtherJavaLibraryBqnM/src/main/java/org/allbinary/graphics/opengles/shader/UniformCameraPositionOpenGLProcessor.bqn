@@ -52,7 +52,7 @@ UniformCameraPositionOpenGLProcessor__new_2 ← {𝕊 ⟨p_shaderComposite, p_ha
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UniformCameraPositionOpenGLProcessor__m_process_2__pOO ← {𝕊 ⟨this, p_gl, p_anyType⟩:
+UniformCameraPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any ← {𝕊 ⟨this, p_gl, p_anyType⟩:
   l_gl ← 0
   l_anyType ← 0
   l_gl ↩ p_gl

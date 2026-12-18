@@ -69,15 +69,15 @@ AnalogControllerConfigurationEventHandler__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnalogControllerConfigurationEventHandler__m_addListener_1__pO ← {𝕊 ⟨this, p_analogControllerConfigurationEventListenerInterface⟩:
+AnalogControllerConfigurationEventHandler__m_addListener_1__pO__xAnalogControllerConfigurationEventListenerInterface ← {𝕊 ⟨this, p_analogControllerConfigurationEventListenerInterface⟩:
   l_analogControllerConfigurationEventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_analogControllerConfigurationEventListenerInterface ↩ p_analogControllerConfigurationEventListenerInterface
     {𝕤
-      (Jm_add_1__hO ⟨(AnalogControllerConfigurationEventHandler__uget_list ⟨this⟩), l_analogControllerConfigurationEventListenerInterface⟩)
+      (Jm_add_1__hO__xAnalogControllerConfigurationEventListenerInterface ⟨(AnalogControllerConfigurationEventHandler__uget_list ⟨this⟩), l_analogControllerConfigurationEventListenerInterface⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(AnalogControllerConfigurationEventHandler__uget_list ⟨this⟩), l_analogControllerConfigurationEventListenerInterface⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xAnalogControllerConfigurationEventListenerInterface ⟨(AnalogControllerConfigurationEventHandler__uget_list ⟨this⟩), l_analogControllerConfigurationEventListenerInterface⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -91,19 +91,19 @@ AnalogControllerConfigurationEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨t
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnalogControllerConfigurationEventHandler__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+AnalogControllerConfigurationEventHandler__m_removeListener_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_remove_1__hO ⟨(AnalogControllerConfigurationEventHandler__uget_list ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_remove_1__hO__xEventListenerInterface ⟨(AnalogControllerConfigurationEventHandler__uget_list ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_removeListener_1__hO ⟨this, l_eventListenerInterface⟩)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_index ← 0
   jfirst_N67668 ← 0
@@ -122,7 +122,7 @@ AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, 
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_onAnalogControllerConfigurationEvent_1__hO ⟨l_playerGameInput, l_eventObject⟩)
+                (Jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent ⟨l_playerGameInput, l_eventObject⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -149,12 +149,12 @@ AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, 
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_fireEvent_1__hO ⟨this, l_eventObject⟩)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject ⟨this, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnalogControllerConfigurationEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+AnalogControllerConfigurationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_analogControllerConfigurationEventListenerInterface ← 0
@@ -163,7 +163,7 @@ AnalogControllerConfigurationEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_analogControllerConfigurationEventListenerInterface ↩ l_eventListenerInterface
-    (Jm_onAnalogControllerConfigurationEvent_1__hO ⟨l_analogControllerConfigurationEventListenerInterface, l_eventObject⟩)
+    (Jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent ⟨l_analogControllerConfigurationEventListenerInterface, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

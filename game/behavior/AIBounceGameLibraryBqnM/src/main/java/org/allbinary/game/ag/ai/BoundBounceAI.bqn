@@ -64,7 +64,7 @@ BoundBounceAI__new_4 ← {𝕊 ⟨p_ownerLayerInterface, p_gameInput, p_layerBou
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BoundBounceAI__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+BoundBounceAI__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_rectange ← 0
   jrval ← 0
@@ -77,7 +77,7 @@ BoundBounceAI__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BoundBounceAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   jrval ← 0
   {𝕤

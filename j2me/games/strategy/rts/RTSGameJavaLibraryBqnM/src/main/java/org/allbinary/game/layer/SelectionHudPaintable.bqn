@@ -70,7 +70,7 @@ SelectionHudPaintable__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SelectionHudPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_commonButtons ← 0
   l_font ← 0
@@ -121,7 +121,7 @@ SelectionHudPaintable__m_updateInfo_0 ← {𝕊 ⟨this⟩:
 SelectionHudPaintable__m_getPrimitiveLongUtil_0 ← {𝕊 ⟨this⟩:
   (SelectionHudPaintable__uget_primitiveLongUtil ⟨this⟩)
 }
-SelectionHudPaintable__m_setAnimationInterface_1__pO ← {𝕊 ⟨this, p_animationInterface⟩:
+SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation ← {𝕊 ⟨this, p_animationInterface⟩:
   l_animationInterface ← 0
   l_animationInterface ↩ p_animationInterface
   (SelectionHudPaintable__uset_animationInterface ⟨this, l_animationInterface⟩)
@@ -139,7 +139,7 @@ SelectionHudPaintable__m_setName_1__pS ← {𝕊 ⟨this, p_name⟩:
 SelectionHudPaintable__m_getName_0 ← {𝕊 ⟨this⟩:
   (SelectionHudPaintable__uget_name ⟨this⟩)
 }
-SelectionHudPaintable__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   jrval ← 0
   {𝕤
@@ -177,12 +177,12 @@ SelectionHudPaintable__m_getHeight_0 ← {𝕊 ⟨this⟩:
 SelectionHudPaintable__m_getX_0 ← {𝕊 ⟨this⟩:
   (SelectionHudPaintable__uget_x ⟨this⟩)
 }
-SelectionHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+SelectionHudPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(SelectionHudPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(SelectionHudPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_setColor_1__hI ⟨l_graphics, (SelectionHudPaintable__uget_backgroundColor ⟨this⟩)⟩)
     "jR" ! 0 = jexc

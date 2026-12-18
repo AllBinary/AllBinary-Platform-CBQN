@@ -47,7 +47,7 @@ MotionInputMappingEventListener__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MotionInputMappingEventListener__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -57,7 +57,7 @@ MotionInputMappingEventListener__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObjec
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MotionInputMappingEventListener__m_onInputMappingEvent_1__pO ← {𝕊 ⟨this, p_inputMappingEvent⟩:
+MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent ← {𝕊 ⟨this, p_inputMappingEvent⟩:
   l_inputMappingEvent ← 0
   jrval ← 0
   {𝕤

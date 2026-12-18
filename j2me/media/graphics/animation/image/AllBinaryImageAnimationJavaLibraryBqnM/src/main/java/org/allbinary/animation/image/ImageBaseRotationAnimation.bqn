@@ -66,7 +66,7 @@ ImageBaseRotationAnimation__new_4 ← {𝕊 ⟨p_image, p_angleInfo, p_totalAngl
 ImageBaseRotationAnimation__m_getAnimationSize_0 ← {𝕊 ⟨this⟩:
   (Jm_getSize_0 ⟨this⟩)
 }
-ImageBaseRotationAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequence⟩:
+ImageBaseRotationAnimation__m_setSequence_1__pA__xintA ← {𝕊 ⟨this, p_sequence⟩:
   l_sequence ← 0
   l_sequence ↩ p_sequence
   0
@@ -74,7 +74,7 @@ ImageBaseRotationAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequence⟩
 ImageBaseRotationAnimation__m_getSequence_0 ← {𝕊 ⟨this⟩:
   (PrimitiveIntUtil__s_getArrayInstance_0 ⟨⟩)
 }
-ImageBaseRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+ImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0

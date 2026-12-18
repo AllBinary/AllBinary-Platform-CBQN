@@ -56,19 +56,19 @@ UpgradableWideRTSLayerPaintable__new_1 ← {𝕊 ⟨p_upgradableRTSLayerHudPaint
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UpgradableWideRTSLayerPaintable__m_update_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   jrval ← 0
   {𝕤
     l_rtsLayer ↩ p_rtsLayer
-    (RTSLayerCompositePaintable__m_update_1__hO ⟨this, l_rtsLayer⟩)
+    (RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer ⟨this, l_rtsLayer⟩)
     "jR" ! 0 = jexc
     (Jm_setCost_1__hS ⟨this, (Jm_toString_0 ⟨(Jm_append_1__hU ⟨(Jm_append_1__hS ⟨(Jm_append_1__hU ⟨(StringMaker__new_0 ⟨⟩), (Jm_getUpgradeCost_0 ⟨this⟩)⟩), (Jgetf_SPACE ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_getDownGradeCost_0 ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UpgradableWideRTSLayerPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤

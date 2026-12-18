@@ -52,7 +52,7 @@ SingleAnalogControllerVisitor__new_1 ← {𝕊 ⟨p_playerInputId⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SingleAnalogControllerVisitor__m_process_2__pOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_analogLocationInputProcessor⟩:
+SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor ← {𝕊 ⟨this, p_allbinaryLayerManager, p_analogLocationInputProcessor⟩:
   l_allbinaryLayerManager ← 0
   l_analogLocationInputProcessor ← 0
   l_analogLocationInput ← 0
@@ -62,7 +62,7 @@ SingleAnalogControllerVisitor__m_process_2__pOO ← {𝕊 ⟨this, p_allbinaryLa
     l_analogLocationInputProcessor ↩ p_analogLocationInputProcessor
     l_analogLocationInput ↩ (Jm_getInstanceForPlayer_1__hI ⟨(AnalogLocationInputFactory__s_getInstance_0 ⟨⟩), (SingleAnalogControllerVisitor__uget_playerInputId ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_process_2__hOO ⟨l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput⟩)
+    (Jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput ⟨l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -68,7 +68,7 @@ GameNotification__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameNotification__m_add_3__pSOO ← {𝕊 ⟨this, p_string, p_seconds, p_basicColor⟩:
+GameNotification__m_add_3__pSOO__xString_Integer_BasicColor ← {𝕊 ⟨this, p_string, p_seconds, p_basicColor⟩:
   l_string ← 0
   l_seconds ← 0
   l_basicColor ← 0
@@ -80,9 +80,9 @@ GameNotification__m_add_3__pSOO ← {𝕊 ⟨this, p_string, p_seconds, p_basicC
     {𝕤
       (Jm_add_1__hS ⟨(GameNotification__uget_stringList ⟨this⟩), l_string⟩)
       "jR" ! 0 = jexc
-      (Jm_add_1__hO ⟨(GameNotification__uget_timeList ⟨this⟩), l_seconds⟩)
+      (Jm_add_1__hO__xInteger ⟨(GameNotification__uget_timeList ⟨this⟩), l_seconds⟩)
       "jR" ! 0 = jexc
-      (Jm_add_1__hO ⟨(GameNotification__uget_colorList ⟨this⟩), l_basicColor⟩)
+      (Jm_add_1__hO__xBasicColor ⟨(GameNotification__uget_colorList ⟨this⟩), l_basicColor⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hS ⟨(GameNotification__uget_stringList ⟨this⟩), l_string⟩)⟩)) @
     0

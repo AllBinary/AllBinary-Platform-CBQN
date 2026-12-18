@@ -80,7 +80,7 @@ InventoryUploadMediaUtil__new_2 ← {𝕊 ⟨p_storeFrontInterface, p_itemInterf
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InventoryUploadMediaUtil__m_saveFiles_3__pASO ← {𝕊 ⟨this, p_byteArray, p_fileName, p_mediaData⟩:
+InventoryUploadMediaUtil__m_saveFiles_3__pASO__xbyteA_String_MediaData ← {𝕊 ⟨this, p_byteArray, p_fileName, p_mediaData⟩:
   l_byteArray ← 0
   l_fileName ← 0
   l_mediaData ← 0
@@ -147,7 +147,7 @@ InventoryUploadMediaUtil__m_saveFiles_3__pASO ← {𝕊 ⟨this, p_byteArray, p_
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_CATEGORY ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
     (Jm_createNewFile_0 ⟨l_originalImageFile⟩)
     "jR" ! 0 = jexc
-    (Jm_write_2__hOO ⟨l_fileUtil, (ByteArrayInputStream__new_1 ⟨l_byteArray⟩), l_originalImageFile⟩)
+    (Jm_write_2__hOO__xByteArrayInputStream_AbFile ⟨l_fileUtil, (ByteArrayInputStream__new_1 ⟨l_byteArray⟩), l_originalImageFile⟩)
     "jR" ! 0 = jexc
     l_uploadMedia ↩ (UploadMediaSingleton__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -193,7 +193,7 @@ InventoryUploadMediaUtil__m_saveFiles_3__pASO ← {𝕊 ⟨this, p_byteArray, p_
         "jR" ! 0 = jexc
       }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_CATEGORY ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
       (0 ≠ l_isMediaResizable) ◶ ⟨{𝕤
-        l_isConvertable ↩ (Jm_isConvertableTo_1__hO ⟨l_mediaData, l_defaultMediaData⟩)
+        l_isConvertable ↩ (Jm_isConvertableTo_1__hO__xMediaData ⟨l_mediaData, l_defaultMediaData⟩)
         "jR" ! 0 = jexc
         {𝕤
           (Jm_delete_2__hII ⟨l_stringBuffer, 0, (Jm_length_0 ⟨l_stringBuffer⟩)⟩)
@@ -218,30 +218,30 @@ InventoryUploadMediaUtil__m_saveFiles_3__pASO ← {𝕊 ⟨this, p_byteArray, p_
           "jR" ! 0 = jexc
           (Jm_createNewFile_0 ⟨l_smallImageFile⟩)
           "jR" ! 0 = jexc
-          (Jm_write_2__hOO ⟨l_fileUtil, (ByteArrayInputStream__new_1 ⟨l_byteArray⟩), l_smallImageFile⟩)
+          (Jm_write_2__hOO__xByteArrayInputStream_AbFile ⟨l_fileUtil, (ByteArrayInputStream__new_1 ⟨l_byteArray⟩), l_smallImageFile⟩)
           "jR" ! 0 = jexc
           l_mediumImageFile ↩ (AbFile__s_createAbFile_1__hS ⟨(Jm_getMediumImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩)⟩)
           "jR" ! 0 = jexc
           (Jm_createNewFile_0 ⟨l_smallImageFile⟩)
           "jR" ! 0 = jexc
-          (Jm_write_2__hOO ⟨l_fileUtil, (ByteArrayInputStream__new_1 ⟨l_byteArray⟩), l_mediumImageFile⟩)
+          (Jm_write_2__hOO__xByteArrayInputStream_AbFile ⟨l_fileUtil, (ByteArrayInputStream__new_1 ⟨l_byteArray⟩), l_mediumImageFile⟩)
           "jR" ! 0 = jexc
           l_largeImageFile ↩ (AbFile__s_createAbFile_1__hS ⟨(Jm_getSmallImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩)⟩)
           "jR" ! 0 = jexc
           (Jm_createNewFile_0 ⟨l_largeImageFile⟩)
           "jR" ! 0 = jexc
-          (Jm_write_2__hOO ⟨l_fileUtil, (ByteArrayInputStream__new_1 ⟨l_byteArray⟩), l_largeImageFile⟩)
+          (Jm_write_2__hOO__xByteArrayInputStream_AbFile ⟨l_fileUtil, (ByteArrayInputStream__new_1 ⟨l_byteArray⟩), l_largeImageFile⟩)
           "jR" ! 0 = jexc
         }, {𝕤
           {𝕤
             (Jm_putF_3__hSOS ⟨(InventoryUploadMediaUtil__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_cf2e7a78bdfc5b27"⟩)⟩), (Jm_getSmallImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_fc65233d94543aa8"⟩)⟩)⟩)
             "jR" ! 0 = jexc
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_CATEGORY ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-          (Jm_saveImageFile_6__hOSSOII ⟨(InventoryUploadMediaUtil__uget_mediaUtil ⟨this⟩), l_originalImageFile, (Jm_getSmallImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩), l_fullPath, l_defaultMediaData, (InventoryUploadMediaUtil__uget_SMALLWIDTH ⟨this⟩), (InventoryUploadMediaUtil__uget_SMALLHEIGHT ⟨this⟩)⟩)
+          (Jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int ⟨(InventoryUploadMediaUtil__uget_mediaUtil ⟨this⟩), l_originalImageFile, (Jm_getSmallImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩), l_fullPath, l_defaultMediaData, (InventoryUploadMediaUtil__uget_SMALLWIDTH ⟨this⟩), (InventoryUploadMediaUtil__uget_SMALLHEIGHT ⟨this⟩)⟩)
           "jR" ! 0 = jexc
-          (Jm_saveImageFile_6__hOSSOII ⟨(InventoryUploadMediaUtil__uget_mediaUtil ⟨this⟩), l_originalImageFile, (Jm_getMediumImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩), l_fullPath, l_defaultMediaData, (InventoryUploadMediaUtil__uget_MEDIUMWIDTH ⟨this⟩), (InventoryUploadMediaUtil__uget_MEDIUMHEIGHT ⟨this⟩)⟩)
+          (Jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int ⟨(InventoryUploadMediaUtil__uget_mediaUtil ⟨this⟩), l_originalImageFile, (Jm_getMediumImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩), l_fullPath, l_defaultMediaData, (InventoryUploadMediaUtil__uget_MEDIUMWIDTH ⟨this⟩), (InventoryUploadMediaUtil__uget_MEDIUMHEIGHT ⟨this⟩)⟩)
           "jR" ! 0 = jexc
-          (Jm_saveImageFile_6__hOSSOII ⟨(InventoryUploadMediaUtil__uget_mediaUtil ⟨this⟩), l_originalImageFile, (Jm_getLargeImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩), l_fullPath, l_defaultMediaData, (InventoryUploadMediaUtil__uget_LARGEWIDTH ⟨this⟩), (InventoryUploadMediaUtil__uget_LARGEHEIGHT ⟨this⟩)⟩)
+          (Jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int ⟨(InventoryUploadMediaUtil__uget_mediaUtil ⟨this⟩), l_originalImageFile, (Jm_getLargeImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩), l_fullPath, l_defaultMediaData, (InventoryUploadMediaUtil__uget_LARGEWIDTH ⟨this⟩), (InventoryUploadMediaUtil__uget_LARGEHEIGHT ⟨this⟩)⟩)
           "jR" ! 0 = jexc
         }⟩ @
       }, {𝕤
@@ -249,11 +249,11 @@ InventoryUploadMediaUtil__m_saveFiles_3__pASO ← {𝕊 ⟨this, p_byteArray, p_
           (Jm_putF_3__hSOS ⟨(InventoryUploadMediaUtil__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_cf2e7a78bdfc5b27"⟩)⟩), (Jm_getSmallImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_fc65233d94543aa8"⟩)⟩)⟩)
           "jR" ! 0 = jexc
         }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_CATEGORY ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-        (Jm_saveImageFile_6__hOSSOII ⟨(InventoryUploadMediaUtil__uget_mediaUtil ⟨this⟩), l_originalImageFile, (Jm_getSmallImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩), l_fullPath, l_mediaData, (InventoryUploadMediaUtil__uget_SMALLWIDTH ⟨this⟩), (InventoryUploadMediaUtil__uget_SMALLHEIGHT ⟨this⟩)⟩)
+        (Jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int ⟨(InventoryUploadMediaUtil__uget_mediaUtil ⟨this⟩), l_originalImageFile, (Jm_getSmallImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩), l_fullPath, l_mediaData, (InventoryUploadMediaUtil__uget_SMALLWIDTH ⟨this⟩), (InventoryUploadMediaUtil__uget_SMALLHEIGHT ⟨this⟩)⟩)
         "jR" ! 0 = jexc
-        (Jm_saveImageFile_6__hOSSOII ⟨(InventoryUploadMediaUtil__uget_mediaUtil ⟨this⟩), l_originalImageFile, (Jm_getMediumImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩), l_fullPath, l_mediaData, (InventoryUploadMediaUtil__uget_MEDIUMWIDTH ⟨this⟩), (InventoryUploadMediaUtil__uget_MEDIUMHEIGHT ⟨this⟩)⟩)
+        (Jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int ⟨(InventoryUploadMediaUtil__uget_mediaUtil ⟨this⟩), l_originalImageFile, (Jm_getMediumImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩), l_fullPath, l_mediaData, (InventoryUploadMediaUtil__uget_MEDIUMWIDTH ⟨this⟩), (InventoryUploadMediaUtil__uget_MEDIUMHEIGHT ⟨this⟩)⟩)
         "jR" ! 0 = jexc
-        (Jm_saveImageFile_6__hOSSOII ⟨(InventoryUploadMediaUtil__uget_mediaUtil ⟨this⟩), l_originalImageFile, (Jm_getLargeImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩), l_fullPath, l_mediaData, (InventoryUploadMediaUtil__uget_LARGEWIDTH ⟨this⟩), (InventoryUploadMediaUtil__uget_LARGEHEIGHT ⟨this⟩)⟩)
+        (Jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int ⟨(InventoryUploadMediaUtil__uget_mediaUtil ⟨this⟩), l_originalImageFile, (Jm_getLargeImage_0 ⟨(InventoryUploadMediaUtil__uget_itemInterface ⟨this⟩)⟩), l_fullPath, l_mediaData, (InventoryUploadMediaUtil__uget_LARGEWIDTH ⟨this⟩), (InventoryUploadMediaUtil__uget_LARGEHEIGHT ⟨this⟩)⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }⍟(0 ≠ l_isMediaSupported) @

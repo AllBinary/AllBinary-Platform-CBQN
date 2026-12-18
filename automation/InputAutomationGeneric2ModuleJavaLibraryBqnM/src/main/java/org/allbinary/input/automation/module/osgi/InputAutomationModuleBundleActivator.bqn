@@ -66,7 +66,7 @@ InputAutomationModuleBundleActivator__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO ← {𝕊 ⟨this, p_context⟩:
+InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO__xBundleContext ← {𝕊 ⟨this, p_context⟩:
   l_context ← 0
   l_serviceReference ← 0
   l_inputAutomationConfigurationModuleChangeListener ← 0
@@ -80,7 +80,7 @@ InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleCha
       "jR" ! 0 = jexc
       0
     }, {𝕤
-      l_inputAutomationConfigurationModuleChangeListener ↩ (Jm_getService_1__hO ⟨l_context, l_serviceReference⟩)
+      l_inputAutomationConfigurationModuleChangeListener ↩ (Jm_getService_1__hO__xServiceReference ⟨l_context, l_serviceReference⟩)
       "jR" ! 0 = jexc
       {𝕤
         (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_34634decd1a9b62e"⟩)⟩)⟩)⟩)
@@ -90,7 +90,7 @@ InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleCha
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationModuleBundleActivator__m_addModules_1__pO ← {𝕊 ⟨this, p_context⟩:
+InputAutomationModuleBundleActivator__m_addModules_1__pO__xBundleContext ← {𝕊 ⟨this, p_context⟩:
   l_context ← 0
   l_inputAutomationConfigurationModuleChangeListener ← 0
   l_index ← 0
@@ -104,7 +104,7 @@ InputAutomationModuleBundleActivator__m_addModules_1__pO ← {𝕊 ⟨this, p_co
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_inputAutomationConfigurationModuleChangeListener ↩ (Jm_getInputAutomationConfigurationModuleChangeListener_1__hO ⟨this, l_context⟩)
+          l_inputAutomationConfigurationModuleChangeListener ↩ (Jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext ⟨this, l_context⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -122,7 +122,7 @@ InputAutomationModuleBundleActivator__m_addModules_1__pO ← {𝕊 ⟨this, p_co
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_onAdd_1__hO ⟨l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent⟩)
+                  (Jm_onAdd_1__hO__xInputAutomationConfigurationModuleChangeEvent ⟨l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -154,7 +154,7 @@ InputAutomationModuleBundleActivator__m_addModules_1__pO ← {𝕊 ⟨this, p_co
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationModuleBundleActivator__m_registerAsService_1__pO ← {𝕊 ⟨this, p_bundleContext⟩:
+InputAutomationModuleBundleActivator__m_registerAsService_1__pO__xBundleContext ← {𝕊 ⟨this, p_bundleContext⟩:
   l_bundleContext ← 0
   jrval ← 0
   {𝕤
@@ -164,7 +164,7 @@ InputAutomationModuleBundleActivator__m_registerAsService_1__pO ← {𝕊 ⟨thi
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationModuleBundleActivator__m_removeModules_1__pO ← {𝕊 ⟨this, p_context⟩:
+InputAutomationModuleBundleActivator__m_removeModules_1__pO__xBundleContext ← {𝕊 ⟨this, p_context⟩:
   l_context ← 0
   l_inputAutomationConfigurationModuleChangeListener ← 0
   l_index ← 0
@@ -178,7 +178,7 @@ InputAutomationModuleBundleActivator__m_removeModules_1__pO ← {𝕊 ⟨this, p
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_inputAutomationConfigurationModuleChangeListener ↩ (Jm_getInputAutomationConfigurationModuleChangeListener_1__hO ⟨this, l_context⟩)
+          l_inputAutomationConfigurationModuleChangeListener ↩ (Jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext ⟨this, l_context⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -196,7 +196,7 @@ InputAutomationModuleBundleActivator__m_removeModules_1__pO ← {𝕊 ⟨this, p
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_onRemove_1__hO ⟨l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent⟩)
+                  (Jm_onRemove_1__hO__xInputAutomationConfigurationModuleChangeEvent ⟨l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -228,28 +228,28 @@ InputAutomationModuleBundleActivator__m_removeModules_1__pO ← {𝕊 ⟨this, p
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationModuleBundleActivator__m_start_1__pO ← {𝕊 ⟨this, p_context⟩:
+InputAutomationModuleBundleActivator__m_start_1__pO__xBundleContext ← {𝕊 ⟨this, p_context⟩:
   l_context ← 0
   jrval ← 0
   {𝕤
     l_context ↩ p_context
     (Jm_putF_3__hSOS ⟨(InputAutomationModuleBundleActivator__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(InputAutomationModuleBundleActivator__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_START ⟨(InputAutomationModuleBundleActivator__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addModules_1__hO ⟨this, l_context⟩)
+    (Jm_addModules_1__hO__xBundleContext ⟨this, l_context⟩)
     "jR" ! 0 = jexc
-    (Jm_registerAsService_1__hO ⟨this, l_context⟩)
+    (Jm_registerAsService_1__hO__xBundleContext ⟨this, l_context⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputAutomationModuleBundleActivator__m_stop_1__pO ← {𝕊 ⟨this, p_context⟩:
+InputAutomationModuleBundleActivator__m_stop_1__pO__xBundleContext ← {𝕊 ⟨this, p_context⟩:
   l_context ← 0
   jrval ← 0
   {𝕤
     l_context ↩ p_context
     (Jm_putF_3__hSOS ⟨(InputAutomationModuleBundleActivator__uget_logUtil ⟨this⟩), (Jgetf_START ⟨(InputAutomationModuleBundleActivator__uget_commonStrings ⟨this⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_b907083bd5ad1fd2"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_removeModules_1__hO ⟨this, l_context⟩)
+    (Jm_removeModules_1__hO__xBundleContext ⟨this, l_context⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -257,7 +257,7 @@ InputAutomationModuleBundleActivator__m_stop_1__pO ← {𝕊 ⟨this, p_context�
 InputAutomationModuleBundleActivator__m_getInputAutomationModuleInterface_0 ← {𝕊 ⟨this⟩:
   (InputAutomationModuleBundleActivator__uget_inputAutomationModuleInterface ⟨this⟩)
 }
-InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA ← {𝕊 ⟨this, p_inputAutomationModuleInterface⟩:
+InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA__xInputAutomationModuleFactoryInterfaceA ← {𝕊 ⟨this, p_inputAutomationModuleInterface⟩:
   l_inputAutomationModuleInterface ← 0
   l_inputAutomationModuleInterface ↩ p_inputAutomationModuleInterface
   (InputAutomationModuleBundleActivator__uset_inputAutomationModuleInterface ⟨this, l_inputAutomationModuleInterface⟩)
@@ -266,7 +266,7 @@ InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA 
 InputAutomationModuleBundleActivator__m_getServiceFactory_0 ← {𝕊 ⟨this⟩:
   (InputAutomationModuleBundleActivator__uget_serviceFactory ⟨this⟩)
 }
-InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO ← {𝕊 ⟨this, p_serviceObject⟩:
+InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO__xServiceFactory ← {𝕊 ⟨this, p_serviceObject⟩:
   l_serviceObject ← 0
   l_serviceObject ↩ p_serviceObject
   (InputAutomationModuleBundleActivator__uset_serviceFactory ⟨this, l_serviceObject⟩)

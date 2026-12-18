@@ -67,7 +67,7 @@ IconLayer__new_3 ← {𝕊 ⟨p_animationInterface, p_width, p_height⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-IconLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+IconLayer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
@@ -77,7 +77,7 @@ IconLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-IconLayer__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+IconLayer__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤

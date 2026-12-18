@@ -47,7 +47,7 @@ TouchJ2ME__init_0 ← {𝕊 ⟨this⟩:
     (TouchJ2ME__initFields ⟨this⟩)
     l_motionGesturesHandler ↩ (Jm_getMotionGesturesHandler_0 ⟨(Jm_getMotionGestureRecognizer_0 ⟨(TouchJ2ME__uget_motionRecognizer ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addListenerInterface_1__hO ⟨l_motionGesturesHandler, (GameMotionGestureListener__new_1 ⟨(MotionGestureReceiveInterfaceFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
+    (Jm_addListenerInterface_1__hO__xGameMotionGestureListener ⟨l_motionGesturesHandler, (GameMotionGestureListener__new_1 ⟨(MotionGestureReceiveInterfaceFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

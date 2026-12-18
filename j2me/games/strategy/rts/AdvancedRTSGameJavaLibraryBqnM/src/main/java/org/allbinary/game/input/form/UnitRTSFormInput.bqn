@@ -73,14 +73,14 @@ UnitRTSFormInput__new_1 ← {𝕊 ⟨p_groupInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
+UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager ← {𝕊 ⟨this, p_allBinaryGameLayerManager⟩:
   l_allBinaryGameLayerManager ← 0
   l_geographicMapCompositeInterface ← 0
   l_geographicMapInterface ← 0
   jrval ← 0
   {𝕤
     l_allBinaryGameLayerManager ↩ p_allBinaryGameLayerManager
-    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO ⟨this, l_allBinaryGameLayerManager⟩)
+    (RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ⟨this, l_allBinaryGameLayerManager⟩)
     "jR" ! 0 = jexc
     l_geographicMapCompositeInterface ↩ l_allBinaryGameLayerManager
     l_geographicMapInterface ↩ (Jr_aget ⟨(Jm_getGeographicMapInterface_0 ⟨l_geographicMapCompositeInterface⟩), 0⟩)
@@ -92,7 +92,7 @@ UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO ← {𝕊 ⟨this, p_allB
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitRTSFormInput__m_processGameSpecific_5__pOOOOI ← {𝕊 ⟨this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex⟩:
+UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ← {𝕊 ⟨this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex⟩:
   l_associatedRtsLayer ← 0
   l_rtsPlayerLayerInterface ← 0
   l_layerManager ← 0
@@ -114,7 +114,7 @@ UnitRTSFormInput__m_processGameSpecific_5__pOOOOI ← {𝕊 ⟨this, p_associate
     l_layerManager ↩ p_layerManager
     l_item ↩ p_item
     l_itemIndex ↩ p_itemIndex
-    (RTSFormInput__m_process_1__hO ⟨this, l_layerManager⟩)
+    (RTSFormInput__m_process_1__hO__xAllBinaryLayerManager ⟨this, l_layerManager⟩)
     "jR" ! 0 = jexc
     l_associatedRtsLayer2 ↩ l_associatedRtsLayer
     l_geographicMapCellPositionArea ↩ (Jgetf_geographicMapCellPositionAreaBase ⟨l_associatedRtsLayer2⟩)
@@ -134,10 +134,10 @@ UnitRTSFormInput__m_processGameSpecific_5__pOOOOI ← {𝕊 ⟨this, p_associate
       l_geographicMapCompositeInterface ↩ (Jgetf_allBinaryGameLayerManagerP ⟨l_positionedLayer⟩)
       l_geographicMapInterface ↩ (Jr_aget ⟨(Jm_getGeographicMapInterface_0 ⟨l_geographicMapCompositeInterface⟩), 0⟩)
       "jR" ! 0 = jexc
-      (Jm_update_1__hO ⟨(Jgetf_geographicMapCellPositionAreaBase ⟨l_positionedLayer⟩), l_geographicMapInterface⟩)
+      (Jm_update_1__hO__xBasicGeographicMap ⟨(Jgetf_geographicMapCellPositionAreaBase ⟨l_positionedLayer⟩), l_geographicMapInterface⟩)
       "jR" ! 0 = jexc
     }, {𝕤
-      (Jr_aset ⟨(UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray ⟨this⟩), l_itemIndex, (Jm_getInstance_3__hOOO ⟨this, l_layerManager, l_item, l_geographicMapCellPosition⟩)⟩)
+      (Jr_aset ⟨(UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray ⟨this⟩), l_itemIndex, (Jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition ⟨this, l_layerManager, l_item, l_geographicMapCellPosition⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
     l_cellPoint ↩ (Jm_getMidPoint_0 ⟨l_geographicMapCellPosition⟩)
@@ -146,12 +146,12 @@ UnitRTSFormInput__m_processGameSpecific_5__pOOOOI ← {𝕊 ⟨this, p_associate
     "jR" ! 0 = jexc
     (Jm_setPosition_3__hIII ⟨l_rtsLayer, (Ji ⟨(-´ ⟨(Jm_getX_0 ⟨l_cellPoint⟩), (Jm_getHalfWidth_0 ⟨l_rtsLayer⟩)⟩)⟩), (Ji ⟨(-´ ⟨(Jm_getY_0 ⟨l_cellPoint⟩), (Jm_getHalfHeight_0 ⟨l_rtsLayer⟩)⟩)⟩), (Jm_getZP_0 ⟨l_rtsLayer⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_attemptBuild_5__hOOOOI ⟨this, l_associatedRtsLayer2, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex⟩)
+    (Jm_attemptBuild_5__hOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int ⟨this, l_associatedRtsLayer2, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitRTSFormInput__m_attemptBuild_5__pOOOOI ← {𝕊 ⟨this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_layerInterface, p_itemIndex⟩:
+UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int ← {𝕊 ⟨this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_layerInterface, p_itemIndex⟩:
   l_associatedRtsLayer ← 0
   l_rtsPlayerLayerInterface ← 0
   l_layerManager ← 0
@@ -197,7 +197,7 @@ UnitRTSFormInput__m_attemptBuild_5__pOOOOI ← {𝕊 ⟨this, p_associatedRtsLay
         "jR" ! 0 = jexc
       }⍟(0 ≠ (Jnot ⟨(Jm_implmentsArtificialIntelligenceCompositeInterface_0 ⟨l_rtsPlayerLayerInterface⟩)⟩)) @
     }, {𝕤
-      (Jm_construct_1__hO ⟨l_layerInterface, l_rtsPlayerLayerInterface⟩)
+      (Jm_construct_1__hO__xRTSPlayerLayerInterface ⟨l_layerInterface, l_rtsPlayerLayerInterface⟩)
       "jR" ! 0 = jexc
       (Jr_aset ⟨(UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray ⟨this⟩), l_itemIndex, (CollidableDestroyableDamageableLayer__s_getNullInstance_0 ⟨⟩)⟩)
       "jR" ! 0 = jexc
@@ -205,14 +205,14 @@ UnitRTSFormInput__m_attemptBuild_5__pOOOOI ← {𝕊 ⟨this, p_associatedRtsLay
       "jR" ! 0 = jexc
       (Jm_removeMoney_1__hI ⟨l_capital, l_cost⟩)
       "jR" ! 0 = jexc
-      (Jm_set_2__hOO ⟨(AssignWaypointsUtil__s_getInstance_0 ⟨⟩), l_layerInterface, l_associatedRtsLayer⟩)
+      (Jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer ⟨(AssignWaypointsUtil__s_getInstance_0 ⟨⟩), l_layerInterface, l_associatedRtsLayer⟩)
       "jR" ! 0 = jexc
-      (Jm_appendAt_2__hOI ⟨l_layerManager, l_layerInterface, (PlayersSingletonFactory__sget_total ⟨⟩)⟩)
+      (Jm_appendAt_2__hOI__xRTSLayer_int ⟨l_layerManager, l_layerInterface, (PlayersSingletonFactory__sget_total ⟨⟩)⟩)
       "jR" ! 0 = jexc
       l_advancedRTSPlayerLayerInterface ↩ l_rtsPlayerLayerInterface
       l_advancedPlayerOwnedRTSLayers ↩ (Jm_getAdvancedPlayerOwnedRTSLayers_0 ⟨l_advancedRTSPlayerLayerInterface⟩)
       "jR" ! 0 = jexc
-      (Jm_addUnit_1__hO ⟨l_advancedPlayerOwnedRTSLayers, l_layerInterface⟩)
+      (Jm_addUnit_1__hO__xRTSLayer ⟨l_advancedPlayerOwnedRTSLayers, l_layerInterface⟩)
       "jR" ! 0 = jexc
       {𝕤
         (Jm_fireEvent_1__hO ⟨(GameNotificationEventHandler__s_getInstance_0 ⟨⟩), (UnitRTSFormInput__uget_newUnitGameNotificationEvent ⟨this⟩)⟩)

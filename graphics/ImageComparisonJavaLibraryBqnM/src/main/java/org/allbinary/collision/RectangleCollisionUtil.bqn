@@ -48,7 +48,7 @@ RectangleCollisionUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RectangleCollisionUtil__s_isCollision_2__pOO ← {𝕊 ⟨p_rectangle, p_point⟩:
+RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint ← {𝕊 ⟨p_rectangle, p_point⟩:
   l_rectangle ← 0
   l_point ← 0
   (RectangleCollisionUtil__clinit ⟨⟩)
@@ -60,7 +60,7 @@ RectangleCollisionUtil__s_isCollision_2__pOO ← {𝕊 ⟨p_rectangle, p_point�
     0
   }⟩ @
 }
-RectangleCollisionUtil__s_isCollision_2__pOO ← {𝕊 ⟨p_rectangle1, p_rectangle2⟩:
+RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle ← {𝕊 ⟨p_rectangle1, p_rectangle2⟩:
   l_rectangle1 ← 0
   l_rectangle2 ← 0
   (RectangleCollisionUtil__clinit ⟨⟩)

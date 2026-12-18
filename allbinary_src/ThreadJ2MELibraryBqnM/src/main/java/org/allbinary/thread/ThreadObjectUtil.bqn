@@ -54,7 +54,7 @@ ThreadObjectUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ThreadObjectUtil__clinit ⟨⟩)
   (ThreadObjectUtil__sget_instance ⟨⟩)
 }
-ThreadObjectUtil__m_notifyObject_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+ThreadObjectUtil__m_notifyObject_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   jrval ← 0
   {𝕤
@@ -64,7 +64,7 @@ ThreadObjectUtil__m_notifyObject_1__pO ← {𝕊 ⟨this, p_anyType⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ThreadObjectUtil__m_waitObject_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+ThreadObjectUtil__m_waitObject_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   jrval ← 0
   {𝕤
@@ -74,19 +74,19 @@ ThreadObjectUtil__m_waitObject_1__pO ← {𝕊 ⟨this, p_anyType⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ThreadObjectUtil__m_waitObjectFor_2__pOL ← {𝕊 ⟨this, p_anyType, p_delay⟩:
+ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long ← {𝕊 ⟨this, p_anyType, p_delay⟩:
   l_anyType ← 0
   l_delay ← 0
   jrval ← 0
   {𝕤
     l_anyType ↩ p_anyType
     l_delay ↩ p_delay
-    (Jm_waitFor_2__hOL ⟨(TsUtil__s_getInstance_0 ⟨⟩), l_anyType, l_delay⟩)
+    (Jm_waitFor_2__hOL__xAny_long ⟨(TsUtil__s_getInstance_0 ⟨⟩), l_anyType, l_delay⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ThreadObjectUtil__m_processThread_1__pO ← {𝕊 ⟨this, p_runnable⟩:
+ThreadObjectUtil__m_processThread_1__pO__xRunnable ← {𝕊 ⟨this, p_runnable⟩:
   l_runnable ← 0
   l_thread ← 0
   jrval ← 0

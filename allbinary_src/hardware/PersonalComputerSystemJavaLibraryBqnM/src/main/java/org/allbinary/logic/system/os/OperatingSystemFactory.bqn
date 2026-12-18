@@ -162,7 +162,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0 ← {𝕊 ⟨this⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_putL_1__hO ⟨(OperatingSystemFactory__uget_logUtil ⟨this⟩), l_log⟩)
+            (Jm_putL_1__hO__xLog ⟨(OperatingSystemFactory__uget_logUtil ⟨this⟩), l_log⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

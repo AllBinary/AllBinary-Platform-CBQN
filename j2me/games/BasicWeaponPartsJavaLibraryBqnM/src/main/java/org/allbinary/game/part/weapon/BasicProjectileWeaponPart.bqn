@@ -70,7 +70,7 @@ BasicProjectileWeaponPart__new_6 ← {𝕊 ⟨p_animationInterface, p_sourceLaye
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicProjectileWeaponPart__m_processScore_5__pOIIOO ← {𝕊 ⟨this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface⟩:
+BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface ← {𝕊 ⟨this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface⟩:
   l_allbinaryLayerManager ← 0
   l_angle ← 0
   l_otherAngle ← 0

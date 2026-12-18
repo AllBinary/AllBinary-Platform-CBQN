@@ -48,7 +48,7 @@ CollidableInterfaceLayerProcessor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableInterfaceLayerProcessor__m_processAt_3__pOOI ← {𝕊 ⟨this, p_allBinaryLayerManager, p_layerInterface, p_index⟩:
+CollidableInterfaceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int ← {𝕊 ⟨this, p_allBinaryLayerManager, p_layerInterface, p_index⟩:
   l_allBinaryLayerManager ← 0
   l_layerInterface ← 0
   l_index ← 0
@@ -62,11 +62,11 @@ CollidableInterfaceLayerProcessor__m_processAt_3__pOOI ← {𝕊 ⟨this, p_allB
     {𝕤
       (Jm_process_3__hUOI ⟨(AllBinaryCollisionManager__s_getInstance_0 ⟨⟩), (Jm_getLayerManager_0 ⟨this⟩), l_collidableInterfaceCompositeInterface, l_index⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jm_isCollidable_1__hO ⟨(Jm_getCollidableInferface_0 ⟨l_collidableInterfaceCompositeInterface⟩), l_collidableInterfaceCompositeInterface⟩)) @
+    }⍟(0 ≠ (Jm_isCollidable_1__hO__xCollidableCompositeLayer ⟨(Jm_getCollidableInferface_0 ⟨l_collidableInterfaceCompositeInterface⟩), l_collidableInterfaceCompositeInterface⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO ← {𝕊 ⟨this, p_layerInterface⟩:
+CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer ← {𝕊 ⟨this, p_layerInterface⟩:
   l_layerInterface ← 0
   l_layerInterface ↩ p_layerInterface
   (0 ≠ (Jm_implmentsCollidableInterface_0 ⟨l_layerInterface⟩)) ◶ ⟨{𝕤

@@ -71,7 +71,7 @@ NoHighScoresFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NoHighScoresFactory__m_fetchHighScores_2__pOO ← {𝕊 ⟨this, p_gameInfo, p_highScoresResultsListener⟩:
+NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener ← {𝕊 ⟨this, p_gameInfo, p_highScoresResultsListener⟩:
   l_gameInfo ← 0
   l_highScoresResultsListener ← 0
   jrval ← 0

@@ -61,24 +61,24 @@ MotionRectanglesWorker__new_1 ← {𝕊 ⟨p_motionRectangleConstraintsInterface
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO ← {𝕊 ⟨this, p_imageComparisonResultsEvent⟩:
+MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent ← {𝕊 ⟨this, p_imageComparisonResultsEvent⟩:
   l_imageComparisonResultsEvent ← 0
   jrval ← 0
   {𝕤
     l_imageComparisonResultsEvent ↩ p_imageComparisonResultsEvent
-    (Jm_add_1__hO ⟨(MotionRectanglesWorker__uget_imageComparisonInfoVector ⟨this⟩), l_imageComparisonResultsEvent⟩)
+    (Jm_add_1__hO__xImageComparisonResultsEvent ⟨(MotionRectanglesWorker__uget_imageComparisonInfoVector ⟨this⟩), l_imageComparisonResultsEvent⟩)
     "jR" ! 0 = jexc
     (Jm_run_0 ⟨this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MotionRectanglesWorker__m_onEvent_1__pO ← {𝕊 ⟨this, p_allBinaryEventObject⟩:
+MotionRectanglesWorker__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_allBinaryEventObject⟩:
   l_allBinaryEventObject ← 0
   jrval ← 0
   {𝕤
     l_allBinaryEventObject ↩ p_allBinaryEventObject
-    (Jm_onImageComparisonResultsEvent_1__hO ⟨this, l_allBinaryEventObject⟩)
+    (Jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent ⟨this, l_allBinaryEventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -134,7 +134,7 @@ MotionRectanglesWorker__m_run_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(AllMotionRectanglesResultsCacheSingleton__s_getInstance_0 ⟨⟩), (MotionRectanglesResultsFrameCacheable__new_2 ⟨l_allMotionRectangles, (Jm_getFrameTwo_0 ⟨l_imageComparisonInfo⟩)⟩)⟩)
+          (Jm_add_1__hO__xMotionRectanglesResultsFrameCacheable ⟨(AllMotionRectanglesResultsCacheSingleton__s_getInstance_0 ⟨⟩), (MotionRectanglesResultsFrameCacheable__new_2 ⟨l_allMotionRectangles, (Jm_getFrameTwo_0 ⟨l_imageComparisonInfo⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -142,7 +142,7 @@ MotionRectanglesWorker__m_run_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0 ⟨⟩), (MotionRectanglesResultsFrameCacheable__new_2 ⟨l_consolidatedMotionRectangles, (Jm_getFrameTwo_0 ⟨l_imageComparisonInfo⟩)⟩)⟩)
+          (Jm_add_1__hO__xMotionRectanglesResultsFrameCacheable ⟨(ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0 ⟨⟩), (MotionRectanglesResultsFrameCacheable__new_2 ⟨l_consolidatedMotionRectangles, (Jm_getFrameTwo_0 ⟨l_imageComparisonInfo⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -150,19 +150,19 @@ MotionRectanglesWorker__m_run_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_applyMotionRectangleConstraints_1__hO ⟨l_constrainedMotionRectangles, l_consolidatedMotionRectangles⟩)
+          (Jm_applyMotionRectangleConstraints_1__hO__xConsolidateMotionRectangles ⟨l_constrainedMotionRectangles, l_consolidatedMotionRectangles⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨(ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0 ⟨⟩), (MotionRectanglesResultsFrameCacheable__new_2 ⟨l_constrainedMotionRectangles, (Jm_getFrameTwo_0 ⟨l_imageComparisonInfo⟩)⟩)⟩)
+          (Jm_add_1__hO__xMotionRectanglesResultsFrameCacheable ⟨(ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0 ⟨⟩), (MotionRectanglesResultsFrameCacheable__new_2 ⟨l_constrainedMotionRectangles, (Jm_getFrameTwo_0 ⟨l_imageComparisonInfo⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_fireEvent_1__hO ⟨this, (MotionRectanglesResultsEvent__new_3 ⟨this, (Jm_getFrameTwo_0 ⟨l_imageComparisonInfo⟩), l_constrainedMotionRectangles⟩)⟩)
+          (Jm_fireEvent_1__hO__xMotionRectanglesResultsEvent ⟨this, (MotionRectanglesResultsEvent__new_3 ⟨this, (Jm_getFrameTwo_0 ⟨l_imageComparisonInfo⟩), l_constrainedMotionRectangles⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_remove_1__hO ⟨(MotionRectanglesWorker__uget_imageComparisonInfoVector ⟨this⟩), l_imageComparisonResultsEvent⟩)
+          (Jm_remove_1__hO__xImageComparisonResultsEvent ⟨(MotionRectanglesWorker__uget_imageComparisonInfoVector ⟨this⟩), l_imageComparisonResultsEvent⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

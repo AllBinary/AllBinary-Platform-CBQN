@@ -87,7 +87,7 @@ SaveGameForm__init_4 ← {𝕊 ⟨this, p_commandListener, p_title, p_backgrounB
     "jR" ! 0 = jexc
     (Jm_appendItem_2__hOO ⟨(SaveGameForm__uget_meUtil ⟨this⟩), this, (TextField__new_4 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_5e76f9640107b2bb"⟩)⟩), l_timeString, 30, (TextField__sget_ANY ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_initCommands_1__hO ⟨this, l_commandListener⟩)
+    (Jm_initCommands_1__hO__xCommandListener ⟨this, l_commandListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -103,7 +103,7 @@ SaveGameForm__new_4 ← {𝕊 ⟨p_commandListener, p_title, p_backgrounBasicCol
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SaveGameForm__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+SaveGameForm__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   l_gameCommandsFactory ← 0
   jrval ← 0
@@ -117,7 +117,7 @@ SaveGameForm__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
     "jR" ! 0 = jexc
     (Jm_addCommand_1__hU ⟨this, (Jgetf_CLOSE_AND_SHOW_GAME_CANVAS ⟨l_gameCommandsFactory⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setCommandListener_1__hO ⟨this, l_cmdListener⟩)
+    (Jm_setCommandListener_1__hO__xCommandListener ⟨this, l_cmdListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -89,7 +89,7 @@ HorizontalScreenPatrolAI__new_3 ← {𝕊 ⟨p_hashtable, p_ownerLayerInterface,
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HorizontalScreenPatrolAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_layerInterface ← 0
   l_currentOwnerLayerX ← 0

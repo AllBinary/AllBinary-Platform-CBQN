@@ -47,40 +47,40 @@ PlatformImage__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PlatformImage__m_getImage_1__pO ← {𝕊 ⟨this, p_graphicsSurface2⟩:
+PlatformImage__m_getImage_1__pO__xAny ← {𝕊 ⟨this, p_graphicsSurface2⟩:
   l_graphicsSurface2 ← 0
   l_graphicsSurface2 ↩ p_graphicsSurface2
   (NullImage__sget_NULL_IMAGE ⟨⟩)
 }
-PlatformImage__m_getSurfaceWidth_2__pOI ← {𝕊 ⟨this, p_graphicsSurface2, p_width⟩:
+PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int ← {𝕊 ⟨this, p_graphicsSurface2, p_width⟩:
   l_graphicsSurface2 ← 0
   l_width ← 0
   l_graphicsSurface2 ↩ p_graphicsSurface2
   l_width ↩ p_width
   l_width
 }
-PlatformImage__m_getSurfaceHeight_2__pOI ← {𝕊 ⟨this, p_graphicsSurface2, p_height⟩:
+PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int ← {𝕊 ⟨this, p_graphicsSurface2, p_height⟩:
   l_graphicsSurface2 ← 0
   l_height ← 0
   l_graphicsSurface2 ↩ p_graphicsSurface2
   l_height ↩ p_height
   l_height
 }
-PlatformImage__m_getWidth_2__pOI ← {𝕊 ⟨this, p_image, p_width⟩:
+PlatformImage__m_getWidth_2__pOI__xImage_int ← {𝕊 ⟨this, p_image, p_width⟩:
   l_image ← 0
   l_width ← 0
   l_image ↩ p_image
   l_width ↩ p_width
   l_width
 }
-PlatformImage__m_getHeight_2__pOI ← {𝕊 ⟨this, p_image, p_height⟩:
+PlatformImage__m_getHeight_2__pOI__xImage_int ← {𝕊 ⟨this, p_image, p_height⟩:
   l_image ← 0
   l_height ← 0
   l_image ↩ p_image
   l_height ↩ p_height
   l_height
 }
-PlatformImage__m_getGraphics_4__pOIIO ← {𝕊 ⟨this, p_graphicsSurface, p_width, p_height, p_image⟩:
+PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image ← {𝕊 ⟨this, p_graphicsSurface, p_width, p_height, p_image⟩:
   l_graphicsSurface ← 0
   l_width ← 0
   l_height ← 0
@@ -96,7 +96,7 @@ PlatformImage__m_getGraphics_4__pOIIO ← {𝕊 ⟨this, p_graphicsSurface, p_wi
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PlatformImage__m_drawImage_6__pOIIIOO ← {𝕊 ⟨this, p_image, p_x, p_y, p_anchor, p_g2, p_g⟩:
+PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any ← {𝕊 ⟨this, p_image, p_x, p_y, p_anchor, p_g2, p_g⟩:
   l_image ← 0
   l_x ← 0
   l_y ← 0
@@ -111,7 +111,7 @@ PlatformImage__m_drawImage_6__pOIIIOO ← {𝕊 ⟨this, p_image, p_x, p_y, p_an
   l_g ↩ p_g
   0
 }
-PlatformImage__m_drawRegion_10__pOIIIIIIIIO ← {𝕊 ⟨this, p_image, p_x_src, p_y_src, p_width, p_height, p_transform, p_x_dst, p_y_dst, p_anchor, p_g⟩:
+PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics ← {𝕊 ⟨this, p_image, p_x_src, p_y_src, p_width, p_height, p_transform, p_x_dst, p_y_dst, p_anchor, p_g⟩:
   l_image ← 0
   l_x_src ← 0
   l_y_src ← 0
@@ -134,7 +134,7 @@ PlatformImage__m_drawRegion_10__pOIIIIIIIIO ← {𝕊 ⟨this, p_image, p_x_src,
   l_g ↩ p_g
   0
 }
-PlatformImage__m_getRGB_8__pAIIIIIIO ← {𝕊 ⟨this, p_argb, p_offset, p_scanlength, p_x, p_y, p_width, p_height, p_image⟩:
+PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image ← {𝕊 ⟨this, p_argb, p_offset, p_scanlength, p_x, p_y, p_width, p_height, p_image⟩:
   l_argb ← 0
   l_offset ← 0
   l_scanlength ← 0
@@ -153,7 +153,7 @@ PlatformImage__m_getRGB_8__pAIIIIIIO ← {𝕊 ⟨this, p_argb, p_offset, p_scan
   l_image ↩ p_image
   0
 }
-PlatformImage__m_setRGB_8__pAIIIIIIO ← {𝕊 ⟨this, p_argb, p_offset, p_scanlength, p_x, p_y, p_width, p_height, p_image⟩:
+PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image ← {𝕊 ⟨this, p_argb, p_offset, p_scanlength, p_x, p_y, p_width, p_height, p_image⟩:
   l_argb ← 0
   l_offset ← 0
   l_scanlength ← 0
@@ -172,7 +172,7 @@ PlatformImage__m_setRGB_8__pAIIIIIIO ← {𝕊 ⟨this, p_argb, p_offset, p_scan
   l_image ↩ p_image
   0
 }
-PlatformImage__m_getData_1__pO ← {𝕊 ⟨this, p_image⟩:
+PlatformImage__m_getData_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_image ↩ p_image
   (Jgetf_NULL_INT_ARRAY ⟨(NullUtil__s_getInstance_0 ⟨⟩)⟩)

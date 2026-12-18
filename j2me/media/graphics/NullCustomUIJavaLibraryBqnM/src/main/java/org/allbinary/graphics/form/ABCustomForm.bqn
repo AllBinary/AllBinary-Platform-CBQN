@@ -72,19 +72,19 @@ ABCustomForm__m_delete_1__pI ← {𝕊 ⟨this, p_itemNum⟩:
   l_itemNum ↩ p_itemNum
   0
 }
-ABCustomForm__m_append_1__pO ← {𝕊 ⟨this, p_item⟩:
+ABCustomForm__m_append_1__pO__xABCustomItem ← {𝕊 ⟨this, p_item⟩:
   l_item ← 0
   l_item ↩ p_item
   (- 1)
 }
-ABCustomForm__m_insert_2__pIO ← {𝕊 ⟨this, p_itemNum, p_item⟩:
+ABCustomForm__m_insert_2__pIO__xint_ABCustomItem ← {𝕊 ⟨this, p_itemNum, p_item⟩:
   l_itemNum ← 0
   l_item ← 0
   l_itemNum ↩ p_itemNum
   l_item ↩ p_item
   0
 }
-ABCustomForm__m_set_2__pIO ← {𝕊 ⟨this, p_itemNum, p_item⟩:
+ABCustomForm__m_set_2__pIO__xint_ABCustomItem ← {𝕊 ⟨this, p_itemNum, p_item⟩:
   l_itemNum ← 0
   l_item ← 0
   l_itemNum ↩ p_itemNum
@@ -104,7 +104,7 @@ ABCustomForm__m_getWidth_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ABCustomForm__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+ABCustomForm__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0

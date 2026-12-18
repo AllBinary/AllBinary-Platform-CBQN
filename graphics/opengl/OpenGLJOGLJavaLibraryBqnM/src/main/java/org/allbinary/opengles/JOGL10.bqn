@@ -220,7 +220,7 @@ JOGL10__m_glColorMask_4__pZZZZ ← {𝕊 ⟨this, p_red, p_green, p_blue, p_alph
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glColorPointer_4__pIIIO ← {𝕊 ⟨this, p_size, p_type, p_stride, p_pointer⟩:
+JOGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer ← {𝕊 ⟨this, p_size, p_type, p_stride, p_pointer⟩:
   l_size ← 0
   l_type ← 0
   l_stride ← 0
@@ -231,12 +231,12 @@ JOGL10__m_glColorPointer_4__pIIIO ← {𝕊 ⟨this, p_size, p_type, p_stride, p
     l_type ↩ p_type
     l_stride ↩ p_stride
     l_pointer ↩ p_pointer
-    (Jm_glColorPointer_4__hIIIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_size, l_type, l_stride, l_pointer⟩)
+    (Jm_glColorPointer_4__hIIIO__xint_int_int_Buffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_size, l_type, l_stride, l_pointer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO ← {𝕊 ⟨this, p_target, p_level, p_internalformat, p_width, p_height, p_border, p_imageSize, p_data⟩:
+JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer ← {𝕊 ⟨this, p_target, p_level, p_internalformat, p_width, p_height, p_border, p_imageSize, p_data⟩:
   l_target ← 0
   l_level ← 0
   l_internalformat ← 0
@@ -255,12 +255,12 @@ JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO ← {𝕊 ⟨this, p_target, p_lev
     l_border ↩ p_border
     l_imageSize ↩ p_imageSize
     l_data ↩ p_data
-    (Jm_glCompressedTexImage2D_8__hIIIIIIIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_imageSize, l_data⟩)
+    (Jm_glCompressedTexImage2D_8__hIIIIIIIO__xint_int_int_int_int_int_int_Buffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_imageSize, l_data⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO ← {𝕊 ⟨this, p_target, p_level, p_xoffset, p_yoffset, p_width, p_height, p_format, p_imageSize, p_data⟩:
+JOGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer ← {𝕊 ⟨this, p_target, p_level, p_xoffset, p_yoffset, p_width, p_height, p_format, p_imageSize, p_data⟩:
   l_target ← 0
   l_level ← 0
   l_xoffset ← 0
@@ -281,7 +281,7 @@ JOGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO ← {𝕊 ⟨this, p_target, p
     l_format ↩ p_format
     l_imageSize ↩ p_imageSize
     l_data ↩ p_data
-    (Jm_glCompressedTexSubImage2D_9__hIIIIIIIIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_imageSize, l_data⟩)
+    (Jm_glCompressedTexSubImage2D_9__hIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_imageSize, l_data⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -344,7 +344,7 @@ JOGL10__m_glCullFace_1__pI ← {𝕊 ⟨this, p_mode⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glDeleteTextures_3__pIAI ← {𝕊 ⟨this, p_n, p_textures, p_offset⟩:
+JOGL10__m_glDeleteTextures_3__pIAI__xint_intA_int ← {𝕊 ⟨this, p_n, p_textures, p_offset⟩:
   l_n ← 0
   l_textures ← 0
   l_offset ← 0
@@ -353,19 +353,19 @@ JOGL10__m_glDeleteTextures_3__pIAI ← {𝕊 ⟨this, p_n, p_textures, p_offset�
     l_n ↩ p_n
     l_textures ↩ p_textures
     l_offset ↩ p_offset
-    (Jm_glDeleteTextures_3__hIAI ⟨(JOGL10__uget_gl10 ⟨this⟩), l_n, l_textures, l_offset⟩)
+    (Jm_glDeleteTextures_3__hIAI__xint_intA_int ⟨(JOGL10__uget_gl10 ⟨this⟩), l_n, l_textures, l_offset⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glDeleteTextures_2__pIO ← {𝕊 ⟨this, p_n, p_textures⟩:
+JOGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer ← {𝕊 ⟨this, p_n, p_textures⟩:
   l_n ← 0
   l_textures ← 0
   jrval ← 0
   {𝕤
     l_n ↩ p_n
     l_textures ↩ p_textures
-    (Jm_glDeleteTextures_2__hIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_n, l_textures⟩)
+    (Jm_glDeleteTextures_2__hIO__xint_IntBuffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_n, l_textures⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -436,7 +436,7 @@ JOGL10__m_glDrawArrays_3__pIII ← {𝕊 ⟨this, p_mode, p_first, p_count⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glDrawElements_4__pIIIO ← {𝕊 ⟨this, p_mode, p_count, p_type, p_indices⟩:
+JOGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer ← {𝕊 ⟨this, p_mode, p_count, p_type, p_indices⟩:
   l_mode ← 0
   l_count ← 0
   l_type ← 0
@@ -447,7 +447,7 @@ JOGL10__m_glDrawElements_4__pIIIO ← {𝕊 ⟨this, p_mode, p_count, p_type, p_
     l_count ↩ p_count
     l_type ↩ p_type
     l_indices ↩ p_indices
-    (Jm_glDrawElements_4__hIIIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_mode, l_count, l_type, l_indices⟩)
+    (Jm_glDrawElements_4__hIIIO__xint_int_int_Buffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_mode, l_count, l_type, l_indices⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -500,7 +500,7 @@ JOGL10__m_glFogf_2__pID ← {𝕊 ⟨this, p_pname, p_param⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glFogfv_3__pIAI ← {𝕊 ⟨this, p_pname, p_params, p_offset⟩:
+JOGL10__m_glFogfv_3__pIAI__xint_floatA_int ← {𝕊 ⟨this, p_pname, p_params, p_offset⟩:
   l_pname ← 0
   l_params ← 0
   l_offset ← 0
@@ -509,19 +509,19 @@ JOGL10__m_glFogfv_3__pIAI ← {𝕊 ⟨this, p_pname, p_params, p_offset⟩:
     l_pname ↩ p_pname
     l_params ↩ p_params
     l_offset ↩ p_offset
-    (Jm_glFogfv_3__hIAI ⟨(JOGL10__uget_gl10 ⟨this⟩), l_pname, l_params, l_offset⟩)
+    (Jm_glFogfv_3__hIAI__xint_floatA_int ⟨(JOGL10__uget_gl10 ⟨this⟩), l_pname, l_params, l_offset⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glFogfv_2__pIO ← {𝕊 ⟨this, p_pname, p_params⟩:
+JOGL10__m_glFogfv_2__pIO__xint_FloatBuffer ← {𝕊 ⟨this, p_pname, p_params⟩:
   l_pname ← 0
   l_params ← 0
   jrval ← 0
   {𝕤
     l_pname ↩ p_pname
     l_params ↩ p_params
-    (Jm_glFogfv_2__hIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_pname, l_params⟩)
+    (Jm_glFogfv_2__hIO__xint_FloatBuffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_pname, l_params⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -556,7 +556,7 @@ JOGL10__m_glFrustumf_6__pDDDDDD ← {𝕊 ⟨this, p_left, p_right, p_bottom, p_
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glGenTextures_3__pIAI ← {𝕊 ⟨this, p_n, p_textures, p_offset⟩:
+JOGL10__m_glGenTextures_3__pIAI__xint_intA_int ← {𝕊 ⟨this, p_n, p_textures, p_offset⟩:
   l_n ← 0
   l_textures ← 0
   l_offset ← 0
@@ -565,19 +565,19 @@ JOGL10__m_glGenTextures_3__pIAI ← {𝕊 ⟨this, p_n, p_textures, p_offset⟩:
     l_n ↩ p_n
     l_textures ↩ p_textures
     l_offset ↩ p_offset
-    (Jm_glGenTextures_3__hIAI ⟨(JOGL10__uget_gl10 ⟨this⟩), l_n, l_textures, l_offset⟩)
+    (Jm_glGenTextures_3__hIAI__xint_intA_int ⟨(JOGL10__uget_gl10 ⟨this⟩), l_n, l_textures, l_offset⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glGenTextures_2__pIO ← {𝕊 ⟨this, p_n, p_textures⟩:
+JOGL10__m_glGenTextures_2__pIO__xint_IntBuffer ← {𝕊 ⟨this, p_n, p_textures⟩:
   l_n ← 0
   l_textures ← 0
   jrval ← 0
   {𝕤
     l_n ↩ p_n
     l_textures ↩ p_textures
-    (Jm_glGenTextures_2__hIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_n, l_textures⟩)
+    (Jm_glGenTextures_2__hIO__xint_IntBuffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_n, l_textures⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -585,7 +585,7 @@ JOGL10__m_glGenTextures_2__pIO ← {𝕊 ⟨this, p_n, p_textures⟩:
 JOGL10__m_glGetError_0 ← {𝕊 ⟨this⟩:
   (Jm_glGetError_0 ⟨(JOGL10__uget_gl10 ⟨this⟩)⟩)
 }
-JOGL10__m_glGetIntegerv_3__pIAI ← {𝕊 ⟨this, p_pname, p_params, p_offset⟩:
+JOGL10__m_glGetIntegerv_3__pIAI__xint_intA_int ← {𝕊 ⟨this, p_pname, p_params, p_offset⟩:
   l_pname ← 0
   l_params ← 0
   l_offset ← 0
@@ -594,19 +594,19 @@ JOGL10__m_glGetIntegerv_3__pIAI ← {𝕊 ⟨this, p_pname, p_params, p_offset�
     l_pname ↩ p_pname
     l_params ↩ p_params
     l_offset ↩ p_offset
-    (Jm_glGetIntegerv_3__hIAI ⟨(JOGL10__uget_gl10 ⟨this⟩), l_pname, l_params, l_offset⟩)
+    (Jm_glGetIntegerv_3__hIAI__xint_intA_int ⟨(JOGL10__uget_gl10 ⟨this⟩), l_pname, l_params, l_offset⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glGetIntegerv_2__pIO ← {𝕊 ⟨this, p_pname, p_params⟩:
+JOGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer ← {𝕊 ⟨this, p_pname, p_params⟩:
   l_pname ← 0
   l_params ← 0
   jrval ← 0
   {𝕤
     l_pname ↩ p_pname
     l_params ↩ p_params
-    (Jm_glGetIntegerv_2__hIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_pname, l_params⟩)
+    (Jm_glGetIntegerv_2__hIO__xint_IntBuffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_pname, l_params⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -640,7 +640,7 @@ JOGL10__m_glLightModelf_2__pID ← {𝕊 ⟨this, p_pname, p_param⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glLightModelfv_3__pIAI ← {𝕊 ⟨this, p_pname, p_params, p_offset⟩:
+JOGL10__m_glLightModelfv_3__pIAI__xint_floatA_int ← {𝕊 ⟨this, p_pname, p_params, p_offset⟩:
   l_pname ← 0
   l_params ← 0
   l_offset ← 0
@@ -649,19 +649,19 @@ JOGL10__m_glLightModelfv_3__pIAI ← {𝕊 ⟨this, p_pname, p_params, p_offset�
     l_pname ↩ p_pname
     l_params ↩ p_params
     l_offset ↩ p_offset
-    (Jm_glLightModelfv_3__hIAI ⟨(JOGL10__uget_gl10 ⟨this⟩), l_pname, l_params, l_offset⟩)
+    (Jm_glLightModelfv_3__hIAI__xint_floatA_int ⟨(JOGL10__uget_gl10 ⟨this⟩), l_pname, l_params, l_offset⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glLightModelfv_2__pIO ← {𝕊 ⟨this, p_pname, p_params⟩:
+JOGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer ← {𝕊 ⟨this, p_pname, p_params⟩:
   l_pname ← 0
   l_params ← 0
   jrval ← 0
   {𝕤
     l_pname ↩ p_pname
     l_params ↩ p_params
-    (Jm_glLightModelfv_2__hIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_pname, l_params⟩)
+    (Jm_glLightModelfv_2__hIO__xint_FloatBuffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_pname, l_params⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -680,7 +680,7 @@ JOGL10__m_glLightf_3__pIID ← {𝕊 ⟨this, p_light, p_pname, p_param⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glLightfv_4__pIIAI ← {𝕊 ⟨this, p_light, p_pname, p_params, p_offset⟩:
+JOGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int ← {𝕊 ⟨this, p_light, p_pname, p_params, p_offset⟩:
   l_light ← 0
   l_pname ← 0
   l_params ← 0
@@ -691,12 +691,12 @@ JOGL10__m_glLightfv_4__pIIAI ← {𝕊 ⟨this, p_light, p_pname, p_params, p_of
     l_pname ↩ p_pname
     l_params ↩ p_params
     l_offset ↩ p_offset
-    (Jm_glLightfv_4__hIIAI ⟨(JOGL10__uget_gl10 ⟨this⟩), l_light, l_pname, l_params, l_offset⟩)
+    (Jm_glLightfv_4__hIIAI__xint_int_floatA_int ⟨(JOGL10__uget_gl10 ⟨this⟩), l_light, l_pname, l_params, l_offset⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glLightfv_3__pIIO ← {𝕊 ⟨this, p_light, p_pname, p_params⟩:
+JOGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer ← {𝕊 ⟨this, p_light, p_pname, p_params⟩:
   l_light ← 0
   l_pname ← 0
   l_params ← 0
@@ -705,7 +705,7 @@ JOGL10__m_glLightfv_3__pIIO ← {𝕊 ⟨this, p_light, p_pname, p_params⟩:
     l_light ↩ p_light
     l_pname ↩ p_pname
     l_params ↩ p_params
-    (Jm_glLightfv_3__hIIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_light, l_pname, l_params⟩)
+    (Jm_glLightfv_3__hIIO__xint_int_FloatBuffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_light, l_pname, l_params⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -728,24 +728,24 @@ JOGL10__m_glLoadIdentity_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glLoadMatrixf_2__pAI ← {𝕊 ⟨this, p_m, p_offset⟩:
+JOGL10__m_glLoadMatrixf_2__pAI__xfloatA_int ← {𝕊 ⟨this, p_m, p_offset⟩:
   l_m ← 0
   l_offset ← 0
   jrval ← 0
   {𝕤
     l_m ↩ p_m
     l_offset ↩ p_offset
-    (Jm_glLoadMatrixf_2__hAI ⟨(JOGL10__uget_gl10 ⟨this⟩), l_m, l_offset⟩)
+    (Jm_glLoadMatrixf_2__hAI__xfloatA_int ⟨(JOGL10__uget_gl10 ⟨this⟩), l_m, l_offset⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glLoadMatrixf_1__pO ← {𝕊 ⟨this, p_m⟩:
+JOGL10__m_glLoadMatrixf_1__pO__xFloatBuffer ← {𝕊 ⟨this, p_m⟩:
   l_m ← 0
   jrval ← 0
   {𝕤
     l_m ↩ p_m
-    (Jm_glLoadMatrixf_1__hO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_m⟩)
+    (Jm_glLoadMatrixf_1__hO__xFloatBuffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_m⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -774,7 +774,7 @@ JOGL10__m_glMaterialf_3__pIID ← {𝕊 ⟨this, p_face, p_pname, p_param⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glMaterialfv_4__pIIAI ← {𝕊 ⟨this, p_face, p_pname, p_params, p_offset⟩:
+JOGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int ← {𝕊 ⟨this, p_face, p_pname, p_params, p_offset⟩:
   l_face ← 0
   l_pname ← 0
   l_params ← 0
@@ -785,12 +785,12 @@ JOGL10__m_glMaterialfv_4__pIIAI ← {𝕊 ⟨this, p_face, p_pname, p_params, p_
     l_pname ↩ p_pname
     l_params ↩ p_params
     l_offset ↩ p_offset
-    (Jm_glMaterialfv_4__hIIAI ⟨(JOGL10__uget_gl10 ⟨this⟩), l_face, l_pname, l_params, l_offset⟩)
+    (Jm_glMaterialfv_4__hIIAI__xint_int_floatA_int ⟨(JOGL10__uget_gl10 ⟨this⟩), l_face, l_pname, l_params, l_offset⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glMaterialfv_3__pIIO ← {𝕊 ⟨this, p_face, p_pname, p_params⟩:
+JOGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer ← {𝕊 ⟨this, p_face, p_pname, p_params⟩:
   l_face ← 0
   l_pname ← 0
   l_params ← 0
@@ -799,7 +799,7 @@ JOGL10__m_glMaterialfv_3__pIIO ← {𝕊 ⟨this, p_face, p_pname, p_params⟩:
     l_face ↩ p_face
     l_pname ↩ p_pname
     l_params ↩ p_params
-    (Jm_glMaterialfv_3__hIIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_face, l_pname, l_params⟩)
+    (Jm_glMaterialfv_3__hIIO__xint_int_FloatBuffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_face, l_pname, l_params⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -814,24 +814,24 @@ JOGL10__m_glMatrixMode_1__pI ← {𝕊 ⟨this, p_mode⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glMultMatrixf_2__pAI ← {𝕊 ⟨this, p_m, p_offset⟩:
+JOGL10__m_glMultMatrixf_2__pAI__xfloatA_int ← {𝕊 ⟨this, p_m, p_offset⟩:
   l_m ← 0
   l_offset ← 0
   jrval ← 0
   {𝕤
     l_m ↩ p_m
     l_offset ↩ p_offset
-    (Jm_glMultMatrixf_2__hAI ⟨(JOGL10__uget_gl10 ⟨this⟩), l_m, l_offset⟩)
+    (Jm_glMultMatrixf_2__hAI__xfloatA_int ⟨(JOGL10__uget_gl10 ⟨this⟩), l_m, l_offset⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glMultMatrixf_1__pO ← {𝕊 ⟨this, p_m⟩:
+JOGL10__m_glMultMatrixf_1__pO__xFloatBuffer ← {𝕊 ⟨this, p_m⟩:
   l_m ← 0
   jrval ← 0
   {𝕤
     l_m ↩ p_m
-    (Jm_glMultMatrixf_1__hO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_m⟩)
+    (Jm_glMultMatrixf_1__hO__xFloatBuffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_m⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -868,7 +868,7 @@ JOGL10__m_glNormal3f_3__pDDD ← {𝕊 ⟨this, p_nx, p_ny, p_nz⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glNormalPointer_3__pIIO ← {𝕊 ⟨this, p_type, p_stride, p_pointer⟩:
+JOGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer ← {𝕊 ⟨this, p_type, p_stride, p_pointer⟩:
   l_type ← 0
   l_stride ← 0
   l_pointer ← 0
@@ -877,7 +877,7 @@ JOGL10__m_glNormalPointer_3__pIIO ← {𝕊 ⟨this, p_type, p_stride, p_pointer
     l_type ↩ p_type
     l_stride ↩ p_stride
     l_pointer ↩ p_pointer
-    (Jm_glNormalPointer_3__hIIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_type, l_stride, l_pointer⟩)
+    (Jm_glNormalPointer_3__hIIO__xint_int_Buffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_type, l_stride, l_pointer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -952,7 +952,7 @@ JOGL10__m_glPushMatrix_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glReadPixels_7__pIIIIIIO ← {𝕊 ⟨this, p_x, p_y, p_width, p_height, p_format, p_type, p_pixels⟩:
+JOGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer ← {𝕊 ⟨this, p_x, p_y, p_width, p_height, p_format, p_type, p_pixels⟩:
   l_x ← 0
   l_y ← 0
   l_width ← 0
@@ -969,7 +969,7 @@ JOGL10__m_glReadPixels_7__pIIIIIIO ← {𝕊 ⟨this, p_x, p_y, p_width, p_heigh
     l_format ↩ p_format
     l_type ↩ p_type
     l_pixels ↩ p_pixels
-    (Jm_glReadPixels_7__hIIIIIIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_x, l_y, l_width, l_height, l_format, l_type, l_pixels⟩)
+    (Jm_glReadPixels_7__hIIIIIIO__xint_int_int_int_int_int_Buffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_x, l_y, l_width, l_height, l_format, l_type, l_pixels⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1110,7 +1110,7 @@ JOGL10__m_glStencilOp_3__pIII ← {𝕊 ⟨this, p_fail, p_zfail, p_zpass⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glTexCoordPointer_4__pIIIO ← {𝕊 ⟨this, p_size, p_type, p_stride, p_pointer⟩:
+JOGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer ← {𝕊 ⟨this, p_size, p_type, p_stride, p_pointer⟩:
   l_size ← 0
   l_type ← 0
   l_stride ← 0
@@ -1121,7 +1121,7 @@ JOGL10__m_glTexCoordPointer_4__pIIIO ← {𝕊 ⟨this, p_size, p_type, p_stride
     l_type ↩ p_type
     l_stride ↩ p_stride
     l_pointer ↩ p_pointer
-    (Jm_glTexCoordPointer_4__hIIIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_size, l_type, l_stride, l_pointer⟩)
+    (Jm_glTexCoordPointer_4__hIIIO__xint_int_int_Buffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_size, l_type, l_stride, l_pointer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1140,7 +1140,7 @@ JOGL10__m_glTexEnvf_3__pIID ← {𝕊 ⟨this, p_target, p_pname, p_param⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glTexEnvfv_4__pIIAI ← {𝕊 ⟨this, p_target, p_pname, p_params, p_offset⟩:
+JOGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int ← {𝕊 ⟨this, p_target, p_pname, p_params, p_offset⟩:
   l_target ← 0
   l_pname ← 0
   l_params ← 0
@@ -1151,12 +1151,12 @@ JOGL10__m_glTexEnvfv_4__pIIAI ← {𝕊 ⟨this, p_target, p_pname, p_params, p_
     l_pname ↩ p_pname
     l_params ↩ p_params
     l_offset ↩ p_offset
-    (Jm_glTexEnvfv_4__hIIAI ⟨(JOGL10__uget_gl10 ⟨this⟩), l_target, l_pname, l_params, l_offset⟩)
+    (Jm_glTexEnvfv_4__hIIAI__xint_int_floatA_int ⟨(JOGL10__uget_gl10 ⟨this⟩), l_target, l_pname, l_params, l_offset⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glTexEnvfv_3__pIIO ← {𝕊 ⟨this, p_target, p_pname, p_params⟩:
+JOGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer ← {𝕊 ⟨this, p_target, p_pname, p_params⟩:
   l_target ← 0
   l_pname ← 0
   l_params ← 0
@@ -1165,12 +1165,12 @@ JOGL10__m_glTexEnvfv_3__pIIO ← {𝕊 ⟨this, p_target, p_pname, p_params⟩:
     l_target ↩ p_target
     l_pname ↩ p_pname
     l_params ↩ p_params
-    (Jm_glTexEnvfv_3__hIIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_target, l_pname, l_params⟩)
+    (Jm_glTexEnvfv_3__hIIO__xint_int_FloatBuffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_target, l_pname, l_params⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glTexImage2D_9__pIIIIIIIIO ← {𝕊 ⟨this, p_target, p_level, p_internalformat, p_width, p_height, p_border, p_format, p_type, p_pixels⟩:
+JOGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer ← {𝕊 ⟨this, p_target, p_level, p_internalformat, p_width, p_height, p_border, p_format, p_type, p_pixels⟩:
   l_target ← 0
   l_level ← 0
   l_internalformat ← 0
@@ -1191,7 +1191,7 @@ JOGL10__m_glTexImage2D_9__pIIIIIIIIO ← {𝕊 ⟨this, p_target, p_level, p_int
     l_format ↩ p_format
     l_type ↩ p_type
     l_pixels ↩ p_pixels
-    (Jm_glTexImage2D_9__hIIIIIIIIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_format, l_type, l_pixels⟩)
+    (Jm_glTexImage2D_9__hIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_format, l_type, l_pixels⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1224,7 +1224,7 @@ JOGL10__m_glTexParameteri_3__pIII ← {𝕊 ⟨this, p_target, p_pname, p_param�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glTexSubImage2D_9__pIIIIIIIIO ← {𝕊 ⟨this, p_target, p_level, p_xoffset, p_yoffset, p_width, p_height, p_format, p_type, p_pixels⟩:
+JOGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer ← {𝕊 ⟨this, p_target, p_level, p_xoffset, p_yoffset, p_width, p_height, p_format, p_type, p_pixels⟩:
   l_target ← 0
   l_level ← 0
   l_xoffset ← 0
@@ -1245,7 +1245,7 @@ JOGL10__m_glTexSubImage2D_9__pIIIIIIIIO ← {𝕊 ⟨this, p_target, p_level, p_
     l_format ↩ p_format
     l_type ↩ p_type
     l_pixels ↩ p_pixels
-    (Jm_glTexSubImage2D_9__hIIIIIIIIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_type, l_pixels⟩)
+    (Jm_glTexSubImage2D_9__hIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_type, l_pixels⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1264,7 +1264,7 @@ JOGL10__m_glTranslatef_3__pDDD ← {𝕊 ⟨this, p_x, p_y, p_z⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-JOGL10__m_glVertexPointer_4__pIIIO ← {𝕊 ⟨this, p_size, p_type, p_stride, p_pointer⟩:
+JOGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer ← {𝕊 ⟨this, p_size, p_type, p_stride, p_pointer⟩:
   l_size ← 0
   l_type ← 0
   l_stride ← 0
@@ -1275,7 +1275,7 @@ JOGL10__m_glVertexPointer_4__pIIIO ← {𝕊 ⟨this, p_size, p_type, p_stride, 
     l_type ↩ p_type
     l_stride ↩ p_stride
     l_pointer ↩ p_pointer
-    (Jm_glVertexPointer_4__hIIIO ⟨(JOGL10__uget_gl10 ⟨this⟩), l_size, l_type, l_stride, l_pointer⟩)
+    (Jm_glVertexPointer_4__hIIIO__xint_int_int_Buffer ⟨(JOGL10__uget_gl10 ⟨this⟩), l_size, l_type, l_stride, l_pointer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

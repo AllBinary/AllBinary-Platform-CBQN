@@ -62,14 +62,14 @@ FullScreenUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (FullScreenUtil__clinit ⟨⟩)
   (FullScreenUtil__sget_instance ⟨⟩)
 }
-FullScreenUtil__m_initOnRun_2__pOO ← {𝕊 ⟨this, p_fullScreenInterface, p_commandListener⟩:
+FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener ← {𝕊 ⟨this, p_fullScreenInterface, p_commandListener⟩:
   l_fullScreenInterface ← 0
   l_commandListener ← 0
   l_fullScreenInterface ↩ p_fullScreenInterface
   l_commandListener ↩ p_commandListener
   0
 }
-FullScreenUtil__m_init_1__pO ← {𝕊 ⟨this, p_fullScreenInterface⟩:
+FullScreenUtil__m_init_1__pO__xCanvas ← {𝕊 ⟨this, p_fullScreenInterface⟩:
   l_fullScreenInterface ← 0
   l_fullScreenInterface ↩ p_fullScreenInterface
   0
@@ -79,7 +79,7 @@ FullScreenUtil__m_isScreenChange_1__pZ ← {𝕊 ⟨this, p_isFullScreen⟩:
   l_isFullScreen ↩ p_isFullScreen
   0
 }
-FullScreenUtil__m_isScreenChangeCanvas_1__pO ← {𝕊 ⟨this, p_fullScreenInterface⟩:
+FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas ← {𝕊 ⟨this, p_fullScreenInterface⟩:
   l_fullScreenInterface ← 0
   l_fullScreenInterface ↩ p_fullScreenInterface
   (Jm_isScreenChange_1__hZ ⟨this, (Jm_isFullScreenMode_0 ⟨l_fullScreenInterface⟩)⟩)

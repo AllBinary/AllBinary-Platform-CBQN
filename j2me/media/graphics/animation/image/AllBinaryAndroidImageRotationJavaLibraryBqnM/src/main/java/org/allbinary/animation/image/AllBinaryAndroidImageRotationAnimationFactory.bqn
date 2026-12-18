@@ -187,9 +187,9 @@ AllBinaryAndroidImageRotationAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨
     l_instanceId ↩ p_instanceId
     l_canvasImage ↩ (Jm_getCanvasImage_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    l_scaledImage ↩ (Jm_createImage_5__hOIIII ⟨(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil ⟨this⟩), l_canvasImage, (Jgetf_width ⟨(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩), (Jgetf_height ⟨(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩), (Jgetf_scaleWidth ⟨(AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties ⟨this⟩)⟩), (Jgetf_scaleHeight ⟨(AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties ⟨this⟩)⟩)⟩)
+    l_scaledImage ↩ (Jm_createImage_5__hOIIII__xImage_int_int_int_int ⟨(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil ⟨this⟩), l_canvasImage, (Jgetf_width ⟨(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩), (Jgetf_height ⟨(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩), (Jgetf_scaleWidth ⟨(AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties ⟨this⟩)⟩), (Jgetf_scaleHeight ⟨(AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_copyOfScaledImage ↩ (Jm_createImage_1__hO ⟨(ImageCopyUtil__s_getInstance_0 ⟨⟩), l_scaledImage⟩)
+    l_copyOfScaledImage ↩ (Jm_createImage_1__hO__xImage ⟨(ImageCopyUtil__s_getInstance_0 ⟨⟩), l_scaledImage⟩)
     "jR" ! 0 = jexc
     (((Jgetf_dx ⟨(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩) ≠ 0) ◶ ⟨{𝕤 ⋄ ((Jgetf_dy ⟨(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor ⟨this⟩)⟩) ≠ 0)}, 1⟩ @) ◶ ⟨{𝕤
       (AllBinaryFlickerAndroidImageRotationAnimation__new_5 ⟨l_scaledImage, l_copyOfScaledImage, (AngleInfo__s_getInstance_1__hI ⟨(AllBinaryAndroidImageRotationAnimationFactory__uget_angleIncrement ⟨this⟩)⟩), (Jgetf_TOTAL_ANGLE ⟨(AngleFactory__s_getInstance_0 ⟨⟩)⟩), (Jm_getOrCreateInstance_0 ⟨(AllBinaryAndroidImageRotationAnimationFactory__uget_animationBehaviorFactory ⟨this⟩)⟩)⟩)

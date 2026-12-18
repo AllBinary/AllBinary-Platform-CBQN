@@ -117,7 +117,7 @@ RootStoreCategoryProperties__init_b_2 ← {𝕊 ⟨this, p_transformInfoInterfac
     "jR" ! 0 = jexc
     (RootStoreCategoryProperties__initFields ⟨this⟩)
     (RootStoreCategoryProperties__uset_transformInfoInterface ⟨this, l_transformInfoInterface⟩)
-    l_categoryPath ↩ (CategoryUtil__s_getNameFromNode_1__hO ⟨l_node⟩)
+    l_categoryPath ↩ (CategoryUtil__s_getNameFromNode_1__hO__xNode ⟨l_node⟩)
     "jR" ! 0 = jexc
     (RootStoreCategoryProperties__uset_abPath ⟨this, (AbPath__new_2 ⟨l_categoryPath, (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -203,7 +203,7 @@ RootStoreCategoryProperties__m_initPath_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (RootStoreCategoryProperties__uset_webAppAbPath ⟨this, (AbPath__new_2 ⟨(Jr_concat ⟨(Jr_strOf ⟨(Jm_getContextPath_0 ⟨l_httpServletRequest⟩)⟩), l_postPath⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setRootFilePath_1__hO ⟨this, (AbPath__new_2 ⟨(Jr_concat ⟨(URLGLOBALS__s_getMainPath_0 ⟨⟩), l_postPath⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+    (Jm_setRootFilePath_1__hO__xAbPath ⟨this, (AbPath__new_2 ⟨(Jr_concat ⟨(URLGLOBALS__s_getMainPath_0 ⟨⟩), l_postPath⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -217,13 +217,13 @@ RootStoreCategoryProperties__m_isRoot_0 ← {𝕊 ⟨this⟩:
 RootStoreCategoryProperties__m_getKey_0 ← {𝕊 ⟨this⟩:
   (Jm_getValue_0 ⟨this⟩)
 }
-RootStoreCategoryProperties__m_setPath_1__pO ← {𝕊 ⟨this, p_path⟩:
+RootStoreCategoryProperties__m_setPath_1__pO__xAbPath ← {𝕊 ⟨this, p_path⟩:
   l_path ← 0
   l_path ↩ p_path
   (RootStoreCategoryProperties__uset_abPath ⟨this, l_path⟩)
   0
 }
-RootStoreCategoryProperties__m_setRootFilePath_1__pO ← {𝕊 ⟨this, p_value⟩:
+RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
   (RootStoreCategoryProperties__uset_fileAbPath ⟨this, l_value⟩)
@@ -238,7 +238,7 @@ RootStoreCategoryProperties__m_getValue_0 ← {𝕊 ⟨this⟩:
 RootStoreCategoryProperties__m_getWebAppPath_0 ← {𝕊 ⟨this⟩:
   (RootStoreCategoryProperties__uget_webAppAbPath ⟨this⟩)
 }
-RootStoreCategoryProperties__m_getPath_1__pO ← {𝕊 ⟨this, p_categoryHierarchyInterface⟩:
+RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface ← {𝕊 ⟨this, p_categoryHierarchyInterface⟩:
   l_categoryHierarchyInterface ← 0
   l_categoryHierarchyInterface ↩ p_categoryHierarchyInterface
   (RootStoreCategoryProperties__uget_abPath ⟨this⟩)
@@ -280,7 +280,7 @@ RootStoreCategoryProperties__m_toVector_0 ← {𝕊 ⟨this⟩:
 RootStoreCategoryProperties__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-RootStoreCategoryProperties__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

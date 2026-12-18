@@ -62,14 +62,14 @@ VectorUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (VectorUtil__clinit ⟨⟩)
   (VectorUtil__sget_instance ⟨⟩)
 }
-VectorUtil__m_getSize_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+VectorUtil__m_getSize_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_vector ← 0
   l_anyType ↩ p_anyType
   l_vector ↩ l_anyType
   (Jm_size_0 ⟨l_vector⟩)
 }
-VectorUtil__m_elementAt_2__pOI ← {𝕊 ⟨this, p_anyType, p_index⟩:
+VectorUtil__m_elementAt_2__pOI__xAny_int ← {𝕊 ⟨this, p_anyType, p_index⟩:
   l_anyType ← 0
   l_index ← 0
   l_vector ← 0

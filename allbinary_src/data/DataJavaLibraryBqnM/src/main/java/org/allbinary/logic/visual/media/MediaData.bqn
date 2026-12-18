@@ -77,7 +77,7 @@ MediaData__m_getType_0 ← {𝕊 ⟨this⟩:
 MediaData__m_getExtension_0 ← {𝕊 ⟨this⟩:
   (MediaData__uget_extension ⟨this⟩)
 }
-MediaData__m_isConvertableTo_1__pO ← {𝕊 ⟨this, p_mediaData⟩:
+MediaData__m_isConvertableTo_1__pO__xMediaData ← {𝕊 ⟨this, p_mediaData⟩:
   l_mediaData ← 0
   l_mediaData ↩ p_mediaData
   ((=´ ⟨this, (Jgetf_GIF ⟨(MediaDataFactory__s_getInstance_0 ⟨⟩)⟩)⟩) ◶ ⟨0, {𝕤 ⋄ (=´ ⟨l_mediaData, (Jgetf_JPG ⟨(MediaDataFactory__s_getInstance_0 ⟨⟩)⟩)⟩)}⟩ @) ◶ ⟨{𝕤

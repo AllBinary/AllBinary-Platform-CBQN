@@ -38,7 +38,7 @@ ContextTransformer__init_2 ← {𝕊 ⟨this, p_abeClientInformation, p_transfor
     (BasicTransformer__init_2 ⟨this, l_abeClientInformation, l_transformInfoInterface⟩)
     "jR" ! 0 = jexc
     (ContextTransformer__initFields ⟨this⟩)
-    (Jm_setURIResolver_1__hO ⟨this, (ContextUriResolver__new_1 ⟨(Jm_getURIResolver_0 ⟨this⟩)⟩)⟩)
+    (Jm_setURIResolver_1__hO__xURIResolver ⟨this, (ContextUriResolver__new_1 ⟨(Jm_getURIResolver_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -93,7 +93,7 @@ LogoValidation__init_b_1 ← {𝕊 ⟨this, p_hashMap⟩:
     "jR" ! 0 = jexc
     (LogoValidation__initFields ⟨this⟩)
     (LogoValidation__uset_isFile ⟨this, 1⟩)
-    (Jm_getFormData_1__hO ⟨this, l_hashMap⟩)
+    (Jm_getFormData_1__hO__xHashMap ⟨this, l_hashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -109,7 +109,7 @@ LogoValidation__new_b_1 ← {𝕊 ⟨p_hashMap⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogoValidation__m_getFormData_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+LogoValidation__m_getFormData_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_stringBuffer ← 0
   jrval ← 0
@@ -260,7 +260,7 @@ LogoValidation__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 LogoValidation__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-LogoValidation__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+LogoValidation__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0
@@ -290,7 +290,7 @@ LogoValidation__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogoValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+LogoValidation__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   jrval ← 0
@@ -298,7 +298,7 @@ LogoValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     l_document ↩ p_document
     l_hashMap ↩ (Jm_toHashMap_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (ModDomHelper__s_createNameValueNodes_3__hOSO ⟨l_document, (Jgetf_NAME ⟨(LogoData__s_getInstance_0 ⟨⟩)⟩), l_hashMap⟩)
+    (ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (Jgetf_NAME ⟨(LogoData__s_getInstance_0 ⟨⟩)⟩), l_hashMap⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 LogoValidation__m_processLogoFile_0 ← {𝕊 ⟨this⟩:

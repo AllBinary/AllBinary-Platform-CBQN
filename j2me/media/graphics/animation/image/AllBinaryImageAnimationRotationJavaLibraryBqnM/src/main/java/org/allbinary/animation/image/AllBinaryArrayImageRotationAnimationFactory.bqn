@@ -130,7 +130,7 @@ AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨th
   l_size ← 0
   l_image ← 0
   l_index ← 0
-  jfirst_N74391 ← 0
+  jfirst_N74418 ← 0
   jrval ← 0
   {𝕤
     l_instanceId ↩ p_instanceId
@@ -140,22 +140,22 @@ AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨th
     l_image ↩ (Jm_getImage_0 ⟨this⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N74391 ↩ 1
+    jfirst_N74418 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N74391)) @
-    jfirst_N74391 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N74418)) @
+    jfirst_N74418 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
-          (Jr_aset ⟨l_scaledImageArray, l_index, (Jm_createImage_5__hOIIII ⟨(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil ⟨this⟩), l_image, (Jm_getWidth_0 ⟨l_image⟩), (Jm_getHeight_0 ⟨l_image⟩), (Jgetf_scaleWidth ⟨(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties ⟨this⟩)⟩), (Jgetf_scaleHeight ⟨(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties ⟨this⟩)⟩)⟩)⟩)
+          (Jr_aset ⟨l_scaledImageArray, l_index, (Jm_createImage_5__hOIIII__xImage_int_int_int_int ⟨(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil ⟨this⟩), l_image, (Jm_getWidth_0 ⟨l_image⟩), (Jm_getHeight_0 ⟨l_image⟩), (Jgetf_scaleWidth ⟨(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties ⟨this⟩)⟩), (Jgetf_scaleHeight ⟨(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties ⟨this⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74391)) @
-            jfirst_N74391 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N74418)) @
+            jfirst_N74418 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -170,7 +170,7 @@ AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨th
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA ← {𝕊 ⟨this, p_imageArray⟩:
+AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA ← {𝕊 ⟨this, p_imageArray⟩:
   l_imageArray ← 0
   l_imageArray ↩ p_imageArray
   (AllBinaryArrayImageRotationAnimationFactory__uset_imageArray ⟨this, l_imageArray⟩)

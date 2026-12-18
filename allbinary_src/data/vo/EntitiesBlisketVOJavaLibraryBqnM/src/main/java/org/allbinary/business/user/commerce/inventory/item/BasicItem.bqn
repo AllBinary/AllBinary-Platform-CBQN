@@ -98,7 +98,7 @@ BasicItem__init_1 ← {𝕊 ⟨this, p_itemHashMap⟩:
     "jR" ! 0 = jexc
     (BasicItem__uset_customs ⟨this, (Jm_get_1__hS ⟨l_itemHashMap, (Jgetf_CUSTOMS ⟨(BasicItem__uget_basicItemData ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setDownloads_1__hO ⟨this, (Jm_get_1__hS ⟨l_itemHashMap, (Jgetf_DOWNLOADS ⟨(BasicItem__uget_basicItemData ⟨this⟩)⟩)⟩)⟩)
+    (Jm_setDownloads_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_itemHashMap, (Jgetf_DOWNLOADS ⟨(BasicItem__uget_basicItemData ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (BasicItem__uset_groups ⟨this, (Jm_get_1__hS ⟨l_itemHashMap, (Jgetf_GROUPS ⟨(BasicItem__uget_basicItemData ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -302,7 +302,7 @@ BasicItem__m_setLastModified_1__pS ← {𝕊 ⟨this, p_value⟩:
   (BasicItem__uset_lastModified ⟨this, l_value⟩)
   0
 }
-BasicItem__m_setPrice_1__pO ← {𝕊 ⟨this, p_value⟩:
+BasicItem__m_setPrice_1__pO__xMoney ← {𝕊 ⟨this, p_value⟩:
   l_value ← 0
   l_value ↩ p_value
   (BasicItem__uset_price ⟨this, l_value⟩)

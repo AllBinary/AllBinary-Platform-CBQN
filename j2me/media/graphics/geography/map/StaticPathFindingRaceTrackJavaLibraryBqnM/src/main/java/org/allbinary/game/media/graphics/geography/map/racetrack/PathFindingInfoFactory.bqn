@@ -63,7 +63,7 @@ PathFindingInfoFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA ← {𝕊 ⟨this, p_geographicMapInterface, p_graphArray⟩:
+PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA ← {𝕊 ⟨this, p_geographicMapInterface, p_graphArray⟩:
   l_geographicMapInterface ← 0
   l_graphArray ← 0
   l_commonStrings ← 0
@@ -80,7 +80,7 @@ PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA ← {𝕊 ⟨this, p
     "jR" ! 0 = jexc
     (Jm_init_0 ⟨(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_init_3__hOOA ⟨this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray⟩)
+    (Jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA ⟨this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray⟩)
     "jR" ! 0 = jexc
     l_pathFindingInfo
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

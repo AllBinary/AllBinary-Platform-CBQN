@@ -78,11 +78,11 @@ EmailServerConfiguration__init_1 ← {𝕊 ⟨this, p_hashMap⟩:
       (Jm_putF_3__hSOS ⟨(EmailServerConfiguration__uget_logUtil ⟨this⟩), (Jgetf_START ⟨l_commonStrings⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_a6c731f7b7f9fad4"⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_EMAILLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-    (Jm_setAccountName_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (EmailServerConfigurationData__sget_ACCOUNT ⟨⟩)⟩)⟩)
+    (Jm_setAccountName_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (EmailServerConfigurationData__sget_ACCOUNT ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setPassword_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (EmailServerConfigurationData__sget_PASSWORD ⟨⟩)⟩)⟩)
+    (Jm_setPassword_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (EmailServerConfigurationData__sget_PASSWORD ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setSmtpServer_1__hO ⟨this, (Jm_get_1__hS ⟨l_hashMap, (EmailServerConfigurationData__sget_SERVER ⟨⟩)⟩)⟩)
+    (Jm_setSmtpServer_1__hO__xString ⟨this, (Jm_get_1__hS ⟨l_hashMap, (EmailServerConfigurationData__sget_SERVER ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_log_0 ⟨this⟩)
     "jR" ! 0 = jexc

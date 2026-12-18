@@ -64,13 +64,13 @@ WorkFlowEntity__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkFlowEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
+WorkFlowEntity__m_insert_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_values ↩ p_values
-    (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+    (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -81,7 +81,7 @@ WorkFlowEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
           "jB" ! 0
-            (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+            (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -119,7 +119,7 @@ WorkFlowEntity__m_delete_2__pSS ← {𝕊 ⟨this, p_name, p_storeName⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (AbSqlBean__m_deleteWhere_1__hO ⟨this, l_keysAndValues⟩)
+          (AbSqlBean__m_deleteWhere_1__hO__xHashMap ⟨this, l_keysAndValues⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -169,7 +169,7 @@ WorkFlowEntity__m_get_2__pSS ← {𝕊 ⟨this, p_name, p_storeName⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_hashMap ↩ (AbSqlBean__m_getRow_1__hO ⟨this, l_keysAndValues⟩)
+          l_hashMap ↩ (AbSqlBean__m_getRow_1__hO__xHashMap ⟨this, l_keysAndValues⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -231,7 +231,7 @@ WorkFlowEntity__m_get_1__pS ← {𝕊 ⟨this, p_storeName⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_hashMapVector ↩ (AbSqlBean__m_getRows_1__hO ⟨this, l_keysAndValues⟩)
+          l_hashMapVector ↩ (AbSqlBean__m_getRows_1__hO__xHashMap ⟨this, l_keysAndValues⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -253,7 +253,7 @@ WorkFlowEntity__m_get_1__pS ← {𝕊 ⟨this, p_storeName⟩:
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 {𝕤
-                  (Jm_add_1__hU ⟨l_workFlowsVector, (Jm_getInstance_2__hOO ⟨(DbWorkFlowFactory__s_getInstance_0 ⟨⟩), (WorkFlowEntity__uget_abeClientInformation ⟨this⟩), l_workFlowHashMap⟩)⟩)
+                  (Jm_add_1__hU ⟨l_workFlowsVector, (Jm_getInstance_2__hOO__xAbeClientInformationInterface_HashMap ⟨(DbWorkFlowFactory__s_getInstance_0 ⟨⟩), (WorkFlowEntity__uget_abeClientInformation ⟨this⟩), l_workFlowHashMap⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -291,7 +291,7 @@ WorkFlowEntity__m_get_1__pS ← {𝕊 ⟨this, p_storeName⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-WorkFlowEntity__m_update_1__pO ← {𝕊 ⟨this, p_updatedValues⟩:
+WorkFlowEntity__m_update_1__pO__xHashMap ← {𝕊 ⟨this, p_updatedValues⟩:
   l_updatedValues ← 0
   l_wherekeysAndValues ← 0
   l_e ← 0
@@ -302,15 +302,15 @@ WorkFlowEntity__m_update_1__pO ← {𝕊 ⟨this, p_updatedValues⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_put_2__hSO ⟨l_wherekeysAndValues, (Jgetf_NAME ⟨(WorkFlowData__s_getInstance_0 ⟨⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_NAME ⟨(WorkFlowData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+          (Jm_put_2__hSO__xString_String ⟨l_wherekeysAndValues, (Jgetf_NAME ⟨(WorkFlowData__s_getInstance_0 ⟨⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_NAME ⟨(WorkFlowData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_put_2__hSO ⟨l_wherekeysAndValues, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+          (Jm_put_2__hSO__xString_String ⟨l_wherekeysAndValues, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩), (Jm_get_1__hS ⟨l_updatedValues, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (AbSqlBean__m_updateWhere_2__hOO ⟨this, l_wherekeysAndValues, l_updatedValues⟩)
+          (AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap ⟨this, l_wherekeysAndValues, l_updatedValues⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

@@ -58,7 +58,7 @@ InterfaceCastProxy__s_newInstance_1__pO ← {𝕊 ⟨p_anyType⟩:
   l_anyType ↩ p_anyType
   (Proxy__s_newProxyInstance_3__hUUO ⟨(Jm_getClassLoader_0 ⟨(Jr_classNameOf ⟨l_anyType⟩)⟩), (Jm_getInterfaces_0 ⟨(Jr_classNameOf ⟨l_anyType⟩)⟩), (InterfaceCastProxy__new_1 ⟨l_anyType⟩)⟩)
 }
-InterfaceCastProxy__m_invoke_3__pOOA ← {𝕊 ⟨this, p_proxyObject, p_proxyMethod, p_proxyArgs⟩:
+InterfaceCastProxy__m_invoke_3__pOOA__xAny_Method_AnyA ← {𝕊 ⟨this, p_proxyObject, p_proxyMethod, p_proxyArgs⟩:
   l_proxyObject ← 0
   l_proxyMethod ← 0
   l_proxyArgs ← 0

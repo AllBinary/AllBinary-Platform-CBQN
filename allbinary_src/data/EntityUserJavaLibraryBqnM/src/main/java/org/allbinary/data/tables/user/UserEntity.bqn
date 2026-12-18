@@ -72,13 +72,13 @@ UserEntity__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
+UserEntity__m_insert_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_values ↩ p_values
-    (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+    (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -89,7 +89,7 @@ UserEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
           "jB" ! 0
-            (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+            (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -109,14 +109,14 @@ UserEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
 UserEntity__m_getAdministrators_0 ← {𝕊 ⟨this⟩:
   (Jm_getUsersWithRole_1__hU ⟨this, (Jgetf_ADMINISTRATOR ⟨(UserRoleFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
 }
-UserEntity__m_getStoreManagers_1__pO ← {𝕊 ⟨this, p_storeFrontInterface⟩:
+UserEntity__m_getStoreManagers_1__pO__xStoreFrontInterface ← {𝕊 ⟨this, p_storeFrontInterface⟩:
   l_storeFrontInterface ← 0
   l_keysAndValues ← 0
   l_usersVector ← 0
   l_usersHashMapVector ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N79182 ← 0
+  jfirst_N79284 ← 0
   l_userHashMap ← 0
   jrval ← 0
   {𝕤
@@ -129,16 +129,16 @@ UserEntity__m_getStoreManagers_1__pO ← {𝕊 ⟨this, p_storeFrontInterface⟩
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_keysAndValues, (UserData__sget_PERMISSIONS ⟨⟩), (Jm_getName_0 ⟨l_storeFrontInterface⟩)⟩)
     "jR" ! 0 = jexc
-    l_usersHashMapVector ↩ (AbSqlBean__m_getRows_1__hO ⟨this, l_keysAndValues⟩)
+    l_usersHashMapVector ↩ (AbSqlBean__m_getRows_1__hO__xHashMap ⟨this, l_keysAndValues⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨l_usersHashMapVector⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
-    jfirst_N79182 ↩ 1
+    jfirst_N79284 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N79182)) @
-    jfirst_N79182 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N79284)) @
+    jfirst_N79284 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -147,15 +147,15 @@ UserEntity__m_getStoreManagers_1__pO ← {𝕊 ⟨this, p_storeFrontInterface⟩
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_add_1__hO ⟨l_usersVector, (User__new_1 ⟨l_userHashMap⟩)⟩)
+            (Jm_add_1__hO__xUser ⟨l_usersVector, (User__new_1 ⟨l_userHashMap⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(l_userHashMap ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N79182)) @
-            jfirst_N79182 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79284)) @
+            jfirst_N79284 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -167,14 +167,14 @@ UserEntity__m_getStoreManagers_1__pO ← {𝕊 ⟨this, p_storeFrontInterface⟩
 UserEntity__m_getCustomers_0 ← {𝕊 ⟨this⟩:
   (Jm_getUsersWithRole_1__hU ⟨this, (Jgetf_CUSTOMER ⟨(UserRoleFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
 }
-UserEntity__m_getUsersWithRole_1__pO ← {𝕊 ⟨this, p_userRole⟩:
+UserEntity__m_getUsersWithRole_1__pO__xUserRole ← {𝕊 ⟨this, p_userRole⟩:
   l_userRole ← 0
   l_keysAndValues ← 0
   l_usersVector ← 0
   l_usersHashMapVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N79792 ← 0
+  jfirst_N79894 ← 0
   l_userHashMap ← 0
   jrval ← 0
   {𝕤
@@ -185,16 +185,16 @@ UserEntity__m_getUsersWithRole_1__pO ← {𝕊 ⟨this, p_userRole⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_keysAndValues, (Jm_toString_0 ⟨(UserRoleData__sget_NAME ⟨⟩)⟩), (Jm_toString_0 ⟨l_userRole⟩)⟩)
     "jR" ! 0 = jexc
-    l_usersHashMapVector ↩ (AbSqlBean__m_getRows_1__hO ⟨this, l_keysAndValues⟩)
+    l_usersHashMapVector ↩ (AbSqlBean__m_getRows_1__hO__xHashMap ⟨this, l_keysAndValues⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨l_usersHashMapVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N79792 ↩ 1
+    jfirst_N79894 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N79792)) @
-    jfirst_N79792 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N79894)) @
+    jfirst_N79894 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -203,15 +203,15 @@ UserEntity__m_getUsersWithRole_1__pO ← {𝕊 ⟨this, p_userRole⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_add_1__hO ⟨l_usersVector, (User__new_1 ⟨l_userHashMap⟩)⟩)
+            (Jm_add_1__hO__xUser ⟨l_usersVector, (User__new_1 ⟨l_userHashMap⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(l_userHashMap ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N79792)) @
-            jfirst_N79792 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79894)) @
+            jfirst_N79894 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -220,14 +220,14 @@ UserEntity__m_getUsersWithRole_1__pO ← {𝕊 ⟨this, p_userRole⟩:
     l_usersVector
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserEntity__m_getUsers_1__pO ← {𝕊 ⟨this, p_storeFrontInterface⟩:
+UserEntity__m_getUsers_1__pO__xStoreFrontInterface ← {𝕊 ⟨this, p_storeFrontInterface⟩:
   l_storeFrontInterface ← 0
   l_keysAndValues ← 0
   l_usersVector ← 0
   l_usersHashMapVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N80319 ← 0
+  jfirst_N80421 ← 0
   l_userHashMap ← 0
   jrval ← 0
   {𝕤
@@ -238,16 +238,16 @@ UserEntity__m_getUsers_1__pO ← {𝕊 ⟨this, p_storeFrontInterface⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_keysAndValues, (Jgetf_NAME ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩), (Jm_getName_0 ⟨l_storeFrontInterface⟩)⟩)
     "jR" ! 0 = jexc
-    l_usersHashMapVector ↩ (AbSqlBean__m_getRows_1__hO ⟨this, l_keysAndValues⟩)
+    l_usersHashMapVector ↩ (AbSqlBean__m_getRows_1__hO__xHashMap ⟨this, l_keysAndValues⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨l_usersHashMapVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N80319 ↩ 1
+    jfirst_N80421 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N80319)) @
-    jfirst_N80319 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N80421)) @
+    jfirst_N80421 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -256,15 +256,15 @@ UserEntity__m_getUsers_1__pO ← {𝕊 ⟨this, p_storeFrontInterface⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_add_1__hO ⟨l_usersVector, (User__new_1 ⟨l_userHashMap⟩)⟩)
+            (Jm_add_1__hO__xUser ⟨l_usersVector, (User__new_1 ⟨l_userHashMap⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(l_userHashMap ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N80319)) @
-            jfirst_N80319 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N80421)) @
+            jfirst_N80421 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -284,12 +284,12 @@ UserEntity__m_getUser_1__pS ← {𝕊 ⟨this, p_userName⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_row, (UserData__sget_USERNAME ⟨⟩), l_userName⟩)
     "jR" ! 0 = jexc
-    l_userHashMap ↩ (AbSqlBean__m_getRow_1__hO ⟨this, l_row⟩)
+    l_userHashMap ↩ (AbSqlBean__m_getRow_1__hO__xHashMap ⟨this, l_row⟩)
     "jR" ! 0 = jexc
     (l_userHashMap ≠ 0) ◶ ⟨{𝕤
       0
     }, {𝕤
-      (CreateUserFactory__s_getInstance_1__hO ⟨l_userHashMap⟩)
+      (CreateUserFactory__s_getInstance_1__hO__xHashMap ⟨l_userHashMap⟩)
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -465,14 +465,14 @@ UserEntity__m_login_2__pSS ← {𝕊 ⟨this, p_userName, p_password⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UserEntity__m_update_2__pSO ← {𝕊 ⟨this, p_userName, p_updatedValues⟩:
+UserEntity__m_update_2__pSO__xString_HashMap ← {𝕊 ⟨this, p_userName, p_updatedValues⟩:
   l_userName ← 0
   l_updatedValues ← 0
   jrval ← 0
   {𝕤
     l_userName ↩ p_userName
     l_updatedValues ↩ p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSSO ⟨this, (UserData__sget_USERNAME ⟨⟩), l_userName, l_updatedValues⟩)
+    (AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap ⟨this, (UserData__sget_USERNAME ⟨⟩), l_userName, l_updatedValues⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

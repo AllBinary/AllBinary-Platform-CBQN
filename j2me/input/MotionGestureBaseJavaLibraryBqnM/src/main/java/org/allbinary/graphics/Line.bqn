@@ -42,9 +42,9 @@ Line__init_2 ← {𝕊 ⟨this, p_p1, p_p2⟩:
     (Line__uset_p1 ⟨this, (Jgetf_ZERO_ZERO ⟨(PointFactory__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Line__uset_p2 ⟨this, (Line__uget_p1 ⟨this⟩)⟩)
-    (Jm_setP1_1__hO ⟨this, l_p1⟩)
+    (Jm_setP1_1__hO__xGPoint ⟨this, l_p1⟩)
     "jR" ! 0 = jexc
-    (Jm_setP2_1__hO ⟨this, l_p2⟩)
+    (Jm_setP2_1__hO__xGPoint ⟨this, l_p2⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -85,7 +85,7 @@ Line__m_getP1_0 ← {𝕊 ⟨this⟩:
 Line__m_getP2_0 ← {𝕊 ⟨this⟩:
   (Line__uget_p2 ⟨this⟩)
 }
-Line__m_setP1_1__pO ← {𝕊 ⟨this, p_p1⟩:
+Line__m_setP1_1__pO__xGPoint ← {𝕊 ⟨this, p_p1⟩:
   l_p1 ← 0
   jrval ← 0
   {𝕤
@@ -96,7 +96,7 @@ Line__m_setP1_1__pO ← {𝕊 ⟨this, p_p1⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Line__m_setP2_1__pO ← {𝕊 ⟨this, p_p2⟩:
+Line__m_setP2_1__pO__xGPoint ← {𝕊 ⟨this, p_p2⟩:
   l_p2 ← 0
   jrval ← 0
   {𝕤

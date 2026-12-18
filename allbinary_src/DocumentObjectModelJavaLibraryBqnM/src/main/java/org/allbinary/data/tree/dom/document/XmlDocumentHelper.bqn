@@ -87,6 +87,7 @@ XmlDocumentHelper__m_createTransformer_2__pIZ ← {𝕊 ⟨this, p_indent, p_ign
   l_ignoreDeclaration ← 0
   l_booleanFactory ← 0
   l_transformerFactory ← 0
+  l_e ← 0
   l_transformer ← 0
   jrval ← 0
   {𝕤
@@ -94,9 +95,22 @@ XmlDocumentHelper__m_createTransformer_2__pIZ ← {𝕊 ⟨this, p_indent, p_ign
     l_ignoreDeclaration ↩ p_ignoreDeclaration
     l_booleanFactory ↩ (BooleanFactory__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_transformerFactory ↩ (TransformerFactory__s_newInstance_0 ⟨⟩)
+    l_transformerFactory ↩ (Jm_newTransformerFactory_0 ⟨(XslHelper__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setAttribute_2__hSI ⟨l_transformerFactory, (XmlDocumentHelper__uget_INDENT_NUMBER ⟨this⟩), l_indent⟩)
+    {𝕤
+      {𝕤
+        (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
+          "jB" ! 0
+            (Jm_setAttribute_2__hSI ⟨l_transformerFactory, (XmlDocumentHelper__uget_INDENT_NUMBER ⟨this⟩), l_indent⟩)
+          1
+        }⟩ @
+      } •_while_ ⊢ 1
+    } _jtryb @
+    {𝕤
+      l_e ↩ jexc
+      jexc ↩ 0
+    }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_IllegalArgumentException⟩))}⟩ @) @
     "jR" ! 0 = jexc
     l_transformer ↩ (Jm_newTransformer_0 ⟨l_transformerFactory⟩)
     "jR" ! 0 = jexc
@@ -123,7 +137,7 @@ XmlDocumentHelper__m_format_1__pS ← {𝕊 ⟨this, p_xmlString⟩:
   l_xmlString ↩ p_xmlString
   (Jm_formatWithTransformer_2__hSO ⟨this, l_xmlString, (Jm_createTransformer_0 ⟨this⟩)⟩)
 }
-XmlDocumentHelper__m_formatWithTransformer_2__pSO ← {𝕊 ⟨this, p_xmlString, p_transformer⟩:
+XmlDocumentHelper__m_formatWithTransformer_2__pSO__xString_Transformer ← {𝕊 ⟨this, p_xmlString, p_transformer⟩:
   l_xmlString ← 0
   l_transformer ← 0
   l_src ← 0
@@ -135,11 +149,11 @@ XmlDocumentHelper__m_formatWithTransformer_2__pSO ← {𝕊 ⟨this, p_xmlString
     l_transformer ↩ p_transformer
     l_src ↩ (InputSource__new_1 ⟨(StringReader__new_1 ⟨l_xmlString⟩)⟩)
     "jR" ! 0 = jexc
-    l_document ↩ (Jm_parse_1__hO ⟨(Jm_newDocumentBuilder_0 ⟨(DocumentBuilderFactory__s_newInstance_0 ⟨⟩)⟩), l_src⟩)
+    l_document ↩ (Jm_parse_1__hO__xInputSource ⟨(Jm_newDocumentBuilder_0 ⟨(DocumentBuilderFactory__s_newInstance_0 ⟨⟩)⟩), l_src⟩)
     "jR" ! 0 = jexc
     l_out ↩ (StringWriter__new_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_transform_2__hOO ⟨l_transformer, (DOMSource__new_1 ⟨l_document⟩), (StreamResult__new_1 ⟨l_out⟩)⟩)
+    (Jm_transform_2__hOO__xDOMSource_StreamResult ⟨l_transformer, (DOMSource__new_1 ⟨l_document⟩), (StreamResult__new_1 ⟨l_out⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_toString_0 ⟨l_out⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -168,7 +182,7 @@ XmlDocumentHelper__s_toString_1__pO ← {𝕊 ⟨p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_copyTransformerFactory ↩ (TransformerFactory__s_newInstance_0 ⟨⟩)
+          l_copyTransformerFactory ↩ (Jm_newTransformerFactory_0 ⟨(XslHelper__s_getInstance_0 ⟨⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -176,7 +190,7 @@ XmlDocumentHelper__s_toString_1__pO ← {𝕊 ⟨p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_transform_2__hOO ⟨l_copyTransformer, l_domSource, l_streamResult⟩)
+          (Jm_transform_2__hOO__xDOMSource_StreamResult ⟨l_copyTransformer, l_domSource, l_streamResult⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

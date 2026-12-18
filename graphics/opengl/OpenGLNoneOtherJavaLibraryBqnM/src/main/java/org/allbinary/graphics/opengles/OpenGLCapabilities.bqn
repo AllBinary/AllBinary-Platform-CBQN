@@ -94,7 +94,7 @@ OpenGLCapabilities__new_0 ← {𝕊 ⟨⟩:
 OpenGLCapabilities__m_isInitialized_0 ← {𝕊 ⟨this⟩:
   1
 }
-OpenGLCapabilities__m_initCapabilities_1__pO ← {𝕊 ⟨this, p_gl⟩:
+OpenGLCapabilities__m_initCapabilities_1__pO__xAny ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_gl ↩ p_gl
   0

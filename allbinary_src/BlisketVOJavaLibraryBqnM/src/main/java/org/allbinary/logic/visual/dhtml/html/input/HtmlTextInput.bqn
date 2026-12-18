@@ -42,9 +42,9 @@ HtmlTextInput__init_4 ← {𝕊 ⟨this, p_before, p_name, p_value, p_after⟩:
     (HtmlLengthInput__init_5 ⟨this, l_before, (Jgetf_TEXT ⟨(HtmlInputData__s_getInstance_0 ⟨⟩)⟩), l_name, l_value, l_after⟩)
     "jR" ! 0 = jexc
     (HtmlTextInput__initFields ⟨this⟩)
-    (HtmlTextInput__u_setSize_1__hO ⟨this, (Integer__new_1 ⟨19⟩)⟩)
+    (HtmlTextInput__u_setSize_1__hO__xInteger ⟨this, (Integer__new_1 ⟨19⟩)⟩)
     "jR" ! 0 = jexc
-    (HtmlTextInput__u_setMaxLength_1__hO ⟨this, (Integer__new_1 ⟨60⟩)⟩)
+    (HtmlTextInput__u_setMaxLength_1__hO__xInteger ⟨this, (Integer__new_1 ⟨60⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

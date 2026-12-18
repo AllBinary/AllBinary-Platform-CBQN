@@ -62,12 +62,12 @@ ActivityFractureUtilAPI1__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ActivityFractureUtilAPI1__clinit ⟨⟩)
   (ActivityFractureUtilAPI1__sget_instance ⟨⟩)
 }
-ActivityFractureUtilAPI1__m_process_1__pO ← {𝕊 ⟨this, p_activity⟩:
+ActivityFractureUtilAPI1__m_process_1__pO__xActivity ← {𝕊 ⟨this, p_activity⟩:
   l_activity ← 0
   l_activity ↩ p_activity
   0
 }
-ActivityFractureUtilAPI1__m_setFullScreen_1__pO ← {𝕊 ⟨this, p_activity⟩:
+ActivityFractureUtilAPI1__m_setFullScreen_1__pO__xActivity ← {𝕊 ⟨this, p_activity⟩:
   l_activity ← 0
   jrval ← 0
   {𝕤

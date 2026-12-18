@@ -69,15 +69,15 @@ GeographicMapEventHandler__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapEventHandler__m_addListener_1__pO ← {𝕊 ⟨this, p_gameLayer⟩:
+GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer ← {𝕊 ⟨this, p_gameLayer⟩:
   l_gameLayer ← 0
   jrval ← 0
   {𝕤
     l_gameLayer ↩ p_gameLayer
     {𝕤
-      (Jm_add_1__hO ⟨(GeographicMapEventHandler__uget_list ⟨this⟩), l_gameLayer⟩)
+      (Jm_add_1__hO__xAllBinaryGameLayer ⟨(GeographicMapEventHandler__uget_list ⟨this⟩), l_gameLayer⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(GeographicMapEventHandler__uget_list ⟨this⟩), l_gameLayer⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xAllBinaryGameLayer ⟨(GeographicMapEventHandler__uget_list ⟨this⟩), l_gameLayer⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -91,28 +91,28 @@ GeographicMapEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapEventHandler__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_remove_1__hO ⟨(GeographicMapEventHandler__uget_list ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_remove_1__hO__xEventListenerInterface ⟨(GeographicMapEventHandler__uget_list ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_removeListener_1__hO ⟨this, l_eventListenerInterface⟩)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 GeographicMapEventHandler__m_fireEvent_0 ← {𝕊 ⟨this⟩:
   l_index ← 0
-  jfirst_N69961 ← 0
+  jfirst_N69976 ← 0
   l_gameLayer ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_index ↩ (Jm_size_0 ⟨(GeographicMapEventHandler__uget_list ⟨this⟩)⟩)
-    jfirst_N69961 ↩ 1
-    jfirst_N69961 ↩ 0
+    jfirst_N69976 ↩ 1
+    jfirst_N69976 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -141,7 +141,7 @@ GeographicMapEventHandler__m_fireEvent_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N69961 ↩ 0
+            jfirst_N69976 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

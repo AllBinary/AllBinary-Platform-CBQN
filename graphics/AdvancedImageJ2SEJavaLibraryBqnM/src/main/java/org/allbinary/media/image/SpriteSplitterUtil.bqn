@@ -84,7 +84,7 @@ SpriteSplitterUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (SpriteSplitterUtil__clinit ⟨⟩)
   (SpriteSplitterUtil__sget_instance ⟨⟩)
 }
-SpriteSplitterUtil__m_process_9__pOIIIIIISO ← {𝕊 ⟨this, p_imageProcessorInput, p_totalFrames, p_totalAnimations, p_widthReduction, p_heightReduction, p_increaseWidth, p_increaseHeight, p_spriteType, p_visitor⟩:
+SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_int_int_int_String_ImageProcessedVisitor ← {𝕊 ⟨this, p_imageProcessorInput, p_totalFrames, p_totalAnimations, p_widthReduction, p_heightReduction, p_increaseWidth, p_increaseHeight, p_spriteType, p_visitor⟩:
   l_imageProcessorInput ← 0
   l_totalFrames ← 0
   l_totalAnimations ← 0
@@ -255,7 +255,7 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO ← {𝕊 ⟨this, p_imageProcessorI
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_setImageUnifierCell_1__hO ⟨l_imageUnifierProperties, l_imageUnifierCell⟩)
+                (Jm_setImageUnifierCell_1__hO__xImageUnifierCell ⟨l_imageUnifierProperties, l_imageUnifierCell⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -305,11 +305,11 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO ← {𝕊 ⟨this, p_imageProcessorI
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
-                      l_generatedBufferedImage ↩ (Jm_getImage_2__hAO ⟨(ImageUnifierUtil__s_getInstance_0 ⟨⟩), l_tempBufferedImageArray, l_imageUnifierProperties⟩)
+                      l_generatedBufferedImage ↩ (Jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties ⟨(ImageUnifierUtil__s_getInstance_0 ⟨⟩), l_tempBufferedImageArray, l_imageUnifierProperties⟩)
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
-                      (Jm_visit_3__hOSI ⟨l_visitor, l_generatedBufferedImage, l_nameEnding, l_index⟩)
+                      (Jm_visit_3__hOSI__xBufferedImage_String_int ⟨l_visitor, l_generatedBufferedImage, l_nameEnding, l_index⟩)
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
@@ -437,7 +437,7 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO ← {𝕊 ⟨this, p_imageProcessorI
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_setImageUnifierCell_1__hO ⟨l_imageUnifierProperties, l_imageUnifierCell⟩)
+            (Jm_setImageUnifierCell_1__hO__xImageUnifierCell ⟨l_imageUnifierProperties, l_imageUnifierCell⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -483,11 +483,11 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO ← {𝕊 ⟨this, p_imageProcessorI
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  l_generatedBufferedImage ↩ (Jm_getImage_2__hAO ⟨(ImageUnifierUtil__s_getInstance_0 ⟨⟩), l_tempBufferedImageArray, l_imageUnifierProperties⟩)
+                  l_generatedBufferedImage ↩ (Jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties ⟨(ImageUnifierUtil__s_getInstance_0 ⟨⟩), l_tempBufferedImageArray, l_imageUnifierProperties⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_visit_3__hOSI ⟨l_visitor, l_generatedBufferedImage, l_nameEnding, l_index⟩)
+                  (Jm_visit_3__hOSI__xBufferedImage_String_int ⟨l_visitor, l_generatedBufferedImage, l_nameEnding, l_index⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @

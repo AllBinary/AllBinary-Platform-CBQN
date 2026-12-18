@@ -49,7 +49,7 @@ RectangleAdjustedAnimation__init_5 ← {𝕊 ⟨this, p_width, p_height, p_offse
     (RectangleAdjustedAnimation__uset_height ⟨this, l_height⟩)
     (RectangleAdjustedAnimation__uset_offsetX ⟨this, l_offsetX⟩)
     (RectangleAdjustedAnimation__uset_offsetY ⟨this, l_offsetY⟩)
-    (Jm_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -68,7 +68,7 @@ RectangleAdjustedAnimation__new_5 ← {𝕊 ⟨p_width, p_height, p_offsetX, p_o
 RectangleAdjustedAnimation__m_nextFrame_0 ← {𝕊 ⟨this⟩:
   0
 }
-RectangleAdjustedAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+RectangleAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -111,12 +111,12 @@ RectangleAdjustedAnimation__m_setOffsetY_1__pI ← {𝕊 ⟨this, p_offsetY⟩:
 RectangleAdjustedAnimation__m_getBasicColorP_0 ← {𝕊 ⟨this⟩:
   (Animation__m_getBasicColorP_0 ⟨this⟩)
 }
-RectangleAdjustedAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+RectangleAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   jrval ← 0
   {𝕤
     l_basicColor ↩ p_basicColor
-    (Animation__m_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (Animation__m_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

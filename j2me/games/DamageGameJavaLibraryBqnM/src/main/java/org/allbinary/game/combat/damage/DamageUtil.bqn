@@ -71,7 +71,7 @@ DamageUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DamageUtil__m_process_2__pOO ← {𝕊 ⟨this, p_damageableInterface, p_damageableInterface2⟩:
+DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface ← {𝕊 ⟨this, p_damageableInterface, p_damageableInterface2⟩:
   l_damageableInterface ← 0
   l_damageableInterface2 ← 0
   jrval ← 0
@@ -83,7 +83,7 @@ DamageUtil__m_process_2__pOO ← {𝕊 ⟨this, p_damageableInterface, p_damagea
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DamageUtil__m_debugDamage_2__pOO ← {𝕊 ⟨this, p_collidableInterfaceCompositeInterface1, p_collidableInterfaceCompositeInterface⟩:
+DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer ← {𝕊 ⟨this, p_collidableInterfaceCompositeInterface1, p_collidableInterfaceCompositeInterface⟩:
   l_collidableInterfaceCompositeInterface1 ← 0
   l_collidableInterfaceCompositeInterface ← 0
   l_collidableDestroyableDamageableLayer ← 0
@@ -111,7 +111,7 @@ DamageUtil__m_debugDamage_2__pOO ← {𝕊 ⟨this, p_collidableInterfaceComposi
       "jR" ! 0 = jexc
       (Jm_appendint_1__hI ⟨l_stringBuffer, l_damage⟩)
       "jR" ! 0 = jexc
-      (Jm_putF_3__hSOS ⟨(DamageUtil__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), l_collidableInterfaceCompositeInterface1, (DamageUtil__uget_COLLIDE ⟨this⟩)⟩)
+      (Jm_putF_3__hSOS__xString_CollidableCompositeLayer_String ⟨(DamageUtil__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), l_collidableInterfaceCompositeInterface1, (DamageUtil__uget_COLLIDE ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(l_damage > 20000) @
     0

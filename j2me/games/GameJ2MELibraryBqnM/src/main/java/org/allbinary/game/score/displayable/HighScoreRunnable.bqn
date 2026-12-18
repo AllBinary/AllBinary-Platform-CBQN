@@ -96,7 +96,7 @@ HighScoreRunnable__m_run_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_onChangeRepaint_1__hO ⟨(Jgetf_repaintBehavior ⟨l_highScoresCanvas⟩), l_highScoresCanvas⟩)
+          (Jm_onChangeRepaint_1__hO__xHighScoresCanvas ⟨(Jgetf_repaintBehavior ⟨l_highScoresCanvas⟩), l_highScoresCanvas⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

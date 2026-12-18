@@ -62,19 +62,19 @@ PreResourceImageUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (PreResourceImageUtil__clinit ⟨⟩)
   (PreResourceImageUtil__sget_instance ⟨⟩)
 }
-PreResourceImageUtil__m_encapsulate_1__pO ← {𝕊 ⟨this, p_image⟩:
+PreResourceImageUtil__m_encapsulate_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_image ↩ p_image
   l_image
 }
-PreResourceImageUtil__m_updateGL_2__pOO ← {𝕊 ⟨this, p_gl, p_image⟩:
+PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image ← {𝕊 ⟨this, p_gl, p_image⟩:
   l_gl ← 0
   l_image ← 0
   l_gl ↩ p_gl
   l_image ↩ p_image
   0
 }
-PreResourceImageUtil__m_update_2__pOO ← {𝕊 ⟨this, p_graphics, p_image⟩:
+PreResourceImageUtil__m_update_2__pOO__xGraphics_Image ← {𝕊 ⟨this, p_graphics, p_image⟩:
   l_graphics ← 0
   l_image ← 0
   l_graphics ↩ p_graphics

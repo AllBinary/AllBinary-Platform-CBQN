@@ -98,11 +98,11 @@ GameCanvasInputProcessor__m_keyPressedByDevice_2__pII ← {𝕊 ⟨this, p_keyCo
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_fireEvent_1__hO ⟨(GameCanvasInputProcessor__uget_downGameKeyEventHandler ⟨this⟩), l_gameKeyEvent⟩)
+            (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(GameCanvasInputProcessor__uget_downGameKeyEventHandler ⟨this⟩), l_gameKeyEvent⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_fireEvent_1__hO ⟨(Jm_getInstanceForDevice_1__hI ⟨(GameCanvasInputProcessor__uget_downGameKeyEventHandler ⟨this⟩), l_deviceId⟩), l_gameKeyEvent⟩)
+            (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(Jm_getInstanceForDevice_1__hI ⟨(GameCanvasInputProcessor__uget_downGameKeyEventHandler ⟨this⟩), l_deviceId⟩), l_gameKeyEvent⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -111,11 +111,11 @@ GameCanvasInputProcessor__m_keyPressedByDevice_2__pII ← {𝕊 ⟨this, p_keyCo
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_fireEventI_1__hO ⟨(GameCanvasInputProcessor__uget_downKeyEventHandler ⟨this⟩), l_keyCodeAsInteger⟩)
+          (Jm_fireEventI_1__hO__xInteger ⟨(GameCanvasInputProcessor__uget_downKeyEventHandler ⟨this⟩), l_keyCodeAsInteger⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_fireEventI_1__hO ⟨(Jm_getInstanceForDevice_1__hI ⟨(GameCanvasInputProcessor__uget_downKeyEventHandler ⟨this⟩), l_deviceId⟩), l_keyCodeAsInteger⟩)
+          (Jm_fireEventI_1__hO__xInteger ⟨(Jm_getInstanceForDevice_1__hI ⟨(GameCanvasInputProcessor__uget_downKeyEventHandler ⟨this⟩), l_deviceId⟩), l_keyCodeAsInteger⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -135,7 +135,7 @@ GameCanvasInputProcessor__m_keyPressedByDevice_2__pII ← {𝕊 ⟨this, p_keyCo
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII ← {𝕊 ⟨this, p_canvas, p_keyCode, p_deviceId⟩:
+GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int ← {𝕊 ⟨this, p_canvas, p_keyCode, p_deviceId⟩:
   l_canvas ← 0
   l_keyCode ← 0
   l_deviceId ← 0
@@ -144,12 +144,12 @@ GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII ← {𝕊 ⟨this, p_can
     l_canvas ↩ p_canvas
     l_keyCode ↩ p_keyCode
     l_deviceId ↩ p_deviceId
-    (Jm_removeGameKeyEvent_4__hOIIZ ⟨this, l_canvas, l_keyCode, l_deviceId, 0⟩)
+    (Jm_removeGameKeyEvent_4__hOIIZ__xCanvas_int_int_boolean ⟨this, l_canvas, l_keyCode, l_deviceId, 0⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ ← {𝕊 ⟨this, p_canvas, p_keyCode, p_deviceId, p_repeated⟩:
+GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean ← {𝕊 ⟨this, p_canvas, p_keyCode, p_deviceId, p_repeated⟩:
   l_canvas ← 0
   l_keyCode ← 0
   l_deviceId ← 0
@@ -164,7 +164,7 @@ GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ ← {𝕊 ⟨this, p_can
     l_keyCode ↩ p_keyCode
     l_deviceId ↩ p_deviceId
     l_repeated ↩ p_repeated
-    l_gameKey ↩ (Jm_getInstanceForCanvas_2__hOI ⟨(GameCanvasInputProcessor__uget_inputToGameKeyMapping ⟨this⟩), l_canvas, l_keyCode⟩)
+    l_gameKey ↩ (Jm_getInstanceForCanvas_2__hOI__xCanvas_int ⟨(GameCanvasInputProcessor__uget_inputToGameKeyMapping ⟨this⟩), l_canvas, l_keyCode⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -175,21 +175,21 @@ GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ ← {𝕊 ⟨this, p_can
             }⍟(jexc ≠ 0) @
           }, {𝕤
             l_gameKeyEventSourceInterface ↩ l_canvas
-            l_gameKeyEvent ↩ (Jm_getInstanceForInput_2__hOO ⟨(GameCanvasInputProcessor__uget_gameKeyEventFactory ⟨this⟩), l_gameKeyEventSourceInterface, l_gameKey⟩)
+            l_gameKeyEvent ↩ (Jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey ⟨(GameCanvasInputProcessor__uget_gameKeyEventFactory ⟨this⟩), l_gameKeyEventSourceInterface, l_gameKey⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_fireEvent_1__hO ⟨(GameCanvasInputProcessor__uget_upGameKeyEventHandler ⟨this⟩), l_gameKeyEvent⟩)
+            (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(GameCanvasInputProcessor__uget_upGameKeyEventHandler ⟨this⟩), l_gameKeyEvent⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_fireEvent_1__hO ⟨(Jm_getInstanceForDevice_1__hI ⟨(GameCanvasInputProcessor__uget_upGameKeyEventHandler ⟨this⟩), l_deviceId⟩), l_gameKeyEvent⟩)
+            (Jm_fireEvent_1__hO__xGameKeyEvent ⟨(Jm_getInstanceForDevice_1__hI ⟨(GameCanvasInputProcessor__uget_upGameKeyEventHandler ⟨this⟩), l_deviceId⟩), l_gameKeyEvent⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⟩ @
           "jB" ! 0
-            l_gameKey ↩ (Jm_getInstanceForCanvas_2__hOI ⟨(GameCanvasInputProcessor__uget_inputToGameKeyMapping ⟨this⟩), l_canvas, l_keyCode⟩)
+            l_gameKey ↩ (Jm_getInstanceForCanvas_2__hOI__xCanvas_int ⟨(GameCanvasInputProcessor__uget_inputToGameKeyMapping ⟨this⟩), l_canvas, l_keyCode⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

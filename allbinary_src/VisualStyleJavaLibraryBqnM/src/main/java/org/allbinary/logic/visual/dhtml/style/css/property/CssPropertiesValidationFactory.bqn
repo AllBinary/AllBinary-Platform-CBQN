@@ -48,11 +48,11 @@ CssPropertiesValidationFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CssPropertiesValidationFactory__s_getInstance_1__pO ← {𝕊 ⟨p_nodeList⟩:
+CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList ← {𝕊 ⟨p_nodeList⟩:
   l_nodeList ← 0
   l_propertiesVector ← 0
   l_index ← 0
-  jfirst_N68124 ← 0
+  jfirst_N69422 ← 0
   l_node ← 0
   l_cssPropertyValidationInterface ← 0
   jrval ← 0
@@ -62,11 +62,11 @@ CssPropertiesValidationFactory__s_getInstance_1__pO ← {𝕊 ⟨p_nodeList⟩:
     l_propertiesVector ↩ (BasicArrayListD__new_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N68124 ↩ 1
+    jfirst_N69422 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N68124)) @
-    jfirst_N68124 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69422)) @
+    jfirst_N69422 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -75,19 +75,19 @@ CssPropertiesValidationFactory__s_getInstance_1__pO ← {𝕊 ⟨p_nodeList⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            l_cssPropertyValidationInterface ↩ (CssPropertyValidationFactory__s_getInstance_1__hO ⟨l_node⟩)
+            l_cssPropertyValidationInterface ↩ (CssPropertyValidationFactory__s_getInstance_1__hO__xNode ⟨l_node⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_add_1__hO ⟨l_propertiesVector, l_cssPropertyValidationInterface⟩)
+            (Jm_add_1__hO__xValidationInterface ⟨l_propertiesVector, l_cssPropertyValidationInterface⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_node⟩), (Jgetf_NAME ⟨(CssPropertyData__s_getInstance_0 ⟨⟩)⟩)⟩) = 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N68124)) @
-            jfirst_N68124 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69422)) @
+            jfirst_N69422 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -96,7 +96,7 @@ CssPropertiesValidationFactory__s_getInstance_1__pO ← {𝕊 ⟨p_nodeList⟩:
     l_propertiesVector
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CssPropertiesValidationFactory__s_getInstance_1__pO ← {𝕊 ⟨p_hashMap⟩:
+CssPropertiesValidationFactory__s_getInstance_1__pO__xHashMap ← {𝕊 ⟨p_hashMap⟩:
   l_hashMap ← 0
   l_styles ← 0
   jrval ← 0

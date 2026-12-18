@@ -79,7 +79,7 @@ LogUtil__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogUtil__m_putL_1__pO ← {𝕊 ⟨this, p_log⟩:
+LogUtil__m_putL_1__pO__xLog ← {𝕊 ⟨this, p_log⟩:
   l_log ← 0
   l_exception ← 0
   l_specialMessage ← 0
@@ -124,7 +124,7 @@ LogUtil__m_putL_1__pO ← {𝕊 ⟨this, p_log⟩:
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟((Jm_getName_0 ⟨l_clazz⟩) ≠ 0) @
-            l_message ↩ (Jm_get_4__hSSSO ⟨(LogUtil__uget_logFormatUtil ⟨this⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
+            l_message ↩ (Jm_get_4__hSSSO__xString_String_String_Any ⟨(LogUtil__uget_logFormatUtil ⟨this⟩), l_className, l_functionName, l_specialMessage, l_exception⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -146,7 +146,7 @@ LogUtil__m_putL_1__pO ← {𝕊 ⟨this, p_log⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogUtil__m_put_4__pSOSO ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName, p_exception⟩:
+LogUtil__m_put_4__pSOSO__xString_Any_String_Any ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName, p_exception⟩:
   l_specialMessage ← 0
   l_anyType ← 0
   l_functionName ← 0

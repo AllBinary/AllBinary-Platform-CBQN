@@ -48,14 +48,14 @@ FrictionProperties__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FrictionProperties__m_friction_2__pOI ← {𝕊 ⟨this, p_velocityProperties, p_nominator⟩:
+FrictionProperties__m_friction_2__pOI__xVelocityProperties_int ← {𝕊 ⟨this, p_velocityProperties, p_nominator⟩:
   l_velocityProperties ← 0
   l_nominator ← 0
   jrval ← 0
   {𝕤
     l_velocityProperties ↩ p_velocityProperties
     l_nominator ↩ p_nominator
-    (Jm_reduce_3__hOII ⟨(DragVelocityBehavior__sget_instance ⟨⟩), l_velocityProperties, l_nominator, (FrictionData__s_getFrictionDenominator_0 ⟨⟩)⟩)
+    (Jm_reduce_3__hOII__xVelocityProperties_int_int ⟨(DragVelocityBehavior__sget_instance ⟨⟩), l_velocityProperties, l_nominator, (FrictionData__s_getFrictionDenominator_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

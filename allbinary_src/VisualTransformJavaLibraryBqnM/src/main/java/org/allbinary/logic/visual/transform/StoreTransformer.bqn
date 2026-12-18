@@ -38,7 +38,7 @@ StoreTransformer__init_2 ← {𝕊 ⟨this, p_abeClientInformation, p_transformI
     (BasicTransformer__init_2 ⟨this, l_abeClientInformation, l_transformInfoInterface⟩)
     "jR" ! 0 = jexc
     (StoreTransformer__initFields ⟨this⟩)
-    (Jm_setURIResolver_1__hO ⟨this, (StoreUriResolver__new_2 ⟨(Jm_getTransformInfoInterface_0 ⟨this⟩), (Jm_getURIResolver_0 ⟨this⟩)⟩)⟩)
+    (Jm_setURIResolver_1__hO__xURIResolver ⟨this, (StoreUriResolver__new_2 ⟨(Jm_getTransformInfoInterface_0 ⟨this⟩), (Jm_getURIResolver_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

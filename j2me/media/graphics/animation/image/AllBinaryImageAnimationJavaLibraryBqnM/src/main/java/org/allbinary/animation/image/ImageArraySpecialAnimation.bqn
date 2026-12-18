@@ -106,7 +106,7 @@ ImageArraySpecialAnimation__m_isComplete_0 ← {𝕊 ⟨this⟩:
     0
   }⟩ @
 }
-ImageArraySpecialAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -118,7 +118,7 @@ ImageArraySpecialAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x
     l_x ↩ (Ji ⟨(-´ ⟨(Jm_getLastHalfWidth_0 ⟨(DisplayInfoSingleton__s_getInstance_0 ⟨⟩)⟩), (Jishr ⟨(Jm_getWidth_0 ⟨(Jm_getImage_1__hI ⟨this, (Jm_getIndex_0 ⟨(ImageArraySpecialAnimation__uget_circularIndexUtil ⟨this⟩)⟩)⟩)⟩), 1⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_y ↩ 5
-    (ImageArrayAnimation__m_paintXY_3__hOII ⟨this, l_graphics, l_x, l_y⟩)
+    (ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int ⟨this, l_graphics, l_x, l_y⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

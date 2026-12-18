@@ -57,7 +57,7 @@ CompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI ← {𝕊 ⟨this,
   l_size ↩ p_size
   (Jr_newArray ⟨l_size⟩)
 }
-CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA ← {𝕊 ⟨this, p_animationArray⟩:
+CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA ← {𝕊 ⟨this, p_animationArray⟩:
   l_animationArray ← 0
   l_animationArray ↩ p_animationArray
   (CompoundIndexedAnimation__new_2 ⟨l_animationArray, (Jm_getOrCreateInstance_0 ⟨(CompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory ⟨this⟩)⟩)⟩)

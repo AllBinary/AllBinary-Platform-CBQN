@@ -60,13 +60,13 @@ DownloadItemsEntity__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownloadItemsEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
+DownloadItemsEntity__m_insert_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_values ↩ p_values
-    (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+    (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -77,7 +77,7 @@ DownloadItemsEntity__m_insert_1__pO ← {𝕊 ⟨this, p_values⟩:
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_SQLLOGGING ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
           "jB" ! 0
-            (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+            (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -128,12 +128,12 @@ DownloadItemsEntity__m_delete_1__pS ← {𝕊 ⟨this, p_value⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DownloadItemsEntity__m_update_1__pO ← {𝕊 ⟨this, p_updatedValues⟩:
+DownloadItemsEntity__m_update_1__pO__xHashMap ← {𝕊 ⟨this, p_updatedValues⟩:
   l_updatedValues ← 0
   jrval ← 0
   {𝕤
     l_updatedValues ↩ p_updatedValues
-    (AbSqlBean__m_updateWhere_3__hSOO ⟨this, (DownloadItemData__sget_ID ⟨⟩), (Jm_get_1__hS ⟨l_updatedValues, (DownloadItemData__sget_ID ⟨⟩)⟩), l_updatedValues⟩)
+    (AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap ⟨this, (DownloadItemData__sget_ID ⟨⟩), (Jm_get_1__hS ⟨l_updatedValues, (DownloadItemData__sget_ID ⟨⟩)⟩), l_updatedValues⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -156,7 +156,7 @@ DownloadItemsEntity__m_getForItem_1__pS ← {𝕊 ⟨this, p_id⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_keysAndValues, (Jgetf_ID ⟨(DownloadItemsEntity__uget_basicItemData ⟨this⟩)⟩), l_id⟩)
     "jR" ! 0 = jexc
-    l_vector ↩ (AbSqlBean__m_getRows_1__hO ⟨this, l_keysAndValues⟩)
+    l_vector ↩ (AbSqlBean__m_getRows_1__hO__xHashMap ⟨this, l_keysAndValues⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨l_vector⟩)
     "jR" ! 0 = jexc
@@ -173,7 +173,7 @@ DownloadItemsEntity__m_getForItem_1__pS ← {𝕊 ⟨this, p_id⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨l_returnVector, (DownloadableItem__new_1 ⟨l_hashMap⟩)⟩)
+          (Jm_add_1__hO__xDownloadableItem ⟨l_returnVector, (DownloadableItem__new_1 ⟨l_hashMap⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -215,7 +215,7 @@ DownloadItemsEntity__m_getForItem_2__pSS ← {𝕊 ⟨this, p_id, p_downloadItem
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_keysAndValues, (DownloadItemData__sget_ID ⟨⟩), l_downloadItemId⟩)
     "jR" ! 0 = jexc
-    l_vector ↩ (AbSqlBean__m_getRows_1__hO ⟨this, l_keysAndValues⟩)
+    l_vector ↩ (AbSqlBean__m_getRows_1__hO__xHashMap ⟨this, l_keysAndValues⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨l_vector⟩)
     "jR" ! 0 = jexc
@@ -232,7 +232,7 @@ DownloadItemsEntity__m_getForItem_2__pSS ← {𝕊 ⟨this, p_id, p_downloadItem
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_add_1__hO ⟨l_returnVector, (DownloadableItem__new_1 ⟨l_hashMap⟩)⟩)
+          (Jm_add_1__hO__xDownloadableItem ⟨l_returnVector, (DownloadableItem__new_1 ⟨l_hashMap⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

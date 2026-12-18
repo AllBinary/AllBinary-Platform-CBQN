@@ -101,7 +101,7 @@ AndroidMediaPlayerWrapper__init_1 ← {𝕊 ⟨this, p_resource⟩:
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(l_mediaPlayer = 0) @
-            (Jm_setMediaPlayer_1__hO ⟨this, l_mediaPlayer⟩)
+            (Jm_setMediaPlayer_1__hO__xMediaPlayer ⟨this, l_mediaPlayer⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -156,22 +156,22 @@ AndroidMediaPlayerWrapper__m_setLoopCount_1__pI ← {𝕊 ⟨this, p_count⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapper__m_addPlayerListener_1__pO ← {𝕊 ⟨this, p_playerListener⟩:
+AndroidMediaPlayerWrapper__m_addPlayerListener_1__pO__xPlayerListener ← {𝕊 ⟨this, p_playerListener⟩:
   l_playerListener ← 0
   jrval ← 0
   {𝕤
     l_playerListener ↩ p_playerListener
-    (BasicPlayer__m_addPlayerListener_1__hO ⟨this, l_playerListener⟩)
+    (BasicPlayer__m_addPlayerListener_1__hO__xPlayerListener ⟨this, l_playerListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AndroidMediaPlayerWrapper__m_removePlayerListener_1__pO ← {𝕊 ⟨this, p_playerListener⟩:
+AndroidMediaPlayerWrapper__m_removePlayerListener_1__pO__xPlayerListener ← {𝕊 ⟨this, p_playerListener⟩:
   l_playerListener ← 0
   jrval ← 0
   {𝕤
     l_playerListener ↩ p_playerListener
-    (BasicPlayer__m_removePlayerListener_1__hO ⟨this, l_playerListener⟩)
+    (BasicPlayer__m_removePlayerListener_1__hO__xPlayerListener ⟨this, l_playerListener⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -284,7 +284,7 @@ AndroidMediaPlayerWrapper__m_update_1__pS ← {𝕊 ⟨this, p_event⟩:
   l_event ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N75437 ← 0
+  jfirst_N75557 ← 0
   l_listener ← 0
   jrval ← 0
   {𝕤
@@ -294,11 +294,11 @@ AndroidMediaPlayerWrapper__m_update_1__pS ← {𝕊 ⟨this, p_event⟩:
     l_size ↩ (Jm_size_0 ⟨(AndroidMediaPlayerWrapper__uget_listenersList ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N75437 ↩ 1
+    jfirst_N75557 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N75437)) @
-    jfirst_N75437 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75557)) @
+    jfirst_N75557 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -312,8 +312,8 @@ AndroidMediaPlayerWrapper__m_update_1__pS ← {𝕊 ⟨this, p_event⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N75437)) @
-            jfirst_N75437 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75557)) @
+            jfirst_N75557 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -337,7 +337,7 @@ AndroidMediaPlayerWrapper__m_setVolume_2__pII ← {𝕊 ⟨this, p_leftVolume, p
 AndroidMediaPlayerWrapper__m_getDuration_0 ← {𝕊 ⟨this⟩:
   (Jm_getDuration_0 ⟨(AndroidMediaPlayerWrapper__uget_mediaPlayer ⟨this⟩)⟩)
 }
-AndroidMediaPlayerWrapper__m_setMediaPlayer_1__pO ← {𝕊 ⟨this, p_mediaPlayer⟩:
+AndroidMediaPlayerWrapper__m_setMediaPlayer_1__pO__xMediaPlayer ← {𝕊 ⟨this, p_mediaPlayer⟩:
   l_mediaPlayer ← 0
   l_mediaPlayer ↩ p_mediaPlayer
   (AndroidMediaPlayerWrapper__uset_mediaPlayer ⟨this, l_mediaPlayer⟩)

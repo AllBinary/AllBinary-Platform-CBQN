@@ -67,7 +67,7 @@ Animation__m_setAlpha_1__pI ← {𝕊 ⟨this, p_alpha⟩:
 Animation__m_nextFrame_0 ← {𝕊 ⟨this⟩:
   0
 }
-Animation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+Animation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -81,7 +81,7 @@ Animation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Animation__m_paintThreedXYZ_4__pOIII ← {𝕊 ⟨this, p_graphics, p_x, p_y, p_z⟩:
+Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y, p_z⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -98,7 +98,7 @@ Animation__m_isThreed_0 ← {𝕊 ⟨this⟩:
 Animation__m_getBasicColorP_0 ← {𝕊 ⟨this⟩:
   (Animation__uget_basicColor ⟨this⟩)
 }
-Animation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+Animation__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   jrval ← 0
   {𝕤
@@ -109,7 +109,7 @@ Animation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Animation__m_setBackgroundBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_basicColor ↩ p_basicColor
   0
@@ -117,7 +117,7 @@ Animation__m_setBackgroundBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
 Animation__m_getChangeBasicColor_0 ← {𝕊 ⟨this⟩:
   (Animation__uget_changeBasicColorP ⟨this⟩)
 }
-Animation__m_changeBasicColor_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+Animation__m_changeBasicColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   jrval ← 0
   {𝕤
@@ -148,7 +148,7 @@ Animation__m_setMaxScale_2__pDD ← {𝕊 ⟨this, p_maxScaleX, p_maxScaleY⟩:
   l_maxScaleY ↩ p_maxScaleY
   0
 }
-Animation__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
+Animation__m_set_1__pO__xGL ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_gl ↩ p_gl
   0

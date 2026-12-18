@@ -49,7 +49,7 @@ VectorRotationAnimationInterfaceFactory__init_3 ← {𝕊 ⟨this, p_currentPoin
     "jR" ! 0 = jexc
     (VectorRotationAnimationInterfaceFactory__initFields ⟨this⟩)
     (VectorRotationAnimationInterfaceFactory__uset_currentPoints ⟨this, l_currentPoints⟩)
-    (Jm_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     (VectorRotationAnimationInterfaceFactory__uset_animationBehaviorFactory ⟨this, l_animationBehaviorFactory⟩)
     0
@@ -71,7 +71,7 @@ VectorRotationAnimationInterfaceFactory__m_getInstance_1__pI ← {𝕊 ⟨this, 
   l_instanceId ↩ p_instanceId
   (VectorRotationAnimation__new_3 ⟨(VectorRotationAnimationInterfaceFactory__uget_currentPoints ⟨this⟩), (Jm_getBasicColorP_0 ⟨this⟩), (Jm_getOrCreateInstance_0 ⟨(VectorRotationAnimationInterfaceFactory__uget_animationBehaviorFactory ⟨this⟩)⟩)⟩)
 }
-VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_basicColor ↩ p_basicColor
   (VectorRotationAnimationInterfaceFactory__uset_basicColor ⟨this, l_basicColor⟩)
@@ -80,7 +80,7 @@ VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO ← {𝕊 ⟨thi
 VectorRotationAnimationInterfaceFactory__m_getBasicColorP_0 ← {𝕊 ⟨this⟩:
   (VectorRotationAnimationInterfaceFactory__uget_basicColor ⟨this⟩)
 }
-VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   0

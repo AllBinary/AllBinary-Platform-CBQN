@@ -47,10 +47,10 @@ ABStack__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ABStack__m_push_1__pO ← {𝕊 ⟨this, p_item⟩:
+ABStack__m_push_1__pO__xE ← {𝕊 ⟨this, p_item⟩:
   l_item ← 0
   l_item ↩ p_item
-  (Stack__m_push_1__hO ⟨this, l_item⟩)
+  (Stack__m_push_1__hO__xE ⟨this, l_item⟩)
 }
 ABStack__m_pop_0 ← {𝕊 ⟨this⟩:
   (Stack__m_pop_0 ⟨this⟩)
@@ -61,14 +61,14 @@ ABStack__m_peek_0 ← {𝕊 ⟨this⟩:
 ABStack__m_empty_0 ← {𝕊 ⟨this⟩:
   (Stack__m_empty_0 ⟨this⟩)
 }
-ABStack__m_search_1__pO ← {𝕊 ⟨this, p_obj⟩:
+ABStack__m_search_1__pO__xAny ← {𝕊 ⟨this, p_obj⟩:
   l_obj ← 0
   l_obj ↩ p_obj
-  (Stack__m_search_1__hO ⟨this, l_obj⟩)
+  (Stack__m_search_1__hO__xAny ⟨this, l_obj⟩)
 }
-ABStack__m_removeElement_1__pO ← {𝕊 ⟨this, p_obj⟩:
+ABStack__m_removeElement_1__pO__xAny ← {𝕊 ⟨this, p_obj⟩:
   l_obj ← 0
   l_obj ↩ p_obj
-  (Stack__m_removeElement_1__hO ⟨this, l_obj⟩)
+  (Stack__m_removeElement_1__hO__xAny ⟨this, l_obj⟩)
 }
 

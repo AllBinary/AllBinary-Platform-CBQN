@@ -82,7 +82,7 @@ ResourceUtil__m_setLoadingPaths_2__pSS ← {𝕊 ⟨this, p_path, p_ext⟩:
   (ResourceUtil__uset_ext ⟨this, l_ext⟩)
   0
 }
-ResourceUtil__m_setClassLoader_1__pO ← {𝕊 ⟨this, p_classLoader⟩:
+ResourceUtil__m_setClassLoader_1__pO__xClassLoader ← {𝕊 ⟨this, p_classLoader⟩:
   l_classLoader ← 0
   l_classLoader ↩ p_classLoader
   0
@@ -122,13 +122,13 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI ← {𝕊 ⟨this, p_resource,
     }, {𝕤
       l_byteArray ↩ (Jr_newArray ⟨(Jm_available_0 ⟨l_inputStream⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_getByteArray_3__hOOA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream, (ByteArrayOutputStream__new_0 ⟨⟩), l_byteArray⟩)
+      (Jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream, (ByteArrayOutputStream__new_0 ⟨⟩), l_byteArray⟩)
       "jR" ! 0 = jexc
       (ByteArrayInputStream__new_1 ⟨l_byteArray⟩)
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ResourceUtil__m_addResource_2__pSO ← {𝕊 ⟨this, p_resource, p_value⟩:
+ResourceUtil__m_addResource_2__pSO__xString_Integer ← {𝕊 ⟨this, p_resource, p_value⟩:
   l_resource ← 0
   l_value ← 0
   l_resource ↩ p_resource

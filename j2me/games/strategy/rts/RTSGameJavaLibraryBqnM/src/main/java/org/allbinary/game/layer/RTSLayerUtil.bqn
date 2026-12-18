@@ -72,7 +72,7 @@ RTSLayerUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (RTSLayerUtil__clinit ⟨⟩)
   (RTSLayerUtil__sget_instance ⟨⟩)
 }
-RTSLayerUtil__m_createWeaponProperties_3__pOII ← {𝕊 ⟨this, p_weaponProperties, p_currentLevel, p_lastLevel⟩:
+RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int ← {𝕊 ⟨this, p_weaponProperties, p_currentLevel, p_lastLevel⟩:
   l_weaponProperties ← 0
   l_currentLevel ← 0
   l_lastLevel ← 0
@@ -97,13 +97,13 @@ RTSLayerUtil__m_createWeaponProperties_3__pOII ← {𝕊 ⟨this, p_weaponProper
     l_newWeaponProperties
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerUtil__m_downgrade_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+RTSLayerUtil__m_downgrade_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   l_partInterfaceArray ← 0
   l_size ← 0
   l_partInterface ← 0
   l_index ← 0
-  jfirst_N80758 ← 0
+  jfirst_N80816 ← 0
   jrval ← 0
   {𝕤
     l_rtsLayer ↩ p_rtsLayer
@@ -114,8 +114,8 @@ RTSLayerUtil__m_downgrade_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
     l_size ↩ (Jr_alen ⟨l_partInterfaceArray⟩)
     l_partInterface ↩ 0
     l_index ↩ l_size
-    jfirst_N80758 ↩ 1
-    jfirst_N80758 ↩ 0
+    jfirst_N80816 ↩ 1
+    jfirst_N80816 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -127,7 +127,7 @@ RTSLayerUtil__m_downgrade_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N80758 ↩ 0
+            jfirst_N80816 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -138,13 +138,13 @@ RTSLayerUtil__m_downgrade_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerUtil__m_upgrade_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+RTSLayerUtil__m_upgrade_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   l_partInterfaceArray ← 0
   l_size ← 0
   l_partInterface ← 0
   l_index ← 0
-  jfirst_N81212 ← 0
+  jfirst_N81270 ← 0
   jrval ← 0
   {𝕤
     l_rtsLayer ↩ p_rtsLayer
@@ -155,8 +155,8 @@ RTSLayerUtil__m_upgrade_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
     l_size ↩ (Jr_alen ⟨l_partInterfaceArray⟩)
     l_partInterface ↩ 0
     l_index ↩ l_size
-    jfirst_N81212 ↩ 1
-    jfirst_N81212 ↩ 0
+    jfirst_N81270 ↩ 1
+    jfirst_N81270 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -168,7 +168,7 @@ RTSLayerUtil__m_upgrade_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N81212 ↩ 0
+            jfirst_N81270 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -184,7 +184,7 @@ RTSLayerUtil__m_getCostExponential_1__pL ← {𝕊 ⟨this, p_cost⟩:
   l_cost ↩ p_cost
   (Jldiv ⟨(Jlmul ⟨(Jlmul ⟨l_cost, l_cost⟩), l_cost⟩), (Jlmul ⟨l_cost, 1000⟩)⟩)
 }
-RTSLayerUtil__m_getWeaponPropertiesCost_1__pO ← {𝕊 ⟨this, p_weaponProperties⟩:
+RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties ← {𝕊 ⟨this, p_weaponProperties⟩:
   l_weaponProperties ← 0
   l_cost ← 0
   jrval ← 0
@@ -197,7 +197,7 @@ RTSLayerUtil__m_getWeaponPropertiesCost_1__pO ← {𝕊 ⟨this, p_weaponPropert
     (Ji ⟨l_cost⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerUtil__m_getCost_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+RTSLayerUtil__m_getCost_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   l_total ← 0
   l_partInterfaceArray ← 0
@@ -205,7 +205,7 @@ RTSLayerUtil__m_getCost_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_partInterface ← 0
   l_weaponProperties ← 0
   l_index ← 0
-  jfirst_N82102 ← 0
+  jfirst_N82160 ← 0
   jrval ← 0
   {𝕤
     l_rtsLayer ↩ p_rtsLayer
@@ -216,11 +216,11 @@ RTSLayerUtil__m_getCost_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
     l_partInterface ↩ 0
     l_weaponProperties ↩ 0
     l_index ↩ (Ji ⟨(l_size - 1)⟩)
-    jfirst_N82102 ↩ 1
+    jfirst_N82160 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N82102)) @
-    jfirst_N82102 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N82160)) @
+    jfirst_N82160 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -232,14 +232,14 @@ RTSLayerUtil__m_getCost_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_total ↩ (Ji ⟨(+´ ⟨l_total, (Jm_getWeaponPropertiesCost_1__hO ⟨this, l_weaponProperties⟩)⟩)⟩)
+          l_total ↩ (Ji ⟨(+´ ⟨l_total, (Jm_getWeaponPropertiesCost_1__hO__xWeaponProperties ⟨this, l_weaponProperties⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N82102)) @
-            jfirst_N82102 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N82160)) @
+            jfirst_N82160 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -248,7 +248,7 @@ RTSLayerUtil__m_getCost_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
     l_total
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerUtil__m_getDowngradeCost_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   l_partInterfaceArray ← 0
   l_size ← 0
@@ -258,7 +258,7 @@ RTSLayerUtil__m_getDowngradeCost_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_downgradeWeaponCost ← 0
   l_currentWeaponCost ← 0
   l_index ← 0
-  jfirst_N82592 ← 0
+  jfirst_N82650 ← 0
   jrval ← 0
   {𝕤
     l_rtsLayer ↩ p_rtsLayer
@@ -271,11 +271,11 @@ RTSLayerUtil__m_getDowngradeCost_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
     l_downgradeWeaponCost ↩ 0
     l_currentWeaponCost ↩ 0
     l_index ↩ (Ji ⟨(l_size - 1)⟩)
-    jfirst_N82592 ↩ 1
+    jfirst_N82650 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N82592)) @
-    jfirst_N82592 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N82650)) @
+    jfirst_N82650 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -287,19 +287,19 @@ RTSLayerUtil__m_getDowngradeCost_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_downgradeWeaponCost ↩ (Jm_getWeaponPropertiesCost_1__hO ⟨this, (Jm_createWeaponProperties_3__hOII ⟨this, l_weaponProperties, (Ji ⟨((Jm_getLevel_0 ⟨l_rtsLayer⟩) - 1)⟩), (Jm_getLevel_0 ⟨l_rtsLayer⟩)⟩)⟩)
+          l_downgradeWeaponCost ↩ (Jm_getWeaponPropertiesCost_1__hO ⟨this, (Jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int ⟨this, l_weaponProperties, (Ji ⟨((Jm_getLevel_0 ⟨l_rtsLayer⟩) - 1)⟩), (Jm_getLevel_0 ⟨l_rtsLayer⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_currentWeaponCost ↩ (Jm_getWeaponPropertiesCost_1__hO ⟨this, l_weaponProperties⟩)
+          l_currentWeaponCost ↩ (Jm_getWeaponPropertiesCost_1__hO__xWeaponProperties ⟨this, l_weaponProperties⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_downgradeCost ↩ (Ji ⟨(+´ ⟨l_downgradeCost, (Ji ⟨(l_currentWeaponCost - l_downgradeWeaponCost)⟩)⟩)⟩)
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N82592)) @
-            jfirst_N82592 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N82650)) @
+            jfirst_N82650 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -311,7 +311,7 @@ RTSLayerUtil__m_getDowngradeCost_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
     l_downgradeCost
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerUtil__m_getUpgradeCost_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   l_upgradeCost ← 0
   l_partInterfaceArray ← 0
@@ -321,7 +321,7 @@ RTSLayerUtil__m_getUpgradeCost_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_upgradedWeaponCost ← 0
   l_currentWeaponCost ← 0
   l_index ← 0
-  jfirst_N83355 ← 0
+  jfirst_N83413 ← 0
   jrval ← 0
   {𝕤
     l_rtsLayer ↩ p_rtsLayer
@@ -334,11 +334,11 @@ RTSLayerUtil__m_getUpgradeCost_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
     l_upgradedWeaponCost ↩ 0
     l_currentWeaponCost ↩ 0
     l_index ↩ (Ji ⟨(l_size - 1)⟩)
-    jfirst_N83355 ↩ 1
+    jfirst_N83413 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N83355)) @
-    jfirst_N83355 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N83413)) @
+    jfirst_N83413 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -350,19 +350,19 @@ RTSLayerUtil__m_getUpgradeCost_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_upgradedWeaponCost ↩ (Jm_getWeaponPropertiesCost_1__hO ⟨this, (Jm_createWeaponProperties_3__hOII ⟨this, l_weaponProperties, (Ji ⟨((Jm_getLevel_0 ⟨l_rtsLayer⟩) + 1)⟩), (Jm_getLevel_0 ⟨l_rtsLayer⟩)⟩)⟩)
+          l_upgradedWeaponCost ↩ (Jm_getWeaponPropertiesCost_1__hO ⟨this, (Jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int ⟨this, l_weaponProperties, (Ji ⟨((Jm_getLevel_0 ⟨l_rtsLayer⟩) + 1)⟩), (Jm_getLevel_0 ⟨l_rtsLayer⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_currentWeaponCost ↩ (Jm_getWeaponPropertiesCost_1__hO ⟨this, l_weaponProperties⟩)
+          l_currentWeaponCost ↩ (Jm_getWeaponPropertiesCost_1__hO__xWeaponProperties ⟨this, l_weaponProperties⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_upgradeCost ↩ (Ji ⟨(+´ ⟨l_upgradeCost, (Ji ⟨(l_upgradedWeaponCost - l_currentWeaponCost)⟩)⟩)⟩)
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N83355)) @
-            jfirst_N83355 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N83413)) @
+            jfirst_N83413 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -373,21 +373,21 @@ RTSLayerUtil__m_getUpgradeCost_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
     l_upgradeCost
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerUtil__m_destroyAndClear_1__pO ← {𝕊 ⟨this, p_list⟩:
+RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_rtsLayer ← 0
   l_index ← 0
-  jfirst_N83874 ← 0
+  jfirst_N83932 ← 0
   jrval ← 0
   {𝕤
     l_list ↩ p_list
     l_rtsLayer ↩ 0
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_list⟩) - 1)⟩)
-    jfirst_N83874 ↩ 1
+    jfirst_N83932 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N83874)) @
-    jfirst_N83874 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N83932)) @
+    jfirst_N83932 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -401,8 +401,8 @@ RTSLayerUtil__m_destroyAndClear_1__pO ← {𝕊 ⟨this, p_list⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N83874)) @
-            jfirst_N83874 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N83932)) @
+            jfirst_N83932 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -413,7 +413,7 @@ RTSLayerUtil__m_destroyAndClear_1__pO ← {𝕊 ⟨this, p_list⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO ← {𝕊 ⟨this, p_baseRaceTrackGeographicMap⟩:
+RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap ← {𝕊 ⟨this, p_baseRaceTrackGeographicMap⟩:
   l_baseRaceTrackGeographicMap ← 0
   l_hashtable ← 0
   l_layerManager ← 0
@@ -424,7 +424,7 @@ RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO ← {𝕊 ⟨this, p_baseRaceT
     "jR" ! 0 = jexc
     l_layerManager ↩ (FakeLayerManager__new_1 ⟨(GameInfo__sget_NONE ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setGeographicMapInterface_1__hA ⟨l_layerManager, (Jr_arrayOfL ⟨⟨l_baseRaceTrackGeographicMap⟩⟩)⟩)
+    (Jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA ⟨l_layerManager, (Jr_arrayOfL ⟨⟨l_baseRaceTrackGeographicMap⟩⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_put_2__hUO ⟨l_hashtable, (AllBinaryGameLayerManager__sget_ID ⟨⟩), l_layerManager⟩)
     "jR" ! 0 = jexc

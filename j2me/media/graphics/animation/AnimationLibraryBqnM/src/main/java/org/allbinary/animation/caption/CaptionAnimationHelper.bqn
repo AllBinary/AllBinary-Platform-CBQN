@@ -87,14 +87,14 @@ CaptionAnimationHelper__m_tick_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CaptionAnimationHelper__m_update_2__pSO ← {𝕊 ⟨this, p_message, p_basicColor⟩:
+CaptionAnimationHelper__m_update_2__pSO__xString_BasicColor ← {𝕊 ⟨this, p_message, p_basicColor⟩:
   l_message ← 0
   l_basicColor ← 0
   jrval ← 0
   {𝕤
     l_message ↩ p_message
     l_basicColor ↩ p_basicColor
-    (Jm_setBasicColorP_1__hO ⟨(CaptionAnimationHelper__uget_textAnimation ⟨this⟩), l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨(CaptionAnimationHelper__uget_textAnimation ⟨this⟩), l_basicColor⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(CaptionAnimationHelper__uget_textAnimation ⟨this⟩), l_message⟩)
     "jR" ! 0 = jexc
@@ -104,7 +104,7 @@ CaptionAnimationHelper__m_update_2__pSO ← {𝕊 ⟨this, p_message, p_basicCol
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CaptionAnimationHelper__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+CaptionAnimationHelper__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -113,7 +113,7 @@ CaptionAnimationHelper__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_
     l_graphics ↩ p_graphics
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_paintXY_3__hOII ⟨(CaptionAnimationHelper__uget_animation ⟨this⟩), l_graphics, l_x, l_y⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(CaptionAnimationHelper__uget_animation ⟨this⟩), l_graphics, l_x, l_y⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

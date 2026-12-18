@@ -79,7 +79,7 @@ ImageSwtRotationUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageSwtRotationUtil__m_getRotatedImage_2__pOI ← {𝕊 ⟨this, p_bufferedImage, p_totalAngle⟩:
+ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int ← {𝕊 ⟨this, p_bufferedImage, p_totalAngle⟩:
   l_bufferedImage ← 0
   l_totalAngle ← 0
   jrval ← 0
@@ -95,7 +95,7 @@ ImageSwtRotationUtil__m_getRotatedImage_2__pOI ← {𝕊 ⟨this, p_bufferedImag
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD ← {𝕊 ⟨this, p_bufferedImage, p_newBufferedImage, p_gc, p_angle⟩:
+ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float ← {𝕊 ⟨this, p_bufferedImage, p_newBufferedImage, p_gc, p_angle⟩:
   l_bufferedImage ← 0
   l_newBufferedImage ← 0
   l_gc ← 0
@@ -115,7 +115,7 @@ ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD ← {𝕊 ⟨this, p_bufferedI
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageSwtRotationUtil__m_rotateImage_4__pOOOI ← {𝕊 ⟨this, p_originalSwtImage, p_newSwtImage, p_gc, p_totalAngle⟩:
+ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int ← {𝕊 ⟨this, p_originalSwtImage, p_newSwtImage, p_gc, p_totalAngle⟩:
   l_originalSwtImage ← 0
   l_newSwtImage ← 0
   l_gc ← 0
@@ -124,9 +124,9 @@ ImageSwtRotationUtil__m_rotateImage_4__pOOOI ← {𝕊 ⟨this, p_originalSwtIma
   l_newSwtImage ↩ p_newSwtImage
   l_gc ↩ p_gc
   l_totalAngle ↩ p_totalAngle
-  (Jm_getRotatedImage2_4__hOOOI ⟨this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle⟩)
+  (Jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int ⟨this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle⟩)
 }
-ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI ← {𝕊 ⟨this, p_bufferedImage, p_newSwtImage, p_gc, p_totalAngle⟩:
+ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int ← {𝕊 ⟨this, p_bufferedImage, p_newSwtImage, p_gc, p_totalAngle⟩:
   l_bufferedImage ← 0
   l_newSwtImage ← 0
   l_gc ← 0
@@ -135,9 +135,9 @@ ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI ← {𝕊 ⟨this, p_buffere
   l_newSwtImage ↩ p_newSwtImage
   l_gc ↩ p_gc
   l_totalAngle ↩ p_totalAngle
-  (Jm_getRotatedImage2_4__hOOOI ⟨this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle⟩)
+  (Jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int ⟨this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle⟩)
 }
-ImageSwtRotationUtil__m_getRotatedImages_3__pOII ← {𝕊 ⟨this, p_bufferedImage, p_numberOfFrames, p_totalAngle⟩:
+ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int ← {𝕊 ⟨this, p_bufferedImage, p_numberOfFrames, p_totalAngle⟩:
   l_bufferedImage ← 0
   l_numberOfFrames ← 0
   l_totalAngle ← 0
@@ -145,7 +145,7 @@ ImageSwtRotationUtil__m_getRotatedImages_3__pOII ← {𝕊 ⟨this, p_bufferedIm
   l_angle ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N76485 ← 0
+  jfirst_N76648 ← 0
   jrval ← 0
   {𝕤
     l_bufferedImage ↩ p_bufferedImage
@@ -156,23 +156,23 @@ ImageSwtRotationUtil__m_getRotatedImages_3__pOII ← {𝕊 ⟨this, p_bufferedIm
     l_angle ↩ 0
     l_size ↩ (Jr_alen ⟨l_bufferedImageArray⟩)
     l_index ↩ 0
-    jfirst_N76485 ↩ 1
+    jfirst_N76648 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N76485)) @
-    jfirst_N76485 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N76648)) @
+    jfirst_N76648 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
           l_angle ↩ (Ji ⟨(Jr_imul ⟨(Jidiv ⟨l_totalAngle, l_size⟩), l_index⟩)⟩)
-          (Jr_aset ⟨l_bufferedImageArray, l_index, (Jm_getRotatedImage_2__hOI ⟨this, l_bufferedImage, l_angle⟩)⟩)
+          (Jr_aset ⟨l_bufferedImageArray, l_index, (Jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int ⟨this, l_bufferedImage, l_angle⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N76485)) @
-            jfirst_N76485 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76648)) @
+            jfirst_N76648 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -181,7 +181,7 @@ ImageSwtRotationUtil__m_getRotatedImages_3__pOII ← {𝕊 ⟨this, p_bufferedIm
     l_bufferedImageArray
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageSwtRotationUtil__m_createSpriteImage_1__pA ← {𝕊 ⟨this, p_bufferedImageArray⟩:
+ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA ← {𝕊 ⟨this, p_bufferedImageArray⟩:
   l_bufferedImageArray ← 0
   l_columns ← 0
   l_rows ← 0
@@ -194,7 +194,7 @@ ImageSwtRotationUtil__m_createSpriteImage_1__pA ← {𝕊 ⟨this, p_bufferedIma
   l_rowIndex ← 0
   l_nextBufferedImage ← 0
   l_index ← 0
-  jfirst_N77475 ← 0
+  jfirst_N77638 ← 0
   jrval ← 0
   {𝕤
     l_bufferedImageArray ↩ p_bufferedImageArray
@@ -224,11 +224,11 @@ ImageSwtRotationUtil__m_createSpriteImage_1__pA ← {𝕊 ⟨this, p_bufferedIma
     l_rowIndex ↩ 0
     l_nextBufferedImage ↩ 0
     l_index ↩ 0
-    jfirst_N77475 ↩ 1
+    jfirst_N77638 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77475)) @
-    jfirst_N77475 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N77638)) @
+    jfirst_N77638 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -251,8 +251,8 @@ ImageSwtRotationUtil__m_createSpriteImage_1__pA ← {𝕊 ⟨this, p_bufferedIma
           l_columnIndex ↩ (Ji ⟨(l_columnIndex + 1)⟩)
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77475)) @
-            jfirst_N77475 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N77638)) @
+            jfirst_N77638 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

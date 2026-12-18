@@ -83,7 +83,7 @@ PrintLicenseInitInfo__m_printInitInfo_0 ← {𝕊 ⟨this⟩:
   l_list ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N68497 ← 0
+  jfirst_N68617 ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
@@ -104,11 +104,11 @@ PrintLicenseInitInfo__m_printInitInfo_0 ← {𝕊 ⟨this⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N68497 ↩ 1
+          jfirst_N68617 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N68497)) @
-          jfirst_N68497 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N68617)) @
+          jfirst_N68617 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -118,8 +118,8 @@ PrintLicenseInitInfo__m_printInitInfo_0 ← {𝕊 ⟨this⟩:
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N68497)) @
-                  jfirst_N68497 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N68617)) @
+                  jfirst_N68617 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1

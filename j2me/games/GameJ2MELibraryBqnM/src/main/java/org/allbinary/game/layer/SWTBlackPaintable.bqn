@@ -55,7 +55,7 @@ SWTBlackPaintable__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SWTBlackPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+SWTBlackPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤

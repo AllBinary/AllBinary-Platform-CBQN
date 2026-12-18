@@ -47,7 +47,7 @@ CapitalEventHandler__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CapitalEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+CapitalEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_capitalEventListenerInterface ← 0
@@ -56,7 +56,7 @@ CapitalEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventL
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_capitalEventListenerInterface ↩ l_eventListenerInterface
-    (Jm_onCapitalChangeEvent_1__hO ⟨l_capitalEventListenerInterface, l_eventObject⟩)
+    (Jm_onCapitalChangeEvent_1__hO__xCapitalEvent ⟨l_capitalEventListenerInterface, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

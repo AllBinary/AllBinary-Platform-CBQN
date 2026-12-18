@@ -34,9 +34,9 @@ PermissionItemsTag__init_0 ← {𝕊 ⟨this⟩:
     (TableTag__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (PermissionItemsTag__initFields ⟨this⟩)
-    (Jm_setTagHelperFactory_1__hO ⟨this, (PermissionItemsHelperFactory__new_0 ⟨⟩)⟩)
+    (Jm_setTagHelperFactory_1__hO__xPermissionItemsHelperFactory ⟨this, (PermissionItemsHelperFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setTagRequestHelperFactory_1__hO ⟨this, (PermissionItemsRequestHelperFactory__new_0 ⟨⟩)⟩)
+    (Jm_setTagRequestHelperFactory_1__hO__xPermissionItemsRequestHelperFactory ⟨this, (PermissionItemsRequestHelperFactory__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -37,9 +37,9 @@ MotionRectangle__init_1 ← {𝕊 ⟨this, p_rectangle⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (MotionRectangle__initFields ⟨this⟩)
-    (Jm_setRectangle_1__hO ⟨this, l_rectangle⟩)
+    (Jm_setRectangle_1__hO__xRectangle ⟨this, l_rectangle⟩)
     "jR" ! 0 = jexc
-    (Jm_setPixelDeltaVector_1__hO ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
+    (Jm_setPixelDeltaVector_1__hO__xBasicArrayListD ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -58,7 +58,7 @@ MotionRectangle__new_1 ← {𝕊 ⟨p_rectangle⟩:
 MotionRectangle__m_getRectangle_0 ← {𝕊 ⟨this⟩:
   (MotionRectangle__uget_rectangle ⟨this⟩)
 }
-MotionRectangle__m_setRectangle_1__pO ← {𝕊 ⟨this, p_rectangle⟩:
+MotionRectangle__m_setRectangle_1__pO__xRectangle ← {𝕊 ⟨this, p_rectangle⟩:
   l_rectangle ← 0
   l_rectangle ↩ p_rectangle
   (MotionRectangle__uset_rectangle ⟨this, l_rectangle⟩)
@@ -67,7 +67,7 @@ MotionRectangle__m_setRectangle_1__pO ← {𝕊 ⟨this, p_rectangle⟩:
 MotionRectangle__m_getPixelDeltaVector_0 ← {𝕊 ⟨this⟩:
   (MotionRectangle__uget_pixelDeltaVector ⟨this⟩)
 }
-MotionRectangle__m_setPixelDeltaVector_1__pO ← {𝕊 ⟨this, p_pixelDeltaVector⟩:
+MotionRectangle__m_setPixelDeltaVector_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_pixelDeltaVector⟩:
   l_pixelDeltaVector ← 0
   l_pixelDeltaVector ↩ p_pixelDeltaVector
   (MotionRectangle__uset_pixelDeltaVector ⟨this, l_pixelDeltaVector⟩)
@@ -79,7 +79,7 @@ MotionRectangle__m_clone_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_motionRectangle ↩ (MotionRectangle__new_1 ⟨(Jm_clone_0 ⟨(Jm_getRectangle_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setPixelDeltaVector_1__hO ⟨l_motionRectangle, (Jm_clone_0 ⟨(Jm_getPixelDeltaVector_0 ⟨this⟩)⟩)⟩)
+    (Jm_setPixelDeltaVector_1__hO__xBasicArrayList ⟨l_motionRectangle, (Jm_clone_0 ⟨(Jm_getPixelDeltaVector_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_motionRectangle
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

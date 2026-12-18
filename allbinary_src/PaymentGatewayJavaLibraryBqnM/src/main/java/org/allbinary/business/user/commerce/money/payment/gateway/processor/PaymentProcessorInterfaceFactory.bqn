@@ -69,7 +69,7 @@ PaymentProcessorInterfaceFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentProcessorInterfaceFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_transformInfoInterface⟩:
+PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface ← {𝕊 ⟨this, p_transformInfoInterface⟩:
   l_transformInfoInterface ← 0
   l_paymentTransactionInterface ← 0
   l_gatewayName ← 0
@@ -80,7 +80,7 @@ PaymentProcessorInterfaceFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_trans
   jrval ← 0
   {𝕤
     l_transformInfoInterface ↩ p_transformInfoInterface
-    l_paymentTransactionInterface ↩ (Jm_getInstance_1__hO ⟨(PaymentTransactionInterfaceRequestFactory__s_getInstance_0 ⟨⟩), l_transformInfoInterface⟩)
+    l_paymentTransactionInterface ↩ (Jm_getInstance_1__hO__xTransformInfoInterface ⟨(PaymentTransactionInterfaceRequestFactory__s_getInstance_0 ⟨⟩), l_transformInfoInterface⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -97,7 +97,7 @@ PaymentProcessorInterfaceFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_trans
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            jrval ↩ (Jm_getInstance_2__hOO ⟨l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface⟩)
+            jrval ↩ (Jm_getInstance_2__hOO__xTransformInfoInterface_PaymentTransactionInterface ⟨l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface⟩)
             "jR" ! 0
           }⍟(0 ≠ (Jnot ⟨(Jm_isEmpty_1__hS ⟨(StringValidationUtil__s_getInstance_0 ⟨⟩), l_gatewayName⟩)⟩)) @
           (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_dd075ff39573b8bb"⟩)⟩)⟩)⟩)
@@ -105,7 +105,7 @@ PaymentProcessorInterfaceFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_trans
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            l_paymentTransactionInterface ↩ (Jm_getInstance_1__hO ⟨(PaymentTransactionInterfaceRequestFactory__s_getInstance_0 ⟨⟩), l_transformInfoInterface⟩)
+            l_paymentTransactionInterface ↩ (Jm_getInstance_1__hO__xTransformInfoInterface ⟨(PaymentTransactionInterfaceRequestFactory__s_getInstance_0 ⟨⟩), l_transformInfoInterface⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

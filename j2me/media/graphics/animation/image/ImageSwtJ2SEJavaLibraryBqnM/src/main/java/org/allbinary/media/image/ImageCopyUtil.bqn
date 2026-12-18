@@ -89,14 +89,14 @@ ImageCopyUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCopyUtil__m_createImageForRotation_1__pO ← {𝕊 ⟨this, p_originalImage⟩:
+ImageCopyUtil__m_createImageForRotation_1__pO__xImage ← {𝕊 ⟨this, p_originalImage⟩:
   l_originalImage ← 0
   l_image ← 0
   jrval ← 0
   {𝕤
     l_originalImage ↩ p_originalImage
     (0 ≠ (Jm_isFeature_1__hU ⟨(ImageCopyUtil__uget_features ⟨this⟩), (Jgetf_OPENGL ⟨(ImageCopyUtil__uget_openGLFeatureFactory ⟨this⟩)⟩)⟩)) ◶ ⟨{𝕤
-      (Jm_createImage_1__hO ⟨this, l_originalImage⟩)
+      (Jm_createImage_1__hO__xImage ⟨this, l_originalImage⟩)
     }, {𝕤
       l_image ↩ l_originalImage
       l_image ↩ (SwtOpenGLESImageBridge__s_addImage_2__hOO ⟨(ImageCopyUtil__uget_openGLUtil ⟨this⟩), l_image⟩)
@@ -105,7 +105,7 @@ ImageCopyUtil__m_createImageForRotation_1__pO ← {𝕊 ⟨this, p_originalImage
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCopyUtil__m_createImage_1__pO ← {𝕊 ⟨this, p_originalImage⟩:
+ImageCopyUtil__m_createImage_1__pO__xImage ← {𝕊 ⟨this, p_originalImage⟩:
   l_originalImage ← 0
   l_originalImage2 ← 0
   l_openGLESImage ← 0
@@ -119,9 +119,9 @@ ImageCopyUtil__m_createImage_1__pO ← {𝕊 ⟨this, p_originalImage⟩:
       l_originalImage2 ↩ l_originalImage
       {𝕤
         {𝕤
-          l_openGLESImage ↩ (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO ⟨l_originalImage⟩)
+          l_openGLESImage ↩ (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage ⟨l_originalImage⟩)
           "jR" ! 0 = jexc
-          l_originalImage2 ↩ (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO ⟨l_openGLESImage⟩)
+          l_originalImage2 ↩ (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage ⟨l_openGLESImage⟩)
           "jR" ! 0 = jexc
         }⍟(≥´ ⟨(Jm_getType_0 ⟨l_originalImage⟩), (OpenGLESImage__sget_TYPE ⟨⟩)⟩) @
       }⍟(0 ≠ (Jm_isFeature_1__hU ⟨(ImageCopyUtil__uget_features ⟨this⟩), (Jgetf_OPENGL ⟨(ImageCopyUtil__uget_openGLFeatureFactory ⟨this⟩)⟩)⟩)) @
@@ -145,7 +145,7 @@ ImageCopyUtil__m_createImage_1__pO ← {𝕊 ⟨this, p_originalImage⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCopyUtil__m_createImageWH_4__pOIIZ ← {𝕊 ⟨this, p_originalImage, p_width, p_height, p_mutable⟩:
+ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean ← {𝕊 ⟨this, p_originalImage, p_width, p_height, p_mutable⟩:
   l_originalImage ← 0
   l_width ← 0
   l_height ← 0
@@ -167,13 +167,13 @@ ImageCopyUtil__m_createImageWH_4__pOIIZ ← {𝕊 ⟨this, p_originalImage, p_wi
     (0 ≠ (Jnot ⟨(Jm_isFeature_1__hU ⟨(ImageCopyUtil__uget_features ⟨this⟩), (Jgetf_POST_IMAGE_LOADING_MODIFICATION ⟨(ImageCopyUtil__uget_gameFeatureFactory ⟨this⟩)⟩)⟩)⟩)) ◶ ⟨{𝕤
       {𝕤
         {𝕤
-          jrval ↩ (Jm_createImage2_4__hOIIZ ⟨this, l_originalImage, l_width, l_height, l_mutable⟩)
+          jrval ↩ (Jm_createImage2_4__hOIIZ__xImage_int_int_boolean ⟨this, l_originalImage, l_width, l_height, l_mutable⟩)
           "jR" ! 0
         }⍟(0 ≠ (SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO ⟨(ImageCopyUtil__uget_openGLESImageExclusionUtil ⟨this⟩), l_originalImage⟩)) @
         {𝕤
-          l_openGLESImage ↩ (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO ⟨l_originalImage⟩)
+          l_openGLESImage ↩ (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage ⟨l_originalImage⟩)
           "jR" ! 0 = jexc
-          l_originalImage2 ↩ (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO ⟨l_openGLESImage⟩)
+          l_originalImage2 ↩ (SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage ⟨l_openGLESImage⟩)
           "jR" ! 0 = jexc
         }⍟(≥´ ⟨(Jm_getType_0 ⟨l_originalImage⟩), (OpenGLESImage__sget_TYPE ⟨⟩)⟩) @
       }⍟(0 ≠ (Jm_isFeature_1__hU ⟨(ImageCopyUtil__uget_features ⟨this⟩), (Jgetf_OPENGL ⟨(ImageCopyUtil__uget_openGLFeatureFactory ⟨this⟩)⟩)⟩)) @
@@ -194,7 +194,7 @@ ImageCopyUtil__m_createImageWH_4__pOIIZ ← {𝕊 ⟨this, p_originalImage, p_wi
           }, {𝕤
             l_imageData ↩ (Jm_scaledTo_2__hII ⟨l_imageData2, l_width, l_height⟩)
             "jR" ! 0 = jexc
-            l_image ↩ (SwtImmutableImage__new_2 ⟨(Jm_getName_0 ⟨l_originalImage⟩), (SwtDeviceComponent__s_createImage_1__hO ⟨l_imageData⟩)⟩)
+            l_image ↩ (SwtImmutableImage__new_2 ⟨(Jm_getName_0 ⟨l_originalImage⟩), (SwtDeviceComponent__s_createImage_1__hO__xImageData ⟨l_imageData⟩)⟩)
             "jR" ! 0 = jexc
           }⟩ @
         }⟩ @
@@ -208,7 +208,7 @@ ImageCopyUtil__m_createImageWH_4__pOIIZ ← {𝕊 ⟨this, p_originalImage, p_wi
           "jR" ! 0 = jexc
           l_imageData ↩ (Jm_scaledTo_2__hII ⟨l_imageData2, l_width, l_height⟩)
           "jR" ! 0 = jexc
-          l_image ↩ (SwtMutableImage__new_1 ⟨(SwtDeviceComponent__s_createImage_1__hO ⟨l_imageData⟩)⟩)
+          l_image ↩ (SwtMutableImage__new_1 ⟨(SwtDeviceComponent__s_createImage_1__hO__xImageData ⟨l_imageData⟩)⟩)
           "jR" ! 0 = jexc
         }⟩ @
       }⟩ @
@@ -222,7 +222,7 @@ ImageCopyUtil__m_createImageWH_4__pOIIZ ← {𝕊 ⟨this, p_originalImage, p_wi
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCopyUtil__m_createImage2_4__pOIIZ ← {𝕊 ⟨this, p_originalImage, p_width, p_height, p_mutable⟩:
+ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean ← {𝕊 ⟨this, p_originalImage, p_width, p_height, p_mutable⟩:
   l_originalImage ← 0
   l_width ← 0
   l_height ← 0
@@ -259,7 +259,7 @@ ImageCopyUtil__m_createImage2_4__pOIIZ ← {𝕊 ⟨this, p_originalImage, p_wid
             "jR" ! 0 = jexc
             l_imageData ↩ (Jm_scaledTo_2__hII ⟨l_imageData2, l_width, l_height⟩)
             "jR" ! 0 = jexc
-            l_image ↩ (SwtImmutableImage__new_2 ⟨(Jm_getName_0 ⟨l_originalImage⟩), (SwtDeviceComponent__s_createImage_1__hO ⟨l_imageData⟩)⟩)
+            l_image ↩ (SwtImmutableImage__new_2 ⟨(Jm_getName_0 ⟨l_originalImage⟩), (SwtDeviceComponent__s_createImage_1__hO__xImageData ⟨l_imageData⟩)⟩)
             "jR" ! 0 = jexc
           }⟩ @
         }, {𝕤
@@ -272,7 +272,7 @@ ImageCopyUtil__m_createImage2_4__pOIIZ ← {𝕊 ⟨this, p_originalImage, p_wid
             "jR" ! 0 = jexc
             l_imageData ↩ (Jm_scaledTo_2__hII ⟨l_imageData2, l_width, l_height⟩)
             "jR" ! 0 = jexc
-            l_image ↩ (SwtMutableImage__new_1 ⟨(SwtDeviceComponent__s_createImage_1__hO ⟨l_imageData⟩)⟩)
+            l_image ↩ (SwtMutableImage__new_1 ⟨(SwtDeviceComponent__s_createImage_1__hO__xImageData ⟨l_imageData⟩)⟩)
             "jR" ! 0 = jexc
           }⟩ @
         }⟩ @
@@ -318,10 +318,10 @@ ImageCopyUtil__m_createImage2_4__pOIIZ ← {𝕊 ⟨this, p_originalImage, p_wid
             (Jsetf_scaleX ⟨l_openGLESImageProperties, (Jr_f32 ⟨((Jgetf_scaleX ⟨l_openGLESImageProperties⟩) × 0.25)⟩)⟩)
             (Jsetf_scaleY ⟨l_openGLESImageProperties, (Jr_f32 ⟨((Jgetf_scaleY ⟨l_openGLESImageProperties⟩) × 0.25)⟩)⟩)
           }⟩ @
-          l_image ↩ (SwtOpenGLESImageBridge__s_asImage_1__hO ⟨l_openGLESImage⟩)
+          l_image ↩ (SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage ⟨l_openGLESImage⟩)
           "jR" ! 0 = jexc
         }, {𝕤
-          l_openGLESImage ↩ (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO ⟨l_originalImage⟩)
+          l_openGLESImage ↩ (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage ⟨l_originalImage⟩)
           "jR" ! 0 = jexc
           l_openGLESImageProperties ↩ (Jgetf_openGLESImageProperties ⟨l_openGLESImage⟩)
           l_openGLWidth ↩ (Jm_getWidth_0 ⟨(Jgetf_openGLBitmap ⟨l_openGLESImage⟩)⟩)
@@ -338,7 +338,7 @@ ImageCopyUtil__m_createImage2_4__pOIIZ ← {𝕊 ⟨this, p_originalImage, p_wid
             (Jsetf_scaleX2 ⟨l_openGLESImageProperties, (Jr_f32 ⟨(+´ ⟨(Jgetf_scaleX2 ⟨l_openGLESImageProperties⟩), (Jr_f32 ⟨(1.0 ÷ (Jr_f32 ⟨l_openGLWidth⟩))⟩)⟩)⟩)⟩)
             (Jsetf_scaleY2 ⟨l_openGLESImageProperties, (Jr_f32 ⟨(+´ ⟨(Jgetf_scaleY2 ⟨l_openGLESImageProperties⟩), (Jr_f32 ⟨(1.0 ÷ (Jr_f32 ⟨l_openGLHeight⟩))⟩)⟩)⟩)⟩)
           }⍟((Jirem ⟨(Jm_getHeight_0 ⟨l_originalImage⟩), 2⟩) ≠ 0) @
-          l_image ↩ (SwtOpenGLESImageBridge__s_asImage_1__hO ⟨l_openGLESImage⟩)
+          l_image ↩ (SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage ⟨l_openGLESImage⟩)
           "jR" ! 0 = jexc
         }⟩ @
       }⟩ @
@@ -350,7 +350,7 @@ ImageCopyUtil__m_createImage2_4__pOIIZ ← {𝕊 ⟨this, p_originalImage, p_wid
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageCopyUtil__m_createImageScale_3__pODZ ← {𝕊 ⟨this, p_originalImage, p_canvasScale, p_resize⟩:
+ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean ← {𝕊 ⟨this, p_originalImage, p_canvasScale, p_resize⟩:
   l_originalImage ← 0
   l_canvasScale ← 0
   l_resize ← 0
@@ -366,15 +366,15 @@ ImageCopyUtil__m_createImageScale_3__pODZ ← {𝕊 ⟨this, p_originalImage, p_
   l_width ← 0
   l_height ← 0
   l_i ← 0
-  jfirst_N91548 ← 0
+  jfirst_N91888 ← 0
   l_index ← 0
-  jfirst_N91698 ← 0
+  jfirst_N92038 ← 0
   l_index2 ← 0
-  jfirst_N91706 ← 0
+  jfirst_N92046 ← 0
   l_originalImmutableImage ← 0
-  jfirst_N90394 ← 0
-  jfirst_N90544 ← 0
-  jfirst_N90552 ← 0
+  jfirst_N90734 ← 0
+  jfirst_N90884 ← 0
+  jfirst_N90892 ← 0
   jrval ← 0
   {𝕤
     l_originalImage ↩ p_originalImage
@@ -393,7 +393,7 @@ ImageCopyUtil__m_createImageScale_3__pODZ ← {𝕊 ⟨this, p_originalImage, p_
           l_newHeight ↩ l_newWidth
         }⍟(l_newHeight < l_newWidth) @
       }⍟(0 ≠ l_resize) @
-      l_image ↩ (Jm_createImageWH_4__hOIIZ ⟨this, l_originalImage, l_newWidth, l_newHeight, 1⟩)
+      l_image ↩ (Jm_createImageWH_4__hOIIZ__xImage_int_int_boolean ⟨this, l_originalImage, l_newWidth, l_newHeight, 1⟩)
       "jR" ! 0 = jexc
       (0 ≠ (Jm_isMutable_0 ⟨l_image⟩)) ◶ ⟨{𝕤
         l_originalImmutableImage ↩ l_image
@@ -412,42 +412,42 @@ ImageCopyUtil__m_createImageScale_3__pODZ ← {𝕊 ⟨this, p_originalImage, p_
         l_height ↩ (Jm_getHeight_0 ⟨l_originalImage⟩)
         "jR" ! 0 = jexc
         l_i ↩ 0
-        jfirst_N90394 ↩ 1
+        jfirst_N90734 ↩ 1
         {𝕤
           l_i ↩ (Ji ⟨(l_i + 1)⟩)
-        }⍟(¬ (0 ≠ jfirst_N90394)) @
-        jfirst_N90394 ↩ 0
+        }⍟(¬ (0 ≠ jfirst_N90734)) @
+        jfirst_N90734 ↩ 0
         {𝕤
           {𝕤
             (¬ (¬ (l_i < l_height))) ◶ ⟨0, {𝕤
-              (Jm_getPixels_5__hIIIAI ⟨l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (Ji ⟨(Jr_imul ⟨l_i, l_width⟩)⟩)⟩)
+              (Jm_getPixels_5__hIIIAI__xint_int_int_intA_int ⟨l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (Ji ⟨(Jr_imul ⟨l_i, l_width⟩)⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
                 {𝕤
                   l_i ↩ (Ji ⟨(l_i + 1)⟩)
-                }⍟(¬ (0 ≠ jfirst_N90394)) @
-                jfirst_N90394 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N90734)) @
+                jfirst_N90734 ↩ 0
               1
             }⟩ @
           } •_while_ ⊢ 1
         } _jtryb @
         "jR" ! 0 = jexc
         l_index ↩ l_halfWidthDelta
-        jfirst_N90544 ↩ 1
+        jfirst_N90884 ↩ 1
         {𝕤
           l_index ↩ (Ji ⟨(l_index + 1)⟩)
-        }⍟(¬ (0 ≠ jfirst_N90544)) @
-        jfirst_N90544 ↩ 0
+        }⍟(¬ (0 ≠ jfirst_N90884)) @
+        jfirst_N90884 ↩ 0
         {𝕤
           {𝕤
             (¬ (¬ (l_index < l_width))) ◶ ⟨0, {𝕤
               l_index2 ↩ l_halfHeightDelta
-              jfirst_N90552 ↩ 1
+              jfirst_N90892 ↩ 1
               {𝕤
                 l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N90552)) @
-              jfirst_N90552 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N90892)) @
+              jfirst_N90892 ↩ 0
               {𝕤
                 {𝕤
                   (¬ (¬ (l_index2 < l_height))) ◶ ⟨0, {𝕤
@@ -457,8 +457,8 @@ ImageCopyUtil__m_createImageScale_3__pODZ ← {𝕊 ⟨this, p_originalImage, p_
                     }⍟(jexc ≠ 0) @
                       {𝕤
                         l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-                      }⍟(¬ (0 ≠ jfirst_N90552)) @
-                      jfirst_N90552 ↩ 0
+                      }⍟(¬ (0 ≠ jfirst_N90892)) @
+                      jfirst_N90892 ↩ 0
                     1
                   }⟩ @
                 } •_while_ ⊢ 1
@@ -468,14 +468,14 @@ ImageCopyUtil__m_createImageScale_3__pODZ ← {𝕊 ⟨this, p_originalImage, p_
               }⍟(jexc ≠ 0) @
                 {𝕤
                   l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                }⍟(¬ (0 ≠ jfirst_N90544)) @
-                jfirst_N90544 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N90884)) @
+                jfirst_N90884 ↩ 0
               1
             }⟩ @
           } •_while_ ⊢ 1
         } _jtryb @
         "jR" ! 0 = jexc
-        (Jm_setPixels_5__hIIIAI ⟨(Jm_getImageData_0 ⟨(Jm_getImage_0 ⟨l_originalImmutableImage⟩)⟩), 0, 0, (Jm_getWidth_0 ⟨l_image⟩), l_newPixelArray, 0⟩)
+        (Jm_setPixels_5__hIIIAI__xint_int_int_intA_int ⟨(Jm_getImageData_0 ⟨(Jm_getImage_0 ⟨l_originalImmutableImage⟩)⟩), 0, 0, (Jm_getWidth_0 ⟨l_image⟩), l_newPixelArray, 0⟩)
         "jR" ! 0 = jexc
         l_image
       }, {𝕤
@@ -495,42 +495,42 @@ ImageCopyUtil__m_createImageScale_3__pODZ ← {𝕊 ⟨this, p_originalImage, p_
         l_height ↩ (Jm_getHeight_0 ⟨l_originalImage⟩)
         "jR" ! 0 = jexc
         l_i ↩ 0
-        jfirst_N91548 ↩ 1
+        jfirst_N91888 ↩ 1
         {𝕤
           l_i ↩ (Ji ⟨(l_i + 1)⟩)
-        }⍟(¬ (0 ≠ jfirst_N91548)) @
-        jfirst_N91548 ↩ 0
+        }⍟(¬ (0 ≠ jfirst_N91888)) @
+        jfirst_N91888 ↩ 0
         {𝕤
           {𝕤
             (¬ (¬ (l_i < l_height))) ◶ ⟨0, {𝕤
-              (Jm_getPixels_5__hIIIAI ⟨l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (Ji ⟨(Jr_imul ⟨l_i, l_width⟩)⟩)⟩)
+              (Jm_getPixels_5__hIIIAI__xint_int_int_intA_int ⟨l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (Ji ⟨(Jr_imul ⟨l_i, l_width⟩)⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
                 {𝕤
                   l_i ↩ (Ji ⟨(l_i + 1)⟩)
-                }⍟(¬ (0 ≠ jfirst_N91548)) @
-                jfirst_N91548 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N91888)) @
+                jfirst_N91888 ↩ 0
               1
             }⟩ @
           } •_while_ ⊢ 1
         } _jtryb @
         "jR" ! 0 = jexc
         l_index ↩ l_halfWidthDelta
-        jfirst_N91698 ↩ 1
+        jfirst_N92038 ↩ 1
         {𝕤
           l_index ↩ (Ji ⟨(l_index + 1)⟩)
-        }⍟(¬ (0 ≠ jfirst_N91698)) @
-        jfirst_N91698 ↩ 0
+        }⍟(¬ (0 ≠ jfirst_N92038)) @
+        jfirst_N92038 ↩ 0
         {𝕤
           {𝕤
             (¬ (¬ (l_index < l_width))) ◶ ⟨0, {𝕤
               l_index2 ↩ l_halfHeightDelta
-              jfirst_N91706 ↩ 1
+              jfirst_N92046 ↩ 1
               {𝕤
                 l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N91706)) @
-              jfirst_N91706 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N92046)) @
+              jfirst_N92046 ↩ 0
               {𝕤
                 {𝕤
                   (¬ (¬ (l_index2 < l_height))) ◶ ⟨0, {𝕤
@@ -540,8 +540,8 @@ ImageCopyUtil__m_createImageScale_3__pODZ ← {𝕊 ⟨this, p_originalImage, p_
                     }⍟(jexc ≠ 0) @
                       {𝕤
                         l_index2 ↩ (Ji ⟨(l_index2 + 1)⟩)
-                      }⍟(¬ (0 ≠ jfirst_N91706)) @
-                      jfirst_N91706 ↩ 0
+                      }⍟(¬ (0 ≠ jfirst_N92046)) @
+                      jfirst_N92046 ↩ 0
                     1
                   }⟩ @
                 } •_while_ ⊢ 1
@@ -551,14 +551,14 @@ ImageCopyUtil__m_createImageScale_3__pODZ ← {𝕊 ⟨this, p_originalImage, p_
               }⍟(jexc ≠ 0) @
                 {𝕤
                   l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                }⍟(¬ (0 ≠ jfirst_N91698)) @
-                jfirst_N91698 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N92038)) @
+                jfirst_N92038 ↩ 0
               1
             }⟩ @
           } •_while_ ⊢ 1
         } _jtryb @
         "jR" ! 0 = jexc
-        (Jm_setPixels_5__hIIIAI ⟨(Jm_getImageData_0 ⟨(Jm_getImage_0 ⟨l_mutableImage2⟩)⟩), 0, 0, (Jm_getWidth_0 ⟨l_image⟩), l_newPixelArray, 0⟩)
+        (Jm_setPixels_5__hIIIAI__xint_int_int_intA_int ⟨(Jm_getImageData_0 ⟨(Jm_getImage_0 ⟨l_mutableImage2⟩)⟩), 0, 0, (Jm_getWidth_0 ⟨l_image⟩), l_newPixelArray, 0⟩)
         "jR" ! 0 = jexc
         l_image
       }⟩ @

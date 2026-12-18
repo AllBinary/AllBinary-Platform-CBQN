@@ -78,13 +78,13 @@ FileAuthenticationTag__m_setNewPassword_1__pS ← {𝕊 ⟨this, p_value⟩:
   (FileAuthenticationTag__uset_newPassword ⟨this, l_value⟩)
   0
 }
-FileAuthenticationTag__m_setRoles_1__pO ← {𝕊 ⟨this, p_values⟩:
+FileAuthenticationTag__m_setRoles_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_values⟩:
   l_values ← 0
   l_values ↩ p_values
   (FileAuthenticationTag__uset_roles ⟨this, l_values⟩)
   0
 }
-FileAuthenticationTag__m_makeSessionValid_2__pOS ← {𝕊 ⟨this, p_storedRole, p_userName⟩:
+FileAuthenticationTag__m_makeSessionValid_2__pOS__xBasicUserRole_String ← {𝕊 ⟨this, p_storedRole, p_userName⟩:
   l_storedRole ← 0
   l_userName ← 0
   jrval ← 0
@@ -93,7 +93,7 @@ FileAuthenticationTag__m_makeSessionValid_2__pOS ← {𝕊 ⟨this, p_storedRole
     l_userName ↩ p_userName
     (Jm_setAuthenticated_0 ⟨(FileAuthenticationTag__uget_weblisketSession ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setRole_1__hO ⟨(FileAuthenticationTag__uget_weblisketSession ⟨this⟩), l_storedRole⟩)
+    (Jm_setRole_1__hO__xBasicUserRole ⟨(FileAuthenticationTag__uget_weblisketSession ⟨this⟩), l_storedRole⟩)
     "jR" ! 0 = jexc
     (Jm_setUserName_1__hS ⟨(FileAuthenticationTag__uget_weblisketSession ⟨this⟩), l_userName⟩)
     "jR" ! 0 = jexc
@@ -124,10 +124,10 @@ FileAuthenticationTag__m_nextAttempt_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
     (((FileAuthenticationTag__uget_attemptsInteger ⟨this⟩) ≠ 0) ◶ ⟨0, {𝕤 ⋄ ((Jm_intValue_0 ⟨(FileAuthenticationTag__uget_attemptsInteger ⟨this⟩)⟩) > 0)}⟩ @) ◶ ⟨{𝕤
-      (Jm_setAttempts_1__hO ⟨(FileAuthenticationTag__uget_weblisketSession ⟨this⟩), (Integer__new_1 ⟨1⟩)⟩)
+      (Jm_setAttempts_1__hO__xInteger ⟨(FileAuthenticationTag__uget_weblisketSession ⟨this⟩), (Integer__new_1 ⟨1⟩)⟩)
       "jR" ! 0 = jexc
     }, {𝕤
-      (Jm_setAttempts_1__hO ⟨(FileAuthenticationTag__uget_weblisketSession ⟨this⟩), (Integer__new_1 ⟨(Ji ⟨((Jm_intValue_0 ⟨(FileAuthenticationTag__uget_attemptsInteger ⟨this⟩)⟩) + 1)⟩)⟩)⟩)
+      (Jm_setAttempts_1__hO__xInteger ⟨(FileAuthenticationTag__uget_weblisketSession ⟨this⟩), (Integer__new_1 ⟨(Ji ⟨((Jm_intValue_0 ⟨(FileAuthenticationTag__uget_attemptsInteger ⟨this⟩)⟩) + 1)⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
@@ -532,7 +532,7 @@ FileAuthenticationTag__m_isAuthenticationSessionValid_0 ← {𝕊 ⟨this⟩:
                   {𝕤
                     jrval ↩ (Jm_booleanValue_0 ⟨1⟩)
                     "jR" ! 0
-                  }⍟(((FileAuthenticationTag__uget_sessionUserName ⟨this⟩) ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_equals_1__hO ⟨(FileAuthenticationTag__uget_role ⟨this⟩), l_mustBeOfRole⟩))}⟩ @) @
+                  }⍟(((FileAuthenticationTag__uget_sessionUserName ⟨this⟩) ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_equals_1__hO__xBasicUserRole ⟨(FileAuthenticationTag__uget_role ⟨this⟩), l_mustBeOfRole⟩))}⟩ @) @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
                     }⍟(¬ (0 ≠ jfirst_N76196)) @
@@ -595,7 +595,7 @@ FileAuthenticationTag__m_processIfNewLogin_0 ← {𝕊 ⟨this⟩:
               l_login ↩ (GLOBALS2__sget_LOGINSUCCESS ⟨⟩)
             }⟩ @
             {𝕤
-              (Jm_setAttempts_1__hO ⟨(FileAuthenticationTag__uget_weblisketSession ⟨this⟩), (Integer__new_1 ⟨0⟩)⟩)
+              (Jm_setAttempts_1__hO__xInteger ⟨(FileAuthenticationTag__uget_weblisketSession ⟨this⟩), (Integer__new_1 ⟨0⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @

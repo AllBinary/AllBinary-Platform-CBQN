@@ -76,13 +76,13 @@ TerrainEvent__m_toString_0 ← {𝕊 ⟨this⟩:
 TerrainEvent__m_getBasicTerrainInfo_0 ← {𝕊 ⟨this⟩:
   (TerrainEvent__uget_basicTerrainInfo ⟨this⟩)
 }
-TerrainEvent__m_setBasicTerrainInfo_1__pO ← {𝕊 ⟨this, p_basicTerrainInfo⟩:
+TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo ← {𝕊 ⟨this, p_basicTerrainInfo⟩:
   l_basicTerrainInfo ← 0
   l_basicTerrainInfo ↩ p_basicTerrainInfo
   (TerrainEvent__uset_basicTerrainInfo ⟨this, l_basicTerrainInfo⟩)
   0
 }
-TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO ← {𝕊 ⟨this, p_basicTerrainInfo⟩:
+TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo ← {𝕊 ⟨this, p_basicTerrainInfo⟩:
   l_basicTerrainInfo ← 0
   l_basicTerrainInfo ↩ p_basicTerrainInfo
   (TerrainEvent__uset_basicTerrainInfo ⟨this, l_basicTerrainInfo⟩)

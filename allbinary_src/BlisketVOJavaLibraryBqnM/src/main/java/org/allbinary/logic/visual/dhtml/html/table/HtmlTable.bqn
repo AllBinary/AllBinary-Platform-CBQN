@@ -110,7 +110,7 @@ HtmlTable__new_4 ← {𝕊 ⟨p_before, p_cellpadding, p_cellspacing, p_after⟩
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HtmlTable__m_addRow_1__pO ← {𝕊 ⟨this, p_htmlRow⟩:
+HtmlTable__m_addRow_1__pO__xHtmlRow ← {𝕊 ⟨this, p_htmlRow⟩:
   l_htmlRow ← 0
   jrval ← 0
   {𝕤
@@ -119,7 +119,7 @@ HtmlTable__m_addRow_1__pO ← {𝕊 ⟨this, p_htmlRow⟩:
       (HtmlTable__uset_numberOfColumns ⟨this, (Jm_getNumberOfColumns_0 ⟨l_htmlRow⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(<´ ⟨(HtmlTable__uget_numberOfColumns ⟨this⟩), (Jm_getNumberOfColumns_0 ⟨l_htmlRow⟩)⟩) @
-    (Jm_add_1__hO ⟨(HtmlTable__uget_htmlRowsVector ⟨this⟩), l_htmlRow⟩)
+    (Jm_add_1__hO__xHtmlRow ⟨(HtmlTable__uget_htmlRowsVector ⟨this⟩), l_htmlRow⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

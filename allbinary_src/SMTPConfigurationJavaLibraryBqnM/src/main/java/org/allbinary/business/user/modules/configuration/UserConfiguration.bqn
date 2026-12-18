@@ -86,7 +86,7 @@ UserConfiguration__new_1 ← {𝕊 ⟨p_hashMap⟩:
 UserConfiguration__m_getUserEmailConfigurationInterface_0 ← {𝕊 ⟨this⟩:
   (UserConfiguration__uget_userEmailConfigurationInterface ⟨this⟩)
 }
-UserConfiguration__m_setUserEmailConfigurationInterface_1__pO ← {𝕊 ⟨this, p_userEmailConfigurationInterface⟩:
+UserConfiguration__m_setUserEmailConfigurationInterface_1__pO__xUserEmailConfigurationInterface ← {𝕊 ⟨this, p_userEmailConfigurationInterface⟩:
   l_userEmailConfigurationInterface ← 0
   l_userEmailConfigurationInterface ↩ p_userEmailConfigurationInterface
   (UserConfiguration__uset_userEmailConfigurationInterface ⟨this, l_userEmailConfigurationInterface⟩)
@@ -98,13 +98,13 @@ UserConfiguration__m_getTimeCreated_0 ← {𝕊 ⟨this⟩:
 UserConfiguration__m_getTimeLastModified_0 ← {𝕊 ⟨this⟩:
   (UserConfiguration__uget_timeLastModified ⟨this⟩)
 }
-UserConfiguration__m_setTimeCreated_1__pO ← {𝕊 ⟨this, p_timeCreated⟩:
+UserConfiguration__m_setTimeCreated_1__pO__xTimeCreated ← {𝕊 ⟨this, p_timeCreated⟩:
   l_timeCreated ← 0
   l_timeCreated ↩ p_timeCreated
   (UserConfiguration__uset_timeCreated ⟨this, l_timeCreated⟩)
   0
 }
-UserConfiguration__m_setTimeLastModified_1__pO ← {𝕊 ⟨this, p_timeLastModified⟩:
+UserConfiguration__m_setTimeLastModified_1__pO__xTimeLastModified ← {𝕊 ⟨this, p_timeLastModified⟩:
   l_timeLastModified ← 0
   l_timeLastModified ↩ p_timeLastModified
   (UserConfiguration__uset_timeLastModified ⟨this, l_timeLastModified⟩)

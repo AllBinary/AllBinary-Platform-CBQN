@@ -52,7 +52,7 @@ ColorAtActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
   l_actionNode ← 0
   l_nodeList ← 0
   l_index ← 0
-  jfirst_N72220 ← 0
+  jfirst_N73518 ← 0
   l_childNode ← 0
   l_locationX ← 0
   l_locationY ← 0
@@ -74,11 +74,11 @@ ColorAtActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
       l_nodeList ↩ (Jm_getChildNodes_0 ⟨l_actionNode⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N72220 ↩ 1
+      jfirst_N73518 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N72220)) @
-      jfirst_N72220 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N73518)) @
+      jfirst_N73518 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_index, (Jm_getLength_0 ⟨l_nodeList⟩)⟩))) ◶ ⟨0, {𝕤
@@ -94,7 +94,7 @@ ColorAtActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
                       ((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_childNode⟩), (ColorAtActionScriptConditionData__sget_MAX_GREEN ⟨⟩)⟩) = 0) ◶ ⟨{𝕤
                         ((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_childNode⟩), (ColorAtActionScriptConditionData__sget_MIN_BLUE ⟨⟩)⟩) = 0) ◶ ⟨{𝕤
                           {𝕤
-                            l_string ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+                            l_string ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
                             {𝕤
                               "jB" ! 0
                             }⍟(jexc ≠ 0) @
@@ -104,7 +104,7 @@ ColorAtActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
                             }⍟(jexc ≠ 0) @
                           }⍟((Jm_compareTo_1__hS ⟨(Jm_getNodeName_0 ⟨l_childNode⟩), (ColorAtActionScriptConditionData__sget_MAX_BLUE ⟨⟩)⟩) = 0) @
                         }, {𝕤
-                          l_string ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+                          l_string ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
                           {𝕤
                             "jB" ! 0
                           }⍟(jexc ≠ 0) @
@@ -114,7 +114,7 @@ ColorAtActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
                           }⍟(jexc ≠ 0) @
                         }⟩ @
                       }, {𝕤
-                        l_string ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+                        l_string ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
                         {𝕤
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
@@ -124,7 +124,7 @@ ColorAtActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
                         }⍟(jexc ≠ 0) @
                       }⟩ @
                     }, {𝕤
-                      l_string ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+                      l_string ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
                       {𝕤
                         "jB" ! 0
                       }⍟(jexc ≠ 0) @
@@ -134,7 +134,7 @@ ColorAtActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
                       }⍟(jexc ≠ 0) @
                     }⟩ @
                   }, {𝕤
-                    l_string ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+                    l_string ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
@@ -144,7 +144,7 @@ ColorAtActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
                     }⍟(jexc ≠ 0) @
                   }⟩ @
                 }, {𝕤
-                  l_string ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+                  l_string ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
@@ -154,7 +154,7 @@ ColorAtActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
                   }⍟(jexc ≠ 0) @
                 }⟩ @
               }, {𝕤
-                l_locationY ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+                l_locationY ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -164,7 +164,7 @@ ColorAtActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
                 }⍟(jexc ≠ 0) @
               }⟩ @
             }, {𝕤
-              l_locationX ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_childNode⟩)
+              l_locationX ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_childNode⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -175,8 +175,8 @@ ColorAtActionScriptCondition__init_1 ← {𝕊 ⟨this, p_node⟩:
             }⟩ @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N72220)) @
-              jfirst_N72220 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N73518)) @
+              jfirst_N73518 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -234,7 +234,7 @@ ColorAtActionScriptCondition__m_init_0 ← {𝕊 ⟨this⟩:
 ColorAtActionScriptCondition__m_getPoint_0 ← {𝕊 ⟨this⟩:
   (ColorAtActionScriptCondition__uget_point ⟨this⟩)
 }
-ColorAtActionScriptCondition__m_setPoint_1__pO ← {𝕊 ⟨this, p_point⟩:
+ColorAtActionScriptCondition__m_setPoint_1__pO__xPoint ← {𝕊 ⟨this, p_point⟩:
   l_point ← 0
   l_point ↩ p_point
   (ColorAtActionScriptCondition__uset_point ⟨this, l_point⟩)
@@ -275,13 +275,13 @@ ColorAtActionScriptCondition__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ColorAtActionScriptCondition__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+ColorAtActionScriptCondition__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   jrval ← 0
   {𝕤
     l_document ↩ p_document
-    l_node ↩ (BasicProfileActionScriptCondition__m_toXmlNode_1__hO ⟨this, l_document⟩)
+    l_node ↩ (BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument ⟨this, l_document⟩)
     "jR" ! 0 = jexc
     (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNodeWithValueNodes_3__hOSO ⟨l_document, (ColorAtActionScriptConditionData__sget_NAME ⟨⟩), (Jm_toHashMap_0 ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -307,11 +307,11 @@ ColorAtActionScriptCondition__m_shouldProcess_1__pL ← {𝕊 ⟨this, p_frame�
     "jR" ! 0 = jexc
     l_colorInteger ↩ (Integer__s_valueOf_1__hU ⟨(Jm_getRGB_2__hII ⟨l_bufferedImage, (Jgetf_x ⟨(Jm_getPoint_0 ⟨this⟩)⟩), (Jgetf_y ⟨(Jm_getPoint_0 ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    l_colorCacheable ↩ (Jm_get_1__hO ⟨l_automaticCacheInterface, l_colorInteger⟩)
+    l_colorCacheable ↩ (Jm_get_1__hO__xInteger ⟨l_automaticCacheInterface, l_colorInteger⟩)
     "jR" ! 0 = jexc
     l_color ↩ (Jm_getColor_0 ⟨l_colorCacheable⟩)
     "jR" ! 0 = jexc
-    (0 ≠ (Jm_isInRange_1__hO ⟨(ColorAtActionScriptCondition__uget_colorRangeInterface ⟨this⟩), l_color⟩)) ◶ ⟨{𝕤
+    (0 ≠ (Jm_isInRange_1__hO__xColor ⟨(ColorAtActionScriptCondition__uget_colorRangeInterface ⟨this⟩), l_color⟩)) ◶ ⟨{𝕤
       0
     }, {𝕤
       (BasicProfileActionScriptCondition__m_shouldProcess_1__hL ⟨this, l_frame⟩)
@@ -332,7 +332,7 @@ ColorAtActionScriptCondition__m_log_0 ← {𝕊 ⟨this⟩:
 ColorAtActionScriptCondition__m_getColorRangeInterface_0 ← {𝕊 ⟨this⟩:
   (ColorAtActionScriptCondition__uget_colorRangeInterface ⟨this⟩)
 }
-ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO ← {𝕊 ⟨this, p_colorRangeInterface⟩:
+ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO__xColorRangeInterface ← {𝕊 ⟨this, p_colorRangeInterface⟩:
   l_colorRangeInterface ← 0
   l_colorRangeInterface ↩ p_colorRangeInterface
   (ColorAtActionScriptCondition__uset_colorRangeInterface ⟨this, l_colorRangeInterface⟩)

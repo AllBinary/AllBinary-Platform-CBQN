@@ -60,12 +60,12 @@ GameMidletStateFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
 GameMidletStateFactory__m_getCurrentGameState_0 ← {𝕊 ⟨this⟩:
   (GameMidletStateFactory__uget_currentGameState ⟨this⟩)
 }
-GameMidletStateFactory__m_setCurrentGameState_1__pO ← {𝕊 ⟨this, p_currentGameState⟩:
+GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState ← {𝕊 ⟨this, p_currentGameState⟩:
   l_currentGameState ← 0
   jrval ← 0
   {𝕤
     l_currentGameState ↩ p_currentGameState
-    (Jm_putF_3__hSOS ⟨(GameMidletStateFactory__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_CURRENT ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_66492a62e57b884a"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_currentGameState⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_d8b0b105055045b7"⟩)⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(GameMidletStateFactory__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_CURRENT ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_66492a62e57b884a"⟩)⟩)⟩), (Jm_toString_1__hO__xGameState ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_currentGameState⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_d8b0b105055045b7"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (GameMidletStateFactory__uset_currentGameState ⟨this, l_currentGameState⟩)
     0

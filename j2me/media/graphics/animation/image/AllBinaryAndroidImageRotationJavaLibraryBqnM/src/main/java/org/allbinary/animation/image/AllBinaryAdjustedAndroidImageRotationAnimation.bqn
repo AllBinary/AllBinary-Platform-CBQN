@@ -92,7 +92,7 @@ AllBinaryAdjustedAndroidImageRotationAnimation__m_setDy_1__pI ← {𝕊 ⟨this,
 AllBinaryAdjustedAndroidImageRotationAnimation__m_getDy_0 ← {𝕊 ⟨this⟩:
   (AllBinaryAdjustedAndroidImageRotationAnimation__uget_dy ⟨this⟩)
 }
-AllBinaryAdjustedAndroidImageRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+AllBinaryAdjustedAndroidImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -101,7 +101,7 @@ AllBinaryAdjustedAndroidImageRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨t
     l_graphics ↩ p_graphics
     l_x ↩ p_x
     l_y ↩ p_y
-    (AllBinaryFlickerAndroidImageRotationAnimation__m_paintXY_3__hOII ⟨this, l_graphics, (Ji ⟨(+´ ⟨l_x, (AllBinaryAdjustedAndroidImageRotationAnimation__uget_dx ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨l_y, (AllBinaryAdjustedAndroidImageRotationAnimation__uget_dy ⟨this⟩)⟩)⟩)⟩)
+    (AllBinaryFlickerAndroidImageRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int ⟨this, l_graphics, (Ji ⟨(+´ ⟨l_x, (AllBinaryAdjustedAndroidImageRotationAnimation__uget_dx ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨l_y, (AllBinaryAdjustedAndroidImageRotationAnimation__uget_dy ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

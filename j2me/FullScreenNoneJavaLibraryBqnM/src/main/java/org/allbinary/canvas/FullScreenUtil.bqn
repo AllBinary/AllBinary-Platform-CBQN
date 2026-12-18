@@ -62,7 +62,7 @@ FullScreenUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (FullScreenUtil__clinit ⟨⟩)
   (FullScreenUtil__sget_instance ⟨⟩)
 }
-FullScreenUtil__m_initOnRun_2__pOO ← {𝕊 ⟨this, p_fullScreenInterface, p_commandListener⟩:
+FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener ← {𝕊 ⟨this, p_fullScreenInterface, p_commandListener⟩:
   l_fullScreenInterface ← 0
   l_commandListener ← 0
   jrval ← 0
@@ -70,13 +70,13 @@ FullScreenUtil__m_initOnRun_2__pOO ← {𝕊 ⟨this, p_fullScreenInterface, p_c
     l_fullScreenInterface ↩ p_fullScreenInterface
     l_commandListener ↩ p_commandListener
     {𝕤
-      (Jm_init_1__hO ⟨this, l_fullScreenInterface⟩)
+      (Jm_init_1__hO__xCanvas ⟨this, l_fullScreenInterface⟩)
       "jR" ! 0 = jexc
     }⍟(l_commandListener ≠ 0) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FullScreenUtil__m_init_1__pO ← {𝕊 ⟨this, p_fullScreenInterface⟩:
+FullScreenUtil__m_init_1__pO__xCanvas ← {𝕊 ⟨this, p_fullScreenInterface⟩:
   l_fullScreenInterface ← 0
   l_fullScreenInterface ↩ p_fullScreenInterface
   0
@@ -99,7 +99,7 @@ FullScreenUtil__m_isScreenChange_1__pZ ← {𝕊 ⟨this, p_isFullScreen⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FullScreenUtil__m_isScreenChangeCanvas_1__pO ← {𝕊 ⟨this, p_fullScreenInterface⟩:
+FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas ← {𝕊 ⟨this, p_fullScreenInterface⟩:
   l_fullScreenInterface ← 0
   l_fullScreenInterface ↩ p_fullScreenInterface
   (Jm_isScreenChange_1__hZ ⟨this, 0⟩)

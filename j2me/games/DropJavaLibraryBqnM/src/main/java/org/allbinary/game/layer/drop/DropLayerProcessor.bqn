@@ -63,14 +63,14 @@ DropLayerProcessor__s_getInstance_0 ← {𝕊 ⟨⟩:
   (DropLayerProcessor__clinit ⟨⟩)
   (DropLayerProcessor__sget_LAYER_PROCESSOR ⟨⟩)
 }
-DropLayerProcessor__m_process_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_list ← 0
   l_size ← 0
   l_layerInterface ← 0
   l_dropLayerInterface ← 0
   l_index ← 0
-  jfirst_N70131 ← 0
+  jfirst_N70146 ← 0
   jrval ← 0
   {𝕤
     l_allBinaryLayerManager ↩ p_allBinaryLayerManager
@@ -81,11 +81,11 @@ DropLayerProcessor__m_process_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager�
     l_layerInterface ↩ 0
     l_dropLayerInterface ↩ 0
     l_index ↩ 0
-    jfirst_N70131 ↩ 1
+    jfirst_N70146 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70131)) @
-    jfirst_N70131 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70146)) @
+    jfirst_N70146 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -104,8 +104,8 @@ DropLayerProcessor__m_process_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager�
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70131)) @
-            jfirst_N70131 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70146)) @
+            jfirst_N70146 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

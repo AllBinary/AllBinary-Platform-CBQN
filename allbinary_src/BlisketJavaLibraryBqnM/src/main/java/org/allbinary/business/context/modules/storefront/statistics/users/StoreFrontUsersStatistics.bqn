@@ -35,7 +35,7 @@ StoreFrontUsersStatistics__init_1 ← {𝕊 ⟨this, p_storeFrontInterface⟩:
   l_userVector ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N70029 ← 0
+  jfirst_N70131 ← 0
   l_userInterface ← 0
   l_nextUserRole ← 0
   l_currentNumberOfUsersForRole ← 0
@@ -56,11 +56,11 @@ StoreFrontUsersStatistics__init_1 ← {𝕊 ⟨this, p_storeFrontInterface⟩:
     l_size ↩ (Jm_size_0 ⟨l_userVector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N70029 ↩ 1
+    jfirst_N70131 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70029)) @
-    jfirst_N70029 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70131)) @
+    jfirst_N70131 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -72,18 +72,18 @@ StoreFrontUsersStatistics__init_1 ← {𝕊 ⟨this, p_storeFrontInterface⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_currentNumberOfUsersForRole ↩ (Jm_getNewTotal_1__hO ⟨this, l_nextUserRole⟩)
+          l_currentNumberOfUsersForRole ↩ (Jm_getNewTotal_1__hO__xUserRole ⟨this, l_nextUserRole⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_put_2__hOO ⟨(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap ⟨this⟩), l_nextUserRole, l_currentNumberOfUsersForRole⟩)
+          (Jm_put_2__hOO__xUserRole_Long ⟨(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap ⟨this⟩), l_nextUserRole, l_currentNumberOfUsersForRole⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70029)) @
-            jfirst_N70029 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70131)) @
+            jfirst_N70131 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -103,13 +103,13 @@ StoreFrontUsersStatistics__new_1 ← {𝕊 ⟨p_storeFrontInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreFrontUsersStatistics__m_getNewTotal_1__pO ← {𝕊 ⟨this, p_userRole⟩:
+StoreFrontUsersStatistics__m_getNewTotal_1__pO__xUserRole ← {𝕊 ⟨this, p_userRole⟩:
   l_userRole ← 0
   l_numberOfUsersForRoleLong ← 0
   jrval ← 0
   {𝕤
     l_userRole ↩ p_userRole
-    l_numberOfUsersForRoleLong ↩ (Jm_get_1__hO ⟨(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap ⟨this⟩), l_userRole⟩)
+    l_numberOfUsersForRoleLong ↩ (Jm_get_1__hO__xUserRole ⟨(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap ⟨this⟩), l_userRole⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_numberOfUsersForRoleLong ↩ (Long__new_1 ⟨0⟩)
@@ -139,7 +139,7 @@ StoreFrontUsersStatistics__m_toHashMap_0 ← {𝕊 ⟨this⟩:
   l_userRoleArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71049 ← 0
+  jfirst_N71151 ← 0
   l_totalForRole ← 0
   jrval ← 0
   {𝕤
@@ -154,11 +154,11 @@ StoreFrontUsersStatistics__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_userRoleArray⟩)
     l_index ↩ 0
-    jfirst_N71049 ↩ 1
+    jfirst_N71151 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71049)) @
-    jfirst_N71049 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N71151)) @
+    jfirst_N71151 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -166,7 +166,7 @@ StoreFrontUsersStatistics__m_toHashMap_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_totalForRole ↩ (Jm_get_1__hO ⟨(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap ⟨this⟩), l_nextUserRole⟩)
+          l_totalForRole ↩ (Jm_get_1__hO__xUserRole ⟨(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap ⟨this⟩), l_nextUserRole⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -176,8 +176,8 @@ StoreFrontUsersStatistics__m_toHashMap_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71049)) @
-            jfirst_N71049 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N71151)) @
+            jfirst_N71151 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

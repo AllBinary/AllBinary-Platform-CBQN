@@ -179,14 +179,14 @@ StoreFront__init_b_1 ← {𝕊 ⟨this, p_hashMap⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (StoreFront__initFields ⟨this⟩)
-    (Jm_getFormData_1__hO ⟨this, l_hashMap⟩)
+    (Jm_getFormData_1__hO__xHashMap ⟨this, l_hashMap⟩)
     "jR" ! 0 = jexc
     l_domDocumentString ↩ (Jm_get_1__hS ⟨l_hashMap, (Jgetf_CONFIGURATION ⟨(StoreFrontData__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_document ↩ (DomDocumentHelper__s_create_1__hS ⟨l_domDocumentString⟩)
       "jR" ! 0 = jexc
-      (Jm_setContextConfigurationInterface_1__hU ⟨this, (Jm_getInstance_1__hO ⟨(ContextConfigurationInterfaceFactory__s_getInstance_0 ⟨⟩), l_document⟩)⟩)
+      (Jm_setContextConfigurationInterface_1__hU ⟨this, (Jm_getInstance_1__hO__xDocument ⟨(ContextConfigurationInterfaceFactory__s_getInstance_0 ⟨⟩), l_document⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(l_domDocumentString = 0) @
     0
@@ -212,30 +212,30 @@ StoreFront__m_isColumn_1__pS ← {𝕊 ⟨this, p_columnName⟩:
     1
   }⟩ @
 }
-StoreFront__m_createPath_2__pSO ← {𝕊 ⟨this, p_key, p_hashMap⟩:
+StoreFront__m_createPath_2__pSO__xString_HashMap ← {𝕊 ⟨this, p_key, p_hashMap⟩:
   l_key ← 0
   l_hashMap ← 0
   l_key ↩ p_key
   l_hashMap ↩ p_hashMap
-  (AbPath__new_2 ⟨(Jm_create_3__hSSO ⟨this, (StoreFront__uget_EMPTY_STRING ⟨this⟩), l_key, l_hashMap⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
+  (AbPath__new_2 ⟨(Jm_create_3__hSSO__xString_String_HashMap ⟨this, (StoreFront__uget_EMPTY_STRING ⟨this⟩), l_key, l_hashMap⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
 }
-StoreFront__m_createPath_3__pSSO ← {𝕊 ⟨this, p_append, p_key, p_hashMap⟩:
+StoreFront__m_createPath_3__pSSO__xString_String_HashMap ← {𝕊 ⟨this, p_append, p_key, p_hashMap⟩:
   l_append ← 0
   l_key ← 0
   l_hashMap ← 0
   l_append ↩ p_append
   l_key ↩ p_key
   l_hashMap ↩ p_hashMap
-  (AbPath__new_2 ⟨(Jm_create_3__hSSO ⟨this, l_append, l_key, l_hashMap⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
+  (AbPath__new_2 ⟨(Jm_create_3__hSSO__xString_String_HashMap ⟨this, l_append, l_key, l_hashMap⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
 }
-StoreFront__m_get_2__pSO ← {𝕊 ⟨this, p_key, p_hashMap⟩:
+StoreFront__m_get_2__pSO__xString_HashMap ← {𝕊 ⟨this, p_key, p_hashMap⟩:
   l_key ← 0
   l_hashMap ← 0
   l_key ↩ p_key
   l_hashMap ↩ p_hashMap
-  (Jm_create_3__hSSO ⟨this, (StoreFront__uget_EMPTY_STRING ⟨this⟩), l_key, l_hashMap⟩)
+  (Jm_create_3__hSSO__xString_String_HashMap ⟨this, (StoreFront__uget_EMPTY_STRING ⟨this⟩), l_key, l_hashMap⟩)
 }
-StoreFront__m_create_3__pSSO ← {𝕊 ⟨this, p_append, p_key, p_hashMap⟩:
+StoreFront__m_create_3__pSSO__xString_String_HashMap ← {𝕊 ⟨this, p_append, p_key, p_hashMap⟩:
   l_append ← 0
   l_key ← 0
   l_hashMap ← 0
@@ -258,7 +258,7 @@ StoreFront__m_create_3__pSSO ← {𝕊 ⟨this, p_append, p_key, p_hashMap⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreFront__m_getFormData_1__pO ← {𝕊 ⟨this, p_storeHashMap⟩:
+StoreFront__m_getFormData_1__pO__xHashMap ← {𝕊 ⟨this, p_storeHashMap⟩:
   l_storeHashMap ← 0
   l_storeFrontData ← 0
   jrval ← 0
@@ -272,25 +272,25 @@ StoreFront__m_getFormData_1__pO ← {𝕊 ⟨this, p_storeHashMap⟩:
     "jR" ! 0 = jexc
     (StoreFront__uset_homeHostName ⟨this, (Jm_get_1__hS ⟨l_storeHashMap, (Jgetf_HOMEHOSTNAME ⟨l_storeFrontData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (StoreFront__uset_homeHostNamePath ⟨this, (Jm_createPath_2__hSO ⟨this, (Jgetf_HOMEHOSTNAMEPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
+    (StoreFront__uset_homeHostNamePath ⟨this, (Jm_createPath_2__hSO__xString_HashMap ⟨this, (Jgetf_HOMEHOSTNAMEPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
     "jR" ! 0 = jexc
     (StoreFront__uset_hostName ⟨this, (Jm_get_1__hS ⟨l_storeHashMap, (Jgetf_HOSTNAME ⟨l_storeFrontData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (StoreFront__uset_hostNamePath ⟨this, (Jm_createPath_2__hSO ⟨this, (Jgetf_HOSTNAMEPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
+    (StoreFront__uset_hostNamePath ⟨this, (Jm_createPath_2__hSO__xString_HashMap ⟨this, (Jgetf_HOSTNAMEPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
     "jR" ! 0 = jexc
     (StoreFront__uset_testHomeHostName ⟨this, (Jm_get_1__hS ⟨l_storeHashMap, (Jgetf_TESTHOMEHOSTNAME ⟨l_storeFrontData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (StoreFront__uset_testHomeHostNamePath ⟨this, (Jm_createPath_2__hSO ⟨this, (Jgetf_TESTHOMEHOSTNAMEPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
+    (StoreFront__uset_testHomeHostNamePath ⟨this, (Jm_createPath_2__hSO__xString_HashMap ⟨this, (Jgetf_TESTHOMEHOSTNAMEPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
     "jR" ! 0 = jexc
     (StoreFront__uset_testHostName ⟨this, (Jm_get_1__hS ⟨l_storeHashMap, (Jgetf_TESTHOSTNAME ⟨l_storeFrontData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (StoreFront__uset_testHostNamePath ⟨this, (Jm_createPath_2__hSO ⟨this, (Jgetf_TESTHOSTNAMEPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
+    (StoreFront__uset_testHostNamePath ⟨this, (Jm_createPath_2__hSO__xString_HashMap ⟨this, (Jgetf_TESTHOSTNAMEPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
     "jR" ! 0 = jexc
-    (StoreFront__uset_imagePath ⟨this, (Jm_createPath_3__hSSO ⟨this, (StoreFront__sget_RESOURCES ⟨⟩), (Jgetf_IMAGEPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
+    (StoreFront__uset_imagePath ⟨this, (Jm_createPath_3__hSSO__xString_String_HashMap ⟨this, (StoreFront__sget_RESOURCES ⟨⟩), (Jgetf_IMAGEPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
     "jR" ! 0 = jexc
-    (StoreFront__uset_staticPath ⟨this, (Jm_createPath_3__hSSO ⟨this, (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_023e68d58c2f941e"⟩)⟩), (Jgetf_SEPARATOR ⟨(AbPathData__s_getInstance_0 ⟨⟩)⟩)⟩), (Jgetf_STATICPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
+    (StoreFront__uset_staticPath ⟨this, (Jm_createPath_3__hSSO__xString_String_HashMap ⟨this, (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_023e68d58c2f941e"⟩)⟩), (Jgetf_SEPARATOR ⟨(AbPathData__s_getInstance_0 ⟨⟩)⟩)⟩), (Jgetf_STATICPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
     "jR" ! 0 = jexc
-    (StoreFront__uset_categoryPath ⟨this, (Jm_createPath_3__hSSO ⟨this, (StoreFront__sget_RESOURCES ⟨⟩), (Jgetf_CATEGORYPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
+    (StoreFront__uset_categoryPath ⟨this, (Jm_createPath_3__hSSO__xString_String_HashMap ⟨this, (StoreFront__sget_RESOURCES ⟨⟩), (Jgetf_CATEGORYPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
     "jR" ! 0 = jexc
     (StoreFront__uset_inventoryControl ⟨this, (Jm_get_1__hS ⟨l_storeHashMap, (Jgetf_INVENTORYCONTROL ⟨l_storeFrontData⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -302,7 +302,7 @@ StoreFront__m_getFormData_1__pO ← {𝕊 ⟨this, p_storeHashMap⟩:
     "jR" ! 0 = jexc
     (StoreFront__uset_ftp ⟨this, (Jm_get_1__hS ⟨l_storeHashMap, (Jgetf_FTP ⟨l_storeFrontData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (StoreFront__uset_ftpPath ⟨this, (Jm_createPath_2__hSO ⟨this, (Jgetf_FTPPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
+    (StoreFront__uset_ftpPath ⟨this, (Jm_createPath_2__hSO__xString_HashMap ⟨this, (Jgetf_FTPPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
     "jR" ! 0 = jexc
     (StoreFront__uset_ftpUserName ⟨this, (Jm_get_1__hS ⟨l_storeHashMap, (Jgetf_FTPUSERNAME ⟨l_storeFrontData⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -310,7 +310,7 @@ StoreFront__m_getFormData_1__pO ← {𝕊 ⟨this, p_storeHashMap⟩:
     "jR" ! 0 = jexc
     (StoreFront__uset_testFtp ⟨this, (Jm_get_1__hS ⟨l_storeHashMap, (Jgetf_TESTFTP ⟨l_storeFrontData⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (StoreFront__uset_testFtpPath ⟨this, (Jm_createPath_2__hSO ⟨this, (Jgetf_TESTFTPPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
+    (StoreFront__uset_testFtpPath ⟨this, (Jm_createPath_2__hSO__xString_HashMap ⟨this, (Jgetf_TESTFTPPATH ⟨l_storeFrontData⟩), l_storeHashMap⟩)⟩)
     "jR" ! 0 = jexc
     (StoreFront__uset_testFtpUserName ⟨this, (Jm_get_1__hS ⟨l_storeHashMap, (Jgetf_TESTFTPUSERNAME ⟨l_storeFrontData⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -805,7 +805,7 @@ StoreFront__m_getSubStores_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_subStoreVector ↩ (Jm_getTokensFromString_2__hSO ⟨l_tokenizer, (StoreFront__uget_subStores ⟨this⟩), (BasicArrayListD__new_0 ⟨⟩)⟩)
+          l_subStoreVector ↩ (Jm_getTokensFromString_2__hSO__xString_BasicArrayListD ⟨l_tokenizer, (StoreFront__uget_subStores ⟨this⟩), (BasicArrayListD__new_0 ⟨⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -1073,9 +1073,9 @@ StoreFront__m_createDirectories_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_storeAbPath ↩ (AbPath__new_2 ⟨(Jr_concat ⟨(URLGLOBALS__s_getWebappPath_0 ⟨⟩), (Jr_strOf ⟨(Jm_getCurrentHomeHostNamePath_0 ⟨this⟩)⟩)⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (0 ≠ (Jnot ⟨(Jm_create_1__hO ⟨(StoreFront__uget_directory ⟨this⟩), l_storeAbPath⟩)⟩)) ◶ ⟨{𝕤
-      (0 ≠ (Jnot ⟨(Jm_create_1__hO ⟨(StoreFront__uget_directory ⟨this⟩), (AbPath__new_2 ⟨(Jladd ⟨l_storeAbPath, (Jm_getCategoryPath_0 ⟨this⟩)⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)) ◶ ⟨{𝕤
-        (0 ≠ (Jnot ⟨(Jm_create_1__hO ⟨(StoreFront__uget_directory ⟨this⟩), (AbPath__new_2 ⟨(Jladd ⟨l_storeAbPath, (Jm_getStaticPath_0 ⟨this⟩)⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)) ◶ ⟨{𝕤
+    (0 ≠ (Jnot ⟨(Jm_create_1__hO__xAbPath ⟨(StoreFront__uget_directory ⟨this⟩), l_storeAbPath⟩)⟩)) ◶ ⟨{𝕤
+      (0 ≠ (Jnot ⟨(Jm_create_1__hO__xAbPath ⟨(StoreFront__uget_directory ⟨this⟩), (AbPath__new_2 ⟨(Jladd ⟨l_storeAbPath, (Jm_getCategoryPath_0 ⟨this⟩)⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)) ◶ ⟨{𝕤
+        (0 ≠ (Jnot ⟨(Jm_create_1__hO__xAbPath ⟨(StoreFront__uget_directory ⟨this⟩), (AbPath__new_2 ⟨(Jladd ⟨l_storeAbPath, (Jm_getStaticPath_0 ⟨this⟩)⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)⟩)) ◶ ⟨{𝕤
           1
         }, {𝕤
           0
@@ -1196,29 +1196,29 @@ StoreFront__m_install_2__pII ← {𝕊 ⟨this, p_current, p_total⟩:
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-            }⍟(0 ≠ (Jnot ⟨(Jm_create_1__hO ⟨(StoreFront__uget_directory ⟨this⟩), l_toDirectoryAbPath⟩)⟩)) @
+            }⍟(0 ≠ (Jnot ⟨(Jm_create_1__hO__xAbPath ⟨(StoreFront__uget_directory ⟨this⟩), l_toDirectoryAbPath⟩)⟩)) @
           }⍟(l_current = 0) @
           l_viewTotal ↩ (Jidiv ⟨(Ji ⟨(Jr_imul ⟨l_total, 85⟩)⟩), 100⟩)
           l_installTotal ↩ (Jidiv ⟨(Ji ⟨(Jr_imul ⟨l_total, 93⟩)⟩), 100⟩)
           (l_current < l_viewTotal) ◶ ⟨{𝕤
             (l_current < l_installTotal) ◶ ⟨{𝕤
-              (Jm_installMedia_3__hOII ⟨this, l_fromDirectoryAbPath, (Ji ⟨(l_current - l_installTotal)⟩), (Ji ⟨(l_total - l_installTotal)⟩)⟩)
+              (Jm_installMedia_3__hOII__xAbPath_int_int ⟨this, l_fromDirectoryAbPath, (Ji ⟨(l_current - l_installTotal)⟩), (Ji ⟨(l_total - l_installTotal)⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }, {𝕤
-              (Jm_installResources_3__hOII ⟨this, l_fromDirectoryAbPath, (Ji ⟨(l_current - l_viewTotal)⟩), (Ji ⟨(l_installTotal - l_viewTotal)⟩)⟩)
+              (Jm_installResources_3__hOII__xAbPath_int_int ⟨this, l_fromDirectoryAbPath, (Ji ⟨(l_current - l_viewTotal)⟩), (Ji ⟨(l_installTotal - l_viewTotal)⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⟩ @
           }, {𝕤
-            l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO ⟨l_fromSpecialDirectoryAbPath⟩)
+            l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨l_fromSpecialDirectoryAbPath⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             (0 ≠ (Jm_isDirectory_0 ⟨l_file⟩)) ◶ ⟨{𝕤
-              (Jm_installViews_4__hOOII ⟨this, l_fromDirectoryAbPath, l_toDirectoryAbPath, l_current, l_viewTotal⟩)
+              (Jm_installViews_4__hOOII__xAbPath_AbPath_int_int ⟨this, l_fromDirectoryAbPath, l_toDirectoryAbPath, l_current, l_viewTotal⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -1226,13 +1226,13 @@ StoreFront__m_install_2__pII ← {𝕊 ⟨this, p_current, p_total⟩:
               l_halfViewTotal ↩ (Jidiv ⟨l_viewTotal, 2⟩)
               (l_current < l_halfViewTotal) ◶ ⟨{𝕤
                 {𝕤
-                  (Jm_installViews_4__hOOII ⟨this, l_fromDirectoryAbPath, l_toDirectoryAbPath, (Ji ⟨(l_current - l_halfViewTotal)⟩), (Ji ⟨(l_viewTotal - l_halfViewTotal)⟩)⟩)
+                  (Jm_installViews_4__hOOII__xAbPath_AbPath_int_int ⟨this, l_fromDirectoryAbPath, l_toDirectoryAbPath, (Ji ⟨(l_current - l_halfViewTotal)⟩), (Ji ⟨(l_viewTotal - l_halfViewTotal)⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⍟(l_current < l_viewTotal) @
               }, {𝕤
-                (Jm_installViews_4__hOOII ⟨this, l_fromSpecialDirectoryAbPath, l_toDirectoryAbPath, l_current, l_halfViewTotal⟩)
+                (Jm_installViews_4__hOOII__xAbPath_AbPath_int_int ⟨this, l_fromSpecialDirectoryAbPath, l_toDirectoryAbPath, l_current, l_halfViewTotal⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -1258,7 +1258,7 @@ StoreFront__m_install_2__pII ← {𝕊 ⟨this, p_current, p_total⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreFront__m_installViews_4__pOOII ← {𝕊 ⟨this, p_fromDirectoryAbPath, p_toDirectoryAbPath, p_current, p_total⟩:
+StoreFront__m_installViews_4__pOOII__xAbPath_AbPath_int_int ← {𝕊 ⟨this, p_fromDirectoryAbPath, p_toDirectoryAbPath, p_current, p_total⟩:
   l_fromDirectoryAbPath ← 0
   l_toDirectoryAbPath ← 0
   l_current ← 0
@@ -1269,12 +1269,12 @@ StoreFront__m_installViews_4__pOOII ← {𝕊 ⟨this, p_fromDirectoryAbPath, p_
     l_toDirectoryAbPath ↩ p_toDirectoryAbPath
     l_current ↩ p_current
     l_total ↩ p_total
-    (Jm_copyDirectoryPortion_6__hOOZZII ⟨(FileUtil__s_getInstance_0 ⟨⟩), l_fromDirectoryAbPath, l_toDirectoryAbPath, 1, 0, l_current, l_total⟩)
+    (Jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int ⟨(FileUtil__s_getInstance_0 ⟨⟩), l_fromDirectoryAbPath, l_toDirectoryAbPath, 1, 0, l_current, l_total⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreFront__m_installResources_3__pOII ← {𝕊 ⟨this, p_fromDirectoryAbPath, p_current, p_total⟩:
+StoreFront__m_installResources_3__pOII__xAbPath_int_int ← {𝕊 ⟨this, p_fromDirectoryAbPath, p_current, p_total⟩:
   l_fromDirectoryAbPath ← 0
   l_current ← 0
   l_total ← 0
@@ -1310,12 +1310,12 @@ StoreFront__m_installResources_3__pOII ← {𝕊 ⟨this, p_fromDirectoryAbPath,
     "jR" ! 0 = jexc
     l_categoryAbPath ↩ (AbPath__new_2 ⟨(Jm_toString_0 ⟨l_stringBuffer⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_copyDirectoryPortion_6__hOOZZII ⟨(FileUtil__s_getInstance_0 ⟨⟩), l_installCategoryAbPath, l_categoryAbPath, 1, 0, l_current, l_total⟩)
+    (Jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int ⟨(FileUtil__s_getInstance_0 ⟨⟩), l_installCategoryAbPath, l_categoryAbPath, 1, 0, l_current, l_total⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreFront__m_installMedia_3__pOII ← {𝕊 ⟨this, p_fromDirectoryAbPath, p_current, p_total⟩:
+StoreFront__m_installMedia_3__pOII__xAbPath_int_int ← {𝕊 ⟨this, p_fromDirectoryAbPath, p_current, p_total⟩:
   l_fromDirectoryAbPath ← 0
   l_current ← 0
   l_total ← 0
@@ -1343,7 +1343,7 @@ StoreFront__m_installMedia_3__pOII ← {𝕊 ⟨this, p_fromDirectoryAbPath, p_c
     "jR" ! 0 = jexc
     l_storeAbPath ↩ (AbPath__new_2 ⟨(Jr_concat ⟨(URLGLOBALS__s_getWebappPath_0 ⟨⟩), (Jr_strOf ⟨(Jm_getCurrentHomeHostNamePath_0 ⟨this⟩)⟩)⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_copyDirectoryPortion_6__hOOZZII ⟨(FileUtil__s_getInstance_0 ⟨⟩), l_viewStoreImagesDirectoryAbPath, l_storeAbPath, 1, 0, l_current, l_total⟩)
+    (Jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int ⟨(FileUtil__s_getInstance_0 ⟨⟩), l_viewStoreImagesDirectoryAbPath, l_storeAbPath, 1, 0, l_current, l_total⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -1499,7 +1499,7 @@ StoreFront__m_getKey_0 ← {𝕊 ⟨this⟩:
 StoreFront__m_getContextConfigurationInterface_0 ← {𝕊 ⟨this⟩:
   (StoreFront__uget_contextConfigurationInterface ⟨this⟩)
 }
-StoreFront__m_setContextConfigurationInterface_1__pO ← {𝕊 ⟨this, p_contextConfigurationInterface⟩:
+StoreFront__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface ← {𝕊 ⟨this, p_contextConfigurationInterface⟩:
   l_contextConfigurationInterface ← 0
   l_contextConfigurationInterface ↩ p_contextConfigurationInterface
   (StoreFront__uset_contextConfigurationInterface ⟨this, l_contextConfigurationInterface⟩)

@@ -73,19 +73,19 @@ UpgradableRTSLayerHudPaintable__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (SelectionHudPaintable__m_updateMeasurement_1__hO ⟨this, l_graphics⟩)
+    (SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
     l_font ↩ (Jm_getFont_0 ⟨l_graphics⟩)
     "jR" ! 0 = jexc
     (UpgradableRTSLayerHudPaintable__uset_charHeight ⟨this, (Jm_getHeight_0 ⟨l_font⟩)⟩)
     "jR" ! 0 = jexc
-    (UpgradableRTSLayerHudPaintable__uset_charWidth ⟨this, (MyFontProcessor__s_defaultCharWidth_1__hO ⟨l_font⟩)⟩)
+    (UpgradableRTSLayerHudPaintable__uset_charWidth ⟨this, (MyFontProcessor__s_defaultCharWidth_1__hO__xFont ⟨l_font⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -120,7 +120,7 @@ UpgradableRTSLayerHudPaintable__m_updateSelectionInfo_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_rtsLayer ↩ (Jm_getRtsLayer_0 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_update_1__hO ⟨(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit ⟨this⟩), l_rtsLayer⟩)
+    (Jm_update_1__hO__xRTSLayer ⟨(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit ⟨this⟩), l_rtsLayer⟩)
     "jR" ! 0 = jexc
     (Jm_setAnimationInterface_1__hU ⟨this, (Jm_getVerticleBuildAnimationInterface_0 ⟨l_rtsLayer⟩)⟩)
     "jR" ! 0 = jexc
@@ -153,14 +153,14 @@ UpgradableRTSLayerHudPaintable__m_updateInfo_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UpgradableRTSLayerHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (SelectionHudPaintable__m_paint_1__hO ⟨this, l_graphics⟩)
+    (SelectionHudPaintable__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
     "jR" ! 0 = jexc
-    (Jm_paint_1__hO ⟨(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit ⟨this⟩), l_graphics⟩)
+    (Jm_paint_1__hO__xGraphics ⟨(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     (Jm_drawChars_6__hAIIUII ⟨l_graphics, (UpgradableRTSLayerHudPaintable__uget_percentCompleteArray ⟨this⟩), 0, (UpgradableRTSLayerHudPaintable__uget_currentTotalDigits ⟨this⟩), (Ji ⟨(+´ ⟨(UpgradableRTSLayerHudPaintable__uget_imageX ⟨this⟩), (UpgradableRTSLayerHudPaintable__uget_percentCompleteX ⟨this⟩)⟩)⟩), (UpgradableRTSLayerHudPaintable__uget_costY ⟨this⟩), 0⟩)
     "jR" ! 0 = jexc
@@ -171,7 +171,7 @@ UpgradableRTSLayerHudPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO ← {𝕊 ⟨this, p_rtsLayer⟩:
+UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer ← {𝕊 ⟨this, p_rtsLayer⟩:
   l_rtsLayer ← 0
   l_rtsLayer ↩ p_rtsLayer
   (UpgradableRTSLayerHudPaintable__uset_rtsLayer ⟨this, l_rtsLayer⟩)

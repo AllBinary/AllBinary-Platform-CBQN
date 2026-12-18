@@ -70,7 +70,7 @@ CanvasExpandUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (CanvasExpandUtil__clinit ⟨⟩)
   (CanvasExpandUtil__sget_instance ⟨⟩)
 }
-CanvasExpandUtil__m_process_4__pOIIO ← {𝕊 ⟨this, p_imageProcessorInput, p_increaseX, p_increaseY, p_visitor⟩:
+CanvasExpandUtil__m_process_4__pOIIO__xImageProcessorInput_int_int_ImageProcessedVisitor ← {𝕊 ⟨this, p_imageProcessorInput, p_increaseX, p_increaseY, p_visitor⟩:
   l_imageProcessorInput ← 0
   l_increaseX ← 0
   l_increaseY ← 0
@@ -109,7 +109,7 @@ CanvasExpandUtil__m_process_4__pOIIO ← {𝕊 ⟨this, p_imageProcessorInput, p
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jr_aset ⟨l_subBufferedImageArray, l_index, (Jm_createBufferedImage_4__hOIIZ ⟨l_imageUtil, l_bufferedImage, (Ji ⟨(+´ ⟨(Jm_getWidth_0 ⟨l_bufferedImage⟩), l_increaseX⟩)⟩), (Ji ⟨(+´ ⟨(Jm_getHeight_0 ⟨l_bufferedImage⟩), l_increaseY⟩)⟩), 0⟩)⟩)
+          (Jr_aset ⟨l_subBufferedImageArray, l_index, (Jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean ⟨l_imageUtil, l_bufferedImage, (Ji ⟨(+´ ⟨(Jm_getWidth_0 ⟨l_bufferedImage⟩), l_increaseX⟩)⟩), (Ji ⟨(+´ ⟨(Jm_getHeight_0 ⟨l_bufferedImage⟩), l_increaseY⟩)⟩), 0⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

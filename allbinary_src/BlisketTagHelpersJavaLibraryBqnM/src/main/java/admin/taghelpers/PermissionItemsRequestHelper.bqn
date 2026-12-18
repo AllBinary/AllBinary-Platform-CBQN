@@ -200,7 +200,7 @@ PermissionItemsRequestHelper__m_insert_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_insert_1__hO ⟨(Jm_getPermissionItemsEntityInstance_0 ⟨(PermissionItemsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
+          (Jm_insert_1__hO__xBasicArrayList ⟨(Jm_getPermissionItemsEntityInstance_0 ⟨(PermissionItemsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -286,7 +286,7 @@ PermissionItemsRequestHelper__m_update_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_update_1__hO ⟨(Jm_getPermissionItemsEntityInstance_0 ⟨(PermissionItemsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
+          (Jm_update_1__hO__xHashMap ⟨(Jm_getPermissionItemsEntityInstance_0 ⟨(PermissionItemsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

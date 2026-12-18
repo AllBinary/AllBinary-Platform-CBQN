@@ -138,11 +138,11 @@ InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS ← {𝕊 ⟨this
       "jR" ! 0 = jexc
       l_parentComponentsNode ↩ (Jm_createElement_1__hS ⟨l_document, (Jgetf_NAME ⟨(TransformInfosData__s_getInstance_0 ⟨⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_appendChild_1__hO ⟨l_objectConfigNode, l_parentComponentsNode⟩)
+      (Jm_appendChild_1__hO__xNode ⟨l_objectConfigNode, l_parentComponentsNode⟩)
       "jR" ! 0 = jexc
       l_transformInfoDomNodeView ↩ (TransformInfoDomNodeView__new_1 ⟨l_aParentViewName⟩)
       "jR" ! 0 = jexc
-      (Jm_appendChild_1__hU ⟨l_parentComponentsNode, (Jm_toXmlNode_1__hO ⟨l_transformInfoDomNodeView, l_document⟩)⟩)
+      (Jm_appendChild_1__hU ⟨l_parentComponentsNode, (Jm_toXmlNode_1__hO__xDocument ⟨l_transformInfoDomNodeView, l_document⟩)⟩)
       "jR" ! 0 = jexc
     }, {𝕤
       {𝕤
@@ -152,10 +152,10 @@ InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS ← {𝕊 ⟨this
       l_componentNode ↩ (Jm_item_1__hI ⟨(Jm_getChildNodes_0 ⟨(Jm_item_1__hI ⟨l_parentComponentsNodeList, 0⟩)⟩), 0⟩)
       "jR" ! 0 = jexc
       {𝕤
-        (Jm_removeChild_1__hO ⟨l_document, l_componentNode⟩)
+        (Jm_removeChild_1__hO__xNode ⟨l_document, l_componentNode⟩)
         "jR" ! 0 = jexc
       }⍟(l_componentNode ≠ 0) @
-      (Jm_appendChild_1__hU ⟨(Jm_item_1__hI ⟨l_parentComponentsNodeList, 0⟩), (Jm_toXmlNode_1__hO ⟨(TransformInfoDomNodeView__new_1 ⟨l_aParentViewName⟩), l_document⟩)⟩)
+      (Jm_appendChild_1__hU ⟨(Jm_item_1__hI ⟨l_parentComponentsNodeList, 0⟩), (Jm_toXmlNode_1__hO__xDocument ⟨(TransformInfoDomNodeView__new_1 ⟨l_aParentViewName⟩), l_document⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0

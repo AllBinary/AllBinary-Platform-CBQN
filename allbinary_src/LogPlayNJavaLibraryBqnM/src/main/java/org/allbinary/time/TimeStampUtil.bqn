@@ -72,7 +72,7 @@ TimeStampUtil__m_getAsString_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_date ↩ (Date__new_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_format_1__hO ⟨l_simpleDataFormat, l_date⟩)
+    (Jm_format_1__hO__xDate ⟨l_simpleDataFormat, l_date⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 # The String literals (UTF-16 code units) of this file

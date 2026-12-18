@@ -90,7 +90,7 @@ HighScoreUtil__new_7 ← {𝕊 ⟨p_highScoresFactoryInterface, p_highScoresHelp
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoreUtil__m_setHighScoresArray_1__pA ← {𝕊 ⟨this, p_highScoresArray⟩:
+HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA ← {𝕊 ⟨this, p_highScoresArray⟩:
   l_highScoresArray ← 0
   jrval ← 0
   {𝕤
@@ -119,7 +119,7 @@ HighScoreUtil__m_saveHighScore_0 ← {𝕊 ⟨this⟩:
   l_highScores ← 0
   l_highScoresAsString ← 0
   l_index ← 0
-  jfirst_N80081 ← 0
+  jfirst_N80167 ← 0
   jrval ← 0
   {𝕤
     (Jm_putF_3__hSOS ⟨(HighScoreUtil__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START ⟨(HighScoreUtil__uget_commonStrings ⟨this⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), (HighScoreUtil__uget_highScore ⟨this⟩)⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_a3e56dd859883685"⟩)⟩)⟩)
@@ -129,11 +129,11 @@ HighScoreUtil__m_saveHighScore_0 ← {𝕊 ⟨this⟩:
       l_highScores ↩ 0
       l_highScoresAsString ↩ 0
       l_index ↩ 0
-      jfirst_N80081 ↩ 1
+      jfirst_N80167 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N80081)) @
-      jfirst_N80081 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N80167)) @
+      jfirst_N80167 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -155,8 +155,8 @@ HighScoreUtil__m_saveHighScore_0 ← {𝕊 ⟨this⟩:
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N80081)) @
-              jfirst_N80081 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N80167)) @
+              jfirst_N80167 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -174,7 +174,7 @@ HighScoreUtil__m_saveHighScore_0 ← {𝕊 ⟨this⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoreUtil__m_submit_1__pO ← {𝕊 ⟨this, p_myCanvas⟩:
+HighScoreUtil__m_submit_1__pO__xMyCanvas ← {𝕊 ⟨this, p_myCanvas⟩:
   l_myCanvas ← 0
   l_commandListener ← 0
   jrval ← 0

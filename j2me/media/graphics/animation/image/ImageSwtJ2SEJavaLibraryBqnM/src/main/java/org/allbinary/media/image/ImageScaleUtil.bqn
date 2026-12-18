@@ -79,7 +79,7 @@ ImageScaleUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageScaleUtil__m_createImage2_7__pOODDDDZ ← {𝕊 ⟨this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached⟩:
+ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean ← {𝕊 ⟨this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached⟩:
   l_imageCache ← 0
   l_originalImage ← 0
   l_scaleNominatorX ← 0
@@ -94,9 +94,9 @@ ImageScaleUtil__m_createImage2_7__pOODDDDZ ← {𝕊 ⟨this, p_imageCache, p_or
   l_scaleNominatorY ↩ p_scaleNominatorY
   l_scaleDenominatorY ↩ p_scaleDenominatorY
   l_cached ↩ p_cached
-  (Jm_createImage3_8__hOODDDDZZ ⟨this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1⟩)
+  (Jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean ⟨this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1⟩)
 }
-ImageScaleUtil__m_createImage3_8__pOODDDDZZ ← {𝕊 ⟨this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached, p_mutable⟩:
+ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean ← {𝕊 ⟨this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached, p_mutable⟩:
   l_imageCache ← 0
   l_originalImage ← 0
   l_scaleNominatorX ← 0
@@ -127,7 +127,7 @@ ImageScaleUtil__m_createImage3_8__pOODDDDZZ ← {𝕊 ⟨this, p_imageCache, p_o
       "jR" ! 0 = jexc
       l_scaleX ↩ (Jr_f32 ⟨(l_scaleNominatorX ÷ l_scaleDenominatorX)⟩)
       l_scaleY ↩ (Jr_f32 ⟨(l_scaleNominatorY ÷ l_scaleDenominatorY)⟩)
-      l_scaledImage ↩ (Jm_createImageWH_4__hOIIZ ⟨(ImageScaleUtil__uget_imageCopyUtil ⟨this⟩), l_originalImage, (Jr_d2i ⟨(Jr_f32 ⟨(×´ ⟨l_scaleX, (Jr_f32 ⟨l_width⟩)⟩)⟩)⟩), (Jr_d2i ⟨(Jr_f32 ⟨(×´ ⟨l_scaleY, (Jr_f32 ⟨l_height⟩)⟩)⟩)⟩), l_mutable⟩)
+      l_scaledImage ↩ (Jm_createImageWH_4__hOIIZ__xImage_int_int_boolean ⟨(ImageScaleUtil__uget_imageCopyUtil ⟨this⟩), l_originalImage, (Jr_d2i ⟨(Jr_f32 ⟨(×´ ⟨l_scaleX, (Jr_f32 ⟨l_width⟩)⟩)⟩)⟩), (Jr_d2i ⟨(Jr_f32 ⟨(×´ ⟨l_scaleY, (Jr_f32 ⟨l_height⟩)⟩)⟩)⟩), l_mutable⟩)
       "jR" ! 0 = jexc
       l_scaledImage
     }, {𝕤
@@ -137,7 +137,7 @@ ImageScaleUtil__m_createImage3_8__pOODDDDZZ ← {𝕊 ⟨this, p_imageCache, p_o
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageScaleUtil__m_scale2_8__pOAAIDDDD ← {𝕊 ⟨this, p_originalImage, p_originalImageArray, p_ximageToShowArray, p_unused, p_scaleX, p_scaleY, p_maxScaleX, p_maxScaleY⟩:
+ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float ← {𝕊 ⟨this, p_originalImage, p_originalImageArray, p_ximageToShowArray, p_unused, p_scaleX, p_scaleY, p_maxScaleX, p_maxScaleY⟩:
   l_originalImage ← 0
   l_originalImageArray ← 0
   l_ximageToShowArray ← 0
@@ -156,12 +156,12 @@ ImageScaleUtil__m_scale2_8__pOAAIDDDD ← {𝕊 ⟨this, p_originalImage, p_orig
     l_scaleY ↩ p_scaleY
     l_maxScaleX ↩ p_maxScaleX
     l_maxScaleY ↩ p_maxScaleY
-    (Jm_scale_9__hOAAIDDDDZ ⟨this, l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY, 1⟩)
+    (Jm_scale_9__hOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean ⟨this, l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY, 1⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageScaleUtil__m_scale_9__pOAAIDDDDZ ← {𝕊 ⟨this, p_originalImage, p_originalImageArray, p_ximageToShowArray, p_unused, p_scaleX, p_scaleY, p_maxScaleX, p_maxScaleY, p_mutable⟩:
+ImageScaleUtil__m_scale_9__pOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean ← {𝕊 ⟨this, p_originalImage, p_originalImageArray, p_ximageToShowArray, p_unused, p_scaleX, p_scaleY, p_maxScaleX, p_maxScaleY, p_mutable⟩:
   l_originalImage ← 0
   l_originalImageArray ← 0
   l_ximageToShowArray ← 0
@@ -189,7 +189,7 @@ ImageScaleUtil__m_scale_9__pOAAIDDDDZ ← {𝕊 ⟨this, p_originalImage, p_orig
     "jR" ! 0 = jexc
     l_height ↩ (Jm_getHeight_0 ⟨l_originalImage⟩)
     "jR" ! 0 = jexc
-    l_scaledImage ↩ (Jm_createImageWH_4__hOIIZ ⟨(ImageScaleUtil__uget_imageCopyUtil ⟨this⟩), l_originalImage, (Jr_d2i ⟨(Jr_f32 ⟨(×´ ⟨l_scaleX, (Jr_f32 ⟨l_width⟩)⟩)⟩)⟩), (Jr_d2i ⟨(Jr_f32 ⟨(×´ ⟨l_scaleY, (Jr_f32 ⟨l_height⟩)⟩)⟩)⟩), l_mutable⟩)
+    l_scaledImage ↩ (Jm_createImageWH_4__hOIIZ__xImage_int_int_boolean ⟨(ImageScaleUtil__uget_imageCopyUtil ⟨this⟩), l_originalImage, (Jr_d2i ⟨(Jr_f32 ⟨(×´ ⟨l_scaleX, (Jr_f32 ⟨l_width⟩)⟩)⟩)⟩), (Jr_d2i ⟨(Jr_f32 ⟨(×´ ⟨l_scaleY, (Jr_f32 ⟨l_height⟩)⟩)⟩)⟩), l_mutable⟩)
     "jR" ! 0 = jexc
     (Jr_aset ⟨l_originalImageArray, 0, l_scaledImage⟩)
     "jR" ! 0 = jexc

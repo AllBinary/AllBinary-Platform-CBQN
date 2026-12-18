@@ -91,7 +91,7 @@ StoreFrontsRequestHelper__m_update_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_update_1__hO ⟨(Jm_getStoreFrontsEntityInstance_0 ⟨(StoreFrontsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_hashMapData⟩)
+          (Jm_update_1__hO__xHashMap ⟨(Jm_getStoreFrontsEntityInstance_0 ⟨(StoreFrontsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_hashMapData⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -267,7 +267,7 @@ StoreFrontsRequestHelper__m_insert_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_insert_1__hO ⟨(Jm_getStoreFrontsEntityInstance_0 ⟨(StoreFrontsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
+          (Jm_insert_1__hO__xBasicArrayList ⟨(Jm_getStoreFrontsEntityInstance_0 ⟨(StoreFrontsEntityFactory__s_getInstance_0 ⟨⟩)⟩), l_values⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

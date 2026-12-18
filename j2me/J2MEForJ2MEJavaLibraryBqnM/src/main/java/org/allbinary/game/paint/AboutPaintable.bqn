@@ -80,7 +80,7 @@ AboutPaintable__new_2 ← {𝕊 ⟨p_info, p_developers⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AboutPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AboutPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_font ← 0
   l_infoSize ← 0
@@ -151,7 +151,7 @@ AboutPaintable__m_updateMeasurement_1__pO ← {𝕊 ⟨this, p_graphics⟩:
 AboutPaintable__m_getPaintableArrayInstance_0 ← {𝕊 ⟨this⟩:
   (AboutPaintable__uget_paintableArray ⟨this⟩)
 }
-AboutPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AboutPaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_halfWidth ← 0
   l_infoSize ← 0
@@ -162,7 +162,7 @@ AboutPaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_process_1__hO ⟨(AboutPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
+    (Jm_process_1__hO__xGraphics ⟨(AboutPaintable__uget_myFontProcessor ⟨this⟩), l_graphics⟩)
     "jR" ! 0 = jexc
     l_halfWidth ↩ (Jm_getLastHalfWidth_0 ⟨(AboutPaintable__uget_displayInfoSingleton ⟨this⟩)⟩)
     "jR" ! 0 = jexc

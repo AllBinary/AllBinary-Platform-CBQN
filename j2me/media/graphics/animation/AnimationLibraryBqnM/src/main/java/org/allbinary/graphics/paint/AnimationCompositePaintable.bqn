@@ -52,22 +52,22 @@ AnimationCompositePaintable__new_1 ← {𝕊 ⟨p_animationInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnimationCompositePaintable__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AnimationCompositePaintable__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paintXY_3__hOII ⟨(AnimationCompositePaintable__uget_animationInterface ⟨this⟩), l_graphics, 0, 0⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(AnimationCompositePaintable__uget_animationInterface ⟨this⟩), l_graphics, 0, 0⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnimationCompositePaintable__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+AnimationCompositePaintable__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (Jm_paintThreedXYZ_4__hOIII ⟨(AnimationCompositePaintable__uget_animationInterface ⟨this⟩), l_graphics, 0, 0, 0⟩)
+    (Jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ⟨(AnimationCompositePaintable__uget_animationInterface ⟨this⟩), l_graphics, 0, 0, 0⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

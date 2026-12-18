@@ -262,7 +262,7 @@ Email__m_init_7__pSSSSSSS ← {𝕊 ⟨this, p_from, p_to, p_subject, p_server, 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Email__m_init_8__pSOAAAASA ← {𝕊 ⟨this, p_server, p_authenticator, p_addresses_from, p_addresses_to, p_addresses_cc, p_addresses_bcc, p_subject, p_mimeBodyParts⟩:
+Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddressA_InternetAddressA_InternetAddressA_String_MimeBodyPartA ← {𝕊 ⟨this, p_server, p_authenticator, p_addresses_from, p_addresses_to, p_addresses_cc, p_addresses_bcc, p_subject, p_mimeBodyParts⟩:
   l_server ← 0
   l_authenticator ← 0
   l_addresses_from ← 0
@@ -277,7 +277,7 @@ Email__m_init_8__pSOAAAASA ← {𝕊 ⟨this, p_server, p_authenticator, p_addre
   l_printStream ← 0
   l_mimeMultipart ← 0
   l_i ← 0
-  jfirst_N76035 ← 0
+  jfirst_N76150 ← 0
   jrval ← 0
   {𝕤
     l_server ↩ p_server
@@ -338,29 +338,29 @@ Email__m_init_8__pSOAAAASA ← {𝕊 ⟨this, p_server, p_authenticator, p_addre
       "jR" ! 0 = jexc
       l_printStream ↩ (PrintStream__new_1 ⟨(Email__uget_bs ⟨this⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_setDebugOut_1__hO ⟨l_session, l_printStream⟩)
+      (Jm_setDebugOut_1__hO__xPrintStream ⟨l_session, l_printStream⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Email__uget_isDebug ⟨this⟩)) @
     (Email__uset_msg ⟨this, (MimeMessage__new_1 ⟨l_session⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addFrom_1__hA ⟨(Email__uget_msg ⟨this⟩), l_addresses_from⟩)
+    (Jm_addFrom_1__hA__xInternetAddressA ⟨(Email__uget_msg ⟨this⟩), l_addresses_from⟩)
     "jR" ! 0 = jexc
-    (Jm_setRecipients_2__hSA ⟨(Email__uget_msg ⟨this⟩), (Jgetf_TO ⟨(Message__sget_RecipientType ⟨⟩)⟩), l_addresses_to⟩)
+    (Jm_setRecipients_2__hSA__xString_InternetAddressA ⟨(Email__uget_msg ⟨this⟩), (Jgetf_TO ⟨(Message__sget_RecipientType ⟨⟩)⟩), l_addresses_to⟩)
     "jR" ! 0 = jexc
-    (Jm_setRecipients_2__hSA ⟨(Email__uget_msg ⟨this⟩), (Jgetf_CC ⟨(Message__sget_RecipientType ⟨⟩)⟩), l_addresses_cc⟩)
+    (Jm_setRecipients_2__hSA__xString_InternetAddressA ⟨(Email__uget_msg ⟨this⟩), (Jgetf_CC ⟨(Message__sget_RecipientType ⟨⟩)⟩), l_addresses_cc⟩)
     "jR" ! 0 = jexc
-    (Jm_setRecipients_2__hSA ⟨(Email__uget_msg ⟨this⟩), (Jgetf_BCC ⟨(Message__sget_RecipientType ⟨⟩)⟩), l_addresses_bcc⟩)
+    (Jm_setRecipients_2__hSA__xString_InternetAddressA ⟨(Email__uget_msg ⟨this⟩), (Jgetf_BCC ⟨(Message__sget_RecipientType ⟨⟩)⟩), l_addresses_bcc⟩)
     "jR" ! 0 = jexc
     (Jm_setSubject_1__hS ⟨(Email__uget_msg ⟨this⟩), l_subject⟩)
     "jR" ! 0 = jexc
     l_mimeMultipart ↩ (MimeMultipart__new_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
-    jfirst_N76035 ↩ 1
+    jfirst_N76150 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N76035)) @
-    jfirst_N76035 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N76150)) @
+    jfirst_N76150 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_i, (Jr_alen ⟨l_mimeBodyParts⟩)⟩))) ◶ ⟨0, {𝕤
@@ -370,14 +370,14 @@ Email__m_init_8__pSOAAAASA ← {𝕊 ⟨this, p_server, p_authenticator, p_addre
           }⍟(jexc ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N76035)) @
-            jfirst_N76035 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76150)) @
+            jfirst_N76150 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_setContent_1__hO ⟨(Email__uget_msg ⟨this⟩), l_mimeMultipart⟩)
+    (Jm_setContent_1__hO__xMimeMultipart ⟨(Email__uget_msg ⟨this⟩), l_mimeMultipart⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -399,12 +399,12 @@ Email__m_toHashMap_0 ← {𝕊 ⟨this⟩:
   l_hashMap ← 0
   l_addresses ← 0
   l_index ← 0
-  jfirst_N76853 ← 0
-  jfirst_N77092 ← 0
-  jfirst_N77331 ← 0
-  jfirst_N77570 ← 0
+  jfirst_N76968 ← 0
+  jfirst_N77207 ← 0
+  jfirst_N77446 ← 0
+  jfirst_N77685 ← 0
   l_mimeMultipart ← 0
-  jfirst_N77859 ← 0
+  jfirst_N77974 ← 0
   l_content ← 0
   l_e ← 0
   jrval ← 0
@@ -413,7 +413,7 @@ Email__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_put_2__hSO ⟨l_hashMap, (EmailData__sget_SERVER ⟨⟩), (Jm_get_1__hS ⟨(Email__uget_properties ⟨this⟩), (Email__sget_SMTP_HOST ⟨⟩)⟩)⟩)
+          (Jm_put_2__hSO__xString_String ⟨l_hashMap, (EmailData__sget_SERVER ⟨⟩), (Jm_get_1__hS ⟨(Email__uget_properties ⟨this⟩), (Email__sget_SMTP_HOST ⟨⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -423,11 +423,11 @@ Email__m_toHashMap_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
           {𝕤
             l_index ↩ 0
-            jfirst_N76853 ↩ 1
+            jfirst_N76968 ↩ 1
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N76853)) @
-            jfirst_N76853 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N76968)) @
+            jfirst_N76968 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_addresses⟩)⟩))) ◶ ⟨0, {𝕤
@@ -437,8 +437,8 @@ Email__m_toHashMap_0 ← {𝕊 ⟨this⟩:
                   }⍟(jexc ≠ 0) @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N76853)) @
-                    jfirst_N76853 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N76968)) @
+                    jfirst_N76968 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -453,11 +453,11 @@ Email__m_toHashMap_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
           {𝕤
             l_index ↩ 0
-            jfirst_N77092 ↩ 1
+            jfirst_N77207 ↩ 1
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77092)) @
-            jfirst_N77092 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N77207)) @
+            jfirst_N77207 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_addresses⟩)⟩))) ◶ ⟨0, {𝕤
@@ -467,8 +467,8 @@ Email__m_toHashMap_0 ← {𝕊 ⟨this⟩:
                   }⍟(jexc ≠ 0) @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N77092)) @
-                    jfirst_N77092 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N77207)) @
+                    jfirst_N77207 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -483,11 +483,11 @@ Email__m_toHashMap_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
           {𝕤
             l_index ↩ 0
-            jfirst_N77331 ↩ 1
+            jfirst_N77446 ↩ 1
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77331)) @
-            jfirst_N77331 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N77446)) @
+            jfirst_N77446 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_addresses⟩)⟩))) ◶ ⟨0, {𝕤
@@ -497,8 +497,8 @@ Email__m_toHashMap_0 ← {𝕊 ⟨this⟩:
                   }⍟(jexc ≠ 0) @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N77331)) @
-                    jfirst_N77331 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N77446)) @
+                    jfirst_N77446 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -513,11 +513,11 @@ Email__m_toHashMap_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
           {𝕤
             l_index ↩ 0
-            jfirst_N77570 ↩ 1
+            jfirst_N77685 ↩ 1
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77570)) @
-            jfirst_N77570 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N77685)) @
+            jfirst_N77685 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_addresses⟩)⟩))) ◶ ⟨0, {𝕤
@@ -527,8 +527,8 @@ Email__m_toHashMap_0 ← {𝕊 ⟨this⟩:
                   }⍟(jexc ≠ 0) @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N77570)) @
-                    jfirst_N77570 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N77685)) @
+                    jfirst_N77685 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -547,11 +547,11 @@ Email__m_toHashMap_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
           {𝕤
             l_index ↩ 0
-            jfirst_N77859 ↩ 1
+            jfirst_N77974 ↩ 1
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77859)) @
-            jfirst_N77859 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N77974)) @
+            jfirst_N77974 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (<´ ⟨l_index, (Jm_getCount_0 ⟨l_mimeMultipart⟩)⟩))) ◶ ⟨0, {𝕤
@@ -565,8 +565,8 @@ Email__m_toHashMap_0 ← {𝕊 ⟨this⟩:
                   }⍟(jexc ≠ 0) @
                     {𝕤
                       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N77859)) @
-                    jfirst_N77859 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N77974)) @
+                    jfirst_N77974 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -597,7 +597,7 @@ Email__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Email__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+Email__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   jrval ← 0

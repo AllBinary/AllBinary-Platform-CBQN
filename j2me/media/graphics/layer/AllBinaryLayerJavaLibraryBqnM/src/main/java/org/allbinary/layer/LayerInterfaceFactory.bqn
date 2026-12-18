@@ -80,7 +80,7 @@ LayerInterfaceFactory__m_init_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerInterfaceFactory__m_getNexInstance_4__pOIII ← {𝕊 ⟨this, p_hashtable, p_x, p_y, p_z⟩:
+LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int ← {𝕊 ⟨this, p_hashtable, p_x, p_y, p_z⟩:
   l_hashtable ← 0
   l_x ← 0
   l_y ← 0
@@ -96,21 +96,21 @@ LayerInterfaceFactory__m_getNexInstance_4__pOIII ← {𝕊 ⟨this, p_hashtable,
     l_z ↩ p_z
     l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_putF_3__hSOS ⟨(LayerInterfaceFactory__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (LayerInterfaceFactory__uget_HASHTABLE_LABEL ⟨this⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)⟩)⟩), this, (Jgetf_GET_INSTANCE ⟨l_commonStrings⟩)⟩)
+    (Jm_putF_3__hSOS ⟨(LayerInterfaceFactory__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (LayerInterfaceFactory__uget_HASHTABLE_LABEL ⟨this⟩)⟩), (Jm_toString_1__hO__xABHashtable ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)⟩)⟩), this, (Jgetf_GET_INSTANCE ⟨l_commonStrings⟩)⟩)
     "jR" ! 0 = jexc
-    l_typeInteger ↩ (Jm_get_1__hO ⟨l_hashtable, (Layer__sget_ID ⟨⟩)⟩)
+    l_typeInteger ↩ (Jm_get_1__hO__xAny ⟨l_hashtable, (Layer__sget_ID ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_layerInterfaceFactoryInterface ↩ (Jr_aget ⟨(Jgetf_objectArray ⟨(LayerInterfaceFactory__uget_list ⟨this⟩)⟩), (Ji ⟨((Jm_intValue_0 ⟨l_typeInteger⟩) - 1)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_getNextInstance_4__hOIII ⟨l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z⟩)
+    (Jm_getNextInstance_4__hOIII__xABHashtable_int_int_int ⟨l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerInterfaceFactory__m_add_1__pO ← {𝕊 ⟨this, p_layerInterfaceFactoryInterface⟩:
+LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface ← {𝕊 ⟨this, p_layerInterfaceFactoryInterface⟩:
   l_layerInterfaceFactoryInterface ← 0
   jrval ← 0
   {𝕤
     l_layerInterfaceFactoryInterface ↩ p_layerInterfaceFactoryInterface
-    (Jm_add_1__hO ⟨(LayerInterfaceFactory__uget_list ⟨this⟩), l_layerInterfaceFactoryInterface⟩)
+    (Jm_add_1__hO__xLayerInterfaceFactoryInterface ⟨(LayerInterfaceFactory__uget_list ⟨this⟩), l_layerInterfaceFactoryInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

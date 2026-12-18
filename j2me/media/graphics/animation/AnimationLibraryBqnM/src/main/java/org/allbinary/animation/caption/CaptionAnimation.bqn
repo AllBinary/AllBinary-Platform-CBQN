@@ -70,7 +70,7 @@ CaptionAnimation__new_6 ← {𝕊 ⟨p_animationInterface, p_overlayAnimationInt
 CaptionAnimation__m_nextFrame_0 ← {𝕊 ⟨this⟩:
   0
 }
-CaptionAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+CaptionAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -79,14 +79,14 @@ CaptionAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
     l_graphics ↩ p_graphics
     l_x ↩ p_x
     l_y ↩ p_y
-    (Jm_paintXY_3__hOII ⟨(CaptionAnimation__uget_animationInterface ⟨this⟩), l_graphics, (Ji ⟨(+´ ⟨l_x, (CaptionAnimation__uget_captionDx ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨l_y, (CaptionAnimation__uget_captionDy ⟨this⟩)⟩)⟩)⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(CaptionAnimation__uget_animationInterface ⟨this⟩), l_graphics, (Ji ⟨(+´ ⟨l_x, (CaptionAnimation__uget_captionDx ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨l_y, (CaptionAnimation__uget_captionDy ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_paintXY_3__hOII ⟨(CaptionAnimation__uget_overlayAnimationInterface ⟨this⟩), l_graphics, (Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨l_x, (CaptionAnimation__uget_captionDx ⟨this⟩)⟩)⟩), (CaptionAnimation__uget_dx ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨l_y, (CaptionAnimation__uget_captionDy ⟨this⟩)⟩)⟩), (CaptionAnimation__uget_dy ⟨this⟩)⟩)⟩)⟩)
+    (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(CaptionAnimation__uget_overlayAnimationInterface ⟨this⟩), l_graphics, (Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨l_x, (CaptionAnimation__uget_captionDx ⟨this⟩)⟩)⟩), (CaptionAnimation__uget_dx ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨l_y, (CaptionAnimation__uget_captionDy ⟨this⟩)⟩)⟩), (CaptionAnimation__uget_dy ⟨this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CaptionAnimation__m_paintThreedXYZ_4__pOIII ← {𝕊 ⟨this, p_graphics, p_x, p_y, p_z⟩:
+CaptionAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y, p_z⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -97,9 +97,9 @@ CaptionAnimation__m_paintThreedXYZ_4__pOIII ← {𝕊 ⟨this, p_graphics, p_x, 
     l_x ↩ p_x
     l_y ↩ p_y
     l_z ↩ p_z
-    (Jm_paintThreedXYZ_4__hOIII ⟨(CaptionAnimation__uget_animationInterface ⟨this⟩), l_graphics, (Ji ⟨(+´ ⟨l_x, (CaptionAnimation__uget_captionDx ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨l_y, (CaptionAnimation__uget_captionDy ⟨this⟩)⟩)⟩), l_z⟩)
+    (Jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ⟨(CaptionAnimation__uget_animationInterface ⟨this⟩), l_graphics, (Ji ⟨(+´ ⟨l_x, (CaptionAnimation__uget_captionDx ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨l_y, (CaptionAnimation__uget_captionDy ⟨this⟩)⟩)⟩), l_z⟩)
     "jR" ! 0 = jexc
-    (Jm_paintThreedXYZ_4__hOIII ⟨(CaptionAnimation__uget_overlayAnimationInterface ⟨this⟩), l_graphics, (Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨l_x, (CaptionAnimation__uget_captionDx ⟨this⟩)⟩)⟩), (CaptionAnimation__uget_dx ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨l_y, (CaptionAnimation__uget_captionDy ⟨this⟩)⟩)⟩), (CaptionAnimation__uget_dy ⟨this⟩)⟩)⟩), l_z⟩)
+    (Jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ⟨(CaptionAnimation__uget_overlayAnimationInterface ⟨this⟩), l_graphics, (Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨l_x, (CaptionAnimation__uget_captionDx ⟨this⟩)⟩)⟩), (CaptionAnimation__uget_dx ⟨this⟩)⟩)⟩), (Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨l_y, (CaptionAnimation__uget_captionDy ⟨this⟩)⟩)⟩), (CaptionAnimation__uget_dy ⟨this⟩)⟩)⟩), l_z⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

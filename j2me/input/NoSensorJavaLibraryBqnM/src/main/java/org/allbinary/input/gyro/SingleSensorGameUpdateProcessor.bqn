@@ -47,12 +47,12 @@ SingleSensorGameUpdateProcessor__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SingleSensorGameUpdateProcessor__m_process_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+SingleSensorGameUpdateProcessor__m_process_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
   0
 }
-SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_anyType ↩ p_anyType
   0

@@ -63,7 +63,7 @@ CustomMapGeneratorBaseFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CustomMapGeneratorBaseFactory__m_create_1__pO ← {𝕊 ⟨this, p_raceTrackGeographicMap⟩:
+CustomMapGeneratorBaseFactory__m_create_1__pO__xRaceTrackGeographicMap ← {𝕊 ⟨this, p_raceTrackGeographicMap⟩:
   l_raceTrackGeographicMap ← 0
   l_raceTrackGeographicMap ↩ p_raceTrackGeographicMap
   (CustomMapGeneratorBase__new_0 ⟨⟩)

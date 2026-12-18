@@ -60,7 +60,7 @@ EditValidationView__m_isValid_0 ← {𝕊 ⟨this⟩:
     ((Jm_getUserName_0 ⟨(Jm_getWeblisketSession_0 ⟨this⟩)⟩) ≠ 0) ◶ ⟨{𝕤
       l_billingAddressesEntity ↩ (BillingAddressesEntity__new_1 ⟨(Jm_getUserName_0 ⟨(Jm_getWeblisketSession_0 ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (EditValidationView__uset_streetAddress ⟨this, (Jm_get_1__hO ⟨l_billingAddressesEntity, (Integer__new_1 ⟨(EditValidationView__uget_value ⟨this⟩)⟩)⟩)⟩)
+      (EditValidationView__uset_streetAddress ⟨this, (Jm_get_1__hO__xInteger ⟨l_billingAddressesEntity, (Integer__new_1 ⟨(EditValidationView__uget_value ⟨this⟩)⟩)⟩)⟩)
       "jR" ! 0 = jexc
       ((EditValidationView__uget_streetAddress ⟨this⟩) = 0) ◶ ⟨{𝕤
         (Jm_isValid_0 ⟨(EditValidationView__uget_streetAddress ⟨this⟩)⟩)
@@ -78,7 +78,7 @@ EditValidationView__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 EditValidationView__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-EditValidationView__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+EditValidationView__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

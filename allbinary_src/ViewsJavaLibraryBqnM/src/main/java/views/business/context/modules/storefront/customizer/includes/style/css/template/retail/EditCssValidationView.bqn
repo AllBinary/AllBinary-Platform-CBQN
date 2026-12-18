@@ -134,7 +134,7 @@ EditCssValidationView__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 EditCssValidationView__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-EditCssValidationView__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+EditCssValidationView__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0

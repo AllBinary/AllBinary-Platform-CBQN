@@ -78,7 +78,7 @@ GameInputMotionEventProcessorAPI1__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInputMotionEventProcessorAPI1__m_process_1__pO ← {𝕊 ⟨this, p_motionEvent⟩:
+GameInputMotionEventProcessorAPI1__m_process_1__pO__xMotionEvent ← {𝕊 ⟨this, p_motionEvent⟩:
   l_motionEvent ← 0
   l_x ← 0
   l_y ← 0

@@ -72,7 +72,7 @@ DrawVerticalStringUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (DrawVerticalStringUtil__clinit ⟨⟩)
   (DrawVerticalStringUtil__sget_instance ⟨⟩)
 }
-DrawVerticalStringUtil__m_updateMeasurement_2__pOS ← {𝕊 ⟨this, p_graphics, p_string⟩:
+DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String ← {𝕊 ⟨this, p_graphics, p_string⟩:
   l_graphics ← 0
   l_string ← 0
   l_openGLFeatureUtil ← 0
@@ -141,7 +141,7 @@ DrawVerticalStringUtil__m_updateMeasurement_2__pOS ← {𝕊 ⟨this, p_graphics
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DrawVerticalStringUtil__m_paintVerticle_5__pOSIII ← {𝕊 ⟨this, p_graphics, p_string, p_x, p_y, p_anchor⟩:
+DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int ← {𝕊 ⟨this, p_graphics, p_string, p_x, p_y, p_anchor⟩:
   l_graphics ← 0
   l_string ← 0
   l_x ← 0
@@ -190,7 +190,7 @@ DrawVerticalStringUtil__m_paintVerticle_5__pOSIII ← {𝕊 ⟨this, p_graphics,
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII ← {𝕊 ⟨this, p_graphics, p_string, p_offset, p_length, p_x, p_y⟩:
+DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int ← {𝕊 ⟨this, p_graphics, p_string, p_offset, p_length, p_x, p_y⟩:
   l_graphics ← 0
   l_string ← 0
   l_offset ← 0
@@ -229,7 +229,7 @@ DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII ← {𝕊 ⟨this, p_graph
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII ← {𝕊 ⟨this, p_graphics, p_stringArray, p_maxWidth, p_x, p_y⟩:
+DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int ← {𝕊 ⟨this, p_graphics, p_stringArray, p_maxWidth, p_x, p_y⟩:
   l_graphics ← 0
   l_stringArray ← 0
   l_maxWidth ← 0
@@ -305,7 +305,7 @@ DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII ← {𝕊 ⟨this, p_graph
                       l_currentLength ↩ l_linePortion
                     }⍟(l_currentLength ≤ 4) @
                   }⍟(≠´ ⟨(Ji ⟨(l_offset + l_currentLength)⟩), l_size⟩) @
-                  (Jm_drawCenterString_6__hOSIIII ⟨this, l_graphics, l_string, l_offset, l_currentLength, l_x, (Ji ⟨(+´ ⟨l_y, (Ji ⟨(Jr_imul ⟨(Ji ⟨(+´ ⟨l_index, (⊣´ ⟨l_extraLines, l_extraLines ↩ (Ji ⟨l_extraLines + 1⟩)⟩)⟩)⟩), (DrawVerticalStringUtil__uget_charHeight ⟨this⟩)⟩)⟩)⟩)⟩)⟩)
+                  (Jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int ⟨this, l_graphics, l_string, l_offset, l_currentLength, l_x, (Ji ⟨(+´ ⟨l_y, (Ji ⟨(Jr_imul ⟨(Ji ⟨(+´ ⟨l_index, (⊣´ ⟨l_extraLines, l_extraLines ↩ (Ji ⟨l_extraLines + 1⟩)⟩)⟩)⟩), (DrawVerticalStringUtil__uget_charHeight ⟨this⟩)⟩)⟩)⟩)⟩)⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @

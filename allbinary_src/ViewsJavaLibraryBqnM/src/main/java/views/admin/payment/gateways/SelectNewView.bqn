@@ -71,7 +71,7 @@ SelectNewView__m_view_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_allGatewaysLessExisting ↩ (Jm_difference_1__hO ⟨(BasicPaymentTypeUtil__s_getInstance_0 ⟨⟩), l_existingGateways⟩)
+          l_allGatewaysLessExisting ↩ (Jm_difference_1__hO__xBasicArrayList ⟨(BasicPaymentTypeUtil__s_getInstance_0 ⟨⟩), l_existingGateways⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

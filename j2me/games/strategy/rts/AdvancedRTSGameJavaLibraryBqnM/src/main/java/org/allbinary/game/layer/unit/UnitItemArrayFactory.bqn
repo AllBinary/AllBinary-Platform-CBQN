@@ -70,7 +70,7 @@ UnitItemArrayFactory__new_1 ← {𝕊 ⟨p_resources⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitItemArrayFactory__m_createFlagItem_2__pOO ← {𝕊 ⟨this, p_flagResources, p_layerInterfaceFactoryInterface⟩:
+UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface ← {𝕊 ⟨this, p_flagResources, p_layerInterfaceFactoryInterface⟩:
   l_flagResources ← 0
   l_layerInterfaceFactoryInterface ← 0
   l_name ← 0
@@ -86,10 +86,10 @@ UnitItemArrayFactory__m_createFlagItem_2__pOO ← {𝕊 ⟨this, p_flagResources
       l_name ↩ (Jm_substring_1__hI ⟨l_name, l_index⟩)
       "jR" ! 0 = jexc
     }⍟(l_index ≥ 0) @
-    (Jm_createNamedFlagItem_3__hOSO ⟨this, l_flagResources, l_name, l_layerInterfaceFactoryInterface⟩)
+    (Jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface ⟨this, l_flagResources, l_name, l_layerInterfaceFactoryInterface⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO ← {𝕊 ⟨this, p_flagResources, p_name, p_layerInterfaceFactoryInterface⟩:
+UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface ← {𝕊 ⟨this, p_flagResources, p_name, p_layerInterfaceFactoryInterface⟩:
   l_flagResources ← 0
   l_name ← 0
   l_layerInterfaceFactoryInterface ← 0
@@ -116,19 +116,19 @@ UnitItemArrayFactory__m_getItems_0 ← {𝕊 ⟨this⟩:
 UnitItemArrayFactory__m_getResources_0 ← {𝕊 ⟨this⟩:
   (UnitItemArrayFactory__uget_resources ⟨this⟩)
 }
-UnitItemArrayFactory__m_indexOf_1__pO ← {𝕊 ⟨this, p_basicGameResources⟩:
+UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources ← {𝕊 ⟨this, p_basicGameResources⟩:
   l_basicGameResources ← 0
   l_index ← 0
-  jfirst_N78789 ← 0
+  jfirst_N79033 ← 0
   jrval ← 0
   {𝕤
     l_basicGameResources ↩ p_basicGameResources
     l_index ↩ (Ji ⟨((Jr_alen ⟨(UnitItemArrayFactory__uget_resources ⟨this⟩)⟩) - 1)⟩)
-    jfirst_N78789 ↩ 1
+    jfirst_N79033 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N78789)) @
-    jfirst_N78789 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N79033)) @
+    jfirst_N79033 ↩ 0
     {𝕤
       (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
         {𝕤
@@ -137,8 +137,8 @@ UnitItemArrayFactory__m_indexOf_1__pO ← {𝕊 ⟨this, p_basicGameResources⟩
         }⍟(=´ ⟨(Jr_aget ⟨(UnitItemArrayFactory__uget_resources ⟨this⟩), l_index⟩), l_basicGameResources⟩) @
           {𝕤
             l_index ↩ (Ji ⟨(l_index - 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N78789)) @
-          jfirst_N78789 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N79033)) @
+          jfirst_N79033 ↩ 0
         1
       }⟩ @
     } •_while_ ⊢ 1

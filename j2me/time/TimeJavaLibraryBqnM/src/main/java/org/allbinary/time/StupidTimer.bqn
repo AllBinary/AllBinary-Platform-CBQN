@@ -45,7 +45,7 @@ StupidTimer__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StupidTimer__m_visitBool_1__pO ← {𝕊 ⟨this, p_visitorInterface⟩:
+StupidTimer__m_visitBool_1__pO__xVisitor ← {𝕊 ⟨this, p_visitorInterface⟩:
   l_visitorInterface ← 0
   l_result ← 0
   l_result2 ← 0
@@ -59,7 +59,7 @@ StupidTimer__m_visitBool_1__pO ← {𝕊 ⟨this, p_visitorInterface⟩:
     l_result2
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StupidTimer__m_visit_2__pOO ← {𝕊 ⟨this, p_visitorInterface, p_timeDelayHelper⟩:
+StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper ← {𝕊 ⟨this, p_visitorInterface, p_timeDelayHelper⟩:
   l_visitorInterface ← 0
   l_timeDelayHelper ← 0
   l_tookTooLong ← 0
@@ -71,12 +71,12 @@ StupidTimer__m_visit_2__pOO ← {𝕊 ⟨this, p_visitorInterface, p_timeDelayHe
     l_timeDelayHelper ↩ p_timeDelayHelper
     l_tookTooLong ↩ 0
     l_WAITING_FOR ↩ (Jr_str ⟨(Jr_lit ⟨"jls_cef04c44009862f2"⟩)⟩)
-    (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), l_WAITING_FOR⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_visitorInterface⟩)⟩)⟩), this, (Jgetf_VISIT ⟨(StupidTimer__uget_commonStrings ⟨this⟩)⟩)⟩)
+    (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), l_WAITING_FOR⟩), (Jm_toString_1__hO__xVisitor ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_visitorInterface⟩)⟩)⟩), this, (Jgetf_VISIT ⟨(StupidTimer__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
     {𝕤
       {𝕤
-        (0 ≠ (Jm_visitBool_1__hO ⟨this, l_visitorInterface⟩)) ◶ ⟨0, {𝕤
+        (0 ≠ (Jm_visitBool_1__hO__xVisitor ⟨this, l_visitorInterface⟩)) ◶ ⟨0, {𝕤
           {𝕤
             (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), l_WAITING_FOR⟩), l_index⟩)⟩), this, (Jgetf_VISIT ⟨(StupidTimer__uget_commonStrings ⟨this⟩)⟩)⟩)
             {𝕤
@@ -101,7 +101,7 @@ StupidTimer__m_visit_2__pOO ← {𝕊 ⟨this, p_visitorInterface, p_timeDelayHe
       (PreLogUtil__s_put_3__hSOS ⟨(Jm_toString_0 ⟨l_timeDelayHelper⟩), this, (Jgetf_VISIT ⟨(StupidTimer__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }, {𝕤
-      (Jm_put_4__hSOSO ⟨(StupidTimer__uget_logUtil ⟨this⟩), (Jgetf_EXCEPTION ⟨(StupidTimer__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_VISIT ⟨(StupidTimer__uget_commonStrings ⟨this⟩)⟩), (Exception__new_1 ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_eb1b8ec1ca8f491a"⟩)⟩)⟩), (Jm_toString_1__hO ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_visitorInterface⟩)⟩)⟩)⟩)⟩)
+      (Jm_put_4__hSOSO ⟨(StupidTimer__uget_logUtil ⟨this⟩), (Jgetf_EXCEPTION ⟨(StupidTimer__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_VISIT ⟨(StupidTimer__uget_commonStrings ⟨this⟩)⟩), (Exception__new_1 ⟨(Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jr_str ⟨(Jr_lit ⟨"jls_eb1b8ec1ca8f491a"⟩)⟩)⟩), (Jm_toString_1__hO__xVisitor ⟨(StringUtil__s_getInstance_0 ⟨⟩), l_visitorInterface⟩)⟩)⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0

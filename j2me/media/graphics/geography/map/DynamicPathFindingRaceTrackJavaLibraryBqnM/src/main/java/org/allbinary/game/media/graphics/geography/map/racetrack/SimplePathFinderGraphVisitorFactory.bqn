@@ -58,7 +58,7 @@ SimplePathFinderGraphVisitorFactory__new_3 ← {𝕊 ⟨p_edgeMinimum, p_minPath
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimplePathFinderGraphVisitorFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_geographicMapInterface⟩:
+SimplePathFinderGraphVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap ← {𝕊 ⟨this, p_geographicMapInterface⟩:
   l_geographicMapInterface ← 0
   l_geographicMapInterface ↩ p_geographicMapInterface
   (BasePathFinderGraphVisitor__new_4 ⟨l_geographicMapInterface, (SimplePathFinderGraphVisitorFactory__uget_edgeMinimum ⟨this⟩), (SimplePathFinderGraphVisitorFactory__uget_minPathWeight ⟨this⟩), (SimplePathFinderGraphVisitorFactory__uget_maxPathWeight ⟨this⟩)⟩)

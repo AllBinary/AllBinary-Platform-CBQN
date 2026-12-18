@@ -71,7 +71,7 @@ ImageRotationUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageRotationUtil__m_rotateImage_3__pOOI ← {𝕊 ⟨this, p_originalImage, p_image, p_totalAngle⟩:
+ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int ← {𝕊 ⟨this, p_originalImage, p_image, p_totalAngle⟩:
   l_originalImage ← 0
   l_image ← 0
   l_totalAngle ← 0
@@ -92,7 +92,7 @@ ImageRotationUtil__m_rotateImage_3__pOOI ← {𝕊 ⟨this, p_originalImage, p_i
         (PreLogUtil__s_put_3__hSOS ⟨(Jr_concat ⟨(Jr_concat ⟨(Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_4832bb2fe9bcde73"⟩)⟩), (Jr_strOf ⟨l_image⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ca6451ae0fd4fbb2"⟩)⟩)⟩), (Jr_strOfLong ⟨(Jm_getType_0 ⟨l_image⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_6f8419cba30b520d"⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        l_openGLESImage ↩ (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO ⟨l_image⟩)
+        l_openGLESImage ↩ (SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage ⟨l_image⟩)
         "jR" ! 0 = jexc
         (Jsetf_angle ⟨(Jgetf_openGLESImageProperties ⟨l_openGLESImage⟩), l_totalAngle⟩)
         jrval ↩ 0
@@ -112,13 +112,13 @@ ImageRotationUtil__m_rotateImage_3__pOOI ← {𝕊 ⟨this, p_originalImage, p_i
       "jR" ! 0 = jexc
       l_gc ↩ (Jm_getGc_0 ⟨l_swtImage⟩)
       "jR" ! 0 = jexc
-      (Jm_rotateImage_4__hOOOI ⟨(ImageRotationUtil__uget_imageSwtRotationUtil ⟨this⟩), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle⟩)
+      (Jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int ⟨(ImageRotationUtil__uget_imageSwtRotationUtil ⟨this⟩), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageRotationUtil__m_createRotatedImage_2__pOI ← {𝕊 ⟨this, p_originalImage, p_rotationInDegrees⟩:
+ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int ← {𝕊 ⟨this, p_originalImage, p_rotationInDegrees⟩:
   l_originalImage ← 0
   l_rotationInDegrees ← 0
   l_originalImage ↩ p_originalImage

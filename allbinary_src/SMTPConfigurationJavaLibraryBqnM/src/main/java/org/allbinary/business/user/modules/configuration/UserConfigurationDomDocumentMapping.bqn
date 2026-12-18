@@ -59,9 +59,9 @@ UserConfigurationDomDocumentMapping__m_toXmlDoc_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_document ↩ (DomDocumentHelper__s_create_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_node ↩ (Jm_toXmlNode_1__hO ⟨(UserConfigurationView__new_1 ⟨(UserConfigurationDomDocumentMapping__uget_userConfigurationInterface ⟨this⟩)⟩), l_document⟩)
+    l_node ↩ (Jm_toXmlNode_1__hO__xDocument ⟨(UserConfigurationView__new_1 ⟨(UserConfigurationDomDocumentMapping__uget_userConfigurationInterface ⟨this⟩)⟩), l_document⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hO ⟨l_document, l_node⟩)
+    (Jm_appendChild_1__hO__xNode ⟨l_document, l_node⟩)
     "jR" ! 0 = jexc
     l_document
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -62,7 +62,7 @@ AllBinaryHTMLImageRotationAnimation__init_5 ← {𝕊 ⟨this, p_originalImage, 
     (AllBinaryHTMLImageRotationAnimation__uset_imageToShow ⟨this, l_image⟩)
     (Jr_aset ⟨(AllBinaryHTMLImageRotationAnimation__uget_twoImages ⟨this⟩), 0, l_image⟩)
     "jR" ! 0 = jexc
-    (Jr_aset ⟨(AllBinaryHTMLImageRotationAnimation__uget_twoImages ⟨this⟩), 1, (Jm_createImage_1__hO ⟨(ImageCopyUtil__s_getInstance_0 ⟨⟩), l_image⟩)⟩)
+    (Jr_aset ⟨(AllBinaryHTMLImageRotationAnimation__uget_twoImages ⟨this⟩), 1, (Jm_createImage_1__hO__xImage ⟨(ImageCopyUtil__s_getInstance_0 ⟨⟩), l_image⟩)⟩)
     "jR" ! 0 = jexc
     (Jr_aset ⟨(AllBinaryHTMLImageRotationAnimation__uget_canvasSurfaceArray ⟨this⟩), 0, (Jm_getCanvasSurface_1__hO ⟨this, (Jr_aget ⟨(AllBinaryHTMLImageRotationAnimation__uget_twoImages ⟨this⟩), 0⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -82,7 +82,7 @@ AllBinaryHTMLImageRotationAnimation__new_5 ← {𝕊 ⟨p_originalImage, p_image
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO ← {𝕊 ⟨this, p_image⟩:
+AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_htmlImage ← 0
   l_canvasImage ← 0
@@ -99,14 +99,14 @@ AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO ← {𝕊 ⟨this,
     "jR" ! 0 = jexc
     l_htmlGraphics ↩ (Jm_graphics_0 ⟨l_playN⟩)
     "jR" ! 0 = jexc
-    l_canvas ↩ (Jm_get_1__hO ⟨l_htmlGraphics, l_canvasImage⟩)
+    l_canvas ↩ (Jm_get_1__hO__xHtmlImage ⟨l_htmlGraphics, l_canvasImage⟩)
     "jR" ! 0 = jexc
     (Jm_translate_2__hII ⟨l_canvas, (Jidiv ⟨(Jm_getWidth_0 ⟨(AllBinaryHTMLImageRotationAnimation__uget_originalImage ⟨this⟩)⟩), 2⟩), (Jidiv ⟨(Jm_getHeight_0 ⟨(AllBinaryHTMLImageRotationAnimation__uget_originalImage ⟨this⟩)⟩), 2⟩)⟩)
     "jR" ! 0 = jexc
     l_canvas
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_changed ← 0
   jrval ← 0
@@ -116,7 +116,7 @@ AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p
     {𝕤
       l_changed ↩ 1
     }⍟(((Jm_getBasicColorP_0 ⟨this⟩) = 0) ◶ ⟨{𝕤 ⋄ (≠´ ⟨(Jm_intValue_0 ⟨(Jm_getBasicColorP_0 ⟨this⟩)⟩), (Jm_intValue_0 ⟨l_basicColor⟩)⟩)}, 1⟩ @) @
-    (ImageBaseRotationAnimation__m_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_updateImage_0 ⟨this⟩)
@@ -212,7 +212,7 @@ AllBinaryHTMLImageRotationAnimation__m_swap_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0

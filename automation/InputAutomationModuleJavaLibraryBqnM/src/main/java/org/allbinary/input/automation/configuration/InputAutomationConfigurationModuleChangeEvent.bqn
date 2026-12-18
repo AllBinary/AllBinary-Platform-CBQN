@@ -37,7 +37,7 @@ InputAutomationConfigurationModuleChangeEvent__init_1 ← {𝕊 ⟨this, p_input
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (InputAutomationConfigurationModuleChangeEvent__initFields ⟨this⟩)
-    (Jm_setInputAutomationModuleConfiguration_1__hO ⟨this, l_inputAutomationModuleConfiguration⟩)
+    (Jm_setInputAutomationModuleConfiguration_1__hO__xInputAutomationModuleConfiguration ⟨this, l_inputAutomationModuleConfiguration⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -56,7 +56,7 @@ InputAutomationConfigurationModuleChangeEvent__new_1 ← {𝕊 ⟨p_inputAutomat
 InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModuleConfiguration_0 ← {𝕊 ⟨this⟩:
   (InputAutomationConfigurationModuleChangeEvent__uget_inputAutomationModuleConfiguration ⟨this⟩)
 }
-InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO ← {𝕊 ⟨this, p_inputAutomationModuleConfiguration⟩:
+InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO__xInputAutomationModuleConfiguration ← {𝕊 ⟨this, p_inputAutomationModuleConfiguration⟩:
   l_inputAutomationModuleConfiguration ← 0
   l_inputAutomationModuleConfiguration ↩ p_inputAutomationModuleConfiguration
   (InputAutomationConfigurationModuleChangeEvent__uset_inputAutomationModuleConfiguration ⟨this, l_inputAutomationModuleConfiguration⟩)

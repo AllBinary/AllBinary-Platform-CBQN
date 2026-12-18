@@ -63,7 +63,7 @@ ScreenRepaintProcessorFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ScreenRepaintProcessorFactory__m_create_1__pO ← {𝕊 ⟨this, p_displayable⟩:
+ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable ← {𝕊 ⟨this, p_displayable⟩:
   l_displayable ← 0
   l_displayable ↩ p_displayable
   (0 ≠ (Jnot ⟨(J2MEUtil__s_isJ2ME_0 ⟨⟩)⟩)) ◶ ⟨{𝕤

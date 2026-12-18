@@ -94,7 +94,7 @@ RunnableCanvas__init_3 ← {𝕊 ⟨this, p_commandListener, p_childNameList, p_
         "jR" ! 0 = jexc
       }⍟(0 ≠ l_hasParam) @
     }, {𝕤
-      (Jm_initCommands_1__hO ⟨this, l_commandListener⟩)
+      (Jm_initCommands_1__hO__xCommandListener ⟨this, l_commandListener⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
@@ -111,7 +111,7 @@ RunnableCanvas__new_3 ← {𝕊 ⟨p_commandListener, p_childNameList, p_hasPara
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RunnableCanvas__m_initCommands_1__pO ← {𝕊 ⟨this, p_cmdListener⟩:
+RunnableCanvas__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdListener⟩:
   l_cmdListener ← 0
   jrval ← 0
   {𝕤
@@ -128,7 +128,7 @@ RunnableCanvas__m_isMainCanvas_0 ← {𝕊 ⟨this⟩:
     1
   }⟩ @
 }
-RunnableCanvas__m_setThread_1__pO ← {𝕊 ⟨this, p_thread⟩:
+RunnableCanvas__m_setThread_1__pO__xThread ← {𝕊 ⟨this, p_thread⟩:
   l_thread ← 0
   l_thread ↩ p_thread
   (RunnableCanvas__uset_thread ⟨this, l_thread⟩)

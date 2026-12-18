@@ -49,17 +49,17 @@ AbeHttpRequestInfo__init_1 ← {𝕊 ⟨this, p_hashMap⟩:
     (AbeHttpRequestInfo__initFields ⟨this⟩)
     l_stringUtil ↩ (StringUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (AbeHttpRequestInfo__uset_httpUserAgent ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_HTTP_USER_AGENT ⟨(AbeHttpRequestInfo__uget_abeHttpRequestInfoData ⟨this⟩)⟩)⟩)⟩)⟩)
+    (AbeHttpRequestInfo__uset_httpUserAgent ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_HTTP_USER_AGENT ⟨(AbeHttpRequestInfo__uget_abeHttpRequestInfoData ⟨this⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (AbeHttpRequestInfo__uset_remoteAddress ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_REMOTE_ADDRESS ⟨(AbeHttpRequestInfo__uget_abeHttpRequestInfoData ⟨this⟩)⟩)⟩)⟩)⟩)
+    (AbeHttpRequestInfo__uset_remoteAddress ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_REMOTE_ADDRESS ⟨(AbeHttpRequestInfo__uget_abeHttpRequestInfoData ⟨this⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (AbeHttpRequestInfo__uset_remoteHost ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_REMOTE_HOST ⟨(AbeHttpRequestInfo__uget_abeHttpRequestInfoData ⟨this⟩)⟩)⟩)⟩)⟩)
+    (AbeHttpRequestInfo__uset_remoteHost ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_REMOTE_HOST ⟨(AbeHttpRequestInfo__uget_abeHttpRequestInfoData ⟨this⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (AbeHttpRequestInfo__uset_remoteHostByAddr ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_REMOTE_HOST_BY_ADDRESS ⟨(AbeHttpRequestInfo__uget_abeHttpRequestInfoData ⟨this⟩)⟩)⟩)⟩)⟩)
+    (AbeHttpRequestInfo__uset_remoteHostByAddr ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_REMOTE_HOST_BY_ADDRESS ⟨(AbeHttpRequestInfo__uget_abeHttpRequestInfoData ⟨this⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (AbeHttpRequestInfo__uset_remotePort ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_REMOTE_PORT ⟨(AbeHttpRequestInfo__uget_abeHttpRequestInfoData ⟨this⟩)⟩)⟩)⟩)⟩)
+    (AbeHttpRequestInfo__uset_remotePort ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_REMOTE_PORT ⟨(AbeHttpRequestInfo__uget_abeHttpRequestInfoData ⟨this⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (AbeHttpRequestInfo__uset_requestedFilePath ⟨this, (Jm_getNonNull_1__hO ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_REQUEST_FILE_PATH ⟨(AbeHttpRequestInfo__uget_abeHttpRequestInfoData ⟨this⟩)⟩)⟩)⟩)⟩)
+    (AbeHttpRequestInfo__uset_requestedFilePath ⟨this, (Jm_getNonNull_1__hO__xString ⟨l_stringUtil, (Jm_get_1__hS ⟨l_hashMap, (Jgetf_REQUEST_FILE_PATH ⟨(AbeHttpRequestInfo__uget_abeHttpRequestInfoData ⟨this⟩)⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

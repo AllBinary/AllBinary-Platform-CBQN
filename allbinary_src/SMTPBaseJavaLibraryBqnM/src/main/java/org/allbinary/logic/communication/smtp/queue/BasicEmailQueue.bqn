@@ -86,24 +86,24 @@ BasicEmailQueue__s_getInstance_0 ← {𝕊 ⟨⟩:
     (BasicEmailQueue__sget_basicEmailQueue ⟨⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicEmailQueue__m_offer_1__pO ← {𝕊 ⟨this, p_emailInterface⟩:
+BasicEmailQueue__m_offer_1__pO__xEmailInterface ← {𝕊 ⟨this, p_emailInterface⟩:
   l_emailInterface ← 0
   jrval ← 0
   {𝕤
     l_emailInterface ↩ p_emailInterface
-    (Jm_offer_1__hO ⟨this, l_emailInterface⟩)
+    (Jm_offer_1__hO__xAny ⟨this, l_emailInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_post_1__hO ⟨this, l_emailInterface⟩)
+    (Jm_post_1__hO__xEmailInterface ⟨this, l_emailInterface⟩)
     "jR" ! 0 = jexc
     1
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicEmailQueue__m_remove_1__pO ← {𝕊 ⟨this, p_emailInterface⟩:
+BasicEmailQueue__m_remove_1__pO__xEmailInterface ← {𝕊 ⟨this, p_emailInterface⟩:
   l_emailInterface ← 0
   jrval ← 0
   {𝕤
     l_emailInterface ↩ p_emailInterface
-    (Jm_remove_1__hO ⟨this, l_emailInterface⟩)
+    (Jm_remove_1__hO__xAny ⟨this, l_emailInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -111,35 +111,35 @@ BasicEmailQueue__m_remove_1__pO ← {𝕊 ⟨this, p_emailInterface⟩:
 BasicEmailQueue__m_remove_0 ← {𝕊 ⟨this⟩:
   0
 }
-BasicEmailQueue__m_post_1__pO ← {𝕊 ⟨this, p_emailInterface⟩:
+BasicEmailQueue__m_post_1__pO__xEmailInterface ← {𝕊 ⟨this, p_emailInterface⟩:
   l_emailInterface ← 0
   jrval ← 0
   {𝕤
     l_emailInterface ↩ p_emailInterface
     {𝕤
-      (Jm_remove_1__hO ⟨this, l_emailInterface⟩)
+      (Jm_remove_1__hO__xEmailInterface ⟨this, l_emailInterface⟩)
       "jR" ! 0 = jexc
       (Jm_processAllUnsent_0 ⟨this⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jm_send_1__hO ⟨this, l_emailInterface⟩)) @
+    }⍟(0 ≠ (Jm_send_1__hO__xEmailInterface ⟨this, l_emailInterface⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 BasicEmailQueue__m_processAllUnsent_0 ← {𝕊 ⟨this⟩:
   l_size ← 0
   l_index ← 0
-  jfirst_N69105 ← 0
+  jfirst_N69207 ← 0
   l_emailInterface ← 0
   jrval ← 0
   {𝕤
     l_size ↩ (Jm_size_0 ⟨(BasicEmailQueue__uget_queueVector ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N69105 ↩ 1
+    jfirst_N69207 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69105)) @
-    jfirst_N69105 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69207)) @
+    jfirst_N69207 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -148,7 +148,7 @@ BasicEmailQueue__m_processAllUnsent_0 ← {𝕊 ⟨this⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_remove_1__hO ⟨this, l_emailInterface⟩)
+            (Jm_remove_1__hO__xEmailInterface ⟨this, l_emailInterface⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -156,11 +156,11 @@ BasicEmailQueue__m_processAllUnsent_0 ← {𝕊 ⟨this⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-          }⍟(0 ≠ (Jm_send_1__hO ⟨this, l_emailInterface⟩)) @
+          }⍟(0 ≠ (Jm_send_1__hO__xEmailInterface ⟨this, l_emailInterface⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69105)) @
-            jfirst_N69105 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69207)) @
+            jfirst_N69207 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -169,7 +169,7 @@ BasicEmailQueue__m_processAllUnsent_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicEmailQueue__m_send_1__pO ← {𝕊 ⟨this, p_emailInterface⟩:
+BasicEmailQueue__m_send_1__pO__xEmailInterface ← {𝕊 ⟨this, p_emailInterface⟩:
   l_emailInterface ← 0
   l_e ← 0
   jrval ← 0

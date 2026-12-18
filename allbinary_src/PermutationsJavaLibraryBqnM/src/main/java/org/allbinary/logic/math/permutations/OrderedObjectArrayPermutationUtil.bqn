@@ -71,7 +71,7 @@ OrderedObjectArrayPermutationUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OrderedObjectArrayPermutationUtil__m_getNext_1__pA ← {𝕊 ⟨this, p_data⟩:
+OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA ← {𝕊 ⟨this, p_data⟩:
   l_data ← 0
   l_length ← 0
   l_i ← 0
@@ -99,14 +99,14 @@ OrderedObjectArrayPermutationUtil__m_getNext_1__pA ← {𝕊 ⟨this, p_data⟩:
       }⟩ @
     } •_while_ ⊢ 1
     "jR" ! 0 = jexc
-    (Jm_swap_3__hAII ⟨this, l_data, (Ji ⟨(l_i - 1)⟩), (Ji ⟨(l_j - 1)⟩)⟩)
+    (Jm_swap_3__hAII__xAnyA_int_int ⟨this, l_data, (Ji ⟨(l_i - 1)⟩), (Ji ⟨(l_j - 1)⟩)⟩)
     "jR" ! 0 = jexc
     l_i ↩ (Ji ⟨(l_i + 1)⟩)
     l_j ↩ l_length
     {𝕤
       {𝕤
         (l_i < l_j) ◶ ⟨0, {𝕤
-          (Jm_swap_3__hAII ⟨this, l_data, (Ji ⟨(l_i - 1)⟩), (Ji ⟨(l_j - 1)⟩)⟩)
+          (Jm_swap_3__hAII__xAnyA_int_int ⟨this, l_data, (Ji ⟨(l_i - 1)⟩), (Ji ⟨(l_j - 1)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -120,7 +120,7 @@ OrderedObjectArrayPermutationUtil__m_getNext_1__pA ← {𝕊 ⟨this, p_data⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OrderedObjectArrayPermutationUtil__m_swap_3__pAII ← {𝕊 ⟨this, p_data, p_a, p_b⟩:
+OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int ← {𝕊 ⟨this, p_data, p_a, p_b⟩:
   l_data ← 0
   l_a ← 0
   l_b ← 0
@@ -166,7 +166,7 @@ OrderedObjectArrayPermutationUtil__m_factorial_1__pI ← {𝕊 ⟨this, p_dataLe
   }⍟(l_dataLength > 1) @
   l_temp
 }
-OrderedObjectArrayPermutationUtil__m_generate_2__pAO ← {𝕊 ⟨this, p_data, p_visitor⟩:
+OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor ← {𝕊 ⟨this, p_data, p_visitor⟩:
   l_data ← 0
   l_visitor ← 0
   l_iterations ← 0
@@ -191,7 +191,7 @@ OrderedObjectArrayPermutationUtil__m_generate_2__pAO ← {𝕊 ⟨this, p_data, 
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_count, (Jlsub ⟨l_iterations, 1⟩)⟩))) ◶ ⟨0, {𝕤
-          (Jm_getNext_1__hA ⟨this, l_data⟩)
+          (Jm_getNext_1__hA__xAnyA ⟨this, l_data⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -257,9 +257,9 @@ OrderedObjectArrayPermutationUtil__s_main_1__pA ← {𝕊 ⟨p_args⟩:
     l_ORIGINAL_DATA_LABEL ↩ (Jr_str ⟨(Jr_lit ⟨"jls_8667d26bcdcffcd1"⟩)⟩)
     (Jr_print ⟨l_ORIGINAL_DATA_LABEL⟩)
     "jR" ! 0 = jexc
-    (Jm_visit_1__hA ⟨l_permutationVisitor, l_data⟩)
+    (Jm_visit_1__hA__xAnyA ⟨l_permutationVisitor, l_data⟩)
     "jR" ! 0 = jexc
-    (Jm_generate_2__hAO ⟨(OrderedObjectArrayPermutationUtil__s_getInstance_0 ⟨⟩), l_data, l_permutationVisitor⟩)
+    (Jm_generate_2__hAO__xAnyA_ObjectPermutationVisitor ⟨(OrderedObjectArrayPermutationUtil__s_getInstance_0 ⟨⟩), l_data, l_permutationVisitor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

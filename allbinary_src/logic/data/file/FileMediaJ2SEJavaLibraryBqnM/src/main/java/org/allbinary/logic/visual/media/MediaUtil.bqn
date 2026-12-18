@@ -55,7 +55,7 @@ MediaUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MediaUtil__m_saveImageFile_6__pOSSOII ← {𝕊 ⟨this, p_originalImageFile, p_newImageFileName, p_category, p_mediaData, p_newWidth, p_newHeight⟩:
+MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int ← {𝕊 ⟨this, p_originalImageFile, p_newImageFileName, p_category, p_mediaData, p_newWidth, p_newHeight⟩:
   l_originalImageFile ← 0
   l_newImageFileName ← 0
   l_category ← 0
@@ -82,14 +82,14 @@ MediaUtil__m_saveImageFile_6__pOSSOII ← {𝕊 ⟨this, p_originalImageFile, p_
       (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_24096260fa1f6272"⟩)⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟((l_originalImageFile = 0) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jnot ⟨(Jm_isFile_0 ⟨l_originalImageFile⟩)⟩))}, 1⟩ @) @
-    l_bufferedImage ↩ (ImageIOUtil__s_read_1__hO ⟨l_originalImageFile⟩)
+    l_bufferedImage ↩ (ImageIOUtil__s_read_1__hO__xAbFile ⟨l_originalImageFile⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_cc6d85993058eb9e"⟩)⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(l_bufferedImage = 0) @
     {𝕤
-      l_hashMap ↩ (Jm_getImageBufferPropertyHashMap_1__hO ⟨this, l_bufferedImage⟩)
+      l_hashMap ↩ (Jm_getImageBufferPropertyHashMap_1__hO__xBufferedImage ⟨this, l_bufferedImage⟩)
       "jR" ! 0 = jexc
       (Jm_putF_3__hSOS ⟨(MediaUtil__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_3c67b031b5c09b9b"⟩)⟩), (Jm_toString_0 ⟨l_hashMap⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_279110aa7d2b9eca"⟩)⟩)⟩)
       "jR" ! 0 = jexc
@@ -100,9 +100,9 @@ MediaUtil__m_saveImageFile_6__pOSSOII ← {𝕊 ⟨this, p_originalImageFile, p_
     "jR" ! 0 = jexc
     l_imageUtil ↩ (ImageUtil__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_newBufferedImage ↩ (Jm_createBufferedImageForSave_3__hOII ⟨l_imageUtil, l_bufferedImage, l_newWidth, l_newHeight⟩)
+    l_newBufferedImage ↩ (Jm_createBufferedImageForSave_3__hOII__xBufferedImage_int_int ⟨l_imageUtil, l_bufferedImage, l_newWidth, l_newHeight⟩)
     "jR" ! 0 = jexc
-    l_isWritten ↩ (ImageIOUtil__s_write_3__hOSO ⟨l_newBufferedImage, (Jm_getName_0 ⟨l_mediaData⟩), l_imageFile⟩)
+    l_isWritten ↩ (ImageIOUtil__s_write_3__hOSO__xRenderedImage_String_AbFile ⟨l_newBufferedImage, (Jm_getName_0 ⟨l_mediaData⟩), l_imageFile⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jthrow ⟨(Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_bd26e003c597809b"⟩)⟩)⟩)⟩)

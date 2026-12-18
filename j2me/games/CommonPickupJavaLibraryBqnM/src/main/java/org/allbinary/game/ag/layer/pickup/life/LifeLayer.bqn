@@ -48,12 +48,12 @@ LifeLayer__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LifeLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+LifeLayer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_graphics ↩ p_graphics
   0
 }
-LifeLayer__m_visit_1__pO ← {𝕊 ⟨this, p_lifeInterface⟩:
+LifeLayer__m_visit_1__pO__xLife ← {𝕊 ⟨this, p_lifeInterface⟩:
   l_lifeInterface ← 0
   jrval ← 0
   {𝕤

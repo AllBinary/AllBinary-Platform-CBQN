@@ -114,7 +114,7 @@ InputFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-InputFactory__m_add_2__pIO ← {𝕊 ⟨this, p_id, p_input⟩:
+InputFactory__m_add_2__pIO__xint_Input ← {𝕊 ⟨this, p_id, p_input⟩:
   l_id ← 0
   l_input ← 0
   jrval ← 0

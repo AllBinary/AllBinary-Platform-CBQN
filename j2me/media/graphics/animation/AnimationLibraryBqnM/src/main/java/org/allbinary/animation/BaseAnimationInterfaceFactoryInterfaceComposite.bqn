@@ -60,13 +60,13 @@ BaseAnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI ← {𝕊 �
 BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceFactoryInterfaceArray_0 ← {𝕊 ⟨this⟩:
   (BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray ⟨this⟩)
 }
-BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA ← {𝕊 ⟨this, p_basicAnimationInterfaceFactoryInterfaceArray⟩:
+BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA ← {𝕊 ⟨this, p_basicAnimationInterfaceFactoryInterfaceArray⟩:
   l_basicAnimationInterfaceFactoryInterfaceArray ← 0
   l_basicAnimationInterfaceFactoryInterfaceArray ↩ p_basicAnimationInterfaceFactoryInterfaceArray
   (BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray ⟨this, l_basicAnimationInterfaceFactoryInterfaceArray⟩)
   0
 }
-BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   0

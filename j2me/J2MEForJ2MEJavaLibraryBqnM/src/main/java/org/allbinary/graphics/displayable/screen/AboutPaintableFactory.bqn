@@ -60,7 +60,7 @@ AboutPaintableFactory__init_0 ← {𝕊 ⟨this⟩:
     l_INFO ↩ (Jr_arrayOfL ⟨⟨(Jr_str ⟨(Jr_lit ⟨"jls_c5c8ecc0b105b8f0"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_5bc16626a29ecc49"⟩)⟩), (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_1eca7602cdd5ca0b"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_3e12e9e2bf67b73a"⟩)⟩)⟩⟩)
     "jR" ! 0 = jexc
     l_DEVELOPERS ↩ (Jr_arrayOfL ⟨⟨(Jr_str ⟨(Jr_lit ⟨"jls_abe8ae2389e1b860"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_e70c855a557ce186"⟩)⟩)⟩⟩)
-    (AboutPaintableFactory__uset_paintableArray ⟨this, (Jm_getPaintableArrayInstance_0 ⟨(AboutPaintable__s_getInstance_2__hAA ⟨l_INFO, l_DEVELOPERS⟩)⟩)⟩)
+    (AboutPaintableFactory__uset_paintableArray ⟨this, (Jm_getPaintableArrayInstance_0 ⟨(AboutPaintable__s_getInstance_2__hAA__xStringA_StringA ⟨l_INFO, l_DEVELOPERS⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

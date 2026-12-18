@@ -68,7 +68,7 @@ GeographicMapTopViewGameLayerBehavior1__new_3 ← {𝕊 ⟨p_maxGravityActionInd
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO ← {𝕊 ⟨this, p_velocityProperties, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition⟩:
+GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition ← {𝕊 ⟨this, p_velocityProperties, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition⟩:
   l_velocityProperties ← 0
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
@@ -81,13 +81,13 @@ GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO ← {𝕊 ⟨this, p_
     l_geographicMapCellTypeArray ↩ p_geographicMapCellTypeArray
     l_geographicMapCellPosition ↩ p_geographicMapCellPosition
     {𝕤
-      (Jm_getCellTypeAt_3__hAAO ⟨(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior ⟨this⟩), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_geographicMapCellPosition⟩)
+      (Jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition ⟨(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior ⟨this⟩), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_geographicMapCellPosition⟩)
       "jR" ! 0 = jexc
-      l_hasSolidBlock ↩ (Jm_hasSolidBlock_2__hAA ⟨this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray⟩)
+      l_hasSolidBlock ↩ (Jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA ⟨this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray⟩)
       "jR" ! 0 = jexc
       (0 ≠ (Jnot ⟨l_hasSolidBlock⟩)) ◶ ⟨{𝕤
       }, {𝕤
-        (Jm_process_2__hOI ⟨(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil ⟨this⟩), l_velocityProperties, (Jgetf_GAME_GRAVITY_VELOCITY ⟨(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil ⟨this⟩)⟩)⟩)
+        (Jm_process_2__hOI__xVelocityProperties_int ⟨(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil ⟨this⟩), l_velocityProperties, (Jgetf_GAME_GRAVITY_VELOCITY ⟨(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil ⟨this⟩)⟩)⟩)
         "jR" ! 0 = jexc
         (Jm_limitXYToForwardAndReverseMaxVelocity_0 ⟨l_velocityProperties⟩)
         "jR" ! 0 = jexc
@@ -98,7 +98,7 @@ GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO ← {𝕊 ⟨this, p_
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_layer, p_x, p_y⟩:
+GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_layer, p_x, p_y⟩:
   l_geographicMapInterfaceArray ← 0
   l_layer ← 0
   l_x ← 0
@@ -118,7 +118,7 @@ GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII ← {𝕊 ⟨this
     (Jm_getCellPositionAtXYNoThrow_2__hII ⟨(Jr_aget ⟨l_geographicMapInterfaceArray, 0⟩), l_xCellPosition, l_yCellPosition⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_layer⟩:
+GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO__xBasicGeographicMapA_AllBinaryLayer ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_layer⟩:
   l_geographicMapInterfaceArray ← 0
   l_layer ← 0
   l_xCellPosition ← 0
@@ -134,7 +134,7 @@ GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO ← {𝕊 ⟨th
     (Jm_getCellPositionAtXYNoThrow_2__hII ⟨(Jr_aget ⟨l_geographicMapInterfaceArray, 0⟩), l_xCellPosition, l_yCellPosition⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_layer⟩:
+GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO__xBasicGeographicMapA_AllBinaryLayer ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_layer⟩:
   l_geographicMapInterfaceArray ← 0
   l_layer ← 0
   l_xCellPosition ← 0
@@ -150,7 +150,7 @@ GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO ← {𝕊 ⟨t
     (Jm_getCellPositionAtXYNoThrow_2__hII ⟨(Jr_aget ⟨l_geographicMapInterfaceArray, 0⟩), l_xCellPosition, l_yCellPosition⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y⟩:
+GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_velocityProperties ← 0
@@ -169,16 +169,16 @@ GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNotSolid
     l_layer ↩ p_layer
     l_x ↩ p_x
     l_y ↩ p_y
-    l_geographicMapCellPosition ↩ (Jm_getPosition_4__hAOII ⟨this, l_geographicMapInterfaceArray, l_layer, l_x, l_y⟩)
+    l_geographicMapCellPosition ↩ (Jm_getPosition_4__hAOII__xBasicGeographicMapA_AllBinaryLayer_int_int ⟨this, l_geographicMapInterfaceArray, l_layer, l_x, l_y⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_possibleStepGeographicMapCellPosition ↩ l_geographicMapCellPosition
       l_tiledLayer ↩ (Jm_getAllBinaryTiledLayer_0 ⟨(Jr_aget ⟨l_geographicMapInterfaceArray, 0⟩)⟩)
       "jR" ! 0 = jexc
       {𝕤
-        (Jm_getCellTypeAt_3__hAAO ⟨(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior ⟨this⟩), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition⟩)
+        (Jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition ⟨(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior ⟨this⟩), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition⟩)
         "jR" ! 0 = jexc
-        l_hasSolidBlock ↩ (Jm_hasSolidBlock_2__hAA ⟨this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray⟩)
+        l_hasSolidBlock ↩ (Jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA ⟨this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray⟩)
         "jR" ! 0 = jexc
         (0 ≠ l_hasSolidBlock) ◶ ⟨{𝕤
           (GeographicMapTopViewGameLayerBehavior1__uset_previousGeographicMapCellPosition ⟨this, l_possibleStepGeographicMapCellPosition⟩)
@@ -197,7 +197,7 @@ GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNotSolid
     (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer, p_x, p_y⟩:
+GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition, p_velocityProperties, p_layer, p_x, p_y⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_geographicMapCellPosition ← 0
@@ -218,13 +218,13 @@ GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII ← {𝕊 ⟨t
     (≠´ ⟨l_geographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) ◶ ⟨{𝕤
     }, {𝕤
       l_topViewCharacterInterface ↩ l_layer
-      (Jm_terrainMove_4__hAAII ⟨l_topViewCharacterInterface, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_x, l_y⟩)
+      (Jm_terrainMove_4__hAAII__xBasicGeographicMapA_GeographicMapCellTypeA_int_int ⟨l_topViewCharacterInterface, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_x, l_y⟩)
       "jR" ! 0 = jexc
     }⟩ @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y⟩:
+GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer, p_x, p_y⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_velocityProperties ← 0
@@ -240,9 +240,9 @@ GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII ← {𝕊 ⟨this, p_g
     l_layer ↩ p_layer
     l_x ↩ p_x
     l_y ↩ p_y
-    l_geographicMapCellPosition ↩ (Jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__hAAOOII ⟨this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_velocityProperties, l_layer, l_x, l_y⟩)
+    l_geographicMapCellPosition ↩ (Jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__hAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int ⟨this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_velocityProperties, l_layer, l_x, l_y⟩)
     "jR" ! 0 = jexc
-    (Jm_moveAndLand_7__hAAOOOII ⟨this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_geographicMapCellPosition, l_velocityProperties, l_layer, l_x, l_y⟩)
+    (Jm_moveAndLand_7__hAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int ⟨this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_geographicMapCellPosition, l_velocityProperties, l_layer, l_x, l_y⟩)
     "jR" ! 0 = jexc
     (=´ ⟨l_geographicMapCellPosition, (SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ⟨⟩)⟩) ◶ ⟨{𝕤
       1
@@ -251,7 +251,7 @@ GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII ← {𝕊 ⟨this, p_g
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer⟩:
+GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_velocityProperties ← 0
@@ -266,14 +266,14 @@ GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO ← {𝕊 ⟨this, p_geo
     l_geographicMapCellTypeArray ↩ p_geographicMapCellTypeArray
     l_velocityProperties ↩ p_velocityProperties
     l_layer ↩ p_layer
-    l_geographicMapCellPosition ↩ (Jm_getLeftPosition_2__hAO ⟨this, l_geographicMapInterfaceArray, l_layer⟩)
+    l_geographicMapCellPosition ↩ (Jm_getLeftPosition_2__hAO__xBasicGeographicMapA_AllBinaryLayer ⟨this, l_geographicMapInterfaceArray, l_layer⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_possibleStepGeographicMapCellPosition ↩ (Jm_getAt_2__hII ⟨(Jm_getGeographicMapCellPositionFactory_0 ⟨(Jr_aget ⟨l_geographicMapInterfaceArray, 0⟩)⟩), (Jm_getColumn_0 ⟨l_geographicMapCellPosition⟩), (Ji ⟨((Jm_getRow_0 ⟨l_geographicMapCellPosition⟩) - 1)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_getCellTypeAt_3__hAAO ⟨(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior ⟨this⟩), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition⟩)
+      (Jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition ⟨(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior ⟨this⟩), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition⟩)
       "jR" ! 0 = jexc
-      l_hasSolidBlock ↩ (Jm_hasSolidBlock_2__hAA ⟨this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray⟩)
+      l_hasSolidBlock ↩ (Jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA ⟨this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray⟩)
       "jR" ! 0 = jexc
       (0 ≠ l_hasSolidBlock) ◶ ⟨{𝕤
         l_topViewCharacterInterface ↩ l_layer
@@ -293,7 +293,7 @@ GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO ← {𝕊 ⟨this, p_geo
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer⟩:
+GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer ← {𝕊 ⟨this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_velocityProperties, p_layer⟩:
   l_geographicMapInterfaceArray ← 0
   l_geographicMapCellTypeArray ← 0
   l_velocityProperties ← 0
@@ -308,14 +308,14 @@ GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO ← {𝕊 ⟨this, p_ge
     l_geographicMapCellTypeArray ↩ p_geographicMapCellTypeArray
     l_velocityProperties ↩ p_velocityProperties
     l_layer ↩ p_layer
-    l_geographicMapCellPosition ↩ (Jm_getRightPosition_2__hAO ⟨this, l_geographicMapInterfaceArray, l_layer⟩)
+    l_geographicMapCellPosition ↩ (Jm_getRightPosition_2__hAO__xBasicGeographicMapA_AllBinaryLayer ⟨this, l_geographicMapInterfaceArray, l_layer⟩)
     "jR" ! 0 = jexc
     {𝕤
       l_possibleStepGeographicMapCellPosition ↩ (Jm_getAt_2__hII ⟨(Jm_getGeographicMapCellPositionFactory_0 ⟨(Jr_aget ⟨l_geographicMapInterfaceArray, 0⟩)⟩), (Jm_getColumn_0 ⟨l_geographicMapCellPosition⟩), (Ji ⟨((Jm_getRow_0 ⟨l_geographicMapCellPosition⟩) - 1)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_getCellTypeAt_3__hAAO ⟨(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior ⟨this⟩), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition⟩)
+      (Jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition ⟨(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior ⟨this⟩), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition⟩)
       "jR" ! 0 = jexc
-      l_hasSolidBlock ↩ (Jm_hasSolidBlock_2__hAA ⟨this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray⟩)
+      l_hasSolidBlock ↩ (Jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA ⟨this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray⟩)
       "jR" ! 0 = jexc
       (0 ≠ l_hasSolidBlock) ◶ ⟨{𝕤
         l_topViewCharacterInterface ↩ l_layer

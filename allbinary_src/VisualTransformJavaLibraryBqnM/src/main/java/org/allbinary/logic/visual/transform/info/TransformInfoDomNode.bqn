@@ -107,21 +107,21 @@ TransformInfoDomNode__init_1 ← {𝕊 ⟨this, p_node⟩:
         (Jm_putF_3__hSOS ⟨(TransformInfoDomNode__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_f10ba50b3339bc8f"⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_VIEW ⟨(LogConfigTypeFactory__s_getInstance_0 ⟨⟩)⟩)⟩)) @
-      l_objectFileNameNode ↩ (DomSearchHelper__s_getNode_2__hSO ⟨(Jgetf_OBJECTFILENAME ⟨l_transformInfoData⟩), l_nodeList⟩)
+      l_objectFileNameNode ↩ (DomSearchHelper__s_getNode_2__hSO__xString_NodeList ⟨(Jgetf_OBJECTFILENAME ⟨l_transformInfoData⟩), l_nodeList⟩)
       "jR" ! 0 = jexc
-      l_objectFileName ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_objectFileNameNode⟩)
+      l_objectFileName ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_objectFileNameNode⟩)
       "jR" ! 0 = jexc
-      l_objectConfigFileNameNode ↩ (DomSearchHelper__s_getNode_2__hSO ⟨(Jgetf_OBJECTCONFIGFILENAME ⟨l_transformInfoData⟩), l_nodeList⟩)
+      l_objectConfigFileNameNode ↩ (DomSearchHelper__s_getNode_2__hSO__xString_NodeList ⟨(Jgetf_OBJECTCONFIGFILENAME ⟨l_transformInfoData⟩), l_nodeList⟩)
       "jR" ! 0 = jexc
-      l_objectConfigFileName ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_objectConfigFileNameNode⟩)
+      l_objectConfigFileName ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_objectConfigFileNameNode⟩)
       "jR" ! 0 = jexc
-      l_templateFileNameNode ↩ (DomSearchHelper__s_getNode_2__hSO ⟨(Jgetf_TEMPLATEFILENAME ⟨l_transformInfoData⟩), l_nodeList⟩)
+      l_templateFileNameNode ↩ (DomSearchHelper__s_getNode_2__hSO__xString_NodeList ⟨(Jgetf_TEMPLATEFILENAME ⟨l_transformInfoData⟩), l_nodeList⟩)
       "jR" ! 0 = jexc
-      l_templateFileName ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_templateFileNameNode⟩)
+      l_templateFileName ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_templateFileNameNode⟩)
       "jR" ! 0 = jexc
-      l_dataFileNameNode ↩ (DomSearchHelper__s_getNode_2__hSO ⟨(Jgetf_DATAFILENAME ⟨l_transformInfoData⟩), l_nodeList⟩)
+      l_dataFileNameNode ↩ (DomSearchHelper__s_getNode_2__hSO__xString_NodeList ⟨(Jgetf_DATAFILENAME ⟨l_transformInfoData⟩), l_nodeList⟩)
       "jR" ! 0 = jexc
-      l_dataFileName ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_dataFileNameNode⟩)
+      l_dataFileName ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_dataFileNameNode⟩)
       "jR" ! 0 = jexc
       (TransformInfoDomNode__uset_transformInfoInterface ⟨this, (TransformInfo__new_5 ⟨l_name, l_objectFileName, l_objectConfigFileName, l_templateFileName, l_dataFileName⟩)⟩)
       "jR" ! 0 = jexc

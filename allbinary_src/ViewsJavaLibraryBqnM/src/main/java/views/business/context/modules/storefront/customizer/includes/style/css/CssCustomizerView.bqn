@@ -59,7 +59,7 @@ CssCustomizerView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
 CssCustomizerView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, (CssCustomizerView__uget_styleValidationInterface ⟨this⟩)⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, (CssCustomizerView__uget_styleValidationInterface ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

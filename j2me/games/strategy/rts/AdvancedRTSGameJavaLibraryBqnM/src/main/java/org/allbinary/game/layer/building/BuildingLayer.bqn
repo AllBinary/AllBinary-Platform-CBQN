@@ -87,9 +87,9 @@ BuildingLayer__init_17 ← {𝕊 ⟨this, p_remoteInfo, p_buildingPropertiesFact
     (AdvancedRTSGameLayer__init_18 ⟨this, l_remoteInfo, (NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER ⟨⟩), l_advancedRTSProperties, l_groupInterface, l_rootName, l_name, l_healthInterface, l_rtsFormInput, l_animationInterfaceFactoryInterface, l_emptyAnimationInterfaceFactoryInterface, l_baseAnimationInterfaceFactoryInterface, l_buildAnimationInterfaceFactoryInterface, l_verticleBuildAnimationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_x, l_y, (TileLayerPositionIntoViewPosition__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (BuildingLayer__initFields ⟨this⟩)
-    (Jm_setCollidableInferface_1__hO ⟨this, (CollidableRTSBehavior__new_1 ⟨1⟩)⟩)
+    (Jm_setCollidableInferface_1__hO__xCollidableRTSBehavior ⟨this, (CollidableRTSBehavior__new_1 ⟨1⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setWaypoint_1__hO ⟨(Jm_getWaypointBehavior_0 ⟨this⟩), (Waypoint__new_2 ⟨this, (SelectSound__s_getInstance_0 ⟨⟩)⟩)⟩)
+    (Jm_setWaypoint_1__hO__xWaypoint ⟨(Jm_getWaypointBehavior_0 ⟨this⟩), (Waypoint__new_2 ⟨this, (SelectSound__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (BuildingLayer__uset_damageFloaters ⟨this, (Jm_getDamageFloaters_1__hO ⟨l_buildingPropertiesFactory, this⟩)⟩)
     "jR" ! 0 = jexc
@@ -125,7 +125,7 @@ BuildingLayer__new_17 ← {𝕊 ⟨p_remoteInfo, p_buildingPropertiesFactory, p_
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BuildingLayer__m_initVisibility_1__pO ← {𝕊 ⟨this, p_rtsPlayerLayerInterface⟩:
+BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface ← {𝕊 ⟨this, p_rtsPlayerLayerInterface⟩:
   l_rtsPlayerLayerInterface ← 0
   l_advancedRTSPlayerLayerInterface ← 0
   jrval ← 0
@@ -139,24 +139,24 @@ BuildingLayer__m_initVisibility_1__pO ← {𝕊 ⟨this, p_rtsPlayerLayerInterfa
       (Jm_addVisibility_0 ⟨this⟩)
       "jR" ! 0 = jexc
     }⟩ @
-    (AdvancedRTSGameLayer__m_initVisibility_1__hO ⟨this, l_rtsPlayerLayerInterface⟩)
+    (AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface ⟨this, l_rtsPlayerLayerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BuildingLayer__m_construct_1__pO ← {𝕊 ⟨this, p_rtsPlayerLayerInterface⟩:
+BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface ← {𝕊 ⟨this, p_rtsPlayerLayerInterface⟩:
   l_rtsPlayerLayerInterface ← 0
   jrval ← 0
   {𝕤
     l_rtsPlayerLayerInterface ↩ p_rtsPlayerLayerInterface
-    (AdvancedRTSGameLayer__m_construct_1__hO ⟨this, l_rtsPlayerLayerInterface⟩)
+    (AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface ⟨this, l_rtsPlayerLayerInterface⟩)
     "jR" ! 0 = jexc
     (Jm_addListenerInterface_1__hO ⟨(TrackingEventHandler__s_getInstance_0 ⟨⟩), this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BuildingLayer__m_onMovement_1__pO ← {𝕊 ⟨this, p_trackingEvent⟩:
+BuildingLayer__m_onMovement_1__pO__xTrackingEvent ← {𝕊 ⟨this, p_trackingEvent⟩:
   l_trackingEvent ← 0
   l_layerInterface ← 0
   l_e ← 0
@@ -189,7 +189,7 @@ BuildingLayer__m_onMovement_1__pO ← {𝕊 ⟨this, p_trackingEvent⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BuildingLayer__m_processBuiltTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_currentFrame ← 0
   l_size ← 0
@@ -201,7 +201,7 @@ BuildingLayer__m_processBuiltTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManag
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_isDamaged_0 ⟨(Jm_getHealthInterface_0 ⟨this⟩)⟩)) @
     (0 ≠ (Jnot ⟨(Jm_isAlive_0 ⟨(Jm_getHealthInterface_0 ⟨this⟩)⟩)⟩)) ◶ ⟨{𝕤
-      (AdvancedRTSGameLayer__m_processBuiltTick_1__hO ⟨this, l_allBinaryLayerManager⟩)
+      (AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager ⟨this, l_allBinaryLayerManager⟩)
       "jR" ! 0 = jexc
     }, {𝕤
       (0 ≠ (Jm_isReadyForExplosion_0 ⟨this⟩)) ◶ ⟨{𝕤
@@ -335,9 +335,9 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 ← {𝕊 ⟨this⟩:
   l_surroundGeographicMapCellPosition ← 0
   l_list ← 0
   l_index2 ← 0
-  jfirst_N90315 ← 0
+  jfirst_N91561 ← 0
   l_index ← 0
-  jfirst_N90408 ← 0
+  jfirst_N91654 ← 0
   jrval ← 0
   {𝕤
     l_occupyList ↩ (Jm_getOccupyingGeographicMapCellPositionList_0 ⟨(BuildingLayer__uget_geographicMapCellPositionAreaBase ⟨this⟩)⟩)
@@ -353,11 +353,11 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 ← {𝕊 ⟨this⟩:
     l_surroundGeographicMapCellPosition ↩ 0
     l_list ↩ 0
     l_index2 ↩ (Ji ⟨((Jm_size_0 ⟨l_occupyList⟩) - 1)⟩)
-    jfirst_N90315 ↩ 1
+    jfirst_N91561 ↩ 1
     {𝕤
       l_index2 ↩ (Ji ⟨(l_index2 - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N90315)) @
-    jfirst_N90315 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N91561)) @
+    jfirst_N91561 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index2 ≥ 0))) ◶ ⟨0, {𝕤
@@ -370,11 +370,11 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 ← {𝕊 ⟨this⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_surroundList⟩) - 1)⟩)
-          jfirst_N90408 ↩ 1
+          jfirst_N91654 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index - 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N90408)) @
-          jfirst_N90408 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N91654)) @
+          jfirst_N91654 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -387,19 +387,19 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 ← {𝕊 ⟨this⟩:
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_add_1__hO ⟨l_list, l_surroundGeographicMapCellPosition⟩)
+                  (Jm_add_1__hO__xGeographicMapCellPosition ⟨l_list, l_surroundGeographicMapCellPosition⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                  (Jm_add_1__hO ⟨l_pathsList, l_list⟩)
+                  (Jm_add_1__hO__xBasicArrayList ⟨l_pathsList, l_list⟩)
                   {𝕤
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
-                }⍟(≠´ ⟨(Jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO ⟨l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition⟩), l_NO_DIRECTION⟩) @
+                }⍟(≠´ ⟨(Jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ⟨l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition⟩), l_NO_DIRECTION⟩) @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index - 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N90408)) @
-                  jfirst_N90408 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N91654)) @
+                  jfirst_N91654 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -407,14 +407,14 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_put_2__hOO ⟨(BuildingLayer__uget_pathsHashtable ⟨this⟩), l_occupyGeographicMapCellPosition, l_pathsList⟩)
+          (Jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList ⟨(BuildingLayer__uget_pathsHashtable ⟨this⟩), l_occupyGeographicMapCellPosition, l_pathsList⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index2 ↩ (Ji ⟨(l_index2 - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N90315)) @
-            jfirst_N90315 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N91561)) @
+            jfirst_N91561 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -423,13 +423,13 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
+BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition ← {𝕊 ⟨this, p_geographicMapCellPosition⟩:
   l_geographicMapCellPosition ← 0
   l_pathsList ← 0
   jrval ← 0
   {𝕤
     l_geographicMapCellPosition ↩ p_geographicMapCellPosition
-    l_pathsList ↩ (Jm_get_1__hO ⟨(BuildingLayer__uget_pathsHashtable ⟨this⟩), l_geographicMapCellPosition⟩)
+    l_pathsList ↩ (Jm_get_1__hO__xGeographicMapCellPosition ⟨(BuildingLayer__uget_pathsHashtable ⟨this⟩), l_geographicMapCellPosition⟩)
     "jR" ! 0 = jexc
     l_pathsList
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -440,17 +440,17 @@ BuildingLayer__m_getEndGeographicMapCellPositionList_0 ← {𝕊 ⟨this⟩:
 BuildingLayer__m_shouldHandleStartSameAsEnd_0 ← {𝕊 ⟨this⟩:
   0
 }
-BuildingLayer__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+BuildingLayer__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
     {𝕤
-      (AdvancedRTSGameLayer__m_paint_1__hO ⟨this, l_graphics⟩)
+      (AdvancedRTSGameLayer__m_paint_1__hO__xGraphics ⟨this, l_graphics⟩)
       "jR" ! 0 = jexc
-      (Jm_paint_1__hO ⟨(BuildingLayer__uget_damageFloatersPaintableInterface ⟨this⟩), l_graphics⟩)
+      (Jm_paint_1__hO__xGraphics ⟨(BuildingLayer__uget_damageFloatersPaintableInterface ⟨this⟩), l_graphics⟩)
       "jR" ! 0 = jexc
-      (Jm_paint_1__hO ⟨(BuildingLayer__uget_healthBar ⟨this⟩), l_graphics⟩)
+      (Jm_paint_1__hO__xGraphics ⟨(BuildingLayer__uget_healthBar ⟨this⟩), l_graphics⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jm_isVisible_0 ⟨this⟩)) @
     0
@@ -488,11 +488,11 @@ BuildingLayer__m_addVisibility_0 ← {𝕊 ⟨this⟩:
     l_geographicMapCellPositionArea ↩ (BuildingLayer__uget_geographicMapCellPositionAreaBase ⟨this⟩)
     l_occupyList ↩ (Jm_getOccupyingGeographicMapCellPositionList_0 ⟨l_geographicMapCellPositionArea⟩)
     "jR" ! 0 = jexc
-    (Jm_addStationaryCellPositions_1__hO ⟨(VisibleCellPositionsSingleton__s_getInstance_0 ⟨⟩), l_occupyList⟩)
+    (Jm_addStationaryCellPositions_1__hO__xBasicArrayList ⟨(VisibleCellPositionsSingleton__s_getInstance_0 ⟨⟩), l_occupyList⟩)
     "jR" ! 0 = jexc
     l_surroundList ↩ (Jm_getSurroundingGeographicMapCellPositionList_0 ⟨l_geographicMapCellPositionArea⟩)
     "jR" ! 0 = jexc
-    (Jm_addStationaryCellPositions_1__hO ⟨(VisibleCellPositionsSingleton__s_getInstance_0 ⟨⟩), l_surroundList⟩)
+    (Jm_addStationaryCellPositions_1__hO__xBasicArrayList ⟨(VisibleCellPositionsSingleton__s_getInstance_0 ⟨⟩), l_surroundList⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -504,11 +504,11 @@ BuildingLayer__m_removeVisibility_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_occupyList ↩ (Jm_getOccupyingGeographicMapCellPositionList_0 ⟨(BuildingLayer__uget_geographicMapCellPositionAreaBase ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_removeStationaryCellPositions_1__hO ⟨(VisibleCellPositionsSingleton__s_getInstance_0 ⟨⟩), l_occupyList⟩)
+    (Jm_removeStationaryCellPositions_1__hO__xBasicArrayList ⟨(VisibleCellPositionsSingleton__s_getInstance_0 ⟨⟩), l_occupyList⟩)
     "jR" ! 0 = jexc
     l_surroundList ↩ (Jm_getSurroundingGeographicMapCellPositionList_0 ⟨(BuildingLayer__uget_geographicMapCellPositionAreaBase ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_removeStationaryCellPositions_1__hO ⟨(VisibleCellPositionsSingleton__s_getInstance_0 ⟨⟩), l_surroundList⟩)
+    (Jm_removeStationaryCellPositions_1__hO__xBasicArrayList ⟨(VisibleCellPositionsSingleton__s_getInstance_0 ⟨⟩), l_surroundList⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

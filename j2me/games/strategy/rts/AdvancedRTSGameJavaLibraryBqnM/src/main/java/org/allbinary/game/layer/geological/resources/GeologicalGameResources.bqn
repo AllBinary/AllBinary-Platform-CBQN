@@ -70,7 +70,7 @@ GeologicalGameResources__init_0 ← {𝕊 ⟨this⟩:
     l_SIZE_FIVE ↩ l_SMALL
     l_SIZE_SIX ↩ l_SMALL
     l_SIZE ↩ (Jr_arrayOfL ⟨⟨l_SMALL, l_MEDIUM, l_SIZE_FOUR, l_SIZE_FIVE, l_SIZE_SIX⟩⟩)
-    (BasicGameResources__m_init_2__hSA ⟨this, l_ROOT, l_SIZE⟩)
+    (BasicGameResources__m_init_2__hSA__xString_StringA ⟨this, l_ROOT, l_SIZE⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

@@ -53,7 +53,7 @@ ImageArrayRotationAnimation__init_4 ← {𝕊 ⟨this, p_imageArray, p_angleInfo
     (ImageArrayBaseRotationAnimation__init_3 ⟨this, l_imageArray, l_angleInfo, l_animationBehavior⟩)
     "jR" ! 0 = jexc
     (ImageArrayRotationAnimation__initFields ⟨this⟩)
-    (Jm_initImageArray_3__hAOI ⟨this, l_imageArray, l_angleInfo, l_totalAngle⟩)
+    (Jm_initImageArray_3__hAOI__xImageA_AngleInfo_int ⟨this, l_imageArray, l_angleInfo, l_totalAngle⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -69,7 +69,7 @@ ImageArrayRotationAnimation__new_4 ← {𝕊 ⟨p_imageArray, p_angleInfo, p_tot
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageArrayRotationAnimation__m_initImageArray_3__pAOI ← {𝕊 ⟨this, p_imageArray, p_angleInfo, p_totalAngle⟩:
+ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int ← {𝕊 ⟨this, p_imageArray, p_angleInfo, p_totalAngle⟩:
   l_imageArray ← 0
   l_angleInfo ← 0
   l_totalAngle ← 0
@@ -89,12 +89,12 @@ ImageArrayRotationAnimation__m_initImageArray_3__pAOI ← {𝕊 ⟨this, p_image
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageArrayRotationAnimation__m_setImageArray_1__pA ← {𝕊 ⟨this, p_imageArray⟩:
+ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA ← {𝕊 ⟨this, p_imageArray⟩:
   l_imageArray ← 0
   jrval ← 0
   {𝕤
     l_imageArray ↩ p_imageArray
-    (ImageArrayBaseRotationAnimation__m_setImageArray_1__hA ⟨this, l_imageArray⟩)
+    (ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA ⟨this, l_imageArray⟩)
     "jR" ! 0 = jexc
     (Jm_adjustAngle_1__hI ⟨(ImageArrayRotationAnimation__uget_angleInfo ⟨this⟩), 0⟩)
     "jR" ! 0 = jexc

@@ -48,7 +48,7 @@ MachineAccessControlAddress__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MachineAccessControlAddress__m_compareTo_1__pO ← {𝕊 ⟨this, p_componentInterface⟩:
+MachineAccessControlAddress__m_compareTo_1__pO__xHardwareComponentInterface ← {𝕊 ⟨this, p_componentInterface⟩:
   l_componentInterface ← 0
   l_componentInterface ↩ p_componentInterface
   1

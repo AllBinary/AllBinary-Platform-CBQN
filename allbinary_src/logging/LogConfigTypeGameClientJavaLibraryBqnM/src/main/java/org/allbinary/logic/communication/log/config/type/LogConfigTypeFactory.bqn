@@ -59,7 +59,7 @@ LogConfigTypeFactory__init_0 ← {𝕊 ⟨this⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (LogConfigTypeFactory__initFields ⟨this⟩)
-    (Jm_add_1__hO ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (LogConfigTypeFactory__uget_OS ⟨this⟩)⟩)
+    (Jm_add_1__hO__xLogConfigType ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (LogConfigTypeFactory__uget_OS ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_add_1__hO ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (LogConfigTypeFactory__uget_FACTORYERROR ⟨this⟩)⟩)
     "jR" ! 0 = jexc

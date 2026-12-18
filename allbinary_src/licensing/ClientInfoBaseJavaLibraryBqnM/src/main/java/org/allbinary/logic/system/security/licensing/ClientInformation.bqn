@@ -136,7 +136,7 @@ ClientInformation__m_toHashtable_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (Jm_put_2__hSS ⟨l_clientInfoHashtable, (Jgetf_OS ⟨l_abeClientInformationData⟩), (Jm_toString_0 ⟨l_genericOperatingSystem⟩)⟩)
     "jR" ! 0 = jexc
-    l_hardwareInterface ↩ (Jm_getInstance_1__hO ⟨(SystemHardwareFactory__s_getInstance_0 ⟨⟩), l_genericOperatingSystem⟩)
+    l_hardwareInterface ↩ (Jm_getInstance_1__hO__xGenericOperatingSystem ⟨(SystemHardwareFactory__s_getInstance_0 ⟨⟩), l_genericOperatingSystem⟩)
     "jR" ! 0 = jexc
     l_hardwareString ↩ (Jm_toString_0 ⟨l_hardwareInterface⟩)
     "jR" ! 0 = jexc
@@ -154,15 +154,15 @@ ClientInformation__m_isSameId_1__pS ← {𝕊 ⟨this, p_alicenseId⟩:
     1
   }⟩ @
 }
-ClientInformation__m_isLargerOrDifferentServerList_1__pO ← {𝕊 ⟨this, p_list⟩:
+ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_list⟩:
   l_list ← 0
   l_size ← 0
   l_currentSize ← 0
   l_index ← 0
-  jfirst_N89900 ← 0
+  jfirst_N89949 ← 0
   l_newServerName ← 0
   l_index2 ← 0
-  jfirst_N89982 ← 0
+  jfirst_N90031 ← 0
   l_nextOldServerName ← 0
   jrval ← 0
   {𝕤
@@ -173,11 +173,11 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO ← {𝕊 ⟨this, p_li
     "jR" ! 0 = jexc
     (l_size > l_currentSize) ◶ ⟨{𝕤
       l_index ↩ l_size
-      jfirst_N89900 ↩ 1
+      jfirst_N89949 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index - 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N89900)) @
-      jfirst_N89900 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N89949)) @
+      jfirst_N89949 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -186,11 +186,11 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO ← {𝕊 ⟨this, p_li
               "jB" ! 0
             }⍟(jexc ≠ 0) @
             l_index2 ↩ l_currentSize
-            jfirst_N89982 ↩ 1
+            jfirst_N90031 ↩ 1
             {𝕤
               l_index2 ↩ (Ji ⟨(l_index2 - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N89982)) @
-            jfirst_N89982 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N90031)) @
+            jfirst_N90031 ↩ 0
             {𝕤
               {𝕤
                 (¬ (¬ (l_index2 ≥ 0))) ◶ ⟨0, {𝕤
@@ -204,8 +204,8 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO ← {𝕊 ⟨this, p_li
                   }⍟((Jm_compareTo_2__hSS ⟨(ClientInformation__uget_tsUtil ⟨this⟩), l_newServerName, l_nextOldServerName⟩) ≠ 0) @
                     {𝕤
                       l_index2 ↩ (Ji ⟨(l_index2 - 1)⟩)
-                    }⍟(¬ (0 ≠ jfirst_N89982)) @
-                    jfirst_N89982 ↩ 0
+                    }⍟(¬ (0 ≠ jfirst_N90031)) @
+                    jfirst_N90031 ↩ 0
                   1
                 }⟩ @
               } •_while_ ⊢ 1
@@ -215,8 +215,8 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO ← {𝕊 ⟨this, p_li
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index - 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N89900)) @
-              jfirst_N89900 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N89949)) @
+              jfirst_N89949 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -237,7 +237,7 @@ ClientInformation__m_setHardSale_1__pZ ← {𝕊 ⟨this, p_hardSale⟩:
 ClientInformation__m_isHardSale_0 ← {𝕊 ⟨this⟩:
   (ClientInformation__uget_hardSale ⟨this⟩)
 }
-ClientInformation__m_setOperatingSystemInterface_1__pO ← {𝕊 ⟨this, p_operatingSystemInterface⟩:
+ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem ← {𝕊 ⟨this, p_operatingSystemInterface⟩:
   l_operatingSystemInterface ← 0
   l_operatingSystemInterface ↩ p_operatingSystemInterface
   (ClientInformation__uset_operatingSystemInterface ⟨this, l_operatingSystemInterface⟩)
@@ -249,7 +249,7 @@ ClientInformation__m_setLicenseId_1__pS ← {𝕊 ⟨this, p_licenseId⟩:
   (ClientInformation__uset_licenseId ⟨this, l_licenseId⟩)
   0
 }
-ClientInformation__m_setLicenseServers_1__pO ← {𝕊 ⟨this, p_licenseServers⟩:
+ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_licenseServers⟩:
   l_licenseServers ← 0
   l_licenseServers ↩ p_licenseServers
   (ClientInformation__uset_licenseServers ⟨this, l_licenseServers⟩)

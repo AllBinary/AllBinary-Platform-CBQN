@@ -71,7 +71,7 @@ PaymentGatewayView__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaymentGatewayView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+PaymentGatewayView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_hashMap ← 0
   l_paymentGatewayNode ← 0
@@ -96,7 +96,7 @@ PaymentGatewayView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_paymentGatewayNode ↩ (ModDomHelper__s_createNodeWithValueNodes_3__hOSO ⟨l_document, (Jm_toString_0 ⟨(PaymentGatewayData__sget_NAME ⟨⟩)⟩), l_hashMap⟩)
+          l_paymentGatewayNode ↩ (ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap ⟨l_document, (Jm_toString_0 ⟨(PaymentGatewayData__sget_NAME ⟨⟩)⟩), l_hashMap⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

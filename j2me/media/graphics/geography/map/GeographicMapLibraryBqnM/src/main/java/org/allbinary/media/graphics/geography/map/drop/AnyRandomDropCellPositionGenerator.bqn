@@ -55,7 +55,7 @@ AnyRandomDropCellPositionGenerator__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnyRandomDropCellPositionGenerator__m_update_2__pOO ← {𝕊 ⟨this, p_allBinaryGameLayerManager, p_geographicMapInterface⟩:
+AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap ← {𝕊 ⟨this, p_allBinaryGameLayerManager, p_geographicMapInterface⟩:
   l_allBinaryGameLayerManager ← 0
   l_geographicMapInterface ← 0
   l_basicGeographicMapCellPositionFactory ← 0
@@ -102,11 +102,11 @@ AnyRandomDropCellPositionGenerator__m_update_2__pOO ← {𝕊 ⟨this, p_allBina
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           {𝕤
-            (Jm_add_1__hO ⟨(AnyRandomDropCellPositionGenerator__uget_list ⟨this⟩), l_geographicMapCellPosition⟩)
+            (Jm_add_1__hO__xGeographicMapCellPosition ⟨(AnyRandomDropCellPositionGenerator__uget_list ⟨this⟩), l_geographicMapCellPosition⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-          }⍟(0 ≠ (Jm_isDropAllowedAt_1__hO ⟨this, l_geographicMapCellPosition⟩)) @
+          }⍟(0 ≠ (Jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition ⟨this, l_geographicMapCellPosition⟩)) @
             jfirst_N71238 ↩ 0
           1
         }⟩ @
@@ -116,7 +116,7 @@ AnyRandomDropCellPositionGenerator__m_update_2__pOO ← {𝕊 ⟨this, p_allBina
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AnyRandomDropCellPositionGenerator__m_processTick_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_allBinaryLayerManager ↩ p_allBinaryLayerManager
   0

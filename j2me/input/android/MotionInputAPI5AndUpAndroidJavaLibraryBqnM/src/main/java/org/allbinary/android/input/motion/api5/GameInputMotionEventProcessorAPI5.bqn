@@ -124,7 +124,7 @@ GameInputMotionEventProcessorAPI5__m_isValid_1__pI ← {𝕊 ⟨this, p_pointerI
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInputMotionEventProcessorAPI5__m_process_1__pO ← {𝕊 ⟨this, p_motionEvent⟩:
+GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent ← {𝕊 ⟨this, p_motionEvent⟩:
   l_motionEvent ← 0
   l_action ← 0
   l_total ← 0

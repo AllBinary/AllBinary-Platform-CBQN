@@ -46,7 +46,7 @@ FillAnimation__new_4 ← {𝕊 ⟨p_pixelBuffer, p_width, p_height, p_animationB
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FillAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+FillAnimation__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_changed ← 0
   jrval ← 0
@@ -56,7 +56,7 @@ FillAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
     {𝕤
       l_changed ↩ 1
     }⍟(((Jm_getBasicColorP_0 ⟨this⟩) = 0) ◶ ⟨{𝕤 ⋄ (≠´ ⟨(Jm_intValue_0 ⟨(Jm_getBasicColorP_0 ⟨this⟩)⟩), (Jm_intValue_0 ⟨l_basicColor⟩)⟩)}, 1⟩ @) @
-    (IndexedAnimation__m_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_updateModifiers_0 ⟨this⟩)
@@ -65,7 +65,7 @@ FillAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FillAnimation__m_changeBasicColor_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+FillAnimation__m_changeBasicColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   l_changed ← 0
   jrval ← 0
@@ -75,7 +75,7 @@ FillAnimation__m_changeBasicColor_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
     {𝕤
       l_changed ↩ 1
     }⍟(((Jm_getChangeBasicColor_0 ⟨this⟩) = 0) ◶ ⟨{𝕤 ⋄ (≠´ ⟨(Jm_intValue_0 ⟨(Jm_getChangeBasicColor_0 ⟨this⟩)⟩), (Jm_intValue_0 ⟨l_basicColor⟩)⟩)}, 1⟩ @) @
-    (IndexedAnimation__m_changeBasicColor_1__hO ⟨this, l_basicColor⟩)
+    (IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jm_updateModifiers_0 ⟨this⟩)
@@ -120,12 +120,12 @@ FillAnimation__m_setMaxScale_2__pDD ← {𝕊 ⟨this, p_maxScaleX, p_maxScaleY�
 FillAnimation__m_updateModifiers_0 ← {𝕊 ⟨this⟩:
   0
 }
-FillAnimation__m_paint_1__pO ← {𝕊 ⟨this, p_g⟩:
+FillAnimation__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_g⟩:
   l_g ← 0
   jrval ← 0
   {𝕤
     l_g ↩ p_g
-    (Jm_drawRGB_8__hAIIIIIIZ ⟨l_g, (FillAnimation__uget_pixelBuffer ⟨this⟩), 0, (FillAnimation__uget_width ⟨this⟩), 0, 0, (FillAnimation__uget_width ⟨this⟩), (FillAnimation__uget_height ⟨this⟩), 1⟩)
+    (Jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean ⟨l_g, (FillAnimation__uget_pixelBuffer ⟨this⟩), 0, (FillAnimation__uget_width ⟨this⟩), 0, 0, (FillAnimation__uget_width ⟨this⟩), (FillAnimation__uget_height ⟨this⟩), 1⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

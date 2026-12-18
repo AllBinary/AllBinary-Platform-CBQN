@@ -54,7 +54,7 @@ ActionScriptItemJPanel__new_0 ← {𝕊 ⟨⟩:
 ActionScriptItemJPanel__m_getNewActionScriptInputJPanel_0 ← {𝕊 ⟨this⟩:
   (ActionScriptItemJPanel__uget_newActionScriptInputJPanel ⟨this⟩)
 }
-ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO ← {𝕊 ⟨this, p_newActionScriptInputJPanel⟩:
+ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO__xJPanel ← {𝕊 ⟨this, p_newActionScriptInputJPanel⟩:
   l_newActionScriptInputJPanel ← 0
   l_newActionScriptInputJPanel ↩ p_newActionScriptInputJPanel
   (ActionScriptItemJPanel__uset_newActionScriptInputJPanel ⟨this, l_newActionScriptInputJPanel⟩)
@@ -63,7 +63,7 @@ ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO ← {𝕊 ⟨this,
 ActionScriptItemJPanel__m_getRemoveJPanel_0 ← {𝕊 ⟨this⟩:
   (ActionScriptItemJPanel__uget_removeJPanel ⟨this⟩)
 }
-ActionScriptItemJPanel__m_setRemoveJPanel_1__pO ← {𝕊 ⟨this, p_removeJPanel⟩:
+ActionScriptItemJPanel__m_setRemoveJPanel_1__pO__xJPanel ← {𝕊 ⟨this, p_removeJPanel⟩:
   l_removeJPanel ← 0
   l_removeJPanel ↩ p_removeJPanel
   (ActionScriptItemJPanel__uset_removeJPanel ⟨this, l_removeJPanel⟩)
@@ -72,7 +72,7 @@ ActionScriptItemJPanel__m_setRemoveJPanel_1__pO ← {𝕊 ⟨this, p_removeJPane
 ActionScriptItemJPanel__m_getScriptItemJPanel_0 ← {𝕊 ⟨this⟩:
   (ActionScriptItemJPanel__uget_scriptItemJPanel ⟨this⟩)
 }
-ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO ← {𝕊 ⟨this, p_scriptItemJPanel⟩:
+ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO__xJPanel ← {𝕊 ⟨this, p_scriptItemJPanel⟩:
   l_scriptItemJPanel ← 0
   l_scriptItemJPanel ↩ p_scriptItemJPanel
   (ActionScriptItemJPanel__uset_scriptItemJPanel ⟨this, l_scriptItemJPanel⟩)
@@ -81,7 +81,7 @@ ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO ← {𝕊 ⟨this, p_scriptI
 ActionScriptItemJPanel__m_getNewActionScriptConditionJPanel_0 ← {𝕊 ⟨this⟩:
   (ActionScriptItemJPanel__uget_newActionScriptConditionJPanel ⟨this⟩)
 }
-ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO ← {𝕊 ⟨this, p_newActionScriptConditionJPanel⟩:
+ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO__xJPanel ← {𝕊 ⟨this, p_newActionScriptConditionJPanel⟩:
   l_newActionScriptConditionJPanel ← 0
   l_newActionScriptConditionJPanel ↩ p_newActionScriptConditionJPanel
   (ActionScriptItemJPanel__uset_newActionScriptConditionJPanel ⟨this, l_newActionScriptConditionJPanel⟩)
@@ -90,7 +90,7 @@ ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO ← {𝕊 ⟨t
 ActionScriptItemJPanel__m_getChildActionScriptConditionJPanel_0 ← {𝕊 ⟨this⟩:
   (ActionScriptItemJPanel__uget_childActionScriptConditionJPanel ⟨this⟩)
 }
-ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO ← {𝕊 ⟨this, p_childActionScriptConditionJPanel⟩:
+ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO__xJPanel ← {𝕊 ⟨this, p_childActionScriptConditionJPanel⟩:
   l_childActionScriptConditionJPanel ← 0
   l_childActionScriptConditionJPanel ↩ p_childActionScriptConditionJPanel
   (ActionScriptItemJPanel__uset_childActionScriptConditionJPanel ⟨this, l_childActionScriptConditionJPanel⟩)
@@ -111,27 +111,27 @@ ActionScriptItemJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     (ActionScriptItemJPanel__uset_removeJPanel ⟨this, (JPanel__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(ActionScriptItemJPanel__uget_newActionScriptInputJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(ActionScriptItemJPanel__uget_newActionScriptInputJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
     "jR" ! 0 = jexc
     l_childActionScriptConditionJPanelLayout ↩ (GroupLayout__new_1 ⟨(ActionScriptItemJPanel__uget_childActionScriptConditionJPanel ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(ActionScriptItemJPanel__uget_childActionScriptConditionJPanel ⟨this⟩), l_childActionScriptConditionJPanelLayout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨(ActionScriptItemJPanel__uget_childActionScriptConditionJPanel ⟨this⟩), l_childActionScriptConditionJPanelLayout⟩)
     "jR" ! 0 = jexc
     (Jm_setHorizontalGroup_1__hU ⟨l_childActionScriptConditionJPanelLayout, (Jm_addGap_3__hIII ⟨(Jm_createParallelGroup_1__hU ⟨l_childActionScriptConditionJPanelLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), 0, 229, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setVerticalGroup_1__hU ⟨l_childActionScriptConditionJPanelLayout, (Jm_addGap_3__hIII ⟨(Jm_createParallelGroup_1__hU ⟨l_childActionScriptConditionJPanelLayout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), 0, 8, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(ActionScriptItemJPanel__uget_newActionScriptConditionJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(ActionScriptItemJPanel__uget_newActionScriptConditionJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 0⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(ActionScriptItemJPanel__uget_scriptItemJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 1⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(ActionScriptItemJPanel__uget_scriptItemJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 1⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨(ActionScriptItemJPanel__uget_removeJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 1⟩)⟩)
+    (Jm_setLayout_1__hO__xGridLayout ⟨(ActionScriptItemJPanel__uget_removeJPanel ⟨this⟩), (GridLayout__new_2 ⟨1, 1⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setMinimumSize_1__hO ⟨(ActionScriptItemJPanel__uget_removeJPanel ⟨this⟩), (Dimension__new_2 ⟨30, 20⟩)⟩)
+    (Jm_setMinimumSize_1__hO__xDimension ⟨(ActionScriptItemJPanel__uget_removeJPanel ⟨this⟩), (Dimension__new_2 ⟨30, 20⟩)⟩)
     "jR" ! 0 = jexc
     l_layout ↩ (GroupLayout__new_1 ⟨this⟩)
     "jR" ! 0 = jexc
-    (Jm_setLayout_1__hO ⟨this, l_layout⟩)
+    (Jm_setLayout_1__hO__xGroupLayout ⟨this, l_layout⟩)
     "jR" ! 0 = jexc
     (Jm_setHorizontalGroup_1__hU ⟨l_layout, (Jm_addComponent_4__hOUUI ⟨(Jm_addComponent_4__hOUII ⟨(Jm_addComponent_4__hOUII ⟨(Jm_addGroup_1__hU ⟨(Jm_createParallelGroup_1__hU ⟨l_layout, (Jgetf_LEADING ⟨(GroupLayout__sget_Alignment ⟨⟩)⟩)⟩), (Jm_addComponent_4__hOUII ⟨(Jm_addPreferredGap_1__hU ⟨(Jm_addComponent_4__hOUIU ⟨(Jm_createSequentialGroup_0 ⟨l_layout⟩), (ActionScriptItemJPanel__uget_scriptItemJPanel ⟨this⟩), (GroupLayout__sget_PREFERRED_SIZE ⟨⟩), 167, (GroupLayout__sget_PREFERRED_SIZE ⟨⟩)⟩), (Jgetf_RELATED ⟨(LayoutStyle__sget_ComponentPlacement ⟨⟩)⟩)⟩), (ActionScriptItemJPanel__uget_removeJPanel ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 56, (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩), (ActionScriptItemJPanel__uget_newActionScriptInputJPanel ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 229, (Short__sget_MAX_VALUE ⟨⟩)⟩), (ActionScriptItemJPanel__uget_newActionScriptConditionJPanel ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), 229, (Short__sget_MAX_VALUE ⟨⟩)⟩), (ActionScriptItemJPanel__uget_childActionScriptConditionJPanel ⟨this⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (GroupLayout__sget_DEFAULT_SIZE ⟨⟩), (Short__sget_MAX_VALUE ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc

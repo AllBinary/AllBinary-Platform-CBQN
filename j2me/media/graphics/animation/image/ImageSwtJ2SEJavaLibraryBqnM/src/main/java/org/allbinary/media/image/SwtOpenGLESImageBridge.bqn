@@ -40,7 +40,7 @@ SwtOpenGLESImageBridge__s_addImage_2__pOO ← {𝕊 ⟨p_util, p_image⟩:
   (SwtOpenGLESImageBridge__clinit ⟨⟩)
   l_util ↩ p_util
   l_image ↩ p_image
-  (Jm_addImage_1__hO ⟨l_util, l_image⟩)
+  (Jm_addImage_1__hO__xImage ⟨l_util, l_image⟩)
 }
 SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO ← {𝕊 ⟨p_util, p_image⟩:
   l_util ← 0
@@ -48,7 +48,7 @@ SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO ← {𝕊 ⟨p_util, p_image⟩
   (SwtOpenGLESImageBridge__clinit ⟨⟩)
   l_util ↩ p_util
   l_image ↩ p_image
-  (Jm_isCustomScaling_1__hO ⟨l_util, l_image⟩)
+  (Jm_isCustomScaling_1__hO__xImage ⟨l_util, l_image⟩)
 }
 SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO ← {𝕊 ⟨p_image⟩:
   l_image ← 0

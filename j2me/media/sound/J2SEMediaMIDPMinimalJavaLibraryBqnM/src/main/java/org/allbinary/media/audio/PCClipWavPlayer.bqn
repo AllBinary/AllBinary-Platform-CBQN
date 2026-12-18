@@ -49,11 +49,11 @@ PCClipWavPlayer__init_1 ← {𝕊 ⟨this, p_inputStream⟩:
     "jR" ! 0 = jexc
     l_clip ↩ (NullClip__new_0 ⟨⟩)
     "jR" ! 0 = jexc
-    l_audioInputStream ↩ (AudioSystem__s_getAudioInputStream_1__hO ⟨l_inputStream⟩)
+    l_audioInputStream ↩ (AudioSystem__s_getAudioInputStream_1__hO__xInputStream ⟨l_inputStream⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_clip ↩ (Jm_create_1__hO ⟨this, l_audioInputStream⟩)
+          l_clip ↩ (Jm_create_1__hO__xAudioInputStream ⟨this, l_audioInputStream⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -68,7 +68,7 @@ PCClipWavPlayer__init_1 ← {𝕊 ⟨this, p_inputStream⟩:
             }⍟(jexc ≠ 0) @
           }⍟(l_clip = 0) @
           "jB" ! 0
-            l_audioInputStream ↩ (AudioSystem__s_getAudioInputStream_1__hO ⟨l_inputStream⟩)
+            l_audioInputStream ↩ (AudioSystem__s_getAudioInputStream_1__hO__xInputStream ⟨l_inputStream⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -99,7 +99,7 @@ PCClipWavPlayer__new_1 ← {𝕊 ⟨p_inputStream⟩:
 PCClipWavPlayer__m_close_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_runTask_1__hO ⟨(MusicThreadPool__s_getInstance_0 ⟨⟩), (PCClipWavPlayer_1__new_1 ⟨this⟩)⟩)
+    (Jm_runTask_1__hO__xARunnable ⟨(MusicThreadPool__s_getInstance_0 ⟨⟩), (PCClipWavPlayer_1__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -122,7 +122,7 @@ PCClipWavPlayer__m_getContentType_0 ← {𝕊 ⟨this⟩:
 PCClipWavPlayer__m_start_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_runTask_1__hO ⟨(MusicThreadPool__s_getInstance_0 ⟨⟩), (PCClipWavPlayer_2__new_1 ⟨this⟩)⟩)
+    (Jm_runTask_1__hO__xARunnable ⟨(MusicThreadPool__s_getInstance_0 ⟨⟩), (PCClipWavPlayer_2__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -141,7 +141,7 @@ PCClipWavPlayer__m_start2_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PCClipWavPlayer__m_create_1__pO ← {𝕊 ⟨this, p_audioInputStream⟩:
+PCClipWavPlayer__m_create_1__pO__xAudioInputStream ← {𝕊 ⟨this, p_audioInputStream⟩:
   l_audioInputStream ← 0
   l_clip ← 0
   jrval ← 0
@@ -151,7 +151,7 @@ PCClipWavPlayer__m_create_1__pO ← {𝕊 ⟨this, p_audioInputStream⟩:
     "jR" ! 0 = jexc
     (Jm_addLineListener_1__hO ⟨l_clip, this⟩)
     "jR" ! 0 = jexc
-    (Jm_open_1__hO ⟨l_clip, l_audioInputStream⟩)
+    (Jm_open_1__hO__xAudioInputStream ⟨l_clip, l_audioInputStream⟩)
     "jR" ! 0 = jexc
     l_clip
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -159,7 +159,7 @@ PCClipWavPlayer__m_create_1__pO ← {𝕊 ⟨this, p_audioInputStream⟩:
 PCClipWavPlayer__m_stop_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_runTask_1__hO ⟨(MusicThreadPool__s_getInstance_0 ⟨⟩), (PCClipWavPlayer_3__new_1 ⟨this⟩)⟩)
+    (Jm_runTask_1__hO__xARunnable ⟨(MusicThreadPool__s_getInstance_0 ⟨⟩), (PCClipWavPlayer_3__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -223,11 +223,11 @@ PCClipWavPlayer__m_setVolumeF_1__pD ← {𝕊 ⟨this, p_volume⟩:
 PCClipWavPlayer__m_getDuration_0 ← {𝕊 ⟨this⟩:
   (Jldiv ⟨(Jm_getMicrosecondLength_0 ⟨(PCClipWavPlayer__uget_clip ⟨this⟩)⟩), 1000⟩)
 }
-PCClipWavPlayer__m_update_1__pO ← {𝕊 ⟨this, p_event⟩:
+PCClipWavPlayer__m_update_1__pO__xLineEvent ← {𝕊 ⟨this, p_event⟩:
   l_event ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N85687 ← 0
+  jfirst_N85747 ← 0
   l_listener ← 0
   jrval ← 0
   {𝕤
@@ -236,11 +236,11 @@ PCClipWavPlayer__m_update_1__pO ← {𝕊 ⟨this, p_event⟩:
       l_size ↩ (Jm_size_0 ⟨(PCClipWavPlayer__uget_listenersList ⟨this⟩)⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N85687 ↩ 1
+      jfirst_N85747 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N85687)) @
-      jfirst_N85687 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N85747)) @
+      jfirst_N85747 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -254,8 +254,8 @@ PCClipWavPlayer__m_update_1__pO ← {𝕊 ⟨this, p_event⟩:
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N85687)) @
-              jfirst_N85687 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N85747)) @
+              jfirst_N85747 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1

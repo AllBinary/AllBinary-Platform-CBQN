@@ -50,7 +50,7 @@ AllBinaryFlickerAndroidImageRotationAnimationFactory__init_5 ← {𝕊 ⟨this, 
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (AllBinaryFlickerAndroidImageRotationAnimationFactory__initFields ⟨this⟩)
-    (Jm_setImage_1__hO ⟨this, l_image⟩)
+    (Jm_setImage_1__hO__xImage ⟨this, l_image⟩)
     "jR" ! 0 = jexc
     (AllBinaryFlickerAndroidImageRotationAnimationFactory__uset_angleIncrement ⟨this, l_angleIncrement⟩)
     (AllBinaryFlickerAndroidImageRotationAnimationFactory__uset_animationBehaviorFactory ⟨this, l_animationBehaviorFactory⟩)
@@ -82,7 +82,7 @@ AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getInstance_1__pI ← {�
 AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getAngleIncrement_0 ← {𝕊 ⟨this⟩:
   (AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_angleIncrement ⟨this⟩)
 }
-AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO ← {𝕊 ⟨this, p_image⟩:
+AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO__xImage ← {𝕊 ⟨this, p_image⟩:
   l_image ← 0
   l_image ↩ p_image
   (AllBinaryFlickerAndroidImageRotationAnimationFactory__uset_image ⟨this, l_image⟩)
@@ -91,7 +91,7 @@ AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO ← {𝕊
 AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getImage_0 ← {𝕊 ⟨this⟩:
   (AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_image ⟨this⟩)
 }
-AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   0

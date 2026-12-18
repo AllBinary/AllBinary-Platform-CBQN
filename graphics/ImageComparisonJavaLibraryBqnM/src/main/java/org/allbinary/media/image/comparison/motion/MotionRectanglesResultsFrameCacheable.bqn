@@ -40,7 +40,7 @@ MotionRectanglesResultsFrameCacheable__init_2 ← {𝕊 ⟨this, p_motionRectang
     "jR" ! 0 = jexc
     (MotionRectanglesResultsFrameCacheable__initFields ⟨this⟩)
     (MotionRectanglesResultsFrameCacheable__uset_frame ⟨this, l_frame⟩)
-    (Jm_setMotionRectangles_1__hO ⟨this, l_motionRectangles⟩)
+    (Jm_setMotionRectangles_1__hO__xMotionRectangles ⟨this, l_motionRectangles⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -62,7 +62,7 @@ MotionRectanglesResultsFrameCacheable__m_getKey_0 ← {𝕊 ⟨this⟩:
 MotionRectanglesResultsFrameCacheable__m_getMotionRectangles_0 ← {𝕊 ⟨this⟩:
   (MotionRectanglesResultsFrameCacheable__uget_motionRectangles ⟨this⟩)
 }
-MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO ← {𝕊 ⟨this, p_motionRectangles⟩:
+MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO__xMotionRectangles ← {𝕊 ⟨this, p_motionRectangles⟩:
   l_motionRectangles ← 0
   l_motionRectangles ↩ p_motionRectangles
   (MotionRectanglesResultsFrameCacheable__uset_motionRectangles ⟨this, l_motionRectangles⟩)

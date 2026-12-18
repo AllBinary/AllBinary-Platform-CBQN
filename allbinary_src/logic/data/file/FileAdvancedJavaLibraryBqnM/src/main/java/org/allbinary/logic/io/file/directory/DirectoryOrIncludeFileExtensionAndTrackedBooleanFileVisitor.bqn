@@ -84,20 +84,20 @@ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_2 ← {𝕊 ⟨
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO ← {𝕊 ⟨this, p_file⟩:
+DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO__xAbFile ← {𝕊 ⟨this, p_file⟩:
   l_file ← 0
   l_file ↩ p_file
   (0 ≠ (Jm_isDirectory_0 ⟨l_file⟩)) ◶ ⟨{𝕤
     (((DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString ⟨this⟩) = 0) ◶ ⟨{𝕤 ⋄ ((Jm_indexOf_1__hS ⟨(Jm_getAbsolutePath_0 ⟨l_file⟩), (DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString ⟨this⟩)⟩) ≥ 0)}, 1⟩ @) ◶ ⟨{𝕤
       0
     }, {𝕤
-      (IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO ⟨this, l_file⟩)
+      (IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile ⟨this, l_file⟩)
     }⟩ @
   }, {𝕤
     1
   }⟩ @
 }
-DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS ← {𝕊 ⟨this, p_file, p_fileNameString⟩:
+DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS__xAbFile_String ← {𝕊 ⟨this, p_file, p_fileNameString⟩:
   l_file ← 0
   l_fileNameString ← 0
   l_filePath ← 0
@@ -112,14 +112,14 @@ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS ← 
       }, {𝕤
         (0 ≠ (Jnot ⟨((0 ≠ (Jm_contains_1__hS ⟨l_filePath, (Jgetf_TARGET_PATH_WINDOWS ⟨(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings ⟨this⟩)⟩)⟩)) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jm_contains_1__hS ⟨l_filePath, (Jgetf_TARGET_PATH_UNIX ⟨(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings ⟨this⟩)⟩)⟩))}, 1⟩ @)⟩)) ◶ ⟨{𝕤
         }, {𝕤
-          (0 ≠ (Jm_isTracked_1__hO ⟨(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper ⟨this⟩), l_file⟩)) ◶ ⟨{𝕤
+          (0 ≠ (Jm_isTracked_1__hO__xAbFile ⟨(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper ⟨this⟩), l_file⟩)) ◶ ⟨{𝕤
           }, {𝕤
             jrval ↩ 1
             "jR" ! 0
           }⟩ @
         }⟩ @
       }⟩ @
-    }⍟(0 ≠ (IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS ⟨this, l_file, l_fileNameString⟩)) @
+    }⍟(0 ≠ (IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS__xAbFile_String ⟨this, l_file, l_fileNameString⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }

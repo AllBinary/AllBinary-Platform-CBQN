@@ -73,15 +73,15 @@ LayerManagerEventHandler__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManagerEventHandler__m_addListener_1__pO ← {𝕊 ⟨this, p_layerManagerEventListener⟩:
+LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener ← {𝕊 ⟨this, p_layerManagerEventListener⟩:
   l_layerManagerEventListener ← 0
   jrval ← 0
   {𝕤
     l_layerManagerEventListener ↩ p_layerManagerEventListener
     {𝕤
-      (Jm_add_1__hO ⟨(LayerManagerEventHandler__uget_list ⟨this⟩), l_layerManagerEventListener⟩)
+      (Jm_add_1__hO__xLayerManagerEventListener ⟨(LayerManagerEventHandler__uget_list ⟨this⟩), l_layerManagerEventListener⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO ⟨(LayerManagerEventHandler__uget_list ⟨this⟩), l_layerManagerEventListener⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_contains_1__hO__xLayerManagerEventListener ⟨(LayerManagerEventHandler__uget_list ⟨this⟩), l_layerManagerEventListener⟩)⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -95,19 +95,19 @@ LayerManagerEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManagerEventHandler__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
-    (Jm_remove_1__hO ⟨(LayerManagerEventHandler__uget_list ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_remove_1__hO__xEventListenerInterface ⟨(LayerManagerEventHandler__uget_list ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_removeListener_1__hO ⟨this, l_eventListenerInterface⟩)
+    (BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManagerEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_index ← 0
   jfirst_N68378 ← 0
@@ -126,7 +126,7 @@ LayerManagerEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_onCreateLayerManagerEvent_1__hO ⟨l_layerManagerEventListener, l_eventObject⟩)
+                (Jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent ⟨l_layerManagerEventListener, l_eventObject⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -153,12 +153,12 @@ LayerManagerEventHandler__m_fireEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (BasicEventHandler__m_fireEvent_1__hO ⟨this, l_eventObject⟩)
+    (BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject ⟨this, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManagerEventHandler__m_fireDeleteEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_index ← 0
   jfirst_N68870 ← 0
@@ -181,7 +181,7 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO ← {𝕊 ⟨this, p_eventObje
           {𝕤
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-                (Jm_onDeleteLayerManagerEvent_1__hO ⟨l_layerManagerEventListener, l_eventObject⟩)
+                (Jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent ⟨l_layerManagerEventListener, l_eventObject⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -220,7 +220,7 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO ← {𝕊 ⟨this, p_eventObje
             {𝕤
               (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
                 l_layerManagerEventListenerInterface ↩ l_eventListenerInterface
-                (Jm_onDeleteLayerManagerEvent_1__hO ⟨l_layerManagerEventListenerInterface, l_eventObject⟩)
+                (Jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent ⟨l_layerManagerEventListenerInterface, l_eventObject⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -250,7 +250,7 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO ← {𝕊 ⟨this, p_eventObje
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LayerManagerEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
+LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface ← {𝕊 ⟨this, p_eventObject, p_eventListenerInterface⟩:
   l_eventObject ← 0
   l_eventListenerInterface ← 0
   l_layerManagerEventListenerInterface ← 0
@@ -259,7 +259,7 @@ LayerManagerEventHandler__m_process_2__pOO ← {𝕊 ⟨this, p_eventObject, p_e
     l_eventObject ↩ p_eventObject
     l_eventListenerInterface ↩ p_eventListenerInterface
     l_layerManagerEventListenerInterface ↩ l_eventListenerInterface
-    (Jm_onCreateLayerManagerEvent_1__hO ⟨l_layerManagerEventListenerInterface, l_eventObject⟩)
+    (Jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent ⟨l_layerManagerEventListenerInterface, l_eventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

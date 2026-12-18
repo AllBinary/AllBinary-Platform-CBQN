@@ -55,7 +55,7 @@ CloudImageServlet__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CloudImageServlet__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_response⟩:
+CloudImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse ← {𝕊 ⟨this, p_request, p_response⟩:
   l_request ← 0
   l_response ← 0
   l_inputStream ← 0
@@ -70,7 +70,7 @@ CloudImageServlet__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_respo
     l_request ↩ p_request
     l_response ↩ p_response
     l_inputStream ↩ 0
-    (Jm_init_1__hO ⟨(BlisketServletUtil__s_getInstance_0 ⟨⟩), l_request⟩)
+    (Jm_init_1__hO__xHttpServletRequest ⟨(BlisketServletUtil__s_getInstance_0 ⟨⟩), l_request⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -82,7 +82,7 @@ CloudImageServlet__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_respo
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_inputStream ↩ (Jm_getFile_1__hO ⟨(CloudStreamUtil__s_getInstance_0 ⟨⟩), l_file⟩)
+          l_inputStream ↩ (Jm_getFile_1__hO__xAbFile ⟨(CloudStreamUtil__s_getInstance_0 ⟨⟩), l_file⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -90,7 +90,7 @@ CloudImageServlet__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_respo
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_byteArray ↩ (Jm_getByteArray_3__hOOA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream, l_outputStream, (Jr_newArray ⟨16384⟩)⟩)
+          l_byteArray ↩ (Jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream, l_outputStream, (Jr_newArray ⟨16384⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -98,12 +98,12 @@ CloudImageServlet__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_respo
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_write_1__hA ⟨(Jm_getOutputStream_0 ⟨l_response⟩), l_byteArray⟩)
+          (Jm_write_1__hA__xbyteA ⟨(Jm_getOutputStream_0 ⟨l_response⟩), l_byteArray⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            (Jm_init_1__hO ⟨(BlisketServletUtil__s_getInstance_0 ⟨⟩), l_request⟩)
+            (Jm_init_1__hO__xHttpServletRequest ⟨(BlisketServletUtil__s_getInstance_0 ⟨⟩), l_request⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -123,7 +123,7 @@ CloudImageServlet__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_respo
     {𝕤
       (Jm_sendError_1__hU ⟨l_response, (HttpServletResponse__sget_SC_NOT_FOUND ⟨⟩)⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (Jnot ⟨(Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream⟩)⟩)) @
+    }⍟(0 ≠ (Jnot ⟨(Jm_close_1__hO__xInputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream⟩)⟩)) @
     {𝕤
       jexc ↩ jsave_N71279
     }⍟(jexc = 0) @
@@ -131,26 +131,26 @@ CloudImageServlet__m_processRequest_2__pOO ← {𝕊 ⟨this, p_request, p_respo
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CloudImageServlet__m_doGet_2__pOO ← {𝕊 ⟨this, p_request, p_response⟩:
+CloudImageServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse ← {𝕊 ⟨this, p_request, p_response⟩:
   l_request ← 0
   l_response ← 0
   jrval ← 0
   {𝕤
     l_request ↩ p_request
     l_response ↩ p_response
-    (Jm_processRequest_2__hOO ⟨this, l_request, l_response⟩)
+    (Jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ⟨this, l_request, l_response⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CloudImageServlet__m_doPost_2__pOO ← {𝕊 ⟨this, p_request, p_response⟩:
+CloudImageServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse ← {𝕊 ⟨this, p_request, p_response⟩:
   l_request ← 0
   l_response ← 0
   jrval ← 0
   {𝕤
     l_request ↩ p_request
     l_response ↩ p_response
-    (Jm_processRequest_2__hOO ⟨this, l_request, l_response⟩)
+    (Jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ⟨this, l_request, l_response⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

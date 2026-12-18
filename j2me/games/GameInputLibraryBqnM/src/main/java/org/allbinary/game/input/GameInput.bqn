@@ -64,17 +64,17 @@ GameInput__new_2 ← {𝕊 ⟨p_gameKeyEventList, p_removalGameKeyEventList⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInput__m_add_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
+GameInput__m_add_1__pO__xGameKeyEvent ← {𝕊 ⟨this, p_gameKeyEvent⟩:
   l_gameKeyEvent ← 0
   jrval ← 0
   {𝕤
     l_gameKeyEvent ↩ p_gameKeyEvent
-    ((0 ≠ (GameInput__uget_isRemoveDuplicateKeyPresses ⟨this⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_contains_1__hO ⟨(GameInput__uget_gameKeyEventList ⟨this⟩), l_gameKeyEvent⟩))}⟩ @) ◶ ⟨{𝕤
+    ((0 ≠ (GameInput__uget_isRemoveDuplicateKeyPresses ⟨this⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_contains_1__hO__xGameKeyEvent ⟨(GameInput__uget_gameKeyEventList ⟨this⟩), l_gameKeyEvent⟩))}⟩ @) ◶ ⟨{𝕤
       (l_gameKeyEvent ≠ 0) ◶ ⟨{𝕤
         (Jm_putF_3__hSOS ⟨(GameInput__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_ee8277e1d312862f"⟩)⟩), this, (Jgetf_ADD ⟨(GameInput__uget_commonStrings ⟨this⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        (Jm_add_1__hO ⟨(GameInput__uget_gameKeyEventList ⟨this⟩), l_gameKeyEvent⟩)
+        (Jm_add_1__hO__xGameKeyEvent ⟨(GameInput__uget_gameKeyEventList ⟨this⟩), l_gameKeyEvent⟩)
         "jR" ! 0 = jexc
       }⟩ @
       0
@@ -83,20 +83,20 @@ GameInput__m_add_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInput__m_addForRemoval_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
+GameInput__m_addForRemoval_1__pO__xGameKeyEvent ← {𝕊 ⟨this, p_gameKeyEvent⟩:
   l_gameKeyEvent ← 0
   jrval ← 0
   {𝕤
     l_gameKeyEvent ↩ p_gameKeyEvent
-    (Jm_add_1__hO ⟨(GameInput__uget_removalGameKeyEventList ⟨this⟩), l_gameKeyEvent⟩)
+    (Jm_add_1__hO__xGameKeyEvent ⟨(GameInput__uget_removalGameKeyEventList ⟨this⟩), l_gameKeyEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameInput__m_isForRemoval_1__pO ← {𝕊 ⟨this, p_gameKeyEvent⟩:
+GameInput__m_isForRemoval_1__pO__xGameKeyEvent ← {𝕊 ⟨this, p_gameKeyEvent⟩:
   l_gameKeyEvent ← 0
   l_gameKeyEvent ↩ p_gameKeyEvent
-  (Jm_contains_1__hO ⟨(GameInput__uget_removalGameKeyEventList ⟨this⟩), l_gameKeyEvent⟩)
+  (Jm_contains_1__hO__xGameKeyEvent ⟨(GameInput__uget_removalGameKeyEventList ⟨this⟩), l_gameKeyEvent⟩)
 }
 GameInput__m_clear_0 ← {𝕊 ⟨this⟩:
   jrval ← 0

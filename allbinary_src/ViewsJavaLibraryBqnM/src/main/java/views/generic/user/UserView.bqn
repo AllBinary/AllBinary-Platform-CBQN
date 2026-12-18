@@ -59,7 +59,7 @@ UserView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
 UserView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, (UserDomNode__new_1 ⟨(UserView__uget_user ⟨this⟩)⟩)⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, (UserDomNode__new_1 ⟨(UserView__uget_user ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

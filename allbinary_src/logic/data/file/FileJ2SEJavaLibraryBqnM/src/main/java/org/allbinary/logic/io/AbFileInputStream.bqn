@@ -54,7 +54,7 @@ AbFileInputStream__s_createFromAbFile_1__pO ← {𝕊 ⟨p_file⟩:
   l_file ← 0
   (AbFileInputStream__clinit ⟨⟩)
   l_file ↩ p_file
-  (AbFileInputStream__new_1 ⟨(Jm_getPath_0 ⟨(AbFileNativeUtil__s_get_1__hO ⟨l_file⟩)⟩)⟩)
+  (AbFileInputStream__new_1 ⟨(Jm_getPath_0 ⟨(AbFileNativeUtil__s_get_1__hO__xAbFile ⟨l_file⟩)⟩)⟩)
 }
 AbFileInputStream__s_createFromFile_1__pO ← {𝕊 ⟨p_file⟩:
   l_file ← 0

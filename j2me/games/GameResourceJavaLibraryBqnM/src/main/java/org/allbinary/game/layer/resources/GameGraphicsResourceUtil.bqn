@@ -129,10 +129,10 @@ GameGraphicsResourceUtil__m_getString_0 ← {𝕊 ⟨this⟩:
     }, {𝕤
       l_graphicsFeature ↩ (Jgetf_IMAGE_TO_ARRAY_GRAPHICS ⟨l_graphicsFeatureFactory⟩)
     }⟩ @
-    (Jm_getStringForFeature_1__hO ⟨this, l_graphicsFeature⟩)
+    (Jm_getStringForFeature_1__hO__xGraphicsFeature ⟨this, l_graphicsFeature⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameGraphicsResourceUtil__m_getStringForFeature_1__pO ← {𝕊 ⟨this, p_graphicsFeature⟩:
+GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature ← {𝕊 ⟨this, p_graphicsFeature⟩:
   l_graphicsFeature ← 0
   l_stringBuffer ← 0
   l_graphicsFeatureFactory ← 0

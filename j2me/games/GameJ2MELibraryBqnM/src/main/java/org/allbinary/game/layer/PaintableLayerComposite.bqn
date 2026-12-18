@@ -52,7 +52,7 @@ PaintableLayerComposite__new_1 ← {𝕊 ⟨p_paintableArray⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaintableLayerComposite__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+PaintableLayerComposite__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_index ← 0
   jfirst_N67620 ← 0
@@ -65,7 +65,7 @@ PaintableLayerComposite__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
-          (Jm_paint_1__hO ⟨(Jr_aget ⟨(PaintableLayerComposite__uget_paintableArray ⟨this⟩), l_index⟩), l_graphics⟩)
+          (Jm_paint_1__hO__xGraphics ⟨(Jr_aget ⟨(PaintableLayerComposite__uget_paintableArray ⟨this⟩), l_index⟩), l_graphics⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -78,7 +78,7 @@ PaintableLayerComposite__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PaintableLayerComposite__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+PaintableLayerComposite__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   l_paintableInterface ← 0
   l_index ← 0
@@ -97,7 +97,7 @@ PaintableLayerComposite__m_paintThreed_1__pO ← {𝕊 ⟨this, p_graphics⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_paintThreed_1__hO ⟨l_paintableInterface, l_graphics⟩)
+          (Jm_paintThreed_1__hO__xGraphics ⟨l_paintableInterface, l_graphics⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

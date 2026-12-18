@@ -53,7 +53,7 @@ ImageComparisonSearch__init_3 ← {𝕊 ⟨this, p_bufferedImage, p_bufferedImag
     (ImageComparisonSearch__initFields ⟨this⟩)
     (ImageComparisonSearch__uset_nonMatchingPixelVector ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_setBufferedImages_1__hA ⟨this, (Jr_newArray ⟨2⟩)⟩)
+    (Jm_setBufferedImages_1__hA__xBufferedImageA ⟨this, (Jr_newArray ⟨2⟩)⟩)
     "jR" ! 0 = jexc
     (Jr_aset ⟨(Jm_getBufferedImages_0 ⟨this⟩), 0, l_bufferedImage⟩)
     "jR" ! 0 = jexc
@@ -86,9 +86,9 @@ ImageComparisonSearch__init_3 ← {𝕊 ⟨this, p_bufferedImage, p_bufferedImag
       "jR" ! 0 = jexc
       (Jm_putF_3__hSOS ⟨(ImageComparisonSearch__uget_logUtil ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_d989caefc99a66c7"⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(ImageComparisonSearch__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_putF_3__hSOS ⟨(ImageComparisonSearch__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_ff0b9da417c2a626"⟩)⟩), (Jm_toString_1__hO ⟨l_imageUtil, l_bufferedImage⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(ImageComparisonSearch__uget_commonStrings ⟨this⟩)⟩)⟩)
+      (Jm_putF_3__hSOS ⟨(ImageComparisonSearch__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_ff0b9da417c2a626"⟩)⟩), (Jm_toString_1__hO__xBufferedImage ⟨l_imageUtil, l_bufferedImage⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(ImageComparisonSearch__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
-      (Jm_putF_3__hSOS ⟨(ImageComparisonSearch__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_ffef5143d1b0528b"⟩)⟩), (Jm_toString_1__hO ⟨l_imageUtil, l_bufferedImage2⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(ImageComparisonSearch__uget_commonStrings ⟨this⟩)⟩)⟩)
+      (Jm_putF_3__hSOS ⟨(ImageComparisonSearch__uget_logUtil ⟨this⟩), (Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_ffef5143d1b0528b"⟩)⟩), (Jm_toString_1__hO__xBufferedImage ⟨l_imageUtil, l_bufferedImage2⟩)⟩), this, (Jgetf_CONSTRUCTOR ⟨(ImageComparisonSearch__uget_commonStrings ⟨this⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟((0 ≠ (Jnot ⟨(ImageComparisonSearch__uget_isSameWidth ⟨this⟩)⟩)) ◶ ⟨{𝕤 ⋄ (0 ≠ (Jnot ⟨(ImageComparisonSearch__uget_isSameHeight ⟨this⟩)⟩))}, 1⟩ @) @
     0
@@ -111,12 +111,12 @@ ImageComparisonSearch__m_getMatchingPercent_0 ← {𝕊 ⟨this⟩:
   }⍟(=´ ⟨(ImageComparisonSearch__uget_matchingPercent ⟨this⟩), (Jr_f32 ⟨(- 1)⟩)⟩) @
   (ImageComparisonSearch__uget_matchingPercent ⟨this⟩)
 }
-ImageComparisonSearch__m_add_1__pO ← {𝕊 ⟨this, p_pixel⟩:
+ImageComparisonSearch__m_add_1__pO__xPixelDelta ← {𝕊 ⟨this, p_pixel⟩:
   l_pixel ← 0
   jrval ← 0
   {𝕤
     l_pixel ↩ p_pixel
-    (Jm_add_1__hO ⟨(ImageComparisonSearch__uget_nonMatchingPixelVector ⟨this⟩), l_pixel⟩)
+    (Jm_add_1__hO__xPixelDelta ⟨(ImageComparisonSearch__uget_nonMatchingPixelVector ⟨this⟩), l_pixel⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -130,7 +130,7 @@ ImageComparisonSearch__m_toString_0 ← {𝕊 ⟨this⟩:
 ImageComparisonSearch__m_getBufferedImages_0 ← {𝕊 ⟨this⟩:
   (ImageComparisonSearch__uget_bufferedImages ⟨this⟩)
 }
-ImageComparisonSearch__m_setBufferedImages_1__pA ← {𝕊 ⟨this, p_bufferedImages⟩:
+ImageComparisonSearch__m_setBufferedImages_1__pA__xBufferedImageA ← {𝕊 ⟨this, p_bufferedImages⟩:
   l_bufferedImages ← 0
   l_bufferedImages ↩ p_bufferedImages
   (ImageComparisonSearch__uset_bufferedImages ⟨this, l_bufferedImages⟩)

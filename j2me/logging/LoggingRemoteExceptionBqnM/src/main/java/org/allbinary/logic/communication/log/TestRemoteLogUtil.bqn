@@ -53,7 +53,7 @@ TestRemoteLogUtil__init_0 ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     l_commonStrings ↩ (CommonStrings__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_put_4__hSSSO ⟨l_logUtil, (Jgetf_EXCEPTION ⟨l_commonStrings⟩), (Jr_str ⟨(Jr_lit ⟨"jls_e70d5571fe3ff326"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_db28223d30cbbafd"⟩)⟩), (Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_518bc52d600d4c0d"⟩)⟩)⟩)⟩)
+    (Jm_put_4__hSSSO__xString_String_String_Exception ⟨l_logUtil, (Jgetf_EXCEPTION ⟨l_commonStrings⟩), (Jr_str ⟨(Jr_lit ⟨"jls_e70d5571fe3ff326"⟩)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_db28223d30cbbafd"⟩)⟩), (Exception__new_1 ⟨(Jr_str ⟨(Jr_lit ⟨"jls_518bc52d600d4c0d"⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

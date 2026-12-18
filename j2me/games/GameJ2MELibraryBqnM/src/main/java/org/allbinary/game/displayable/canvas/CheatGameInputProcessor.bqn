@@ -75,7 +75,7 @@ CheatGameInputProcessor__m_update_0 ← {𝕊 ⟨this⟩:
   l_list ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N83136 ← 0
+  jfirst_N83214 ← 0
   l_anyType ← 0
   l_key ← 0
   l_e ← 0
@@ -94,11 +94,11 @@ CheatGameInputProcessor__m_update_0 ← {𝕊 ⟨this⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index ↩ 0
-          jfirst_N83136 ↩ 1
+          jfirst_N83214 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N83136)) @
-          jfirst_N83136 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N83214)) @
+          jfirst_N83214 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -106,7 +106,7 @@ CheatGameInputProcessor__m_update_0 ← {𝕊 ⟨this⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                l_key ↩ (GameKeyEventUtil__s_getKey_1__hO ⟨l_anyType⟩)
+                l_key ↩ (GameKeyEventUtil__s_getKey_1__hO__xAny ⟨l_anyType⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -174,8 +174,8 @@ CheatGameInputProcessor__m_update_0 ← {𝕊 ⟨this⟩:
                 }⟩ @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N83136)) @
-                  jfirst_N83136 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N83214)) @
+                  jfirst_N83214 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1

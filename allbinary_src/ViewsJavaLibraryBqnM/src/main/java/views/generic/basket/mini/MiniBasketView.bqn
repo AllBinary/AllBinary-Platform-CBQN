@@ -56,7 +56,7 @@ MiniBasketView__new_1 ← {𝕊 ⟨p_transformInfoInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MiniBasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+MiniBasketView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_basketInterface ← 0
   l_basketNode ← 0
@@ -86,7 +86,7 @@ MiniBasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_totalNumberNode, l_totalNumberTextNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_totalNumberNode, l_totalNumberTextNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -98,7 +98,7 @@ MiniBasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_totalWeightNode, l_totalWeightTextNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_totalWeightNode, l_totalWeightTextNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -110,19 +110,19 @@ MiniBasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_subTotalNode, l_subTotalTextNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_subTotalNode, l_subTotalTextNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_basketNode, l_totalNumberNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_basketNode, l_totalNumberNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_basketNode, l_totalWeightNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_basketNode, l_totalWeightNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hO ⟨l_basketNode, l_subTotalNode⟩)
+          (Jm_appendChild_1__hO__xNode ⟨l_basketNode, l_subTotalNode⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -151,7 +151,7 @@ MiniBasketView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
 MiniBasketView__m_addDomNodeInterfaces_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (Jm_addDomNodeInterface_1__hO ⟨this, this⟩)
+    (Jm_addDomNodeInterface_1__hO__xDomNodeInterface ⟨this, this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

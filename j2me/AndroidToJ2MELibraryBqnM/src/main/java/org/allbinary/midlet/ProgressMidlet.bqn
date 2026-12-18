@@ -80,7 +80,7 @@ ProgressMidlet__m_exitProgress_1__pZ ← {𝕊 ⟨this, p_isProgress⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_runTask_1__hO ⟨l_primaryThreadPool, l_runnable⟩)
+          (Jm_runTask_1__hO__xRunnable ⟨l_primaryThreadPool, l_runnable⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

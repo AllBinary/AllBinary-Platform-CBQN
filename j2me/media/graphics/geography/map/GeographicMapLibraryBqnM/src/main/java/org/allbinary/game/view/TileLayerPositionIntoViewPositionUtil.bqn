@@ -64,7 +64,7 @@ TileLayerPositionIntoViewPositionUtil__s_init_2__pOO ← {𝕊 ⟨p_gameCanvasIn
     "jR" ! 0 = jexc
     l_tiledLayer ↩ (Jm_getAllBinaryTiledLayer_0 ⟨l_geographicMapInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_setTiledLayer_1__hO ⟨l_viewPosition, l_tiledLayer⟩)
+    (Jm_setTiledLayer_1__hO__xAllBinaryTiledLayer ⟨l_viewPosition, l_tiledLayer⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

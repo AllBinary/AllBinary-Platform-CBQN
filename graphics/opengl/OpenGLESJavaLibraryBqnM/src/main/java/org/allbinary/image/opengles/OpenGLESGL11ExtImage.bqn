@@ -64,7 +64,7 @@ OpenGLESGL11ExtImage__new_3 ← {𝕊 ⟨p_image, p_bitmapFactory, p_textureFact
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO ← {𝕊 ⟨this, p_displayChangeEvent⟩:
+OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent ← {𝕊 ⟨this, p_displayChangeEvent⟩:
   l_displayChangeEvent ← 0
   l_e ← 0
   jrval ← 0
@@ -94,7 +94,7 @@ OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO ← {𝕊 ⟨this, p_displayC
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESGL11ExtImage__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
+OpenGLESGL11ExtImage__m_set_1__pO__xGL ← {𝕊 ⟨this, p_gl⟩:
   l_gl ← 0
   l_gl11 ← 0
   jrval ← 0
@@ -112,11 +112,11 @@ OpenGLESGL11ExtImage__m_set_1__pO ← {𝕊 ⟨this, p_gl⟩:
       "jR" ! 0 = jexc
       (Jm_logError_2__hOO ⟨(OpenGLLogUtil__s_getInstance_0 ⟨⟩), l_gl11, this⟩)
       "jR" ! 0 = jexc
-    }⍟(0 ≠ (OpenGLESImage__m_initTexture_1__hO ⟨this, l_gl11⟩)) @
+    }⍟(0 ≠ (OpenGLESImage__m_initTexture_1__hO__xGL11 ⟨this, l_gl11⟩)) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-OpenGLESGL11ExtImage__m_draw_4__pOIII ← {𝕊 ⟨this, p_gl, p_x, p_y, p_z⟩:
+OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int ← {𝕊 ⟨this, p_gl, p_x, p_y, p_z⟩:
   l_gl ← 0
   l_x ← 0
   l_y ← 0

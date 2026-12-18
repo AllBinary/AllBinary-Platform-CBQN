@@ -56,7 +56,7 @@ PreGameLockablePaintable__new_2 ← {𝕊 ⟨p_paintableForm, p_lockedIndex⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PreGameLockablePaintable__m_paint_4__pOIII ← {𝕊 ⟨this, p_graphics, p_currentIndex, p_x, p_y⟩:
+PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int ← {𝕊 ⟨this, p_graphics, p_currentIndex, p_x, p_y⟩:
   l_graphics ← 0
   l_currentIndex ← 0
   l_x ← 0
@@ -68,7 +68,7 @@ PreGameLockablePaintable__m_paint_4__pOIII ← {𝕊 ⟨this, p_graphics, p_curr
     l_x ↩ p_x
     l_y ↩ p_y
     {𝕤
-      (Jm_paintXY_3__hOII ⟨(Jm_getAnimation_0 ⟨this⟩), l_graphics, (Ji ⟨(-´ ⟨(Jm_getDx_0 ⟨(Jm_getPaintableForm_0 ⟨this⟩)⟩), (PreGameLockablePaintable__uget_halfWidth ⟨this⟩)⟩)⟩), (Ji ⟨((Jm_getDy_0 ⟨(Jm_getPaintableForm_0 ⟨this⟩)⟩) + 34)⟩)⟩)
+      (Jm_paintXY_3__hOII__xGraphics_int_int ⟨(Jm_getAnimation_0 ⟨this⟩), l_graphics, (Ji ⟨(-´ ⟨(Jm_getDx_0 ⟨(Jm_getPaintableForm_0 ⟨this⟩)⟩), (PreGameLockablePaintable__uget_halfWidth ⟨this⟩)⟩)⟩), (Ji ⟨((Jm_getDy_0 ⟨(Jm_getPaintableForm_0 ⟨this⟩)⟩) + 34)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟((0 ≠ (Jm_isLocked_0 ⟨(LockedUtil__s_getInstance_0 ⟨⟩)⟩)) ◶ ⟨0, {𝕤 ⋄ (≥´ ⟨(Jm_getSelectedIndex_0 ⟨(Jm_getPaintableForm_0 ⟨this⟩)⟩), (Jm_getLockedIndex_0 ⟨this⟩)⟩)}⟩ @) @
     0

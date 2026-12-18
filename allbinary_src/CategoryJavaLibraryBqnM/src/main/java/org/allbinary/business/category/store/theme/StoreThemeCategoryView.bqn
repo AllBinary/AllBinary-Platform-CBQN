@@ -50,33 +50,33 @@ StoreThemeCategoryView__new_1 ← {𝕊 ⟨p_categoryInterface⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-StoreThemeCategoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_storeThemeCategoryInterface ← 0
   l_themeValidationArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N68743 ← 0
+  jfirst_N69871 ← 0
   l_themeValidation ← 0
   jrval ← 0
   {𝕤
     l_document ↩ p_document
-    l_node ↩ (CategoryView__m_toXmlNode_1__hO ⟨this, l_document⟩)
+    l_node ↩ (CategoryView__m_toXmlNode_1__hO__xDocument ⟨this, l_document⟩)
     "jR" ! 0 = jexc
     l_storeThemeCategoryInterface ↩ (Jm_getCategoryInterface_0 ⟨this⟩)
     "jR" ! 0 = jexc
     l_themeValidationArray ↩ (Jm_toArray_0 ⟨(Jm_getThemes_0 ⟨l_storeThemeCategoryInterface⟩)⟩)
     "jR" ! 0 = jexc
-    (Arrays__s_sort_2__hAO ⟨l_themeValidationArray, (ThemeComparator__new_0 ⟨⟩)⟩)
+    (Arrays__s_sort_2__hAO__xThemeValidationA_ThemeComparator ⟨l_themeValidationArray, (ThemeComparator__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_themeValidationArray⟩)
     l_index ↩ 0
-    jfirst_N68743 ↩ 1
+    jfirst_N69871 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N68743)) @
-    jfirst_N68743 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69871)) @
+    jfirst_N69871 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -84,14 +84,14 @@ StoreThemeCategoryView__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨l_themeValidation, l_document⟩)⟩)
+          (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨l_themeValidation, l_document⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N68743)) @
-            jfirst_N68743 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69871)) @
+            jfirst_N69871 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

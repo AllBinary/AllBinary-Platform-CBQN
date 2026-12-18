@@ -48,9 +48,9 @@ VectorBaseRotationAnimation__init_4 ← {𝕊 ⟨this, p_angleInfo, p_currentPoi
     (RotationAnimation__init_3 ⟨this, l_angleInfo, (CircularIndexUtil__s_createInstance_1__hI ⟨(Jidiv ⟨360, (Jm_getAngleIncrement_0 ⟨(Jm_getAngleIncrementInfo_0 ⟨l_angleInfo⟩)⟩)⟩)⟩), l_animationBehavior⟩)
     "jR" ! 0 = jexc
     (VectorBaseRotationAnimation__initFields ⟨this⟩)
-    (Jm_setPoints_1__hA ⟨this, l_currentPoints⟩)
+    (Jm_setPoints_1__hA__xintAAA ⟨this, l_currentPoints⟩)
     "jR" ! 0 = jexc
-    (Jm_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (Jm_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -101,7 +101,7 @@ VectorBaseRotationAnimation__m_previousFrame_0 ← {𝕊 ⟨this⟩:
 VectorBaseRotationAnimation__m_getSize_0 ← {𝕊 ⟨this⟩:
   (Jr_alen ⟨(VectorBaseRotationAnimation__uget_currentPoints ⟨this⟩)⟩)
 }
-VectorBaseRotationAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequence⟩:
+VectorBaseRotationAnimation__m_setSequence_1__pA__xintA ← {𝕊 ⟨this, p_sequence⟩:
   l_sequence ← 0
   l_sequence ↩ p_sequence
   0
@@ -109,7 +109,7 @@ VectorBaseRotationAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequence�
 VectorBaseRotationAnimation__m_getSequence_0 ← {𝕊 ⟨this⟩:
   (PrimitiveIntUtil__s_getArrayInstance_0 ⟨⟩)
 }
-VectorBaseRotationAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0
@@ -197,7 +197,7 @@ VectorBaseRotationAnimation__m_getPoints_1__pI ← {𝕊 ⟨this, p_frame⟩:
   l_frame ↩ p_frame
   (Jr_aget ⟨(VectorBaseRotationAnimation__uget_currentPoints ⟨this⟩), l_frame⟩)
 }
-VectorBaseRotationAnimation__m_setPoints_1__pA ← {𝕊 ⟨this, p_currentPoints⟩:
+VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA ← {𝕊 ⟨this, p_currentPoints⟩:
   l_currentPoints ← 0
   jrval ← 0
   {𝕤
@@ -211,12 +211,12 @@ VectorBaseRotationAnimation__m_setPoints_1__pA ← {𝕊 ⟨this, p_currentPoint
 VectorBaseRotationAnimation__m_getBasicColorP_0 ← {𝕊 ⟨this⟩:
   (RotationAnimation__m_getBasicColorP_0 ⟨this⟩)
 }
-VectorBaseRotationAnimation__m_setBasicColorP_1__pO ← {𝕊 ⟨this, p_basicColor⟩:
+VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor ← {𝕊 ⟨this, p_basicColor⟩:
   l_basicColor ← 0
   jrval ← 0
   {𝕤
     l_basicColor ↩ p_basicColor
-    (RotationAnimation__m_setBasicColorP_1__hO ⟨this, l_basicColor⟩)
+    (RotationAnimation__m_setBasicColorP_1__hO__xBasicColor ⟨this, l_basicColor⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

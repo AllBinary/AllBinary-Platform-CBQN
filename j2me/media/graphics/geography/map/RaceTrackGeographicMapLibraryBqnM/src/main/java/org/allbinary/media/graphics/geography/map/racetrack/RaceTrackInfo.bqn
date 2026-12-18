@@ -76,7 +76,7 @@ RaceTrackInfo__new_8 ← {𝕊 ⟨p_id, p_name, p_raceTrackFrictionProperties, p
 RaceTrackInfo__m_getId_0 ← {𝕊 ⟨this⟩:
   (RaceTrackInfo__uget_id ⟨this⟩)
 }
-RaceTrackInfo__m_setId_1__pO ← {𝕊 ⟨this, p_id⟩:
+RaceTrackInfo__m_setId_1__pO__xInteger ← {𝕊 ⟨this, p_id⟩:
   l_id ← 0
   l_id ↩ p_id
   (RaceTrackInfo__uset_id ⟨this, l_id⟩)
@@ -121,7 +121,7 @@ RaceTrackInfo__m_setTotalLaps_1__pI ← {𝕊 ⟨this, p_totalLaps⟩:
 RaceTrackInfo__m_getForegroundBasicColor_0 ← {𝕊 ⟨this⟩:
   (RaceTrackInfo__uget_foregroundBasicColor ⟨this⟩)
 }
-RaceTrackInfo__m_setForegroundBasicColor_1__pO ← {𝕊 ⟨this, p_foregroundBasicColor⟩:
+RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_foregroundBasicColor⟩:
   l_foregroundBasicColor ← 0
   l_foregroundBasicColor ↩ p_foregroundBasicColor
   (RaceTrackInfo__uset_foregroundBasicColor ⟨this, l_foregroundBasicColor⟩)
@@ -130,7 +130,7 @@ RaceTrackInfo__m_setForegroundBasicColor_1__pO ← {𝕊 ⟨this, p_foregroundBa
 RaceTrackInfo__m_getBackgroundBasicColor_0 ← {𝕊 ⟨this⟩:
   (RaceTrackInfo__uget_backgroundBasicColor ⟨this⟩)
 }
-RaceTrackInfo__m_setBackgroundBasicColor_1__pO ← {𝕊 ⟨this, p_backgroundBasicColor⟩:
+RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor ← {𝕊 ⟨this, p_backgroundBasicColor⟩:
   l_backgroundBasicColor ← 0
   l_backgroundBasicColor ↩ p_backgroundBasicColor
   (RaceTrackInfo__uset_backgroundBasicColor ⟨this, l_backgroundBasicColor⟩)
@@ -139,7 +139,7 @@ RaceTrackInfo__m_setBackgroundBasicColor_1__pO ← {𝕊 ⟨this, p_backgroundBa
 RaceTrackInfo__m_getRaceTrackFrictionProperties_0 ← {𝕊 ⟨this⟩:
   (RaceTrackInfo__uget_raceTrackFrictionProperties ⟨this⟩)
 }
-RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO ← {𝕊 ⟨this, p_raceTrackFrictionProperties⟩:
+RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties ← {𝕊 ⟨this, p_raceTrackFrictionProperties⟩:
   l_raceTrackFrictionProperties ← 0
   l_raceTrackFrictionProperties ↩ p_raceTrackFrictionProperties
   (RaceTrackInfo__uset_raceTrackFrictionProperties ⟨this, l_raceTrackFrictionProperties⟩)

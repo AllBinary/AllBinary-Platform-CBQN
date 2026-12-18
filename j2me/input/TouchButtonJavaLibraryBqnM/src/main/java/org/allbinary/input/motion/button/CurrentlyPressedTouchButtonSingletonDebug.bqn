@@ -84,7 +84,7 @@ CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0 ← {𝕊 ⟨⟩:
   (CurrentlyPressedTouchButtonSingletonDebug__clinit ⟨⟩)
   (CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC ⟨⟩)
 }
-CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO ← {𝕊 ⟨this, p_append, p_touchButtonInput⟩:
+CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput ← {𝕊 ⟨this, p_append, p_touchButtonInput⟩:
   l_append ← 0
   l_touchButtonInput ← 0
   l_stringBuffer ← 0
@@ -141,52 +141,52 @@ CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0 ← {𝕊 ⟨t
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO ← {𝕊 ⟨this, p_touchButtonInput⟩:
+CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput ← {𝕊 ⟨this, p_touchButtonInput⟩:
   l_touchButtonInput ← 0
   jrval ← 0
   {𝕤
     l_touchButtonInput ↩ p_touchButtonInput
-    (Jm_appendTouchButtonInput_2__hSO ⟨this, (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED ⟨this⟩), l_touchButtonInput⟩)
+    (Jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput ⟨this, (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED ⟨this⟩), l_touchButtonInput⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO ← {𝕊 ⟨this, p_touchButtonInput⟩:
+CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput ← {𝕊 ⟨this, p_touchButtonInput⟩:
   l_touchButtonInput ← 0
   jrval ← 0
   {𝕤
     l_touchButtonInput ↩ p_touchButtonInput
-    (Jm_appendTouchButtonInput_2__hSO ⟨this, (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2 ⟨this⟩), l_touchButtonInput⟩)
+    (Jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput ⟨this, (CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2 ⟨this⟩), l_touchButtonInput⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO ← {𝕊 ⟨this, p_touchButtonInput⟩:
+CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput ← {𝕊 ⟨this, p_touchButtonInput⟩:
   l_touchButtonInput ← 0
   jrval ← 0
   {𝕤
     l_touchButtonInput ↩ p_touchButtonInput
-    (Jm_appendTouchButtonInput_2__hSO ⟨this, (CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED ⟨this⟩), l_touchButtonInput⟩)
+    (Jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput ⟨this, (CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED ⟨this⟩), l_touchButtonInput⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO ← {𝕊 ⟨this, p_touchButtonInput⟩:
+CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput ← {𝕊 ⟨this, p_touchButtonInput⟩:
   l_touchButtonInput ← 0
   jrval ← 0
   {𝕤
     l_touchButtonInput ↩ p_touchButtonInput
-    (Jm_appendTouchButtonInput_2__hSO ⟨this, (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED ⟨this⟩), l_touchButtonInput⟩)
+    (Jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput ⟨this, (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED ⟨this⟩), l_touchButtonInput⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO ← {𝕊 ⟨this, p_touchButtonInput⟩:
+CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput ← {𝕊 ⟨this, p_touchButtonInput⟩:
   l_touchButtonInput ← 0
   jrval ← 0
   {𝕤
     l_touchButtonInput ↩ p_touchButtonInput
-    (Jm_appendTouchButtonInput_2__hSO ⟨this, (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED ⟨this⟩), l_touchButtonInput⟩)
+    (Jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput ⟨this, (CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED ⟨this⟩), l_touchButtonInput⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -206,13 +206,13 @@ CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI ← {𝕊 ⟨this, p
     l_touchButtonInput
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO ← {𝕊 ⟨this, p_touchButtonInput⟩:
+CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput ← {𝕊 ⟨this, p_touchButtonInput⟩:
   l_touchButtonInput ← 0
   l_isRemoved ← 0
   jrval ← 0
   {𝕤
     l_touchButtonInput ↩ p_touchButtonInput
-    l_isRemoved ↩ (CurrentlyPressedTouchButtonSingleton__m_remove_1__hO ⟨this, l_touchButtonInput⟩)
+    l_isRemoved ↩ (CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput ⟨this, l_touchButtonInput⟩)
     "jR" ! 0 = jexc
     (CurrentlyPressedTouchButtonSingletonDebug__uset_listString ⟨this, (Jm_toString_0 ⟨(CurrentlyPressedTouchButtonSingletonDebug__uget_list ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -221,12 +221,12 @@ CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO ← {𝕊 ⟨this, p_t
     l_isRemoved
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO ← {𝕊 ⟨this, p_touchButtonInput⟩:
+CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput ← {𝕊 ⟨this, p_touchButtonInput⟩:
   l_touchButtonInput ← 0
   jrval ← 0
   {𝕤
     l_touchButtonInput ↩ p_touchButtonInput
-    (CurrentlyPressedTouchButtonSingleton__m_add_1__hO ⟨this, l_touchButtonInput⟩)
+    (CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput ⟨this, l_touchButtonInput⟩)
     "jR" ! 0 = jexc
     (CurrentlyPressedTouchButtonSingletonDebug__uset_listString ⟨this, (Jm_toString_0 ⟨(CurrentlyPressedTouchButtonSingletonDebug__uget_list ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc

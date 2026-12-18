@@ -58,7 +58,7 @@ NullRecordComparator__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NullRecordComparator__m_compare_2__pAA ← {𝕊 ⟨this, p_rec1, p_rec2⟩:
+NullRecordComparator__m_compare_2__pAA__xbyteA_byteA ← {𝕊 ⟨this, p_rec1, p_rec2⟩:
   l_rec1 ← 0
   l_rec2 ← 0
   l_rec1 ↩ p_rec1

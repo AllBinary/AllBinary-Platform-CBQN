@@ -80,7 +80,7 @@ KeyCharDefaultComboBoxModelFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_keyChar ↩ (KeyStrokeMap__s_getChar_1__hO ⟨l_keyStroke⟩)
+          l_keyChar ↩ (KeyStrokeMap__s_getChar_1__hO__xKeyStroke ⟨l_keyStroke⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

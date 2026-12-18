@@ -48,7 +48,7 @@ ImageArrayAnimation__init_2 ← {𝕊 ⟨this, p_imageArray, p_animationBehavior
     (IndexedAnimation__init_1 ⟨this, l_animationBehavior⟩)
     "jR" ! 0 = jexc
     (ImageArrayAnimation__initFields ⟨this⟩)
-    (Jm_setImageArray_1__hA ⟨this, l_imageArray⟩)
+    (Jm_setImageArray_1__hA__xImageA ⟨this, l_imageArray⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -99,7 +99,7 @@ ImageArrayAnimation__m_getFrame_0 ← {𝕊 ⟨this⟩:
 ImageArrayAnimation__m_getSize_0 ← {𝕊 ⟨this⟩:
   (ImageArrayAnimation__uget_totalFrames ⟨this⟩)
 }
-ImageArrayAnimation__m_setSequence_1__pA ← {𝕊 ⟨this, p_sequence⟩:
+ImageArrayAnimation__m_setSequence_1__pA__xintA ← {𝕊 ⟨this, p_sequence⟩:
   l_sequence ← 0
   l_sequence ↩ p_sequence
   0
@@ -115,7 +115,7 @@ ImageArrayAnimation__m_getImage_1__pI ← {𝕊 ⟨this, p_index⟩:
 ImageArrayAnimation__m_getImageArray_0 ← {𝕊 ⟨this⟩:
   (ImageArrayAnimation__uget_imageArray ⟨this⟩)
 }
-ImageArrayAnimation__m_setImageArray_1__pA ← {𝕊 ⟨this, p_imageArray⟩:
+ImageArrayAnimation__m_setImageArray_1__pA__xImageA ← {𝕊 ⟨this, p_imageArray⟩:
   l_imageArray ← 0
   jrval ← 0
   {𝕤
@@ -127,7 +127,7 @@ ImageArrayAnimation__m_setImageArray_1__pA ← {𝕊 ⟨this, p_imageArray⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageArrayAnimation__m_paintXY_3__pOII ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
+ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p_graphics, p_x, p_y⟩:
   l_graphics ← 0
   l_x ← 0
   l_y ← 0

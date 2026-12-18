@@ -55,7 +55,7 @@ HighScoresHelper2__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HighScoresHelper2__m_setSelectedHighScores_1__pO ← {𝕊 ⟨this, p_selectedHighScores⟩:
+HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores ← {𝕊 ⟨this, p_selectedHighScores⟩:
   l_selectedHighScores ← 0
   l_selectedHighScores ↩ p_selectedHighScores
   (HighScoresHelper2__uset_selectedHighScores ⟨this, l_selectedHighScores⟩)
@@ -64,12 +64,12 @@ HighScoresHelper2__m_setSelectedHighScores_1__pO ← {𝕊 ⟨this, p_selectedHi
 HighScoresHelper2__m_getSelectedHighScores_0 ← {𝕊 ⟨this⟩:
   (HighScoresHelper2__uget_selectedHighScores ⟨this⟩)
 }
-HighScoresHelper2__m_setHighScoresArray_1__pA ← {𝕊 ⟨this, p_highScoresArrayP⟩:
+HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA ← {𝕊 ⟨this, p_highScoresArrayP⟩:
   l_highScoresArrayP ← 0
   jrval ← 0
   {𝕤
     l_highScoresArrayP ↩ p_highScoresArrayP
-    (HighScoresHelperBase__m_setHighScoresArray_1__hA ⟨this, l_highScoresArrayP⟩)
+    (HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA ⟨this, l_highScoresArrayP⟩)
     "jR" ! 0 = jexc
     (Jm_setSize_1__hI ⟨(HighScoresHelper2__uget_circularIndexUtil ⟨this⟩), (Jr_alen ⟨(HighScoresHelper2__uget_highScoresArrayP ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
@@ -102,7 +102,7 @@ HighScoresHelper2__m_selectHighScores_0 ← {𝕊 ⟨this⟩:
         } •_while_ ⊢ 1
       } _jtryb @
       "jR" ! 0 = jexc
-      (Jm_setSelectedHighScores_1__hO ⟨this, l_highScores⟩)
+      (Jm_setSelectedHighScores_1__hO__xHighScores ⟨this, l_highScores⟩)
       "jR" ! 0 = jexc
       0
     }, {𝕤

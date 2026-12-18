@@ -121,7 +121,7 @@ Initializer__init_1 ← {𝕊 ⟨this, p_map⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_put_2__hOO ⟨l_hashMap, (Jr_newString1 ⟨l_key⟩), (Jr_newString1 ⟨(Jr_aget ⟨l_values, 0⟩)⟩)⟩)
+          (Jm_put_2__hOO__xString_String ⟨l_hashMap, (Jr_newString1 ⟨l_key⟩), (Jr_newString1 ⟨(Jr_aget ⟨l_values, 0⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -158,7 +158,7 @@ Initializer__init_1 ← {𝕊 ⟨this, p_map⟩:
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_getFormData_1__hO ⟨this, l_hashMap⟩)
+    (Jm_getFormData_1__hO__xHashMap ⟨this, l_hashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -182,7 +182,7 @@ Initializer__init_b_1 ← {𝕊 ⟨this, p_initHashMap⟩:
     (Object__init_0 ⟨this⟩)
     "jR" ! 0 = jexc
     (Initializer__initFields ⟨this⟩)
-    (Jm_getFormData_1__hO ⟨this, l_initHashMap⟩)
+    (Jm_getFormData_1__hO__xHashMap ⟨this, l_initHashMap⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -198,7 +198,7 @@ Initializer__new_b_1 ← {𝕊 ⟨p_initHashMap⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-Initializer__m_getFormData_1__pO ← {𝕊 ⟨this, p_hashMap⟩:
+Initializer__m_getFormData_1__pO__xHashMap ← {𝕊 ⟨this, p_hashMap⟩:
   l_hashMap ← 0
   l_initializerData ← 0
   l_e ← 0

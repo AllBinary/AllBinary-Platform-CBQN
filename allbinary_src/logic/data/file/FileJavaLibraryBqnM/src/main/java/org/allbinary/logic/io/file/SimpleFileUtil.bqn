@@ -90,16 +90,16 @@ SimpleFileUtil__s_nullReader_0 ← {𝕊 ⟨⟩:
   (SimpleFileUtil__clinit ⟨⟩)
   (NullReader__sget_NULL_READER ⟨⟩)
 }
-SimpleFileUtil__m_loadFileAsList_3__pOIA ← {𝕊 ⟨this, p_inputStream, p_max, p_byteArray1⟩:
+SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA ← {𝕊 ⟨this, p_inputStream, p_max, p_byteArray1⟩:
   l_inputStream ← 0
   l_max ← 0
   l_byteArray1 ← 0
   l_inputStream ↩ p_inputStream
   l_max ↩ p_max
   l_byteArray1 ↩ p_byteArray1
-  (Jm_loadFileAsListReturnLine_4__hOIAI ⟨this, l_inputStream, l_max, l_byteArray1, 0⟩)
+  (Jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int ⟨this, l_inputStream, l_max, l_byteArray1, 0⟩)
 }
-SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI ← {𝕊 ⟨this, p_inputStream, p_max, p_byteArray1, p_includeReturnLine⟩:
+SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int ← {𝕊 ⟨this, p_inputStream, p_max, p_byteArray1, p_includeReturnLine⟩:
   l_inputStream ← 0
   l_max ← 0
   l_byteArray1 ← 0
@@ -127,11 +127,11 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI ← {𝕊 ⟨this, p_inputSt
       {𝕤
         {𝕤
           (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-            l_byteArray ↩ (Jm_getByteArray_3__hOOA ⟨(SimpleFileUtil__uget_streamUtil ⟨this⟩), l_inputStream, l_outputStream2, l_byteArray1⟩)
+            l_byteArray ↩ (Jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA ⟨(SimpleFileUtil__uget_streamUtil ⟨this⟩), l_inputStream, l_outputStream2, l_byteArray1⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_close_1__hO ⟨(SimpleFileUtil__uget_streamUtil ⟨this⟩), l_inputStream⟩)
+            (Jm_close_1__hO__xInputStream ⟨(SimpleFileUtil__uget_streamUtil ⟨this⟩), l_inputStream⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -144,7 +144,7 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI ← {𝕊 ⟨this, p_inputSt
       {𝕤
         l_e ↩ jexc
         jexc ↩ 0
-        (Jm_close_1__hO ⟨(SimpleFileUtil__uget_streamUtil ⟨this⟩), l_inputStream⟩)
+        (Jm_close_1__hO__xInputStream ⟨(SimpleFileUtil__uget_streamUtil ⟨this⟩), l_inputStream⟩)
         "jR" ! 0 = jexc
         (Jm_put_4__hSOSU ⟨(SimpleFileUtil__uget_logUtil ⟨this⟩), (Jgetf_EXCEPTION ⟨(SimpleFileUtil__uget_commonStrings ⟨this⟩)⟩), this, (Jgetf_ADD ⟨(SimpleFileUtil__uget_commonStrings ⟨this⟩)⟩), l_e⟩)
         "jR" ! 0 = jexc
@@ -198,12 +198,12 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI ← {𝕊 ⟨this, p_inputSt
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA ← {𝕊 ⟨this, p_stringArray⟩:
+SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA ← {𝕊 ⟨this, p_stringArray⟩:
   l_stringArray ← 0
   l_stringMaker ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N71858 ← 0
+  jfirst_N73413 ← 0
   jrval ← 0
   {𝕤
     l_stringArray ↩ p_stringArray
@@ -211,11 +211,11 @@ SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA ← {𝕊 ⟨this, p_stri
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_stringArray⟩)
     l_index ↩ 0
-    jfirst_N71858 ↩ 1
+    jfirst_N73413 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71858)) @
-    jfirst_N71858 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N73413)) @
+    jfirst_N73413 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -225,8 +225,8 @@ SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA ← {𝕊 ⟨this, p_stri
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71858)) @
-            jfirst_N71858 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N73413)) @
+            jfirst_N73413 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

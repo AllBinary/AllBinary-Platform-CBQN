@@ -61,24 +61,24 @@ SaveMotionRectanglesResultsWorker__new_0 ← {𝕊 ⟨⟩:
 SaveMotionRectanglesResultsWorker__m_getMotionRectanglesVector_0 ← {𝕊 ⟨this⟩:
   (SaveMotionRectanglesResultsWorker__uget_motionRectanglesVector ⟨this⟩)
 }
-SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO ← {𝕊 ⟨this, p_motionRectanglesResultsEvent⟩:
+SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent ← {𝕊 ⟨this, p_motionRectanglesResultsEvent⟩:
   l_motionRectanglesResultsEvent ← 0
   jrval ← 0
   {𝕤
     l_motionRectanglesResultsEvent ↩ p_motionRectanglesResultsEvent
-    (Jm_add_1__hO ⟨(Jm_getMotionRectanglesVector_0 ⟨this⟩), l_motionRectanglesResultsEvent⟩)
+    (Jm_add_1__hO__xMotionRectanglesResultsEvent ⟨(Jm_getMotionRectanglesVector_0 ⟨this⟩), l_motionRectanglesResultsEvent⟩)
     "jR" ! 0 = jexc
     (Jm_run_0 ⟨this⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SaveMotionRectanglesResultsWorker__m_onEvent_1__pO ← {𝕊 ⟨this, p_allBinaryEventObject⟩:
+SaveMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_allBinaryEventObject⟩:
   l_allBinaryEventObject ← 0
   jrval ← 0
   {𝕤
     l_allBinaryEventObject ↩ p_allBinaryEventObject
-    (Jm_onMotionRectanglesImageComparisonResultsEvent_1__hO ⟨this, l_allBinaryEventObject⟩)
+    (Jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent ⟨this, l_allBinaryEventObject⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -127,7 +127,7 @@ SaveMotionRectanglesResultsWorker__m_run_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_remove_1__hO ⟨(Jm_getMotionRectanglesVector_0 ⟨this⟩), l_motionRectangles⟩)
+          (Jm_remove_1__hO__xMotionRectangles ⟨(Jm_getMotionRectanglesVector_0 ⟨this⟩), l_motionRectangles⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

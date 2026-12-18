@@ -80,7 +80,7 @@ EndGameProcessor__m_process_0 ← {𝕊 ⟨this⟩:
           {𝕤
             (Jm_selectHighScores_0 ⟨l_highScoresBase⟩)
             "jR" ! 0 = jexc
-            (Jm_setHighScores_1__hO ⟨(Jm_getRealHighScoresPaintable_0 ⟨(EndGameProcessor__uget_gameCanvas ⟨this⟩)⟩), l_highScores⟩)
+            (Jm_setHighScores_1__hO__xHighScores ⟨(Jm_getRealHighScoresPaintable_0 ⟨(EndGameProcessor__uget_gameCanvas ⟨this⟩)⟩), l_highScores⟩)
             "jR" ! 0 = jexc
             (Jm_setGameState_1__hU ⟨(EndGameProcessor__uget_gameCanvas ⟨this⟩), (Jgetf_SHOW_HIGH_SCORE_GAME_STATE ⟨(EndGameProcessor__uget_gameStateFactory ⟨this⟩)⟩)⟩)
             "jR" ! 0 = jexc

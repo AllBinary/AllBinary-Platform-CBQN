@@ -166,7 +166,7 @@ AbSqlBean__m_getField_3__pSSS ← {𝕊 ⟨this, p_key, p_value, p_requestedFiel
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbSqlBean__m_getField_2__pOS ← {𝕊 ⟨this, p_keysAndValues, p_requestedField⟩:
+AbSqlBean__m_getField_2__pOS__xHashMap_String ← {𝕊 ⟨this, p_keysAndValues, p_requestedField⟩:
   l_keysAndValues ← 0
   l_requestedField ← 0
   l_stringBuffer ← 0
@@ -334,7 +334,7 @@ AbSqlBean__m_getField_2__pOS ← {𝕊 ⟨this, p_keysAndValues, p_requestedFiel
     }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-AbSqlBean__m_isSubsetOfEntry_3__pSSO ← {𝕊 ⟨this, p_key, p_value, p_columnsAndValues⟩:
+AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap ← {𝕊 ⟨this, p_key, p_value, p_columnsAndValues⟩:
   l_key ← 0
   l_value ← 0
   l_columnsAndValues ← 0
@@ -467,7 +467,7 @@ AbSqlBean__m_isSubsetOfEntry_3__pSSO ← {𝕊 ⟨this, p_key, p_value, p_column
                       {𝕤
                         jrval ↩ (GLOBALS2__sget_NOTASUBSET ⟨⟩)
                         "jR" ! 0
-                      }⍟((Jm_compareTo_1__hO ⟨l_field, (Jm_get_1__hS ⟨l_columnsAndValues, l_columnName⟩)⟩) ≠ 0) @
+                      }⍟((Jm_compareTo_1__hO__xString ⟨l_field, (Jm_get_1__hS ⟨l_columnsAndValues, l_columnName⟩)⟩) ≠ 0) @
                         {𝕤
                           l_i ↩ (Ji ⟨(l_i + 1)⟩)
                         }⍟(¬ (0 ≠ jfirst_N75537)) @

@@ -70,7 +70,7 @@ GameFeatureFormUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (GameFeatureFormUtil__clinit ⟨⟩)
   (GameFeatureFormUtil__sget_instance ⟨⟩)
 }
-GameFeatureFormUtil__m_getChoiceGroup_3__pOSI ← {𝕊 ⟨this, p_hashtable, p_name, p_option⟩:
+GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int ← {𝕊 ⟨this, p_hashtable, p_name, p_option⟩:
   l_hashtable ← 0
   l_name ← 0
   l_option ← 0
@@ -82,7 +82,7 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI ← {𝕊 ⟨this, p_hashtable, p_
   l_GET_CHOICE_GROUP ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N80676 ← 0
+  jfirst_N81198 ← 0
   l_gameFeature ← 0
   jrval ← 0
   {𝕤
@@ -93,7 +93,7 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI ← {𝕊 ⟨this, p_hashtable, p_
     "jR" ! 0 = jexc
     l_choiceGroup ↩ (ChoiceGroup__new_4 ⟨l_name, l_option, (Jm_getArrayInstance_0 ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩), (NullImage__sget_NULL_IMAGE_ARRAY ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    l_list ↩ (Jm_get_1__hO ⟨l_hashtable, l_name⟩)
+    l_list ↩ (Jm_get_1__hO__xAny ⟨l_hashtable, l_name⟩)
     "jR" ! 0 = jexc
     l_features ↩ (Features__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
@@ -102,11 +102,11 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI ← {𝕊 ⟨this, p_hashtable, p_
     l_size ↩ (Jm_size_0 ⟨l_list⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N80676 ↩ 1
+    jfirst_N81198 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N80676)) @
-    jfirst_N80676 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N81198)) @
+    jfirst_N81198 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -131,11 +131,11 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI ← {𝕊 ⟨this, p_hashtable, p_
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-          }⍟(0 ≠ (Jm_isFeature_1__hO ⟨l_features, l_gameFeature⟩)) @
+          }⍟(0 ≠ (Jm_isFeature_1__hO__xFeature ⟨l_features, l_gameFeature⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N80676)) @
-            jfirst_N80676 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N81198)) @
+            jfirst_N81198 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -144,7 +144,7 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI ← {𝕊 ⟨this, p_hashtable, p_
     l_choiceGroup
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameFeatureFormUtil__m_addChoiceGroup_3__pOOI ← {𝕊 ⟨this, p_form, p_hashtable, p_option⟩:
+GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int ← {𝕊 ⟨this, p_form, p_hashtable, p_option⟩:
   l_form ← 0
   l_hashtable ← 0
   l_option ← 0
@@ -155,7 +155,7 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI ← {𝕊 ⟨this, p_form, p_hasht
   l_objectArray ← 0
   l_name ← 0
   l_index ← 0
-  jfirst_N81493 ← 0
+  jfirst_N82015 ← 0
   jrval ← 0
   {𝕤
     l_form ↩ p_form
@@ -167,15 +167,15 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI ← {𝕊 ⟨this, p_form, p_hasht
     l_ADD_CHOICE_GROUP ↩ (Jr_str ⟨(Jr_lit ⟨"jls_2d3cdf5f2c8f6800"⟩)⟩)
     l_size ↩ (Jm_size_0 ⟨l_hashtable⟩)
     "jR" ! 0 = jexc
-    l_objectArray ↩ (Jm_getKeysAsArray_1__hO ⟨(HashtableUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)
+    l_objectArray ↩ (Jm_getKeysAsArray_1__hO__xABHashtable ⟨(HashtableUtil__s_getInstance_0 ⟨⟩), l_hashtable⟩)
     "jR" ! 0 = jexc
     l_name ↩ 0
     l_index ↩ 0
-    jfirst_N81493 ↩ 1
+    jfirst_N82015 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N81493)) @
-    jfirst_N81493 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N82015)) @
+    jfirst_N82015 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -191,14 +191,14 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI ← {𝕊 ⟨this, p_form, p_hasht
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_appendItem_2__hOO ⟨(GameFeatureFormUtil__uget_meUtil ⟨this⟩), l_form, (Jm_getChoiceGroup_3__hOSI ⟨this, l_hashtable, l_name, l_option⟩)⟩)
+          (Jm_appendItem_2__hOO ⟨(GameFeatureFormUtil__uget_meUtil ⟨this⟩), l_form, (Jm_getChoiceGroup_3__hOSI__xABHashtable_String_int ⟨this, l_hashtable, l_name, l_option⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N81493)) @
-            jfirst_N81493 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N82015)) @
+            jfirst_N82015 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -207,11 +207,11 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI ← {𝕊 ⟨this, p_form, p_hasht
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameFeatureFormUtil__m_setDefault_1__pO ← {𝕊 ⟨this, p_form⟩:
+GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm ← {𝕊 ⟨this, p_form⟩:
   l_form ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N81983 ← 0
+  jfirst_N82505 ← 0
   l_item ← 0
   jrval ← 0
   {𝕤
@@ -219,11 +219,11 @@ GameFeatureFormUtil__m_setDefault_1__pO ← {𝕊 ⟨this, p_form⟩:
     l_size ↩ (Jm_size_0 ⟨l_form⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N81983 ↩ 1
+    jfirst_N82505 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N81983)) @
-    jfirst_N81983 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N82505)) @
+    jfirst_N82505 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -233,21 +233,21 @@ GameFeatureFormUtil__m_setDefault_1__pO ← {𝕊 ⟨this, p_form⟩:
           }⍟(jexc ≠ 0) @
           (0 ≠ (Jisa ⟨(Jclass ⟨l_item⟩), jcid_GameConfigurationGauge⟩)) ◶ ⟨{𝕤
             {𝕤
-              (Jm_setDefault_1__hO ⟨(GameFeatureUtil__s_getInstance_0 ⟨⟩), l_item⟩)
+              (Jm_setDefault_1__hO__xChoiceGroup ⟨(GameFeatureUtil__s_getInstance_0 ⟨⟩), l_item⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
             }⍟(0 ≠ (Jisa ⟨(Jclass ⟨l_item⟩), jcid_ChoiceGroup⟩)) @
           }, {𝕤
-            (Jm_setDefault_1__hO ⟨(GameConfigurationUtil__s_getInstance_0 ⟨⟩), l_item⟩)
+            (Jm_setDefault_1__hO__xGameConfigurationGauge ⟨(GameConfigurationUtil__s_getInstance_0 ⟨⟩), l_item⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N81983)) @
-            jfirst_N81983 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N82505)) @
+            jfirst_N82505 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

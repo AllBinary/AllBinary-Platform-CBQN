@@ -69,7 +69,7 @@ TransformInfoObjectConfigAndManipulatorFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface, p_objectConfigFileAbPath⟩:
+TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface, p_objectConfigFileAbPath⟩:
   l_abeClientInformation ← 0
   l_transformInfoInterface ← 0
   l_objectConfigFileAbPath ← 0
@@ -80,14 +80,14 @@ TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO ← {𝕊 
     l_abeClientInformation ↩ p_abeClientInformation
     l_transformInfoInterface ↩ p_transformInfoInterface
     l_objectConfigFileAbPath ↩ p_objectConfigFileAbPath
-    l_data ↩ (Jm_get_1__hO ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩)⟩), l_objectConfigFileAbPath⟩)
+    l_data ↩ (Jm_get_1__hO__xAbPath ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩)⟩), l_objectConfigFileAbPath⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
           jrval ↩ (Jm_getInstance_3__hOOU ⟨this, l_abeClientInformation, l_transformInfoInterface, (DomDocumentHelper__s_create_1__hS ⟨l_data⟩)⟩)
           "jR" ! 0
           "jB" ! 0
-            l_data ↩ (Jm_get_1__hO ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩)⟩), l_objectConfigFileAbPath⟩)
+            l_data ↩ (Jm_get_1__hO__xAbPath ⟨(CryptFileReader__new_2 ⟨(Jgetf_UNCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩), (Jgetf_ENCRYPTED_EXTENSION ⟨(TransformInfoObjectConfigData__s_getInstance_0 ⟨⟩)⟩)⟩), l_objectConfigFileAbPath⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -106,7 +106,7 @@ TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO ← {𝕊 
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface⟩:
+TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface⟩:
   l_abeClientInformation ← 0
   l_transformInfoInterface ← 0
   l_stringValidationUtil ← 0
@@ -152,7 +152,7 @@ TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO ← {𝕊 �
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface, p_document⟩:
+TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document ← {𝕊 ⟨this, p_abeClientInformation, p_transformInfoInterface, p_document⟩:
   l_abeClientInformation ← 0
   l_transformInfoInterface ← 0
   l_document ← 0

@@ -95,11 +95,11 @@ DeleteCloud__m_delete_3__pSII ← {𝕊 ⟨this, p_prePath, p_current, p_total�
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO ⟨l_path⟩)
+            l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨l_path⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            l_fileBasicArrayList ↩ (Jm_search_2__hOZ ⟨(Directory__s_getInstance_0 ⟨⟩), l_file, 1⟩)
+            l_fileBasicArrayList ↩ (Jm_search_2__hOZ__xAbFile_boolean ⟨(Directory__s_getInstance_0 ⟨⟩), l_file, 1⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @

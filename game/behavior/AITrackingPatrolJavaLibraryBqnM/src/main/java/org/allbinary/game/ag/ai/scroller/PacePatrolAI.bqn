@@ -64,7 +64,7 @@ PacePatrolAI__new_3 ← {𝕊 ⟨p_hashtable, p_ownerLayerInterface, p_gameInput
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PacePatrolAI__m_processAI_1__pO ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
+PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨this, p_allBinaryLayerManager⟩:
   l_allBinaryLayerManager ← 0
   l_direction ← 0
   l_directionFactory ← 0
@@ -115,7 +115,7 @@ PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0 ← {𝕊 ⟨this⟩:
   l_directionCompositeInterface ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N79276 ← 0
+  jfirst_N79412 ← 0
   l_x ← 0
   l_y ← 0
   l_yDistance ← 0
@@ -135,11 +135,11 @@ PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨(PacePatrolAI__uget_trackingList ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N79276 ↩ 1
+    jfirst_N79412 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N79276)) @
-    jfirst_N79276 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N79412)) @
+    jfirst_N79412 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -192,8 +192,8 @@ PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0 ← {𝕊 ⟨this⟩:
           }⍟(l_absYDistance ≤ 100) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N79276)) @
-            jfirst_N79276 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N79412)) @
+            jfirst_N79412 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -205,7 +205,7 @@ PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0 ← {𝕊 ⟨this⟩:
 PacePatrolAI__m_disable_0 ← {𝕊 ⟨this⟩:
   0
 }
-PacePatrolAI__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
+PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   jrval ← 0
   {𝕤
@@ -215,14 +215,14 @@ PacePatrolAI__m_onEvent_1__pO ← {𝕊 ⟨this, p_eventObject⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PacePatrolAI__m_onMovement_1__pO ← {𝕊 ⟨this, p_trackingEvent⟩:
+PacePatrolAI__m_onMovement_1__pO__xTrackingEvent ← {𝕊 ⟨this, p_trackingEvent⟩:
   l_trackingEvent ← 0
   jrval ← 0
   {𝕤
     l_trackingEvent ↩ p_trackingEvent
     (Jm_clear_0 ⟨(PacePatrolAI__uget_trackingList ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(PacePatrolAI__uget_trackingList ⟨this⟩), l_trackingEvent⟩)
+    (Jm_add_1__hO__xTrackingEvent ⟨(PacePatrolAI__uget_trackingList ⟨this⟩), l_trackingEvent⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

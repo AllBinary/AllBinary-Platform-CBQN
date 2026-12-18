@@ -62,7 +62,7 @@ TouchScreenTypeFactory__s_getInstance_0 ← {𝕊 ⟨⟩:
   (TouchScreenTypeFactory__clinit ⟨⟩)
   (TouchScreenTypeFactory__sget_instance ⟨⟩)
 }
-TouchScreenTypeFactory__m_update_1__pO ← {𝕊 ⟨this, p_activity⟩:
+TouchScreenTypeFactory__m_update_1__pO__xActivity ← {𝕊 ⟨this, p_activity⟩:
   l_activity ← 0
   l_commonStrings ← 0
   l_touchScreenFactory ← 0

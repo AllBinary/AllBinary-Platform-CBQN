@@ -56,7 +56,7 @@ XmlRpcRemoteLogClient__new_1 ← {𝕊 ⟨p_clientInfo⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-XmlRpcRemoteLogClient__m_get_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+XmlRpcRemoteLogClient__m_get_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_param ← 0
   l_serverUrl ← 0
@@ -88,7 +88,7 @@ XmlRpcRemoteLogClient__m_get_1__pO ← {𝕊 ⟨this, p_anyType⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_setClient_1__hO ⟨this, l_xmlRpcClient⟩)
+          (Jm_setClient_1__hO__xXmlRpcClient ⟨this, l_xmlRpcClient⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -97,7 +97,7 @@ XmlRpcRemoteLogClient__m_get_1__pO ← {𝕊 ⟨this, p_anyType⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_hashtable ↩ l_anyType
-          (Jm_add_1__hO ⟨l_param, l_hashtable⟩)
+          (Jm_add_1__hO__xABHashtable ⟨l_param, l_hashtable⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -122,13 +122,13 @@ XmlRpcRemoteLogClient__m_get_1__pO ← {𝕊 ⟨this, p_anyType⟩:
         {𝕤
           l_e ↩ jexc
           jexc ↩ 0
-          jrval ↩ (Jm_tryAnother_1__hO ⟨this, l_anyType⟩)
+          jrval ↩ (Jm_tryAnother_1__hO__xAny ⟨this, l_anyType⟩)
           "jR" ! 0
         }⍟((jexc ≠ 0) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jr_catch ⟨jcid_Exception⟩))}⟩ @) @
       }, {𝕤
         l_e ↩ jexc
         jexc ↩ 0
-        jrval ↩ (Jm_tryAnother_1__hO ⟨this, l_anyType⟩)
+        jrval ↩ (Jm_tryAnother_1__hO__xAny ⟨this, l_anyType⟩)
         "jR" ! 0
       }⟩ @
     }, {𝕤
@@ -140,7 +140,7 @@ XmlRpcRemoteLogClient__m_get_1__pO ← {𝕊 ⟨this, p_anyType⟩:
         (Jthrow ⟨(Exception__new_1 ⟨(XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED_MSG ⟨this⟩)⟩)⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        jrval ↩ (Jm_tryAnother_1__hO ⟨this, l_anyType⟩)
+        jrval ↩ (Jm_tryAnother_1__hO__xAny ⟨this, l_anyType⟩)
         "jR" ! 0
       }⟩ @
     }⟩ @

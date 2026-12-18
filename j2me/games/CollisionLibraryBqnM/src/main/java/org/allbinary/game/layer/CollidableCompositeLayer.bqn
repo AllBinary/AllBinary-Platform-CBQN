@@ -99,7 +99,7 @@ CollidableCompositeLayer__m_getArtificialIntelligenceInterface_0 ← {𝕊 ⟨th
 CollidableCompositeLayer__m_getCollidableInferface_0 ← {𝕊 ⟨this⟩:
   (CollidableCompositeLayer__uget_collidableInferface ⟨this⟩)
 }
-CollidableCompositeLayer__m_setCollidableInferface_1__pO ← {𝕊 ⟨this, p_collidableInferface⟩:
+CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior ← {𝕊 ⟨this, p_collidableInferface⟩:
   l_collidableInferface ← 0
   l_collidableInferface ↩ p_collidableInferface
   (CollidableCompositeLayer__uset_collidableInferface ⟨this, l_collidableInferface⟩)
@@ -108,7 +108,7 @@ CollidableCompositeLayer__m_setCollidableInferface_1__pO ← {𝕊 ⟨this, p_co
 CollidableCompositeLayer__m_implmentsCollidableInterface_0 ← {𝕊 ⟨this⟩:
   1
 }
-CollidableCompositeLayer__m_toStringAppend_1__pO ← {𝕊 ⟨this, p_stringBuffer⟩:
+CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker ← {𝕊 ⟨this, p_stringBuffer⟩:
   l_stringBuffer ← 0
   l_commonSeps ← 0
   jrval ← 0
@@ -116,7 +116,7 @@ CollidableCompositeLayer__m_toStringAppend_1__pO ← {𝕊 ⟨this, p_stringBuff
     l_stringBuffer ↩ p_stringBuffer
     l_commonSeps ↩ (CommonSeps__s_getInstance_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (AllBinaryGameLayer__m_toStringAppend_1__hO ⟨this, l_stringBuffer⟩)
+    (AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker ⟨this, l_stringBuffer⟩)
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jgetf_NEW_LINE ⟨l_commonSeps⟩)⟩)
     "jR" ! 0 = jexc
@@ -131,7 +131,7 @@ CollidableCompositeLayer__m_toString_0 ← {𝕊 ⟨this⟩:
   {𝕤
     l_stringBuffer ↩ (StringMaker__new_0 ⟨⟩)
     "jR" ! 0 = jexc
-    (Jm_toStringAppend_1__hO ⟨this, l_stringBuffer⟩)
+    (Jm_toStringAppend_1__hO__xStringMaker ⟨this, l_stringBuffer⟩)
     "jR" ! 0 = jexc
     (Jm_toString_0 ⟨l_stringBuffer⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

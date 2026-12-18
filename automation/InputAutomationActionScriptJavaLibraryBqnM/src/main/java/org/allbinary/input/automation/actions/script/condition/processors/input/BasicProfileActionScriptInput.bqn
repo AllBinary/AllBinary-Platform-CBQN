@@ -52,7 +52,7 @@ BasicProfileActionScriptInput__init_2 ← {𝕊 ⟨this, p_label, p_node⟩:
     "jR" ! 0 = jexc
     l_actionNode ↩ (DomSearchHelper__s_getNode_2__hSU ⟨(GenericProfileActionScriptInputData__sget_TYPE ⟨⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
-    l_inputTypeString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_actionNode⟩)
+    l_inputTypeString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_actionNode⟩)
     "jR" ! 0 = jexc
     l_timeNode ↩ (DomSearchHelper__s_getNodeNoThrow_2__hSU ⟨(GenericProfileActionScriptInputData__sget_DELAY ⟨⟩), (Jm_getChildNodes_0 ⟨l_node⟩)⟩)
     "jR" ! 0 = jexc
@@ -60,7 +60,7 @@ BasicProfileActionScriptInput__init_2 ← {𝕊 ⟨this, p_label, p_node⟩:
       (Jm_setTime_1__hI ⟨this, 0⟩)
       "jR" ! 0 = jexc
     }, {𝕤
-      l_delayString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO ⟨l_timeNode⟩)
+      l_delayString ↩ (DomNodeHelper__s_getTextNodeValue_1__hO__xNode ⟨l_timeNode⟩)
       "jR" ! 0 = jexc
       (Jm_setTime_1__hI ⟨this, (Jm_intValue_0 ⟨(Integer__s_valueOfString_1 ⟨l_delayString⟩)⟩)⟩)
       "jR" ! 0 = jexc
@@ -103,7 +103,7 @@ BasicProfileActionScriptInput__init_1 ← {𝕊 ⟨this, p_label⟩:
     "jR" ! 0 = jexc
     l_iterator ↩ (Jm_iterator_0 ⟨l_set⟩)
     "jR" ! 0 = jexc
-    (Jm_setInputRobotInterface_1__hU ⟨this, (Jm_get_1__hO ⟨l_inputRobotFactory, (Jm_next_0 ⟨l_iterator⟩)⟩)⟩)
+    (Jm_setInputRobotInterface_1__hU ⟨this, (Jm_get_1__hO__xString ⟨l_inputRobotFactory, (Jm_next_0 ⟨l_iterator⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setTime_1__hI ⟨this, 0⟩)
     "jR" ! 0 = jexc
@@ -145,7 +145,7 @@ BasicProfileActionScriptInput__m_BasicProfileActionScriptInput_toHashMap_0 ← {
     l_hashMap
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicProfileActionScriptInput__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+BasicProfileActionScriptInput__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   jrval ← 0
@@ -156,7 +156,7 @@ BasicProfileActionScriptInput__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document�
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO ← {𝕊 ⟨this, p_inputRobotInterface⟩:
+BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO__xInputRobotInterface ← {𝕊 ⟨this, p_inputRobotInterface⟩:
   l_inputRobotInterface ← 0
   l_inputRobotInterface ↩ p_inputRobotInterface
   (BasicProfileActionScriptInput__uset_inputRobotInterface ⟨this, l_inputRobotInterface⟩)

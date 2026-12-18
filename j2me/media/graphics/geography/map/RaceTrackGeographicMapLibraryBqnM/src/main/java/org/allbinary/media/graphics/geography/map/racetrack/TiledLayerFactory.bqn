@@ -47,7 +47,7 @@ TiledLayerFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TiledLayerFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_raceTrackData⟩:
+TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData ← {𝕊 ⟨this, p_raceTrackData⟩:
   l_raceTrackData ← 0
   l_mapArray ← 0
   jrval ← 0
@@ -58,7 +58,7 @@ TiledLayerFactory__m_getInstance_1__pO ← {𝕊 ⟨this, p_raceTrackData⟩:
     (TiledLayer__new_5 ⟨(Jr_alen ⟨(Jr_aget ⟨l_mapArray, 0⟩)⟩), (Jr_alen ⟨l_mapArray⟩), (Jm_getTileSetImage_0 ⟨l_raceTrackData⟩), (Jm_getCellWidth_0 ⟨l_raceTrackData⟩), (Jm_getCellHeight_0 ⟨l_raceTrackData⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TiledLayerFactory__m_getMiniInstance_1__pO ← {𝕊 ⟨this, p_raceTrackData⟩:
+TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData ← {𝕊 ⟨this, p_raceTrackData⟩:
   l_raceTrackData ← 0
   l_mapArray ← 0
   jrval ← 0

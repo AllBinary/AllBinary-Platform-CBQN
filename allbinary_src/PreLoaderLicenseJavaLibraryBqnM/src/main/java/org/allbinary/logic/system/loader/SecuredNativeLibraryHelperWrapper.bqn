@@ -52,9 +52,9 @@ SecuredNativeLibraryHelperWrapper__new_1 ← {𝕊 ⟨p_securedNativeLibraryInte
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-SecuredNativeLibraryHelperWrapper__m_unlock_1__pO ← {𝕊 ⟨this, p_abeClientInformation⟩:
+SecuredNativeLibraryHelperWrapper__m_unlock_1__pO__xAbeClientInformationInterface ← {𝕊 ⟨this, p_abeClientInformation⟩:
   l_abeClientInformation ← 0
   l_abeClientInformation ↩ p_abeClientInformation
-  (Jm_unlock_1__hS ⟨(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface ⟨this⟩), (Jm_getKey_2__hOS ⟨(AbKeys__s_getInstance_0 ⟨⟩), l_abeClientInformation, (Jm_getName_0 ⟨(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface ⟨this⟩)⟩)⟩)⟩)
+  (Jm_unlock_1__hS ⟨(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface ⟨this⟩), (Jm_getKey_2__hOS__xAbeClientInformationInterface_String ⟨(AbKeys__s_getInstance_0 ⟨⟩), l_abeClientInformation, (Jm_getName_0 ⟨(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface ⟨this⟩)⟩)⟩)⟩)
 }
 

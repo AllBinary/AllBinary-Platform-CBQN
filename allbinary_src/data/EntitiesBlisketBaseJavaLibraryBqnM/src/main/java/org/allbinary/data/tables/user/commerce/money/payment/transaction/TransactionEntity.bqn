@@ -71,7 +71,7 @@ TransactionEntity__m_remove_2__pSS ← {𝕊 ⟨this, p_userName, p_orderNumber�
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (Jm_put_2__hSO ⟨l_whereHashMap, (OrderData__sget_ID ⟨⟩), l_orderNumber⟩)
+          (Jm_put_2__hSO__xString_String ⟨l_whereHashMap, (OrderData__sget_ID ⟨⟩), l_orderNumber⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -79,7 +79,7 @@ TransactionEntity__m_remove_2__pSS ← {𝕊 ⟨this, p_userName, p_orderNumber�
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (AbSqlBean__m_deleteWhere_1__hO ⟨this, l_whereHashMap⟩)
+          (AbSqlBean__m_deleteWhere_1__hO__xHashMap ⟨this, l_whereHashMap⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -107,7 +107,7 @@ TransactionEntity__m_remove_2__pSS ← {𝕊 ⟨this, p_userName, p_orderNumber�
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-TransactionEntity__m_add_3__pSSO ← {𝕊 ⟨this, p_userName, p_orderNumber, p_paymentTransactionInterface⟩:
+TransactionEntity__m_add_3__pSSO__xString_String_PaymentTransactionInterface ← {𝕊 ⟨this, p_userName, p_orderNumber, p_paymentTransactionInterface⟩:
   l_userName ← 0
   l_orderNumber ← 0
   l_paymentTransactionInterface ← 0
@@ -152,7 +152,7 @@ TransactionEntity__m_add_3__pSSO ← {𝕊 ⟨this, p_userName, p_orderNumber, p
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (AbSqlBean__m_insert_1__hO ⟨this, l_values⟩)
+          (AbSqlBean__m_insert_1__hO__xBasicArrayList ⟨this, l_values⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @

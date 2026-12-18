@@ -114,7 +114,7 @@ RequestParams__new_b_1 ← {𝕊 ⟨p_pageContext⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RequestParams__m_setMap_1__pO ← {𝕊 ⟨this, p_map⟩:
+RequestParams__m_setMap_1__pO__xMap ← {𝕊 ⟨this, p_map⟩:
   l_map ← 0
   l_map ↩ p_map
   (RequestParams__uset_map ⟨this, l_map⟩)
@@ -123,7 +123,7 @@ RequestParams__m_setMap_1__pO ← {𝕊 ⟨this, p_map⟩:
 RequestParams__m_getMap_0 ← {𝕊 ⟨this⟩:
   (RequestParams__uget_map ⟨this⟩)
 }
-RequestParams__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+RequestParams__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   l_stringBuffer ← 0
@@ -131,7 +131,7 @@ RequestParams__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
   l_keyArray ← 0
   l_size ← 0
   l_i ← 0
-  jfirst_N70374 ← 0
+  jfirst_N71672 ← 0
   l_key ← 0
   l_values ← 0
   l_e ← 0
@@ -156,11 +156,11 @@ RequestParams__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
           }⍟(jexc ≠ 0) @
           l_size ↩ (Jr_alen ⟨l_keyArray⟩)
           l_i ↩ 0
-          jfirst_N70374 ↩ 1
+          jfirst_N71672 ↩ 1
           {𝕤
             l_i ↩ (Ji ⟨(l_i + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N70374)) @
-          jfirst_N70374 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N71672)) @
+          jfirst_N71672 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -196,14 +196,14 @@ RequestParams__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
-                (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_4__hOSOO ⟨l_document, (RequestData__sget_PARAMETER ⟨⟩), (Jr_newString1 ⟨l_key⟩), (Jr_newString1 ⟨(Jr_aget ⟨l_values, 0⟩)⟩)⟩)⟩)
+                (Jm_appendChild_1__hU ⟨l_node, (ModDomHelper__s_createNameValueNodes_4__hOSOO__xDocument_String_String_String ⟨l_document, (RequestData__sget_PARAMETER ⟨⟩), (Jr_newString1 ⟨l_key⟩), (Jr_newString1 ⟨(Jr_aget ⟨l_values, 0⟩)⟩)⟩)⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                   {𝕤
                     l_i ↩ (Ji ⟨(l_i + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N70374)) @
-                  jfirst_N70374 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N71672)) @
+                  jfirst_N71672 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -238,7 +238,7 @@ RequestParams__m_toHashMap_0 ← {𝕊 ⟨this⟩:
   l_size ← 0
   l_stringBuffer ← 0
   l_i ← 0
-  jfirst_N71326 ← 0
+  jfirst_N72624 ← 0
   l_key ← 0
   l_values ← 0
   jrval ← 0
@@ -253,11 +253,11 @@ RequestParams__m_toHashMap_0 ← {𝕊 ⟨this⟩:
     l_stringBuffer ↩ (StringMaker__new_0 ⟨⟩)
     "jR" ! 0 = jexc
     l_i ↩ 0
-    jfirst_N71326 ↩ 1
+    jfirst_N72624 ↩ 1
     {𝕤
       l_i ↩ (Ji ⟨(l_i + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71326)) @
-    jfirst_N71326 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N72624)) @
+    jfirst_N72624 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_i < l_size))) ◶ ⟨0, {𝕤
@@ -269,14 +269,14 @@ RequestParams__m_toHashMap_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_put_2__hOO ⟨l_hashMap, (Jr_newString1 ⟨l_key⟩), (Jr_newString1 ⟨(Jr_aget ⟨l_values, 0⟩)⟩)⟩)
+          (Jm_put_2__hOO__xString_String ⟨l_hashMap, (Jr_newString1 ⟨l_key⟩), (Jr_newString1 ⟨(Jr_aget ⟨l_values, 0⟩)⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
             {𝕤
               l_i ↩ (Ji ⟨(l_i + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71326)) @
-            jfirst_N71326 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N72624)) @
+            jfirst_N72624 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

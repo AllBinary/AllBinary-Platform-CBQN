@@ -67,7 +67,7 @@ CompositeGroup__m_clear_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CompositeGroup__m_add_1__pO ← {𝕊 ⟨this, p_groupInterface⟩:
+CompositeGroup__m_add_1__pO__xGroup ← {𝕊 ⟨this, p_groupInterface⟩:
   l_groupInterface ← 0
   l_commonStrings ← 0
   l_groupCommonFactory ← 0
@@ -91,15 +91,15 @@ CompositeGroup__m_add_1__pO ← {𝕊 ⟨this, p_groupInterface⟩:
     "jR" ! 0 = jexc
     (Jm_putF_3__hSOS ⟨(CompositeGroup__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_stringBuffer⟩), this, (Jgetf_ADD ⟨l_commonStrings⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(CompositeGroup__uget_list ⟨this⟩), l_groupInterface⟩)
+    (Jm_add_1__hO__xGroup ⟨(CompositeGroup__uget_list ⟨this⟩), l_groupInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-CompositeGroup__m_isInGroup_1__pO ← {𝕊 ⟨this, p_groupInterface⟩:
+CompositeGroup__m_isInGroup_1__pO__xGroup ← {𝕊 ⟨this, p_groupInterface⟩:
   l_groupInterface ← 0
   l_groupInterface ↩ p_groupInterface
-  (0 ≠ (Jm_contains_1__hO ⟨(CompositeGroup__uget_list ⟨this⟩), l_groupInterface⟩)) ◶ ⟨{𝕤
+  (0 ≠ (Jm_contains_1__hO__xGroup ⟨(CompositeGroup__uget_list ⟨this⟩), l_groupInterface⟩)) ◶ ⟨{𝕤
     0
   }, {𝕤
     1

@@ -76,7 +76,7 @@ ImageFactory__m_createImage_3__pSII ← {𝕊 ⟨this, p_caller, p_width, p_heig
   l_height ↩ p_height
   (Image__s_createImageWH_2__hII ⟨l_width, l_height⟩)
 }
-ImageFactory__m_createImageFromInputStream_2__pOO ← {𝕊 ⟨this, p_key, p_inputStream⟩:
+ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream ← {𝕊 ⟨this, p_key, p_inputStream⟩:
   l_key ← 0
   l_inputStream ← 0
   l_image ← 0
@@ -84,14 +84,14 @@ ImageFactory__m_createImageFromInputStream_2__pOO ← {𝕊 ⟨this, p_key, p_in
   {𝕤
     l_key ↩ p_key
     l_inputStream ↩ p_inputStream
-    l_image ↩ (Image__s_createImageFromInputStream_1__hO ⟨l_inputStream⟩)
+    l_image ↩ (Image__s_createImageFromInputStream_1__hO__xInputStream ⟨l_inputStream⟩)
     "jR" ! 0 = jexc
     l_image
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ImageFactory__m_createImageFromInputStream_1__pO ← {𝕊 ⟨this, p_inputStream⟩:
+ImageFactory__m_createImageFromInputStream_1__pO__xInputStream ← {𝕊 ⟨this, p_inputStream⟩:
   l_inputStream ← 0
   l_inputStream ↩ p_inputStream
-  (Image__s_createImageFromInputStream_1__hO ⟨l_inputStream⟩)
+  (Image__s_createImageFromInputStream_1__hO__xInputStream ⟨l_inputStream⟩)
 }
 

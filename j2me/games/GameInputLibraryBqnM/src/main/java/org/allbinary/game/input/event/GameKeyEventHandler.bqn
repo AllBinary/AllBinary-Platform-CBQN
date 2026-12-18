@@ -88,7 +88,7 @@ GameKeyEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨this⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameKeyEventHandler__m_addListenerForPlayer_2__pOI ← {𝕊 ⟨this, p_eventListenerInterface, p_playerInputId⟩:
+GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int ← {𝕊 ⟨this, p_eventListenerInterface, p_playerInputId⟩:
   l_eventListenerInterface ← 0
   l_playerInputId ← 0
   jrval ← 0
@@ -97,43 +97,43 @@ GameKeyEventHandler__m_addListenerForPlayer_2__pOI ← {𝕊 ⟨this, p_eventLis
     l_playerInputId ↩ p_playerInputId
     (Jm_putF_3__hSOS ⟨(GameKeyEventHandler__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_eventListenerInterface⟩), this, (Jgetf_ADD_LISTENER ⟨(GameKeyEventHandler__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addListenerSingleThreaded_1__hO ⟨(GameKeyEventHandler__uget_pressGameKeyEventHandler ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_addListenerSingleThreaded_1__hO__xEventListenerInterface ⟨(GameKeyEventHandler__uget_pressGameKeyEventHandler ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_addListenerSingleThreaded_1__hO ⟨(Jm_getInstanceForPlayer_1__hI ⟨(GameKeyEventHandler__uget_upGameKeyEventHandler ⟨this⟩), l_playerInputId⟩), l_eventListenerInterface⟩)
+    (Jm_addListenerSingleThreaded_1__hO__xEventListenerInterface ⟨(Jm_getInstanceForPlayer_1__hI ⟨(GameKeyEventHandler__uget_upGameKeyEventHandler ⟨this⟩), l_playerInputId⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_addListenerSingleThreaded_1__hO ⟨(Jm_getInstanceForPlayer_1__hI ⟨(GameKeyEventHandler__uget_downGameKeyEventHandler ⟨this⟩), l_playerInputId⟩), l_eventListenerInterface⟩)
+    (Jm_addListenerSingleThreaded_1__hO__xEventListenerInterface ⟨(Jm_getInstanceForPlayer_1__hI ⟨(GameKeyEventHandler__uget_downGameKeyEventHandler ⟨this⟩), l_playerInputId⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameKeyEventHandler__m_addListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
     (Jm_putF_3__hSOS ⟨(GameKeyEventHandler__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_eventListenerInterface⟩), this, (Jgetf_ADD_LISTENER ⟨(GameKeyEventHandler__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addListenerSingleThreaded_1__hO ⟨(GameKeyEventHandler__uget_pressGameKeyEventHandler ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_addListenerSingleThreaded_1__hO__xEventListenerInterface ⟨(GameKeyEventHandler__uget_pressGameKeyEventHandler ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_addListenerSingleThreaded_1__hO ⟨(GameKeyEventHandler__uget_upGameKeyEventHandler ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_addListenerSingleThreaded_1__hO__xEventListenerInterface ⟨(GameKeyEventHandler__uget_upGameKeyEventHandler ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_addListenerSingleThreaded_1__hO ⟨(GameKeyEventHandler__uget_downGameKeyEventHandler ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_addListenerSingleThreaded_1__hO__xEventListenerInterface ⟨(GameKeyEventHandler__uget_downGameKeyEventHandler ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-GameKeyEventHandler__m_removeListener_1__pO ← {𝕊 ⟨this, p_eventListenerInterface⟩:
+GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
     (Jm_putF_3__hSOS ⟨(GameKeyEventHandler__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨l_eventListenerInterface⟩), this, (Jgetf_REMOVE_LISTENER ⟨(GameKeyEventHandler__uget_commonStrings ⟨this⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_removeListenerSingleThreaded_1__hO ⟨(GameKeyEventHandler__uget_pressGameKeyEventHandler ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface ⟨(GameKeyEventHandler__uget_pressGameKeyEventHandler ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_removeListenerSingleThreaded_1__hO ⟨(GameKeyEventHandler__uget_upGameKeyEventHandler ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface ⟨(GameKeyEventHandler__uget_upGameKeyEventHandler ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
-    (Jm_removeListenerSingleThreaded_1__hO ⟨(GameKeyEventHandler__uget_downGameKeyEventHandler ⟨this⟩), l_eventListenerInterface⟩)
+    (Jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface ⟨(GameKeyEventHandler__uget_downGameKeyEventHandler ⟨this⟩), l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

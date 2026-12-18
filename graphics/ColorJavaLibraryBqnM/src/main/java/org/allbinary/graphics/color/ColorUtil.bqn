@@ -62,7 +62,7 @@ ColorUtil__s_getInstance_0 ← {𝕊 ⟨⟩:
   (ColorUtil__clinit ⟨⟩)
   (ColorUtil__sget_instance ⟨⟩)
 }
-ColorUtil__m_isGreyishOrWhiteLike_1__pO ← {𝕊 ⟨this, p_color⟩:
+ColorUtil__m_isGreyishOrWhiteLike_1__pO__xColor ← {𝕊 ⟨this, p_color⟩:
   l_color ← 0
   l_color ↩ p_color
   ((((Jr_iabs ⟨(Ji ⟨(-´ ⟨(Jm_getRed_0 ⟨l_color⟩), (Jm_getGreen_0 ⟨l_color⟩)⟩)⟩)⟩) > 20) ◶ ⟨{𝕤 ⋄ ((Jr_iabs ⟨(Ji ⟨(-´ ⟨(Jm_getRed_0 ⟨l_color⟩), (Jm_getBlue_0 ⟨l_color⟩)⟩)⟩)⟩) > 20)}, 1⟩ @) ◶ ⟨{𝕤 ⋄ ((Jr_iabs ⟨(Ji ⟨(-´ ⟨(Jm_getGreen_0 ⟨l_color⟩), (Jm_getBlue_0 ⟨l_color⟩)⟩)⟩)⟩) > 20)}, 1⟩ @) ◶ ⟨{𝕤
@@ -71,7 +71,7 @@ ColorUtil__m_isGreyishOrWhiteLike_1__pO ← {𝕊 ⟨this, p_color⟩:
     0
   }⟩ @
 }
-ColorUtil__m_isDark_1__pO ← {𝕊 ⟨this, p_color⟩:
+ColorUtil__m_isDark_1__pO__xColor ← {𝕊 ⟨this, p_color⟩:
   l_color ← 0
   l_color ↩ p_color
   ((((Jm_getRed_0 ⟨l_color⟩) < 119) ◶ ⟨0, {𝕤 ⋄ ((Jm_getRed_0 ⟨l_color⟩) < 119)}⟩ @) ◶ ⟨0, {𝕤 ⋄ ((Jm_getRed_0 ⟨l_color⟩) < 119)}⟩ @) ◶ ⟨{𝕤

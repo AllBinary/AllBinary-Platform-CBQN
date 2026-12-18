@@ -49,7 +49,7 @@ MultiPlayerGameFeatureFactory__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MultiPlayerGameFeatureFactory__m_addCommands_1__pO ← {𝕊 ⟨this, p_anyType⟩:
+MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny ← {𝕊 ⟨this, p_anyType⟩:
   l_anyType ← 0
   l_gameCommandsFactory ← 0
   l_canvas ← 0

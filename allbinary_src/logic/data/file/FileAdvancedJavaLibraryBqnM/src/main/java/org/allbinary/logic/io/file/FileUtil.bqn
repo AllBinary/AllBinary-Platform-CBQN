@@ -83,7 +83,7 @@ FileUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_write_2__pOO ← {𝕊 ⟨this, p_inputStream, p_file⟩:
+FileUtil__m_write_2__pOO__xInputStream_AbFile ← {𝕊 ⟨this, p_inputStream, p_file⟩:
   l_inputStream ← 0
   l_file ← 0
   l_dataOutputStream ← 0
@@ -91,22 +91,22 @@ FileUtil__m_write_2__pOO ← {𝕊 ⟨this, p_inputStream, p_file⟩:
   {𝕤
     l_inputStream ↩ p_inputStream
     l_file ↩ p_file
-    l_dataOutputStream ↩ (Jm_getInstanceForAbFile_1__hO ⟨(DataOutputStreamFactory__s_getInstance_0 ⟨⟩), l_file⟩)
+    l_dataOutputStream ↩ (Jm_getInstanceForAbFile_1__hO__xAbFile ⟨(DataOutputStreamFactory__s_getInstance_0 ⟨⟩), l_file⟩)
     "jR" ! 0 = jexc
-    (Jm_write_2__hOO ⟨this, l_inputStream, l_dataOutputStream⟩)
+    (Jm_write_2__hOO__xInputStream_AbDataOutputStream ⟨this, l_inputStream, l_dataOutputStream⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_write_2__pOO ← {𝕊 ⟨this, p_inputStream, p_dataOutputStream⟩:
+FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream ← {𝕊 ⟨this, p_inputStream, p_dataOutputStream⟩:
   l_inputStream ← 0
   l_dataOutputStream ← 0
-  jsave_N73292 ← 0
+  jsave_N73412 ← 0
   jrval ← 0
   {𝕤
     l_inputStream ↩ p_inputStream
     l_dataOutputStream ↩ p_dataOutputStream
-    l_dataOutputStream ↩ (Jm_get_3__hOOA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream, l_dataOutputStream, (Jr_newArray ⟨16384⟩)⟩)
+    l_dataOutputStream ↩ (Jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream, l_dataOutputStream, (Jr_newArray ⟨16384⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -115,33 +115,33 @@ FileUtil__m_write_2__pOO ← {𝕊 ⟨this, p_inputStream, p_dataOutputStream⟩
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            l_dataOutputStream ↩ (Jm_get_3__hOOA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream, l_dataOutputStream, (Jr_newArray ⟨16384⟩)⟩)
+            l_dataOutputStream ↩ (Jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream, l_dataOutputStream, (Jr_newArray ⟨16384⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
-    jsave_N73292 ↩ jexc
+    jsave_N73412 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataOutputStream⟩)
+    (Jm_close_1__hO__xAbDataOutputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataOutputStream⟩)
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N73292
+      jexc ↩ jsave_N73412
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_write_3__pOOA ← {𝕊 ⟨this, p_inputStream, p_dataOutputStream, p_buffer⟩:
+FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA ← {𝕊 ⟨this, p_inputStream, p_dataOutputStream, p_buffer⟩:
   l_inputStream ← 0
   l_dataOutputStream ← 0
   l_buffer ← 0
-  jsave_N73533 ← 0
+  jsave_N73653 ← 0
   jrval ← 0
   {𝕤
     l_inputStream ↩ p_inputStream
     l_dataOutputStream ↩ p_dataOutputStream
     l_buffer ↩ p_buffer
-    l_dataOutputStream ↩ (Jm_get_3__hOOA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream, l_dataOutputStream, l_buffer⟩)
+    l_dataOutputStream ↩ (Jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream, l_dataOutputStream, l_buffer⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -150,31 +150,31 @@ FileUtil__m_write_3__pOOA ← {𝕊 ⟨this, p_inputStream, p_dataOutputStream, 
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            l_dataOutputStream ↩ (Jm_get_3__hOOA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream, l_dataOutputStream, l_buffer⟩)
+            l_dataOutputStream ↩ (Jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_inputStream, l_dataOutputStream, l_buffer⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
-    jsave_N73533 ↩ jexc
+    jsave_N73653 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataOutputStream⟩)
+    (Jm_close_1__hO__xAbDataOutputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataOutputStream⟩)
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N73533
+      jexc ↩ jsave_N73653
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_copy_2__pOO ← {𝕊 ⟨this, p_dataInputStream, p_dataOutputStream⟩:
+FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream ← {𝕊 ⟨this, p_dataInputStream, p_dataOutputStream⟩:
   l_dataInputStream ← 0
   l_dataOutputStream ← 0
-  jsave_N73781 ← 0
+  jsave_N73901 ← 0
   jrval ← 0
   {𝕤
     l_dataInputStream ↩ p_dataInputStream
     l_dataOutputStream ↩ p_dataOutputStream
-    l_dataOutputStream ↩ (Jm_get_3__hOOA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataInputStream, l_dataOutputStream, (Jr_newArray ⟨16384⟩)⟩)
+    l_dataOutputStream ↩ (Jm_get_3__hOOA__xAbFileInputStream_AbDataOutputStream_byteA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataInputStream, l_dataOutputStream, (Jr_newArray ⟨16384⟩)⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
@@ -183,25 +183,25 @@ FileUtil__m_copy_2__pOO ← {𝕊 ⟨this, p_dataInputStream, p_dataOutputStream
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            l_dataOutputStream ↩ (Jm_get_3__hOOA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataInputStream, l_dataOutputStream, (Jr_newArray ⟨16384⟩)⟩)
+            l_dataOutputStream ↩ (Jm_get_3__hOOA__xAbFileInputStream_AbDataOutputStream_byteA ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataInputStream, l_dataOutputStream, (Jr_newArray ⟨16384⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
-    jsave_N73781 ↩ jexc
+    jsave_N73901 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataOutputStream⟩)
+    (Jm_close_1__hO__xAbDataOutputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataOutputStream⟩)
     "jR" ! 0 = jexc
-    (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataInputStream⟩)
+    (Jm_close_1__hO__xAbFileInputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataInputStream⟩)
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N73781
+      jexc ↩ jsave_N73901
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_fixPath_4__pOOOS ← {𝕊 ⟨this, p_file, p_path, p_realPath, p_cloud⟩:
+FileUtil__m_fixPath_4__pOOOS__xAbFile_AbPath_AbPath_String ← {𝕊 ⟨this, p_file, p_path, p_realPath, p_cloud⟩:
   l_file ← 0
   l_path ← 0
   l_realPath ← 0
@@ -226,7 +226,7 @@ FileUtil__m_fixPath_4__pOOOS ← {𝕊 ⟨this, p_file, p_path, p_realPath, p_cl
     "jR" ! 0 = jexc
     l_fixedPath ↩ (AbPath__new_2 ⟨l_fixedPathString, (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_create_1__hO ⟨(FileUtil__uget_directory ⟨this⟩), l_fixedPath⟩)
+    (Jm_create_1__hO__xAbPath ⟨(FileUtil__uget_directory ⟨this⟩), l_fixedPath⟩)
     "jR" ! 0 = jexc
     l_string ↩ (Jm_toFileSystemString_0 ⟨l_fixedPath⟩)
     "jR" ! 0 = jexc
@@ -239,7 +239,7 @@ FileUtil__m_fixPath_4__pOOOS ← {𝕊 ⟨this, p_file, p_path, p_realPath, p_cl
     l_outPath
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_copyToCloud_4__pOOOS ← {𝕊 ⟨this, p_file, p_path, p_realPath, p_cloud⟩:
+FileUtil__m_copyToCloud_4__pOOOS__xAbFile_AbPath_AbPath_String ← {𝕊 ⟨this, p_file, p_path, p_realPath, p_cloud⟩:
   l_file ← 0
   l_path ← 0
   l_realPath ← 0
@@ -250,12 +250,12 @@ FileUtil__m_copyToCloud_4__pOOOS ← {𝕊 ⟨this, p_file, p_path, p_realPath, 
     l_path ↩ p_path
     l_realPath ↩ p_realPath
     l_cloud ↩ p_cloud
-    (Jm_copyToCloud_6__hOOOSZZ ⟨this, l_file, l_path, l_realPath, l_cloud, 0, 0⟩)
+    (Jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean ⟨this, l_file, l_path, l_realPath, l_cloud, 0, 0⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_copyToCloud_6__pOOOSZZ ← {𝕊 ⟨this, p_file, p_path, p_realPath, p_cloud, p_overwriteNewer, p_overwriteAll⟩:
+FileUtil__m_copyToCloud_6__pOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean ← {𝕊 ⟨this, p_file, p_path, p_realPath, p_cloud, p_overwriteNewer, p_overwriteAll⟩:
   l_file ← 0
   l_path ← 0
   l_realPath ← 0
@@ -276,15 +276,15 @@ FileUtil__m_copyToCloud_6__pOOOSZZ ← {𝕊 ⟨this, p_file, p_path, p_realPath
     l_cloud ↩ p_cloud
     l_overwriteNewer ↩ p_overwriteNewer
     l_overwriteAll ↩ p_overwriteAll
-    l_outPath ↩ (Jm_fixPath_4__hOOOS ⟨this, l_file, l_path, l_realPath, l_cloud⟩)
+    l_outPath ↩ (Jm_fixPath_4__hOOOS__xAbFile_AbPath_AbPath_String ⟨this, l_file, l_path, l_realPath, l_cloud⟩)
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          l_outFile ↩ (AbFile__s_createAbFileFromAbPath_1__hO ⟨l_outPath⟩)
+          l_outFile ↩ (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨l_outPath⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (0 ≠ (Jnot ⟨(Jm_copyPrepare_4__hOOZZ ⟨this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll⟩)⟩)) ◶ ⟨{𝕤
+          (0 ≠ (Jnot ⟨(Jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean ⟨this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll⟩)⟩)) ◶ ⟨{𝕤
             {𝕤
               l_stringBuffer ↩ (StringMaker__new_0 ⟨⟩)
               {𝕤
@@ -319,7 +319,7 @@ FileUtil__m_copyToCloud_6__pOOOSZZ ← {𝕊 ⟨this, p_file, p_path, p_realPath
             jrval ↩ 0
             "jR" ! 0
           }⟩ @
-          l_dataOutputStream ↩ (Jm_getInstanceForAbFile_1__hO ⟨(DataOutputStreamFactory__s_getInstance_0 ⟨⟩), l_outFile⟩)
+          l_dataOutputStream ↩ (Jm_getInstanceForAbFile_1__hO__xAbFile ⟨(DataOutputStreamFactory__s_getInstance_0 ⟨⟩), l_outFile⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -327,12 +327,12 @@ FileUtil__m_copyToCloud_6__pOOOSZZ ← {𝕊 ⟨this, p_file, p_path, p_realPath
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_copy_2__hOO ⟨this, l_fileInputStream, l_dataOutputStream⟩)
+          (Jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream ⟨this, l_fileInputStream, l_dataOutputStream⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           "jB" ! 0
-            l_outPath ↩ (Jm_fixPath_4__hOOOS ⟨this, l_file, l_path, l_realPath, l_cloud⟩)
+            l_outPath ↩ (Jm_fixPath_4__hOOOS__xAbFile_AbPath_AbPath_String ⟨this, l_file, l_path, l_realPath, l_cloud⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -359,19 +359,19 @@ FileUtil__m_copyToCloud_6__pOOOSZZ ← {𝕊 ⟨this, p_file, p_path, p_realPath
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_copyToCloud_2__pOO ← {𝕊 ⟨this, p_file, p_outFile⟩:
+FileUtil__m_copyToCloud_2__pOO__xAbFile_AbFile ← {𝕊 ⟨this, p_file, p_outFile⟩:
   l_file ← 0
   l_outFile ← 0
   jrval ← 0
   {𝕤
     l_file ↩ p_file
     l_outFile ↩ p_outFile
-    (Jm_copyToCloud_4__hOOZZ ⟨this, l_file, l_outFile, 0, 0⟩)
+    (Jm_copyToCloud_4__hOOZZ__xAbFile_AbFile_boolean_boolean ⟨this, l_file, l_outFile, 0, 0⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_copyToCloud_4__pOOZZ ← {𝕊 ⟨this, p_file, p_outFile, p_overwriteNewer, p_overwriteAll⟩:
+FileUtil__m_copyToCloud_4__pOOZZ__xAbFile_AbFile_boolean_boolean ← {𝕊 ⟨this, p_file, p_outFile, p_overwriteNewer, p_overwriteAll⟩:
   l_file ← 0
   l_outFile ← 0
   l_overwriteNewer ← 0
@@ -390,7 +390,7 @@ FileUtil__m_copyToCloud_4__pOOZZ ← {𝕊 ⟨this, p_file, p_outFile, p_overwri
     {𝕤
       {𝕤
         (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
-          (0 ≠ (Jnot ⟨(Jm_copyPrepare_4__hOOZZ ⟨this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll⟩)⟩)) ◶ ⟨{𝕤
+          (0 ≠ (Jnot ⟨(Jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean ⟨this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll⟩)⟩)) ◶ ⟨{𝕤
             {𝕤
               (Jm_delete_2__hII ⟨l_stringBuffer, 0, (Jm_length_0 ⟨l_stringBuffer⟩)⟩)
               {𝕤
@@ -425,7 +425,7 @@ FileUtil__m_copyToCloud_4__pOOZZ ← {𝕊 ⟨this, p_file, p_outFile, p_overwri
             jrval ↩ 0
             "jR" ! 0
           }⟩ @
-          l_dataOutputStream ↩ (Jm_getInstanceForAbFile_1__hO ⟨(DataOutputStreamFactory__s_getInstance_0 ⟨⟩), l_outFile⟩)
+          l_dataOutputStream ↩ (Jm_getInstanceForAbFile_1__hO__xAbFile ⟨(DataOutputStreamFactory__s_getInstance_0 ⟨⟩), l_outFile⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -433,7 +433,7 @@ FileUtil__m_copyToCloud_4__pOOZZ ← {𝕊 ⟨this, p_file, p_outFile, p_overwri
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_copy_2__hOO ⟨this, l_fileInputStream, l_dataOutputStream⟩)
+          (Jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream ⟨this, l_fileInputStream, l_dataOutputStream⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -465,7 +465,7 @@ FileUtil__m_copyToCloud_4__pOOZZ ← {𝕊 ⟨this, p_file, p_outFile, p_overwri
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_copyPrepare_4__pOOZZ ← {𝕊 ⟨this, p_fromFile, p_toFile, p_overwriteNewer, p_overwriteAll⟩:
+FileUtil__m_copyPrepare_4__pOOZZ__xAbFile_AbFile_boolean_boolean ← {𝕊 ⟨this, p_fromFile, p_toFile, p_overwriteNewer, p_overwriteAll⟩:
   l_fromFile ← 0
   l_toFile ← 0
   l_overwriteNewer ← 0
@@ -548,19 +548,19 @@ FileUtil__m_copyPrepare_4__pOOZZ ← {𝕊 ⟨this, p_fromFile, p_toFile, p_over
     1
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_copyFile_2__pOO ← {𝕊 ⟨this, p_fromFile, p_toFile⟩:
+FileUtil__m_copyFile_2__pOO__xAbFile_AbFile ← {𝕊 ⟨this, p_fromFile, p_toFile⟩:
   l_fromFile ← 0
   l_toFile ← 0
   jrval ← 0
   {𝕤
     l_fromFile ↩ p_fromFile
     l_toFile ↩ p_toFile
-    (Jm_copyFile_4__hOOZZ ⟨this, l_fromFile, l_toFile, 0, 0⟩)
+    (Jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean ⟨this, l_fromFile, l_toFile, 0, 0⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_copyFile_4__pOOZZ ← {𝕊 ⟨this, p_fromFile, p_toFile, p_overwriteNewer, p_overwriteAll⟩:
+FileUtil__m_copyFile_4__pOOZZ__xAbFile_AbFile_boolean_boolean ← {𝕊 ⟨this, p_fromFile, p_toFile, p_overwriteNewer, p_overwriteAll⟩:
   l_fromFile ← 0
   l_toFile ← 0
   l_overwriteNewer ← 0
@@ -615,16 +615,16 @@ FileUtil__m_copyFile_4__pOOZZ ← {𝕊 ⟨this, p_fromFile, p_toFile, p_overwri
           {𝕤
             jrval ↩ 0
             "jR" ! 0
-          }⍟(0 ≠ (Jnot ⟨(Jm_copyPrepare_4__hOOZZ ⟨this, l_fromFile, l_toFile, l_overwriteNewer, l_overwriteAll⟩)⟩)) @
-          l_dataOutputStream ↩ (Jm_getInstanceForAbFile_1__hO ⟨(DataOutputStreamFactory__s_getInstance_0 ⟨⟩), l_toFile⟩)
+          }⍟(0 ≠ (Jnot ⟨(Jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean ⟨this, l_fromFile, l_toFile, l_overwriteNewer, l_overwriteAll⟩)⟩)) @
+          l_dataOutputStream ↩ (Jm_getInstanceForAbFile_1__hO__xAbFile ⟨(DataOutputStreamFactory__s_getInstance_0 ⟨⟩), l_toFile⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_fileInputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO ⟨l_fromFile⟩)
+          l_fileInputStream ↩ (AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ⟨l_fromFile⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          (Jm_copy_2__hOO ⟨this, l_fileInputStream, l_dataOutputStream⟩)
+          (Jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream ⟨this, l_fileInputStream, l_dataOutputStream⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -685,7 +685,7 @@ FileUtil__s_getNewDirectory_1__pO ← {𝕊 ⟨p_fromFile⟩:
     (Jm_substring_2__hII ⟨l_newDirectory, l_lastIndex, (Jm_length_0 ⟨l_newDirectory⟩)⟩)
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_copyDirectoryPortion_6__pOOZZII ← {𝕊 ⟨this, p_fromDirectoryAbPath, p_toDirectoryAbPath, p_overwriteNewer, p_overwriteAll, p_current, p_total⟩:
+FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int ← {𝕊 ⟨this, p_fromDirectoryAbPath, p_toDirectoryAbPath, p_overwriteNewer, p_overwriteAll, p_current, p_total⟩:
   l_fromDirectoryAbPath ← 0
   l_toDirectoryAbPath ← 0
   l_overwriteNewer ← 0
@@ -701,7 +701,7 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII ← {𝕊 ⟨this, p_fromDirectoryAb
   l_end ← 0
   l_nextFile ← 0
   l_index ← 0
-  jfirst_N80906 ← 0
+  jfirst_N81026 ← 0
   l_path ← 0
   l_beginIndex ← 0
   l_newPath ← 0
@@ -714,13 +714,13 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII ← {𝕊 ⟨this, p_fromDirectoryAb
     l_overwriteAll ↩ p_overwriteAll
     l_current ↩ p_current
     l_total ↩ p_total
-    l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO ⟨l_fromDirectoryAbPath⟩)
+    l_file ↩ (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨l_fromDirectoryAbPath⟩)
     "jR" ! 0 = jexc
     {𝕤
       (Jthrow ⟨(Exception__new_1 ⟨(Jr_concat ⟨(Jr_str ⟨(Jr_lit ⟨"jls_4cf50ee014e062e2"⟩)⟩), (Jm_getPath_0 ⟨l_file⟩)⟩)⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jnot ⟨(Jm_isDirectory_0 ⟨l_file⟩)⟩)) @
-    l_fileList ↩ (Jm_search_2__hOZ ⟨(FileUtil__uget_directory ⟨this⟩), l_file, 1⟩)
+    l_fileList ↩ (Jm_search_2__hOZ__xAbFile_boolean ⟨(FileUtil__uget_directory ⟨this⟩), l_file, 1⟩)
     "jR" ! 0 = jexc
     l_size ↩ (Jm_size_0 ⟨l_fileList⟩)
     "jR" ! 0 = jexc
@@ -754,11 +754,11 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII ← {𝕊 ⟨this, p_fromDirectoryAb
     }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_FILE ⟨(FileUtil__uget_logConfigTypeFactory ⟨this⟩)⟩)⟩)) @
     l_nextFile ↩ 0
     l_index ↩ l_start
-    jfirst_N80906 ↩ 1
+    jfirst_N81026 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N80906)) @
-    jfirst_N80906 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N81026)) @
+    jfirst_N81026 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_end))) ◶ ⟨0, {𝕤
@@ -785,11 +785,11 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII ← {𝕊 ⟨this, p_fromDirectoryAb
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            l_toFile ↩ (AbFile__s_createAbFileFromAbPath_1__hO ⟨(AbPath__new_2 ⟨l_newPath, (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
+            l_toFile ↩ (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨(AbPath__new_2 ⟨l_newPath, (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-            (Jm_copyFile_4__hOOZZ ⟨this, l_nextFile, l_toFile, l_overwriteNewer, l_overwriteAll⟩)
+            (Jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean ⟨this, l_nextFile, l_toFile, l_overwriteNewer, l_overwriteAll⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
@@ -797,8 +797,8 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII ← {𝕊 ⟨this, p_fromDirectoryAb
           }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N80906)) @
-            jfirst_N80906 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N81026)) @
+            jfirst_N81026 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -807,7 +807,7 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII ← {𝕊 ⟨this, p_fromDirectoryAb
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_copyDirectory_2__pOO ← {𝕊 ⟨this, p_fromFile, p_to⟩:
+FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile ← {𝕊 ⟨this, p_fromFile, p_to⟩:
   l_fromFile ← 0
   l_to ← 0
   l_stringBuffer ← 0
@@ -817,7 +817,7 @@ FileUtil__m_copyDirectory_2__pOO ← {𝕊 ⟨this, p_fromFile, p_to⟩:
   l_size ← 0
   l_file ← 0
   l_index ← 0
-  jfirst_N82824 ← 0
+  jfirst_N82944 ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
@@ -852,7 +852,7 @@ FileUtil__m_copyDirectory_2__pOO ← {𝕊 ⟨this, p_fromFile, p_to⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_FILE ⟨(FileUtil__uget_logConfigTypeFactory ⟨this⟩)⟩)⟩)) @
-          l_newDirectory ↩ (FileUtil__s_getNewDirectory_1__hO ⟨l_fromFile⟩)
+          l_newDirectory ↩ (FileUtil__s_getNewDirectory_1__hO__xAbFile ⟨l_fromFile⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -865,7 +865,7 @@ FileUtil__m_copyDirectory_2__pOO ← {𝕊 ⟨this, p_fromFile, p_to⟩:
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-          }⍟(0 ≠ (Jnot ⟨(Jm_create_1__hO ⟨(FileUtil__uget_directory ⟨this⟩), l_newDirectoryAbPath⟩)⟩)) @
+          }⍟(0 ≠ (Jnot ⟨(Jm_create_1__hO__xAbPath ⟨(FileUtil__uget_directory ⟨this⟩), l_newDirectoryAbPath⟩)⟩)) @
           l_fileArray ↩ (FileWrapperUtil__s_wrapFiles_1__hU ⟨(Jm_listFiles_0 ⟨l_fromFile⟩)⟩)
           {𝕤
             "jB" ! 0
@@ -907,11 +907,11 @@ FileUtil__m_copyDirectory_2__pOO ← {𝕊 ⟨this, p_fromFile, p_to⟩:
           }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_FILE ⟨(FileUtil__uget_logConfigTypeFactory ⟨this⟩)⟩)⟩)) @
           l_file ↩ 0
           l_index ↩ 0
-          jfirst_N82824 ↩ 1
+          jfirst_N82944 ↩ 1
           {𝕤
             l_index ↩ (Ji ⟨(l_index + 1)⟩)
-          }⍟(¬ (0 ≠ jfirst_N82824)) @
-          jfirst_N82824 ↩ 0
+          }⍟(¬ (0 ≠ jfirst_N82944)) @
+          jfirst_N82944 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -926,7 +926,7 @@ FileUtil__m_copyDirectory_2__pOO ← {𝕊 ⟨this, p_fromFile, p_to⟩:
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
                   }, {𝕤
-                    (Jm_copyDirectory_2__hOU ⟨this, l_file, (AbFile__s_createAbFileFromAbPath_1__hO ⟨l_newDirectoryAbPath⟩)⟩)
+                    (Jm_copyDirectory_2__hOU ⟨this, l_file, (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨l_newDirectoryAbPath⟩)⟩)
                     {𝕤
                       "jB" ! 0
                     }⍟(jexc ≠ 0) @
@@ -939,8 +939,8 @@ FileUtil__m_copyDirectory_2__pOO ← {𝕊 ⟨this, p_fromFile, p_to⟩:
                 }⟩ @
                   {𝕤
                     l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                  }⍟(¬ (0 ≠ jfirst_N82824)) @
-                  jfirst_N82824 ↩ 0
+                  }⍟(¬ (0 ≠ jfirst_N82944)) @
+                  jfirst_N82944 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -977,7 +977,7 @@ FileUtil__m_copyDirectory_2__pOO ← {𝕊 ⟨this, p_fromFile, p_to⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_copy_2__pOO ← {𝕊 ⟨this, p_fromAbPath, p_to⟩:
+FileUtil__m_copy_2__pOO__xAbPath_AbPath ← {𝕊 ⟨this, p_fromAbPath, p_to⟩:
   l_fromAbPath ← 0
   l_to ← 0
   l_COPY ← 0
@@ -987,7 +987,7 @@ FileUtil__m_copy_2__pOO ← {𝕊 ⟨this, p_fromAbPath, p_to⟩:
   l_file ← 0
   l_fileArray ← 0
   l_index ← 0
-  jfirst_N84714 ← 0
+  jfirst_N84834 ← 0
   l_aFile ← 0
   l_e ← 0
   jrval ← 0
@@ -1036,11 +1036,11 @@ FileUtil__m_copy_2__pOO ← {𝕊 ⟨this, p_fromAbPath, p_to⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟(l_to = 0) @
-          l_fromLocationFile ↩ (AbFile__s_createAbFileFromAbPath_1__hO ⟨l_fromAbPath⟩)
+          l_fromLocationFile ↩ (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨l_fromAbPath⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          l_toLocationFile ↩ (AbFile__s_createAbFileFromAbPath_1__hO ⟨l_to⟩)
+          l_toLocationFile ↩ (AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ⟨l_to⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -1053,7 +1053,7 @@ FileUtil__m_copy_2__pOO ← {𝕊 ⟨this, p_fromAbPath, p_to⟩:
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_FILE ⟨(FileUtil__uget_logConfigTypeFactory ⟨this⟩)⟩)⟩)) @
-                (Jm_copyDirectory_2__hOO ⟨this, l_fromLocationFile, l_toLocationFile⟩)
+                (Jm_copyDirectory_2__hOO__xAbFile_AbFile ⟨this, l_fromLocationFile, l_toLocationFile⟩)
                 {𝕤
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
@@ -1075,11 +1075,11 @@ FileUtil__m_copy_2__pOO ← {𝕊 ⟨this, p_fromAbPath, p_to⟩:
                   "jB" ! 0
                 }⍟(jexc ≠ 0) @
                 l_index ↩ 0
-                jfirst_N84714 ↩ 1
+                jfirst_N84834 ↩ 1
                 {𝕤
                   l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                }⍟(¬ (0 ≠ jfirst_N84714)) @
-                jfirst_N84714 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N84834)) @
+                jfirst_N84834 ↩ 0
                 {𝕤
                   {𝕤
                     (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_fileArray⟩)⟩))) ◶ ⟨0, {𝕤
@@ -1094,25 +1094,25 @@ FileUtil__m_copy_2__pOO ← {𝕊 ⟨this, p_fromAbPath, p_to⟩:
                             "jB" ! 0
                           }⍟(jexc ≠ 0) @
                         }, {𝕤
-                          (Jm_copyDirectory_2__hOO ⟨this, l_file, l_toLocationFile⟩)
+                          (Jm_copyDirectory_2__hOO__xAbFile_AbFile ⟨this, l_file, l_toLocationFile⟩)
                           {𝕤
                             "jB" ! 0
                           }⍟(jexc ≠ 0) @
                         }⟩ @
                       }, {𝕤
-                        l_aFile ↩ (AbFile__s_createAbFileWithChild_2__hOS ⟨l_toLocationFile, (Jm_getName_0 ⟨l_file⟩)⟩)
+                        l_aFile ↩ (AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String ⟨l_toLocationFile, (Jm_getName_0 ⟨l_file⟩)⟩)
                         {𝕤
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
-                        (Jm_copyFile_2__hOO ⟨this, l_file, l_aFile⟩)
+                        (Jm_copyFile_2__hOO__xAbFile_AbFile ⟨this, l_file, l_aFile⟩)
                         {𝕤
                           "jB" ! 0
                         }⍟(jexc ≠ 0) @
                       }⟩ @
                         {𝕤
                           l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                        }⍟(¬ (0 ≠ jfirst_N84714)) @
-                        jfirst_N84714 ↩ 0
+                        }⍟(¬ (0 ≠ jfirst_N84834)) @
+                        jfirst_N84834 ↩ 0
                       1
                     }⟩ @
                   } •_while_ ⊢ 1
@@ -1130,7 +1130,7 @@ FileUtil__m_copy_2__pOO ← {𝕊 ⟨this, p_fromAbPath, p_to⟩:
             }⍟((0 ≠ (Jm_isDirectory_0 ⟨l_fromLocationFile⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isDirectory_0 ⟨l_toLocationFile⟩))}⟩ @) @
           }, {𝕤
             (0 ≠ (Jm_isDirectory_0 ⟨l_toLocationFile⟩)) ◶ ⟨{𝕤
-              (Jm_copyFile_2__hOO ⟨this, l_fromLocationFile, l_toLocationFile⟩)
+              (Jm_copyFile_2__hOO__xAbFile_AbFile ⟨this, l_fromLocationFile, l_toLocationFile⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -1165,11 +1165,11 @@ FileUtil__m_copy_2__pOO ← {𝕊 ⟨this, p_fromAbPath, p_to⟩:
                 }⍟(jexc ≠ 0) @
               }⍟(0 ≠ (Jm_contains_1__hU ⟨(LogConfigTypes__sget_LOGGING ⟨⟩), (Jgetf_FILE ⟨(FileUtil__uget_logConfigTypeFactory ⟨this⟩)⟩)⟩)) @
             }, {𝕤
-              l_file ↩ (AbFile__s_createAbFileWithChild_2__hOS ⟨l_toLocationFile, (Jm_getName_0 ⟨l_fromLocationFile⟩)⟩)
+              l_file ↩ (AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String ⟨l_toLocationFile, (Jm_getName_0 ⟨l_fromLocationFile⟩)⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              (Jm_copyFile_2__hOO ⟨this, l_fromLocationFile, l_file⟩)
+              (Jm_copyFile_2__hOO__xAbFile_AbFile ⟨this, l_fromLocationFile, l_file⟩)
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
@@ -1240,13 +1240,13 @@ FileUtil__m_copy_2__pOO ← {𝕊 ⟨this, p_fromAbPath, p_to⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_shouldSkip_2__pOA ← {𝕊 ⟨this, p_file, p_skipFiles⟩:
+FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA ← {𝕊 ⟨this, p_file, p_skipFiles⟩:
   l_file ← 0
   l_skipFiles ← 0
   l_size ← 0
   l_skipFile ← 0
   l_index ← 0
-  jfirst_N86563 ← 0
+  jfirst_N86683 ← 0
   jrval ← 0
   {𝕤
     l_file ↩ p_file
@@ -1254,11 +1254,11 @@ FileUtil__m_shouldSkip_2__pOA ← {𝕊 ⟨this, p_file, p_skipFiles⟩:
     l_size ↩ (Jr_alen ⟨l_skipFiles⟩)
     l_skipFile ↩ 0
     l_index ↩ 0
-    jfirst_N86563 ↩ 1
+    jfirst_N86683 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N86563)) @
-    jfirst_N86563 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N86683)) @
+    jfirst_N86683 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -1272,8 +1272,8 @@ FileUtil__m_shouldSkip_2__pOA ← {𝕊 ⟨this, p_file, p_skipFiles⟩:
           }⍟((Jm_compareTo_1__hS ⟨(Jm_getPath_0 ⟨l_file⟩), l_skipFile⟩) = 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N86563)) @
-            jfirst_N86563 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N86683)) @
+            jfirst_N86683 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -1288,7 +1288,7 @@ FileUtil__m_write_2__pSS ← {𝕊 ⟨this, p_filePath, p_string⟩:
   l_dataOutputStream ← 0
   l_fileInputStreamFactory ← 0
   l_fileOutputStream ← 0
-  jsave_N86975 ← 0
+  jsave_N87095 ← 0
   jrval ← 0
   {𝕤
     l_filePath ↩ p_filePath
@@ -1324,25 +1324,25 @@ FileUtil__m_write_2__pSS ← {𝕊 ⟨this, p_filePath, p_string⟩:
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
-    jsave_N86975 ↩ jexc
+    jsave_N87095 ↩ jexc
     jexc ↩ 0
-    (Jm_close_1__hO ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataOutputStream⟩)
+    (Jm_close_1__hO__xAbDataOutputStream ⟨(StreamUtil__s_getInstance_0 ⟨⟩), l_dataOutputStream⟩)
     "jR" ! 0 = jexc
     {𝕤
-      jexc ↩ jsave_N86975
+      jexc ↩ jsave_N87095
     }⍟(jexc = 0) @
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-FileUtil__m_loadFileAsList_3__pOIA ← {𝕊 ⟨this, p_file, p_max, p_byteArray1⟩:
+FileUtil__m_loadFileAsList_3__pOIA__xAbFile_int_byteA ← {𝕊 ⟨this, p_file, p_max, p_byteArray1⟩:
   l_file ← 0
   l_max ← 0
   l_byteArray1 ← 0
   l_file ↩ p_file
   l_max ↩ p_max
   l_byteArray1 ↩ p_byteArray1
-  (Jm_loadFileAsList_3__hOIA ⟨(FileUtil2__s_getInstance_0 ⟨⟩), l_file, l_max, l_byteArray1⟩)
+  (Jm_loadFileAsList_3__hOIA__xAbFile_int_byteA ⟨(FileUtil2__s_getInstance_0 ⟨⟩), l_file, l_max, l_byteArray1⟩)
 }
 # The String literals (UTF-16 code units) of this file
 Jr_deflit ⟨"jls_78a3ef91796e15ea", ⟨87, 114, 105, 116, 101, 32, 102, 105, 108, 101, 58, 32⟩⟩

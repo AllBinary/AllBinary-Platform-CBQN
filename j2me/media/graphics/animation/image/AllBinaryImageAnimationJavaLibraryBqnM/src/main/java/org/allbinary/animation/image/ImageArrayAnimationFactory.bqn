@@ -77,7 +77,7 @@ ImageArrayAnimationFactory__m_getInstance_1__pI ← {𝕊 ⟨this, p_instanceId�
     (AdjustedImageArrayAnimation__new_4 ⟨(ImageArrayAnimationFactory__uget_imageArray ⟨this⟩), (ImageArrayAnimationFactory__uget_dx ⟨this⟩), (ImageArrayAnimationFactory__uget_dy ⟨this⟩), (Jm_getOrCreateInstance_0 ⟨(ImageArrayAnimationFactory__uget_animationBehaviorFactory ⟨this⟩)⟩)⟩)
   }⟩ @
 }
-ImageArrayAnimationFactory__m_setInitialScale_1__pO ← {𝕊 ⟨this, p_scaleProperties⟩:
+ImageArrayAnimationFactory__m_setInitialScale_1__pO__xScaleProperties ← {𝕊 ⟨this, p_scaleProperties⟩:
   l_scaleProperties ← 0
   l_scaleProperties ↩ p_scaleProperties
   0

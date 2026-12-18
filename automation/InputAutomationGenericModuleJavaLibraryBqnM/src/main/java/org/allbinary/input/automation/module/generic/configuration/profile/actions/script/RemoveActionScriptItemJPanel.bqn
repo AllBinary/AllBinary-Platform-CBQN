@@ -67,18 +67,18 @@ RemoveActionScriptItemJPanel__m_initComponents_0 ← {𝕊 ⟨this⟩:
   {𝕤
     (RemoveActionScriptItemJPanel__uset_removeJButton ⟨this, (JButton__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (RemoveActionScriptItemJPanel__u_setLayout_1__hO ⟨this, (GridLayout__new_0 ⟨⟩)⟩)
+    (RemoveActionScriptItemJPanel__u_setLayout_1__hO__xGridLayout ⟨this, (GridLayout__new_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_setText_1__hS ⟨(RemoveActionScriptItemJPanel__uget_removeJButton ⟨this⟩), (Jr_str ⟨(Jr_lit ⟨"jls_e9a4157a6256a29e"⟩)⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_addActionListener_1__hO ⟨(RemoveActionScriptItemJPanel__uget_removeJButton ⟨this⟩), (RemoveActionScriptItemJPanel_1__new_1 ⟨this⟩)⟩)
+    (Jm_addActionListener_1__hO__xActionListener ⟨(RemoveActionScriptItemJPanel__uget_removeJButton ⟨this⟩), (RemoveActionScriptItemJPanel_1__new_1 ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (RemoveActionScriptItemJPanel__u_add_1__hO ⟨this, (RemoveActionScriptItemJPanel__uget_removeJButton ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   l_genericProfileAction ← 0
   jrval ← 0
@@ -121,12 +121,12 @@ RemoveActionScriptItemJPanel_1__new_1 ← {𝕊 ⟨p_jouter⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO ← {𝕊 ⟨this, p_evt⟩:
+RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO__xActionEvent ← {𝕊 ⟨this, p_evt⟩:
   l_evt ← 0
   jrval ← 0
   {𝕤
     l_evt ↩ p_evt
-    (RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU ⟨this, l_evt⟩)
+    (RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU__xActionEvent ⟨this, l_evt⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

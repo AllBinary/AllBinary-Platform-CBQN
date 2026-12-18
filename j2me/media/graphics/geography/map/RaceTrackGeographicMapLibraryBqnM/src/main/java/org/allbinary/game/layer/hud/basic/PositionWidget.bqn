@@ -78,12 +78,12 @@ PositionWidget__m_set_1__pI ← {𝕊 ⟨this, p_position⟩:
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-PositionWidget__m_paint_1__pO ← {𝕊 ⟨this, p_graphics⟩:
+PositionWidget__m_paint_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
-    (BasicHud__m_paintString_2__hOS ⟨this, l_graphics, (PositionWidget__uget_positionString ⟨this⟩)⟩)
+    (BasicHud__m_paintString_2__hOS__xGraphics_String ⟨this, l_graphics, (PositionWidget__uget_positionString ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

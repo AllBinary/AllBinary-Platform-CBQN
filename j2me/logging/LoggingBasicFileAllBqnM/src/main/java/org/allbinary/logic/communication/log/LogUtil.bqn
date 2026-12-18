@@ -63,7 +63,7 @@ LogUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogUtil__m_putL_1__pO ← {𝕊 ⟨this, p_log⟩:
+LogUtil__m_putL_1__pO__xLog ← {𝕊 ⟨this, p_log⟩:
   l_log ← 0
   l_specialMessage ← 0
   l_anyType ← 0
@@ -80,12 +80,12 @@ LogUtil__m_putL_1__pO ← {𝕊 ⟨this, p_log⟩:
     "jR" ! 0 = jexc
     l_exception ↩ (Jm_getThrowable_0 ⟨l_log⟩)
     "jR" ! 0 = jexc
-    (Jm_put_4__hSOSO ⟨this, l_specialMessage, l_anyType, l_functionName, l_exception⟩)
+    (Jm_put_4__hSOSO__xString_Any_String_Any ⟨this, l_specialMessage, l_anyType, l_functionName, l_exception⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogUtil__m_putF_3__pSOS ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName⟩:
+LogUtil__m_putF_3__pSOS__xString_Any_String ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName⟩:
   l_specialMessage ← 0
   l_anyType ← 0
   l_functionName ← 0
@@ -94,7 +94,7 @@ LogUtil__m_putF_3__pSOS ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functi
     l_specialMessage ↩ p_specialMessage
     l_anyType ↩ p_anyType
     l_functionName ↩ p_functionName
-    (FileLog__s_put_3__hSOS ⟨l_specialMessage, l_anyType, l_functionName⟩)
+    (FileLog__s_put_3__hSOS__xString_Any_String ⟨l_specialMessage, l_anyType, l_functionName⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
@@ -113,7 +113,7 @@ LogUtil__m_putFS_3__pSSS ← {𝕊 ⟨this, p_specialMessage, p_className, p_fun
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-LogUtil__m_put_4__pSOSO ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName, p_exception⟩:
+LogUtil__m_put_4__pSOSO__xString_Any_String_Any ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functionName, p_exception⟩:
   l_specialMessage ← 0
   l_anyType ← 0
   l_functionName ← 0
@@ -124,7 +124,7 @@ LogUtil__m_put_4__pSOSO ← {𝕊 ⟨this, p_specialMessage, p_anyType, p_functi
     l_anyType ↩ p_anyType
     l_functionName ↩ p_functionName
     l_exception ↩ p_exception
-    (FileLog__s_put_4__hSOSO ⟨l_specialMessage, l_anyType, l_functionName, l_exception⟩)
+    (FileLog__s_put_4__hSOSO__xString_Any_String_Throwable ⟨l_specialMessage, l_anyType, l_functionName, l_exception⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

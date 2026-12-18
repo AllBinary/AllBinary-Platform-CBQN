@@ -146,12 +146,12 @@ GlobalsValidation__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 GlobalsValidation__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-GlobalsValidation__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+GlobalsValidation__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0
 }
-GlobalsValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+GlobalsValidation__m_toXmlNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_node ← 0
   jrval ← 0
@@ -159,7 +159,7 @@ GlobalsValidation__m_toXmlNode_1__pO ← {𝕊 ⟨this, p_document⟩:
     l_document ↩ p_document
     l_node ↩ (Jm_createElement_1__hS ⟨l_document, (GlobalsData__sget_NAME ⟨⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO ⟨(StoreFrontView__new_1 ⟨(GlobalsValidation__uget_storeFrontInterface ⟨this⟩)⟩), l_document⟩)⟩)
+    (Jm_appendChild_1__hU ⟨l_node, (Jm_toXmlNode_1__hO__xDocument ⟨(StoreFrontView__new_1 ⟨(GlobalsValidation__uget_storeFrontInterface ⟨this⟩)⟩), l_document⟩)⟩)
     "jR" ! 0 = jexc
     l_node
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

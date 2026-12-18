@@ -80,7 +80,7 @@ ExceptionUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-ExceptionUtil__m_getStackTrace_1__pO ← {𝕊 ⟨this, p_e⟩:
+ExceptionUtil__m_getStackTrace_1__pO__xThrowable ← {𝕊 ⟨this, p_e⟩:
   l_e ← 0
   l_byteArrayOutputStream ← 0
   l_printStream ← 0
@@ -95,7 +95,7 @@ ExceptionUtil__m_getStackTrace_1__pO ← {𝕊 ⟨this, p_e⟩:
       "jR" ! 0 = jexc
       l_printStream ↩ (PrintStream__new_1 ⟨l_byteArrayOutputStream⟩)
       "jR" ! 0 = jexc
-      (Jm_printStackTrace_1__hO ⟨l_e, l_printStream⟩)
+      (Jm_printStackTrace_1__hO__xPrintStream ⟨l_e, l_printStream⟩)
       "jR" ! 0 = jexc
       l_output ↩ (Jm_toString_0 ⟨l_byteArrayOutputStream⟩)
       "jR" ! 0 = jexc

@@ -52,7 +52,7 @@ HardDriveController__new_1 ← {𝕊 ⟨p_data⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-HardDriveController__m_compareTo_1__pO ← {𝕊 ⟨this, p_componentInterface⟩:
+HardDriveController__m_compareTo_1__pO__xHardwareComponentInterface ← {𝕊 ⟨this, p_componentInterface⟩:
   l_componentInterface ← 0
   l_componentInterface ↩ p_componentInterface
   1

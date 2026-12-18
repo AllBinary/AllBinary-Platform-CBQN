@@ -108,7 +108,7 @@ JavaHelpSetNotifier__s_isNotified_1__pO ← {𝕊 ⟨p_helpSet⟩:
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
-    (Jm_add_1__hO ⟨(JavaHelpSetNotifier__sget_vector ⟨⟩), l_url⟩)
+    (Jm_add_1__hO__xURL ⟨(JavaHelpSetNotifier__sget_vector ⟨⟩), l_url⟩)
     "jR" ! 0 = jexc
     l_isNotified
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

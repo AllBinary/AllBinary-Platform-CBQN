@@ -71,7 +71,7 @@ MirrorImageUtil__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MirrorImageUtil__m_getImage_3__pOZZ ← {𝕊 ⟨this, p_bufferedImage, p_verticle, p_horizontal⟩:
+MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean ← {𝕊 ⟨this, p_bufferedImage, p_verticle, p_horizontal⟩:
   l_bufferedImage ← 0
   l_verticle ← 0
   l_horizontal ← 0
@@ -117,7 +117,7 @@ MirrorImageUtil__m_getImage_3__pOZZ ← {𝕊 ⟨this, p_bufferedImage, p_vertic
     l_newBufferedImage
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-MirrorImageUtil__m_getImages_3__pOZZ ← {𝕊 ⟨this, p_bufferedImage, p_verticle, p_horizontal⟩:
+MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean ← {𝕊 ⟨this, p_bufferedImage, p_verticle, p_horizontal⟩:
   l_bufferedImage ← 0
   l_verticle ← 0
   l_horizontal ← 0

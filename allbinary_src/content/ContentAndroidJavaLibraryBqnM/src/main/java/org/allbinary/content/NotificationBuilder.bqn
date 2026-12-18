@@ -58,7 +58,7 @@ NotificationBuilder__new_0 ← {𝕊 ⟨⟩:
     this
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
-NotificationBuilder__m_build_5__pOOSOO ← {𝕊 ⟨this, p_context, p_command, p_message, p_integer, p_pendingIntent⟩:
+NotificationBuilder__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent ← {𝕊 ⟨this, p_context, p_command, p_message, p_integer, p_pendingIntent⟩:
   l_context ← 0
   l_command ← 0
   l_message ← 0

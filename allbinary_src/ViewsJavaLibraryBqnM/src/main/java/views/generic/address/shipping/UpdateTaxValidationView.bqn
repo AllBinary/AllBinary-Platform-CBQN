@@ -57,7 +57,7 @@ UpdateTaxValidationView__m_isValid_0 ← {𝕊 ⟨this⟩:
   l_count ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N74074 ← 0
+  jfirst_N75202 ← 0
   l_aStreetAddress ← 0
   jrval ← 0
   {𝕤
@@ -75,11 +75,11 @@ UpdateTaxValidationView__m_isValid_0 ← {𝕊 ⟨this⟩:
         l_size ↩ (Jm_size_0 ⟨l_streetAddressList⟩)
         "jR" ! 0 = jexc
         l_index ↩ 0
-        jfirst_N74074 ↩ 1
+        jfirst_N75202 ↩ 1
         {𝕤
           l_index ↩ (Ji ⟨(l_index + 1)⟩)
-        }⍟(¬ (0 ≠ jfirst_N74074)) @
-        jfirst_N74074 ↩ 0
+        }⍟(¬ (0 ≠ jfirst_N75202)) @
+        jfirst_N75202 ↩ 0
         {𝕤
           {𝕤
             (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -92,8 +92,8 @@ UpdateTaxValidationView__m_isValid_0 ← {𝕊 ⟨this⟩:
               }⍟((Jm_compareTo_1__hS ⟨(Jm_getName_0 ⟨l_aStreetAddress⟩), (ShippingAddressData__sget_TAX ⟨⟩)⟩) = 0) @
                 {𝕤
                   l_index ↩ (Ji ⟨(l_index + 1)⟩)
-                }⍟(¬ (0 ≠ jfirst_N74074)) @
-                jfirst_N74074 ↩ 0
+                }⍟(¬ (0 ≠ jfirst_N75202)) @
+                jfirst_N75202 ↩ 0
               1
             }⟩ @
           } •_while_ ⊢ 1
@@ -118,7 +118,7 @@ UpdateTaxValidationView__m_validationInfo_0 ← {𝕊 ⟨this⟩:
 UpdateTaxValidationView__m_toValidationInfoDoc_0 ← {𝕊 ⟨this⟩:
   0
 }
-UpdateTaxValidationView__m_toValidationInfoNode_1__pO ← {𝕊 ⟨this, p_document⟩:
+UpdateTaxValidationView__m_toValidationInfoNode_1__pO__xDocument ← {𝕊 ⟨this, p_document⟩:
   l_document ← 0
   l_document ↩ p_document
   0
