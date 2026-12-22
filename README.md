@@ -26,3 +26,10 @@ Travis Berthelot travisberthelot@allbinary.com
 ## Instructions
 
 Use the instructions from https://github.com/AllBinary/AllBinary-Platform
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/MarshallLochbaum_BQNCBQN.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/MarshallLochbaum_BQNCBQN.png" width="310" alt="Marshall Lochbaum — BQN / CBQN"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/dzaima_BQNCBQN.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/dzaima_BQNCBQN.png" width="310" alt="dzaima — BQN / CBQN"></a>
+<!-- /polyglot-cards -->
