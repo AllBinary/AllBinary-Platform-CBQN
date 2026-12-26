@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input
 # jclass GameInput extends Object
-# jfield GameInput logUtil commonStrings gameKeyEventList removalGameKeyEventList isRemoveDuplicateKeyPresses
+# jfield GameInput lockObject logUtil commonStrings gameKeyEventList removalGameKeyEventList isRemoveDuplicateKeyPresses
 gameInput__sinit ← 0
 GameInput__clinit ← {𝕊 ⟨⟩:
   (gameInput__sinit ≠ 0) ◶ ⟨{𝕤
@@ -29,6 +29,8 @@ GameInput__clinit ← {𝕊 ⟨⟩:
 GameInput__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (GameInput__uset_lockObject ⟨this, (SynchObject__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (GameInput__uset_logUtil ⟨this, (LogUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (GameInput__uset_commonStrings ⟨this, (CommonStrings__s_getInstance_0 ⟨⟩)⟩)
@@ -110,14 +112,14 @@ GameInput__m_removeNonAIInputGameKeyEvents_0 ← {𝕊 ⟨this⟩:
   l_list ← 0
   l_gameKeyEvent ← 0
   l_index ← 0
-  jfirst_N69046 ← 0
+  jfirst_N68054 ← 0
   jrval ← 0
   {𝕤
     l_list ↩ (GameInput__uget_gameKeyEventList ⟨this⟩)
     l_gameKeyEvent ↩ 0
     l_index ↩ (Jm_size_0 ⟨l_list⟩)
-    jfirst_N69046 ↩ 1
-    jfirst_N69046 ↩ 0
+    jfirst_N68054 ↩ 1
+    jfirst_N68054 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -131,7 +133,7 @@ GameInput__m_removeNonAIInputGameKeyEvents_0 ← {𝕊 ⟨this⟩:
               "jB" ! 0
             }⍟(jexc ≠ 0) @
           }⍟((Jm_getSourceId_0 ⟨l_gameKeyEvent⟩) ≠ 1) @
-            jfirst_N69046 ↩ 0
+            jfirst_N68054 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -145,10 +147,10 @@ GameInput__m_update_0 ← {𝕊 ⟨this⟩:
   l_list ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N69389 ← 0
+  jfirst_N68415 ← 0
   l_anyType ← 0
   l_index2 ← 0
-  jfirst_N69452 ← 0
+  jfirst_N68478 ← 0
   jrval ← 0
   {𝕤
     l_removeList ↩ (GameInput__uget_removalGameKeyEventList ⟨this⟩)
@@ -156,11 +158,11 @@ GameInput__m_update_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨l_removeList⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N69389 ↩ 1
+    jfirst_N68415 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69389)) @
-    jfirst_N69389 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N68415)) @
+    jfirst_N68415 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -169,8 +171,8 @@ GameInput__m_update_0 ← {𝕊 ⟨this⟩:
             "jB" ! 0
           }⍟(jexc ≠ 0) @
           l_index2 ↩ (Jm_size_0 ⟨l_list⟩)
-          jfirst_N69452 ↩ 1
-          jfirst_N69452 ↩ 0
+          jfirst_N68478 ↩ 1
+          jfirst_N68478 ↩ 0
           {𝕤
             {𝕤
               (¬ (¬ ((l_index2 ↩ (Ji ⟨l_index2 - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -180,7 +182,7 @@ GameInput__m_update_0 ← {𝕊 ⟨this⟩:
                     "jB" ! 0
                   }⍟(jexc ≠ 0) @
                 }⍟(=´ ⟨(Jr_aget ⟨(Jgetf_objectArray ⟨l_list⟩), l_index2⟩), l_anyType⟩) @
-                  jfirst_N69452 ↩ 0
+                  jfirst_N68478 ↩ 0
                 1
               }⟩ @
             } •_while_ ⊢ 1
@@ -190,8 +192,8 @@ GameInput__m_update_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69389)) @
-            jfirst_N69389 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N68415)) @
+            jfirst_N68415 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

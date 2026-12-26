@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics.displayable
 # jclass MyCanvas extends Canvas implements DisplayableInterface MyCommandInterface
-# jfield MyCanvas logUtil commonStrings canvasStrings stringUtil displayInfo name childNameList commandStack commandListener paused touchME
+# jfield MyCanvas lockObject logUtil commonStrings canvasStrings stringUtil displayInfo name childNameList commandStack commandListener paused touchME
 myCanvas__sinit ← 0
 MyCanvas__clinit ← {𝕊 ⟨⟩:
   (myCanvas__sinit ≠ 0) ◶ ⟨{𝕤
@@ -29,6 +29,8 @@ MyCanvas__clinit ← {𝕊 ⟨⟩:
 MyCanvas__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (MyCanvas__uset_lockObject ⟨this, (SynchObject__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (MyCanvas__uset_logUtil ⟨this, (LogUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (MyCanvas__uset_commonStrings ⟨this, (CommonStrings__s_getInstance_0 ⟨⟩)⟩)
@@ -145,17 +147,17 @@ MyCanvas__m_removeCommand_1__pO__xCommand ← {𝕊 ⟨this, p_command⟩:
 MyCanvas__m_removeAllCommands_0 ← {𝕊 ⟨this⟩:
   l_size ← 0
   l_index ← 0
-  jfirst_N80708 ← 0
+  jfirst_N84981 ← 0
   jrval ← 0
   {𝕤
     l_size ↩ (Jm_size_0 ⟨(MyCanvas__uget_commandStack ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N80708 ↩ 1
+    jfirst_N84981 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N80708)) @
-    jfirst_N80708 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N84981)) @
+    jfirst_N84981 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -165,8 +167,8 @@ MyCanvas__m_removeAllCommands_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N80708)) @
-            jfirst_N80708 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N84981)) @
+            jfirst_N84981 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

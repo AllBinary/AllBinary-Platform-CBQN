@@ -15,6 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics
 # jclass ResizableListenerHandler extends Object
+# jfield ResizableListenerHandler lockObject
 resizableListenerHandler__sinit ← 0
 resizableListenerHandler__sv_instance ← 0
 ResizableListenerHandler__sget_instance ← {𝕊 ⟨⟩:
@@ -37,7 +38,12 @@ ResizableListenerHandler__clinit ← {𝕊 ⟨⟩:
   }⟩ @
 }
 ResizableListenerHandler__initFields ← {𝕊 ⟨this⟩:
-  0
+  jrval ← 0
+  {𝕤
+    (ResizableListenerHandler__uset_lockObject ⟨this, (Object__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
+    0
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 ResizableListenerHandler__init_0 ← {𝕊 ⟨this⟩:
   jrval ← 0

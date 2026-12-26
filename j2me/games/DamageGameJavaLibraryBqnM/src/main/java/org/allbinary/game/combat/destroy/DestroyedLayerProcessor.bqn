@@ -81,7 +81,7 @@ DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨th
   l_destroyedEvent ← 0
   l_layerInterface ← 0
   l_index ← 0
-  jfirst_N74061 ← 0
+  jfirst_N75561 ← 0
   l_layerInterfaceCanBeNull ← 0
   l_commonStrings ← 0
   jrval ← 0
@@ -98,11 +98,11 @@ DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨th
     l_destroyedEvent ↩ 0
     l_layerInterface ↩ 0
     l_index ↩ 0
-    jfirst_N74061 ↩ 1
+    jfirst_N75561 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N74061)) @
-    jfirst_N74061 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N75561)) @
+    jfirst_N75561 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -129,11 +129,15 @@ DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager ← {𝕊 ⟨th
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
+            (Jm_release_0 ⟨l_layerInterface⟩)
+            {𝕤
+              "jB" ! 0
+            }⍟(jexc ≠ 0) @
           }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N74061)) @
-            jfirst_N74061 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N75561)) @
+            jfirst_N75561 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

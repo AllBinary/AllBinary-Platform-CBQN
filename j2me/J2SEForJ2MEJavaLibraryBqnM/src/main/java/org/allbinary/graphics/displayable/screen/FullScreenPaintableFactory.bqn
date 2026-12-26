@@ -40,7 +40,7 @@ FullScreenPaintableFactory__clinit ← {𝕊 ⟨⟩:
 FullScreenPaintableFactory__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (FullScreenPaintableFactory__uset_paintable ⟨this, (NullPaintable__s_getInstance_0 ⟨⟩)⟩)
+    (FullScreenPaintableFactory__uset_paintable ⟨this, (FullScreenPaintable__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

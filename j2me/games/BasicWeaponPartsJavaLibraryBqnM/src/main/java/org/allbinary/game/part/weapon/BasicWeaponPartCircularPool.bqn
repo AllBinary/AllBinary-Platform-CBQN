@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.part.weapon
 # jclass BasicWeaponPartCircularPool extends Object
-# jfield BasicWeaponPartCircularPool basicWeaponPart
+# jfield BasicWeaponPartCircularPool lockObject basicWeaponPart
 basicWeaponPartCircularPool__sinit ← 0
 basicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL ← 0
 BasicWeaponPartCircularPool__sget_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL ← {𝕊 ⟨⟩:
@@ -40,6 +40,8 @@ BasicWeaponPartCircularPool__clinit ← {𝕊 ⟨⟩:
 BasicWeaponPartCircularPool__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (BasicWeaponPartCircularPool__uset_lockObject ⟨this, (SynchObject__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (BasicWeaponPartCircularPool__uset_basicWeaponPart ⟨this, (BasicWeaponPart__sget_NULL_BASIC_WEAPON_PART ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0

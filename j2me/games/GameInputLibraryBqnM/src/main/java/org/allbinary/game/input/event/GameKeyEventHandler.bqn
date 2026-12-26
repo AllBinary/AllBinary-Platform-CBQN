@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input.event
 # jclass GameKeyEventHandler extends Object
-# jfield GameKeyEventHandler logUtil commonStrings pressGameKeyEventHandler upGameKeyEventHandler downGameKeyEventHandler
+# jfield GameKeyEventHandler lockObject logUtil commonStrings pressGameKeyEventHandler upGameKeyEventHandler downGameKeyEventHandler
 gameKeyEventHandler__sinit ← 0
 gameKeyEventHandler__sv_instance ← 0
 GameKeyEventHandler__sget_instance ← {𝕊 ⟨⟩:
@@ -40,6 +40,8 @@ GameKeyEventHandler__clinit ← {𝕊 ⟨⟩:
 GameKeyEventHandler__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (GameKeyEventHandler__uset_lockObject ⟨this, (SynchObject__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (GameKeyEventHandler__uset_logUtil ⟨this, (LogUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (GameKeyEventHandler__uset_commonStrings ⟨this, (CommonStrings__s_getInstance_0 ⟨⟩)⟩)

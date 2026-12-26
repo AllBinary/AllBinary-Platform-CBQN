@@ -125,15 +125,15 @@ DownGameKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface ←
 DownGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_index ← 0
-  jfirst_N68254 ← 0
+  jfirst_N67870 ← 0
   l_playerGameInput ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_eventObject ↩ p_eventObject
     l_index ↩ (Jm_size_0 ⟨(DownGameKeyEventHandlerBase__uget_list ⟨this⟩)⟩)
-    jfirst_N68254 ↩ 1
-    jfirst_N68254 ↩ 0
+    jfirst_N67870 ↩ 1
+    jfirst_N67870 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -162,7 +162,7 @@ DownGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject ← {𝕊 
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N68254 ↩ 0
+            jfirst_N67870 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -413,6 +413,8 @@ DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent ← {𝕊 ⟨
       "jR" ! 0 = jexc
       (Jm_removeListener_1__hO ⟨(DestroyedEventHandler__s_getInstance_0 ⟨⟩), this⟩)
       "jR" ! 0 = jexc
+      (Jm_clear_0 ⟨(DiveAndDirectionalTrackingAI__uget_list ⟨this⟩)⟩)
+      "jR" ! 0 = jexc
     }⍟(=´ ⟨(Jm_getOwnerLayerInterface_0 ⟨this⟩), (Jm_getLayerInterface_0 ⟨l_destroyedEvent⟩)⟩) @
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

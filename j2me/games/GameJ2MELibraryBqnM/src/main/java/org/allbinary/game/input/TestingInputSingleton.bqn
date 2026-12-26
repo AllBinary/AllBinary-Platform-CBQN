@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input
 # jclass TestingInputSingleton extends AllBinaryGameLayer implements GameInputInterface
-# jfield TestingInputSingleton inputProcessorArray testInputPaintable
+# jfield TestingInputSingleton lockObject inputProcessorArray testInputPaintable
 testingInputSingleton__sinit ← 0
 testingInputSingleton__sv_instance ← 0
 TestingInputSingleton__sget_instance ← {𝕊 ⟨⟩:
@@ -40,6 +40,8 @@ TestingInputSingleton__clinit ← {𝕊 ⟨⟩:
 TestingInputSingleton__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (TestingInputSingleton__uset_lockObject ⟨this, (SynchObject__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (TestingInputSingleton__uset_inputProcessorArray ⟨this, (Jr_newArray ⟨(Jgetf_MAX ⟨(InputFactory__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (TestingInputSingleton__uset_testInputPaintable ⟨this, (NullPaintable__s_getInstance_0 ⟨⟩)⟩)
@@ -108,7 +110,7 @@ TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicAr
   l_gameKeyEvent ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N79235 ← 0
+  jfirst_N85096 ← 0
   jrval ← 0
   {𝕤
     l_allbinaryLayerManager ↩ p_allbinaryLayerManager
@@ -118,11 +120,11 @@ TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicAr
     l_size ↩ (Jm_size_0 ⟨l_list⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N79235 ↩ 1
+    jfirst_N85096 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N79235)) @
-    jfirst_N79235 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N85096)) @
+    jfirst_N85096 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -140,8 +142,8 @@ TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicAr
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N79235)) @
-            jfirst_N79235 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N85096)) @
+            jfirst_N85096 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.button
 # jclass TouchButtonFactory extends Object
-# jfield TouchButtonFactory LIST list savedList saved
+# jfield TouchButtonFactory lockObject LIST list savedList saved
 touchButtonFactory__sinit ← 0
 touchButtonFactory__sv_SINGLETON ← 0
 TouchButtonFactory__sget_SINGLETON ← {𝕊 ⟨⟩:
@@ -40,6 +40,8 @@ TouchButtonFactory__clinit ← {𝕊 ⟨⟩:
 TouchButtonFactory__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (TouchButtonFactory__uset_lockObject ⟨this, (SynchObject__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (TouchButtonFactory__uset_LIST ⟨this, (Jm_getImmutableInstance_0 ⟨(BasicArrayListUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (TouchButtonFactory__uset_list ⟨this, (TouchButtonFactory__uget_LIST ⟨this⟩)⟩)

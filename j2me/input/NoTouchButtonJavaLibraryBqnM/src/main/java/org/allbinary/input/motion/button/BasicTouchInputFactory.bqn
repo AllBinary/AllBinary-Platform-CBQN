@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.button
 # jclass BasicTouchInputFactory extends Object
-# jfield BasicTouchInputFactory logUtil SPECIAL_BUTTON_SIX SPECIAL_BUTTON_FIVE SPECIAL_BUTTON_FOUR SPECIAL_BUTTON_THREE SPECIAL_BUTTON_TWO SPECIAL_BUTTON_ONE UP LEFT RIGHT DOWN NONE initialized list
+# jfield BasicTouchInputFactory lockObject logUtil SPECIAL_BUTTON_SIX SPECIAL_BUTTON_FIVE SPECIAL_BUTTON_FOUR SPECIAL_BUTTON_THREE SPECIAL_BUTTON_TWO SPECIAL_BUTTON_ONE UP LEFT RIGHT DOWN NONE initialized list
 basicTouchInputFactory__sinit ← 0
 basicTouchInputFactory__sv_instance ← 0
 BasicTouchInputFactory__sget_instance ← {𝕊 ⟨⟩:
@@ -40,6 +40,8 @@ BasicTouchInputFactory__clinit ← {𝕊 ⟨⟩:
 BasicTouchInputFactory__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (BasicTouchInputFactory__uset_lockObject ⟨this, (SynchObject__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (BasicTouchInputFactory__uset_logUtil ⟨this, (LogUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (BasicTouchInputFactory__uset_SPECIAL_BUTTON_SIX ⟨this, (TouchButtonInput__new_2 ⟨(Ji ⟨((Jgetf_MAX ⟨(InputFactory__s_getInstance_0 ⟨⟩)⟩) - 30)⟩), (Jr_str ⟨(Jr_lit ⟨"jls_6f4ace4b8c59b17e"⟩)⟩)⟩)⟩)
@@ -148,7 +150,7 @@ BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMa
   l_list ← 0
   l_inputToGameKeyMapping ← 0
   l_index ← 0
-  jfirst_N71159 ← 0
+  jfirst_N69871 ← 0
   l_touchButtonInput ← 0
   jrval ← 0
   {𝕤
@@ -157,11 +159,11 @@ BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMa
     (Jm_putF_3__hSOS ⟨(BasicTouchInputFactory__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendint_1__hI ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (Jgetf_START ⟨(CommonLabels__s_getInstance_0 ⟨⟩)⟩)⟩), (Jm_size_0 ⟨l_list⟩)⟩)⟩), this, (Jr_str ⟨(Jr_lit ⟨"jls_98f37eb3e7d8f3f1"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_list⟩) - 1)⟩)
-    jfirst_N71159 ↩ 1
+    jfirst_N69871 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71159)) @
-    jfirst_N71159 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69871)) @
+    jfirst_N69871 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -175,8 +177,8 @@ BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMa
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71159)) @
-            jfirst_N71159 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69871)) @
+            jfirst_N69871 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

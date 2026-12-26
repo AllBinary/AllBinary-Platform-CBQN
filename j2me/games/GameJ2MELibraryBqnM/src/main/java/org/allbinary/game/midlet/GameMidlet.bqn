@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.midlet
 # jclass GameMidlet extends ProgressMidlet implements CommandListener
-# jfield GameMidlet enumerationUtil basicColorFactory features midletStrings myCommandsFactory gameStrings gameAdStateFactory gameStateFactory tsUtil DISPLAYABLE COMMAND_NAME NO_COMMAND NO_DISPLAYABLE COMMAND_ACTION PAUSE_APP_BACKGROUND UN_PAUSE_APP_BACKGROUND aboutCommandProcessor webCommandProcessor gameMidletStateFactory gameStartTimeHelper fullScreenUtil debugInterface allbinaryGameCanvasRunnableInterface thread loadGameForm isFullScreen resized startedBefore
+# jfield GameMidlet lockObject enumerationUtil basicColorFactory features midletStrings myCommandsFactory gameStrings gameAdStateFactory gameStateFactory tsUtil DISPLAYABLE COMMAND_NAME NO_COMMAND NO_DISPLAYABLE COMMAND_ACTION PAUSE_APP_BACKGROUND UN_PAUSE_APP_BACKGROUND aboutCommandProcessor webCommandProcessor gameMidletStateFactory gameStartTimeHelper fullScreenUtil debugInterface allbinaryGameCanvasRunnableInterface thread loadGameForm isFullScreen resized startedBefore
 gameMidlet__sinit ← 0
 GameMidlet__clinit ← {𝕊 ⟨⟩:
   (gameMidlet__sinit ≠ 0) ◶ ⟨{𝕤
@@ -29,6 +29,8 @@ GameMidlet__clinit ← {𝕊 ⟨⟩:
 GameMidlet__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (GameMidlet__uset_lockObject ⟨this, (SynchObject__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (GameMidlet__uset_enumerationUtil ⟨this, (EnumerationUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (GameMidlet__uset_basicColorFactory ⟨this, (BasicColorFactory__s_getInstance_0 ⟨⟩)⟩)
@@ -97,7 +99,7 @@ GameMidlet__init_1 ← {𝕊 ⟨this, p_clientInformationFactory⟩:
     "jR" ! 0 = jexc
     (Jm_init_1__hO ⟨l_progressCanvas, this⟩)
     "jR" ! 0 = jexc
-    (Jm_addListenerInterface_1__hU ⟨(GameFeatureEventHandler__s_getInstance_0 ⟨⟩), (ChangedGameFeatureListener__s_getInstance_0 ⟨⟩)⟩)
+    (Jm_addListenerInterface_1__hU__xChangedGameFeatureListener ⟨(GameFeatureEventHandler__s_getInstance_0 ⟨⟩), (ChangedGameFeatureListener__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_clear_0 ⟨(GamePersistanceSingleton__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
@@ -594,7 +596,7 @@ GameMidlet__m_commandAction_2__pOO__xCommand_Displayable ← {𝕊 ⟨this, p_co
                                                                 {𝕤
                                                                   "jB" ! 0
                                                                 }⍟(jexc ≠ 0) @
-                                                                (Jm_setStartStateHashtable_1__hU ⟨this, (Jm_get_1__hI ⟨l_keyValuePersistance, l_index⟩)⟩)
+                                                                (Jm_setStartStateHashtable_1__hU__xABHashtable ⟨this, (Jm_get_1__hI ⟨l_keyValuePersistance, l_index⟩)⟩)
                                                                 {𝕤
                                                                   "jB" ! 0
                                                                 }⍟(jexc ≠ 0) @

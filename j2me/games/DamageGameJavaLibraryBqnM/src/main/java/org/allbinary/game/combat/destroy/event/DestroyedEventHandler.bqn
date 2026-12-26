@@ -17,6 +17,16 @@
 # jclass DestroyedEventHandler extends BasicEventHandler
 # jfield DestroyedEventHandler list
 destroyedEventHandler__sinit ← 0
+destroyedEventHandler__sv_CLASS_LOCK_OBJECT ← 0
+DestroyedEventHandler__sget_CLASS_LOCK_OBJECT ← {𝕊 ⟨⟩:
+  (DestroyedEventHandler__clinit ⟨⟩)
+  destroyedEventHandler__sv_CLASS_LOCK_OBJECT
+}
+DestroyedEventHandler__sset_CLASS_LOCK_OBJECT ← {𝕊 ⟨v⟩:
+  (DestroyedEventHandler__clinit ⟨⟩)
+  destroyedEventHandler__sv_CLASS_LOCK_OBJECT ↩ v
+  v
+}
 destroyedEventHandler__sv_instance ← 0
 DestroyedEventHandler__sget_instance ← {𝕊 ⟨⟩:
   (DestroyedEventHandler__clinit ⟨⟩)
@@ -31,6 +41,7 @@ DestroyedEventHandler__clinit ← {𝕊 ⟨⟩:
   (destroyedEventHandler__sinit ≠ 0) ◶ ⟨{𝕤
     destroyedEventHandler__sinit ↩ 1
     (BasicEventHandler__clinit ⟨⟩)
+    destroyedEventHandler__sv_CLASS_LOCK_OBJECT ↩ (SynchObject__new_0 ⟨⟩)
     destroyedEventHandler__sv_instance ↩ (DestroyedEventHandler__new_0 ⟨⟩)
     0
   }, {𝕤
@@ -106,15 +117,15 @@ DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface ← {𝕊
 DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_index ← 0
-  jfirst_N74345 ← 0
+  jfirst_N76241 ← 0
   l_collidableDestroyableDamageableLayer ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_eventObject ↩ p_eventObject
     l_index ↩ (Jm_size_0 ⟨(DestroyedEventHandler__uget_list ⟨this⟩)⟩)
-    jfirst_N74345 ↩ 1
-    jfirst_N74345 ↩ 0
+    jfirst_N76241 ↩ 1
+    jfirst_N76241 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -143,7 +154,7 @@ DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨thi
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N74345 ↩ 0
+            jfirst_N76241 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

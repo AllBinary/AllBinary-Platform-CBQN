@@ -16,6 +16,16 @@
 # jpackage org.allbinary.media.audio
 # jclass AllBinaryMediaManager extends Object
 allBinaryMediaManager__sinit ← 0
+allBinaryMediaManager__sv_CLASS_LOCK_OBJECT ← 0
+AllBinaryMediaManager__sget_CLASS_LOCK_OBJECT ← {𝕊 ⟨⟩:
+  (AllBinaryMediaManager__clinit ⟨⟩)
+  allBinaryMediaManager__sv_CLASS_LOCK_OBJECT
+}
+AllBinaryMediaManager__sset_CLASS_LOCK_OBJECT ← {𝕊 ⟨v⟩:
+  (AllBinaryMediaManager__clinit ⟨⟩)
+  allBinaryMediaManager__sv_CLASS_LOCK_OBJECT ↩ v
+  v
+}
 allBinaryMediaManager__sv_THIS ← 0
 AllBinaryMediaManager__sget_THIS ← {𝕊 ⟨⟩:
   (AllBinaryMediaManager__clinit ⟨⟩)
@@ -40,6 +50,7 @@ AllBinaryMediaManager__clinit ← {𝕊 ⟨⟩:
   (allBinaryMediaManager__sinit ≠ 0) ◶ ⟨{𝕤
     allBinaryMediaManager__sinit ↩ 1
     (Object__clinit ⟨⟩)
+    allBinaryMediaManager__sv_CLASS_LOCK_OBJECT ↩ (SynchObject__new_0 ⟨⟩)
     allBinaryMediaManager__sv_THIS ↩ (Jr_str ⟨(Jr_lit ⟨"jls_5754207a68de9cb3"⟩)⟩)
     allBinaryMediaManager__sv_CREATE_PLAYER ↩ (Jr_str ⟨(Jr_lit ⟨"jls_ddeabf4d307a47a1"⟩)⟩)
     0
@@ -124,6 +135,7 @@ AllBinaryMediaManager__s_createPlayer_1__pS ← {𝕊 ⟨p_resource⟩:
   l_resource ← 0
   l_inputStream ← 0
   l_bufferedInputStream ← 0
+  jreturn_N84146 ← 0
   l_e ← 0
   l_logUtil ← 0
   l_commonString ← 0
@@ -143,7 +155,11 @@ AllBinaryMediaManager__s_createPlayer_1__pS ← {𝕊 ⟨p_resource⟩:
               {𝕤
                 "jB" ! 0
               }⍟(jexc ≠ 0) @
-              jrval ↩ (PCClipWavPlayer__new_1 ⟨l_bufferedInputStream⟩)
+              jreturn_N84146 ↩ (PCClipWavPlayer__new_1 ⟨l_bufferedInputStream⟩)
+              {𝕤
+                "jB" ! 0
+              }⍟(jexc ≠ 0) @
+              jrval ↩ jreturn_N84146
               "jR" ! 0
               "jB" ! 0
                 l_inputStream ↩ (Jm_getResourceAsStream_1__hS ⟨(ResourceUtil__s_getInstance_0 ⟨⟩), l_resource⟩)

@@ -17,10 +17,21 @@
 # jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
 # jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
 commandCurrentSelectionForm__sinit ← 0
+commandCurrentSelectionForm__sv_BUTTON_GAP ← 0
+CommandCurrentSelectionForm__sget_BUTTON_GAP ← {𝕊 ⟨⟩:
+  (CommandCurrentSelectionForm__clinit ⟨⟩)
+  commandCurrentSelectionForm__sv_BUTTON_GAP
+}
+CommandCurrentSelectionForm__sset_BUTTON_GAP ← {𝕊 ⟨v⟩:
+  (CommandCurrentSelectionForm__clinit ⟨⟩)
+  commandCurrentSelectionForm__sv_BUTTON_GAP ↩ v
+  v
+}
 CommandCurrentSelectionForm__clinit ← {𝕊 ⟨⟩:
   (commandCurrentSelectionForm__sinit ≠ 0) ◶ ⟨{𝕤
     commandCurrentSelectionForm__sinit ↩ 1
     (ScrollCurrentSelectionForm__clinit ⟨⟩)
+    commandCurrentSelectionForm__sv_BUTTON_GAP ↩ 3
     0
   }, {𝕤
     0
@@ -35,6 +46,39 @@ CommandCurrentSelectionForm__initFields ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+CommandCurrentSelectionForm__m_centeredLeft_1__pI ← {𝕊 ⟨this, p_width⟩:
+  l_width ← 0
+  l_width ↩ p_width
+  (Jidiv ⟨(Ji ⟨(-´ ⟨(Jm_getMaxX_0 ⟨(CommandCurrentSelectionForm__uget_rectangle ⟨this⟩)⟩), l_width⟩)⟩), 2⟩)
+}
+CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int ← {𝕊 ⟨this, p_index, p_item, p_dx, p_dy⟩:
+  l_index ← 0
+  l_item ← 0
+  l_dx ← 0
+  l_dy ← 0
+  l_buttonWidth ← 0
+  jrval ← 0
+  {𝕤
+    l_index ↩ p_index
+    l_item ↩ p_item
+    l_dx ↩ p_dx
+    l_dy ↩ p_dy
+    l_buttonWidth ↩ (Ji ⟨(-´ ⟨(Ji ⟨(+´ ⟨(Jm_getMinimumWidth_0 ⟨l_item⟩), (CommandCurrentSelectionForm__uget_border ⟨this⟩)⟩)⟩), (CommandCurrentSelectionForm__sget_BUTTON_GAP ⟨⟩)⟩)⟩)
+    "jR" ! 0 = jexc
+    (Ji ⟨(+´ ⟨(Ji ⟨(+´ ⟨(Ji ⟨(-´ ⟨(Jm_centeredLeft_1__hI ⟨this, l_buttonWidth⟩), l_dx⟩)⟩), (CommandCurrentSelectionForm__uget_halfBorder ⟨this⟩)⟩)⟩), (CommandCurrentSelectionForm__sget_BUTTON_GAP ⟨⟩)⟩)⟩)
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int ← {𝕊 ⟨this, p_index, p_item, p_dx, p_dy⟩:
+  l_index ← 0
+  l_item ← 0
+  l_dx ← 0
+  l_dy ← 0
+  l_index ↩ p_index
+  l_item ↩ p_item
+  l_dx ↩ p_dx
+  l_dy ↩ p_dy
+  (Jm_centeredLeft_1__hU ⟨this, (Ji ⟨(+´ ⟨(Jm_getMinimumWidth_0 ⟨l_item⟩), (CommandCurrentSelectionForm__uget_border ⟨this⟩)⟩)⟩)⟩)
 }
 CommandCurrentSelectionForm__init_6 ← {𝕊 ⟨this, p_title, p_items, p_border, p_moveForSmallScreen, p_backgroundBasicColor, p_foregroundBasicColor⟩:
   l_title ← 0
@@ -87,15 +131,15 @@ CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨t
 CommandCurrentSelectionForm__m_initAnimations_0 ← {𝕊 ⟨this⟩:
   l_nullAnimation ← 0
   l_index ← 0
-  jfirst_N75437 ← 0
-  jfirst_N75551 ← 0
+  jfirst_N78823 ← 0
+  jfirst_N78937 ← 0
   jrval ← 0
   {𝕤
     l_nullAnimation ↩ (Jm_getInstance_1__hI ⟨(NullAnimationFactory__s_getFactoryInstance_0 ⟨⟩), 0⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Jr_alen ⟨(CommandCurrentSelectionForm__uget_selectedAnimationArray ⟨this⟩)⟩)
-    jfirst_N75437 ↩ 1
-    jfirst_N75437 ↩ 0
+    jfirst_N78823 ↩ 1
+    jfirst_N78823 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -103,15 +147,15 @@ CommandCurrentSelectionForm__m_initAnimations_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N75437 ↩ 0
+            jfirst_N78823 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
     } _jtryb @
     "jR" ! 0 = jexc
     l_index ↩ (Jr_alen ⟨(CommandCurrentSelectionForm__uget_unSelectedAnimationArray ⟨this⟩)⟩)
-    jfirst_N75551 ↩ 1
-    jfirst_N75551 ↩ 0
+    jfirst_N78937 ↩ 1
+    jfirst_N78937 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -119,7 +163,7 @@ CommandCurrentSelectionForm__m_initAnimations_0 ← {𝕊 ⟨this⟩:
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N75551 ↩ 0
+            jfirst_N78937 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -131,13 +175,13 @@ CommandCurrentSelectionForm__m_initAnimations_0 ← {𝕊 ⟨this⟩:
 CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA ← {𝕊 ⟨this, p_items⟩:
   l_items ← 0
   l_index ← 0
-  jfirst_N75690 ← 0
+  jfirst_N79076 ← 0
   jrval ← 0
   {𝕤
     l_items ↩ p_items
     l_index ↩ (Jr_alen ⟨l_items⟩)
-    jfirst_N75690 ↩ 1
-    jfirst_N75690 ↩ 0
+    jfirst_N79076 ↩ 1
+    jfirst_N79076 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -145,7 +189,7 @@ CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA ← {𝕊 ⟨this, p
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N75690 ↩ 0
+            jfirst_N79076 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -178,7 +222,7 @@ CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem ← {𝕊 ⟨this
     "jR" ! 0 = jexc
     l_height ↩ (Jm_getMinimumHeight_0 ⟨l_item⟩)
     "jR" ! 0 = jexc
-    l_adjustedBorder ↩ 3
+    l_adjustedBorder ↩ (CommandCurrentSelectionForm__sget_BUTTON_GAP ⟨⟩)
     l_offset ↩ (Ji ⟨(0 - (Ji ⟨(+´ ⟨(CommandCurrentSelectionForm__uget_halfBorder ⟨this⟩), l_adjustedBorder⟩)⟩))⟩)
     l_rectWidth ↩ (Ji ⟨(-´ ⟨(Ji ⟨(+´ ⟨l_width, (CommandCurrentSelectionForm__uget_border ⟨this⟩)⟩)⟩), l_adjustedBorder⟩)⟩)
     l_rectHeight ↩ (Ji ⟨(-´ ⟨(Ji ⟨(+´ ⟨l_height, (CommandCurrentSelectionForm__uget_border ⟨this⟩)⟩)⟩), l_adjustedBorder⟩)⟩)
@@ -204,14 +248,14 @@ CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA ← {�
   l_graphics ← 0
   l_items ← 0
   l_index ← 0
-  jfirst_N76875 ← 0
+  jfirst_N80273 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
     l_items ↩ p_items
     l_index ↩ (Jr_alen ⟨l_items⟩)
-    jfirst_N76875 ↩ 1
-    jfirst_N76875 ↩ 0
+    jfirst_N80273 ↩ 1
+    jfirst_N80273 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -223,7 +267,7 @@ CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA ← {�
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N76875 ↩ 0
+            jfirst_N80273 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -257,7 +301,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem ← {𝕊 ⟨t
     "jR" ! 0 = jexc
     l_height ↩ (Jm_getMinimumHeight_0 ⟨l_item⟩)
     "jR" ! 0 = jexc
-    l_adjustedBorder ↩ 3
+    l_adjustedBorder ↩ (CommandCurrentSelectionForm__sget_BUTTON_GAP ⟨⟩)
     l_offset ↩ (Ji ⟨(0 - (Ji ⟨(+´ ⟨(CommandCurrentSelectionForm__uget_halfBorder ⟨this⟩), l_adjustedBorder⟩)⟩))⟩)
     l_rectWidth ↩ (Ji ⟨(-´ ⟨(Ji ⟨(+´ ⟨l_width, (CommandCurrentSelectionForm__uget_border ⟨this⟩)⟩)⟩), l_adjustedBorder⟩)⟩)
     l_rectHeight ↩ (Ji ⟨(-´ ⟨(Ji ⟨(+´ ⟨l_height, (CommandCurrentSelectionForm__uget_border ⟨this⟩)⟩)⟩), l_adjustedBorder⟩)⟩)

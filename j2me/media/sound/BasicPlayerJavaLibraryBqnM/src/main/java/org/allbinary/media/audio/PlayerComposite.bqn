@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
 # jclass PlayerComposite extends Object implements Controllable Player
-# jfield PlayerComposite logUtil commonStrings player timeElapsedHelper gameTickTimeDelayHelper
+# jfield PlayerComposite lockObject logUtil commonStrings player timeElapsedHelper gameTickTimeDelayHelper
 playerComposite__sinit ← 0
 PlayerComposite__clinit ← {𝕊 ⟨⟩:
   (playerComposite__sinit ≠ 0) ◶ ⟨{𝕤
@@ -29,6 +29,8 @@ PlayerComposite__clinit ← {𝕊 ⟨⟩:
 PlayerComposite__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (PlayerComposite__uset_lockObject ⟨this, (Object__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (PlayerComposite__uset_logUtil ⟨this, (LogUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (PlayerComposite__uset_commonStrings ⟨this, (CommonStrings__s_getInstance_0 ⟨⟩)⟩)
@@ -174,16 +176,19 @@ PlayerComposite__m_setLoopCount_1__pI ← {𝕊 ⟨this, p_count⟩:
 }
 PlayerComposite__m_setMediaTime_1__pL ← {𝕊 ⟨this, p_now⟩:
   l_now ← 0
+  jreturn_N79069 ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_now ↩ p_now
+    jreturn_N79069 ↩ (Jm_setMediaTime_1__hL ⟨(PlayerComposite__uget_player ⟨this⟩), l_now⟩)
     {𝕤
       {𝕤
-        1 ◶ ⟨0, {𝕤
-          jrval ↩ (Jm_setMediaTime_1__hL ⟨(PlayerComposite__uget_player ⟨this⟩), l_now⟩)
+        (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
+          jrval ↩ jreturn_N79069
           "jR" ! 0
           "jB" ! 0
+            jreturn_N79069 ↩ (Jm_setMediaTime_1__hL ⟨(PlayerComposite__uget_player ⟨this⟩), l_now⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

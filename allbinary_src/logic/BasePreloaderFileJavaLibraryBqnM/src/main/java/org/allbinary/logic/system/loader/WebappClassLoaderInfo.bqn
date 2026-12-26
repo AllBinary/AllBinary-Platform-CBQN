@@ -16,6 +16,16 @@
 # jpackage org.allbinary.logic.system.loader
 # jclass WebappClassLoaderInfo extends Object
 webappClassLoaderInfo__sinit ← 0
+webappClassLoaderInfo__sv_CLASS_LOCK_OBJECT ← 0
+WebappClassLoaderInfo__sget_CLASS_LOCK_OBJECT ← {𝕊 ⟨⟩:
+  (WebappClassLoaderInfo__clinit ⟨⟩)
+  webappClassLoaderInfo__sv_CLASS_LOCK_OBJECT
+}
+WebappClassLoaderInfo__sset_CLASS_LOCK_OBJECT ← {𝕊 ⟨v⟩:
+  (WebappClassLoaderInfo__clinit ⟨⟩)
+  webappClassLoaderInfo__sv_CLASS_LOCK_OBJECT ↩ v
+  v
+}
 webappClassLoaderInfo__sv_classLoader ← 0
 WebappClassLoaderInfo__sget_classLoader ← {𝕊 ⟨⟩:
   (WebappClassLoaderInfo__clinit ⟨⟩)
@@ -30,6 +40,7 @@ WebappClassLoaderInfo__clinit ← {𝕊 ⟨⟩:
   (webappClassLoaderInfo__sinit ≠ 0) ◶ ⟨{𝕤
     webappClassLoaderInfo__sinit ↩ 1
     (Object__clinit ⟨⟩)
+    webappClassLoaderInfo__sv_CLASS_LOCK_OBJECT ↩ (SynchObject__new_0 ⟨⟩)
     webappClassLoaderInfo__sv_classLoader ↩ (Jgetf_NULL_OBJECT ⟨(NullUtil__s_getInstance_0 ⟨⟩)⟩)
     0
   }, {𝕤

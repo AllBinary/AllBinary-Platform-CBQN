@@ -68,16 +68,19 @@ NullGameCanvas__initFields ← {𝕊 ⟨this⟩:
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 NullGameCanvas__s_createNull_0 ← {𝕊 ⟨⟩:
+  jreturn_N89207 ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     (NullGameCanvas__clinit ⟨⟩)
+    jreturn_N89207 ↩ (NullGameCanvas__new_1 ⟨(AllBinaryGameLayerManager__s_getNullInstance_0 ⟨⟩)⟩)
     {𝕤
       {𝕤
-        1 ◶ ⟨0, {𝕤
-          jrval ↩ (NullGameCanvas__new_1 ⟨(AllBinaryGameLayerManager__s_getNullInstance_0 ⟨⟩)⟩)
+        (¬ (jexc ≠ 0)) ◶ ⟨0, {𝕤
+          jrval ↩ jreturn_N89207
           "jR" ! 0
           "jB" ! 0
+            jreturn_N89207 ↩ (NullGameCanvas__new_1 ⟨(AllBinaryGameLayerManager__s_getNullInstance_0 ⟨⟩)⟩)
           1
         }⟩ @
       } •_while_ ⊢ 1

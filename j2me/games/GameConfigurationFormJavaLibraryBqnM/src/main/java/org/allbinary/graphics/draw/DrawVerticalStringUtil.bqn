@@ -77,11 +77,12 @@ DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String ← {𝕊 �
   l_string ← 0
   l_openGLFeatureUtil ← 0
   l_font ← 0
+  l_isExact ← 0
   l_size ← 0
   l_aChar ← 0
   l_offsetXArray ← 0
   l_index ← 0
-  jfirst_N69181 ← 0
+  jfirst_N69523 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
@@ -93,16 +94,21 @@ DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String ← {𝕊 �
     (DrawVerticalStringUtil__uset_charHeight ⟨this, (Jm_getHeight_0 ⟨l_font⟩)⟩)
     "jR" ! 0 = jexc
     (DrawVerticalStringUtil__uset_offsetY ⟨this, 0⟩)
-    (0 ≠ (J2MEUtil__s_isHTML_0 ⟨⟩)) ◶ ⟨{𝕤
-      {𝕤
-        (DrawVerticalStringUtil__uset_charHeight ⟨this, (Ji ⟨((DrawVerticalStringUtil__uget_charHeight ⟨this⟩) + 2)⟩)⟩)
-        (0 ≠ (AndroidUtil__s_isAndroid_0 ⟨⟩)) ◶ ⟨{𝕤
-          (DrawVerticalStringUtil__uset_offsetY ⟨this, (Ji ⟨(2 + (Jidiv ⟨(Ji ⟨(Jr_imul ⟨(DrawVerticalStringUtil__uget_charHeight ⟨this⟩), 2⟩)⟩), 3⟩))⟩)⟩)
-        }, {𝕤
-        }⟩ @
-      }⍟(0 ≠ (Jm_isAnyThreed_0 ⟨l_openGLFeatureUtil⟩)) @
+    l_isExact ↩ (Jnot ⟨(TextAnimation__s_isFontTextureOffset_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
+    (0 ≠ l_isExact) ◶ ⟨{𝕤
+      (0 ≠ (J2MEUtil__s_isHTML_0 ⟨⟩)) ◶ ⟨{𝕤
+        {𝕤
+          (DrawVerticalStringUtil__uset_charHeight ⟨this, (Ji ⟨((DrawVerticalStringUtil__uget_charHeight ⟨this⟩) + 2)⟩)⟩)
+          (0 ≠ (AndroidUtil__s_isAndroid_0 ⟨⟩)) ◶ ⟨{𝕤
+            (DrawVerticalStringUtil__uset_offsetY ⟨this, (Ji ⟨(2 + (Jidiv ⟨(Ji ⟨(Jr_imul ⟨(DrawVerticalStringUtil__uget_charHeight ⟨this⟩), 2⟩)⟩), 3⟩))⟩)⟩)
+          }, {𝕤
+          }⟩ @
+        }⍟(0 ≠ (Jm_isAnyThreed_0 ⟨l_openGLFeatureUtil⟩)) @
+      }, {𝕤
+        (DrawVerticalStringUtil__uset_charHeight ⟨this, (Ji ⟨((DrawVerticalStringUtil__uget_charHeight ⟨this⟩) + 1)⟩)⟩)
+      }⟩ @
     }, {𝕤
-      (DrawVerticalStringUtil__uset_charHeight ⟨this, (Ji ⟨((DrawVerticalStringUtil__uget_charHeight ⟨this⟩) + 1)⟩)⟩)
     }⟩ @
     l_size ↩ (Jm_length_0 ⟨l_string⟩)
     "jR" ! 0 = jexc
@@ -110,11 +116,11 @@ DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String ← {𝕊 �
     l_offsetXArray ↩ (Jr_newArray ⟨l_size⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨(l_size - 1)⟩)
-    jfirst_N69181 ↩ 1
+    jfirst_N69523 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69181)) @
-    jfirst_N69181 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N69523)) @
+    jfirst_N69523 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -122,16 +128,23 @@ DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String ← {𝕊 �
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-          {𝕤
-            (Jr_aset ⟨l_offsetXArray, l_index, (Jidiv ⟨(Jm_charWidth_1__hC ⟨l_font, l_aChar⟩), 2⟩)⟩)
+          (0 ≠ l_isExact) ◶ ⟨{𝕤
+            {𝕤
+              (Jr_aset ⟨l_offsetXArray, l_index, (Jidiv ⟨(Jm_charWidth_1__hC ⟨l_font, l_aChar⟩), 2⟩)⟩)
+              {𝕤
+                "jB" ! 0
+              }⍟(jexc ≠ 0) @
+            }⍟(0 ≠ (Jm_isAnyThreed_0 ⟨l_openGLFeatureUtil⟩)) @
+          }, {𝕤
+            (Jr_aset ⟨l_offsetXArray, l_index, (Ji ⟨(0 - (Jishr ⟨(Jm_charWidth_1__hC ⟨l_font, l_aChar⟩), 1⟩))⟩)⟩)
             {𝕤
               "jB" ! 0
             }⍟(jexc ≠ 0) @
-          }⍟(0 ≠ (Jm_isAnyThreed_0 ⟨l_openGLFeatureUtil⟩)) @
+          }⟩ @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69181)) @
-            jfirst_N69181 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N69523)) @
+            jfirst_N69523 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -150,7 +163,7 @@ DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int 
   l_size ← 0
   l_aChar ← 0
   l_index ← 0
-  jfirst_N69573 ← 0
+  jfirst_N70012 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
@@ -162,11 +175,11 @@ DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int 
     "jR" ! 0 = jexc
     l_aChar ↩ 0
     l_index ↩ (Ji ⟨(l_size - 1)⟩)
-    jfirst_N69573 ↩ 1
+    jfirst_N70012 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N69573)) @
-    jfirst_N69573 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70012)) @
+    jfirst_N70012 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -180,8 +193,8 @@ DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int 
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N69573)) @
-            jfirst_N69573 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70012)) @
+            jfirst_N70012 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -237,7 +250,7 @@ DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int
   l_y ← 0
   l_extraLines ← 0
   l_index ← 0
-  jfirst_N70517 ← 0
+  jfirst_N70956 ← 0
   l_string ← 0
   l_width ← 0
   l_minTotalLines ← 0
@@ -254,11 +267,11 @@ DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int
     l_y ↩ p_y
     l_extraLines ↩ 0
     l_index ↩ 0
-    jfirst_N70517 ↩ 1
+    jfirst_N70956 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N70517)) @
-    jfirst_N70517 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70956)) @
+    jfirst_N70956 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (<´ ⟨l_index, (Jr_alen ⟨l_stringArray⟩)⟩))) ◶ ⟨0, {𝕤
@@ -322,8 +335,8 @@ DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int
           }⍟(≠´ ⟨l_string, (DrawVerticalStringUtil__uget_EMPTY_STRING ⟨this⟩)⟩) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N70517)) @
-            jfirst_N70517 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70956)) @
+            jfirst_N70956 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

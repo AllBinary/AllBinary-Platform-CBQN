@@ -73,7 +73,7 @@ AllBinaryLayer__init_3 ← {𝕊 ⟨this, p_name, p_rectangle, p_viewPosition⟩
     "jR" ! 0 = jexc
     (AllBinaryLayer__initFields ⟨this⟩)
     l_localName ↩ 0
-    l_localName ↩ (Jm_toString_0 ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), l_name⟩), (Jgetf_COLON ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Integer__s_toHexString_1__hI ⟨(Jm_hashCode_1__hO ⟨(TsUtil__s_getInstance_0 ⟨⟩), this⟩)⟩)⟩)⟩)
+    l_localName ↩ (Jm_toString_0 ⟨(Jm_append_1__hU ⟨(Jm_append_1__hS ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), l_name⟩), (Jgetf_COLON ⟨(CommonSeps__s_getInstance_0 ⟨⟩)⟩)⟩), (Integer__s_toHexString_1__hI ⟨(Jm_hashCode_1__hO ⟨(TsUtil__s_getInstance_0 ⟨⟩), this⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (AllBinaryLayer__uset_name ⟨this, l_localName⟩)
     l_point ↩ (Jm_getPoint_0 ⟨l_rectangle⟩)
@@ -177,6 +177,9 @@ AllBinaryLayer__m_paintThreed_1__pO__xGraphics ← {𝕊 ⟨this, p_graphics⟩:
   l_graphics ↩ p_graphics
   0
 }
+AllBinaryLayer__m_release_0 ← {𝕊 ⟨this⟩:
+  0
+}
 AllBinaryLayer__m_getX2_0 ← {𝕊 ⟨this⟩:
   (Ji ⟨(+´ ⟨(Jm_getXP_0 ⟨this⟩), (Jm_getWidth_0 ⟨this⟩)⟩)⟩)
 }
@@ -261,7 +264,7 @@ AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker ← {𝕊 ⟨this, p_string
     "jR" ! 0 = jexc
     (Jm_append_1__hS ⟨l_stringBuffer, (Jgetf_COLON ⟨l_commonSeps⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_append_1 ⟨l_stringBuffer, (Jr_strOf ⟨(AllBinaryLayer__sget_TYPE ⟨⟩)⟩)⟩)
+    (Jm_append_1__hO ⟨l_stringBuffer, (AllBinaryLayer__sget_TYPE ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_appendint_1__hI ⟨l_stringBuffer, (Jm_getType_0 ⟨this⟩)⟩)
     "jR" ! 0 = jexc

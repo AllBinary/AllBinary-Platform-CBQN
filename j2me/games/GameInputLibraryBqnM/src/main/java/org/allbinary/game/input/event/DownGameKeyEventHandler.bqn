@@ -98,17 +98,17 @@ DownGameKeyEventHandler__new_0 ← {𝕊 ⟨⟩:
 }
 DownGameKeyEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨this⟩:
   l_index ← 0
-  jfirst_N67439 ← 0
+  jfirst_N67156 ← 0
   jrval ← 0
   {𝕤
     (DownGameKeyEventHandlerBase__m_removeAllListeners_0 ⟨this⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jr_alen ⟨(DownGameKeyEventHandler__sget_instanceArray ⟨⟩)⟩) - 1)⟩)
-    jfirst_N67439 ↩ 1
+    jfirst_N67156 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N67439)) @
-    jfirst_N67439 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N67156)) @
+    jfirst_N67156 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -118,8 +118,8 @@ DownGameKeyEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N67439)) @
-            jfirst_N67439 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N67156)) @
+            jfirst_N67156 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -131,18 +131,18 @@ DownGameKeyEventHandler__m_removeAllListeners_0 ← {𝕊 ⟨this⟩:
 DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   l_index ← 0
-  jfirst_N67640 ← 0
+  jfirst_N67357 ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
     (DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jr_alen ⟨(DownGameKeyEventHandler__sget_instanceArray ⟨⟩)⟩) - 1)⟩)
-    jfirst_N67640 ↩ 1
+    jfirst_N67357 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N67640)) @
-    jfirst_N67640 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N67357)) @
+    jfirst_N67357 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -152,8 +152,8 @@ DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInt
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N67640)) @
-            jfirst_N67640 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N67357)) @
+            jfirst_N67357 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -165,18 +165,18 @@ DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInt
 DownGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface ← {𝕊 ⟨this, p_eventListenerInterface⟩:
   l_eventListenerInterface ← 0
   l_index ← 0
-  jfirst_N67872 ← 0
+  jfirst_N67597 ← 0
   jrval ← 0
   {𝕤
     l_eventListenerInterface ↩ p_eventListenerInterface
     (DownGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface ⟨this, l_eventListenerInterface⟩)
     "jR" ! 0 = jexc
     l_index ↩ (Ji ⟨((Jr_alen ⟨(DownGameKeyEventHandler__sget_instanceArray ⟨⟩)⟩) - 1)⟩)
-    jfirst_N67872 ↩ 1
+    jfirst_N67597 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N67872)) @
-    jfirst_N67872 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N67597)) @
+    jfirst_N67597 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -186,8 +186,8 @@ DownGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface ← {�
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N67872)) @
-            jfirst_N67872 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N67597)) @
+            jfirst_N67597 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

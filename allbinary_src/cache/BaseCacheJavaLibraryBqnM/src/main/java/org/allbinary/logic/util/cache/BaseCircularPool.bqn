@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.util.cache
 # jclass BaseCircularPool extends Object
-# jfield BaseCircularPool circularIndexUtil OBJECT_ARRAY
+# jfield BaseCircularPool lockObject circularIndexUtil OBJECT_ARRAY
 baseCircularPool__sinit ← 0
 BaseCircularPool__clinit ← {𝕊 ⟨⟩:
   (baseCircularPool__sinit ≠ 0) ◶ ⟨{𝕤
@@ -29,6 +29,8 @@ BaseCircularPool__clinit ← {𝕊 ⟨⟩:
 BaseCircularPool__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (BaseCircularPool__uset_lockObject ⟨this, (Object__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (BaseCircularPool__uset_circularIndexUtil ⟨this, (CircularIndexUtil__sget_NULL_CIRCULAR_INDEX_UTIL ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (BaseCircularPool__uset_OBJECT_ARRAY ⟨this, (Jgetf_NULL_OBJECT_ARRAY ⟨(NullUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
@@ -70,7 +72,7 @@ BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface ← {𝕊 ⟨th
   l_allBinaryObjectFactoryInterface ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N66710 ← 0
+  jfirst_N66369 ← 0
   jrval ← 0
   {𝕤
     l_allBinaryObjectFactoryInterface ↩ p_allBinaryObjectFactoryInterface
@@ -79,11 +81,11 @@ BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface ← {𝕊 ⟨th
     l_size ↩ (Jm_getSize_0 ⟨(BaseCircularPool__uget_circularIndexUtil ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N66710 ↩ 1
+    jfirst_N66369 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N66710)) @
-    jfirst_N66710 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N66369)) @
+    jfirst_N66369 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -93,8 +95,8 @@ BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface ← {𝕊 ⟨th
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N66710)) @
-            jfirst_N66710 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N66369)) @
+            jfirst_N66369 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

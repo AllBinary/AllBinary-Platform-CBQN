@@ -78,13 +78,17 @@ ExceptionUtil__m_getStackTrace_1__pO__xThrowable ← {𝕊 ⟨this, p_e⟩:
   jrval ← 0
   {𝕤
     l_e ↩ p_e
-    l_bs ↩ (ByteArrayOutputStream__new_0 ⟨⟩)
-    "jR" ! 0 = jexc
-    (Jm_printStackTrace_0 ⟨l_e⟩)
-    "jR" ! 0 = jexc
-    l_output ↩ (Jm_toString_0 ⟨l_bs⟩)
-    "jR" ! 0 = jexc
-    (Jr_newString1 ⟨l_output⟩)
+    (l_e ≠ 0) ◶ ⟨{𝕤
+      (ExceptionUtil__uget_NONE ⟨this⟩)
+    }, {𝕤
+      l_bs ↩ (ByteArrayOutputStream__new_0 ⟨⟩)
+      "jR" ! 0 = jexc
+      (Jm_printStackTrace_0 ⟨l_e⟩)
+      "jR" ! 0 = jexc
+      l_output ↩ (Jm_toString_0 ⟨l_bs⟩)
+      "jR" ! 0 = jexc
+      (Jr_newString1 ⟨l_output⟩)
+    }⟩ @
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 # The String literals (UTF-16 code units) of this file

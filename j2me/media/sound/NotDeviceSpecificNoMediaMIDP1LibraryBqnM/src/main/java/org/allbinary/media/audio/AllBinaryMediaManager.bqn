@@ -16,6 +16,16 @@
 # jpackage org.allbinary.media.audio
 # jclass AllBinaryMediaManager extends Object
 allBinaryMediaManager__sinit ← 0
+allBinaryMediaManager__sv_CLASS_LOCK_OBJECT ← 0
+AllBinaryMediaManager__sget_CLASS_LOCK_OBJECT ← {𝕊 ⟨⟩:
+  (AllBinaryMediaManager__clinit ⟨⟩)
+  allBinaryMediaManager__sv_CLASS_LOCK_OBJECT
+}
+AllBinaryMediaManager__sset_CLASS_LOCK_OBJECT ← {𝕊 ⟨v⟩:
+  (AllBinaryMediaManager__clinit ⟨⟩)
+  allBinaryMediaManager__sv_CLASS_LOCK_OBJECT ↩ v
+  v
+}
 allBinaryMediaManager__sv_THIS ← 0
 AllBinaryMediaManager__sget_THIS ← {𝕊 ⟨⟩:
   (AllBinaryMediaManager__clinit ⟨⟩)
@@ -30,6 +40,7 @@ AllBinaryMediaManager__clinit ← {𝕊 ⟨⟩:
   (allBinaryMediaManager__sinit ≠ 0) ◶ ⟨{𝕤
     allBinaryMediaManager__sinit ↩ 1
     (Object__clinit ⟨⟩)
+    allBinaryMediaManager__sv_CLASS_LOCK_OBJECT ↩ (SynchObject__new_0 ⟨⟩)
     allBinaryMediaManager__sv_THIS ↩ (Jr_str ⟨(Jr_lit ⟨"jls_d294f60cd998c232"⟩)⟩)
     0
   }, {𝕤

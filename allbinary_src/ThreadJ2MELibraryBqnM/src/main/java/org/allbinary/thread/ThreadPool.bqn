@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.thread
 # jclass ThreadPool extends Object
-# jfield ThreadPool logUtil commonStrings NULL_RUNNABLE threadPoolStrings threadObjectUtil poolName priority isAlive taskQueue threadID numThreads runningTask
+# jfield ThreadPool lockObject logUtil commonStrings NULL_RUNNABLE threadPoolStrings threadObjectUtil poolName priority isAlive taskQueue threadID numThreads runningTask
 threadPool__sinit ← 0
 threadPool__sv_ROOT_NAME ← 0
 ThreadPool__sget_ROOT_NAME ← {𝕊 ⟨⟩:
@@ -51,6 +51,8 @@ ThreadPool__clinit ← {𝕊 ⟨⟩:
 ThreadPool__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (ThreadPool__uset_lockObject ⟨this, (Object__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (ThreadPool__uset_logUtil ⟨this, (LogUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (ThreadPool__uset_commonStrings ⟨this, (CommonStrings__s_getInstance_0 ⟨⟩)⟩)
@@ -100,7 +102,7 @@ ThreadPool__new_3 ← {𝕊 ⟨p_poolName, p_numThreads, p_priority⟩:
 ThreadPool__m_init_0 ← {𝕊 ⟨this⟩:
   l_pooledThread ← 0
   l_i ← 0
-  jfirst_N70721 ← 0
+  jfirst_N68054 ← 0
   jrval ← 0
   {𝕤
     {𝕤
@@ -109,11 +111,11 @@ ThreadPool__m_init_0 ← {𝕊 ⟨this⟩:
       "jR" ! 0 = jexc
       l_pooledThread ↩ 0
       l_i ↩ 0
-      jfirst_N70721 ↩ 1
+      jfirst_N68054 ↩ 1
       {𝕤
         l_i ↩ (Ji ⟨(l_i + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N70721)) @
-      jfirst_N70721 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N68054)) @
+      jfirst_N68054 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (<´ ⟨l_i, (ThreadPool__uget_numThreads ⟨this⟩)⟩))) ◶ ⟨0, {𝕤
@@ -131,8 +133,8 @@ ThreadPool__m_init_0 ← {𝕊 ⟨this⟩:
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_i ↩ (Ji ⟨(l_i + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N70721)) @
-              jfirst_N70721 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N68054)) @
+              jfirst_N68054 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -156,7 +158,7 @@ ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable ← {𝕊 ⟨this, p_
   l_runnable ← 0
   l_lowerPriorityRunnable ← 0
   l_index ← 0
-  jfirst_N71167 ← 0
+  jfirst_N68500 ← 0
   jrval ← 0
   {𝕤
     l_task ↩ p_task
@@ -170,11 +172,11 @@ ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable ← {𝕊 ⟨this, p_
       l_runnable ↩ 0
       l_lowerPriorityRunnable ↩ (Jgetf_NULL_PRIORITY_RUNNABLE ⟨(ThreadPool__uget_threadObjectUtil ⟨this⟩)⟩)
       l_index ↩ 0
-      jfirst_N71167 ↩ 1
+      jfirst_N68500 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N71167)) @
-      jfirst_N71167 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N68500)) @
+      jfirst_N68500 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -188,8 +190,8 @@ ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable ← {𝕊 ⟨this, p_
             }⍟(>´ ⟨(Jm_getPriority_0 ⟨l_runnable⟩), (Jm_getPriority_0 ⟨l_task⟩)⟩) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N71167)) @
-              jfirst_N71167 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N68500)) @
+              jfirst_N68500 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -204,7 +206,7 @@ ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable ← {𝕊 ⟨this, p_
         (Jm_add_1__hO__xPriorityRunnable ⟨(ThreadPool__uget_taskQueue ⟨this⟩), l_task⟩)
         "jR" ! 0 = jexc
       }⟩ @
-      (Jm_notify_0 ⟨this⟩)
+      (Jm_notify_0 ⟨(ThreadPool__uget_lockObject ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(l_task ≠ 0) @
     0
@@ -222,7 +224,7 @@ ThreadPool__m_runTask_1__pO__xRunnable ← {𝕊 ⟨this, p_task⟩:
     {𝕤
       (Jm_add_1__hO__xRunnable ⟨(ThreadPool__uget_taskQueue ⟨this⟩), l_task⟩)
       "jR" ! 0 = jexc
-      (Jm_notify_0 ⟨this⟩)
+      (Jm_notify_0 ⟨(ThreadPool__uget_lockObject ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(l_task ≠ 0) @
     0
@@ -239,7 +241,7 @@ ThreadPool__m_getTask_0 ← {𝕊 ⟨this⟩:
             jrval ↩ (ThreadPool__uget_NULL_RUNNABLE ⟨this⟩)
             "jR" ! 0
           }⍟(0 ≠ (Jnot ⟨(ThreadPool__uget_isAlive ⟨this⟩)⟩)) @
-          (Jm_wait_0 ⟨this⟩)
+          (Jm_wait_0 ⟨(ThreadPool__uget_lockObject ⟨this⟩)⟩)
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
@@ -280,7 +282,7 @@ ThreadPool__m_join_0 ← {𝕊 ⟨this⟩:
     (ThreadPool__uset_isAlive ⟨this, 0⟩)
     (Jm_clear_0 ⟨(ThreadPool__uget_taskQueue ⟨this⟩)⟩)
     "jR" ! 0 = jexc
-    (Jm_notifyAll_0 ⟨this⟩)
+    (Jm_notifyAll_0 ⟨(ThreadPool__uget_lockObject ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

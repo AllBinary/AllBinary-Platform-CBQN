@@ -310,7 +310,7 @@ StartCanvas__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdList
   l_commandArray ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N100746 ← 0
+  jfirst_N103437 ← 0
   jrval ← 0
   {𝕤
     l_cmdListener ↩ p_cmdListener
@@ -320,11 +320,11 @@ StartCanvas__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdList
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨l_commandArray⟩)
     l_index ↩ 0
-    jfirst_N100746 ↩ 1
+    jfirst_N103437 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N100746)) @
-    jfirst_N100746 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N103437)) @
+    jfirst_N103437 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -334,8 +334,8 @@ StartCanvas__m_initCommands_1__pO__xCommandListener ← {𝕊 ⟨this, p_cmdList
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N100746)) @
-            jfirst_N100746 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N103437)) @
+            jfirst_N103437 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -354,7 +354,7 @@ StartCanvas__m_initPostPaint_0 ← {𝕊 ⟨this⟩:
 StartCanvas__m_mediaInit_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
-    (AllBinaryMediaManager__s_init_1__hU ⟨(EarlySoundsFactory__s_getInstance_0 ⟨⟩)⟩)
+    (AllBinaryMediaManager__s_init_1__hU__xEarlySoundsFactory ⟨(EarlySoundsFactory__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @

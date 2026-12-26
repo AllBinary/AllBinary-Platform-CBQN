@@ -221,6 +221,7 @@ PlayerGameNotificationHud__m_setAndRemove_0 ← {𝕊 ⟨this⟩:
     (PlayerGameNotificationHud__uset_string ⟨this, (Jm_removeAt_1__hI ⟨(Jgetf_stringList ⟨(PlayerGameNotificationHud__uget_gameNotification ⟨this⟩)⟩), 0⟩)⟩)
     "jR" ! 0 = jexc
     (PlayerGameNotificationHud__uset_processor ⟨this, (PlayerGameNotificationHud__uget_setAndRemoveProcessor ⟨this⟩)⟩)
+    (PlayerGameNotificationHud__uset_myFontProcessor ⟨this, (PlayerGameNotificationHud__uget_updateMyFontProcessor ⟨this⟩)⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
@@ -257,6 +258,7 @@ PlayerGameNotificationHud__m_setNextUnremoveable_0 ← {𝕊 ⟨this⟩:
     (PlayerGameNotificationHud__uset_string ⟨this, (Jr_aget ⟨(Jgetf_objectArray ⟨(Jgetf_stringList ⟨(PlayerGameNotificationHud__uget_permanentGameNotification ⟨this⟩)⟩)⟩), l_index⟩)⟩)
     "jR" ! 0 = jexc
     (PlayerGameNotificationHud__uset_processor ⟨this, (PlayerGameNotificationHud__uget_nextUnremoveableProcessor ⟨this⟩)⟩)
+    (PlayerGameNotificationHud__uset_myFontProcessor ⟨this, (PlayerGameNotificationHud__uget_updateMyFontProcessor ⟨this⟩)⟩)
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }

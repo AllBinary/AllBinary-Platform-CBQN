@@ -15,6 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.security.licensing
 # jclass LicenseUtil extends Object
+# jfield LicenseUtil lockObject
 licenseUtil__sinit ← 0
 licenseUtil__sv_instance ← 0
 LicenseUtil__sget_instance ← {𝕊 ⟨⟩:
@@ -37,7 +38,12 @@ LicenseUtil__clinit ← {𝕊 ⟨⟩:
   }⟩ @
 }
 LicenseUtil__initFields ← {𝕊 ⟨this⟩:
-  0
+  jrval ← 0
+  {𝕤
+    (LicenseUtil__uset_lockObject ⟨this, (SynchObject__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
+    0
+  } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
 }
 LicenseUtil__init_0 ← {𝕊 ⟨this⟩:
   jrval ← 0

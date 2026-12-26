@@ -142,7 +142,7 @@ RunnableCanvas__m_setRunning_1__pZ ← {𝕊 ⟨this, p_running⟩:
     (RunnableCanvas__uset_running ⟨this, l_running⟩)
     {𝕤
       (RunnableCanvas__uset_thread ⟨this, (NullThread__sget_NULL_THREAD ⟨⟩)⟩)
-      (Jm_notifyObject_1__hO ⟨(RunnableCanvas__uget_threadObjectUtil ⟨this⟩), this⟩)
+      (Jm_notifyObject_1__hU ⟨(RunnableCanvas__uget_threadObjectUtil ⟨this⟩), (RunnableCanvas__uget_lockObject ⟨this⟩)⟩)
       "jR" ! 0 = jexc
     }⍟(0 ≠ (Jnot ⟨(RunnableCanvas__uget_running ⟨this⟩)⟩)) @
     (Jm_putF_3__hSOS ⟨(RunnableCanvas__uget_logUtil ⟨this⟩), (Jm_toString_0 ⟨(Jm_appendboolean_1__hZ ⟨(Jm_append_1__hS ⟨(StringMaker__new_0 ⟨⟩), (RunnableCanvas__uget_IS_RUNNING ⟨this⟩)⟩), (RunnableCanvas__uget_running ⟨this⟩)⟩)⟩), this, (RunnableCanvas__uget_SET_RUNNING ⟨this⟩)⟩)
@@ -235,7 +235,7 @@ RunnableCanvas__m_stopWaiting_0 ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
     (RunnableCanvas__uset_notified ⟨this, 1⟩)
-    (Jm_notifyObject_1__hO ⟨(RunnableCanvas__uget_threadObjectUtil ⟨this⟩), this⟩)
+    (Jm_notifyObject_1__hU ⟨(RunnableCanvas__uget_threadObjectUtil ⟨this⟩), (RunnableCanvas__uget_lockObject ⟨this⟩)⟩)
     "jR" ! 0 = jexc
     (Jm_repaint_0 ⟨this⟩)
     "jR" ! 0 = jexc
@@ -249,10 +249,10 @@ RunnableCanvas__m_waitOnNotify_1__pL ← {𝕊 ⟨this, p_wait⟩:
     l_wait ↩ p_wait
     {𝕤
       (l_wait > 0) ◶ ⟨{𝕤
-        (Jm_waitObject_1__hO ⟨(RunnableCanvas__uget_threadObjectUtil ⟨this⟩), this⟩)
+        (Jm_waitObject_1__hU ⟨(RunnableCanvas__uget_threadObjectUtil ⟨this⟩), (RunnableCanvas__uget_lockObject ⟨this⟩)⟩)
         "jR" ! 0 = jexc
       }, {𝕤
-        (Jm_waitObjectFor_2__hOL ⟨(RunnableCanvas__uget_threadObjectUtil ⟨this⟩), this, l_wait⟩)
+        (Jm_waitObjectFor_2__hUL ⟨(RunnableCanvas__uget_threadObjectUtil ⟨this⟩), (RunnableCanvas__uget_lockObject ⟨this⟩), l_wait⟩)
         "jR" ! 0 = jexc
       }⟩ @
     }⍟(0 ≠ (Jnot ⟨(RunnableCanvas__uget_notified ⟨this⟩)⟩)) @

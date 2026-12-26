@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.tracking
 # jclass TrackingEventCircularStaticPool extends Object
-# jfield TrackingEventCircularStaticPool EVENT_POOL
+# jfield TrackingEventCircularStaticPool lockObject EVENT_POOL
 trackingEventCircularStaticPool__sinit ← 0
 trackingEventCircularStaticPool__sv_instance ← 0
 TrackingEventCircularStaticPool__sget_instance ← {𝕊 ⟨⟩:
@@ -40,6 +40,8 @@ TrackingEventCircularStaticPool__clinit ← {𝕊 ⟨⟩:
 TrackingEventCircularStaticPool__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (TrackingEventCircularStaticPool__uset_lockObject ⟨this, (SynchObject__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (TrackingEventCircularStaticPool__uset_EVENT_POOL ⟨this, (AllBinaryEventCircularPool__new_1 ⟨20⟩)⟩)
     "jR" ! 0 = jexc
     0

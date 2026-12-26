@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.business.init
 # jclass LicenseInitInfoUtil extends Object
-# jfield LicenseInitInfoUtil INITFILENAME ABOUT PRIVACY_POLICY OFFICIAL_ALLBINARY_SERVICES_SERVER
+# jfield LicenseInitInfoUtil lockObject INITFILENAME ABOUT PRIVACY_POLICY OFFICIAL_ALLBINARY_SERVICES_SERVER
 licenseInitInfoUtil__sinit ← 0
 licenseInitInfoUtil__sv_instance ← 0
 LicenseInitInfoUtil__sget_instance ← {𝕊 ⟨⟩:
@@ -40,6 +40,8 @@ LicenseInitInfoUtil__clinit ← {𝕊 ⟨⟩:
 LicenseInitInfoUtil__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (LicenseInitInfoUtil__uset_lockObject ⟨this, (SynchObject__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (LicenseInitInfoUtil__uset_INITFILENAME ⟨this, (Jr_str ⟨(Jr_lit ⟨"jls_3b95509bd048e3c6"⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (LicenseInitInfoUtil__uset_ABOUT ⟨this, (Jr_str ⟨(Jr_lit ⟨"jls_5a0e5f9d8f84a8b8"⟩)⟩)⟩)

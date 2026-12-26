@@ -17,10 +17,21 @@
 # jclass TextAnimation extends IndexedAnimation implements UpdateMyFontInterface
 # jfield TextAnimation updateMyFontProcessor myFontProcessor textArrayP anchor fontHeight offsetY textChangeListener
 textAnimation__sinit ← 0
+textAnimation__sv_fontTextureOffset ← 0
+TextAnimation__sget_fontTextureOffset ← {𝕊 ⟨⟩:
+  (TextAnimation__clinit ⟨⟩)
+  textAnimation__sv_fontTextureOffset
+}
+TextAnimation__sset_fontTextureOffset ← {𝕊 ⟨v⟩:
+  (TextAnimation__clinit ⟨⟩)
+  textAnimation__sv_fontTextureOffset ↩ v
+  v
+}
 TextAnimation__clinit ← {𝕊 ⟨⟩:
   (textAnimation__sinit ≠ 0) ◶ ⟨{𝕤
     textAnimation__sinit ↩ 1
     (IndexedAnimation__clinit ⟨⟩)
+    textAnimation__sv_fontTextureOffset ↩ 1
     0
   }, {𝕤
     0
@@ -45,6 +56,17 @@ TextAnimation__initFields ← {𝕊 ⟨this⟩:
     "jR" ! 0 = jexc
     0
   } ⎊ {𝕤 ⋄ Jr_catchReturn ⟨⟩ ⋄ jrval} @
+}
+TextAnimation__s_isFontTextureOffset_0 ← {𝕊 ⟨⟩:
+  (TextAnimation__clinit ⟨⟩)
+  (TextAnimation__sget_fontTextureOffset ⟨⟩)
+}
+TextAnimation__s_setFontTextureOffset_1__pZ ← {𝕊 ⟨p_fontTextureOffset⟩:
+  l_fontTextureOffset ← 0
+  (TextAnimation__clinit ⟨⟩)
+  l_fontTextureOffset ↩ p_fontTextureOffset
+  (TextAnimation__sset_fontTextureOffset ⟨l_fontTextureOffset⟩)
+  0
 }
 TextAnimation__init_2 ← {𝕊 ⟨this, p_text, p_animationBehavior⟩:
   l_text ← 0
@@ -84,7 +106,7 @@ TextAnimation__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this, p_graphic
     (TextAnimation__uset_fontHeight ⟨this, (Jm_getHeight_0 ⟨l_font⟩)⟩)
     "jR" ! 0 = jexc
     l_adjustedFontHeight ↩ (Jr_d2i ⟨(0.0 - ((TextAnimation__uget_fontHeight ⟨this⟩) × 2.00))⟩)
-    (TextAnimation__uset_offsetY ⟨this, ((0 ≠ (Jm_isJOGL_0 ⟨(SWTJOGLProcessor__s_getInstance_0 ⟨⟩)⟩)) ◶ ⟨{𝕤 ⋄ 0}, {𝕤 ⋄ l_adjustedFontHeight}⟩ @)⟩)
+    (TextAnimation__uset_offsetY ⟨this, (((0 ≠ (TextAnimation__sget_fontTextureOffset ⟨⟩)) ◶ ⟨0, {𝕤 ⋄ (0 ≠ (Jm_isJOGL_0 ⟨(SWTJOGLProcessor__s_getInstance_0 ⟨⟩)⟩))}⟩ @) ◶ ⟨{𝕤 ⋄ 0}, {𝕤 ⋄ l_adjustedFontHeight}⟩ @)⟩)
     "jR" ! 0 = jexc
     (Jm_onMeasure_0 ⟨(TextAnimation__uget_textChangeListener ⟨this⟩)⟩)
     "jR" ! 0 = jexc
@@ -120,7 +142,7 @@ TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p
   l_y ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N77363 ← 0
+  jfirst_N70257 ← 0
   jrval ← 0
   {𝕤
     l_graphics ↩ p_graphics
@@ -130,11 +152,11 @@ TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p
     "jR" ! 0 = jexc
     l_size ↩ (Jr_alen ⟨(TextAnimation__uget_textArrayP ⟨this⟩)⟩)
     l_index ↩ 0
-    jfirst_N77363 ↩ 1
+    jfirst_N70257 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N77363)) @
-    jfirst_N77363 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70257)) @
+    jfirst_N70257 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -144,8 +166,8 @@ TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int ← {𝕊 ⟨this, p
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N77363)) @
-            jfirst_N77363 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70257)) @
+            jfirst_N70257 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -175,7 +197,7 @@ TextAnimation__m_setText_1__pS ← {𝕊 ⟨this, p_text⟩:
   l_endIndex ← 0
   l_textArray ← 0
   l_size ← 0
-  jfirst_N78436 ← 0
+  jfirst_N71330 ← 0
   jrval ← 0
   {𝕤
     l_text ↩ p_text
@@ -223,11 +245,11 @@ TextAnimation__m_setText_1__pS ← {𝕊 ⟨this, p_text⟩:
       l_size ↩ (Jm_size_0 ⟨l_list⟩)
       "jR" ! 0 = jexc
       l_index ↩ 0
-      jfirst_N78436 ↩ 1
+      jfirst_N71330 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index + 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N78436)) @
-      jfirst_N78436 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N71330)) @
+      jfirst_N71330 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -237,8 +259,8 @@ TextAnimation__m_setText_1__pS ← {𝕊 ⟨this, p_text⟩:
             }⍟(jexc ≠ 0) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index + 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N78436)) @
-              jfirst_N78436 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N71330)) @
+              jfirst_N71330 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1

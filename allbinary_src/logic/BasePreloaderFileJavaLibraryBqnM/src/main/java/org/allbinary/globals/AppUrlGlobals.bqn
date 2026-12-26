@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.globals
 # jclass AppUrlGlobals extends UrlGlobalsInterface
-# jfield AppUrlGlobals path
+# jfield AppUrlGlobals lockObject path
 appUrlGlobals__sinit ← 0
 appUrlGlobals__sv_NULL_APP_URL_GLOBALS ← 0
 AppUrlGlobals__sget_NULL_APP_URL_GLOBALS ← {𝕊 ⟨⟩:
@@ -40,6 +40,8 @@ AppUrlGlobals__clinit ← {𝕊 ⟨⟩:
 AppUrlGlobals__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (AppUrlGlobals__uset_lockObject ⟨this, (SynchObject__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (AppUrlGlobals__uset_path ⟨this, (Jgetf_EMPTY_STRING ⟨(StringUtil__s_getInstance_0 ⟨⟩)⟩)⟩)
     "jR" ! 0 = jexc
     0

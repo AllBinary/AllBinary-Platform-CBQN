@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.util.event.handler
 # jclass BasicEventHandler extends Object implements BasicEventHandlerInterface
-# jfield BasicEventHandler logUtil commonStrings eventStrings eventListenerInterfaceList
+# jfield BasicEventHandler lockObject logUtil commonStrings eventStrings eventListenerInterfaceList
 basicEventHandler__sinit ← 0
 BasicEventHandler__clinit ← {𝕊 ⟨⟩:
   (basicEventHandler__sinit ≠ 0) ◶ ⟨{𝕤
@@ -29,6 +29,8 @@ BasicEventHandler__clinit ← {𝕊 ⟨⟩:
 BasicEventHandler__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (BasicEventHandler__uset_lockObject ⟨this, (Object__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (BasicEventHandler__uset_logUtil ⟨this, (LogUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (BasicEventHandler__uset_commonStrings ⟨this, (CommonStrings__s_getInstance_0 ⟨⟩)⟩)
@@ -73,7 +75,7 @@ BasicEventHandler__m_addListeners_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_ve
   l_eventListenerInterface ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N68515 ← 0
+  jfirst_N67529 ← 0
   jrval ← 0
   {𝕤
     l_vector ↩ p_vector
@@ -81,11 +83,11 @@ BasicEventHandler__m_addListeners_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_ve
     l_size ↩ (Jm_size_0 ⟨l_vector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N68515 ↩ 1
+    jfirst_N67529 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N68515)) @
-    jfirst_N68515 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N67529)) @
+    jfirst_N67529 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -99,8 +101,8 @@ BasicEventHandler__m_addListeners_1__pO__xBasicArrayList ← {𝕊 ⟨this, p_ve
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N68515)) @
-            jfirst_N68515 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N67529)) @
+            jfirst_N67529 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -114,7 +116,7 @@ BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList ← {𝕊 ⟨this, p
   l_eventListenerInterface ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N68815 ← 0
+  jfirst_N67829 ← 0
   jrval ← 0
   {𝕤
     l_vector ↩ p_vector
@@ -122,11 +124,11 @@ BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList ← {𝕊 ⟨this, p
     l_size ↩ (Jm_size_0 ⟨l_vector⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N68815 ↩ 1
+    jfirst_N67829 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N68815)) @
-    jfirst_N68815 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N67829)) @
+    jfirst_N67829 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -140,8 +142,8 @@ BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList ← {𝕊 ⟨this, p
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N68815)) @
-            jfirst_N68815 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N67829)) @
+            jfirst_N67829 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

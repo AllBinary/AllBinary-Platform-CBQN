@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.button
 # jclass TouchButtonRecognizer extends Object
-# jfield TouchButtonRecognizer logUtil rectangleCollisionUtil upGameKeyEventHandler downGameKeyEventHandler lastPressedTouchButtonInput currentlyPressedTouchButtonSingleton releaseHelper
+# jfield TouchButtonRecognizer lockObject logUtil rectangleCollisionUtil upGameKeyEventHandler downGameKeyEventHandler lastPressedTouchButtonInput currentlyPressedTouchButtonSingleton releaseHelper
 touchButtonRecognizer__sinit ← 0
 TouchButtonRecognizer__clinit ← {𝕊 ⟨⟩:
   (touchButtonRecognizer__sinit ≠ 0) ◶ ⟨{𝕤
@@ -29,6 +29,8 @@ TouchButtonRecognizer__clinit ← {𝕊 ⟨⟩:
 TouchButtonRecognizer__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (TouchButtonRecognizer__uset_lockObject ⟨this, (SynchObject__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (TouchButtonRecognizer__uset_logUtil ⟨this, (LogUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (TouchButtonRecognizer__uset_rectangleCollisionUtil ⟨this, (RectangleCollisionUtil__s_getInstance_0 ⟨⟩)⟩)
@@ -102,7 +104,7 @@ TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII ← {𝕊 ⟨this, p_x,
   l_point ← 0
   l_touchButton ← 0
   l_index ← 0
-  jfirst_N70825 ← 0
+  jfirst_N69767 ← 0
   jrval ← 0
   {𝕤
     l_x ↩ p_x
@@ -116,11 +118,11 @@ TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII ← {𝕊 ⟨this, p_x,
       l_point ↩ 0
       l_touchButton ↩ 0
       l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_list⟩) - 1)⟩)
-      jfirst_N70825 ↩ 1
+      jfirst_N69767 ↩ 1
       {𝕤
         l_index ↩ (Ji ⟨(l_index - 1)⟩)
-      }⍟(¬ (0 ≠ jfirst_N70825)) @
-      jfirst_N70825 ↩ 0
+      }⍟(¬ (0 ≠ jfirst_N69767)) @
+      jfirst_N69767 ↩ 0
       {𝕤
         {𝕤
           (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -150,8 +152,8 @@ TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII ← {𝕊 ⟨this, p_x,
             }⍟(0 ≠ (Jm_isInside_6__hIIIIII ⟨(TouchButtonRecognizer__uget_rectangleCollisionUtil ⟨this⟩), (Jm_getX_0 ⟨l_point⟩), (Jm_getY_0 ⟨l_point⟩), (Jm_getMaxX_0 ⟨l_rectangle⟩), (Jm_getMaxY_0 ⟨l_rectangle⟩), l_x, l_y⟩)) @
               {𝕤
                 l_index ↩ (Ji ⟨(l_index - 1)⟩)
-              }⍟(¬ (0 ≠ jfirst_N70825)) @
-              jfirst_N70825 ↩ 0
+              }⍟(¬ (0 ≠ jfirst_N69767)) @
+              jfirst_N69767 ↩ 0
             1
           }⟩ @
         } •_while_ ⊢ 1
@@ -178,7 +180,7 @@ TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII ← {𝕊 ⟨this, p_x, p
   l_touchButtonInput ← 0
   l_gameKeyEvent ← 0
   l_index ← 0
-  jfirst_N71623 ← 0
+  jfirst_N70583 ← 0
   jrval ← 0
   {𝕤
     l_x ↩ p_x
@@ -192,11 +194,11 @@ TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII ← {𝕊 ⟨this, p_x, p
     l_touchButtonInput ↩ 0
     l_gameKeyEvent ↩ 0
     l_index ↩ (Ji ⟨((Jm_size_0 ⟨l_list⟩) - 1)⟩)
-    jfirst_N71623 ↩ 1
+    jfirst_N70583 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index - 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N71623)) @
-    jfirst_N71623 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N70583)) @
+    jfirst_N70583 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index ≥ 0))) ◶ ⟨0, {𝕤
@@ -245,8 +247,8 @@ TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII ← {𝕊 ⟨this, p_x, p
           }⍟(0 ≠ (Jm_isInside_6__hIIIIII ⟨(TouchButtonRecognizer__uget_rectangleCollisionUtil ⟨this⟩), (Jm_getX_0 ⟨l_point⟩), (Jm_getY_0 ⟨l_point⟩), (Jm_getMaxX_0 ⟨l_rectangle⟩), (Jm_getMaxY_0 ⟨l_rectangle⟩), l_x, l_y⟩)) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index - 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N71623)) @
-            jfirst_N71623 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N70583)) @
+            jfirst_N70583 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

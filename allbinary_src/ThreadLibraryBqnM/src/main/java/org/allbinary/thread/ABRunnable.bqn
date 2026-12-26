@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.thread
 # jclass ABRunnable extends Object implements RunnableInterface
-# jfield ABRunnable running
+# jfield ABRunnable lockObject running
 aBRunnable__sinit ← 0
 ABRunnable__clinit ← {𝕊 ⟨⟩:
   (aBRunnable__sinit ≠ 0) ◶ ⟨{𝕤
@@ -29,6 +29,8 @@ ABRunnable__clinit ← {𝕊 ⟨⟩:
 ABRunnable__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (ABRunnable__uset_lockObject ⟨this, (SynchObject__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (ABRunnable__uset_running ⟨this, 0⟩)
     "jR" ! 0 = jexc
     0

@@ -110,15 +110,15 @@ LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface ← {�
 LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_index ← 0
-  jfirst_N68378 ← 0
+  jfirst_N67949 ← 0
   l_layerManagerEventListener ← 0
   l_e ← 0
   jrval ← 0
   {𝕤
     l_eventObject ↩ p_eventObject
     l_index ↩ (Jm_size_0 ⟨(LayerManagerEventHandler__uget_list ⟨this⟩)⟩)
-    jfirst_N68378 ↩ 1
-    jfirst_N68378 ↩ 0
+    jfirst_N67949 ↩ 1
+    jfirst_N67949 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -147,7 +147,7 @@ LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N68378 ↩ 0
+            jfirst_N67949 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1
@@ -161,7 +161,7 @@ LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨
 LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject ← {𝕊 ⟨this, p_eventObject⟩:
   l_eventObject ← 0
   l_index ← 0
-  jfirst_N68870 ← 0
+  jfirst_N68449 ← 0
   l_layerManagerEventListener ← 0
   l_e ← 0
   l_eventListenerInterfaceList ← 0
@@ -172,8 +172,8 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject ← {�
   {𝕤
     l_eventObject ↩ p_eventObject
     l_index ↩ (Jm_size_0 ⟨(LayerManagerEventHandler__uget_list ⟨this⟩)⟩)
-    jfirst_N68870 ↩ 1
-    jfirst_N68870 ↩ 0
+    jfirst_N68449 ↩ 1
+    jfirst_N68449 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ ((l_index ↩ (Ji ⟨l_index - 1⟩)) ≥ 0))) ◶ ⟨0, {𝕤
@@ -202,7 +202,7 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject ← {�
           {𝕤
             "jB" ! 0
           }⍟(jexc ≠ 0) @
-            jfirst_N68870 ↩ 0
+            jfirst_N68449 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
 # jclass BasicPlayer extends Object implements Player Controllable2
-# jfield BasicPlayer commonStrings listenersList stateP loopCountP
+# jfield BasicPlayer lockObject commonStrings listenersList stateP loopCountP
 basicPlayer__sinit ← 0
 basicPlayer__sv_CONTROL_TYPE ← 0
 BasicPlayer__sget_CONTROL_TYPE ← {𝕊 ⟨⟩:
@@ -40,6 +40,8 @@ BasicPlayer__clinit ← {𝕊 ⟨⟩:
 BasicPlayer__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (BasicPlayer__uset_lockObject ⟨this, (Object__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (BasicPlayer__uset_commonStrings ⟨this, (CommonStrings__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (BasicPlayer__uset_listenersList ⟨this, (BasicArrayListD__new_0 ⟨⟩)⟩)

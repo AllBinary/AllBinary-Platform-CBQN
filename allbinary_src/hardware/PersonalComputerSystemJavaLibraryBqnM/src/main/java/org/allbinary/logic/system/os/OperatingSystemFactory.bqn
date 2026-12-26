@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.os
 # jclass OperatingSystemFactory extends Object
-# jfield OperatingSystemFactory logUtil commonStrings genericOperatingSystem hasDetected
+# jfield OperatingSystemFactory lockObject logUtil commonStrings genericOperatingSystem hasDetected
 operatingSystemFactory__sinit ← 0
 operatingSystemFactory__sv_instance ← 0
 OperatingSystemFactory__sget_instance ← {𝕊 ⟨⟩:
@@ -40,6 +40,8 @@ OperatingSystemFactory__clinit ← {𝕊 ⟨⟩:
 OperatingSystemFactory__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (OperatingSystemFactory__uset_lockObject ⟨this, (Object__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (OperatingSystemFactory__uset_logUtil ⟨this, (LogUtil__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     (OperatingSystemFactory__uset_commonStrings ⟨this, (CommonStrings__s_getInstance_0 ⟨⟩)⟩)

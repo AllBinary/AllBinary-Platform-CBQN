@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.gesture.observer
 # jclass MotionEventCircularPool extends Object
-# jfield MotionEventCircularPool MIN eventPool
+# jfield MotionEventCircularPool lockObject MIN eventPool
 motionEventCircularPool__sinit ← 0
 MotionEventCircularPool__clinit ← {𝕊 ⟨⟩:
   (motionEventCircularPool__sinit ≠ 0) ◶ ⟨{𝕤
@@ -29,6 +29,8 @@ MotionEventCircularPool__clinit ← {𝕊 ⟨⟩:
 MotionEventCircularPool__initFields ← {𝕊 ⟨this⟩:
   jrval ← 0
   {𝕤
+    (MotionEventCircularPool__uset_lockObject ⟨this, (SynchObject__new_0 ⟨⟩)⟩)
+    "jR" ! 0 = jexc
     (MotionEventCircularPool__uset_MIN ⟨this, (Jm_getId_0 ⟨(Jgetf_LAST_MOTION ⟨(TouchMotionGestureFactory__s_getInstance_0 ⟨⟩)⟩)⟩)⟩)
     "jR" ! 0 = jexc
     (MotionEventCircularPool__uset_eventPool ⟨this, (AllBinaryEventCircularPool__new_1 ⟨(Ji ⟨(-´ ⟨(Ji ⟨((Jgetf_MAX ⟨(InputFactory__s_getInstance_0 ⟨⟩)⟩) - 1)⟩), (MotionEventCircularPool__uget_MIN ⟨this⟩)⟩)⟩)⟩)⟩)

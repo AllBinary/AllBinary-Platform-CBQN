@@ -99,7 +99,7 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0 ← {𝕊 ⟨this⟩:
   l_list ← 0
   l_size ← 0
   l_index ← 0
-  jfirst_N80030 ← 0
+  jfirst_N86636 ← 0
   l_anyType ← 0
   l_key ← 0
   jrval ← 0
@@ -109,11 +109,11 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0 ← {𝕊 ⟨this⟩:
     l_size ↩ (Jm_size_0 ⟨l_list⟩)
     "jR" ! 0 = jexc
     l_index ↩ 0
-    jfirst_N80030 ↩ 1
+    jfirst_N86636 ↩ 1
     {𝕤
       l_index ↩ (Ji ⟨(l_index + 1)⟩)
-    }⍟(¬ (0 ≠ jfirst_N80030)) @
-    jfirst_N80030 ↩ 0
+    }⍟(¬ (0 ≠ jfirst_N86636)) @
+    jfirst_N86636 ↩ 0
     {𝕤
       {𝕤
         (¬ (¬ (l_index < l_size))) ◶ ⟨0, {𝕤
@@ -144,8 +144,8 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0 ← {𝕊 ⟨this⟩:
           }⍟(jexc ≠ 0) @
             {𝕤
               l_index ↩ (Ji ⟨(l_index + 1)⟩)
-            }⍟(¬ (0 ≠ jfirst_N80030)) @
-            jfirst_N80030 ↩ 0
+            }⍟(¬ (0 ≠ jfirst_N86636)) @
+            jfirst_N86636 ↩ 0
           1
         }⟩ @
       } •_while_ ⊢ 1

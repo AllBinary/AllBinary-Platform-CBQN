@@ -133,6 +133,12 @@ BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics ← {𝕊 ⟨this,
     }⍟(0 ≠ (Jm_isAnyThreed_0 ⟨(OpenGLFeatureUtil__s_getInstance_0 ⟨⟩)⟩)) @
     (BasicPopupMenuPaintable__uset_offset ⟨this, (Ji ⟨(+´ ⟨(Jishr ⟨(BasicPopupMenuPaintable__uget_heightOffset ⟨this⟩), 1⟩), ((0 ≠ (Jm_isJOGL_0 ⟨(SWTJOGLProcessor__s_getInstance_0 ⟨⟩)⟩)) ◶ ⟨{𝕤 ⋄ 0}, {𝕤 ⋄ 4}⟩ @)⟩)⟩)⟩)
     "jR" ! 0 = jexc
+    {𝕤
+      (BasicPopupMenuPaintable__uset_BORDER ⟨this, (Jishr ⟨(Jm_getWidth_0 ⟨(BasicPopupMenuPaintable__uget_rectangle ⟨this⟩)⟩), 1⟩)⟩)
+      "jR" ! 0 = jexc
+      (BasicPopupMenuPaintable__uset_offset ⟨this, (Jishr ⟨(Ji ⟨(-´ ⟨(Jm_getHeight_0 ⟨(BasicPopupMenuPaintable__uget_rectangle ⟨this⟩)⟩), (Ji ⟨(Jr_imul ⟨(Jm_getHeight_0 ⟨l_font⟩), (Jm_length_0 ⟨(BasicPopupMenuPaintable__uget_label ⟨this⟩)⟩)⟩)⟩)⟩)⟩), 1⟩)⟩)
+      "jR" ! 0 = jexc
+    }⍟(0 ≠ (Jnot ⟨(TextAnimation__s_isFontTextureOffset_0 ⟨⟩)⟩)) @
     (BasicPopupMenuPaintable__uset_myFontProcessor ⟨this, (MyFontProcessor__s_getInstance_0 ⟨⟩)⟩)
     "jR" ! 0 = jexc
     0
